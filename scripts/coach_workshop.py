@@ -14,6 +14,7 @@ import threading
 from uuid import uuid4
 from urllib.parse import urlsplit
 
+import part_note_handoff
 import part_reviews
 import studio_authoring as author
 import studio_credits as credits
@@ -97,6 +98,8 @@ class Workshop(Handler):
         return super().do_GET()
 
     def do_POST(self):
+        if self.path == "/part-note-handoff":
+            return part_note_handoff.receive(self)
         return self.service("POST")
 
     def service(self, method):
@@ -109,7 +112,8 @@ class Workshop(Handler):
             body = None
             if method == "POST":
                 size = int(self.headers.get("Content-Length","0"))
-                if not 0 < size <= 160000 or self.headers.get_content_type() != "application/json":
+                limit = 720000 if re.fullmatch(r"/api/authoring/projects/[0-9a-f]{32}/save",path) else 160000
+                if not 0 < size <= limit or self.headers.get_content_type() != "application/json":
                     raise author.RequestError("Expected a bounded JSON request.")
                 body = json.loads(self.rfile.read(size))
                 if not isinstance(body,dict):

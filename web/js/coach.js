@@ -1,3 +1,4 @@
+import {partNoteImport,sendPartNotes} from './part-note-transfer.js';
 import {consumeInvitation} from './workshop-invite.js';
 import {contributionStorageKeys} from './contribute-core.js?v=review-1';
 const $ = id => document.getElementById(id);
@@ -15,6 +16,16 @@ const guide = 'https://github.com/OpenSourceEcology/iconic-tutor/blob/main/docs/
 let contributionTasks = [], lessons = [], lessonId = params.get('lesson') || 'welcome', state = null;
 let credits, workshopAccount = null, workshop = false, live = false, busy = false, retry = null;
 
+let transferUrl, incomingNotes;
+function syncTransfer() {
+  $('bring-notes').hidden = !transferUrl || !partId;
+  if (transferUrl && partId) $('bring-notes').disabled = !Object.values(walkthroughNotes()).some(Boolean);
+  if (workshop && incomingNotes) incomingNotes.update(workshopAccount,state?.project,state?.lessons || lessons,notes());
+}
+function walkthroughNotes() {
+  const memo = {...notes(),[lessonId]:$('field-note').value};
+  return Object.fromEntries(lessons.filter(l=>typeof memo[l.id] === 'string' && memo[l.id].trim()).map(l=>[l.id,memo[l.id]]));
+}
 function chatDefaults() {
   if (partId) return {module:partId, name:[partId,trimmer ? 'Maysville trimmer' : '',params.get('used_in'),params.get('initials')].filter(Boolean).join(' · ')};
   if (requestedModule) return {module:requestedModule,name:requestedModule + ' review'};
@@ -64,7 +75,7 @@ function notes() {
 }
 function fieldNote() {
   if (workshop && !workshopAccount) return '';
-  return notes()[lessonId] ?? state?.project.notes?.[lessonId] ?? '';
+  return notes()[lessonId] ?? state?.project.notes?.[lessonId] ?? state?.project.lesson_notes?.[lessonId] ?? '';
 }
 function updateLocation() {
   const u = new URL(location.href);
@@ -171,7 +182,8 @@ function render() {
     const documented = rows.filter(l=>l.workstream && state.project.notes[l.workstream]?.trim()).length;
     $('position').textContent += ' · '+documented+' of 11 schemas have saved notes';
   }
-  $('save-part-note').hidden = !part || !current.workstream || !live || (workshop && !workshopAccount);
+  $('save-part-note').hidden = !part || !live || (workshop && !workshopAccount);
+  $('note-storage').textContent = part && live ? 'Edits stay in this browser until you save them to the part record.' : 'Saved in this browser for this walkthrough.';
   $('drawing').hidden = (moduleId !== 'ICHL-015') || !['welcome','geometry','drawings','variation','repair'].includes(lessonId);
   if (!$('drawing').hidden) {
     $('example').value = (state?.project.instance.spacing_in === 24 || (!state && ['variation','repair'].includes(lessonId))) ? 'OC24' : 'OC16';
@@ -258,7 +270,7 @@ function render() {
   $('project-label').hidden = !state;
   if (state) $('project-label').textContent = state.project.module_id + ' · ' + state.project.name + ' · Revision ' + state.project.version;
   if (claimedTask()) $('project-label').textContent += ' · Frontier usage linked to “' + claimedTask().title + '”';
-  drawMessages(); drawActions();
+  drawMessages(); drawActions(); syncTransfer();
 }
 function currentBrief() {
   if (entryBrief && (!state || state.project.module_id === entryBrief.module_id) && entryBrief.workstream === lessonId) return entryBrief;
@@ -316,8 +328,8 @@ function updateMode() {
   }
 }
 $('mode').onchange = updateMode;
-async function ensureProject() {
-  if (!state) {
+async function ensureProject(openDefault = false) {
+  if (!state || openDefault) {
     const startChat = async () => {
       const saved = savedChatProject((await api('/api/authoring/projects')).projects);
       if (saved) await openProject(saved.id,lessonId);
@@ -339,19 +351,51 @@ $('ask').onsubmit = e => {e.preventDefault(); run(async ()=>{
 $('field-note').oninput = () => {
   const memo = notes(); memo[lessonId] = $('field-note').value;
   try { localStorage.setItem(notesKey(),JSON.stringify(memo)); } catch { notice('Storage is full. Download your notes before leaving.',true); }
+  syncTransfer();
 };
 $('save-part-note').onclick = () => run(async () => {
   const note = $('field-note').value;
   const schema = lessonId;
   await ensureProject();
-  await api('/api/authoring/projects/'+state.project.id+'/save',{version:state.project.version,notes:{[schema]:note}});
+  const bucket = state.lesson.workstream ? 'notes' : 'lesson_notes';
+  await api('/api/authoring/projects/'+state.project.id+'/save',{version:state.project.version,[bucket]:{[schema]:note}});
   await openProject(state.project.id,schema);
   const memo=notes(); delete memo[schema];
-  localStorage.setItem(notesKey(),JSON.stringify(memo)); $('field-note').value=fieldNote();
+  localStorage.setItem(notesKey(),JSON.stringify(memo)); $('field-note').value=fieldNote(); syncTransfer();
   notice('Saved to '+state.project.module_id+' · '+state.lesson.title+'.');
 });
+$('bring-notes').onclick = () => {
+  const memo = walkthroughNotes();
+  if (!transferUrl || !Object.keys(memo).length) return;
+  if (Object.values(memo).some(v=>[...v].length > 8000)) {
+    notice('Shorten each field note to 8,000 characters before bringing it into the workshop.',true); return;
+  }
+  const context = {part:partId,lesson:lessonId};
+  for (const key of ['used_in','reference','initials']) {
+    if (params.get(key)) context[key] = params.get(key);
+  }
+  sendPartNotes(transferUrl,context,memo);
+};
+$('review-notes').onclick = () => run(()=>ensureProject(true));
+$('discard-handoff').onclick = () => incomingNotes?.dismiss();
+$('apply-notes').onclick = () => run(async()=>{
+  if (!state || !incomingNotes || !workshopAccount) return;
+  const changes = incomingNotes.selected();
+  const count = Object.keys(changes.notes).length + Object.keys(changes.lesson_notes).length;
+  if (!count) return;
+  const projectId = state.project.id;
+  try {
+    await api('/api/authoring/projects/'+projectId+'/save',{version:state.project.version,...changes});
+  } catch(error) {
+    await openProject(projectId,lessonId);
+    throw error;
+  }
+  incomingNotes.dismiss();
+  await openProject(projectId,lessonId);
+  notice('Saved '+count+' walkthrough '+(count === 1 ? 'note' : 'notes')+' to '+state.project.name+'.');
+});
 $('download-notes').onclick = () => {
-  const memo = {...state?.project.notes,...notes(),[lessonId]:$('field-note').value};
+  const memo = {...state?.project.lesson_notes,...state?.project.notes,...notes(),[lessonId]:$('field-note').value};
   const lines = [state?.project.name || partId || 'ICHL-015 wall example', ...((state?.lessons || lessons)
     .filter(l=>memo[l.id]?.trim()).map(l=>l.title + '\n' + memo[l.id]))];
   const a = node('a'); a.download = 'ose-module-field-notes.txt';
@@ -392,7 +436,7 @@ async function startLibrary() {
     if (workshop && status?.authenticated) {
       if (workshopAccount && workshopAccount !== status.account_storage_id) { location.replace('coach.html'); return; }
       workshopAccount = status.account_storage_id;
-      $('field-note').value = fieldNote();
+      $('field-note').value = fieldNote(); syncTransfer();
     }
     if (workshop && status && !status.authenticated) {
       location.replace('coach.html');
@@ -427,6 +471,7 @@ try {
   workshop = !!deployment.workshop;
   live = deployment.backend === 'same-origin';
   if (workshop) {
+    incomingNotes = partNoteImport(params);
     const studio = 'https://opensourceecology.github.io/iconic-tutor/studio.html';
     $('back-to-studio').href = studio;
     $('studio-home').href = studio;
@@ -443,6 +488,7 @@ try {
   } else if (live) await startLibrary();
   else {
     $('availability').textContent = 'Public walkthrough · Read each lesson, inspect the example files and keep notes here. For conversation and CAD generation, ';
+    if (partId) transferUrl = deployment.parts_workshop_url;
     const workshopUrl = ((partId || moduleIntake) && deployment.parts_workshop_url) || deployment.workshop_url;
     link($('availability'),workshopUrl ? 'Chat with the AI tutor in the workshop' : 'open your Studio',(workshopUrl || 'http://127.0.0.1:8766/coach.html') + ((partId || requestedModule) ? '?' + new URLSearchParams([...params].filter(([k])=>['module','part','used_in','initials','lesson','reference'].includes(k))) : ''));
     $('availability').append(' or use the '); link($('availability'),'setup guide',guide); $('availability').append('.');

@@ -41,3 +41,6 @@
 
 #chat{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:clamp(1rem,3vw,1.6rem)}
 #chat h2{font-size:1.65rem;margin-top:0}#chat-context{margin:.3rem 0 .8rem;color:#475744}
+#import-notes {margin:1rem 0;padding:1rem;background:var(--white);border:1px solid var(--line);border-radius:8px}
+#import-rows fieldset {min-width:0;margin:.8rem 0;padding:.8rem;border:1px solid var(--line)}
+#import-rows pre {white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:.3rem 0 .8rem}

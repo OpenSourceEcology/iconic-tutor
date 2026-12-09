@@ -93,6 +93,9 @@ def registry_entries():
 PART_ID = re.compile(r"MPL-(0[1-9]|[12][0-9]|3[0-6])-[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
+PART_LESSON_NOTES = frozenset(lesson["id"] for lesson in read_json(ROOT / "web/data/coach/parts.json")["lessons"] if not lesson["workstream"])
+
+
 def is_part(key):
     return isinstance(key, str) and len(key) <= 72 and bool(PART_ID.fullmatch(key))
 
@@ -356,7 +359,7 @@ def check_value(instance, module_id):
 
 
 def save(project, body):
-    if not any(key in body for key in ("active_workstream", "instance", "notes")):
+    if not any(key in body for key in ("active_workstream", "instance", "notes", "lesson_notes")):
         raise RequestError("Supply a workstream, an edited instance, or workstream notes.")
     if "active_workstream" in body:
         if body["active_workstream"] not in STREAMS:
@@ -370,6 +373,13 @@ def save(project, body):
             raise RequestError("Notes must be keyed by workstream.")
         for key, value in notes.items():
             project["notes"][key] = short_text(value, 8000, "Workstream note", empty=True)
+    if "lesson_notes" in body:
+        notes = body["lesson_notes"]
+        if not is_part(project["module_id"]) or not isinstance(notes, dict) or set(notes) - PART_LESSON_NOTES:
+            raise RequestError("Choose a part identification, evidence or handoff lesson.")
+        for key, value in notes.items():
+            project.setdefault("lesson_notes", {})[key] = short_text(value, 8000, "Lesson note", empty=True)
+        return "Saved part field notes"
     return "Saved " + STREAMS[project["active_workstream"]]
 
 

@@ -17,7 +17,7 @@ See [attribution and source records](NOTICE.md) and [AGPL-3.0](LICENSE).
 
 ## Document a part
 
-Open [the parts tutor](http://127.0.0.1:8766/parts.html) in a running Studio or visit `/parts.html` on an invited workshop. Choose an MPL category, part name and using module. The workshop shares part IDs and category sequence numbers across contributors. Each contributor can resume their own project, save evidence for the eleven schemas, and download a wiki draft. The static walkthrough keeps field notes in the current browser.
+Open [the parts tutor](http://127.0.0.1:8766/parts.html) in a running Studio or visit `/parts.html` on an invited workshop. Choose an MPL category, part name and using module. The workshop shares part IDs and category sequence numbers across contributors. Each contributor can resume their own project, save evidence for the eleven schemas, and download a wiki draft. The static walkthrough keeps field notes in the current browser. Choose **Bring my notes into the workshop** to sign in, compare notes with the part record and save a selection. Existing notes can be kept, appended to or replaced.
 
 The parts page links to the ICHL-302 registry entry, a measured double-door variant extracted from the Maysville 1.3k FreeCAD master, and the separate ICHL-276 garage header. The expandable inventory identifies seven source assemblies and gives each solid its dimensions and candidate lumber section. The worked left-trimmer record includes an editable model and eleven schema artifacts. Use FreeCAD Python with `scripts/build_trimmer_reference.py` to regenerate its reference ZIP. To reproduce the measurements, run `scripts/extract_maysville.py MASTER.FCStd` with FreeCAD Python.
 
