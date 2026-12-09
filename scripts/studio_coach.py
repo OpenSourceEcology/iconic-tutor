@@ -158,6 +158,13 @@ def evidence(db, project, prompt="", stream=None, task=None):
         current.append({"id": "maysville-cad", "title": "Maysville 1.3k FreeCAD measurements",
                         "revision": receipt["sha256"], "url": receipt["source"], "kind": "source",
                         "excerpt": author.encoded(receipt["measurements"] + [receipt["wall_top"]])})
+    if project.get("part", {}).get("reference") == "trimmer":
+        example = author.read_json(author.ROOT / "web/data/coach/trimmer.json")
+        current.append({"id":"trimmer-source", "title":"Worked Maysville left trimmer · Solid3",
+                        "url":example["source"]["url"], "revision":example["source"]["sha256"], "kind":"source",
+                        "excerpt":author.encoded({"object":example["source"]["object"], "solid":3,
+                                                  "parameters":example["instance"]["parameters"],
+                                                  "schema":example["notes"].get(stream)})})
     if not task:
         return current
     pinned = [{k: source[k] for k in ("id", "title", "revision", "url", "excerpt", "applicability")}

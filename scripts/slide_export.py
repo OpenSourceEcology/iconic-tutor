@@ -32,7 +32,9 @@ def export(handler, body):
         with TemporaryDirectory(prefix="ose-slide-") as folder:
             result = Path(folder) / "SlideIcons.FCStd"
             job = subprocess.run([python, __file__, str(result)], input=json.dumps(members),
-                                 text=True, capture_output=True, timeout=90, cwd=folder)
+                                 text=True, capture_output=True, timeout=90, cwd=folder,
+                                 env={**os.environ, "HOME":folder, "XDG_CACHE_HOME":folder+"/cache",
+                                      "XDG_CONFIG_HOME":folder+"/config", "XDG_DATA_HOME":folder+"/data"})
             if job.returncode or not result.is_file():
                 return handler.json_response(422, {"error": "FreeCAD could not compile the model. Check the preview or use the macro."})
             content = result.read_bytes()
