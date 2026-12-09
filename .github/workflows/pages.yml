@@ -27,6 +27,7 @@ jobs:
       - run: python -m pytest tests -q
       - run: python scripts/build_pages.py
         env:
+          OSE_PARTS_WORKSHOP_URL: https://ose-parts-pilot.goodancestor.com/coach.html
           OSE_WORKSHOP_URL: ${{ vars.OSE_WORKSHOP_URL || 'https://ose-tutor.goodancestor.com/coach.html' }}
       - run: npx playwright install --with-deps chromium
       - name: Exercise module authoring in the browser

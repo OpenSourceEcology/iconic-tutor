@@ -52,8 +52,9 @@ try {
   const settings=await api('deployment.json');
   if(settings.backend!=='same-origin') {
     $('status').textContent='Open the invited workshop to submit or review a revision. ';
-    if(settings.workshop_url) {
-      const a=document.createElement('a');a.textContent='Open workshop';a.href=settings.workshop_url;$('status').append(a);
+    const workshopUrl = settings.parts_workshop_url || settings.workshop_url;
+    if(workshopUrl) {
+      const a=document.createElement('a');a.textContent='Open workshop';a.href=workshopUrl;$('status').append(a);
     }
   } else {
     await queue();

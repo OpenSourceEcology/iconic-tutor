@@ -426,7 +426,8 @@ try {
   } else if (live) await startLibrary();
   else {
     $('availability').textContent = 'Public walkthrough · Read each lesson, inspect the example files and keep notes here. For conversation and CAD generation, ';
-    link($('availability'),deployment.workshop_url ? 'Chat with the AI tutor in the workshop' : 'open your Studio',(deployment.workshop_url || 'http://127.0.0.1:8766/coach.html') + (partId ? '?' + new URLSearchParams([...params].filter(([k])=>['part','used_in','initials','lesson','reference'].includes(k))) : ''));
+    const workshopUrl = (partId && deployment.parts_workshop_url) || deployment.workshop_url;
+    link($('availability'),workshopUrl ? 'Chat with the AI tutor in the workshop' : 'open your Studio',(workshopUrl || 'http://127.0.0.1:8766/coach.html') + (partId ? '?' + new URLSearchParams([...params].filter(([k])=>['part','used_in','initials','lesson','reference'].includes(k))) : ''));
     $('availability').append(' or use the '); link($('availability'),'setup guide',guide); $('availability').append('.');
   }
 } catch (e) { notice(e.message,true); }

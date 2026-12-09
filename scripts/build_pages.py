@@ -13,12 +13,13 @@ if TARGET.exists():
     shutil.rmtree(TARGET)
 shutil.copytree(ROOT / "web", TARGET)
 deployment = {"backend": None}
-workshop = os.environ.get("OSE_WORKSHOP_URL", "").strip()
-if workshop:
-    url = urlsplit(workshop)
-    if url.scheme != "https" or not url.hostname or url.username or url.password or url.query or url.fragment:
-        raise ValueError("OSE_WORKSHOP_URL must be an HTTPS workshop URL without credentials or a query.")
-    deployment["workshop_url"] = workshop
+for variable, key in (("OSE_WORKSHOP_URL", "workshop_url"), ("OSE_PARTS_WORKSHOP_URL", "parts_workshop_url")):
+    workshop = os.environ.get(variable, "").strip()
+    if workshop:
+        url = urlsplit(workshop)
+        if url.scheme != "https" or not url.hostname or url.username or url.password or url.query or url.fragment:
+            raise ValueError(f"{variable} must be an HTTPS workshop URL without credentials or a query.")
+        deployment[key] = workshop
 (TARGET / "deployment.json").write_text(json.dumps(deployment) + "\n")
 (TARGET / ".nojekyll").touch()
 for name in ("LICENSE", "NOTICE.md"):
