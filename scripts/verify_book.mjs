@@ -17,7 +17,7 @@ try {
   const page=await browser.newPage({viewport:{width:1440,height:1100}}), errors=[], writes=[];
   page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(r.method()!=='GET')writes.push(r.url());});
   await page.goto(base+'studio.html');
-  assert.equal(await page.locator('.lesson-picker>button,.lesson-picker>a').count(),6);
+  assert.equal(await page.locator('.lesson-picker>button,.lesson-picker>a').count(),7);
   await page.screenshot({path:'reports/book-browser/home-desktop.png'});
   await page.setViewportSize({width:390,height:844});
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'home mobile overflow');
