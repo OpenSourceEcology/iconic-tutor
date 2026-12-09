@@ -72,6 +72,11 @@ const datum=document.createElement('p');
 datum.textContent='Double-door frame top in model coordinates: Z = '+receipt.wall_top.z_mm+' mm. A matching elevation in another file still needs a common origin and reference face.';
 $('measurements').append(datum);
 const deployment=await (await fetch('deployment.json')).json();
+if (deployment.workshop) {
+  for (const home of document.querySelectorAll('.masthead a[href="studio.html"]')) {
+    home.href='https://opensourceecology.github.io/iconic-tutor/studio.html';
+  }
+}
 if (deployment.backend==='same-origin') {
   const res=await fetch('/api/authoring/modules');
   if(res.ok){registry=(await res.json()).parts || [];update();}

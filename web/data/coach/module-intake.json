@@ -1,0 +1,209 @@
+{
+  "lessons": [
+    {
+      "id": "welcome",
+      "title": "Define the module",
+      "workstream": null,
+      "prompt": "What does this module include and which build or drawing describes it?",
+      "steps": [
+        "Open Source Ecology shares hardware designs so people can build and improve them together. In its housing library, a module is one part of a building, such as a wall frame. Its record brings together the drawing, materials, connections and assembly steps a second crew needs to understand it.",
+        "Select a bounded task. Record the module, intended use, and source of its scope.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": [
+        {
+          "label": "Why OSE documents open hardware",
+          "url": "https://www.opensourceecology.org/about-overview/",
+          "source_id": "ose-mission",
+          "reviewed_on": "2026-11-21",
+          "excerpt": "a modular, scalable platform for documenting and developing open source, libre hardware"
+        },
+        {
+          "label": "How a housing module carries building knowledge",
+          "url": "https://wiki.opensourceecology.org/index.php?title=Iconic_CAD_Lead_Announcement&oldid=339168",
+          "source_id": "ose-housing-purpose",
+          "revision": "339168",
+          "excerpt": "Each block carries its dimensions, materials, connections, reasoning and construction knowledge."
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Find the source record",
+      "workstream": "rationale",
+      "prompt": "Which revision, photo or builder observation gives the best starting point?",
+      "steps": [
+        "Name the build and show where you found the detail. A sketch with a labelled reference face helps the next builder tell what you measured and which fit still needs checking.",
+        "Refresh the registry and module references. Save the revision and what the source actually establishes.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": [
+        {
+          "label": "How another contributor can repeat the process",
+          "url": "https://wiki.opensourceecology.org/index.php?title=Parallelizing_Iconic_CAD_Development&oldid=339175",
+          "source_id": "ose-contribution-purpose",
+          "revision": "339175",
+          "excerpt": "Capture the procedure so another contributor can repeat it for another module."
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": "Parametric CAD Geometry",
+      "workstream": "geometry",
+      "prompt": "Identify one part by name, its dimensions and units, and the drawing or measurement that fixes its position.",
+      "steps": [
+        "Identify one part by name, its dimensions and units, and the drawing or measurement that fixes its position.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "drawings",
+      "title": "Fabrication Drawings",
+      "workstream": "drawings",
+      "prompt": "Name one feature, its datum, view, dimension and units. Identify how a reviewer could check it against the model.",
+      "steps": [
+        "Name one feature, its datum, view, dimension and units. Identify how a reviewer could check it against the model.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "connections",
+      "title": "Connections and Connectors",
+      "workstream": "connections",
+      "prompt": "Identify the two parts in a joint, the applicable hardware schedule, and the reviewer or build record that confirms the connection.",
+      "steps": [
+        "Identify the two parts in a joint, the applicable hardware schedule, and the reviewer or build record that confirms the connection.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "rationale",
+      "title": "Semantics and Design Rationale",
+      "workstream": "rationale",
+      "prompt": "Write one decision, the alternatives considered, the source for the choice, and the conditions that would reopen it.",
+      "steps": [
+        "Write one decision, the alternatives considered, the source for the choice, and the conditions that would reopen it.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "bom",
+      "title": "Bill of Materials",
+      "workstream": "bom",
+      "prompt": "Identify one purchased item, specification, quantity, supplier, date and price unit. Flag an unavailable quote.",
+      "steps": [
+        "Identify one purchased item, specification, quantity, supplier, date and price unit. Flag an unavailable quote.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "instructions",
+      "title": "Build Instructions",
+      "workstream": "instructions",
+      "prompt": "Describe one operation, the parts and tools it needs, its prerequisite, and what the builder should check before continuing.",
+      "steps": [
+        "Describe one operation, the parts and tools it needs, its prerequisite, and what the builder should check before continuing.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "cheatsheet",
+      "title": "Construction Cheat Sheets",
+      "workstream": "cheatsheet",
+      "prompt": "Select the part labels, operation order and hold points a builder needs at the bench. Identify the full instructions behind the field sheet.",
+      "steps": [
+        "Select the part labels, operation order and hold points a builder needs at the bench. Identify the full instructions behind the field sheet.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "cuts",
+      "title": "Cut Lists",
+      "workstream": "cuts",
+      "prompt": "Trace one finished piece to a named part, its stock size, cut length, units and cutting allowance.",
+      "steps": [
+        "Trace one finished piece to a named part, its stock size, cut length, units and cutting allowance.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "qc",
+      "title": "Quality Control Procedures",
+      "workstream": "qc",
+      "prompt": "Identify a specimen and the check, method, tolerance source, observed measurement and reviewer. Keep an unperformed check open.",
+      "steps": [
+        "Identify a specimen and the check, method, tolerance source, observed measurement and reviewer. Keep an unperformed check open.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "interfaces",
+      "title": "Interface Specifications",
+      "workstream": "interfaces",
+      "prompt": "Identify both mating parts, the datum, clearance and tolerance. Ask who verified the fit on this configuration.",
+      "steps": [
+        "Identify both mating parts, the datum, clearance and tolerance. Ask who verified the fit on this configuration.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "icons",
+      "title": "Parametric Icons",
+      "workstream": "icons",
+      "prompt": "Choose the visible identity and parameters a builder must recover from the icon. Record a round-trip example to test.",
+      "steps": [
+        "Choose the visible identity and parameters a builder must recover from the icon. Record a round-trip example to test.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "export",
+      "title": "Export the intake package",
+      "workstream": null,
+      "prompt": "Can a second contributor locate the source, scope and questions in your ZIP?",
+      "steps": [
+        "Download the project ZIP. Inspect instance.json, sources, your notes in project.json, and wiki-draft.wikitext.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    },
+    {
+      "id": "wiki",
+      "title": "Prepare the wiki handoff",
+      "workstream": null,
+      "prompt": "Which open questions belong on the module discussion page?",
+      "steps": [
+        "Review the dated draft against the current wiki page. Bring a proposed finding or question to the module’s Talk page for review.",
+        "Save your evidence or precise open question in a workstream note."
+      ],
+      "completion": "Another contributor can trace the finding or take up the remaining question.",
+      "resources": []
+    }
+  ]
+}

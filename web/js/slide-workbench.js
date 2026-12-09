@@ -7,7 +7,12 @@ const params=new URLSearchParams(location.search);
 const projectId=params.get('project');
 const projectRoute=/^[0-9a-f]{32}$/.test(projectId||'') ? '/api/authoring/projects/'+projectId : '';
 if (params.has('part')) {
-  $('back').href='coach.html?'+new URLSearchParams({part:params.get('part'),lesson:'geometry',...(projectRoute?{project:projectId}:{})});
+  const backParams = new URLSearchParams({part:params.get('part'),lesson:params.get('lesson') || 'geometry'});
+  for (const key of ['used_in','initials','reference']) {
+    if (params.get(key)) backParams.set(key,params.get(key));
+  }
+  if (projectRoute) backParams.set('project',projectId);
+  $('back').href='coach.html?'+backParams;
   $('back').textContent='Return to part tutor';
 }
 const mode=await (await fetch('deployment.json')).json();
@@ -132,6 +137,14 @@ if(projectRoute && mode.backend==='same-origin') {
       }catch{$('status').textContent='The saved icon inputs need review in the project editor.';}
     }
   }
+}
+if (!projectRoute && params.get('reference') === 'trimmer' && params.get('part') === 'MPL-01-2x6' && params.get('used_in') === 'ICHL-302') {
+  const record = await (await fetch('data/coach/trimmer.json')).json();
+  placed = record.instance.slide_icons.instances.map(row=>({
+    icon:validateIcon(row.icon),source:row.source,origin:row.origin.map(String)
+  }));
+  render();
+  $('preview').click();
 }
 $('save-instance').onclick=async()=>{
   const button=$('save-instance'); button.disabled=true;

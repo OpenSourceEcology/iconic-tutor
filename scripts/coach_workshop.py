@@ -53,6 +53,8 @@ def allowance(db, account, category, limit):
 
 
 class Workshop(Handler):
+    landing_page = "coach.html"
+
     def same_origin(self):
         origin = self.server.public_origin
         return self.headers.get("Host") == urlsplit(origin).netloc and self.headers.get("Origin") in (None, origin)
@@ -81,7 +83,7 @@ class Workshop(Handler):
             self.send_error(405)
             return
         if path == "/":
-            self.path = "/coach.html"
+            self.path = "/" + self.landing_page
         super().do_HEAD()
 
     def do_GET(self):
@@ -91,7 +93,7 @@ class Workshop(Handler):
         if path.startswith("/api/"):
             return self.service("GET")
         if path == "/":
-            self.path = "/coach.html"
+            self.path = "/" + self.landing_page
         return super().do_GET()
 
     def do_POST(self):
@@ -193,6 +195,7 @@ def main():
     invite.add_argument("--reviewer", action="store_true",help="May decide other contributors' submitted evidence handoffs.")
     serve = cmds.add_parser("serve")
     serve.add_argument("--port",type=int,default=8770)
+    serve.add_argument("--landing", choices=("coach.html", "parts.html"), default="coach.html", help="Workshop entry page.")
     serve.add_argument("--origin",help="Public HTTPS origin, or omit for local review.")
     args = parser.parse_args()
     os.umask(0o077)
@@ -210,9 +213,10 @@ def main():
         url.scheme != "https" and origin != f"http://127.0.0.1:{args.port}"):
         parser.error("Supply an HTTPS origin with no path, or omit --origin for local review.")
     os.environ["STUDIO_PUBLIC_ORIGIN"] = origin
+    Workshop.landing_page = args.landing
     server = ThreadingHTTPServer(("127.0.0.1",args.port),partial(Workshop,directory=str(WEB)))
     server.public_origin = origin
-    print(f"Participant tutor at {origin}/coach.html",flush=True)
+    print(f"Participant tutor at {origin}/{args.landing}",flush=True)
     server.serve_forever()
 
 

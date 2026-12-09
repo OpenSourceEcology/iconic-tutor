@@ -18,55 +18,18 @@ PART_LESSONS = author.read_json(author.ROOT / "web/data/coach/parts.json")["less
 BY_ID = {lesson["id"]: lesson for lesson in LESSONS}
 TASKS = author.read_json(author.ROOT / "web/data/contributions/tasks.json")["tasks"]
 
-# Workstream-specific intake is available even before a module has a compiler.
-INTAKE = {
-    "geometry": "Identify one part by name, its dimensions and units, and the drawing or measurement that fixes its position.",
-    "connections": "Identify the two parts in a joint, the applicable hardware schedule, and the reviewer or build record that confirms the connection.",
-    "rationale": "Write one decision, the alternatives considered, the source for the choice, and the conditions that would reopen it.",
-    "bom": "Identify one purchased item, specification, quantity, supplier, date and price unit. Flag an unavailable quote.",
-    "instructions": "Describe one operation, the parts and tools it needs, its prerequisite, and what the builder should check before continuing.",
-    "drawings": "Name one feature, its datum, view, dimension and units. Identify how a reviewer could check it against the model.",
-    "cheatsheet": "Select the part labels, operation order and hold points a builder needs at the bench. Identify the full instructions behind the field sheet.",
-    "cuts": "Trace one finished piece to a named part, its stock size, cut length, units and cutting allowance.",
-    "qc": "Identify a specimen and the check, method, tolerance source, observed measurement and reviewer. Keep an unperformed check open.",
-    "interfaces": "Identify both mating parts, the datum, clearance and tolerance. Ask who verified the fit on this configuration.",
-    "icons": "Choose the visible identity and parameters a builder must recover from the icon. Record a round-trip example to test.",
-}
+MODULE_INTAKE = author.read_json(author.ROOT / "web/data/coach/module-intake.json")["lessons"]
+INTAKE = {row["id"]: row["prompt"] for row in MODULE_INTAKE if row["id"] in author.STREAMS}
 
 
 def lessons_for(project):
-    if author.is_part(project["module_id"]):
+    module_id = project["module_id"]
+    if author.is_part(module_id):
         return PART_LESSONS
-    if project["module_id"] == "ICHL-015":
+    if module_id == "ICHL-015":
         return LESSONS
-    basics = {
-        "welcome": ("Define the module", "What does this module include and which build or drawing describes it?"),
-        "evidence": ("Find the source record", "Which revision, photo or builder observation gives the best starting point?"),
-        "export": ("Export the intake package", "Can a second contributor locate the source, scope and questions in your ZIP?"),
-        "wiki": ("Prepare the wiki handoff", "Which open questions belong on the module discussion page?"),
-    }
-    lessons = []
-    for sample in LESSONS:
-        key = sample["id"]
-        if key not in basics and key not in INTAKE:
-            continue
-        title, prompt = basics.get(key, (author.STREAMS.get(key), INTAKE.get(key)))
-        step = {
-            "welcome": "Select a bounded task. Record the module, intended use, and source of its scope.",
-            "evidence": "Refresh the registry and module references. Save the revision and what the source actually establishes.",
-            "export": "Download the project ZIP. Inspect instance.json, sources, your notes in project.json, and wiki-draft.wikitext.",
-            "wiki": "Review the dated draft against the current wiki page. Bring a proposed finding or question to the module’s Talk page for review.",
-        }.get(key, prompt)
-        context_links = [resource for resource in sample["resources"] if "source_id" in resource]
-        steps = [step, "Save your evidence or precise open question in a workstream note."]
-        if key == "welcome":
-            steps.insert(0, BY_ID["welcome"]["steps"][0])
-        elif key == "evidence":
-            steps.insert(0, "Name the build and show where you found the detail. A sketch with a labelled reference face helps the next builder tell what you measured and which fit still needs checking.")
-        lessons.append({**sample, "title": title, "prompt": prompt, "steps": steps,
-                        "completion": "Another contributor can trace the finding or take up the remaining question.",
-                        "resources": [{"label": "Open the module page", "url": f"{author.WIKI}/wiki/{project['module_id']}"}, *context_links]})
-    return lessons
+    wiki = {"label":"Open the module page", "url":f"{author.WIKI}/wiki/{module_id}"}
+    return [{**row, "resources":[wiki, *row["resources"]]} for row in MODULE_INTAKE]
 
 
 def coach(project):

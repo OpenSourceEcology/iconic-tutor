@@ -5,6 +5,8 @@ const invitation = consumeInvitation();
 const params = new URLSearchParams(location.search);
 const requestedPart = params.get('part') || '';
 const partId = requestedPart.length <= 72 && /^MPL-(0[1-9]|[12][0-9]|3[0-6])-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(requestedPart) ? requestedPart : '';
+const requestedModule = /^ICHL-\d{3}$/.test(params.get('module')) ? params.get('module') : '';
+const moduleIntake = !partId && requestedModule && requestedModule !== 'ICHL-015';
 const trimmer = partId === 'MPL-01-2x6' && params.get('used_in') === 'ICHL-302' && params.get('reference') === 'trimmer';
 let workedRecord;
 if (trimmer) workedRecord = await (await fetch('data/coach/trimmer.json')).json();
@@ -15,7 +17,7 @@ let credits, workshopAccount = null, workshop = false, live = false, busy = fals
 
 function chatDefaults() {
   if (partId) return {module:partId, name:[partId,trimmer ? 'Maysville trimmer' : '',params.get('used_in'),params.get('initials')].filter(Boolean).join(' · ')};
-  if (/^ICHL-\d{3}$/.test(params.get('module'))) return {module:params.get('module'),name:params.get('module') + ' review'};
+  if (requestedModule) return {module:requestedModule,name:requestedModule + ' review'};
   return entryBrief ? {module:entryBrief.module_id,name:entryBrief.title} : {module:'ICHL-015',name:'My wall tutor chat'};
 }
 function savedChatProject(projects) {
@@ -56,7 +58,7 @@ async function run(fn) {
   catch (e) { notice(e.message, true); }
   finally { busy = false; lock.forEach(el => { el.inert = false; }); }
 }
-function notesKey() { return 'ose-coach-notes/v1/' + (workshopAccount ? workshopAccount + '/' : '') + (state?.project.id || (partId && chatDefaults().name) || 'wall-example'); }
+function notesKey() { return 'ose-coach-notes/v1/' + (workshopAccount ? workshopAccount + '/' : '') + (state?.project.id || ((partId || requestedModule) && chatDefaults().name) || 'wall-example'); }
 function notes() {
   try { return JSON.parse(localStorage.getItem(notesKey()) || '{}'); } catch { return {}; }
 }
@@ -158,6 +160,8 @@ function render() {
   const part = moduleId.startsWith('MPL-');
   document.querySelector('h1').textContent = part ? 'Part authoring tutor' : 'Module authoring tutor';
   document.querySelector('.intro-text').textContent = part ? 'Document ' + moduleId + ' for the Master Part List. Walk through each schema and keep the evidence with your part.' : 'Follow a module from its source drawing through eleven schemas to a wiki handoff.';
+  if (moduleId.startsWith('ICHL-') && moduleId !== 'ICHL-015')
+    document.querySelector('.intro-text').textContent = 'Document '+moduleId+' from its source drawing through eleven schemas and prepare the wiki handoff.';
   $('position').textContent = 'Lesson ' + (index+1) + ' of ' + rows.length;
   $('title').textContent = current.title;
   $('prompt').textContent = current.prompt;
@@ -196,10 +200,18 @@ function render() {
   $('next').onclick = () => requestLesson(rows[index+1].id);
   $('field-note').value = fieldNote();
   $('refs').replaceChildren();
+  const context = state?.project.part || Object.fromEntries(params);
+  const workbenchParams = new URLSearchParams({part:moduleId,lesson:lessonId});
+  for (const key of ['used_in','initials','reference']) {
+    if (context[key]) workbenchParams.set(key,context[key]);
+  }
+  if (state) workbenchParams.set('project',state.project.id);
   for (const r of current.resources || []) {
-    const url = r.url === 'slide-icons.html' && part ? r.url + '?' + new URLSearchParams({part:moduleId,...(state ? {project:state.project.id} : {})}) : r.url;
+    const url = r.url === 'slide-icons.html' && part ? r.url + '?' + workbenchParams : r.url;
     link($('refs'),r.label,url);
   }
+  if (moduleId === 'ICHL-302') link($('refs'),'Inspect door framing variants','parts.html#doors');
+  if (moduleId === 'ICHL-276') link($('refs'),'Inspect the Maysville garage opening','parts.html#garage-header');
   if (workedRecord && (!state || state.project.part?.reference === 'trimmer')) {
     if (workedRecord.notes[current.workstream]) $('refs').append(node('p', workedRecord.notes[current.workstream]));
     link($('refs'),'Download the original worked example','data/coach/trimmer.zip');
@@ -242,7 +254,7 @@ function render() {
     : 'Your first question starts a saved conversation about ' + moduleId + '. You can choose another project below.';
   $('question').placeholder = brief ? 'What would you like to know about this task?' : 'What would you like to know about this module?';
   $('ask-link').hidden = $('chat').hidden;
-  document.querySelector('.lesson-grid').hidden = !state && !part && moduleId !== 'ICHL-015';
+  document.querySelector('.lesson-grid').hidden = !state && !part && !moduleIntake && moduleId !== 'ICHL-015';
   $('project-label').hidden = !state;
   if (state) $('project-label').textContent = state.project.module_id + ' · ' + state.project.name + ' · Revision ' + state.project.version;
   if (claimedTask()) $('project-label').textContent += ' · Frontier usage linked to “' + claimedTask().title + '”';
@@ -400,11 +412,16 @@ $('join').onsubmit = e => {e.preventDefault();run(async ()=>{
   $('join').reset(); $('join').hidden = true; await startLibrary(); $('notes').hidden = false;
 });};
 try {
-  const [catalog,deployment,briefs] = await Promise.all([api(partId ? 'data/coach/parts.json' : 'data/coach/lessons.json'),api('deployment.json'),api('data/contributions/tasks.json?v=review-1')]);
+  const catalogFile = partId ? 'parts' : moduleIntake ? 'module-intake' : 'lessons';
+  const [catalog,deployment,briefs] = await Promise.all([api('data/coach/'+catalogFile+'.json'),api('deployment.json'),api('data/contributions/tasks.json?v=review-1')]);
   contributionTasks = briefs.tasks;
   entryBrief = contributionTasks.find(t=>t.id === params.get('brief'));
   if (entryBrief && !params.has('lesson')) lessonId = entryBrief.workstream;
   lessons = catalog.lessons;
+  if (moduleIntake) {
+    const wiki = {label:'Open the module page',url:'https://wiki.opensourceecology.org/wiki/'+requestedModule};
+    lessons = lessons.map(row=>({...row,resources:[wiki,...row.resources]}));
+  }
   const resumeRequested = deployment.backend === 'same-origin' && params.has('project');
   if (!resumeRequested) render();
   workshop = !!deployment.workshop;
@@ -426,8 +443,8 @@ try {
   } else if (live) await startLibrary();
   else {
     $('availability').textContent = 'Public walkthrough · Read each lesson, inspect the example files and keep notes here. For conversation and CAD generation, ';
-    const workshopUrl = (partId && deployment.parts_workshop_url) || deployment.workshop_url;
-    link($('availability'),workshopUrl ? 'Chat with the AI tutor in the workshop' : 'open your Studio',(workshopUrl || 'http://127.0.0.1:8766/coach.html') + (partId ? '?' + new URLSearchParams([...params].filter(([k])=>['part','used_in','initials','lesson','reference'].includes(k))) : ''));
+    const workshopUrl = ((partId || moduleIntake) && deployment.parts_workshop_url) || deployment.workshop_url;
+    link($('availability'),workshopUrl ? 'Chat with the AI tutor in the workshop' : 'open your Studio',(workshopUrl || 'http://127.0.0.1:8766/coach.html') + ((partId || requestedModule) ? '?' + new URLSearchParams([...params].filter(([k])=>['module','part','used_in','initials','lesson','reference'].includes(k))) : ''));
     $('availability').append(' or use the '); link($('availability'),'setup guide',guide); $('availability').append('.');
   }
 } catch (e) { notice(e.message,true); }

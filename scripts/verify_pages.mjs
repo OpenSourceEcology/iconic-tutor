@@ -52,6 +52,28 @@ try {
     await page.locator("#instance-count").textContent(),
     "12 placed modules",
   );
+  await page.goto(url + "studio.html");
+  await page.locator('.lesson-picker a[href="parts.html"]').click();
+  await page.getByRole("link", {name:"Open the worked trimmer in the tutor"}).click();
+  await page.getByRole("button",{name:"11. Parametric Icons",exact:true}).click();
+  await page.getByRole("link", {name:"Compile a Slides icon"}).click();
+  await page.locator("#output").waitFor();
+  assert.match(await page.locator("#icons legend").innerText(), /91\.8748/);
+  await page.locator("#back").click();
+  assert.equal(new URL(page.url()).searchParams.get("lesson"), "icons");
+  assert.equal(new URL(page.url()).searchParams.get("reference"), "trimmer");
+  await page.getByRole("link",{name:"Parts library tutor",exact:true}).click();
+  await page.locator("#module-tutor").click();
+  await page.getByRole("link",{name:"Open the module page"}).waitFor();
+  assert.ok(await page.locator(".lesson-grid").isVisible());
+  assert.equal(await page.getByRole("link",{name:"Inspect door framing variants"}).getAttribute("href"),new URL("parts.html#doors",page.url()).href);
+  assert.equal(await page.getByRole("link",{name:"Open the module page"}).getAttribute("href"),
+               "https://wiki.opensourceecology.org/wiki/ICHL-302");
+  await page.getByRole("button",{name:"Parametric CAD Geometry",exact:true}).click();
+  assert.equal(await page.locator("#title").textContent(), "Parametric CAD Geometry");
+  await page.goto(url + "learn.html?track=freecad");
+  await page.getByRole("link",{name:"open the Maysville trimmer example"}).click();
+  assert.equal(new URL(page.url()).hash,"#trimmer");
   assert.deepEqual(api, [], "static site makes no backend API requests");
   assert.deepEqual(errors, []);
   console.log(
