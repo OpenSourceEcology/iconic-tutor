@@ -15,6 +15,14 @@ wall-layout lesson, a motor mounting-plate lesson and a twelve-cabin village les
 Derived from Iconic CAD by Collin DeSantis and Open Source Ecology.
 See [attribution and source records](NOTICE.md) and [AGPL-3.0](LICENSE).
 
+## Document a part
+
+Open [the parts tutor](http://127.0.0.1:8766/parts.html) in a running Studio or visit `/parts.html` on an invited workshop. Choose an MPL category, part name and using module. The workshop shares part IDs and category sequence numbers across contributors. Each contributor can resume their own project, save evidence for the eleven schemas, and download a wiki draft. The static walkthrough keeps field notes in the current browser.
+
+The parts page links to the ICHL-302 registry entry, a measured double-door variant extracted from the Maysville 1.3k FreeCAD master, and the separate ICHL-276 garage header. The expandable inventory identifies seven source assemblies and gives each solid its dimensions and candidate lumber section. The worked left-trimmer record includes an editable model and eleven schema artifacts. Use FreeCAD Python with `scripts/build_trimmer_reference.py` to regenerate its reference ZIP. To reproduce the measurements, run `scripts/extract_maysville.py MASTER.FCStd` with FreeCAD Python.
+
+The [Slides workbench](http://127.0.0.1:8766/slide-icons.html) reads a public Slides link or a local PowerPoint export. It supports rectangular stock labels and the two editable truss groups on Marcin’s example slide. Set the physical origin for each group and preview the named solids. Download an editable FreeCAD macro, or set `STUDIO_FREECAD_PYTHON` for direct FCStd export. The truss recipe follows the [OSE truss icon specification](https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs/edit#slide=id.g3b402761d0c_0_30) for a single-chord geometry study.
+
 ## Author an ICHL module
 
 Open the [hosted workshop](https://ose-tutor.goodancestor.com/coach.html) or the [reviewer desk](https://ose-tutor.goodancestor.com/review.html) with your pilot invitation. [Builder and reviewer handoff](docs/workshop-handoff.md)
@@ -164,6 +172,8 @@ workbench and VCS contribution guides on 2026-09-12. The workbench's manual inst
 document binding and schema export behavior are intentional parts of the lessons.
 Run `node scripts/verify_learning.mjs` against the static Pages preview to test both
 paths, persistence, safe drafts, downloads, mobile layout and main-page links.
+
+On the part tutor’s handoff step, submit the selected project revision for registry review. The workshop checks the wiki index and candidate page, records the source revisions, and lets an invited reviewer reuse an existing ID, propose a new one, or return it for evidence. The review queue retains the submitted version as the author continues editing. Applying the draft to MediaWiki is a contributor action.
 
 ## Mini OSE Book
 

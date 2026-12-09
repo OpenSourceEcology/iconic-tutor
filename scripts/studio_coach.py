@@ -14,6 +14,7 @@ import studio_credits as credits
 import studio_pilot
 
 LESSONS = author.read_json(author.ROOT / "web/data/coach/lessons.json")["lessons"]
+PART_LESSONS = author.read_json(author.ROOT / "web/data/coach/parts.json")["lessons"]
 BY_ID = {lesson["id"]: lesson for lesson in LESSONS}
 TASKS = author.read_json(author.ROOT / "web/data/contributions/tasks.json")["tasks"]
 
@@ -34,6 +35,8 @@ INTAKE = {
 
 
 def lessons_for(project):
+    if author.is_part(project["module_id"]):
+        return PART_LESSONS
     if project["module_id"] == "ICHL-015":
         return LESSONS
     basics = {
@@ -150,6 +153,11 @@ def evidence(db, project, prompt="", stream=None, task=None):
             current.append({"id": f"build-{build['version']}", "kind": "generated", "revision": build["version"],
                             "title": f"Generated validation manifest, revision {build['version']}", "url": item["url"],
                             "excerpt": author.encoded({k: checks[k] for k in ("status", "checks", "gaps") if k in checks})})
+    if project["module_id"] in {"ICHL-302", "ICHL-276"} or project.get("part", {}).get("used_in") in {"ICHL-302", "ICHL-276"}:
+        receipt = author.read_json(author.ROOT / "web/data/coach/maysville.json")
+        current.append({"id": "maysville-cad", "title": "Maysville 1.3k FreeCAD measurements",
+                        "revision": receipt["sha256"], "url": receipt["source"], "kind": "source",
+                        "excerpt": author.encoded(receipt["measurements"] + [receipt["wall_top"]])})
     if not task:
         return current
     pinned = [{k: source[k] for k in ("id", "title", "revision", "url", "excerpt", "applicability")}
@@ -188,6 +196,8 @@ def view(db, project):
 
 
 def lesson_status(project, lesson):
+    if author.is_part(project["module_id"]):
+        return "Use the Slides workbench to compile supported icons. Record the source and the result of your FreeCAD inspection here."
     report = build_report(project)
     if not report:
         return ("Your wall has no generated results yet. Generate it to inspect its named parts and checks."
@@ -308,7 +318,7 @@ def fastening_status(project, text):
 def messages_for(project, lesson, text, sources, actions, brief):
     report = build_report(project)
     stream = lesson["workstream"] or project["active_workstream"]
-    context = {"project_id": project["id"], "module_id": project["module_id"], "version": project["version"],
+    context = {"project_id": project["id"], "module_id": project["module_id"], "part": project.get("part"), "version": project["version"],
                "lesson": lesson, "stream": stream, "instance": project["instance"], "notes": project["notes"].get(stream),
                "build_summary": lesson_status(project, lesson), "workstreams": report.get("workstreams", []),
                "member_ids": [member["id"] for member in report.get("members", [])],

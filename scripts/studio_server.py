@@ -20,6 +20,10 @@ import threading
 import urllib.request
 import urllib.parse
 import uuid
+from contextlib import closing
+import part_reviews
+import studio_authoring as author
+import slide_export
 from studio_tutor import tutor_context, cited_sources
 from studio_authoring import handle_authoring
 from studio_coach import handle_coach
@@ -191,6 +195,9 @@ class Handler(SimpleHTTPRequestHandler):
             return self.json_response(
                 403, {"error": "Use this service from its configured address."}
             )
+        if path == "/api/part-reviews" or path.startswith("/api/part-reviews/"):
+            with closing(author.connect()) as db:
+                return part_reviews.handle(self, db, "GET", None)
         if path.startswith("/api/credits/"):
             return handle_credits(self, "GET")
         if path.startswith("/api/coach/"):
@@ -233,7 +240,7 @@ class Handler(SimpleHTTPRequestHandler):
             length = int(self.headers.get("Content-Length", "0"))
             authoring = self.path.startswith("/api/authoring/")
             contribution = self.path.startswith("/api/contributions/")
-            max_bytes = 160_000 if authoring or contribution else 20_000
+            max_bytes = 160_000 if authoring or contribution or self.path == "/api/slide-icons" else 20_000
             if (
                 not 0 < length <= max_bytes
                 or self.headers.get_content_type() != "application/json"
@@ -242,6 +249,9 @@ class Handler(SimpleHTTPRequestHandler):
             body = json.loads(self.rfile.read(length))
             if not isinstance(body, dict):
                 raise ValueError("Expected a JSON object.")
+            if self.path.split("?")[0].split("/")[:3] == ["", "api", "part-reviews"]:
+                with closing(author.connect()) as db:
+                    return part_reviews.handle(self, db, "POST", body)
             if self.path.startswith("/api/credits/"):
                 return handle_credits(self, "POST", body)
             if self.path.startswith("/api/coach/"):
@@ -250,6 +260,8 @@ class Handler(SimpleHTTPRequestHandler):
                 return handle_contribution(self, "POST", body)
             if authoring:
                 return handle_authoring(self, "POST", body, model_json)
+            if self.path == "/api/slide-icons":
+                return slide_export.export(self, body)
             if self.path == "/api/studio/tutor":
                 return self.json_response(200, tutor_reply(body))
             if self.path == "/api/studio/generate":

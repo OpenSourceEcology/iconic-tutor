@@ -311,3 +311,65 @@ def test_workshop_invited_reviewer_receives_submitted_build_snapshot_only(server
         {"submission_version": 11, "outcome": "accepted", "feedback": "Self review"},
         expected=403,
     )
+
+
+def test_mpl_identity_is_shared_and_schema_notes_stay_with_the_contributor(server):
+    alice = Participant(server).sign_in("Part author")
+    bob = Participant(server).sign_in("Second author")
+    body = {"module_id": "MPL-01-2x6", "used_in": "ICHL-302", "initials": "mj"}
+    a = alice.request(PROJECTS, body)
+    b = bob.request(PROJECTS, body)
+    assert a["part"] == b["part"] == {"used_in": "ICHL-302", "initials": "mj", "workshop_number": 1}
+    second = bob.request(PROJECTS, {**body, "module_id": "MPL-01-2x4"})
+    assert second["part"]["workshop_number"] == 2
+    assert alice.request("/api/authoring/modules")["parts"] == [
+        {"id": "MPL-01-2x6", "number": 1}, {"id": "MPL-01-2x4", "number": 2}]
+    route = PROJECTS + "/" + a["id"]
+    bob.request(route, expected=404)
+    state = alice.request("/api/coach/projects/" + a["id"])
+    streams = [row["workstream"] for row in state["lessons"] if row["workstream"]]
+    assert streams == list(workshop.author.STREAMS)
+    assert any(row["id"] == "maysville-cad" for row in state["sources"])
+    alice.request(route + "/save", {"version": a["version"], "notes": {"geometry": "Stock length unverified."}})
+    draft = alice.request(route + "/wiki").decode()
+    assert "Stock length unverified." in draft and "[[ICHL-302]]" in draft
+    assert bob.request(PROJECTS + "/" + b["id"])["notes"] == {}
+    alice.request(PROJECTS, {**body, "module_id": "MPL-37-tool"}, expected=400)
+
+
+def test_worked_part_registry_review(server, monkeypatch):
+    author = Participant(server).sign_in("Builder")
+    peer = Participant(server).sign_in("Another builder")
+    reviewer = Participant(server).sign_in("Registry reviewer")
+    with workshop.credits.database(True) as db:
+        db.execute("INSERT INTO workshop_reviewers SELECT id FROM credit_accounts WHERE label='Registry reviewer'")
+    pages = {"Master Part List": {"title":"Master Part List","revid":13,"text":"[[MPL-1-2x6]]"},
+             "MPL-1-2x6": {"title":"MPL-1-2x6","revid":14,"text":"Existing part"}}
+    monkeypatch.setattr(workshop.author, "live_source", pages.get)
+    settings = {"module_id":"MPL-01-2x6","used_in":"ICHL-302","reference":"trimmer"}
+    project = author.request(PROJECTS,settings)
+    another = peer.request(PROJECTS,settings)
+    assert another["part"]["workshop_number"] == project["part"]["workshop_number"]
+    assert len(project["notes"]) == 11 and project["instance"]["parameters"]["height_in"] == 91.8748
+    archive = ZipFile(BytesIO(author.request(PROJECTS+"/"+project["id"]+"/package")))
+    ref = ZipFile(BytesIO(archive.read("original-trimmer-reference.zip")))
+    assert set(json.loads(ref.read("record.json"))["files"].values()) <= set(ref.namelist())
+    assert json.loads(ref.read("qc.json"))["valid_solids"] == 1
+    base = "/api/part-reviews"
+    submission = {"project_id":project["id"],"version":1,"target":"MPL-1-2x6"}
+    peer.request(base,submission,expected=404)
+    review = author.request(base,submission)
+    assert author.request(base,submission) == review
+    route = base+"/"+review["id"]
+    assert peer.request(base)["reviews"] == []
+    peer.request(route,expected=404)
+    decision = {"outcome":"reuse_existing","reason":"Existing wiki identity matches the lumber record."}
+    author.request(route+"/decision",decision,expected=403)
+    assert reviewer.request(route)["can_decide"]
+    pages["Master Part List"]["revid"] = 15
+    reviewer.request(route+"/decision",decision,expected=409)
+    pages["Master Part List"]["revid"] = 13
+    reviewer.request(route+"/decision",decision)
+    reviewer.request(route+"/decision",decision,expected=409)
+    assert "Part ID: [[MPL-1-2x6]]" in author.request(PROJECTS+"/"+project["id"]+"/wiki").decode()
+    assert "coach" not in reviewer.request(route)["snapshot"]

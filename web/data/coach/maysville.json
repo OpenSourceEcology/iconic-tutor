@@ -1,0 +1,2044 @@
+{
+  "file": "Maysville MO - 1.3k - 2022-23.fcstd",
+  "source": "https://drive.google.com/file/d/144Nv-Esxe3_kN4BwLTOm7HYDOBJqvu0S/view",
+  "sha256": "bad24f43c49b22d36e4db596e6267f78713c0a8a54017c6e5fe8f60d291139b0",
+  "objects": 2305,
+  "measurements": [
+    {
+      "label": "Double door \u00b7 between trimmer faces",
+      "inches": 72.2502,
+      "from": "Cut002002002003002013.Solid3.XMax",
+      "to": "Cut002002002003002013.Solid15.XMin"
+    },
+    {
+      "label": "Double door \u00b7 upper horizontal member depth",
+      "inches": 11.25,
+      "from": "Cut002002002003002013.Solid1.ZMin",
+      "to": "Cut002002002003002013.Solid1.ZMax"
+    },
+    {
+      "label": "Garage \u00b7 between framing faces",
+      "inches": 193.5,
+      "from": "Compound068.Solid187.XMax",
+      "to": "Compound068.Solid56.XMin"
+    },
+    {
+      "label": "Garage \u00b7 between inner trim faces",
+      "inches": 191.998,
+      "from": "Box118.Solid1.XMax",
+      "to": "Box289.Solid1.XMin"
+    }
+  ],
+  "variants": [
+    {
+      "id": "double-door",
+      "title": "First floor \u00b7 double door",
+      "object": "Cut002002002003002013",
+      "label": "1st - wall - double door",
+      "parent": "ICHL-302",
+      "members": [
+        {
+          "solid": 1,
+          "size_in": [
+            93.0,
+            1.5,
+            11.25
+          ],
+          "origin_in": [
+            217.5,
+            0.0,
+            96.3748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        },
+        {
+          "solid": 2,
+          "size_in": [
+            1.5,
+            5.5,
+            104.6248
+          ],
+          "origin_in": [
+            216.0,
+            0.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 3,
+          "size_in": [
+            1.5,
+            5.5,
+            91.8748
+          ],
+          "origin_in": [
+            226.375,
+            0.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 4,
+          "size_in": [
+            1.5,
+            5.5,
+            91.8748
+          ],
+          "origin_in": [
+            224.875,
+            0.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 5,
+          "size_in": [
+            93.0,
+            1.5,
+            11.25
+          ],
+          "origin_in": [
+            217.5,
+            1.5,
+            96.3748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        },
+        {
+          "solid": 6,
+          "size_in": [
+            1.5,
+            5.5,
+            13.375
+          ],
+          "origin_in": [
+            247.25,
+            0.0,
+            81.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 7,
+          "size_in": [
+            1.5,
+            5.5,
+            13.375
+          ],
+          "origin_in": [
+            279.25,
+            0.0,
+            81.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 8,
+          "size_in": [
+            1.5,
+            5.5,
+            13.375
+          ],
+          "origin_in": [
+            263.25,
+            0.0,
+            81.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 9,
+          "size_in": [
+            1.5,
+            5.5,
+            91.8748
+          ],
+          "origin_in": [
+            301.6252,
+            0.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 10,
+          "size_in": [
+            7.375,
+            1.5,
+            3.5
+          ],
+          "origin_in": [
+            303.1248,
+            4.0,
+            11.25
+          ],
+          "valid": false,
+          "proposed_part": null
+        },
+        {
+          "solid": 11,
+          "size_in": [
+            96.0,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            216.0,
+            0.0,
+            107.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 12,
+          "size_in": [
+            7.375,
+            1.5,
+            3.5
+          ],
+          "origin_in": [
+            217.5,
+            4.0,
+            11.25
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 13,
+          "size_in": [
+            7.375,
+            1.5,
+            3.5
+          ],
+          "origin_in": [
+            303.1248,
+            4.0,
+            11.25
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 14,
+          "size_in": [
+            93.0,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            217.5,
+            0.0,
+            94.8748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 15,
+          "size_in": [
+            1.5,
+            5.5,
+            91.8748
+          ],
+          "origin_in": [
+            300.1252,
+            0.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 16,
+          "size_in": [
+            1.5,
+            5.5,
+            13.375
+          ],
+          "origin_in": [
+            231.25,
+            0.0,
+            81.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 17,
+          "size_in": [
+            1.5,
+            5.5,
+            13.375
+          ],
+          "origin_in": [
+            295.25,
+            0.0,
+            81.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 18,
+          "size_in": [
+            72.25,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            227.875,
+            0.0,
+            80.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 19,
+          "size_in": [
+            11.8748,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            216.0,
+            0.0,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 20,
+          "size_in": [
+            11.8752,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            300.1248,
+            0.0,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 21,
+          "size_in": [
+            1.5,
+            5.5,
+            104.6248
+          ],
+          "origin_in": [
+            310.5,
+            0.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 22,
+          "size_in": [
+            93.0,
+            1.5,
+            11.25
+          ],
+          "origin_in": [
+            217.5,
+            4.0,
+            96.3748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        }
+      ]
+    },
+    {
+      "id": "back-door",
+      "title": "First floor \u00b7 back door",
+      "object": "Compound004002086002003069",
+      "label": "1st - wall - back 008 (door)",
+      "parent": "ICHL-302",
+      "members": [
+        {
+          "solid": 1,
+          "size_in": [
+            48.0,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            144.0,
+            186.5,
+            107.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 2,
+          "size_in": [
+            1.5,
+            5.5,
+            104.6248
+          ],
+          "origin_in": [
+            190.5,
+            186.5,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 3,
+          "size_in": [
+            39.0,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            148.5,
+            186.5,
+            82.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 4,
+          "size_in": [
+            45.0,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            145.5,
+            186.5,
+            94.8748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 5,
+          "size_in": [
+            1.5,
+            5.5,
+            91.8748
+          ],
+          "origin_in": [
+            187.5,
+            186.5,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 6,
+          "size_in": [
+            45.0,
+            1.5,
+            11.25
+          ],
+          "origin_in": [
+            145.5,
+            186.5,
+            96.3748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        },
+        {
+          "solid": 7,
+          "size_in": [
+            0.75,
+            5.5,
+            79.0
+          ],
+          "origin_in": [
+            148.5,
+            186.5,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 8,
+          "size_in": [
+            1.5,
+            5.5,
+            91.8748
+          ],
+          "origin_in": [
+            147.0,
+            186.5,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 9,
+          "size_in": [
+            48.0,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            144.0,
+            186.5,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 10,
+          "size_in": [
+            1.5,
+            5.5,
+            9.875
+          ],
+          "origin_in": [
+            175.25,
+            186.5,
+            85.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 11,
+          "size_in": [
+            1.5,
+            5.5,
+            9.875
+          ],
+          "origin_in": [
+            159.25,
+            186.5,
+            85.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 12,
+          "size_in": [
+            45.0,
+            1.5,
+            11.25
+          ],
+          "origin_in": [
+            145.5,
+            190.5,
+            96.3748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        },
+        {
+          "solid": 13,
+          "size_in": [
+            1.5,
+            5.5,
+            104.6248
+          ],
+          "origin_in": [
+            144.0,
+            186.5,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 14,
+          "size_in": [
+            39.0,
+            5.5,
+            1.5
+          ],
+          "origin_in": [
+            148.5,
+            186.5,
+            83.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        }
+      ]
+    },
+    {
+      "id": "garage-personnel",
+      "title": "First floor \u00b7 personnel door to garage",
+      "object": "Cut002002002003002018",
+      "label": "1st - wall - garage door (threshold cutout)",
+      "parent": "ICHL-302",
+      "members": [
+        {
+          "solid": 1,
+          "size_in": [
+            5.5,
+            48.0,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            96.0,
+            107.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 2,
+          "size_in": [
+            5.5,
+            1.5,
+            104.6248
+          ],
+          "origin_in": [
+            522.5,
+            96.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 3,
+          "size_in": [
+            5.5,
+            39.0,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            100.5,
+            82.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 4,
+          "size_in": [
+            5.5,
+            45.0,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            97.5,
+            94.8748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 5,
+          "size_in": [
+            5.5,
+            1.5,
+            91.8748
+          ],
+          "origin_in": [
+            522.5,
+            99.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 6,
+          "size_in": [
+            1.5,
+            45.0,
+            11.25
+          ],
+          "origin_in": [
+            522.5,
+            97.5,
+            96.3748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        },
+        {
+          "solid": 7,
+          "size_in": [
+            5.5,
+            0.75,
+            79.0
+          ],
+          "origin_in": [
+            522.5,
+            138.75,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 8,
+          "size_in": [
+            5.5,
+            1.5,
+            91.8748
+          ],
+          "origin_in": [
+            522.5,
+            139.5,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 9,
+          "size_in": [
+            5.5,
+            4.6252,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            96.0,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 10,
+          "size_in": [
+            5.5,
+            5.3748,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            138.6252,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 11,
+          "size_in": [
+            5.5,
+            1.5,
+            9.875
+          ],
+          "origin_in": [
+            522.5,
+            111.25,
+            85.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 12,
+          "size_in": [
+            5.5,
+            1.5,
+            9.875
+          ],
+          "origin_in": [
+            522.5,
+            127.25,
+            85.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 13,
+          "size_in": [
+            1.5,
+            45.0,
+            11.25
+          ],
+          "origin_in": [
+            526.5,
+            97.5,
+            96.3748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        },
+        {
+          "solid": 14,
+          "size_in": [
+            5.5,
+            1.5,
+            104.6248
+          ],
+          "origin_in": [
+            522.5,
+            142.5,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 15,
+          "size_in": [
+            5.5,
+            39.0,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            100.5,
+            83.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        }
+      ]
+    },
+    {
+      "id": "terrace",
+      "title": "Second floor \u00b7 terrace",
+      "object": "Cut002002002003002019",
+      "label": "2st - wall - terrace door (threshold cutout)",
+      "parent": "ICHL-302",
+      "members": [
+        {
+          "solid": 1,
+          "size_in": [
+            5.5,
+            48.0,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            96.0,
+            228.74961
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 2,
+          "size_in": [
+            5.5,
+            1.5,
+            91.8748
+          ],
+          "origin_in": [
+            522.5,
+            139.5,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 3,
+          "size_in": [
+            5.5,
+            1.5,
+            9.875
+          ],
+          "origin_in": [
+            522.5,
+            111.25,
+            206.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 4,
+          "size_in": [
+            5.5,
+            1.5,
+            91.8748
+          ],
+          "origin_in": [
+            522.5,
+            99.0,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 5,
+          "size_in": [
+            5.5,
+            45.0,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            97.5,
+            215.99961
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 6,
+          "size_in": [
+            1.5,
+            45.0,
+            11.25
+          ],
+          "origin_in": [
+            526.5,
+            97.5,
+            217.49961
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        },
+        {
+          "solid": 7,
+          "size_in": [
+            1.5,
+            45.0,
+            11.25
+          ],
+          "origin_in": [
+            522.5,
+            97.5,
+            217.49961
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x12"
+        },
+        {
+          "solid": 8,
+          "size_in": [
+            5.5,
+            39.0,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            100.5,
+            204.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 9,
+          "size_in": [
+            5.5,
+            1.5,
+            104.6248
+          ],
+          "origin_in": [
+            522.5,
+            96.0,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 10,
+          "size_in": [
+            5.5,
+            1.5,
+            104.6248
+          ],
+          "origin_in": [
+            522.5,
+            142.5,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 11,
+          "size_in": [
+            5.5,
+            1.5,
+            9.875
+          ],
+          "origin_in": [
+            522.5,
+            127.25,
+            206.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x6"
+        },
+        {
+          "solid": 12,
+          "size_in": [
+            5.5,
+            4.6252,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            96.0,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 13,
+          "size_in": [
+            5.5,
+            5.3748,
+            1.5
+          ],
+          "origin_in": [
+            522.5,
+            138.6252,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 14,
+          "size_in": [
+            5.5,
+            0.75,
+            80.5
+          ],
+          "origin_in": [
+            522.5,
+            138.75,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": null
+        }
+      ]
+    },
+    {
+      "id": "bathroom-first",
+      "title": "First floor \u00b7 bathroom",
+      "object": "Cut002002002003002020",
+      "label": "1st - int wall - corridor - bathroom door (threshold cutout)",
+      "parent": "ICHL-302",
+      "members": [
+        {
+          "solid": 1,
+          "size_in": [
+            3.5,
+            10.7571,
+            1.5
+          ],
+          "origin_in": [
+            115.75,
+            138.5,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 2,
+          "size_in": [
+            3.5,
+            3.2929,
+            1.5
+          ],
+          "origin_in": [
+            115.75,
+            183.20709,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 3,
+          "size_in": [
+            1.5,
+            0.25,
+            3.5
+          ],
+          "origin_in": [
+            117.75,
+            184.75,
+            37.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 4,
+          "size_in": [
+            3.5,
+            48.0,
+            1.5
+          ],
+          "origin_in": [
+            115.75,
+            138.5,
+            107.625
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 5,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            119.99999,
+            149.25,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 6,
+          "size_in": [
+            3.5,
+            45.0,
+            1.5
+          ],
+          "origin_in": [
+            115.75,
+            140.0,
+            82.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 7,
+          "size_in": [
+            1.5,
+            0.25,
+            3.5
+          ],
+          "origin_in": [
+            117.75,
+            184.75,
+            11.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 8,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_in": [
+            119.25,
+            138.5,
+            109.125
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 9,
+          "size_in": [
+            1.5,
+            0.25,
+            3.5
+          ],
+          "origin_in": [
+            117.75,
+            184.75,
+            61.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 10,
+          "size_in": [
+            1.5,
+            7.75,
+            3.5
+          ],
+          "origin_in": [
+            115.75,
+            140.0,
+            11.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 11,
+          "size_in": [
+            3.5,
+            1.5,
+            23.625
+          ],
+          "origin_in": [
+            115.75,
+            171.25,
+            84.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 12,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_in": [
+            119.99999,
+            150.0,
+            81.75
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 13,
+          "size_in": [
+            3.5,
+            1.5,
+            104.625
+          ],
+          "origin_in": [
+            115.75,
+            138.5,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 14,
+          "size_in": [
+            3.5,
+            1.5,
+            79.5
+          ],
+          "origin_in": [
+            115.75,
+            147.75,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 15,
+          "size_in": [
+            3.5,
+            1.5,
+            79.5
+          ],
+          "origin_in": [
+            115.75,
+            183.25,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 16,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            114.5,
+            169.25,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 17,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            120.0,
+            169.25,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 18,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            120.0,
+            146.75,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 19,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            113.75,
+            146.75,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 20,
+          "size_in": [
+            1.5,
+            7.75,
+            3.5
+          ],
+          "origin_in": [
+            117.75,
+            140.0,
+            37.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 21,
+          "size_in": [
+            3.5,
+            1.5,
+            104.625
+          ],
+          "origin_in": [
+            115.75,
+            185.0,
+            3.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 22,
+          "size_in": [
+            1.5,
+            7.75,
+            3.5
+          ],
+          "origin_in": [
+            117.75,
+            140.0,
+            11.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 23,
+          "size_in": [
+            1.5,
+            0.25,
+            3.5
+          ],
+          "origin_in": [
+            115.75,
+            184.75,
+            11.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 24,
+          "size_in": [
+            1.5,
+            7.75,
+            3.5
+          ],
+          "origin_in": [
+            117.75,
+            140.0,
+            61.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 25,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            119.99999,
+            182.5,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 26,
+          "size_in": [
+            3.5,
+            1.5,
+            23.625
+          ],
+          "origin_in": [
+            115.75,
+            153.75,
+            84.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        }
+      ]
+    },
+    {
+      "id": "understairs",
+      "title": "First floor \u00b7 understairs closet",
+      "object": "Cut002002002003002022",
+      "label": "int wall - understairs closet - door wall (threrhold cutout)",
+      "parent": "ICHL-302",
+      "members": [
+        {
+          "solid": 1,
+          "size_in": [
+            3.5,
+            1.4902,
+            1.5
+          ],
+          "origin_in": [
+            191.25,
+            185.00984,
+            0.0
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 2,
+          "size_in": [
+            3.5,
+            1.5098,
+            1.5
+          ],
+          "origin_in": [
+            191.25,
+            144.0,
+            0.0
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 3,
+          "size_in": [
+            3.5,
+            42.5,
+            1.5
+          ],
+          "origin_in": [
+            191.25,
+            144.0,
+            100.875
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 4,
+          "size_in": [
+            3.5,
+            1.5,
+            99.375
+          ],
+          "origin_in": [
+            191.25,
+            185.0,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 5,
+          "size_in": [
+            3.5,
+            39.5,
+            1.5
+          ],
+          "origin_in": [
+            191.25,
+            145.5,
+            81.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 6,
+          "size_in": [
+            3.5,
+            1.5,
+            17.875
+          ],
+          "origin_in": [
+            191.25,
+            169.75,
+            83.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 7,
+          "size_in": [
+            3.5,
+            1.5,
+            17.875
+          ],
+          "origin_in": [
+            191.25,
+            152.25,
+            83.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 8,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_in": [
+            191.25,
+            186.49996,
+            102.375
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 9,
+          "size_in": [
+            3.5,
+            1.5,
+            99.375
+          ],
+          "origin_in": [
+            191.25,
+            144.0,
+            1.5
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 10,
+          "size_in": [
+            1.5,
+            3.5,
+            17.875
+          ],
+          "origin_in": [
+            191.25,
+            181.5,
+            83.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 11,
+          "size_in": [
+            1.5,
+            42.5,
+            7.25
+          ],
+          "origin_in": [
+            191.25,
+            144.0,
+            102.3748
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x8"
+        },
+        {
+          "solid": 12,
+          "size_in": [
+            1.5,
+            3.5,
+            17.875
+          ],
+          "origin_in": [
+            191.25,
+            145.5,
+            83.0
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        }
+      ]
+    },
+    {
+      "id": "bathroom-second",
+      "title": "Second floor \u00b7 bathroom",
+      "object": "Cut002002002003002023",
+      "label": "2st - int wall - bathroom door (threshold cutout)",
+      "parent": "ICHL-302",
+      "members": [
+        {
+          "solid": 1,
+          "size_in": [
+            3.5,
+            10.7701,
+            1.5
+          ],
+          "origin_in": [
+            128.75,
+            138.5,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 2,
+          "size_in": [
+            3.5,
+            3.2799,
+            1.5
+          ],
+          "origin_in": [
+            128.75,
+            183.22008,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 3,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            127.5,
+            169.25,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 4,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            133.0,
+            169.25,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 5,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            133.0,
+            146.75,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 6,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            126.75,
+            146.75,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 7,
+          "size_in": [
+            1.5,
+            0.25,
+            3.5
+          ],
+          "origin_in": [
+            130.75,
+            184.75,
+            158.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 8,
+          "size_in": [
+            1.5,
+            0.25,
+            3.5
+          ],
+          "origin_in": [
+            130.75,
+            184.75,
+            132.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 9,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            132.99999,
+            182.5,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 10,
+          "size_in": [
+            1.5,
+            7.75,
+            3.5
+          ],
+          "origin_in": [
+            130.75,
+            140.0,
+            132.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 11,
+          "size_in": [
+            3.5,
+            1.5,
+            22.125
+          ],
+          "origin_in": [
+            128.75,
+            153.75,
+            206.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 12,
+          "size_in": [
+            1.5,
+            7.75,
+            3.5
+          ],
+          "origin_in": [
+            128.75,
+            140.0,
+            132.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 13,
+          "size_in": [
+            3.5,
+            1.5,
+            104.625
+          ],
+          "origin_in": [
+            128.75,
+            185.0,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 14,
+          "size_in": [
+            3.5,
+            1.5,
+            81.0
+          ],
+          "origin_in": [
+            128.75,
+            147.75,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 15,
+          "size_in": [
+            3.5,
+            1.5,
+            81.0
+          ],
+          "origin_in": [
+            128.75,
+            183.25,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 16,
+          "size_in": [
+            1.5,
+            0.25,
+            3.5
+          ],
+          "origin_in": [
+            130.75,
+            184.75,
+            182.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 17,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_in": [
+            132.25,
+            138.5,
+            230.2498
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 18,
+          "size_in": [
+            3.5,
+            45.0,
+            1.5
+          ],
+          "origin_in": [
+            128.75,
+            140.0,
+            205.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 19,
+          "size_in": [
+            1.5,
+            0.25,
+            3.5
+          ],
+          "origin_in": [
+            128.75,
+            184.75,
+            132.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 20,
+          "size_in": [
+            3.5,
+            1.5,
+            104.625
+          ],
+          "origin_in": [
+            128.75,
+            138.5,
+            124.1248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 21,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0001
+          ],
+          "origin_in": [
+            132.99999,
+            149.25,
+            122.6248
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 22,
+          "size_in": [
+            1.5,
+            7.75,
+            3.5
+          ],
+          "origin_in": [
+            130.75,
+            140.0,
+            158.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 23,
+          "size_in": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_in": [
+            132.99999,
+            150.0,
+            204.3748
+          ],
+          "valid": true,
+          "proposed_part": null
+        },
+        {
+          "solid": 24,
+          "size_in": [
+            3.5,
+            48.0,
+            1.5
+          ],
+          "origin_in": [
+            128.75,
+            138.5,
+            228.7498
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 25,
+          "size_in": [
+            1.5,
+            7.75,
+            3.5
+          ],
+          "origin_in": [
+            130.75,
+            140.0,
+            182.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        },
+        {
+          "solid": 26,
+          "size_in": [
+            3.5,
+            1.5,
+            22.125
+          ],
+          "origin_in": [
+            128.75,
+            171.25,
+            206.6248
+          ],
+          "valid": true,
+          "proposed_part": "MPL-01-2x4"
+        }
+      ]
+    }
+  ],
+  "double_door_shape": {
+    "object": "Cut002002002003002013",
+    "solids": 22,
+    "invalid_solids": [
+      10
+    ]
+  },
+  "wall_top": {
+    "object": "Cut002002002003002013",
+    "face": "Solid11.ZMax",
+    "z_mm": 2771.77
+  }
+}

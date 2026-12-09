@@ -14,10 +14,12 @@ import threading
 from uuid import uuid4
 from urllib.parse import urlsplit
 
+import part_reviews
 import studio_authoring as author
 import studio_credits as credits
 from studio_review import ReviewActor
 from studio_contributions import handle_contribution
+import slide_export
 from studio_server import Handler, WEB, model_json
 from studio_coach import handle_coach
 
@@ -126,6 +128,9 @@ class Workshop(Handler):
     def participant(self, db, account, method, path, body):
         if method == "POST":
             allowance(db,account,"saved requests",500)
+        if method == "POST" and path == "/api/slide-icons":
+            allowance(db,account,"CAD exports",40)
+            return slide_export.export(self,body)
         if path == "/api/authoring/modules" and method == "GET":
             return author.handle_authoring(self,method,body,model_json)
         if path == "/api/authoring/projects":
@@ -141,6 +146,12 @@ class Workshop(Handler):
                 db.execute("INSERT INTO workshop_projects VALUES(?,?)",(project_id,account))
                 project = author.create(db,body,project_id)
             return self.json_response(200,project)
+        if path == "/api/part-reviews" or path.startswith("/api/part-reviews/"):
+            if method == "POST":
+                allowance(db, account, "part registry requests", 40)
+            row = db.execute("""SELECT a.label,r.account reviewer FROM credit_accounts a
+                                LEFT JOIN workshop_reviewers r ON a.id=r.account WHERE a.id=?""",(account,)).fetchone()
+            return part_reviews.handle(self,db,method,body,account,row["reviewer"] is not None,row["label"])
         if BOARD.fullmatch(path) or REVIEWS.fullmatch(path):
             if body and body.get("project_id") is not None and not owner(db,account,body["project_id"]):
                 raise author.RequestError("Unknown workshop project.",404)

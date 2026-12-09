@@ -1,0 +1,114 @@
+{
+  "categories": {
+    "01": "Lumber, boards, and sheet goods",
+    "02": "Fasteners and general hardware",
+    "03": "Metal framing and structural hardware",
+    "04": "Concrete, cement, masonry, and aggregate",
+    "05": "Plumbing pipe, fittings, and valves",
+    "06": "Electrical distribution and wiring",
+    "07": "Water heating, treatment, and pumps",
+    "08": "Drainage, utilities, and septic products",
+    "09": "Roofing",
+    "10": "Siding and exterior trim",
+    "11": "Gutters and rainwater products",
+    "12": "Insulation, weatherproofing, and moisture control",
+    "13": "Windows, skylights, and accessories",
+    "14": "Doors and entry systems",
+    "15": "Garage doors and equipment",
+    "16": "Drywall",
+    "17": "Trim, molding, and millwork",
+    "18": "Stairs, railings, and ladders",
+    "19": "Flooring and installation materials",
+    "20": "Tile and stone",
+    "21": "Paint, stain, and surface finishing",
+    "22": "Caulk",
+    "23": "Bathroom fixtures and accessories",
+    "24": "Kitchen cabinets, countertops, and sink products",
+    "25": "Major appliances and appliance parts",
+    "26": "Small appliances",
+    "27": "Lighting and ceiling fans",
+    "28": "Heating, cooling, and ventilation",
+    "29": "Fireplaces, stoves, chimneys, and fuel products",
+    "30": "Smart home, communications, and security",
+    "31": "Closets, shelving, and storage",
+    "32": "Decks, porches, fences, and gates",
+    "33": "Landscaping and outdoor construction",
+    "34": "Outdoor living and recreation",
+    "35": "Interior furnishings and décor",
+    "36": "Cleaning, maintenance, and pest control"
+  },
+  "parents": [
+    [
+      {
+        "id": "ICHL-004",
+        "name": "Foundation"
+      },
+      {
+        "id": "ICHL-003",
+        "name": "Foundation Plumbing"
+      },
+      {
+        "id": "ICHL-005",
+        "name": "Slab Foundation Forms"
+      },
+      {
+        "id": "ICHL-006",
+        "name": "Slab Foundation Frost Protected Footer"
+      },
+      {
+        "id": "ICHL-007",
+        "name": "Universal Stabilized Subgrade Foundation"
+      },
+      {
+        "id": "ICHL-008",
+        "name": "Foundation Base Cover"
+      },
+      {
+        "id": "ICHL-012",
+        "name": "Ufer Ground"
+      }
+    ],
+    [
+      {
+        "id": "ICHL-015",
+        "name": "Wall Framing"
+      },
+      {
+        "id": "ICHL-023",
+        "name": "Interior Walls"
+      },
+      {
+        "id": "ICHL-035",
+        "name": "CEB Walls"
+      },
+      {
+        "id": "ICHL-302",
+        "name": "Door Framing"
+      },
+      {
+        "id": "ICHL-016",
+        "name": "Window Framing"
+      }
+    ],
+    [
+      {
+        "id": "ICHL-068",
+        "name": "Truss"
+      },
+      {
+        "id": "ICHL-069",
+        "name": "52 Truss Assembly"
+      },
+      {
+        "id": "ICHL-070",
+        "name": "Tapered Truss"
+      }
+    ],
+    [
+      {
+        "id": "ICHL-276",
+        "name": "Garage Door Header"
+      }
+    ]
+  ]
+}

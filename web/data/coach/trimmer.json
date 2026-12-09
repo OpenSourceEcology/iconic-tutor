@@ -1,0 +1,89 @@
+{
+  "id": "MPL-01-2x6",
+  "parent": "ICHL-302",
+  "label": "Maysville double door · left trimmer",
+  "source": {
+    "url": "https://drive.google.com/file/d/144Nv-Esxe3_kN4BwLTOm7HYDOBJqvu0S/view",
+    "sha256": "bad24f43c49b22d36e4db596e6267f78713c0a8a54017c6e5fe8f60d291139b0",
+    "object": "Cut002002002003002013",
+    "solid": 3
+  },
+  "notes": {
+    "geometry": "Select Solid3 of the double-door frame. Its modeled net section is 1.5 × 5.5 in and its length is 91.8748 in (about 91 7/8 in). The reference FCStd has editable dimensions.",
+    "connections": "In the model the bottom meets Solid19, the top meets Solid14, and the outboard side meets Solid4. Fastener type, spacing and attachment sequence need a build detail.",
+    "rationale": "Solid3 defines the left face of the double-door framing opening. Its stock family is reusable. Length, opening and placement belong to this occurrence.",
+    "bom": "One modeled occurrence of nominal 2×6 lumber. Record grade, species, purchase length, supplier and price from procurement evidence.",
+    "instructions": "Identify the first-floor double-door frame in the master. Select its left inner trimmer, compare the cut list with the source, and match the two end faces in the assembly. Obtain the fastening detail before fabrication.",
+    "drawings": "The dimensioned reference view shows the long axis and end section. The frame extract retains the original axes for comparison.",
+    "cheatsheet": "First-floor double door, left side as X increases. Find Solid3 at Z = 3 in. Across the clear opening, the opposing trimmer is Solid15.",
+    "cuts": "One rectangular piece from net 1.5 × 5.5 in stock, modeled length 91.8748 in with square ends. Shop allowance, kerf and permissible deviation require a fabrication record.",
+    "qc": "Reopen the FCStd. Check one valid solid and compare all six bounding faces and its volume to the source solid. A site measurement and fit check are open.",
+    "interfaces": "Use Solid3.XMax and Solid15.XMin for the double-door framing opening. Use Solid3.ZMin and ZMax for its cut length. Preserve the master coordinate system.",
+    "icons": "The stock icon instance specifies a net section, cut length and XYZ origin in inches. The supplied macro builds an editable box from these parameters in FreeCAD."
+  },
+  "files": {
+    "geometry": "trimmer.FCStd",
+    "connections": "connections.json",
+    "rationale": "rationale.txt",
+    "bom": "bom.csv",
+    "instructions": "instructions.txt",
+    "drawings": "drawing.svg",
+    "cheatsheet": "field-card.txt",
+    "cuts": "cuts.csv",
+    "qc": "qc.json",
+    "interfaces": "interfaces.json",
+    "icons": "icon.json"
+  },
+  "instance": {
+    "module_id": "MPL-01-2x6",
+    "scope": "Maysville double door · left trimmer",
+    "parameters": {
+      "id": "Maysville double door · left trimmer",
+      "width_in": 1.5,
+      "depth_in": 5.5,
+      "height_in": 91.8748,
+      "x_in": 226.375,
+      "y_in": 0.0,
+      "z_in": 3.0
+    },
+    "interfaces": [
+      "Solid19",
+      "Solid14",
+      "Solid4"
+    ],
+    "slide_icons": {
+      "schema": "ose-slide-icons/v1",
+      "units": "in",
+      "members": [
+        {
+          "id": "Maysville double door · left trimmer",
+          "width_in": 1.5,
+          "depth_in": 5.5,
+          "height_in": 91.8748,
+          "x_in": 226.375,
+          "y_in": 0.0,
+          "z_in": 3.0
+        }
+      ],
+      "instances": [
+        {
+          "source": "Cut002002002003002013.Solid3",
+          "origin": [
+            226.375,
+            0.0,
+            3.0
+          ],
+          "icon": {
+            "kind": "stock",
+            "id": "MPL-01-2x6",
+            "size": [
+              1.5,
+              5.5,
+              91.8748
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

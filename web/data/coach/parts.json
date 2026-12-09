@@ -1,0 +1,285 @@
+{
+  "lessons": [
+    {
+      "id": "welcome",
+      "title": "Identify the part",
+      "workstream": null,
+      "prompt": "Which physical item can another contributor identify in a build?",
+      "steps": [
+        "Start with one item in a build photo, the SH4 BOM or Fab Tool Icons. Save the link and the row, photo or CAD object that identifies it.",
+        "Check the MPL category and existing part name. Use the same ID whenever the same part appears in a drawing, purchasing list or instruction.",
+        "Record your initials, the variant and the ICHL modules that use it."
+      ],
+      "completion": "A second contributor can find the same item and distinguish it from a similar part.",
+      "resources": [
+        {
+          "label": "How to record one part",
+          "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h478f0df5720fdb0d_2_0"
+        },
+        {
+          "label": "Master Part List",
+          "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+        },
+        {
+          "label": "SH4 build photos",
+          "url": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Pictures_and_Video"
+        },
+        {
+          "label": "SH4 bill of materials",
+          "url": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_BOM"
+        },
+        {
+          "label": "Fab Tool Icons",
+          "url": "https://docs.google.com/drawings/d/1vyKoRT9snrkZTeLXEzv0PytxAK34jI1hZbEEE3b81Uw/edit"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Locate the source",
+      "workstream": null,
+      "prompt": "Where can someone verify this variant?",
+      "steps": [
+        "Record the exact file, revision, object and units. For a door, start with the Maysville model and inspect the named framing faces.",
+        "Separate model measurements, as-built observations and questions. Record conflicting values with their sources."
+      ],
+      "completion": "The record identifies the evidence for each value.",
+      "resources": [
+        {
+          "label": "Maysville door evidence",
+          "url": "parts.html#doors"
+        },
+        {
+          "label": "Structural priorities",
+          "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h2e9a746de37e78b5_0_35"
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": "1. Parametric CAD Geometry",
+      "workstream": "geometry",
+      "prompt": "What shape, size and orientation define this part?",
+      "steps": [
+        "Describe the features, units, reference face and intended placement. Give actual dimensions and identify the nominal stock separately.",
+        "Ask the tutor which dimensions or relationships are missing. Check the cited CAD object, build records or relevant standard.",
+        "Write the parameter schema and run a compiler. For rectangular stock, use the Slides workbench to make a FreeCAD model.",
+        "Open it in FreeCAD. Measure faces and inspect placement. Change a dimension, regenerate and repeat. Keep the checked instance, compiler and model for the wiki handoff."
+      ],
+      "completion": "A reviewer can regenerate the part and reproduce your measurements.",
+      "resources": [
+        {
+          "label": "Geometry walkthrough",
+          "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h61d5dd6ef06b5e37_24_43"
+        },
+        {
+          "label": "Compile a Slides icon",
+          "url": "slide-icons.html"
+        }
+      ]
+    },
+    {
+      "id": "connections",
+      "title": "2. Connections and Connectors",
+      "workstream": "connections",
+      "prompt": "How does this part join its neighbors?",
+      "steps": [
+        "Name both parts and their contact faces. Record the joint, connector, quantity and source.",
+        "If this is a single piece, document external connections where it is used. Identify any unverified fastening choice."
+      ],
+      "completion": "Each connection names its mate and evidence, or a specific gap.",
+      "resources": [
+        {
+          "label": "OSE schema definitions",
+          "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Schemas"
+        }
+      ]
+    },
+    {
+      "id": "rationale",
+      "title": "3. Semantics and Design Rationale",
+      "workstream": "rationale",
+      "prompt": "Why did the designer choose this feature?",
+      "steps": [
+        "Identify its function, alternatives, decision-maker and evidence.",
+        "Change one assumption. Record which uses remain supported and what would trigger another review."
+      ],
+      "completion": "The decision has an evidence trail and a limit of use.",
+      "resources": [
+        {
+          "label": "Design rationale walkthrough",
+          "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.ose_schema_03_rationale"
+        }
+      ]
+    },
+    {
+      "id": "bom",
+      "title": "4. Bill of Materials",
+      "workstream": "bom",
+      "prompt": "What would someone buy or make?",
+      "steps": [
+        "List stock, grade, quantity, units and the variant that consumes it. Cite the BOM row or quote with a date.",
+        "Trace purchased stock to the finished part. Keep missing prices open."
+      ],
+      "completion": "A second contributor can reconcile purchased and finished quantities.",
+      "resources": [
+        {
+          "label": "SH4 bill of materials",
+          "url": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_BOM"
+        }
+      ]
+    },
+    {
+      "id": "instructions",
+      "title": "5. Build Instructions",
+      "workstream": "instructions",
+      "prompt": "How is one part produced?",
+      "steps": [
+        "List the input stock, tools, operations and their order. Identify the setup reference and checkpoint.",
+        "Try the sequence against the source build. Record what another builder would need clarified."
+      ],
+      "completion": "Each operation has an input and an observable result.",
+      "resources": [
+        {
+          "label": "SH4 build photos",
+          "url": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Pictures_and_Video"
+        }
+      ]
+    },
+    {
+      "id": "drawings",
+      "title": "6. Fabrication Drawings",
+      "workstream": "drawings",
+      "prompt": "Which dimensions must a fabricator see?",
+      "steps": [
+        "Choose views and a datum. Dimension the finished part and identify any source tolerances.",
+        "Compare the sheet to the model after changing a parameter. Record the variant and units on the drawing."
+      ],
+      "completion": "The dimensions agree with the selected model revision.",
+      "resources": [
+        {
+          "label": "Geometry walkthrough",
+          "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h61d5dd6ef06b5e37_24_43"
+        }
+      ]
+    },
+    {
+      "id": "cheatsheet",
+      "title": "7. Construction Cheat Sheets",
+      "workstream": "cheatsheet",
+      "prompt": "What needs to be visible at the bench?",
+      "steps": [
+        "Put the part ID, critical dimensions, sequence and inspection points on one sheet.",
+        "Check each value against its full drawing or procedure. Link both."
+      ],
+      "completion": "A builder can find the full source behind each field instruction.",
+      "resources": [
+        {
+          "label": "OSE schema definitions",
+          "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Schemas"
+        }
+      ]
+    },
+    {
+      "id": "cuts",
+      "title": "8. Cut Lists",
+      "workstream": "cuts",
+      "prompt": "How does the stock become the finished part?",
+      "steps": [
+        "Record the blank, material, finished size, count and allowances. For a purchased item requiring no cut, record that fact and its source.",
+        "Reconcile cuts and offcuts to purchased quantities. Label estimated kerf or waste."
+      ],
+      "completion": "The cut record reconciles with the BOM or explains why cutting is inapplicable.",
+      "resources": [
+        {
+          "label": "SH4 bill of materials",
+          "url": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_BOM"
+        }
+      ]
+    },
+    {
+      "id": "qc",
+      "title": "9. Quality Control Procedures",
+      "workstream": "qc",
+      "prompt": "How will someone know the part fits its specification?",
+      "steps": [
+        "Identify the feature, instrument, tolerance source and acceptance criterion.",
+        "Record the measured result, reviewer and date when checked. Leave unperformed inspections open."
+      ],
+      "completion": "A second reviewer can repeat the check and tell whether it has been performed.",
+      "resources": [
+        {
+          "label": "OSE schema definitions",
+          "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Schemas"
+        }
+      ]
+    },
+    {
+      "id": "interfaces",
+      "title": "10. Interface Specifications",
+      "workstream": "interfaces",
+      "prompt": "What must the mating module provide?",
+      "steps": [
+        "Name the mating ICHL variant and contact feature. Define axes, clearance and tolerance from evidence.",
+        "Try a compatible and an incompatible example. Record the result or the missing measurement."
+      ],
+      "completion": "The mating feature and the conditions for fit are explicit.",
+      "resources": [
+        {
+          "label": "Housing library registry",
+          "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library_Registry"
+        },
+        {
+          "label": "Structural priorities",
+          "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h2e9a746de37e78b5_0_35"
+        }
+      ]
+    },
+    {
+      "id": "icons",
+      "title": "11. Parametric Icons",
+      "workstream": "icons",
+      "prompt": "Which labels let someone reconstruct the part?",
+      "steps": [
+        "Group editable labels with the icon in Google Slides. Include units, part ID and the parameters read by its compiler.",
+        "Import the slide export, check the recovered values, then compile. Change a label and compare the revised solid in FreeCAD."
+      ],
+      "completion": "The source slide, confirmed instance and generated model agree.",
+      "resources": [
+        {
+          "label": "Slides interoperability",
+          "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h1a81abd5ca304bb_0_0"
+        },
+        {
+          "label": "Compile a Slides icon",
+          "url": "slide-icons.html"
+        }
+      ]
+    },
+    {
+      "id": "wiki",
+      "title": "Prepare the part handoff",
+      "workstream": null,
+      "prompt": "Can another contributor find the part from its parent module?",
+      "steps": [
+        "Download the project and wiki draft. Include sources, initials, variant, schema files, compiler, checks and example output. Mark unresolved work as draft.",
+        "Review the MPL part page, index it in the Master Parts List Registry, and link it from each ICHL module that uses it."
+      ],
+      "completion": "The same MPL ID appears in the part record and the module references.",
+      "resources": [
+        {
+          "label": "How to record one part",
+          "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h478f0df5720fdb0d_2_0"
+        },
+        {
+          "label": "Master Part List",
+          "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+        },
+        {
+          "label": "Housing library registry",
+          "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library_Registry"
+        }
+      ]
+    }
+  ]
+}

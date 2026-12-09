@@ -3,12 +3,19 @@ import {contributionStorageKeys} from './contribute-core.js?v=review-1';
 const $ = id => document.getElementById(id);
 const invitation = consumeInvitation();
 const params = new URLSearchParams(location.search);
+const requestedPart = params.get('part') || '';
+const partId = requestedPart.length <= 72 && /^MPL-(0[1-9]|[12][0-9]|3[0-6])-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(requestedPart) ? requestedPart : '';
+const trimmer = partId === 'MPL-01-2x6' && params.get('used_in') === 'ICHL-302' && params.get('reference') === 'trimmer';
+let workedRecord;
+if (trimmer) workedRecord = await (await fetch('data/coach/trimmer.json')).json();
 let entryBrief = null;
 const guide = 'https://github.com/OpenSourceEcology/iconic-tutor/blob/main/docs/ichl-authoring.md';
 let contributionTasks = [], lessons = [], lessonId = params.get('lesson') || 'welcome', state = null;
 let credits, workshopAccount = null, workshop = false, live = false, busy = false, retry = null;
 
 function chatDefaults() {
+  if (partId) return {module:partId, name:[partId,trimmer ? 'Maysville trimmer' : '',params.get('used_in'),params.get('initials')].filter(Boolean).join(' · ')};
+  if (/^ICHL-\d{3}$/.test(params.get('module'))) return {module:params.get('module'),name:params.get('module') + ' review'};
   return entryBrief ? {module:entryBrief.module_id,name:entryBrief.title} : {module:'ICHL-015',name:'My wall tutor chat'};
 }
 function savedChatProject(projects) {
@@ -49,9 +56,13 @@ async function run(fn) {
   catch (e) { notice(e.message, true); }
   finally { busy = false; lock.forEach(el => { el.inert = false; }); }
 }
-function notesKey() { return 'ose-coach-notes/v1/' + (workshopAccount ? workshopAccount + '/' : '') + (state?.project.id || 'wall-example'); }
+function notesKey() { return 'ose-coach-notes/v1/' + (workshopAccount ? workshopAccount + '/' : '') + (state?.project.id || (partId && chatDefaults().name) || 'wall-example'); }
 function notes() {
   try { return JSON.parse(localStorage.getItem(notesKey()) || '{}'); } catch { return {}; }
+}
+function fieldNote() {
+  if (workshop && !workshopAccount) return '';
+  return notes()[lessonId] ?? state?.project.notes?.[lessonId] ?? '';
 }
 function updateLocation() {
   const u = new URL(location.href);
@@ -143,12 +154,21 @@ function render() {
   const index = Math.max(0, rows.findIndex(l => l.id === lessonId));
   const current = state?.lesson || rows[index];
   lessonId = current.id;
+  const moduleId = state?.project.module_id || chatDefaults().module;
+  const part = moduleId.startsWith('MPL-');
+  document.querySelector('h1').textContent = part ? 'Part authoring tutor' : 'Module authoring tutor';
+  document.querySelector('.intro-text').textContent = part ? 'Document ' + moduleId + ' for the Master Part List. Walk through each schema and keep the evidence with your part.' : 'Follow a module from its source drawing through eleven schemas to a wiki handoff.';
   $('position').textContent = 'Lesson ' + (index+1) + ' of ' + rows.length;
   $('title').textContent = current.title;
   $('prompt').textContent = current.prompt;
   $('steps').replaceChildren(...(current.steps || []).map(s=>node('li',s)));
   $('completion').textContent = current.completion || '';
-  $('drawing').hidden = (state && state.project.module_id !== 'ICHL-015') || !['welcome','geometry','drawings','variation','repair'].includes(lessonId);
+  if (part && state) {
+    const documented = rows.filter(l=>l.workstream && state.project.notes[l.workstream]?.trim()).length;
+    $('position').textContent += ' · '+documented+' of 11 schemas have saved notes';
+  }
+  $('save-part-note').hidden = !part || !current.workstream || !live || (workshop && !workshopAccount);
+  $('drawing').hidden = (moduleId !== 'ICHL-015') || !['welcome','geometry','drawings','variation','repair'].includes(lessonId);
   if (!$('drawing').hidden) {
     $('example').value = (state?.project.instance.spacing_in === 24 || (!state && ['variation','repair'].includes(lessonId))) ? 'OC24' : 'OC16';
     showDrawing();
@@ -174,13 +194,22 @@ function render() {
   $('next').disabled = index === rows.length-1;
   $('previous').onclick = () => requestLesson(rows[index-1].id);
   $('next').onclick = () => requestLesson(rows[index+1].id);
-  $('field-note').value = workshop && !workshopAccount ? '' : (notes()[lessonId] || '');
+  $('field-note').value = fieldNote();
   $('refs').replaceChildren();
-  for (const r of current.resources || []) link($('refs'),r.label,r.url);
+  for (const r of current.resources || []) {
+    const url = r.url === 'slide-icons.html' && part ? r.url + '?' + new URLSearchParams({part:moduleId,...(state ? {project:state.project.id} : {})}) : r.url;
+    link($('refs'),r.label,url);
+  }
+  if (workedRecord && (!state || state.project.part?.reference === 'trimmer')) {
+    if (workedRecord.notes[current.workstream]) $('refs').append(node('p', workedRecord.notes[current.workstream]));
+    link($('refs'),'Download the original worked example','data/coach/trimmer.zip');
+  }
   const urls = state?.links || {};
   if (state) {
     link($('refs'),'Open project workspace',urls.author || 'author.html?project=' + state.project.id);
+    if (part && state.project.part?.used_in) link($('refs'),'Used in '+state.project.part.used_in,'https://wiki.opensourceecology.org/wiki/'+state.project.part.used_in);
     if (['export','wiki'].includes(lessonId)) {
+      if (part) link($('refs'),'Submit this revision for registry review','part-reviews.html?project='+state.project.id);
       link($('refs'),'Open OSE wiki upload',urls.upload);
       link($('refs'),'Read current module page',urls.canonical);
       link($('refs'),'Review on the discussion page',urls.discussion);
@@ -190,10 +219,9 @@ function render() {
       link($('refs'),'Draft against the current wiki revision',urls.live_wiki);
     }
   }
-  if (!current.resources?.length && (!state || state.project.module_id === 'ICHL-015')) {
+  if (!current.resources?.length && moduleId === 'ICHL-015') {
     link($('refs'),'Inspect the wall example files','https://opensourceecology.github.io/iconic-tutor/ichl-015/');
   }
-  const moduleId = state?.project.module_id || chatDefaults().module;
   for (const task of contributionTasks.filter(t=>t.module_id === moduleId && t.workstream === current.workstream)) {
     const query = new URLSearchParams({task:task.id});
     if (state) query.set('project',state.project.id);
@@ -211,10 +239,10 @@ function render() {
   const brief = currentBrief();
   $('chat-context').textContent = brief ? brief.module_id + ' · ' + brief.title + '. ' + brief.question
     : state ? state.project.name + ' · ' + current.title
-    : 'Your first question starts a saved conversation about the ICHL-015 wall. You can choose another project below.';
+    : 'Your first question starts a saved conversation about ' + moduleId + '. You can choose another project below.';
   $('question').placeholder = brief ? 'What would you like to know about this task?' : 'What would you like to know about this module?';
   $('ask-link').hidden = $('chat').hidden;
-  document.querySelector('.lesson-grid').hidden = !state && moduleId !== 'ICHL-015';
+  document.querySelector('.lesson-grid').hidden = !state && !part && moduleId !== 'ICHL-015';
   $('project-label').hidden = !state;
   if (state) $('project-label').textContent = state.project.module_id + ' · ' + state.project.name + ' · Revision ' + state.project.version;
   if (claimedTask()) $('project-label').textContent += ' · Frontier usage linked to “' + claimedTask().title + '”';
@@ -276,9 +304,7 @@ function updateMode() {
   }
 }
 $('mode').onchange = updateMode;
-$('ask').onsubmit = e => {e.preventDefault(); run(async ()=>{
-  const question = $('question').value.trim();
-  if (!question) { notice('Enter a question first.'); return; }
+async function ensureProject() {
   if (!state) {
     const startChat = async () => {
       const saved = savedChatProject((await api('/api/authoring/projects')).projects);
@@ -291,22 +317,37 @@ $('ask').onsubmit = e => {e.preventDefault(); run(async ()=>{
     if (navigator.locks) await navigator.locks.request('ose-start-tutor-chat',startChat);
     else await startChat();
   }
+}
+$('ask').onsubmit = e => {e.preventDefault(); run(async ()=>{
+  const question = $('question').value.trim();
+  if (!question) { notice('Enter a question first.'); return; }
+  await ensureProject();
   await message($('mode').value,question);
 });};
 $('field-note').oninput = () => {
   const memo = notes(); memo[lessonId] = $('field-note').value;
   try { localStorage.setItem(notesKey(),JSON.stringify(memo)); } catch { notice('Storage is full. Download your notes before leaving.',true); }
 };
+$('save-part-note').onclick = () => run(async () => {
+  const note = $('field-note').value;
+  const schema = lessonId;
+  await ensureProject();
+  await api('/api/authoring/projects/'+state.project.id+'/save',{version:state.project.version,notes:{[schema]:note}});
+  await openProject(state.project.id,schema);
+  const memo=notes(); delete memo[schema];
+  localStorage.setItem(notesKey(),JSON.stringify(memo)); $('field-note').value=fieldNote();
+  notice('Saved to '+state.project.module_id+' · '+state.lesson.title+'.');
+});
 $('download-notes').onclick = () => {
-  const memo = {...notes(),[lessonId]:$('field-note').value};
-  const lines = [state?.project.name || 'ICHL-015 wall example', ...((state?.lessons || lessons)
+  const memo = {...state?.project.notes,...notes(),[lessonId]:$('field-note').value};
+  const lines = [state?.project.name || partId || 'ICHL-015 wall example', ...((state?.lessons || lessons)
     .filter(l=>memo[l.id]?.trim()).map(l=>l.title + '\n' + memo[l.id]))];
   const a = node('a'); a.download = 'ose-module-field-notes.txt';
   a.href = URL.createObjectURL(new Blob([lines.join('\n\n')],{type:'text/plain'}));
   a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };
 async function createProject(moduleId,name,requestedLesson) {
-  const p = await api('/api/authoring/projects',{module_id:moduleId,name});
+  const p = await api('/api/authoring/projects',{module_id:moduleId,name,...(partId && moduleId === partId ? {used_in:params.get('used_in') || '',initials:params.get('initials') || '',...(trimmer ? {reference:'trimmer'} : {})} : {})});
   await openProject(p.id,requestedLesson);
 }
 $('start').onsubmit = e => {e.preventDefault();run(()=>createProject($('module').value,$('name').value));};
@@ -315,6 +356,10 @@ async function startLibrary() {
   const [catalog,saved] = await Promise.all([api('/api/authoring/modules'),api('/api/authoring/projects')]);
   for (const m of catalog.modules) $('module').add(new Option(m.id + ' · ' + m.title,m.id));
   const defaults = chatDefaults();
+  if (partId) {
+    $('module').add(new Option(partId,partId));
+    $('name').value = defaults.name;
+  }
   $('module').value = defaults.module;
   for (const p of saved.projects) $('resume').add(new Option(p.name + ' · ' + p.module_id,p.id));
   $('mode').querySelector('[value=free]').disabled = !catalog.ai_available;
@@ -335,7 +380,7 @@ async function startLibrary() {
     if (workshop && status?.authenticated) {
       if (workshopAccount && workshopAccount !== status.account_storage_id) { location.replace('coach.html'); return; }
       workshopAccount = status.account_storage_id;
-      $('field-note').value = notes()[lessonId] || '';
+      $('field-note').value = fieldNote();
     }
     if (workshop && status && !status.authenticated) {
       location.replace('coach.html');
@@ -355,7 +400,7 @@ $('join').onsubmit = e => {e.preventDefault();run(async ()=>{
   $('join').reset(); $('join').hidden = true; await startLibrary(); $('notes').hidden = false;
 });};
 try {
-  const [catalog,deployment,briefs] = await Promise.all([api('data/coach/lessons.json'),api('deployment.json'),api('data/contributions/tasks.json?v=review-1')]);
+  const [catalog,deployment,briefs] = await Promise.all([api(partId ? 'data/coach/parts.json' : 'data/coach/lessons.json'),api('deployment.json'),api('data/contributions/tasks.json?v=review-1')]);
   contributionTasks = briefs.tasks;
   entryBrief = contributionTasks.find(t=>t.id === params.get('brief'));
   if (entryBrief && !params.has('lesson')) lessonId = entryBrief.workstream;
@@ -371,7 +416,7 @@ try {
     const account = await api('/api/credits/status');
     workshopAccount = account.account_storage_id || null;
     $('notes').hidden = !account.authenticated;
-    if (account.authenticated) $('field-note').value = notes()[lessonId] || '';
+    if (account.authenticated) $('field-note').value = fieldNote();
   }
   if (live && workshop && !workshopAccount) {
     $('join').hidden = false;
@@ -381,7 +426,7 @@ try {
   } else if (live) await startLibrary();
   else {
     $('availability').textContent = 'Public walkthrough · Read each lesson, inspect the example files and keep notes here. For conversation and CAD generation, ';
-    link($('availability'),deployment.workshop_url ? 'Chat with the AI tutor in the workshop' : 'open your Studio',deployment.workshop_url || 'http://127.0.0.1:8766/coach.html');
+    link($('availability'),deployment.workshop_url ? 'Chat with the AI tutor in the workshop' : 'open your Studio',(deployment.workshop_url || 'http://127.0.0.1:8766/coach.html') + (partId ? '?' + new URLSearchParams([...params].filter(([k])=>['part','used_in','initials','lesson','reference'].includes(k))) : ''));
     $('availability').append(' or use the '); link($('availability'),'setup guide',guide); $('availability').append('.');
   }
 } catch (e) { notice(e.message,true); }

@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Part registry reviews · OSE</title>
+<link rel="stylesheet" href="css/studio.css"><link rel="stylesheet" href="css/coach.css"><link rel="stylesheet" href="css/parts.css"></head><body>
+<header class="masthead"><a class="wordmark" href="parts.html">✳ OPEN SOURCE ECOLOGY</a><a href="coach.html">Tutor</a></header>
+<main class="coach parts"><h1>Part registry reviews</h1><p id="status" role="status"></p>
+<section id="submit-section" hidden><h2>Share a revision with reviewers</h2><p id="revision"></p><p>Reviewers receive this revision’s part identity, initials, schema notes and instance parameters. Check the wiki part ID before sharing.</p>
+<form id="submit"><label>Proposed or existing wiki part ID<input id="target" required maxlength="72"></label><button>Check wiki and submit</button></form></section>
+<section><h2>Your review queue</h2><ul id="queue"></ul></section><section id="detail" hidden><h2 id="heading"></h2><p id="outcome"></p><ul id="sources"></ul>
+<details><summary>Submitted part record</summary><pre id="record"></pre></details>
+<form id="decision" hidden><label>Registry decision<select id="choice"><option value="reuse_existing">Reuse existing wiki ID</option><option value="propose_new">Propose new wiki ID</option><option value="needs_evidence">Return for evidence</option></select></label><label>Reason<textarea id="reason" required maxlength="2000"></textarea></label><button>Record decision</button></form></section></main><script type="module" src="js/part-reviews.js"></script></body></html>

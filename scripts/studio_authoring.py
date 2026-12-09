@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from functools import lru_cache
 from hashlib import sha256
-from html import unescape
+from html import escape, unescape
 from io import BytesIO
 import json
 import mimetypes
@@ -90,6 +90,17 @@ def registry_entries():
     return entries
 
 
+PART_ID = re.compile(r"MPL-(0[1-9]|[12][0-9]|3[0-6])-[a-z0-9]+(?:-[a-z0-9]+)*")
+
+
+def is_part(key):
+    return isinstance(key, str) and len(key) <= 72 and bool(PART_ID.fullmatch(key))
+
+
+def reference_title(key):
+    return "Master Part List" if is_part(key) else registry_entries()[key]["reference_title"]
+
+
 def module_catalog():
     standard = [{"id": key, "title": title} for key, title in STREAMS.items()]
     registered = registry_entries()
@@ -108,12 +119,14 @@ def default_instance(module_id):
         if path.is_file():
             return read_json(path)
         raise RequestError("Set STUDIO_ICONIC_ROOT to the Iconic CAD checkout containing ichl_wall and restart Studio.", 503)
+    if is_part(module_id):
+        return {"module_id": module_id, "scope": "", "parameters": {}, "interfaces": []}
     return {"module_id": module_id, "scope": registry_entries()[module_id]["scope"], "parameters": {}, "interfaces": []}
 
 
 def source_snapshots(module_id):
-    names = [module_id, "Iconic_CAD_Housing_Library_Registry"]
-    reference = registry_entries()[module_id]["reference_title"].replace(" ", "_")
+    names = [module_id] if is_part(module_id) else [module_id, "Iconic_CAD_Housing_Library_Registry"]
+    reference = reference_title(module_id).replace(" ", "_")
     if re.fullmatch(r"[\w -]+", reference):
         names.append(reference)
     if module_id == "ICHL-015":
@@ -173,6 +186,11 @@ def connect():
         CREATE TABLE IF NOT EXISTS projects (
             id TEXT PRIMARY KEY, name TEXT NOT NULL, module_id TEXT NOT NULL,
             version INTEGER NOT NULL, updated_at TEXT NOT NULL);
+        CREATE TABLE IF NOT EXISTS part_ids (
+            id TEXT PRIMARY KEY, category TEXT NOT NULL, number INTEGER NOT NULL,
+            UNIQUE(category, number));
+CREATE TABLE IF NOT EXISTS part_registry_links (
+ part_id TEXT PRIMARY KEY, target TEXT NOT NULL, review TEXT NOT NULL);
         CREATE TABLE IF NOT EXISTS revisions (
             project TEXT NOT NULL REFERENCES projects(id), version INTEGER NOT NULL,
             recorded_at TEXT NOT NULL, action TEXT NOT NULL, state TEXT NOT NULL,
@@ -206,7 +224,7 @@ def intake_sources(module_id):
             "JOIN pages p ON sp.page_id=p.id WHERE sp.snapshot_id=? AND p.source_id=? ORDER BY sp.ordinal",
             (snapshot, match["source_id"]),
         ):
-            if row["title"] not in {*pinned, module_id, registry_entries()[module_id]["reference_title"]}:
+            if row["title"] not in {*pinned, module_id, reference_title(module_id)}:
                 continue
             if sha256(row["text"].encode()).hexdigest() != row["content_sha256"]:
                 raise RequestError("The Wikibot source digest does not match its stored text.", 503)
@@ -291,14 +309,37 @@ def record(db, project, action, expected, files=None):
 
 def create(db, body, project_id=None):
     module_id = body.get("module_id")
-    if module_id not in module_catalog():
+    part = is_part(module_id)
+    if not part and (not isinstance(module_id, str) or module_id not in module_catalog()):
         raise RequestError("Select a registered module.")
-    name = short_text(body.get("name", module_catalog()[module_id]["title"]), 120, "Project name").strip()
+    title = module_id if part else registry_entries()[module_id]["title"]
+    name = short_text(body.get("name", title), 120, "Project name").strip()
     project = {
         "id": project_id or uuid.uuid4().hex, "module_id": module_id, "name": name,
         "instance": default_instance(module_id), "active_workstream": "geometry",
         "notes": {}, "proposals": [], "build": None,
     }
+    if part:
+        parent = body.get("used_in", "")
+        if not isinstance(parent, str) or (parent and parent not in registry_entries()):
+            raise RequestError("Select a housing library module.")
+        initials = short_text(body.get("initials", ""), 16, "Contributor initials", empty=True)
+        if initials and not re.fullmatch(r"[A-Za-z0-9.-]{1,16}", initials):
+            raise RequestError("Use letters, numbers, dots or hyphens for contributor initials.")
+        category = module_id.split("-")[1]
+        # One allocation per shared part ID, including concurrent first contributions.
+        db.execute("""INSERT INTO part_ids
+                      SELECT ?, ?, COALESCE(MAX(number), 0) + 1 FROM part_ids WHERE category=?
+                      ON CONFLICT(id) DO NOTHING""", (module_id, category, category))
+        number = db.execute("SELECT number FROM part_ids WHERE id=?", (module_id,)).fetchone()[0]
+        project["part"] = {"used_in": parent, "initials": initials, "workshop_number": number}
+    if body.get("reference"):
+        if body["reference"] != "trimmer" or module_id != "MPL-01-2x6" or parent != "ICHL-302":
+            raise RequestError("Choose the Maysville trimmer under ICHL-302.")
+        example = read_json(ROOT / "web/data/coach/trimmer.json")
+        project["part"]["reference"] = "trimmer"
+        project["notes"] = example["notes"]
+        project["instance"] = example["instance"]
     store_sources(db, project, intake_sources(module_id))
     return record(db, project, "Created project", 0)
 
@@ -333,7 +374,7 @@ def save(project, body):
 
 
 def generate(project):
-    if not module_catalog()[project["module_id"]]["can_generate"]:
+    if is_part(project["module_id"]) or not module_catalog()[project["module_id"]]["can_generate"]:
         raise RequestError("This module has no configured compiler. Its evidence and notes can be saved.", 422)
     with tempfile.TemporaryDirectory(prefix="ose-wall-") as tmp:
         root = Path(tmp)
@@ -496,7 +537,7 @@ def live_source(title):
 
 def refresh_sources(db, project):
     module_id = project["module_id"]
-    titles = [module_id, registry_entries()[module_id]["reference_title"]]
+    titles = [module_id, reference_title(module_id)]
     if module_id == "ICHL-015":
         titles.append("Iconic CAD Workflow Example")
     sources = {source["title"]: source for source in project_sources(db, project)}
@@ -556,10 +597,12 @@ def upload_manifest(publication):
 
 def wiki_text(db, project, live=False):
     module_id = project["module_id"]
+    link = db.execute("SELECT target FROM part_registry_links WHERE part_id=?", (module_id,)).fetchone() if is_part(module_id) else None
+    wiki_id = link["target"] if link else module_id
     if live:
-        source = live_source(module_id)
+        source = live_source(wiki_id)
     else:
-        source = next((r for r in project_sources(db, project) if r["title"] == module_id), None)
+        source = next((r for r in project_sources(db, project) if r["title"] == wiki_id), None)
     if not source and module_id == "ICHL-015":
         raise RequestError("The canonical wall page source could not be found. Draft export stopped.", 502)
     begin, end = "<!-- OSE-TUTOR-PACKAGE-BEGIN -->", "<!-- OSE-TUTOR-PACKAGE-END -->"
@@ -580,8 +623,21 @@ def wiki_text(db, project, live=False):
             names = [f"<code>outputs/{name}</code>" for name in row["files"]]
             lines.extend(["|-", f"| {STREAMS[row['id']]} || {row['status'].replace('_', ' ')} || {' · '.join(names) or 'Pending'}"])
         lines += ["|}"]
+    elif project.get("part", {}).get("reference") == "trimmer":
+        lines.append("* Reference: Maysville double door, Cut002002002003002013.Solid3. Compare edits against the original reference package.")
     else:
         lines += ["* Stage: source intake. No generated assets are ready to upload."]
+    if project.get("part"):
+        part = project["part"]
+        lines += [f"* Part ID: [[{wiki_id}]]", f"* Workshop part number: {part['workshop_number']}",
+                  "* Index: [[Master Parts List Registry]]"]
+        if part["used_in"]:
+            lines.append(f"* Used in: [[{part['used_in']}]]")
+        if part["initials"]:
+            lines.append("* Contributor: " + escape(part["initials"]))
+        for key, title in STREAMS.items():
+            note = project["notes"].get(key, "").strip()
+            lines.extend([f"=== {title} ===", "<nowiki>" + note.replace("<", "&lt;") + "</nowiki>" if note else "Open"])
     lines.append(end)
     block = "\n".join(lines)
     original = source["text"] if source else ""
@@ -641,6 +697,8 @@ def package(db, project):
         for source in project_sources(db, project):
             key = source["title"].replace("/", "_")
             archive.writestr(f"sources/{key}.json", encoded(source))
+        if project.get("part", {}).get("reference") == "trimmer":
+            archive.write(ROOT / "web/data/coach/trimmer.zip", "original-trimmer-reference.zip")
         build = project["build"]
         if build:
             upload = publication_record(db, project)
@@ -655,7 +713,9 @@ def dispatch(method, target, body, model_json):
     url = urllib.parse.urlsplit(target)
     segments = urllib.parse.unquote(url.path).removeprefix("/api/authoring/").split("/")
     if method == "GET" and segments == ["modules"]:
-        return {"modules": list(module_catalog().values()),
+        with closing(connect()) as db:
+            parts = [{k:v for k,v in dict(row).items() if v is not None} for row in db.execute("""SELECT p.id, p.number, l.target AS wiki_id FROM part_ids p LEFT JOIN part_registry_links l ON l.part_id=p.id ORDER BY p.category, p.number""")]
+        return {"modules": list(module_catalog().values()), "parts": parts,
                 "ai_available": bool(os.environ.get("STUDIO_LLM_MODEL") and os.environ.get("STUDIO_LLM_BASE_URL"))}
     if segments[0] != "projects":
         raise RequestError("Unknown authoring endpoint.", 404)

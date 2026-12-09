@@ -10,7 +10,9 @@ let workshopAccount = null;
 let modules = [], contributionTasks = [], aiAvailable = false, project = null, draft = null;
 let collect = () => {}, dirty = false, busy = false, rawMode = false;
 
-const moduleInfo = () => modules.find(m => m.id === project.module_id);
+const moduleInfo = () => project.part
+  ? {title:'Master Part List', can_generate:false, workstreams:modules.find(m => m.id === 'ICHL-302').workstreams}
+  : modules.find(m => m.id === project.module_id);
 const endpoint = action => `/projects/${encodeURIComponent(project.id)}${action ? '/' + action : ''}`;
 const pretty = value => JSON.stringify(value, null, 2);
 function notice(message, isError = false) {
