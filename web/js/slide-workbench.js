@@ -88,6 +88,8 @@ $('link-form').onsubmit=e=>{e.preventDefault();run(async()=>{
     throw Error('Google did not return a public presentation. Choose a PowerPoint export below.');
   await openDeck(await res.blob(),link.source,link.page,id);
 });};
+$('link-form').inert = false;
+$('stock-form').inert = false;
 $('slide').onchange=()=>run(()=>loadSlide(++sequence));
 $('preview').onclick=()=>run(()=>{
   resetOutput();
