@@ -109,14 +109,19 @@ def test_skip_park_retract_and_wikitext(tmp_path):
 def test_wikitext_keeps_typed_text_inert():
     brief = wall()
     first = mb.queue(brief)[0]
-    mb.answer(brief, first["id"], "A frame.\n{{Delete}} [[Main Page|x]] </nowiki><script>alert(1)</script>", "Eve ]] {{X}}",
-              expert=False)
+    hostile = ("A frame.\n{{Delete}} [[Main Page|x]] </no</nowiki>wiki><script>alert(1)</script> "
+               "__NOTOC__ ~~~~ https://evil.example/x ''bold'' &#123;")
+    mb.answer(brief, first["id"], hostile, "Eve ]] {{X}} <b>", expert=False)
     text = mb.to_wikitext(brief)
-    body = text.replace("<nowiki>", "\x00").replace("</nowiki>", "\x01")
     import re
-    outside = re.sub("\x00[^\x01]*\x01", "", body)
-    assert "{{" not in outside and "[[" not in outside and "<script" not in outside
-    assert text.count("<nowiki>") == text.count("</nowiki>")
+    typed = [line for line in text.splitlines() if "Eve" in line or "A frame" in line]
+    assert typed
+    for line in typed:
+        body = line.split("'''", 2)[-1] if line.startswith("*") else line[1:]
+        body = body.replace("<small>", "").replace("</small>", "").replace(" ''(unconfirmed)''", "")
+        plain = re.sub(r"&#\d+;", "", body)
+        assert not re.search(r"[{}\[\]|<>~_'&;#]|://", plain), line
+    assert "&#60;script&#62;" in text and "&#38;&#35;123&#59;" in text
     assert all(line.startswith(("*", "#", "=", "'")) or not line for line in text.splitlines())
     bad = wall()
     bad["statements"][0]["sources"][0]["url"] = "javascript:alert(1)"

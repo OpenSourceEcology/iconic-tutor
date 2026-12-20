@@ -371,10 +371,17 @@ def coach_prompts(brief, family=None):
 URL = re.compile(r"https?://[^\s\[\]<>\"|{}]+")
 
 
+WIKI_ESCAPES = {ord(c): "&#%d;" % ord(c) for c in "&<>\"{}[]|'~_=*#:;!/"}
+
+
 def _wiki(text):
-    """Text typed by a person, made inert for a wiki page: no templates, links, tags or line breaks."""
-    text = re.sub(r"(?i)<\s*/?\s*nowiki[^>]*>", "", str(text))
-    return "<nowiki>" + re.sub(r"\s+", " ", text).strip() + "</nowiki>"
+    """Text typed by a person, made inert for a wiki page.
+
+    Every character that starts wiki or HTML markup becomes a numeric entity in one pass, so templates,
+    links, tags, magic words and bare addresses all show as plain text. Nothing is stripped, so
+    nothing can be reassembled from pieces.
+    """
+    return re.sub(r"\s+", " ", str(text)).strip().translate(WIKI_ESCAPES)
 
 
 def _cite(statement):
