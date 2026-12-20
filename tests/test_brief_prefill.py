@@ -225,3 +225,17 @@ def test_cli_runs_as_script(env):
     done = subprocess.run([sys.executable, str(SCRIPTS / "brief_prefill.py"), "packet", "ICHL-016"],
                           capture_output=True, text=True, env={**__import__("os").environ})
     assert done.returncode == 0 and "=== PAGE: Wall Framing ===" in done.stdout
+
+
+def test_a_statement_may_drop_a_number_but_never_add_one(env):
+    quote = "uses three 2x6 studs and two plates"
+    brief, report = bp.apply(ex(
+        page("parts", "One panel uses 3 studs and 2 plates, all 2x6.", quote),          # words count as numbers
+        page("parts", "The panel uses 2x6 studs spaced 24 inches apart.", quote),      # 24 is not in the quote
+        page("parts", "ICHL-015 panels in Seed Eco-Home 4 use 2x6 studs.", quote)))    # names are not measurements
+    assert report["accepted"] == 2
+    assert [(r["index"], r["reason"]) for r in report["rejected"]] == [
+        (1, "the text gives a number its quote does not: 24")]
+    assert not any("24 inches" in text for text in texts(brief))
+    assert bp.unsupported_numbers("Treads are 11-1/4 inches, risers 7 1/2.", "treads 11-¼”, risers 7½") == []
+    assert bp.unsupported_numbers("Rise is 7.5 inches.", "7.25” rise") == ["5"]

@@ -54,6 +54,29 @@ def quote_problem(quote):
     return None
 
 
+FRACTIONS = {"¼": "1/4", "½": "1/2", "¾": "3/4", "⅛": "1/8", "⅜": "3/8", "⅝": "5/8", "⅞": "7/8",
+             "⅓": "1/3", "⅔": "2/3", "⅕": "1/5", "⅙": "1/6"}
+NUMBER_WORDS = {"zero": "0", "one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6",
+                "seven": "7", "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12",
+                "single": "1", "double": "2", "doubled": "2", "pair": "2", "half": "2", "quarter": "4",
+                "first": "1", "second": "2", "third": "3"}
+# Names that carry a number but are not a measurement: module ids, house versions, deck and slide names.
+LABELS = re.compile(r"(?i)\b(?:ICHL-\d{3}|(?:SH|SEH|Seed Eco-Home|Build|Part|Doc|Deck|Step|Slide|Detail|Version|v)\s?\d+)\b")
+
+
+def _digits(text):
+    for mark, plain in FRACTIONS.items():
+        text = text.replace(mark, " " + plain + " ")
+    return re.findall(r"\d+", text)
+
+
+def unsupported_numbers(text, quote, title=""):
+    """Numbers the statement gives that its evidence does not. A paraphrase may drop a number, never add one."""
+    have = set(_digits(quote)) | set(_digits(title))
+    have |= {NUMBER_WORDS[w] for w in re.findall(r"[a-z]+", (quote + " " + title).lower()) if w in NUMBER_WORDS}
+    return [n for n in dict.fromkeys(_digits(LABELS.sub(" ", text))) if n not in have]
+
+
 def verify_quote(source_text, quote):
     if quote_problem(quote) or not isinstance(source_text, str):
         return False
@@ -271,6 +294,10 @@ def apply(extraction, corpus_root=None, existing=None):
                 continue
             if not verify_quote(record["text"], source["quote"]):
                 reject(i, "quote not found", field)
+                continue
+            extra = unsupported_numbers(text, source["quote"], record["title"])
+            if extra:
+                reject(i, "the text gives a number its quote does not: " + ", ".join(extra), field)
                 continue
             cite = {"title": record["title"], "url": record["url"], "quote": source["quote"],
                     "sha256": record["sha256"]}
