@@ -126,6 +126,8 @@ def validate(brief):
             for source in sources:
                 if not all(isinstance(source.get(k), str) and source[k].strip() for k in ("title", "url", "quote")):
                     out.append(where + " has a source without title, url and quote")
+                elif not URL.fullmatch(source["url"]):
+                    out.append(where + " has a source whose url is not a plain http(s) address")
         if row.get("status") == "expert" and not (row.get("by") and row.get("at")):
             out.append(where + " is an expert answer without a name and time")
     asked = set()
@@ -366,12 +368,23 @@ def coach_prompts(brief, family=None):
     return out
 
 
+URL = re.compile(r"https?://[^\s\[\]<>\"|{}]+")
+
+
+def _wiki(text):
+    """Text typed by a person, made inert for a wiki page: no templates, links, tags or line breaks."""
+    text = re.sub(r"(?i)<\s*/?\s*nowiki[^>]*>", "", str(text))
+    return "<nowiki>" + re.sub(r"\s+", " ", text).strip() + "</nowiki>"
+
+
 def _cite(statement):
     if statement["status"] == "expert":
-        return "%s, %s" % (statement["by"], statement["at"][:10])
+        return _wiki("%s, %s" % (statement["by"], statement["at"][:10]))
     if statement.get("sources"):
         first = statement["sources"][0]
-        return "[%s %s]" % (first["url"], first["title"])
+        if URL.fullmatch(first["url"]):
+            return "[%s %s]" % (first["url"], _wiki(first["title"]))
+        return _wiki(first["title"])
     return "draft, unconfirmed"
 
 
@@ -379,7 +392,7 @@ def to_wikitext(brief, family=None):
     """A section for the module's wiki page. Open questions are listed so readers can answer them."""
     grouped = by_field(brief, family)
     lines = ["== Module brief ==", "''What is known about %s, with the source of each statement. Generated %s.''"
-             % (brief["title"], brief["updated"][:10]), ""]
+             % (_wiki(brief["title"]), _wiki(brief["updated"][:10])), ""]
     for stream in STREAM_ORDER:
         rows = [(f, s) for f, spec in FIELDS.items() if spec["stream"] == stream for s in grouped[f]]
         if not rows:
@@ -387,11 +400,11 @@ def to_wikitext(brief, family=None):
         lines.append("=== %s ===" % ("Module" if stream == "module" else stream.capitalize()))
         for field, statement in rows:
             mark = "" if settled(statement) else " ''(unconfirmed)''"
-            lines.append("* '''%s:''' %s%s <small>(%s)</small>" % (FIELDS[field]["label"], statement["text"], mark, _cite(statement)))
+            lines.append("* '''%s:''' %s%s <small>(%s)</small>" % (FIELDS[field]["label"], _wiki(statement["text"]), mark, _cite(statement)))
         lines.append("")
     pending = queue(brief, family)
     if pending:
         lines.append("=== Open questions ===")
-        lines += ["# %s" % q["prompt"] for q in pending]
+        lines += ["# %s" % _wiki(q["prompt"]) for q in pending]
         lines.append("")
     return "\n".join(lines)

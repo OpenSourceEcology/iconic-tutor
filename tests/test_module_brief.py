@@ -104,3 +104,22 @@ def test_skip_park_retract_and_wikitext(tmp_path):
     mb.save(brief, tmp_path)
     assert mb.load("ICHL-015", tmp_path)["key"] == "ICHL-015"
     assert mb.validate({"format": mb.FORMAT, "key": "ICHL-15", "title": "x"}) == ["key must be ICHL-NNN or family:<slug>"]
+
+
+def test_wikitext_keeps_typed_text_inert():
+    brief = wall()
+    first = mb.queue(brief)[0]
+    mb.answer(brief, first["id"], "A frame.\n{{Delete}} [[Main Page|x]] </nowiki><script>alert(1)</script>", "Eve ]] {{X}}",
+              expert=False)
+    text = mb.to_wikitext(brief)
+    body = text.replace("<nowiki>", "\x00").replace("</nowiki>", "\x01")
+    import re
+    outside = re.sub("\x00[^\x01]*\x01", "", body)
+    assert "{{" not in outside and "[[" not in outside and "<script" not in outside
+    assert text.count("<nowiki>") == text.count("</nowiki>")
+    assert all(line.startswith(("*", "#", "=", "'")) or not line for line in text.splitlines())
+    bad = wall()
+    bad["statements"][0]["sources"][0]["url"] = "javascript:alert(1)"
+    assert any("http(s)" in problem for problem in mb.validate(bad))
+    bad["statements"][0]["sources"][0]["url"] = "https://x.org/a b]] {{T}}"
+    assert mb.validate(bad)
