@@ -34,12 +34,12 @@ def root():
 
 
 def families():
-    """families.json as {family key: {"key", "title", "members"}}. Missing file means no families."""
+    """families.json as {family key: {"key", "title", "why", "members"}}. Missing file means no families."""
     path = root() / "families.json"
     if not path.is_file():
         return {}
     rows = json.loads(path.read_text(encoding="utf-8")).get("families", [])
-    return {row["key"]: {"key": row["key"], "title": row.get("title") or row["key"],
+    return {row["key"]: {"key": row["key"], "title": row.get("title") or row["key"], "why": row.get("why") or "",
                          "members": list(row.get("members", []))} for row in rows}
 
 
@@ -71,7 +71,8 @@ def resolve(key, stored, committed, registry, groups):
     if module_brief.is_family(key):
         if key in groups:
             row = groups[key]
-            return module_brief.new_brief(key, row["title"], members=row["members"]), 0, False
+            titles = {k: v["title"] for k, v in registry.items()}
+            return module_brief.family_brief(row, titles), 0, False
         return None
     if key in registry:
         entry = registry[key]

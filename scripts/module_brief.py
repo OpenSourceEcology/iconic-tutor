@@ -72,6 +72,23 @@ def new_brief(key, title, *, scope="", family=None, members=(), registry_revisio
     return brief
 
 
+def family_brief(entry, titles=None):
+    """A family's starting brief from its families.json row.
+
+    The grouping itself is a proposal, so what the members share and which modules belong both start as
+    drafts. An expert confirms or corrects them before anything else is asked.
+    """
+    members = sorted(entry.get("members", []))
+    brief = new_brief(entry["key"], entry.get("title") or entry["key"], members=members)
+    if entry.get("why"):
+        add_statement(brief, "what", entry["why"], "draft")
+    if members:
+        names = ", ".join((titles or {}).get(member) or member for member in members)
+        add_statement(brief, "boundary", "These %d modules are built the same way and share their answers: %s."
+                      % (len(members), names), "draft")
+    return brief
+
+
 def load(key, root=None):
     path = path_for(key, root)
     if not path.is_file():
@@ -212,6 +229,7 @@ def by_field(brief, family=None):
 
 def queue(brief, family=None):
     """Open questions in asking order: disagreements, then the gaps that block contributors, then the rest.
+    On a family, whether the grouping is right comes before everything.
 
     A field with no statement and no stored question gets the standard question from the catalog.
     Family-level fields are asked on the family brief, so a module that belongs to a family skips them.
@@ -234,8 +252,14 @@ def queue(brief, family=None):
                          "prompt": spec["ask"], "why": spec["unlocks"], "about": [], "options": [],
                          "state": "open", "standard": True})
     order = list(FIELDS)
-    return sorted(rows, key=lambda q: (FIELDS[q["field"]]["priority"] if q["kind"] != "conflict" else 0,
-                                       KINDS.index(q["kind"]), order.index(q["field"])))
+    # A family's grouping is itself a proposal. Until it is confirmed, no other answer on the family means much.
+    grouping = is_family(brief["key"])
+
+    def rank(q):
+        if grouping and q["kind"] == "confirm" and q["field"] in ("what", "boundary"):
+            return -1
+        return 0 if q["kind"] == "conflict" else FIELDS[q["field"]]["priority"]
+    return sorted(rows, key=lambda q: (rank(q), KINDS.index(q["kind"]), order.index(q["field"])))
 
 
 def find_question(brief, question_id, family=None):

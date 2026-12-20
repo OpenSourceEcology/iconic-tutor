@@ -128,3 +128,16 @@ def test_wikitext_keeps_typed_text_inert():
     assert any("http(s)" in problem for problem in mb.validate(bad))
     bad["statements"][0]["sources"][0]["url"] = "https://x.org/a b]] {{T}}"
     assert mb.validate(bad)
+
+
+def test_a_family_starts_by_asking_whether_the_grouping_is_right():
+    entry = {"key": "family:stairs", "title": "Stairs", "why": "Stringers, treads and rails cut to one rise and run.",
+             "members": ["ICHL-197", "ICHL-022"]}
+    brief = mb.family_brief(entry, {"ICHL-022": "Stairs", "ICHL-197": "Stair Finish"})
+    assert mb.validate(brief) == [] and brief["members"] == ["ICHL-022", "ICHL-197"]
+    first, second = mb.queue(brief)[:2]
+    assert (first["kind"], first["field"], second["kind"], second["field"]) == ("confirm", "what", "confirm", "boundary")
+    assert "Stairs, Stair Finish" in second["prompt"]
+    assert mb.coverage(brief)["first_done"] == 0          # a proposal settles nothing
+    mb.answer(brief, first["id"], "Yes.", "Marcin Jakubowski")
+    assert mb.coverage(brief)["first_done"] == 1

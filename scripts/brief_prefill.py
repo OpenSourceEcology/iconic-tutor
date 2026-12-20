@@ -203,7 +203,7 @@ def starting_brief(key, families):
         entry = family_entry(key, families)
         if entry is None:
             raise mb.BriefError("%s is not in families.json." % key)
-        return mb.new_brief(key, entry.get("title") or key, members=entry.get("members", []))
+        return mb.family_brief(entry, {k: v.get("title") for k, v in registry().items()})
     entry = registry().get(key)
     if entry is None:
         raise mb.BriefError("%s is not in the housing library registry." % key)

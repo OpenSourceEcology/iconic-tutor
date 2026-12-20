@@ -396,7 +396,10 @@ def _brief_for(key):
         return brief
     if module_brief.is_family(key):
         row = _families().get(key)
-        return module_brief.new_brief(key, row.get("title") or key, members=row.get("members", [])) if row else None
+        if not row:
+            return None
+        import studio_authoring
+        return module_brief.family_brief(row, {k: v["title"] for k, v in studio_authoring.registry_entries().items()})
     import studio_authoring
     entry = studio_authoring.registry_entries().get(key)
     if not entry:
