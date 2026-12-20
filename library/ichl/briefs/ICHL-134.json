@@ -7,24 +7,26 @@
  "questions": [
   {
    "about": [
-    "s-ff74a119c3",
+    "s-3c4962b74a",
     "s-0d26188816"
    ],
    "field": "boundary",
-   "id": "q-28fc1af5d0",
+   "id": "q-e822d22446",
    "kind": "confirm",
    "options": [],
-   "prompt": "The in-floor plumbing slides are from SH6 and SH7 with a framed floor over a pump vault. Is the Framed Floor Plumbing Unit this openable-floor method, or a prefabricated floor frame that arrives with the plumbing locations built in?",
+   "prompt": "The slides describe cutting access panels into a framed floor to make it openable. Is the Framed Floor Plumbing Unit this openable-floor method, or a prefabricated floor frame that arrives with the plumbing locations built in?",
    "state": "open",
    "why": "The registry describes a prefabricated unit and the slides describe cutting access panels in an existing floor."
   },
   {
-   "about": [],
+   "about": [
+    "s-cd95024d84"
+   ],
    "field": "parts",
-   "id": "q-395075817d",
+   "id": "q-ae5d7fdb37",
    "kind": "gap",
    "options": [],
-   "prompt": "How many support blocks and access panels does one unit get? The slide shows 72 blocks for the whole SH6 floor.",
+   "prompt": "One slide inserts 72 support blocks for the whole floor. How many support blocks and access panels does one unit get?",
    "state": "open",
    "why": "The count is needed for the cut list and the bill of materials."
   }
@@ -47,7 +49,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-42753cb5df",
+   "id": "s-d7be6bc5d3",
    "sources": [
     {
      "quote": "SH7 in-floor plumbing for framed floor - concept with parts -",
@@ -57,25 +59,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page for rough plumbing points to the SH7 slide on in-floor plumbing for a framed floor, with parts, as the concept."
+   "text": "The Rough Plumbing wiki page links an SH7 slide on in-floor plumbing for a framed floor, a concept with parts."
   },
   {
    "field": "what",
-   "id": "s-ff74a119c3",
+   "id": "s-3c4962b74a",
    "sources": [
     {
-     "quote": "Plumbing Build 1 - Make Floor Openable\nCut OSB at",
+     "quote": "Plumbing Build 1 - Make Floor Openable\nCut OSB at          -          right next to walls or under walls as shown to remove floor OSB panels",
      "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
      "title": "SH7 Build Working Doc",
      "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
     }
    ],
    "status": "sourced",
-   "text": "The framed floor is made openable by cutting the floor OSB right next to or under walls so panels can be removed."
+   "text": "To make the floor openable, the OSB is cut right next to walls or under walls, as shown, to remove floor OSB panels."
   },
   {
    "field": "dimensions",
-   "id": "s-6f68062887",
+   "id": "s-1d99da6526",
    "sources": [
     {
      "quote": "Cut out required square access panel area in floor 4” larger than device in question",
@@ -85,21 +87,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Each square access panel opening in the floor is cut 4 inches larger than the device it serves."
+   "text": "The required square access panel area in the floor is cut out 4 inches larger than the device in question."
   },
   {
    "field": "parts",
-   "id": "s-f2b0cdb43b",
+   "id": "s-cd95024d84",
    "sources": [
     {
-     "quote": "Cut support blocks, about 6” long, from 2x6 lumber",
+     "quote": "Plumbing Build 2 - Add Support Blocks\nCut support blocks, about 6” long, from 2x6 lumber\nInsert 72 support blocks as shown. Screw OSB down from top to the top of each block",
      "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
      "title": "SH7 Build Working Doc",
      "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
     }
    ],
    "status": "sourced",
-   "text": "Support blocks about 6 inches long are cut from 2x6 lumber to support unsupported OSB edges around the openings."
+   "text": "Support blocks about 6 inches long are cut from 2x6 lumber; 72 are inserted as shown, and the OSB is screwed down from the top into each block."
   },
   {
    "field": "joints",
@@ -145,5 +147,5 @@
   }
  ],
  "title": "Framed Floor Plumbing Unit",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

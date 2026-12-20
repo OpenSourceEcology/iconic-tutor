@@ -19,20 +19,20 @@
  "questions": [
   {
    "about": [
-    "s-c34394c73c",
-    "s-73546767ef"
+    "s-ba209915e3",
+    "s-17392a3433"
    ],
    "field": "joints",
-   "id": "q-8128b46ba1",
+   "id": "q-678c863129",
    "kind": "confirm",
    "options": [],
-   "prompt": "Do we still use Decora Edge devices with ferrules and pigtails for every device in the finish electrical, or has that changed?",
+   "prompt": "The build notes use Leviton Decora Edge devices, with a ferrule for 14 and 12 gauge wire in adjacent slots and pigtails for continuing circuits. Is that still how we wire devices?",
    "state": "open",
    "why": "The note comes from a build notes slide and may predate later builds."
   },
   {
    "about": [
-    "s-cf3a74ee30"
+    "s-4ec8e4a04c"
    ],
    "field": "why",
    "id": "q-3cb9d8d758",
@@ -61,7 +61,7 @@
   },
   {
    "field": "why",
-   "id": "s-cf3a74ee30",
+   "id": "s-4ec8e4a04c",
    "sources": [
     {
      "quote": "Cost elimination for kinetic switching is $40-60/box, or $20-40 savings per box.",
@@ -71,25 +71,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Switching with kinetic (wireless) switches instead of wired ones saves about $20-40 per box, net of the extra parts and labor."
+   "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box."
   },
   {
    "field": "why",
-   "id": "s-8da9fc27b7",
+   "id": "s-1d1f691913",
    "sources": [
     {
-     "quote": "Extra wire - about 40’ extra wire  for main living room light, double  if made it 3 way - $20-40 savings",
+     "quote": "Here are the eliminated parts:\nSwitch Box - $3.3\nSwitch - $2.48\nSwitch cover - $1.29\nStaples - 30 cents @3 cent each\nExtra wire - about 40’ extra wire  for main living room light, double  if made it 3 way - $20-40 savings",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Wireless switching removes the switch box, switch, cover and about 40 feet of extra wire for the main living room light."
+   "text": "The parts kinetic switching eliminates are listed as the switch box, switch, switch cover, staples, and extra wire: about 40 feet for the main living room light, double if made 3-way."
   },
   {
    "field": "joints",
-   "id": "s-c34394c73c",
+   "id": "s-ba209915e3",
    "sources": [
     {
      "quote": "the Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots. For this, a ferrule is needed.",
@@ -99,11 +99,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The Decora Edge devices do not accept 14 and 12 gauge wire in adjacent slots, so a ferrule is needed on one of the wires."
+   "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed."
   },
   {
    "field": "joints",
-   "id": "s-73546767ef",
+   "id": "s-17392a3433",
    "sources": [
     {
      "quote": "Prepare pigtails - Leviton Decora Edge and others - prepare pigtails, either 3 or 5-slot for any continuing circuit.",
@@ -113,11 +113,11 @@
     }
    ],
    "status": "sourced",
-   "text": "For any continuing circuit, prepare 3-slot or 5-slot pigtails for the Decora Edge devices."
+   "text": "For Leviton Decora Edge and others, prepare pigtails, either 3 or 5-slot, for any continuing circuit."
   },
   {
    "field": "tools",
-   "id": "s-91d8f8321f",
+   "id": "s-70e8418f84",
    "sources": [
     {
      "quote": "Premap all kinetic switches. Set up a pairing station. Use a power strip + ga 10 wires. Saves you from walking up and down the ladder to pair",
@@ -127,11 +127,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Premap all kinetic switches and pair them at a pairing station made from a power strip and 10 gauge wires, so nobody walks up and down the ladder to pair."
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair."
   },
   {
    "field": "tools",
-   "id": "s-4182926686",
+   "id": "s-91803a56d3",
    "sources": [
     {
      "quote": "When in pairing mode - you can click on 2 clickers to pair 2 clickers to one controller in one shot.",
@@ -141,11 +141,11 @@
     }
    ],
    "status": "sourced",
-   "text": "When a receiver is in pairing mode, two clickers can be paired to one controller in one pass."
+   "text": "In pairing mode, you can click 2 clickers to pair both to one controller in one shot."
   },
   {
    "field": "why",
-   "id": "s-635c18c3cb",
+   "id": "s-2987563bbf",
    "sources": [
     {
      "quote": "Put devices in light boxes to simplify sourcing.",
@@ -155,9 +155,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Devices are put into the light boxes to simplify sourcing."
+   "text": "Put devices in light boxes to simplify sourcing."
   }
  ],
  "title": "Electrical finish, lighting and controls",
- "updated": "2026-12-20T21:02:01+00:00"
+ "updated": "2026-12-20T21:28:03+00:00"
 }

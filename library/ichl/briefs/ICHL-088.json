@@ -4,20 +4,7 @@
  "key": "ICHL-088",
  "members": [],
  "parking_lot": [],
- "questions": [
-  {
-   "about": [
-    "s-a9221ffff0"
-   ],
-   "field": "joints",
-   "id": "q-c069ca8a7d",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The slide first says the J-channel leaks water onto the drip cap, then says to perforate the bottom of the J-channel so water drains out. Is perforating the bottom the rule?",
-   "state": "open",
-   "why": "The water path decides whether the canopy leaks into the house."
-  }
- ],
+ "questions": [],
  "registry_revision": 339153,
  "statements": [
   {
@@ -36,7 +23,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-594c2957ef",
+   "id": "s-893766841d",
    "sources": [
     {
      "quote": "Canopy finish with drip cap and metal top",
@@ -46,7 +33,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki Canopy Finish page links the Build 3 slide: canopy finish with drip cap and metal top."
+   "text": "The Canopy Finish page links a build slide on canopy finish with drip cap and metal top."
   },
   {
    "field": "sequence",
@@ -81,7 +68,7 @@
    "id": "s-8571987afe",
    "sources": [
     {
-     "quote": "Drip cap is same length as slit",
+     "quote": "Drip cap is same length as slit\nJ-channel is same length as slit",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
@@ -106,47 +93,47 @@
   },
   {
    "field": "parts",
-   "id": "s-b12663db6d",
+   "id": "s-18effa689a",
    "sources": [
     {
-     "quote": "Steel Roofing- 21” long, 3 pcs",
+     "quote": "Canopy Frame + Trim\nMJ Tech Drawing\nCM CAD source\nCut List\n[2] 2x6 treated 109” (mid 54.5)\n[8] 2x6 treated 16”\n[5] 1x4 treated, 8’\n[1] 109” 1x6 treated\n\nSteel Roofing- 21” long, 3 pcs",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The canopy roof is steel roofing, three pieces 21 inches long."
+   "text": "The Canopy Frame + Trim cut list includes steel roofing, 21 inches long, 3 pieces."
   },
   {
    "field": "sequence",
-   "id": "s-462cb7e402",
+   "id": "s-bd069d067c",
    "sources": [
     {
-     "quote": "Add microtrim (15 min)",
+     "quote": "Add roof metal (30 min)\nCut and screw down\nAdd microtrim (15 min)\nGlue down",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "After the roof metal is cut and screwed down, microtrim is glued on (about 15 minutes)."
+   "text": "Roof metal is added, cut and screwed down (30 minutes), then microtrim is added and glued down (15 minutes)."
   },
   {
    "field": "parts",
-   "id": "s-e1092cfef6",
+   "id": "s-a100b4ff62",
    "sources": [
     {
-     "quote": "1x4 PVC trim",
+     "quote": "Canopy\nMJ Tech Drawing\nFrame\nFront Trim\n1x4 PVC trim",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Canopy front trim is 1x4 PVC."
+   "text": "On the canopy drawing, the front trim is labelled 1x4 PVC trim."
   }
  ],
  "title": "Canopy Finish",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

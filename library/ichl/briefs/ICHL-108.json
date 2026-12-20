@@ -6,12 +6,14 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-1568aa368e"
+   ],
    "field": "joints",
-   "id": "q-72b3624986",
+   "id": "q-8a4b61253f",
    "kind": "gap",
    "options": [],
-   "prompt": "The tap slides show a 4 inch service saddle on a 6 inch main. What saddle and tap size do we use for the service line, and who is allowed to make the tap?",
+   "prompt": "The tap slide shows a 4 inch service saddle for PVC pipe. What saddle and tap size do we use for the house service line?",
    "state": "open",
    "why": ""
   }
@@ -34,7 +36,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-3d55a80d9a",
+   "id": "s-5b19a8a494",
    "sources": [
     {
      "quote": "*Water tap to main pipe",
@@ -44,7 +46,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The Water Hookup page links a Build 5 slide section titled Water tap to main pipe."
+   "text": "The Water Hookup page links a slide on the water tap to the main pipe."
   },
   {
    "field": "joints",
@@ -62,19 +64,19 @@
   },
   {
    "field": "tools",
-   "id": "s-f0b41a9c8b",
+   "id": "s-2bccf4dd69",
    "sources": [
     {
-     "quote": "Dig water tap - 1 hour",
+     "quote": "Time Calculations\nTotal Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.\nDig 3’ deep line to power pole - 1 hr\nDig water tap - 1 hour",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Digging the water tap was estimated at 1 hour."
+   "text": "The dig time calculations list 1 hour to dig the water tap."
   }
  ],
  "title": "City Water Tap",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:13+00:00"
 }

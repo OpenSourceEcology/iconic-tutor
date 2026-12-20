@@ -11,12 +11,14 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-949b05cb9a"
+   ],
    "field": "parameters",
-   "id": "q-6566a92fff",
+   "id": "q-f8497b429d",
    "kind": "confirm",
    "options": [],
-   "prompt": "The sheet icon lists thicknesses of quarter, 7/16, half, three-quarter, 1, 1.5 and 2 inches, with a typo at the half-inch entry. Is that the full list we stock?",
+   "prompt": "The sheet icon lists thicknesses of quarter, 7/16, half, three-quarter, 1, 1.5 and 2 inches. Is that the full list we stock?",
    "state": "open",
    "why": "The list sets the allowed range for a sheet icon."
   }
@@ -39,7 +41,7 @@
   },
   {
    "field": "icon",
-   "id": "s-8b3f62b1b2",
+   "id": "s-e1e710db9f",
    "sources": [
     {
      "quote": "Create an SVG icon for parts, with text overlay for the parameters using standard formatting",
@@ -49,11 +51,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A part icon is an SVG with the parameters overlaid as text in a standard format."
+   "text": "The protocol's howto says to create an SVG icon for parts, with text overlay for the parameters using standard formatting."
   },
   {
    "field": "icon",
-   "id": "s-bf23684808",
+   "id": "s-338ceed574",
    "sources": [
     {
      "quote": "If it is a part, the icon schema should include sourcing, so parsing allows automated BOM generation",
@@ -63,11 +65,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A part's icon schema carries its sourcing so a BOM can be generated automatically."
+   "text": "For a part, the icon schema should include sourcing, so parsing allows automated BOM generation."
   },
   {
    "field": "icon",
-   "id": "s-e5fa8cfb3f",
+   "id": "s-80ab634578",
    "sources": [
     {
      "quote": "Icon : Produce an icon in SVG, 64x64 pixels",
@@ -77,11 +79,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The deck's icon specifications ask for an SVG icon 64x64 pixels."
+   "text": "An icon specification in the deck asks for an SVG icon, 64x64 pixels."
   },
   {
    "field": "parameters",
-   "id": "s-12000882fe",
+   "id": "s-60a371fc51",
    "sources": [
     {
      "quote": "2x Height -\n5.5” standard , range 1.5”-11.25”",
@@ -91,11 +93,11 @@
     }
    ],
    "status": "sourced",
-   "text": "On the 2x lumber icon the height is 5.5 inches by default and may range from 1.5 to 11.25 inches."
+   "text": "2x height is 5.5 inches standard, with a range of 1.5 to 11.25 inches."
   },
   {
    "field": "parameters",
-   "id": "s-6f34790688",
+   "id": "s-1703b1f1b3",
    "sources": [
     {
      "quote": "Lumber Type - 1x, 2x, 4x, 6x, 8x",
@@ -105,39 +107,39 @@
     }
    ],
    "status": "sourced",
-   "text": "On the 2x lumber icon the lumber type may be 1x, 2x, 4x, 6x or 8x."
+   "text": "A lumber type parameter lists 1x, 2x, 4x, 6x and 8x."
   },
   {
    "field": "parameters",
-   "id": "s-e72cb7bb09",
+   "id": "s-68b4cd8835",
    "sources": [
     {
-     "quote": "16” standard, range 3”-48”",
+     "quote": "Truss Height -\n16” standard, range 3”-48”",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "On the truss icon the height is 16 inches by default and may range from 3 to 48 inches."
+   "text": "Truss height is 16 inches standard, with a range of 3 to 48 inches."
   },
   {
    "field": "cuts",
-   "id": "s-04cc5354f3",
+   "id": "s-949b05cb9a",
    "sources": [
     {
-     "quote": "Size of platform compiles correctly to best pattern for materials usage - based on 4x8’ sheet standard.",
+     "quote": "Thickness - \n¼” 7/16”, 1/2:”,  ¾”. 1”, 1.5”, 2”.\nSimplified visual of the icon\n1\nNotes:\nInclude ⅛” gap between sheets or use tongue and groove material\nSize of platform compiles correctly to best pattern for materials usage - based on 4x8’ sheet standard.",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "On the OSB/ply/sheet icon the platform size is compiled to the best layout for the standard 4x8 foot sheet."
+   "text": "On the sheet icon slide, thickness is listed as 1/4, 7/16, 1/2, 3/4, 1, 1.5 and 2 inches, and platform size compiles to the best pattern for materials usage, based on the 4x8 foot sheet standard."
   },
   {
    "field": "field_sheet",
-   "id": "s-4aeac8458e",
+   "id": "s-d562d40203",
    "sources": [
     {
      "quote": "TEMPLATE DIAGRAM with numbers corresponding to steps 4 BUILD STEPS: Correspond to green numbers in diagram 5 - Icons or pictures of tools used",
@@ -147,9 +149,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The cheat sheet template has numbered build steps matching a template diagram, plus icons or pictures of the tools used."
+   "text": "An annotated template slide calls for a template diagram with numbers corresponding to the build steps, and icons or pictures of the tools used."
   }
  ],
  "title": "Reference lists",
- "updated": "2026-12-20T21:02:03+00:00"
+ "updated": "2026-12-20T21:28:05+00:00"
 }

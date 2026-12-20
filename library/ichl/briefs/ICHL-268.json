@@ -6,12 +6,14 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-619faaa1d3"
+   ],
    "field": "variants",
-   "id": "q-1cbd1a00e3",
+   "id": "q-e1d73b347d",
    "kind": "gap",
    "options": [],
-   "prompt": "Which roof joist system do we document for new builds: 2x12 joists with tapers, I-joists or trusses?",
+   "prompt": "The roof page lists a 2x12 joist roof with tapers for SH2-4, an I-truss roof for SH6 and a tapered truss roof for SH7. Which one do we document as roof joists for new builds?",
    "state": "open",
    "why": "The roof page lists three systems across different Seed Eco-Home builds."
   },
@@ -44,21 +46,21 @@
   },
   {
    "field": "variants",
-   "id": "s-2c75d5093c",
+   "id": "s-619faaa1d3",
    "sources": [
     {
-     "quote": "SH2-4 for 2x12 joist roof with tapers",
+     "quote": "*SH7 for tapered truss roof\n*SH6 for i-truss roof\n*SH2-4 for 2x12 joist roof with tapers",
      "sha256": "9a45289b74767786d90f3e7677ca4e0054e3968a07a78f0240a4a24b9fdbcff5",
      "title": "11 Roof",
      "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
     }
    ],
    "status": "sourced",
-   "text": "Seed Eco-Home 2 to 4 use a 2x12 joist roof with tapers."
+   "text": "The roof page's build doc list points to SH2-4 for the 2x12 joist roof with tapers, SH6 for the I-truss roof and SH7 for the tapered truss roof."
   },
   {
    "field": "dimensions",
-   "id": "s-e0a3c13a2f",
+   "id": "s-f91a447ea8",
    "sources": [
     {
      "quote": "Trellis starts right at header of windows for solid connection. Elsewhere, we have 16” OC joists.",
@@ -68,11 +70,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Roof joists are at 16 inch on center, except at the trellis near the window headers."
+   "text": "The trellis starts right at the header of the windows for a solid connection; elsewhere the joists are 16 inch on center."
   },
   {
    "field": "neighbors",
-   "id": "s-66793321f9",
+   "id": "s-7e3fbf5781",
    "sources": [
     {
      "quote": "Top OSB binds Roof Joists to tapered Roof Box",
@@ -82,7 +84,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The top OSB strip binds the roof joists to the tapered roof box."
+   "text": "The top OSB binds the roof joists to the tapered roof box."
   },
   {
    "field": "neighbors",
@@ -114,5 +116,5 @@
   }
  ],
  "title": "Roof Joists",
- "updated": "2026-12-20T21:02:20+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

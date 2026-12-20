@@ -20,22 +20,22 @@
   {
    "about": [],
    "field": "why",
-   "id": "q-429bc0ed32",
+   "id": "q-73533789ff",
    "kind": "gap",
    "options": [],
-   "prompt": "A slide asks Box height rationale? and leaves it open. Why are lights 12 inches and smoke alarms 8 inches from the top?",
+   "prompt": "What is the reason behind the electrical box heights on the walls?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-58e19bc55a"
+    "s-1c39029064"
    ],
    "field": "why",
-   "id": "q-18211c6931",
+   "id": "q-de644f2abe",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the half-inch beadboard crack still the accepted detail at the stair landing?",
+   "prompt": "Is the half-inch beadboard crack still the accepted detail at the landing?",
    "state": "open",
    "why": "It comes from one build deck."
   }
@@ -58,35 +58,35 @@
   },
   {
    "field": "what",
-   "id": "s-3c80e9f0b9",
+   "id": "s-0f22547e70",
    "sources": [
     {
-     "quote": "Also provide a design rationale so that the interface design becomes generative - extending the prescription to edge cases.",
+     "quote": "For all modules, define interfaces in build-sequence order and document them with a simple diagram. '''Also provide a design rationale so that the interface design becomes generative - extending the prescription to edge cases.",
      "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
      "title": "Iconic CAD Housing Library",
      "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
     }
    ],
    "status": "sourced",
-   "text": "A design rationale is written with each interface so the interface design extends to edge cases."
+   "text": "A strategy item for the library is to define interfaces for all modules in build-sequence order, and also provide a design rationale so the interface design becomes generative, extending the prescription to edge cases."
   },
   {
    "field": "why",
-   "id": "s-5ec26aadf0",
+   "id": "s-02701c90fe",
    "sources": [
     {
-     "quote": "You can build the shower plumbing into the wall panel, so wall modules already contain all the plumbing",
+     "quote": "MVP Bathroom - 5’x8’ Module\nLink\n \nDesign Rationale:\nFrom the builder’s perspective, this is the easiest to build:\nTub goes right in between walls. Tubs are 5’ standard.\nYou can build the shower plumbing into the wall panel, so wall modules already contain all the plumbing",
      "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
      "title": "Seed Eco-Home Design Guide",
      "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
     }
    ],
    "status": "sourced",
-   "text": "In the bathroom module the shower plumbing is built into the wall panel, so wall modules already contain all the plumbing."
+   "text": "The design rationale for the MVP 5 by 8 ft bathroom module says you can build the shower plumbing into the wall panel, so wall modules already contain all the plumbing."
   },
   {
    "field": "why",
-   "id": "s-f3cf849c4c",
+   "id": "s-263830ca1a",
    "sources": [
     {
      "quote": "Water supply and plumbing is all on one side, reducing plumbing lengths",
@@ -96,70 +96,70 @@
     }
    ],
    "status": "sourced",
-   "text": "Water supply and plumbing sit on one side of the bathroom to keep pipe runs short."
+   "text": "Water supply and plumbing are all on one side, which reduces plumbing lengths."
   },
   {
    "field": "why",
-   "id": "s-4ee4ff6024",
+   "id": "s-c6845a0aac",
    "sources": [
     {
-     "quote": "Separating interior and exterior aspect is useful for build",
+     "quote": "Design Rationale \nSeparating interior and exterior aspect is useful for build",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Interior and exterior parts of a penetration are separated because that is useful for the build."
+   "text": "A design rationale slide says separating the interior and exterior aspect is useful for the build."
   },
   {
    "field": "why",
-   "id": "s-78f9cdbe53",
+   "id": "s-85308f4f3c",
    "sources": [
     {
-     "quote": "Saves significantly on measurements - measurement consists of telescoping out to the correct width, even at angles",
+     "quote": "Design Rationale:\nFix on one side with nail\nTelescope out and lock (self-locking)\nTransfer over to a new sheet\n\nPoint:\nSaves significantly on measurements - measurement consists of telescoping out to the correct width, even at angles",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The garage beadboard jig telescopes to the needed width so measuring is replaced by transferring the width, even at angles."
+   "text": "A telescoping jig is fixed on one side with a nail, telescoped out and locked, then transferred to a new sheet; this saves significantly on measurement, because measuring is just telescoping out to the correct width, even at angles."
   },
   {
    "field": "why",
-   "id": "s-58e19bc55a",
+   "id": "s-1c39029064",
    "sources": [
     {
-     "quote": "½” crack. Why? BC underneath is Drywall = fireproof, covering crack.",
+     "quote": "Landing backs out against bottom of UC, symmetric with exterior wall UC\n½” crack. Why? BC underneath is Drywall = fireproof, covering crack. No crack in drywall, crack in beadboard. Works for fire.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "A half-inch crack in the beadboard at the landing is accepted because drywall behind it covers the crack for fire."
+   "text": "Where the landing backs out against the utility channel, a 1/2 inch crack in the beadboard is accepted because the drywall underneath is fireproof and covers it; there is no crack in the drywall, so it works for fire."
   },
   {
    "field": "why",
-   "id": "s-9f0815375c",
+   "id": "s-724ce1ffe3",
    "sources": [
     {
-     "quote": "Enables parallel, rapid builds and makes house building more accessible to more people",
+     "quote": "Modularity\nEnables parallel, rapid builds and makes house building more accessible to more people",
      "sha256": "6ec2de9dc6556a735bd743c65e4c08c9ec70a60bebd287e422933386cf9d7a51",
      "title": "BCC December - House Design Crash Course",
      "url": "https://docs.google.com/presentation/d/10BDtftOu9pa-JwrsC7xHm-0D1iRY3lHW61kk-oc1TjY"
     }
    ],
    "status": "sourced",
-   "text": "Modularity is a design priority because it enables parallel, rapid builds and makes house building accessible to more people."
+   "text": "Modularity enables parallel, rapid builds and makes house building more accessible to more people."
   },
   {
    "field": "why",
    "id": "s-5467d4b86e",
    "sources": [
     {
-     "quote": "Design rationale: make curves, not straight",
+     "quote": "Hardscape Concept\nDriveway\nDesign rationale: make curves, not straight",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
@@ -170,5 +170,5 @@
   }
  ],
  "title": "Design Rationale",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:10+00:00"
 }

@@ -7,27 +7,14 @@
  "questions": [
   {
    "about": [
-    "s-9bf24c2e22",
-    "s-46594e68cc"
+    "s-1be0df0e10",
+    "s-2345886805"
    ],
    "field": "parts",
-   "id": "q-4dca68e0f3",
+   "id": "q-34497e2bbd",
    "kind": "conflict",
    "options": [],
-   "prompt": "One checklist says 2x10 or 2x8 for the forms, the SH4 plan says 2x8 form with 2x4 support. Which form lumber do we specify?",
-   "state": "open",
-   "why": "The cut list and stake spacing depend on it."
-  },
-  {
-   "about": [
-    "s-88f2d50d54",
-    "s-09570a3b33"
-   ],
-   "field": "parts",
-   "id": "q-7a91a9cb02",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "Insulation in the forms is 1.5 inch in the Interface Design, 2 inch by 18 inch in the validation list. Which do we build?",
+   "prompt": "One slide says 1.5 inch insulation in the forms; the checklist asks for 2 inch by 18 inch. Which do we build?",
    "state": "open",
    "why": "It changes the form width and the vertical insulation purchase."
   },
@@ -60,21 +47,21 @@
   },
   {
    "field": "best_source",
-   "id": "s-b4b950a1a7",
+   "id": "s-9080ba6807",
    "sources": [
     {
-     "quote": "Page 18 - SH2 forms and digging. SH4 - P5.",
+     "quote": "Build Procedure - Slab\nPage 18 - SH2 forms and digging. SH4 - P5. \nP1 - squaring. For squaring a non-square of SH4 - P3\nP28 - rough plumbing\nP9 - Frost Protected Shallow Foundation",
      "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
      "title": "Foundation - Incremental Housing Construction Set",
      "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
     }
    ],
    "status": "sourced",
-   "text": "The Foundation page lists build pages for forms and digging in the SH2 and SH4 decks, with squaring, rough plumbing and the frost protected shallow foundation on separate pages."
+   "text": "The slab build procedure points to SH2 page 18 and SH4 P5 for forms and digging, P1 for squaring, P28 for rough plumbing and P9 for the frost protected shallow foundation."
   },
   {
    "field": "parts",
-   "id": "s-9bf24c2e22",
+   "id": "s-0e59731011",
    "sources": [
     {
      "quote": "Is 2x10 or 2x8 lumber used for the forms?",
@@ -84,11 +71,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The validation checklist asks for 2x10 or 2x8 lumber for the forms."
+   "text": "The forms checklist asks whether 2x10 or 2x8 lumber is used for the forms."
   },
   {
    "field": "parts",
-   "id": "s-46594e68cc",
+   "id": "s-0de55b8229",
    "sources": [
     {
      "quote": "According to this CAD, we use a 2x8 for the form, and 2x4 for the support.",
@@ -98,11 +85,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The SH4 build plan says the CAD uses a 2x8 for the form and a 2x4 for the support."
+   "text": "One build plan says the CAD uses a 2x8 for the form and a 2x4 for the support."
   },
   {
    "field": "parts",
-   "id": "s-88f2d50d54",
+   "id": "s-1be0df0e10",
    "sources": [
     {
      "quote": "Is 2”x18” insulation used inside the forms?",
@@ -112,21 +99,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The validation checklist asks for 2 inch by 18 inch insulation inside the forms."
+   "text": "The forms checklist asks whether 2 inch by 18 inch insulation is used inside the forms."
   },
   {
    "field": "parts",
-   "id": "s-09570a3b33",
+   "id": "s-2345886805",
    "sources": [
     {
-     "quote": "When doing the foundation forms, include 1.5” insulation and no overhang with framed floor directly above slab.",
+     "quote": "Interface Design - Slab Foundation to Ground\nWhen doing the foundation forms, include 1.5” insulation and no overhang with framed floor directly above slab.",
      "sha256": "bfb22bc265254f8f1839129bfc66c185a8146a7834d45a109dcc6f2e1ff4f224",
      "title": "SH4 Interface Design",
      "url": "https://docs.google.com/presentation/d/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08"
     }
    ],
    "status": "sourced",
-   "text": "The Interface Design page says to include 1.5 inch insulation in the forms with no overhang."
+   "text": "The slab-to-ground interface design says to include 1.5 inch insulation in the foundation forms, with no overhang and the framed floor directly above the slab."
   },
   {
    "field": "parts",
@@ -144,7 +131,7 @@
   },
   {
    "field": "parts",
-   "id": "s-5c19d93b0d",
+   "id": "s-af551eec7c",
    "sources": [
     {
      "quote": "Is rebar stock 20’ long?\nAre there chairs under the rebar?\nIs teh corner rebar an L with legs 24” long?",
@@ -154,11 +141,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Corner rebar is an L with 24 inch legs, and rebar stock is 20 feet long, set on chairs."
+   "text": "The forms checklist asks whether rebar stock is 20 feet long, whether there are chairs under the rebar, and whether the corner rebar is an L with 24 inch legs."
   },
   {
    "field": "joints",
-   "id": "s-dd886ee579",
+   "id": "s-69a6948fb4",
    "sources": [
     {
      "quote": "Are there ⅝” anchor bolts every 6’ and embedded 7” into concrete?",
@@ -168,11 +155,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Anchor bolts are 5/8 inch, every 6 feet, embedded 7 inches in the concrete."
+   "text": "The forms checklist asks whether there are 5/8 inch anchor bolts every 6 feet, embedded 7 inches into the concrete."
   },
   {
    "field": "dimensions",
-   "id": "s-f3e4a5a61e",
+   "id": "s-7476857e97",
    "sources": [
     {
      "quote": "Is there a minimum of 4” gravel on undisturbed soil?",
@@ -182,11 +169,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The slab checklist asks for a minimum of 4 inches of gravel on undisturbed soil."
+   "text": "The forms checklist asks whether there is a minimum of 4 inches of gravel on undisturbed soil."
   },
   {
    "field": "dimensions",
-   "id": "s-642991fde8",
+   "id": "s-becab845c4",
    "sources": [
     {
      "quote": "Dig rim for 18“ Frost Protected Shallow Foundation - 14” down for 4” gravel.",
@@ -196,7 +183,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The 18 inch frost protected rim is dug 14 inches down to leave room for 4 inches of gravel."
+   "text": "The rim for the 18 inch frost protected shallow foundation is dug 14 inches down, for 4 inches of gravel."
   },
   {
    "field": "sequence",
@@ -228,21 +215,21 @@
   },
   {
    "field": "mistakes",
-   "id": "s-e8fe421379",
+   "id": "s-1aff249110",
    "sources": [
     {
-     "quote": "Dig footer with machine from inside. Don’t forget plumbing trench",
+     "quote": "Leave forms out at front of garage for entry of machines\nDig footer with machine from inside. Don’t forget plumbing trench",
      "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
      "title": "Maysville SH4 Working Doc",
      "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
     }
    ],
    "status": "sourced",
-   "text": "Forms are left open at the front of the garage so machines can enter, and the plumbing trench must not be forgotten."
+   "text": "Forms are left out at the front of the garage so machines can enter, the footer is dug by machine from inside, and the plumbing trench must not be forgotten."
   },
   {
    "field": "checks",
-   "id": "s-57f7dad4f4",
+   "id": "s-119fc8a0b2",
    "sources": [
     {
      "quote": "Do we have supports, long horizontal and to the top, every 3’?",
@@ -252,9 +239,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Form supports run long horizontal and to the top every 3 feet."
+   "text": "The forms checklist asks whether there are supports, long horizontal and to the top, every 3 feet."
   }
  ],
  "title": "Slab Foundation Forms",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

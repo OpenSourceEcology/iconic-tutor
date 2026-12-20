@@ -11,13 +11,13 @@
  "questions": [
   {
    "about": [
-    "s-96a4c62cba"
+    "s-c3a683bcb4"
    ],
    "field": "parameters",
-   "id": "q-cd710ebc62",
+   "id": "q-ffa5c4af98",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the rule of 160 square feet of roof per square inch of downspout the one we size every gutter by, wood or vinyl?",
+   "prompt": "The downspout table gives 160 square feet of roof per square inch of downspout. Do we size every gutter's downspouts by that rule?",
    "state": "open",
    "why": "It sets the downspout size for every gutter in the family."
   }
@@ -40,7 +40,7 @@
   },
   {
    "field": "parameters",
-   "id": "s-96a4c62cba",
+   "id": "s-c3a683bcb4",
    "sources": [
     {
      "quote": "Downspout Table: 160 sq ft of roof /sq in of downspout. 2.5” square downspout handles 1000 sf of roof",
@@ -50,7 +50,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A downspout is sized at 160 sq ft of roof per square inch of downspout; a 2.5 inch square downspout handles 1000 sf of roof."
+   "text": "The downspout table gives 160 sq ft of roof per square inch of downspout; a 2.5 inch square downspout handles 1000 sf of roof."
   },
   {
    "field": "drawing",
@@ -68,5 +68,5 @@
   }
  ],
  "title": "Gutters and downspouts",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:04+00:00"
 }

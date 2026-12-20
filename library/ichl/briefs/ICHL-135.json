@@ -7,27 +7,27 @@
  "questions": [
   {
    "about": [
-    "s-cc3c4f5a7e",
-    "s-e92de6ab89",
-    "s-2f88018d0a"
+    "s-10acfba607",
+    "s-716d370383",
+    "s-f1f076194f"
    ],
    "field": "dimensions",
-   "id": "q-8f6a7b08d4",
+   "id": "q-32d63f2116",
    "kind": "conflict",
    "options": [],
-   "prompt": "Where is the tub overflow: 13.5 inches up, about 15.5 inches above the floor, or 19 inches? All three appear in the SH4 deck.",
+   "prompt": "The slides give the overflow as 13.5 inches up, about 15.5 inches above the floor, and 19. Which is right, or are they measured from different points?",
    "state": "open",
    "why": "The overflow height sets where the drain kit and the access cutout sit."
   },
   {
    "about": [
-    "s-b4f67a1f76"
+    "s-b728430086"
    ],
    "field": "parts",
-   "id": "q-8f41b79d7b",
+   "id": "q-0db96cc744",
    "kind": "confirm",
    "options": [],
-   "prompt": "The Build 4 floor 2 shower slide says it is reference only and not for future builds, and points to a Westbrass Tip-Toe bath waste rework. Is that kit the drain we buy now?",
+   "prompt": "The floor 2 shower drain slide is marked reference only, not as built, and not for future builds. What drain do we build now instead?",
    "state": "open",
    "why": "The older slide may be outdated."
   }
@@ -64,17 +64,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-35c7c53065",
+   "id": "s-f22a7c8885",
    "sources": [
     {
-     "quote": "Drill 4” hole thru floor for PVC elbow\nPVC glue all, with elbow going straight down\nInsert 2 slip joints\nAttach to tub",
+     "quote": "11. Floor 2 shower\n11\nVerify fit to Tub Drain Kit when shopping\nWasher goes on top of tub\n\nInstructions:\nDrill 4” hole thru floor for PVC elbow\nPVC glue all, with elbow going straight down\nInsert 2 slip joints\nAttach to tub",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The second floor shower drain is built by drilling a 4 inch hole through the floor for the PVC elbow, gluing all with the elbow going straight down, inserting 2 slip joints and attaching to the tub."
+   "text": "Floor 2 shower instructions: drill a 4 inch hole through the floor for the PVC elbow, PVC glue all with the elbow going straight down, insert 2 slip joints, attach to the tub."
   },
   {
    "field": "joints",
@@ -92,21 +92,21 @@
   },
   {
    "field": "dimensions",
-   "id": "s-cc3c4f5a7e",
+   "id": "s-10acfba607",
    "sources": [
     {
-     "quote": "Overflow is 13.5” up.",
+     "quote": "Tub Overflow and Supply Lines\n\n\nOverflow is 13.5” up.",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "The tub overflow is 13.5 inches up in the SH4 review."
+   "text": "On the tub overflow and supply lines slide, the overflow is 13.5 inches up."
   },
   {
    "field": "dimensions",
-   "id": "s-e92de6ab89",
+   "id": "s-716d370383",
    "sources": [
     {
      "quote": "Shower Overflow height: cutout already present in tub-shower, about 15.5” above floor",
@@ -116,39 +116,39 @@
     }
    ],
    "status": "sourced",
-   "text": "The cutout already present in the tub-shower puts the shower overflow about 15.5 inches above the floor."
+   "text": "Shower overflow height: the cutout already present in the tub-shower is about 15.5 inches above the floor."
   },
   {
    "field": "dimensions",
-   "id": "s-2f88018d0a",
+   "id": "s-f1f076194f",
    "sources": [
     {
-     "quote": "Height - 19 for overflow",
+     "quote": "Shower Kit Tolerancing\nBasics: \nHeight - 19 for overflow\nAbout 19” for rim",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "A third slide says the height for the overflow is 19 inches."
+   "text": "Another shower kit tolerancing slide gives height 19 for the overflow and about 19 inches for the rim."
   },
   {
    "field": "dimensions",
-   "id": "s-dc5fefa056",
+   "id": "s-8db2bb5fe1",
    "sources": [
     {
-     "quote": "Drain is 4” above floor, about 8” back from envelope of tub",
+     "quote": "Shower Overflow height: cutout already present in tub-shower, about 15.5” above floor\nDrain is 4” above floor, about 8” back from envelope of tub",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "The shower drain is 4 inches above the floor and about 8 inches back from the envelope of the tub."
+   "text": "In the tub-shower, the drain is 4 inches above the floor, about 8 inches back from the envelope of the tub."
   },
   {
    "field": "why",
-   "id": "s-22cfb3a5b6",
+   "id": "s-86feda97c3",
    "sources": [
     {
      "quote": "Design was modified slightly from this. Goal is to use solid fittings as code requires solid pvc when drain is concealed",
@@ -158,37 +158,37 @@
     }
    ],
    "status": "sourced",
-   "text": "The drain assembly shown for floor 2 was modified so that solid fittings are used, since code requires solid PVC when the drain is concealed."
+   "text": "The linked design was modified slightly; the goal is to use solid fittings, as code requires solid PVC when the drain is concealed."
   },
   {
    "field": "mistakes",
-   "id": "s-529c6acaf6",
+   "id": "s-d44b841f9b",
    "sources": [
     {
-     "quote": "Thread tape between shoe and strainer (‘tub basket’)\nThis has the effect of sealing leaks from the top, even if there are leaks at the shoe gasket",
+     "quote": "Solution for a busted bottom gasket: \nTop gasket is tight\nThread tape between shoe and strainer (‘tub basket’)\nThis has the effect of sealing leaks from the top, even if there are leaks at the shoe gasket",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Thread tape between the tub drain shoe and strainer seals leaks from the top even if the shoe gasket leaks."
+   "text": "As a fix for a busted bottom gasket, thread tape between the drain shoe and strainer (tub basket) seals leaks from the top even if the shoe gasket leaks."
   },
   {
    "field": "parts",
-   "id": "s-b4f67a1f76",
+   "id": "s-b728430086",
    "sources": [
     {
-     "quote": "Reference only, not as built.",
+     "quote": "11. Floor 2 shower\n11\nVerify fit to Tub Drain Kit when shopping\nWasher goes on top of tub\n\nInstructions:\nDrill 4” hole thru floor for PVC elbow\nPVC glue all, with elbow going straight down\nInsert 2 slip joints\nAttach to tub\nDrain Washer goes on top of tub\nOverflow gasket goes outside of tub\nReference only, not as built. \n3.56”x3.56”\n5.8”x5.8”\nnot future builds",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The Build 4 shower drain slide is marked reference only, not as built."
+   "text": "The floor 2 shower slide is marked reference only, not as built, and not for future builds."
   }
  ],
  "title": "Framed Floor Shower Drain Assembly",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

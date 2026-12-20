@@ -6,26 +6,12 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [
-    "s-fceeabaa7c",
-    "s-c16d944175",
-    "s-510efffa8e"
-   ],
-   "field": "parts",
-   "id": "q-278ff138ae",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "Build 3 shows the rod conduit as 1/2 inch and Build 5 uses 3/4 inch because 1/2 is not available locally. Is 3/4 inch the final size?",
-   "state": "open",
-   "why": "The conduit and clamp sizes in the parts list depend on it."
-  },
-  {
    "about": [],
    "field": "parts",
-   "id": "q-a87dd82328",
+   "id": "q-4d8f872d0c",
    "kind": "gap",
    "options": [],
-   "prompt": "What are the ground rod's length, diameter and material, and how deep does it go?",
+   "prompt": "What length, diameter and material is the ground rod?",
    "state": "open",
    "why": "No source gives rod size, and the cut list and bill of materials need it."
   }
@@ -48,17 +34,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-cfb570e686",
+   "id": "s-e52f657bf7",
    "sources": [
     {
-     "quote": "Punch in ground rod with rotary hammer under the meter base, using the hammer function.",
+     "quote": "Punch in ground rod with rotary hammer under the meter base, using the hammer function. Punch in another rod  for the main panel.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The ground rod is punched in under the meter base with a rotary hammer in hammer mode."
+   "text": "The ground rod is punched in under the meter base with a rotary hammer, using the hammer function, and another rod is punched in for the main panel."
   },
   {
    "field": "tools",
@@ -90,7 +76,7 @@
   },
   {
    "field": "parts",
-   "id": "s-fceeabaa7c",
+   "id": "s-65780821c9",
    "sources": [
     {
      "quote": "Prepare 3/4“ conduit, 50” long for the ground rod with clamp",
@@ -100,11 +86,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Each rod's conduit is 3/4 inch, 50 inches long, with a clamp, in the Build 5 instructions."
+   "text": "The Build 5 instructions prepare 3/4 inch conduit, 50 inches long, for the ground rod, with clamp."
   },
   {
    "field": "parts",
-   "id": "s-c16d944175",
+   "id": "s-d7164a817c",
    "sources": [
     {
      "quote": "Ground Rod. ½” conduit terminates underground.",
@@ -114,11 +100,11 @@
     }
    ],
    "status": "sourced",
-   "text": "An earlier drawing shows the rod conduit as 1/2 inch, ending underground."
+   "text": "The Build 3 deck says the ground rod's 1/2 inch conduit terminates underground."
   },
   {
    "field": "why",
-   "id": "s-510efffa8e",
+   "id": "s-b243ed8593",
    "sources": [
     {
      "quote": "¾” because ½” is not sourceable locally",
@@ -128,7 +114,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The conduit moved to 3/4 inch because 1/2 inch cannot be bought locally."
+   "text": "In Build 5, 3/4 inch is used because 1/2 inch is not sourceable locally."
   },
   {
    "field": "dimensions",
@@ -146,7 +132,7 @@
   },
   {
    "field": "checks",
-   "id": "s-b352cc6b26",
+   "id": "s-4478f9910c",
    "sources": [
     {
      "quote": "2 grounds connected, ground clamp tight. Clamps even.",
@@ -156,7 +142,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Before power from the pole, both grounds must be connected with tight, even clamps."
+   "text": "A check list says: 2 grounds connected, ground clamp tight, clamps even."
   },
   {
    "field": "neighbors",
@@ -174,5 +160,5 @@
   }
  ],
  "title": "Ground Rod",
- "updated": "2026-12-20T21:02:20+00:00"
+ "updated": "2026-12-20T21:28:23+00:00"
 }

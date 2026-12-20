@@ -7,56 +7,54 @@
  "questions": [
   {
    "about": [
-    "s-047c2b60a8",
-    "s-1cbff099c5",
-    "s-dec7749f1d"
+    "s-5d865ca28e",
+    "s-80714a5411",
+    "s-60a45cfa3c"
    ],
    "field": "parts",
-   "id": "q-faa6bbc48d",
+   "id": "q-c8c4728151",
    "kind": "conflict",
    "options": [],
-   "prompt": "One instruction cuts 56 inches of 4/0 and 28 inches of 2/2/4; another uses 70 inches and 34 inches. Which lengths do we build?",
+   "prompt": "The panel build instructions use 70 inches of 4/0 feed and 34 inches of 2/2/4; the vBOM build order preassembles with 56 inches of 4/0 and 28 inches of 2/2/4. Which lengths should new builds cut?",
    "state": "open",
    "why": "The wire lengths in the parts list and cut list depend on it."
   },
   {
    "about": [
-    "s-aba4c96efa",
-    "s-851a802129",
-    "s-dec7749f1d"
+    "s-e61faf5211",
+    "s-71757ac92c",
+    "s-60a45cfa3c"
    ],
    "field": "dimensions",
-   "id": "q-f148fb98bd",
+   "id": "q-97333cc027",
    "kind": "conflict",
    "options": [],
-   "prompt": "The main panel ground wire is 7.5 ft in one instruction, 6 ft 6 in in the cheat sheet, and a 5 ft roll in another. What length do we cut?",
+   "prompt": "The main panel ground wire is 7.5 feet in one instruction, 6 feet 6 inches in another, and a 5 foot roll in the vBOM build order. What length do we cut?",
    "state": "open",
    "why": "The ground wire needs one length on the bill of materials."
   },
   {
    "about": [
-    "s-77a630aed9",
-    "s-387c9d4e40"
+    "s-91f66a10e6",
+    "s-b22f3f5545"
    ],
    "field": "parts",
-   "id": "q-cd0dea9552",
+   "id": "q-dd19fc3be1",
    "kind": "conflict",
    "options": [],
-   "prompt": "The on-demand heater is a 60A feed in Build 3, and a 70A breaker with 6/2 wire per the heater manual in Build 5. Which breaker and wire do we use?",
+   "prompt": "Build 3 lists a 60A feed to the water heater, while a Build 5 note says the installation manual calls for 6/2 wire and a 70A breaker. Which should new builds use?",
    "state": "open",
-   "why": "The breaker is one of the three in the main panel."
+   "why": "The two builds give different feeds."
   },
   {
-   "about": [
-    "s-afc99f81d3"
-   ],
+   "about": [],
    "field": "parts",
-   "id": "q-cae2b3af36",
-   "kind": "confirm",
+   "id": "q-d2c66e89da",
+   "kind": "gap",
    "options": [],
-   "prompt": "Is the Square D Homeline 200A outdoor panel the one we install, with a 100A main feeding the transfer switch?",
+   "prompt": "Which main breaker panel do we install: make, model and amp rating?",
    "state": "open",
-   "why": "Build 3 links it throughout, but no slide says it was chosen."
+   "why": "No slide states which panel was chosen."
   }
  ],
  "registry_revision": 339153,
@@ -77,147 +75,133 @@
   },
   {
    "field": "best_source",
-   "id": "s-cd446e8516",
+   "id": "s-491373856f",
    "sources": [
     {
-     "quote": "Main build instructions",
+     "quote": "*Main build instructions [https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
      "sha256": "d7f901c07799a235aac94e1a876c065dff8d9a72a279f7f2e323391fb197646b",
      "title": "Main Breaker Panel Submodule",
      "url": "https://wiki.opensourceecology.org/wiki/Main_Breaker_Panel_Submodule"
     }
    ],
    "status": "sourced",
-   "text": "The Main Breaker Panel page links a Build 5 slide of main build instructions."
+   "text": "The Main Breaker Panel page links the main build instructions slide."
   },
   {
    "field": "parts",
-   "id": "s-047c2b60a8",
+   "id": "s-5d865ca28e",
    "sources": [
     {
-     "quote": "70” of 4/0-4/0-2/0 wire",
+     "quote": " 1 Main Breaker Panel  Build Instructions - 2 \nProcedure:\n\n(Continued)\nInstall Terminal Covers\nInstall Feed\n70” of 4/0-4/0-2/0  wire",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The service feed is 70 inches of 4/0-4/0-2/0 wire."
+   "text": "The Main Breaker Panel build instructions install the feed with 70 inches of 4/0-4/0-2/0 wire."
   },
   {
    "field": "parts",
-   "id": "s-1cbff099c5",
+   "id": "s-80714a5411",
    "sources": [
     {
-     "quote": "100A breaker with 34” of 2/2/4 Al going to transfer switch.",
+     "quote": " 1 Main Breaker Panel  Build Instructions - 2 \nProcedure:\n\n(Continued)\nInstall Terminal Covers\nInstall Feed\n70” of 4/0-4/0-2/0  wire\nInstall Breakers:\n100A breaker with 34” of 2/2/4 Al going to transfer switch.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The 100A breaker carries 34 inches of 2/2/4 aluminum to the transfer switch."
+   "text": "The same instructions give the 100A breaker 34 inches of 2/2/4 aluminum going to the transfer switch."
   },
   {
    "field": "parts",
-   "id": "s-dec7749f1d",
+   "id": "s-60a45cfa3c",
    "sources": [
     {
-     "quote": "Preassemble main panel with 56” 4/0 , 28” 2/2/4 , and 5’ roll of 6 ga ground",
+     "quote": "Main Panel + Meter Base vBOM\n6” sticks out after conduit. 5’ total.\n56” \nBuild Order:\nPreassemble main panel with 56” 4/0 , 28” 2/2/4 , and 5’ roll of 6 ga ground",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "An alternate instruction preassembles the panel with 56 inches of 4/0, 28 inches of 2/2/4 and a 5 ft roll of 6 ga ground."
-  },
-  {
-   "field": "parts",
-   "id": "s-afc99f81d3",
-   "sources": [
-    {
-     "quote": "Square-D-Homeline-200-Amp-8-Space-16-Circuit-Outdoor-Main-Breaker-Load-Center-with-Feed-Thru-Lug-HOM816M200PFTRB",
-     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
-     "title": "Build 3",
-     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
-    }
-   ],
-   "status": "sourced",
-   "text": "A Square D Homeline 200A outdoor main breaker load center with feed-thru lug, HOM816M200PFTRB, is linked repeatedly in Build 3."
+   "text": "The Main Panel + Meter Base vBOM build order preassembles the main panel with 56 inches of 4/0, 28 inches of 2/2/4 and a 5 foot roll of 6 ga ground."
   },
   {
    "field": "dimensions",
-   "id": "s-aba4c96efa",
+   "id": "s-e61faf5211",
    "sources": [
     {
-     "quote": "Use 7.5’ of 6 ga ground, send pigtail out bottom",
+     "quote": "Open  2” conduit knockout (2.375”) on left side of main panel (matches the knockout in meter base)\nKnock out ½” knockout on bottom  as shown\nKnock out bottom-rear-left knockout for power feed to house\nPunch out 2 top hang holes\nDrill - 10” from bottom - 2 more screw holes\nAttach 2” fittings to box\nAttach ground fitting + nut. Use 7.5’ of 6 ga ground, send pigtail out bottom",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "One instruction uses 7.5 ft of 6 ga ground for the main panel."
+   "text": "While preparing the main panel box, one instruction uses 7.5 feet of 6 ga ground and sends the pigtail out the bottom."
   },
   {
    "field": "dimensions",
-   "id": "s-851a802129",
+   "id": "s-71757ac92c",
    "sources": [
     {
-     "quote": "Attach the 6’6” of ground wire to ground bus (top left of breaker panel).",
+     "quote": "Do the ground wire for the main panel. Attach the 6’6” of ground wire to ground bus (top left of breaker panel). Use 50” conduit.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The cheat sheet attaches 6 ft 6 in of ground wire to the ground bus."
+   "text": "Another instruction does the main panel ground wire as 6 feet 6 inches attached to the ground bus, top left of the breaker panel, in 50 inch conduit."
   },
   {
    "field": "sequence",
-   "id": "s-1b3abfee36",
+   "id": "s-a48884ed71",
    "sources": [
     {
-     "quote": "Mount main panel (before base, through hole)",
+     "quote": "Mount main panel (before base, through hole)\nMark hole location on vinyl. Use drill probe to poke through wall + verify no lumber in the way. \nDrill 2” through vinyl. Drill 2.75” exterior sheathing hole from inside. \nLift up vinyl, insert the fitting under the vinyl so the 2” threads poke through\nMount meter base, slipping the fitting into base",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The main panel is mounted before the meter base, through the hole."
+   "text": "Mount the main panel before the meter base, through the hole; then mount the meter base, slipping the fitting into it."
   },
   {
    "field": "checks",
-   "id": "s-d45525526c",
+   "id": "s-869ebe9d58",
    "sources": [
     {
-     "quote": "3 breakers present in main panel: 100, 70, 30A",
+     "quote": "QC before power from pole:\nMounting:  boxes mounted stiff - try to move them\nTorques correct: 375 in lb torque on neutrals in Meter Base + Panel\n25+ in lb torque on individual wires + ground\n50 in lb on main ground\nBonding jumper installed, 20 in lb torque.\n3 breakers present in main panel: 100, 70, 30A",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The main panel must hold three breakers, 100, 70 and 30A."
+   "text": "The QC check before power from the pole includes 3 breakers present in the main panel: 100, 70 and 30A."
   },
   {
    "field": "checks",
-   "id": "s-ead05141ab",
+   "id": "s-948ef3aaac",
    "sources": [
     {
-     "quote": "Bonding jumper installed, 20 in lb torque.",
+     "quote": "QC before power from pole:\nMounting:  boxes mounted stiff - try to move them\nTorques correct: 375 in lb torque on neutrals in Meter Base + Panel\n25+ in lb torque on individual wires + ground\n50 in lb on main ground\nBonding jumper installed, 20 in lb torque.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The bonding jumper is torqued to 20 in lb."
+   "text": "The QC check before power from the pole includes the bonding jumper installed at 20 in lb torque."
   },
   {
    "field": "mistakes",
-   "id": "s-897228d844",
+   "id": "s-8f025740f1",
    "sources": [
     {
      "quote": "Pre-Bend them into general shape, as they are harder to bend once installed and box is in the way",
@@ -227,25 +211,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Feed wires are pre-bent on the bench because they are hard to bend once the box is in the way."
+   "text": "Pre-bend the wires into general shape, as they are harder to bend once installed and the box is in the way."
   },
   {
    "field": "mistakes",
-   "id": "s-be4e4c26a2",
+   "id": "s-0c7ff60d14",
    "sources": [
     {
-     "quote": "Fit of 2.375 knockout for 2” conduit will be tight",
+     "quote": "Fit of 2.375 knockout for 2” conduit will be tight\nTest it on the box",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The 2.375 inch knockout is a tight fit for 2 inch conduit and should be test-fitted."
+   "text": "The fit of the 2.375 inch knockout for 2 inch conduit will be tight; test it on the box."
   },
   {
    "field": "materials",
-   "id": "s-4abac461b3",
+   "id": "s-7cda54b2cc",
    "sources": [
     {
      "quote": "100A PoN breaker - 240V - $60",
@@ -255,11 +239,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The 100A breaker costs about $60."
+   "text": "A 100A PoN breaker, 240V, is listed at $60."
   },
   {
    "field": "materials",
-   "id": "s-fad3caff8d",
+   "id": "s-f22923829f",
    "sources": [
     {
      "quote": "70A PoN breaker - 240V - $30",
@@ -269,11 +253,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The 70A breaker costs about $30."
+   "text": "A 70A PoN breaker, 240V, is listed at $30."
   },
   {
    "field": "materials",
-   "id": "s-69efa44bed",
+   "id": "s-c8b48bf4d0",
    "sources": [
     {
      "quote": "30A PoN Breaker - 240V - $20",
@@ -283,11 +267,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The 30A 240V breaker costs about $20."
+   "text": "A 30A PoN breaker, 240V, is listed at $20."
   },
   {
    "field": "parts",
-   "id": "s-77a630aed9",
+   "id": "s-91f66a10e6",
    "sources": [
     {
      "quote": "60A feed to water heater",
@@ -297,23 +281,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Build 3 shows a 60A feed to the water heater."
+   "text": "The Build 3 deck lists a 60A feed to the water heater."
   },
   {
    "field": "parts",
-   "id": "s-387c9d4e40",
+   "id": "s-b22f3f5545",
    "sources": [
     {
-     "quote": "Controversy: installation manual says explicitly, 6/2 wire and 70A breaker.",
+     "quote": "Wire hole through wall allows simple wiring using built-in junction box of the heater\nNot needed as we can go directly through wall into heater junction clamp\nSubpanel\nMain panel\nControversy: installation manual says explicitly, 6/2 wire and 70A breaker.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Build 5 notes the heater manual explicitly calls for 6/2 wire and a 70A breaker."
+   "text": "A Build 5 note on the heater wiring, marked Controversy, says the installation manual explicitly calls for 6/2 wire and a 70A breaker."
   }
  ],
  "title": "Main Breaker Panel Submodule",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:12+00:00"
 }

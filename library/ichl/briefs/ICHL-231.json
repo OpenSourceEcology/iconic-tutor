@@ -7,13 +7,14 @@
  "questions": [
   {
    "about": [
-    "s-73fa12db2f"
+    "s-dd66e0a8b3",
+    "s-6e1946c816"
    ],
    "field": "variants",
-   "id": "q-c7aaa69a16",
+   "id": "q-4afc82addb",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the 20A oven the one we build, or has it been replaced?",
+   "prompt": "Build 6 shows a 20 amp oven that fits in a cabinet, and Build 8 lists the oven as 240 volt 2 wire. Is that one 20 amp, 240 volt oven, and is it still the one we plan for?",
    "state": "open",
    "why": "Build 6 says 20A is the common size, while Build 8 gives the oven as 240V."
   },
@@ -45,22 +46,8 @@
    "text": "Kitchen appliance. Scope: Defines oven envelope, cabinet opening, support, electrical interface, ventilation, door swing, and service clearance. Boundary: excludes cabinet fabrication beyond the opening and branch wiring upstream."
   },
   {
-   "field": "best_source",
-   "id": "s-2b666a98c9",
-   "sources": [
-    {
-     "quote": "*20a version [https://docs.google.com/presentation/d/1HqEL",
-     "sha256": "b58f8fbafc280e37bd5db39a7e033e50d204527a376eab3c84a6e2a5775fb30b",
-     "title": "Iconic Oven",
-     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Oven"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page links a 20a version in Build 6 and an About slide in Build 7."
-  },
-  {
    "field": "function",
-   "id": "s-73fa12db2f",
+   "id": "s-dd66e0a8b3",
    "sources": [
     {
      "quote": "Oven 240V 2 wire",
@@ -70,7 +57,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The oven is a 240V 2-wire connection."
+   "text": "A Build 8 connections list gives the oven as 240V 2 wire."
   },
   {
    "field": "function",
@@ -102,19 +89,19 @@
   },
   {
    "field": "parts",
-   "id": "s-063bb35100",
+   "id": "s-6e1946c816",
    "sources": [
     {
-     "quote": "Stove Option: Fits in a Cabinet\n20A circuit",
+     "quote": "Stove Option: Fits in a Cabinet\n20A circuit\n\n1\n30A subpanel $21. 70A flush mount $21\n2\n20A oven - common size",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The stove option fits in a cabinet and is on a 20A circuit."
+   "text": "A Build 6 slide titled Stove Option: Fits in a Cabinet notes a 20A circuit and a 20A oven as a common size."
   }
  ],
  "title": "Oven",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

@@ -13,7 +13,7 @@
    "options": [],
    "prompt": "What are the platform perimeter, datums and foundation interface for the first floor?",
    "state": "open",
-   "why": "The sources give only the sill plate nailing."
+   "why": "The sources read give nothing usable on the first floor platform."
   }
  ],
  "registry_revision": 339153,
@@ -31,22 +31,8 @@
    ],
    "status": "sourced",
    "text": "Floor structural platform assembly. Scope: Defines the first-floor platform, perimeter, framing/sheathing relationship, datums, and foundation/wall interfaces. Boundary: excludes finish flooring and above-floor wall systems."
-  },
-  {
-   "field": "joints",
-   "id": "s-f309a1df27",
-   "sources": [
-    {
-     "quote": "Sill plate - into edge joist only. 12 at splice.",
-     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
-     "title": "SEH 4 Build Doc Part 1",
-     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
-    }
-   ],
-   "status": "sourced",
-   "text": "The sill plate is nailed into the edge joist only, with 12 nails at each splice."
   }
  ],
  "title": "First Floor Platform",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

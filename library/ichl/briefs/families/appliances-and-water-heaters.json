@@ -45,7 +45,7 @@
   },
   {
    "field": "joints",
-   "id": "s-147835ee57",
+   "id": "s-d71983bada",
    "sources": [
     {
      "quote": "Hardwiring can be done with plastic boxes if NM cable is used. This is rare, as hardwiring is often in metallic cable, which needs metal box for ground.",
@@ -55,25 +55,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Hardwired appliance connections can use plastic boxes only when NM cable is used; metallic cable needs a metal box for the ground."
+   "text": "Hardwiring can be done with plastic boxes if NM cable is used; this is rare, as hardwiring is often in metallic cable, which needs a metal box for ground."
   },
   {
    "field": "why",
-   "id": "s-be65266c6e",
+   "id": "s-c91b6b71af",
    "sources": [
     {
-     "quote": "Because of coordination issues. Metal is extra work",
+     "quote": "Why aren’t plastic wall boxes used for hardwired devices?\nBecause of coordination issues. Metal is extra work, and they don’t make plastic covers with knockouts.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Plastic boxes are not used for hardwired devices because of coordination issues: metal is extra work, and plastic covers with knockouts are not made."
+   "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made."
   },
   {
    "field": "joints",
-   "id": "s-437d204800",
+   "id": "s-b95f366aac",
    "sources": [
     {
      "quote": "However, in practice blocking for water heater 2 makes it difficult to insert boxes there - surface mount is thus preferred for 2 heaters.",
@@ -83,9 +83,9 @@
     }
    ],
    "status": "sourced",
-   "text": "For the two water heaters, surface-mount boxes are preferred over recessed boxes because the heater 2 blocking makes recessed boxes hard to insert."
+   "text": "In practice, blocking for water heater 2 makes it difficult to insert boxes there, so surface mount is preferred for the 2 heaters."
   }
  ],
  "title": "Appliances and water heaters",
- "updated": "2026-12-20T21:02:01+00:00"
+ "updated": "2026-12-20T21:28:03+00:00"
 }

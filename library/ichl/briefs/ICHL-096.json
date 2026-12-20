@@ -7,7 +7,7 @@
  "questions": [
   {
    "about": [
-    "s-64a824a8de"
+    "s-4dff708dd3"
    ],
    "field": "dimensions",
    "id": "q-fc126ec2dd",
@@ -19,7 +19,7 @@
   },
   {
    "about": [
-    "s-ad68ed3eab"
+    "s-cc4f1a728a"
    ],
    "field": "checks",
    "id": "q-14f956b5d3",
@@ -48,21 +48,21 @@
   },
   {
    "field": "best_source",
-   "id": "s-21303fe656",
+   "id": "s-3899bc43bb",
    "sources": [
     {
-     "quote": "Interior runs around front door",
+     "quote": "=Build Docs=\n\n*Interior runs around front door [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g22921d4925a_1_40#slide=id.g22921d4925a_1_40]\n*Garage wire runs",
      "sha256": "b0a04dcea10688d7681d574d6fc0cde47c3c2b50292145a1166906056f162df1",
      "title": "Wire Runs",
      "url": "https://wiki.opensourceecology.org/wiki/Wire_Runs"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page lists interior runs around the front door and the garage wire runs as build slides."
+   "text": "The wiki page's build docs begin with interior runs around the front door and garage wire runs."
   },
   {
    "field": "checks",
-   "id": "s-ad68ed3eab",
+   "id": "s-cc4f1a728a",
    "sources": [
     {
      "quote": "Validate continuity at end of each circuit",
@@ -72,35 +72,35 @@
     }
    ],
    "status": "sourced",
-   "text": "Continuity is validated at the end of each circuit."
+   "text": "The wiki links a build doc titled: validate continuity at end of each circuit."
   },
   {
    "field": "dimensions",
-   "id": "s-9544d62a74",
+   "id": "s-c7a2b308c5",
    "sources": [
     {
-     "quote": "so all wires should be within a 2x4’s width from frame, and 1” away from frame",
+     "quote": "From door frame to outer rail - we have 4” - so all wires should be within a 2x4’s width from frame, and 1” away from frame",
      "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
      "title": "SEH 4 Electrical Build",
      "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
     }
    ],
    "status": "sourced",
-   "text": "Wire near the front door stays within a 2x4 width of the frame and 1 inch away from it."
+   "text": "From the door frame to the outer rail is 4 inches, so all wires should be within a 2x4's width from the frame and 1 inch away from it."
   },
   {
    "field": "dimensions",
-   "id": "s-64a824a8de",
+   "id": "s-4dff708dd3",
    "sources": [
     {
-     "quote": "13.5’ is 2 rises of 80” each.",
+     "quote": "door crossing vertical = 13.5’: horizontal straight-through + Termination + n*13.5’ where n is the number of door crossings. 13.5’ is 2 rises of 80” each.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Each door crossing adds 13.5 feet of wire."
+   "text": "In the wire length formula, each door crossing adds 13.5 feet, which is 2 rises of 80 inches each."
   },
   {
    "field": "joints",
@@ -132,7 +132,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-317da360a0",
+   "id": "s-774034fe45",
    "sources": [
     {
      "quote": "Keep staple order consistent at door, start at top and work down as 4 pairs, with induction being the sole single line.",
@@ -142,11 +142,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Staples at the door run top to bottom as 4 pairs, with induction the only single line."
+   "text": "Keep the staple order consistent at the door: start at the top and work down as 4 pairs, with induction the sole single line."
   },
   {
    "field": "sequence",
-   "id": "s-87021734fa",
+   "id": "s-cb854a1903",
    "sources": [
     {
      "quote": "5-6: Run Bathrooms 12/2 and Heater/Lights Multiwire 12/3 circuits together",
@@ -156,7 +156,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Wire is run in pairs of circuits, for example the bathrooms 12/2 together with the heater and lights 12/3."
+   "text": "The Bathrooms 12/2 and Heater/Lights multiwire 12/3 circuits are run together."
   },
   {
    "field": "dimensions",
@@ -174,5 +174,5 @@
   }
  ],
  "title": "Wire Runs",
- "updated": "2026-12-20T21:02:10+00:00"
+ "updated": "2026-12-20T21:28:12+00:00"
 }

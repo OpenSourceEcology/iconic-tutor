@@ -7,29 +7,16 @@
  "questions": [
   {
    "about": [
-    "s-a05626ff51",
-    "s-e765960a1e"
-   ],
-   "field": "parts",
-   "id": "q-b32ca89c82",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "The Build 4 utility-pole review proposed 2.5 inch conduit with no bends, but the later build glues an elbow at the pole. Does the current service entrance have elbows?",
-   "state": "open",
-   "why": "It changes the conduit parts list and the pull."
-  },
-  {
-   "about": [
-    "s-741ccc0eb4",
-    "s-6a384465e2"
+    "s-2cdc715765",
+    "s-4012bad4bb"
    ],
    "field": "dimensions",
-   "id": "q-eea44f56e9",
+   "id": "q-9c4102ae07",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is 34 inches at the house end still the working trench depth, given the 24 inch minimum to the top of the conduit?",
+   "prompt": "One build trenched 34 inches deep from the pole and 30 inches from the house, for a 24 inch minimum to the top of the conduit. Are those still the depths to use?",
    "state": "open",
-   "why": "Build 5 sets 34 inches and a 27 inch check to leave margin over 24."
+   "why": "The trench depths set the dig and the depth check."
   }
  ],
  "registry_revision": 339153,
@@ -50,7 +37,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-a4141bc95e",
+   "id": "s-71c0f33e74",
    "sources": [
     {
      "quote": "Cheatsheet for build, after meter base and main breaker submodules are complete",
@@ -60,7 +47,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The Service Entrance page points to a build cheatsheet in Build 5, used after the meter base and main breaker submodules are done."
+   "text": "The Service Entrance page links a cheatsheet for the build, for use after the meter base and main breaker submodules are complete."
   },
   {
    "field": "boundary",
@@ -78,63 +65,63 @@
   },
   {
    "field": "parts",
-   "id": "s-c6d5345672",
+   "id": "s-a3c97419c2",
    "sources": [
     {
-     "quote": "MILB U9551-RXL-QG-AMS 200A 5T HD BY",
+     "quote": "Proposed Electric Hookup - April 2023\nSee Design\nMILB U9551-RXL-QG-AMS 200A 5T HD BY",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The proposed meter base is a 200A MILB U9551-RXL-QG-AMS."
+   "text": "The April 2023 proposed electric hookup names a MILB U9551-RXL-QG-AMS 200A 5T HD BY."
   },
   {
    "field": "materials",
-   "id": "s-6689521c7d",
+   "id": "s-02cd6339ef",
    "sources": [
     {
-     "quote": "See p.45 of Ameren Approved Equipment List",
+     "quote": "MILB U9551-RXL-QG-AMS 200A 5T HD BY\nSee p.45 of Ameren Approved Equipment List",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The meter base is on the Ameren Approved Equipment List."
+   "text": "For the MILB U9551-RXL-QG-AMS, the proposal says to see p.45 of the Ameren Approved Equipment List."
   },
   {
    "field": "parts",
-   "id": "s-a05626ff51",
+   "id": "s-c7473eafdb",
    "sources": [
     {
-     "quote": "2.5” conduit, no bends",
+     "quote": "Utility Pole Connection Review\nUtility Connection\nGrounding Rod\nMeter Base\nExterior Disconnect\nMain Breaker Panel Inside\nInterior\nExterior\n2.5” conduit, no bends",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The proposed hookup in the Utility Pole Connection Review used 2.5 inch conduit with no bends."
+   "text": "The Utility Pole Connection Review shows 2.5 inch conduit, no bends."
   },
   {
    "field": "parts",
-   "id": "s-e765960a1e",
+   "id": "s-ae6ebe2832",
    "sources": [
     {
-     "quote": "Glue 6” stub to last elbow at pole",
+     "quote": "Power Pole to Meter Base Conduit Installation 1\n\n\nSteps:\nGlue Pipe. Easy to do it on straight ground prior to trenching - and length is easy to obtain as a straight line\nGlue 6” stub to last elbow at pole",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The later conduit run has an elbow at the pole."
+   "text": "In the power pole to meter base conduit installation, a 6 inch stub is glued to the last elbow at the pole."
   },
   {
    "field": "dimensions",
-   "id": "s-741ccc0eb4",
+   "id": "s-2cdc715765",
    "sources": [
     {
      "quote": "Natural ground line to the top of the conduit must be 24\" min",
@@ -144,25 +131,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The ground line to the top of the conduit must be at least 24 inches."
+   "text": "The natural ground line to the top of the conduit must be 24 inches minimum."
   },
   {
    "field": "dimensions",
-   "id": "s-6a384465e2",
+   "id": "s-4012bad4bb",
    "sources": [
     {
-     "quote": "From Pole to House - 34” Deep",
+     "quote": "Trencher. Min 24” requirement to top of PVC. \nFrom Pole to House - 34” Deep: as far as possible towards expansion coupling of meter base - or Delta=4”. Start 4-6” from pole\nFrom House to Pole - 30”Deep: Start under expansion coupling.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The trench from pole to house is 34 inches deep."
+   "text": "Trench 34 inches deep from the pole towards the house, as far as possible towards the meter base expansion coupling, and 30 inches deep from the house towards the pole, starting under the expansion coupling."
   },
   {
    "field": "checks",
-   "id": "s-8a6c799206",
+   "id": "s-c37479f5e9",
    "sources": [
     {
      "quote": "QC - After trenching, verify 27” min everywhere",
@@ -172,11 +159,11 @@
     }
    ],
    "status": "sourced",
-   "text": "After trenching, depth is verified at 27 inches minimum everywhere."
+   "text": "After trenching, verify 27 inches minimum everywhere."
   },
   {
    "field": "sequence",
-   "id": "s-b1807ff245",
+   "id": "s-1874a6be91",
    "sources": [
     {
      "quote": "Bury trench and bury warning tape 12” min up from line",
@@ -186,11 +173,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Warning tape is buried at least 12 inches above the conduit."
+   "text": "Bury the trench, with warning tape buried at least 12 inches up from the line."
   },
   {
    "field": "sequence",
-   "id": "s-e5f902fdc9",
+   "id": "s-a7c88188a2",
    "sources": [
     {
      "quote": "Glue Pipe. Easy to do it on straight ground prior to trenching",
@@ -200,25 +187,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Pipe is glued on straight ground before trenching."
+   "text": "Glue the pipe before trenching; it is easy to do on straight ground."
   },
   {
    "field": "sequence",
-   "id": "s-26515ff5e4",
+   "id": "s-f572dab1fc",
    "sources": [
     {
-     "quote": "Call power company for inspection.",
+     "quote": "Bury everything. Note in case of rain, conduit will float up.\nCall power company for inspection.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The power company is called for inspection after the conduit is buried."
+   "text": "After burying everything, call the power company for inspection."
   },
   {
    "field": "mistakes",
-   "id": "s-7c85b6a779",
+   "id": "s-e49d3d6b26",
    "sources": [
     {
      "quote": "Bury everything. Note in case of rain, conduit will float up.",
@@ -228,23 +215,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Conduit floats up in rain if buried carelessly."
+   "text": "Bury everything; in case of rain, conduit will float up."
   },
   {
    "field": "why",
-   "id": "s-fb866f3274",
+   "id": "s-bb062cbe1a",
    "sources": [
     {
-     "quote": "Point of going to 3”: not easy to find sch 80 2.5” conduit, which is required for meter riser.",
+     "quote": "Point of going to 3”: not easy to find sch 80 2.5” conduit, which is required for meter riser. From here to meter base, use 3”",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The run goes to 3 inch because Sch 80 2.5 inch conduit is hard to find."
+   "text": "From here to the meter base, use 3 inch conduit, because Schedule 80 2.5 inch conduit, required for the meter riser, is not easy to find."
   }
  ],
  "title": "Electrical Service Entrance",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:12+00:00"
 }

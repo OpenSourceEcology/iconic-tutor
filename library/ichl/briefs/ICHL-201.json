@@ -6,7 +6,10 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-9d237559c7",
+    "s-bd2d852c28"
+   ],
    "field": "parts",
    "id": "q-ff2c62805e",
    "kind": "gap",
@@ -17,7 +20,7 @@
   },
   {
    "about": [
-    "s-9f0b15e016"
+    "s-9d237559c7"
    ],
    "field": "parts",
    "id": "q-5598967f11",
@@ -46,45 +49,31 @@
   },
   {
    "field": "best_source",
-   "id": "s-dc8c8ac3e5",
+   "id": "s-9d237559c7",
    "sources": [
     {
-     "quote": "*Keyless entry part selection [",
-     "sha256": "b91132745ae2d37f3864baed0776e158e0adc27cdbe50ad12df76d22a58fdc3a",
-     "title": "Keyless Entry",
-     "url": "https://wiki.opensourceecology.org/wiki/Keyless_Entry"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Keyless Entry wiki page points to a slide titled keyless entry part selection in the Build 6 deck."
-  },
-  {
-   "field": "best_source",
-   "id": "s-9f0b15e016",
-   "sources": [
-    {
-     "quote": "Schlage Installation manual. \nModel FE595 installation video.",
+     "quote": "Keyless Entry - Front Door\n\nSchlage Installation manual. \nModel FE595 installation video.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The front door keyless entry slides in Build 6 use the Schlage installation manual and the Model FE595 installation video."
+   "text": "The Build 6 slide 'Keyless Entry - Front Door' cites the Schlage installation manual and the Model FE595 installation video."
   },
   {
    "field": "sequence",
-   "id": "s-e6fd7ebf63",
+   "id": "s-bd2d852c28",
    "sources": [
     {
-     "quote": "Feed wire thru designated hole in base plate",
+     "quote": "Take off door knob in 24 seconds\nCutting head off a screw will lessen wood splitting\nBend out tab to prevent door rattling\nElectronic Deadbolt Install\nFeed wire thru designated hole in base plate",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The electronic deadbolt is installed after the door knob is taken off, and its wire goes through a designated hole in the base plate."
+   "text": "In the slide's list, taking off the door knob (in 24 seconds) comes before the electronic deadbolt install, where the wire is fed through the designated hole in the base plate."
   },
   {
    "field": "mistakes",
@@ -130,5 +119,5 @@
   }
  ],
  "title": "Keyless Entry",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

@@ -45,20 +45,6 @@
    "text": "Guard/handrail assembly. Scope: Defines graspable rail, posts/brackets, height/continuity, and attachment to stair/wall. Boundary: excludes stair structural stringers/treads and unrelated guards."
   },
   {
-   "field": "best_source",
-   "id": "s-015667e5d2",
-   "sources": [
-    {
-     "quote": "Installation",
-     "sha256": "fb7fd3edd49ea46cf52bdfd2b07f744c679e6de1bf6b10bd1c7f63b04bd1d1a2",
-     "title": "Stair Handrail",
-     "url": "https://wiki.opensourceecology.org/wiki/Stair_Handrail"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Stair Handrail wiki page points to an 'Installation' slide in the Build 8 deck."
-  },
-  {
    "field": "dimensions",
    "id": "s-ef841b12d5",
    "sources": [
@@ -88,24 +74,24 @@
   },
   {
    "field": "dimensions",
-   "id": "s-7f695f34ab",
+   "id": "s-d062b0904f",
    "sources": [
     {
-     "quote": "Measure distance to 5” longer than the first/last step.",
+     "quote": "Measure distance to 5” longer than the first/last step. Must extend longer than stair run",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The rail must be cut 5 inches longer than the first and last step."
+   "text": "Measure the rail to 5 inches longer than the first and last step; it must extend longer than the stair run."
   },
   {
    "field": "joints",
    "id": "s-d86cd7be98",
    "sources": [
     {
-     "quote": "Cut off a return by cutting at 45 degrees. Attach return with nails or screws and glue.",
+     "quote": "Cut off a return by cutting at 45 degrees. Attach return with nails or screws and glue. Measure 1.5” to short side.\nUse brackets to mount railing to hardware.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
@@ -130,5 +116,5 @@
   }
  ],
  "title": "Stair Handrail",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

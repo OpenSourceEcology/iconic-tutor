@@ -7,8 +7,8 @@
  "questions": [
   {
    "about": [
-    "s-6cb48be233",
-    "s-d3b642f181"
+    "s-a89356cda2",
+    "s-6e3e31f7db"
    ],
    "field": "sequence",
    "id": "q-04d25048b5",
@@ -21,7 +21,7 @@
   {
    "about": [
     "s-91ee4444e2",
-    "s-081172d914"
+    "s-60249b5984"
    ],
    "field": "tools",
    "id": "q-531f1b812c",
@@ -34,37 +34,25 @@
   {
    "about": [],
    "field": "sequence",
-   "id": "q-e89e564bfb",
+   "id": "q-98dee6cb36",
    "kind": "gap",
    "options": [],
-   "prompt": "The task breakdown says to gain clarity on the whole stain and paint sequence. What order do stain, primer and paint go in, for walls, trim, deck and ceiling?",
+   "prompt": "What order do stain, primer and paint go in, for walls, trim, deck and ceiling?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-f27de3a3f1",
-    "s-9676fdb2df"
+    "s-c7ab35a570",
+    "s-0bbbbe6ad4"
    ],
    "field": "checks",
-   "id": "q-4f2a5efb0f",
+   "id": "q-3c247c6e41",
    "kind": "gap",
    "options": [],
-   "prompt": "Which inspections must pass before a wall cavity or the floor cavity is closed up? The sources list rough tests and a PEX check but no single gate list.",
+   "prompt": "Which checks must pass before a wall cavity is closed up? The sources list rough tests and a PEX check but no single list.",
    "state": "open",
    "why": ""
-  },
-  {
-   "about": [
-    "s-4068eaf639"
-   ],
-   "field": "best_source",
-   "id": "q-a9f0e6879b",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The sequence page leans on Seed Home 2 and Seed Home 4 to 7 decks. Is the Seed Home 4 breakdown still the sequence to use for the 2026 procedure?",
-   "state": "open",
-   "why": "Several slides are from earlier builds."
   }
  ],
  "registry_revision": 339153,
@@ -84,36 +72,22 @@
    "text": "Development / construction process. Scope: Defines build sequences, dependencies, parallelizable work, handoffs, and completion gates. Boundary: excludes the physical geometry of the resulting modules except where sequence depends on it."
   },
   {
-   "field": "best_source",
-   "id": "s-4068eaf639",
-   "sources": [
-    {
-     "quote": "Build diagram - stepwise - [https://docs.google.com/presentation/d/1-b0Z25VQW3Gxsj7ulpfjkD2znx9IiSWyYDNrlmzWLUk/edit",
-     "sha256": "6dcd59a851fe418997b9bac33b8546e6839e1319d848cc023d54dd356e4508b1",
-     "title": "Build Sequence and House Modules",
-     "url": "https://wiki.opensourceecology.org/wiki/Build_Sequence_and_House_Modules"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Build Sequence and House Modules page points to a stepwise build diagram from Seed Home 2 as its sequence source."
-  },
-  {
    "field": "sequence",
-   "id": "s-0ee84e4fbc",
+   "id": "s-1ba9e7e2b1",
    "sources": [
     {
-     "quote": "The art of modular, swarm builds involves large-scale parallelizing of build steps - limited only by the number of participants.",
+     "quote": "The further breakdown into 241 modules does not reflect specific sequencing. The art of modular, swarm builds involves large-scale parallelizing of build steps - limited only by the number of participants.",
      "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
      "title": "Iconic CAD Housing Library",
      "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
     }
    ],
    "status": "sourced",
-   "text": "Modules are not built in a fixed order; build steps are parallelized as far as the number of participants allows."
+   "text": "The breakdown into 241 modules does not reflect specific sequencing; swarm builds parallelize build steps on a large scale, limited only by the number of participants."
   },
   {
    "field": "tools",
-   "id": "s-42bc0140e2",
+   "id": "s-9a9702e880",
    "sources": [
     {
      "quote": "In an ideal situation with a large number of non-expert participants such as around 200, all the modules could be prepared in a single day as the foundation is prepared, and installed on the second, with finishing on the third, and final punch list on the fourth day.",
@@ -123,7 +97,7 @@
     }
    ],
    "status": "sourced",
-   "text": "With about 200 non-expert participants, modules are prepared on day one while the foundation is prepared, installed on day two, finished on day three, with a punch list on day four."
+   "text": "In an ideal situation with around 200 non-expert participants, all the modules could be prepared in one day while the foundation is prepared, installed on the second, finished on the third, with a final punch list on the fourth day."
   },
   {
    "field": "tools",
@@ -141,119 +115,105 @@
   },
   {
    "field": "sequence",
-   "id": "s-fa61aee330",
+   "id": "s-38d5fe5963",
    "sources": [
     {
-     "quote": "Foundation Sill Plate Structure Modules Build First Floor Platform Skin Exterior Assemblies Roof",
+     "quote": "Exterior Workflow Foundation Sill Plate Structure Modules Build First Floor Platform Skin Exterior Assemblies Roof",
      "sha256": "0b8762c1a2907eb4ed71e2fe6fd13e1ecb731f4feadd015c56dacf4c5603c545",
      "title": "Task Breakdown",
      "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
     }
    ],
    "status": "sourced",
-   "text": "The exterior workflow runs foundation, sill plate, structure modules, first floor platform, skin, exterior assemblies, roof."
+   "text": "The exterior workflow lists, in this order: foundation, sill plate, structure modules build, first floor platform, skin, exterior assemblies, roof."
   },
   {
    "field": "sequence",
-   "id": "s-6979646740",
+   "id": "s-da4bad3317",
    "sources": [
     {
-     "quote": "build order is blocking/apertures/preassembly/beadboard/box mounting.",
-     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
-     "title": "Build 5",
-     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
-    }
-   ],
-   "status": "sourced",
-   "text": "For an electrical box on a module the order is blocking, apertures, preassembly, beadboard, then box mounting."
-  },
-  {
-   "field": "sequence",
-   "id": "s-6c0146f77f",
-   "sources": [
-    {
-     "quote": "Wiring and other conduits - need to install prior to sheathing, but after penetrations.",
+     "quote": "Penetrations - can’t close up access prior to all wire runs or other conduit, etc.\nWiring and other conduits - need to install prior to sheathing, but after penetrations.\nBlocking - need specific locations of mounts, prior to sheathing",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Penetrations come first, then wiring and conduits, then sheathing, and blocking locations must be known before sheathing."
+   "text": "An electrical build procedure slide says access cannot be closed up before all wire runs and conduit are in, wiring and conduit go in after penetrations but before sheathing, and blocking needs specific mount locations before sheathing."
   },
   {
    "field": "why",
-   "id": "s-ff0e8b803b",
+   "id": "s-fb52dc88c5",
    "sources": [
     {
-     "quote": "Scope of each subassembly is determined in a way that we can maximize the work done during the benchtop prep phase",
+     "quote": "Scope of each subassembly is determined in a way that we can maximize the work done during the benchtop prep phase\nIdeally, no problem-solving has to be done on site, as all considerations are made in the design/documentation phase of subassemblies",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Subassembly scope is chosen to put as much work as possible in the benchtop prep phase, so little problem-solving is left for the site."
+   "text": "The scope of each subassembly is set to maximize the work done during the benchtop prep phase; ideally no problem-solving is done on site, because all considerations are made in the design and documentation phase."
   },
   {
    "field": "checks",
-   "id": "s-f27de3a3f1",
+   "id": "s-c7ab35a570",
    "sources": [
     {
-     "quote": "Do Complete Rough Electrical Test Do Water System Pressure Test Do rough Plumbing Test",
+     "quote": "Install Second Story Interior Walls + Stair Pony Wall\nInterconnect MEP\nDo Complete Rough Electrical Test\nDo Water System Pressure Test\nDo rough Plumbing Test\n2nd Floor Interior Walls\nBeadboard\nInstall all interior Insulation inc. exterior door frames",
      "sha256": "0b8762c1a2907eb4ed71e2fe6fd13e1ecb731f4feadd015c56dacf4c5603c545",
      "title": "Task Breakdown",
      "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
     }
    ],
    "status": "sourced",
-   "text": "In the interior workflow a complete rough electrical test, a water system pressure test and a rough plumbing test are listed after the interior walls and before beadboard and insulation."
+   "text": "A task list puts a complete rough electrical test, a water system pressure test and a rough plumbing test after the second story interior walls are installed and MEP is interconnected, and before beadboard and interior insulation."
   },
   {
    "field": "checks",
-   "id": "s-becbfe8976",
+   "id": "s-7e2e479edb",
    "sources": [
     {
-     "quote": "Definition of Done: describe what happens after self-quality control",
+     "quote": "Build cheatsheet schema. This is more of the build cheatsheet. Definition of Done: describe what happens after self-quality control, such as ‘move to storage area X’.",
      "sha256": "2bc7ccc959a8c386aba149bb45ba75e0effdd003963124fe6d9218de189faa4e",
      "title": "Iconic CAD House",
      "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE"
     }
    ],
    "status": "sourced",
-   "text": "Each step's checklist is meant to say what happens to the work after the crew's own quality check."
+   "text": "In the build cheatsheet, the Definition of Done describes what happens after self quality control, such as 'move to storage area X'."
   },
   {
    "field": "mistakes",
-   "id": "s-9676fdb2df",
+   "id": "s-0bbbbe6ad4",
    "sources": [
     {
-     "quote": "Careful to verify that Water Heater Inlet PEX and any other PEX is not nailed through after BB is installed on the first side of double wall",
+     "quote": "Careful to verify that Water Heater Inlet PEX and any other PEX is not nailed through after BB is installed on the first side of double wall, prior to closing up the wall cavity.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Before closing a double wall cavity, check that the water heater inlet PEX and other PEX has not been nailed through by beadboard on the first side."
+   "text": "After beadboard is installed on the first side of a double wall, and before closing up the wall cavity, verify that the water heater inlet PEX and any other PEX is not nailed through."
   },
   {
    "field": "sequence",
-   "id": "s-6cb48be233",
+   "id": "s-a89356cda2",
    "sources": [
     {
-     "quote": "Install interior doors, mask the hinges",
+     "quote": "Install interior doors, mask the hinges\nPaint everything after installing casing",
      "sha256": "0b8762c1a2907eb4ed71e2fe6fd13e1ecb731f4feadd015c56dacf4c5603c545",
      "title": "Task Breakdown",
      "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
     }
    ],
    "status": "sourced",
-   "text": "The task breakdown has interior doors installed with their hinges masked before painting."
+   "text": "One task list says to install interior doors and mask the hinges, then paint everything after installing casing."
   },
   {
    "field": "sequence",
-   "id": "s-d3b642f181",
+   "id": "s-6e3e31f7db",
    "sources": [
     {
      "quote": "Interior Doors - do not mask hinges. Take off at end and clean in hot water.",
@@ -263,11 +223,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The housing module list says not to mask interior door hinges but to take the doors off at the end and clean the hinges in hot water."
+   "text": "A housing module category list says not to mask interior door hinges, but to take them off at the end and clean them in hot water."
   },
   {
    "field": "tools",
-   "id": "s-081172d914",
+   "id": "s-60249b5984",
    "sources": [
     {
      "quote": "OSE flat $50k fee - management, 12 person crew, 5 days + swarm.",
@@ -277,9 +237,9 @@
     }
    ],
    "status": "sourced",
-   "text": "A financing slide plans an OSE management fee with a 12 person crew for 5 days plus a swarm."
+   "text": "A financing slide lists an OSE flat fee covering management, a 12 person crew, 5 days plus a swarm."
   }
  ],
  "title": "Build Workflows",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

@@ -7,17 +7,17 @@
  "questions": [
   {
    "about": [
-    "s-610a6f6756",
-    "s-4e34bcef98",
-    "s-fb83a02074"
+    "s-12dfaaf686",
+    "s-648adf2fe4",
+    "s-1ef8b9edd1"
    ],
    "field": "what",
-   "id": "q-3c3c12f3c3",
+   "id": "q-1e23955431",
    "kind": "confirm",
    "options": [],
-   "prompt": "The design intent is the same cladding on the foundation base as the wall, especially metal siding, but SH4 used vinyl flashing under vinyl siding. Is the vinyl detail still current?",
+   "prompt": "The build notes detail vinyl flashing Ramset to the foundation in 16 foot lengths. Is that still the detail new builds should follow?",
    "state": "open",
-   "why": "The sources document the SH4 vinyl detail only."
+   "why": "The sources document this one flashing detail only."
   },
   {
    "about": [],
@@ -32,12 +32,12 @@
   {
    "about": [],
    "field": "dimensions",
-   "id": "q-c579e97f39",
+   "id": "q-4ffbb4c7bd",
    "kind": "gap",
    "options": [],
-   "prompt": "What is the slab-foundation version of this cover: how far above grade, and how is splash kept off the base?",
+   "prompt": "How is the foundation base covered on a slab foundation?",
    "state": "open",
-   "why": "Only the subgrade-style flashing is detailed."
+   "why": "Only one flashing detail is documented."
   }
  ],
  "registry_revision": 339153,
@@ -61,7 +61,7 @@
    "id": "s-b124fca98f",
    "sources": [
     {
-     "quote": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Instructions",
+     "quote": "=Build Doc folder=\nhttps://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Instructions",
      "sha256": "1e2bc74f70029efef631fb4d9e876726f29ad4652962cdb11069df1c3ea4262a",
      "title": "3.5 Foundation Base Cover",
      "url": "https://wiki.opensourceecology.org/wiki/3.5_Foundation_Base_Cover"
@@ -72,35 +72,35 @@
   },
   {
    "field": "mistakes",
-   "id": "s-0fef5df0d2",
+   "id": "s-44708b0507",
    "sources": [
     {
-     "quote": "This is super lame - do not do this as in SH4 again",
+     "quote": "=Pictures Folder=\nThis is super lame - do not do this as in SH4 again",
      "sha256": "1e2bc74f70029efef631fb4d9e876726f29ad4652962cdb11069df1c3ea4262a",
      "title": "3.5 Foundation Base Cover",
      "url": "https://wiki.opensourceecology.org/wiki/3.5_Foundation_Base_Cover"
     }
    ],
    "status": "sourced",
-   "text": "The base cover page warns not to repeat a pictured SH4 approach."
+   "text": "The base cover page's pictures folder warns not to repeat the SH4 approach it shows."
   },
   {
    "field": "parts",
-   "id": "s-610a6f6756",
+   "id": "s-12dfaaf686",
    "sources": [
     {
-     "quote": "16 foot lengths for convenience\n6” overlap",
+     "quote": "Foundation Flashing Plan\nPerimeter outside of doors: 168’-16’ garage - 6’ front door = 146’ required\n16 foot lengths for convenience\n6” overlap",
      "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
      "title": "SEH 4 Build Doc",
      "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
     }
    ],
    "status": "sourced",
-   "text": "Foundation flashing is 16 foot lengths with 6 inch overlaps, riveted at corners."
+   "text": "The foundation flashing plan uses 16 foot lengths, for convenience, with 6 inch overlaps."
   },
   {
    "field": "parts",
-   "id": "s-4e34bcef98",
+   "id": "s-648adf2fe4",
    "sources": [
     {
      "quote": "Totals: need [10] 16’ pieces. Last one is 10’ long.",
@@ -110,25 +110,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The SH4 flashing totals 10 pieces of 16 feet, with the last one 10 feet long."
+   "text": "The plan totals 10 pieces of 16 feet; the last one is 10 feet long."
   },
   {
    "field": "joints",
-   "id": "s-fb83a02074",
+   "id": "s-1ef8b9edd1",
    "sources": [
     {
-     "quote": "Ramset every 4 feet into foundation into a 3”x3” washer? 146 feet means 37 nails\nRamset 1” up from the bottom edge of vinyl.",
+     "quote": "Foundation Flashing Technique\n[10] pieces of 16’ flashing Riveter at corners\nRiveter tool and rivets\nRamset every 4 feet into foundation into a 3”x3” washer? 146 feet means 37 nails\nRamset 1” up from the bottom edge of vinyl. Slip extra vinyl in if needed. This holds insulation and vinyl firmly against foundation",
      "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
      "title": "SEH 4 Build Doc",
      "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
     }
    ],
    "status": "sourced",
-   "text": "Flashing is Ramset every 4 feet into the foundation through a 3x3 inch washer, 1 inch up from the bottom edge of the vinyl."
+   "text": "Foundation flashing is Ramset every 4 feet into the foundation, 1 inch up from the bottom edge of the vinyl; a 3 by 3 inch washer is queried. This holds insulation and vinyl against the foundation."
   },
   {
    "field": "sequence",
-   "id": "s-0f342555a8",
+   "id": "s-3cb91c2098",
    "sources": [
     {
      "quote": "Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.",
@@ -138,23 +138,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Foundation base insulation, vinyl flashing and starter strip come before vinyl siding."
+   "text": "Foundation base insulation, vinyl flashing and starter strip get the house ready for vinyl."
   },
   {
    "field": "checks",
-   "id": "s-0786d10205",
+   "id": "s-b96b75c558",
    "sources": [
     {
-     "quote": "Requires +/- ⅛” on the foundation level.",
+     "quote": "Starter Strip integrated with exterior wall modules\nRequires +/- ⅛” on the foundation level. Obtainable via sill plate grinding",
      "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
      "title": "SEH 4 Build Doc",
      "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
     }
    ],
    "status": "sourced",
-   "text": "The starter strip needs the foundation level to within plus or minus 1/8 inch, reached by grinding the sill plate."
+   "text": "The starter strip requires plus or minus 1/8 inch on the foundation level, obtainable by grinding the sill plate."
   }
  ],
  "title": "Foundation Base Cover",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

@@ -6,14 +6,16 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-31a7e1edb9"
+   ],
    "field": "checks",
-   "id": "q-8365ba066d",
+   "id": "q-2b8e4dce53",
    "kind": "gap",
    "options": [],
-   "prompt": "The Water Pressure Test slide never gives a pressure or hold time, and the final test says 80 PSI water for 15 minutes. Is that the number for both tests, and what does an inspector require?",
+   "prompt": "One water test says 80 PSI water or 50 PSI air must hold for 15 minutes. Is that the pass number for every water pressure test, and is it what an inspector requires?",
    "state": "open",
-   "why": "The pass/fail number is needed for the checklist."
+   "why": "The pass/fail number is needed for the checklist; the separate Water Pressure Test slide gives no pressure or hold time."
   }
  ],
  "registry_revision": 339153,
@@ -33,22 +35,8 @@
    "text": "Validation process / record. Scope: Defines pressure/leak/functional checks for the domestic-water system and the pass/fail evidence required. Boundary: excludes DWV/sewer testing and the construction of water-system components."
   },
   {
-   "field": "best_source",
-   "id": "s-92e4bf3a5c",
-   "sources": [
-    {
-     "quote": "Pressurizing",
-     "sha256": "7d452413e678e07aa246d5cd886361a11be1c2ee17c6c885eed1e67c1ad93eb3",
-     "title": "Water System Test",
-     "url": "https://wiki.opensourceecology.org/wiki/Water_System_Test"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki points to Pressurizing and Test slides in the Build 7 deck."
-  },
-  {
    "field": "checks",
-   "id": "s-8760a722b1",
+   "id": "s-31a7e1edb9",
    "sources": [
     {
      "quote": "Turn on main water valve. 80 PSI water (or 50 PSI air) must hold for 15 minutes.",
@@ -58,7 +46,7 @@
     }
    ],
    "status": "sourced",
-   "text": "In the final test, 80 PSI water or 50 PSI air must hold for 15 minutes."
+   "text": "With the main water valve turned on, 80 PSI water (or 50 PSI air) must hold for 15 minutes."
   },
   {
    "field": "sequence",
@@ -76,7 +64,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-e1d83c0ac8",
+   "id": "s-586092a090",
    "sources": [
     {
      "quote": "Prior to insulating and closing off utility wall, turn on water again to make sure everything is still tight (punctures, loosened connections).",
@@ -86,11 +74,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Before insulating and closing the utility wall, turn the water on again to check for damage from punctures or loosened connections."
+   "text": "Before insulating and closing the utility wall, turn the water on again to make sure everything is still tight (punctures, loosened connections)."
   },
   {
    "field": "checks",
-   "id": "s-a372b7c4a5",
+   "id": "s-8965509caa",
    "sources": [
     {
      "quote": "Test both showers by running water. Visual check for leaks at all outlet caps",
@@ -100,9 +88,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The test also runs both showers and visually checks every outlet cap for leaks."
+   "text": "Test both showers by running water, and check visually for leaks at all outlet caps."
   }
  ],
  "title": "Water System Test",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:14+00:00"
 }

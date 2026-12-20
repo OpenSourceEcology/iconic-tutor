@@ -17,13 +17,13 @@
   },
   {
    "about": [
-    "s-0bacd62a5f"
+    "s-d6f053a2f3"
    ],
    "field": "sequence",
-   "id": "q-4dfec28e12",
+   "id": "q-a74f25bf0e",
    "kind": "confirm",
    "options": [],
-   "prompt": "The prep slide has sand and caulk before paint, while another says sand after priming. Which order is current?",
+   "prompt": "The cleanup slide sands walls and ceilings before painting. Should that sanding come before or after priming?",
    "state": "open",
    "why": "Prep order depends on it."
   }
@@ -46,31 +46,31 @@
   },
   {
    "field": "sequence",
-   "id": "s-0bacd62a5f",
+   "id": "s-d6f053a2f3",
    "sources": [
     {
-     "quote": "Brush, blow, sand walls and ceilings\nCaulk - clean if needed",
+     "quote": "Cleanup\nBrush, blow, sand walls and ceilings\nCaulk - clean if needed",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Pre-paint prep: brush, blow and sand walls and ceilings, then caulk, cleaning if needed."
+   "text": "Cleanup: brush, blow and sand walls and ceilings; caulk, cleaning if needed."
   },
   {
    "field": "tools",
-   "id": "s-86d68e05d3",
+   "id": "s-c8c7b9b560",
    "sources": [
     {
-     "quote": "Denatured alcohol\nFine grit (200) sand paper\nRazor\nScraper, putty knife\nDirt - use wet rag",
+     "quote": "Cleanup\nBrush, blow, sand walls and ceilings\nCaulk - clean if needed\nDenatured alcohol\nFine grit (200) sand paper\nRazor\nScraper, putty knife\nDirt - use wet rag",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Prep tools listed: denatured alcohol, 200 grit sandpaper, a razor, a scraper and putty knife, and a wet rag for dirt."
+   "text": "The cleanup slide lists denatured alcohol, fine grit (200) sandpaper, a razor, a scraper and putty knife, and a wet rag for dirt."
   },
   {
    "field": "sequence",
@@ -116,7 +116,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-d7f8bee269",
+   "id": "s-ca50ac8e1d",
    "sources": [
     {
      "quote": "Taper stair treads so you can paint behind them.",
@@ -126,9 +126,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Stair treads are tapered so the wall behind them can be painted."
+   "text": "Taper stair treads so you can paint behind them."
   }
  ],
  "title": "Painting Surface Preparation",
- "updated": "2026-12-20T21:02:16+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

@@ -15,7 +15,7 @@
  "questions": [
   {
    "about": [
-    "s-18ce809528"
+    "s-4f1d738a54"
    ],
    "field": "joints",
    "id": "q-17080d9c86",
@@ -27,13 +27,13 @@
   },
   {
    "about": [
-    "s-e92c18df2d"
+    "s-9a7a19aeb0"
    ],
    "field": "cuts",
-   "id": "q-92fc60f477",
+   "id": "q-7ba84d5358",
    "kind": "gap",
    "options": [],
-   "prompt": "The cut-length slide says the line set length comes from CAD as 33 inches plus the run to the indoor joint. Did that formula hold on the last build, or did you still trim on site?",
+   "prompt": "A slide proposes precutting the line set from CAD as 33 inches plus the length to the indoor unit joint. Did that formula hold, or did you still trim on site?",
    "state": "open",
    "why": "It decides whether lines can be precut in the shop."
   }
@@ -56,31 +56,31 @@
   },
   {
    "field": "why",
-   "id": "s-35aaf2c9bd",
+   "id": "s-cc8704581e",
    "sources": [
     {
-     "quote": "the OSE case does the penetration first. Meassure penetration location and module build phase, then penetration is installed.",
+     "quote": "Usual workflow requires using a template on a wall, and then attaching the heat pump mount, and then making the penetration through the wall. However, the OSE case does the penetration first. Meassure penetration location and module build phase, then penetration is installed. This is done prior to interior sheathing. Heat pump is mounted on an interface pladte.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Heat-pump penetrations are made before the interior sheathing goes on, and the indoor unit is hung afterwards on an interface plate, so no measuring is needed at install."
+   "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate."
   },
   {
    "field": "why",
-   "id": "s-04ea4ca5a6",
+   "id": "s-3ddf069107",
    "sources": [
     {
-     "quote": "prepare the functional units (HVAC + MEP) as much as possible prior to installing them into modules at the wall module build step or wall module installation setp - by digital design.",
+     "quote": "(HVAC + MEP) as much as possible prior to installing them into modules at the wall module build step or wall module installation setp - by digital design. Includes cutting pipe/wire/other lengths. The counterintuitive part is that the little steps are just details. The reality is that the little steps and measurement take up most of the installation time, so are best suited for benchtop work",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "HVAC and electrical units are prepared on the bench (lengths cut, fittings fitted) before they go into wall modules, because the small measuring steps take most of install time."
+   "text": "HVAC and MEP functional units are prepared as much as possible before going into wall modules, including cutting pipe, wire and other lengths, because the little steps and measurement take up most of the installation time and suit benchtop work."
   },
   {
    "field": "joints",
@@ -98,7 +98,7 @@
   },
   {
    "field": "joints",
-   "id": "s-18ce809528",
+   "id": "s-4f1d738a54",
    "sources": [
     {
      "quote": "Flare + Torque - 18.4-19.2 in lb, and 33.2-34.7 lb",
@@ -108,28 +108,28 @@
     }
    ],
    "status": "sourced",
-   "text": "Flare nuts are tightened to a stated torque; the slide gives 18.4-19.2 in lb and 33.2-34.7 lb for the two line sizes."
+   "text": "Flare and torque: 18.4-19.2 in lb, and 33.2-34.7 lb."
   },
   {
    "field": "tools",
-   "id": "s-270f105dfe",
+   "id": "s-7a76644916",
    "sources": [
     {
-     "quote": "Use Nylog, 11/16, 15/16 crowfeet at 90+ deg so pivot point distance is same",
+     "quote": "Connect tubing  -  Use Nylog, 11/16, 15/16 crowfeet at 90+ deg so pivot point distance is same",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Flare connections use Nylog and 11/16 and 15/16 crowfoot wrenches."
+   "text": "To connect tubing, use Nylog and 11/16 and 15/16 crowfeet at 90+ degrees so the pivot point distance is the same."
   },
   {
    "field": "tools",
    "id": "s-7d4c77df9f",
    "sources": [
     {
-     "quote": "Lift into place with lift table",
+     "quote": "Reattach bar to outdoor unit assembly\nLift into place with lift table",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
@@ -140,7 +140,7 @@
   },
   {
    "field": "cuts",
-   "id": "s-e92c18df2d",
+   "id": "s-9a7a19aeb0",
    "sources": [
     {
      "quote": "Is it possible to precut length from the CAD, or is tolerance too tight? Try it, formula is 33” + length to indoor unit joint.",
@@ -150,11 +150,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The line set is cut to length from the CAD, using 33 inches plus the run to the indoor unit joint, if tolerance allows."
+   "text": "A slide asks whether the line set can be precut to length from the CAD or the tolerance is too tight, and says to try it with the formula 33 inches plus the length to the indoor unit joint."
   },
   {
    "field": "cuts",
-   "id": "s-4af7d2ab88",
+   "id": "s-8a6682d5c1",
    "sources": [
     {
      "quote": "Proper install means you cut the line set to the correct length, otherwise you would coil them up (oil sump issues)",
@@ -164,7 +164,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Lines are cut to the correct length rather than coiled, because coiled lines cause oil sump issues."
+   "text": "Proper install cuts the line set to the correct length; otherwise you would coil the lines up (oil sump issues)."
   },
   {
    "field": "parameters",
@@ -182,5 +182,5 @@
   }
  ],
  "title": "Heat pump and ventilation",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:04+00:00"
 }

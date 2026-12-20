@@ -6,22 +6,27 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-4acd2ed6df"
+   ],
    "field": "dimensions",
-   "id": "q-d52b15bbcf",
+   "id": "q-58a58c04f4",
    "kind": "gap",
    "options": [],
-   "prompt": "How deep is the roof gravel layer, and what area and weight does the roof carry? The decks say only 'top of runners'.",
+   "prompt": "The gravel is smoothed to the top of the runners. How deep does that make the gravel layer?",
    "state": "open",
    "why": "Gravel depth and load are the first things the module has to define."
   },
   {
-   "about": [],
+   "about": [
+    "s-61f0e245ad",
+    "s-c0ce15d469"
+   ],
    "field": "materials",
-   "id": "q-db4aab7519",
+   "id": "q-4046282b69",
    "kind": "gap",
    "options": [],
-   "prompt": "What size of pea gravel goes on the roof, and is it bulk or bagged?",
+   "prompt": "The sourcing page lists bulk river gravel and 50 pound bags on pallets. Which goes on the roof, and what size of gravel?",
    "state": "open",
    "why": "Both bulk and 50 lb bags are mentioned but not which was used."
   }
@@ -43,64 +48,50 @@
    "text": "Roof ballast / finish layer. Scope: Defines gravel coverage, depth, retention, and loading area over the roof system. Boundary: excludes structural roof framing and membrane design except for protection/interface requirements."
   },
   {
-   "field": "best_source",
-   "id": "s-c14b245c74",
-   "sources": [
-    {
-     "quote": "*Bulk - [[Pea Gravel]]",
-     "sha256": "59524ff2cf62708bd0ff6a8c4a5221ce648947c7f14c6260e312114f2de4c5c0",
-     "title": "16 Roof Gravel",
-     "url": "https://wiki.opensourceecology.org/wiki/16_Roof_Gravel"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Roof Gravel wiki page points to the Seed Eco-Home 4 Build Instructions and to a bulk Pea Gravel page."
-  },
-  {
    "field": "materials",
-   "id": "s-6fb3aa2750",
+   "id": "s-61f0e245ad",
    "sources": [
     {
-     "quote": "$40/ton in 2022",
+     "quote": "=Bulk=\nhttps://hollidaysand.com/product/river-gravel/\n\n$40/ton in 2022",
      "sha256": "b9379bf62b7c8f76ffdf547d8e85c0d6ef230a1c0d24c3279d56b0b62dadcd6f",
      "title": "Pea Gravel Sourcing",
      "url": "https://wiki.opensourceecology.org/wiki/Pea_Gravel_Sourcing"
     }
    ],
    "status": "sourced",
-   "text": "Bulk pea gravel was priced at $40 per ton in 2022 from a river gravel supplier."
+   "text": "Bulk river gravel was priced at $40 per ton in 2022."
   },
   {
    "field": "materials",
-   "id": "s-53119fe518",
+   "id": "s-c0ce15d469",
    "sources": [
     {
-     "quote": "64 bags of 50 lb per pallet.",
+     "quote": "=Pallets=\n*64 bags of 50 lb per pallet.",
      "sha256": "b9379bf62b7c8f76ffdf547d8e85c0d6ef230a1c0d24c3279d56b0b62dadcd6f",
      "title": "Pea Gravel Sourcing",
      "url": "https://wiki.opensourceecology.org/wiki/Pea_Gravel_Sourcing"
     }
    ],
    "status": "sourced",
-   "text": "Bagged pea gravel comes 64 bags of 50 lb per pallet."
+   "text": "On pallets, pea gravel comes 64 bags of 50 lb per pallet."
   },
   {
    "field": "sequence",
-   "id": "s-0a6706f322",
+   "id": "s-026dd572c0",
    "sources": [
     {
-     "quote": "Hoist and Spread Pea Gravel",
+     "quote": "Install Top Band mount + Gravel Mesh\nInstall Top Band except 1 piece\nRubber caulk top band (3 sides)\nFix any Roofing Membrane punctures\nHoist and Spread Pea Gravel\nStain PV runners + Band Mount",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Pea gravel is hoisted and spread after the top band mount and gravel mesh are in and before the PV runners are stained."
+   "text": "In the task list, pea gravel is hoisted and spread after the top band mount and gravel mesh, top band, rubber caulk and membrane puncture fixes, and before the PV runners and band mount are stained."
   },
   {
    "field": "sequence",
-   "id": "s-8a6e3fda54",
+   "id": "s-9ef899c75b",
    "sources": [
     {
      "quote": "Gravel.  hoist and spread roughly to maintain half fill at the runners for staining. Gravel against the top band to protect the rubber caulk.",
@@ -110,23 +101,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Gravel is first spread to half fill at the runners so they can be stained, then smoothed to the top of the runners."
+   "text": "Gravel is hoisted and spread roughly to keep half fill at the runners for staining, with gravel against the top band to protect the rubber caulk."
   },
   {
    "field": "sequence",
-   "id": "s-83e976cfcf",
+   "id": "s-4acd2ed6df",
    "sources": [
     {
-     "quote": "Smooth gravel, take it to the top of runners.",
+     "quote": "Stain. With gravel in place - spray-stain the joists + roof edge 2x6\nSmooth gravel, take it to the top of runners.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "After staining with gravel in place, the gravel is smoothed to the top of the runners."
+   "text": "With the gravel in place, the joists and roof edge 2x6 are spray-stained, then the gravel is smoothed to the top of the runners."
   }
  ],
  "title": "Roof Gravel",
- "updated": "2026-12-20T21:02:08+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

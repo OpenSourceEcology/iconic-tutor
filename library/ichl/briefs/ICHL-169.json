@@ -7,27 +7,25 @@
  "questions": [
   {
    "about": [
-    "s-ddc6537a27",
-    "s-30a5c91a08",
-    "s-f038c8ad16"
+    "s-e5e382cbbc",
+    "s-8c07ca6593",
+    "s-e88676894e"
    ],
    "field": "variants",
-   "id": "q-b0e13951e9",
+   "id": "q-857395d875",
    "kind": "confirm",
    "options": [],
-   "prompt": "The living wall notes are a 2014 email about a sedum wall for an earlier house. Is a sedum panel on the Iconic house still the plan?",
+   "prompt": "The only living wall notes are an email exchange about tiled boxes or a GLTi panel system on CEB brick walls. Is a living wall still planned for the current house, and on what kind of panel?",
    "state": "open",
    "why": "The only detail is from that email."
   },
   {
-   "about": [
-    "s-ddc6537a27"
-   ],
+   "about": [],
    "field": "function",
-   "id": "q-7e0b78fd17",
+   "id": "q-a54424143e",
    "kind": "gap",
    "options": [],
-   "prompt": "How do we handle irrigation, drainage and insulation behind the planted panels? The email asked whether holes top and bottom of each box would do, with no answer recorded.",
+   "prompt": "How do we handle irrigation, drainage and insulation behind the planted panels?",
    "state": "open",
    "why": "No answer is recorded in the sources."
   }
@@ -49,50 +47,36 @@
    "text": "Vegetated building-envelope feature. Scope: Defines planted wall/vertical-greenery assemblies attached to or integrated with the building. Boundary: excludes ordinary wall cladding and ground landscaping."
   },
   {
-   "field": "best_source",
-   "id": "s-801a7c155b",
-   "sources": [
-    {
-     "quote": "Examples - https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
-     "sha256": "acee6fa6086e1153bdc8eaf38ef0765d9cc3d7592e5394c9c65ff595319c8812",
-     "title": "Iconic Living Walls",
-     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Living_Walls"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Iconic Living Walls wiki page links to Build 4 slides of living wall examples."
-  },
-  {
    "field": "variants",
-   "id": "s-ddc6537a27",
+   "id": "s-e5e382cbbc",
    "sources": [
     {
-     "quote": "use the 'living picture' technique and tile a few of them to cover a bigger area",
+     "quote": "was thinking that the most appropriate approach for our case would be to use the 'living picture' technique and tile a few of them to cover a bigger area",
      "sha256": "17421778d33324e4d353e72f2d96574fe044f039fb9b5cbb2d6b3de576ee819d",
      "title": "Living Walls",
      "url": "https://wiki.opensourceecology.org/wiki/Living_Walls"
     }
    ],
    "status": "sourced",
-   "text": "OSE considered the 'living picture' technique, tiling several boxes to cover a larger wall."
+   "text": "The email writer was thinking the most appropriate approach would be the 'living picture' technique, tiling a few of them to cover a bigger area."
   },
   {
    "field": "variants",
-   "id": "s-30a5c91a08",
+   "id": "s-8c07ca6593",
    "sources": [
     {
-     "quote": "I would suggest that you use an external living wall panel system such as that manufactured by GLTi.",
+     "quote": "I specialize in the design and installation of living walls and wanted to touch base with you to see if I can help. I would suggest that you use an external living wall panel system such as that manufactured by GLTi.",
      "sha256": "17421778d33324e4d353e72f2d96574fe044f039fb9b5cbb2d6b3de576ee819d",
      "title": "Living Walls",
      "url": "https://wiki.opensourceecology.org/wiki/Living_Walls"
     }
    ],
    "status": "sourced",
-   "text": "A vertical landscape designer suggested an external living wall panel system such as the one made by GLTi."
+   "text": "A living wall design and installation specialist suggested an external living wall panel system such as the one made by GLTi."
   },
   {
    "field": "neighbors",
-   "id": "s-f038c8ad16",
+   "id": "s-e88676894e",
    "sources": [
     {
      "quote": "our walls are made of CEB bricks and either stuccoed with an earth + sand mix with covered with wood siding",
@@ -102,23 +86,23 @@
     }
    ],
    "status": "sourced",
-   "text": "The house walls in the email are CEB bricks, stuccoed with an earth and sand mix or covered with wood siding."
+   "text": "In the email, the writer's walls are CEB bricks, either stuccoed with an earth and sand mix or covered with wood siding."
   },
   {
    "field": "boundary",
-   "id": "s-acdc07fc4d",
+   "id": "s-c525a94a91",
    "sources": [
     {
-     "quote": "Other bodies: living walls and living roofs",
+     "quote": "Living Retaining Walls\nEngineered systems - whole other body for integration\nGeotextile can be used.\nOther bodies: living walls and living roofs",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Build 4 treats living walls and living roofs as separate bodies of work, outside the driveway and retaining wall slides."
+   "text": "On living retaining walls, Build 4 calls engineered systems a whole other body for integration, and names living walls and living roofs as other bodies."
   }
  ],
  "title": "Living Walls",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:18+00:00"
 }

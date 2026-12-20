@@ -7,26 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-b402ed2eb1",
-    "s-f4409efb87"
+    "s-a41944efb6"
    ],
    "field": "variants",
-   "id": "q-0902282e2d",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "The tub page says use Sharkbites for the supply, but Build 4 lists shower trim with drop ears. Which do we build now?",
-   "state": "open",
-   "why": "It sets the fittings and the blocking."
-  },
-  {
-   "about": [
-    "s-2e5de0d737"
-   ],
-   "field": "variants",
-   "id": "q-cc699facb0",
+   "id": "q-9a908bc435",
    "kind": "confirm",
    "options": [],
-   "prompt": "The tub page asks whether the Sharkbite route should be preferred. Is it?",
+   "prompt": "The first floor tub used drop ears and the second floor used Sharkbites, which gave more tolerance. Should new builds use Sharkbites?",
    "state": "open",
    "why": "The note is phrased as an open question."
   }
@@ -49,31 +36,31 @@
   },
   {
    "field": "best_source",
-   "id": "s-b402ed2eb1",
+   "id": "s-ad1c1953ad",
    "sources": [
     {
-     "quote": "SH4 supply - use sharkbites",
+     "quote": "=Build Docs=\n*SH4 supply - use sharkbites",
      "sha256": "c14d2d9d33abd9b280281a3082043a8adae25c0aa3f0b3222032bc178308dd27",
      "title": "Tub Shower Water Supply",
      "url": "https://wiki.opensourceecology.org/wiki/Tub_Shower_Water_Supply"
     }
    ],
    "status": "sourced",
-   "text": "The SH4 tub supply build doc says to use Sharkbites."
+   "text": "The page's build docs link an SH4 supply slide labelled 'use sharkbites'."
   },
   {
    "field": "variants",
-   "id": "s-2e5de0d737",
+   "id": "s-a41944efb6",
    "sources": [
     {
-     "quote": "Note that first floor used drop ears, but second floor used sharkbites - with more tolerance.",
+     "quote": "Note that first floor used drop ears, but second floor used sharkbites - with more tolerance. Would not the sharkbite route be preferred?",
      "sha256": "c14d2d9d33abd9b280281a3082043a8adae25c0aa3f0b3222032bc178308dd27",
      "title": "Tub Shower Water Supply",
      "url": "https://wiki.opensourceecology.org/wiki/Tub_Shower_Water_Supply"
     }
    ],
    "status": "sourced",
-   "text": "The first floor tub used drop ears and the second floor used Sharkbites, which gave more tolerance."
+   "text": "The first floor tub supply used drop ears and the second floor used Sharkbites, with more tolerance; the page asks whether the Sharkbite route should be preferred."
   },
   {
    "field": "parts",
@@ -91,7 +78,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-56df5537cb",
+   "id": "s-06333e3b73",
    "sources": [
     {
      "quote": "80” from tub bottom to shower head locates dropears",
@@ -101,11 +88,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Drop ears are located 80 inches from the tub bottom to the shower head."
+   "text": "80 inches from the tub bottom to the shower head locates the drop ears."
   },
   {
    "field": "dimensions",
-   "id": "s-5d5b12f2f0",
+   "id": "s-2bdf4cf617",
    "sources": [
     {
      "quote": "3” of flex exposed for tolerancing shower handles",
@@ -115,11 +102,11 @@
     }
    ],
    "status": "sourced",
-   "text": "About 3 inches of flex is left exposed to tolerance the shower handles."
+   "text": "3 inches of flex is left exposed for tolerancing the shower handles."
   },
   {
    "field": "joints",
-   "id": "s-34ef171854",
+   "id": "s-68f9297331",
    "sources": [
     {
      "quote": "Wood block attached to tub framing",
@@ -129,7 +116,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A wood block is attached to the tub framing to hold the supply."
+   "text": "A wood block is attached to the tub framing."
   },
   {
    "field": "neighbors",
@@ -147,5 +134,5 @@
   }
  ],
  "title": "Tub Shower Water Supply",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:13+00:00"
 }

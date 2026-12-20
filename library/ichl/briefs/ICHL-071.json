@@ -7,50 +7,38 @@
  "questions": [
   {
    "about": [
-    "s-854fbeaa9f",
-    "s-6e5e7bc22d",
-    "s-b2a8136997"
+    "s-b3e377d3c1",
+    "s-c6d6415900",
+    "s-c8faeb4330"
    ],
    "field": "parts",
-   "id": "q-1152f6c9d3",
+   "id": "q-11fae75735",
    "kind": "confirm",
    "options": [],
-   "prompt": "The 2x10 front board with a 2x6 sloped base comes from the schema prompt, but the roof-edge slides show 2x8 on RLF and 2x6 with a 2x10 bottom on the Hangar. Which sizes is the large gutter built with?",
+   "prompt": "The gutter schema has a 2x6 base, the RLF roof edge slide a 2x8 gutter bottom, and the Hangar slide a 2x10 gutter bottom. Which should a new large gutter use, or does it depend on the building?",
    "state": "open",
    "why": "The cut list depends on which lumber is used."
   },
   {
    "about": [
-    "s-ab520cb072",
-    "s-6e87db3201"
+    "s-b3e377d3c1",
+    "s-5ca8d000e2"
    ],
    "field": "dimensions",
-   "id": "q-c5c124e736",
+   "id": "q-d1f8014f76",
    "kind": "confirm",
    "options": [],
-   "prompt": "The schema slopes the gutter base at 0.2%, but a later slide shows a half pipe at 2%. Is the 0.2% wooden trough still the design?",
+   "prompt": "The gutter schema slopes the base at 0.2%, while a slide titled Gutter Design 2.0 shows a half pipe at 2%. Which design should new builds follow?",
    "state": "open",
    "why": "The slope sets the drop and the outlet height."
   },
   {
-   "about": [
-    "s-cf66ffacac"
-   ],
-   "field": "joints",
-   "id": "q-29e615148d",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "One slide says the gutter is screwed from the back every 12 inches and also mentions 18 inches. Which spacing do you want, and when is 18 inches allowed?",
-   "state": "open",
-   "why": "The fastener count depends on it."
-  },
-  {
    "about": [],
    "field": "drawing",
-   "id": "q-432c484b15",
+   "id": "q-d2a5561518",
    "kind": "gap",
    "options": [],
-   "prompt": "The Hangar roof edge drawing, showing the TPO and the gutter attachment, is not drawn yet in the sources. Where does the large gutter sit against the TPO edge?",
+   "prompt": "Where does the large gutter sit against a TPO roof edge, and how is it attached there?",
    "state": "open",
    "why": "Needed to draw the connection to the roof."
   }
@@ -73,7 +61,7 @@
   },
   {
    "field": "parts",
-   "id": "s-854fbeaa9f",
+   "id": "s-35dc84eb33",
    "sources": [
     {
      "quote": "The gutter is a 2x10 board attached to the front face of the trusses",
@@ -83,7 +71,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The large gutter's back piece is a 2x10 board attached to the front face of the trusses."
+   "text": "The gutter is a 2x10 board attached to the front face of the trusses."
   },
   {
    "field": "dimensions",
@@ -101,17 +89,17 @@
   },
   {
    "field": "parts",
-   "id": "s-ab520cb072",
+   "id": "s-b3e377d3c1",
    "sources": [
     {
-     "quote": "This 2x6 is attached at a right angle, and it slopes at 0.2% down to the exit.",
+     "quote": "continues with a 2x6 piece of lumber (standard though other sizes may be used) - which is the Gutter Base.. This 2x6 is attached at a right angle, and it slopes at 0.2% down to the exit.",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "The gutter base is a 2x6 set at a right angle and sloped at 0.2% down to the exit."
+   "text": "The gutter base is a 2x6 (standard, though other sizes may be used), attached at a right angle and sloped at 0.2% down to the exit."
   },
   {
    "field": "dimensions",
@@ -129,17 +117,17 @@
   },
   {
    "field": "dimensions",
-   "id": "s-f19402f552",
+   "id": "s-9b4a84ee17",
    "sources": [
     {
-     "quote": "The exit of the gutter is mid-way in the building to allow for water collection at one point.",
+     "quote": "The exit of the gutter is mid-way in the building to allow for water collection at one point.\nThus, the downspout is in the middle, with each side of the building sloped towards the exit.",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "The gutter exit is mid-way along the building so water is collected at one point, with each side sloped toward it."
+   "text": "The gutter exit and downspout are mid-way along the building so water is collected at one point, with each side of the building sloped toward the exit."
   },
   {
    "field": "cuts",
@@ -171,7 +159,7 @@
   },
   {
    "field": "joints",
-   "id": "s-cf66ffacac",
+   "id": "s-0875f65e18",
    "sources": [
     {
      "quote": "Gutter screwed in from back, every 12”. 18” done, ok if standing seams are also used for  hold-down",
@@ -181,49 +169,49 @@
     }
    ],
    "status": "sourced",
-   "text": "The gutter is screwed in from the back every 12 inches."
+   "text": "The gutter is screwed in from the back every 12 inches; the slide notes 18 inches was done, ok if standing seams are also used for hold-down."
   },
   {
    "field": "parts",
-   "id": "s-6e5e7bc22d",
+   "id": "s-c6d6415900",
    "sources": [
     {
-     "quote": "Gutter 2x8 (allows slope)",
+     "quote": "RLF walls\nFascia: ¾” treated Plywood  edge board+Gutter+Runner Holder. White trim coil covers it. Must be monolithic up to bottom edge second section\nOSB Sheathing on roof\nGutter 2x8 (allows slope)\n¼” hardware cloth + insect screen\nSoffit\nAirflow\nWater Flow\nR40 Fiberglass  insulation\n2x8 - 8” long -  on 2’ centers as fascia support\n2x8 treated gutter bottom",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "On the RLF roof edge the gutter is a 2x8 with a 2x8 treated gutter bottom."
+   "text": "On the RLF roof edge slide, the gutter is a 2x8 (allows slope), with 2x8 fascia supports on 2 foot centers and a 2x8 treated gutter bottom."
   },
   {
    "field": "parts",
-   "id": "s-b2a8136997",
+   "id": "s-c8faeb4330",
    "sources": [
     {
-     "quote": "2x10 on 2’ centers as fascia support\n2x10 treated gutter bottom",
+     "quote": "Hangar walls\nFascia: ¾” treated Plywood  edge board+Gutter+Runner Holder. White trim coil covers it\nSoffit Material Options:\nPly $1.2\nAlu $2/sf\nPlastic $1.3\nVinyl Siding $1\nBarn siding $1\nOSB Sheathing on roof\nGutter 2x6\nMesh (for bugs and rodents)\nSoffit\nAirflow\nWater Flow\nR40 Fiberglass  insulation\n2x10 on 2’ centers as fascia support\n2x10 treated gutter bottom",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "The roof edge has 2x10 fascia supports on 2 ft centers and a 2x10 treated gutter bottom."
+   "text": "On the Hangar roof edge slide, the gutter is a 2x6, with 2x10 fascia supports on 2 foot centers and a 2x10 treated gutter bottom."
   },
   {
    "field": "materials",
-   "id": "s-f9495bf5e6",
+   "id": "s-386b4b4790",
    "sources": [
     {
-     "quote": "Leave the concealed fascia and treated gutter bottom bare. Check the lumber end tag against the roofing maker’s list of compatible preservatives.",
+     "quote": "Where the membrane covers wood\nLeave the concealed fascia and treated gutter bottom bare. Check the lumber end tag against the roofing maker’s list of compatible preservatives.",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "Treated wood under the membrane is left bare, and the lumber end tag is checked against the roofing maker's list of compatible preservatives."
+   "text": "Where the membrane covers wood, the concealed fascia and treated gutter bottom are left bare, and the lumber end tag is checked against the roofing maker's list of compatible preservatives."
   },
   {
    "field": "neighbors",
@@ -255,19 +243,33 @@
   },
   {
    "field": "variants",
-   "id": "s-6e87db3201",
+   "id": "s-5ca8d000e2",
    "sources": [
     {
-     "quote": "Half pipe at 2% angle",
+     "quote": "Gutter Design 2.0\n2x6 lumber\n2x6 lumber\n6” slit in 2\n$1.3\n2x6\ntruss\nosb\n2x6\n$1.3\n                        Half pipe at 2% angle",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "A later gutter idea is a half pipe at a 2% angle."
+   "text": "A slide titled Gutter Design 2.0 shows 2x6 lumber and a half pipe at a 2% angle."
+  },
+  {
+   "field": "variants",
+   "id": "s-d2acc5807c",
+   "sources": [
+    {
+     "quote": "This, the first piece of the gutter is a 2x10, though in the instance we can make it different lumber such as 2x8 or even 2x6, depending on the roof size.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the gutter schema, the first gutter piece is a 2x10, but an instance may use a 2x8 or a 2x6 depending on the roof size."
   }
  ],
  "title": "Large Gutter",
- "updated": "2026-12-20T21:02:08+00:00"
+ "updated": "2026-12-20T21:28:10+00:00"
 }

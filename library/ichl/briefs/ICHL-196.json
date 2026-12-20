@@ -7,37 +7,39 @@
  "questions": [
   {
    "about": [
-    "s-623f40124c",
-    "s-f7faaf81d7"
+    "s-efd6add6c5",
+    "s-2e0986d2cf"
    ],
    "field": "parts",
-   "id": "q-6593539bb4",
+   "id": "q-de42a9e435",
    "kind": "conflict",
    "options": [],
-   "prompt": "One page says the channel is made of 1x2 material. The drywall slides say 1x2 and 1x6 lumber. What is the channel actually made from?",
+   "prompt": "The Utility Channel page says the channel is made of 1x2 material; a drywall slide says 1x2 and 1x6 lumber. What is the channel actually made from?",
    "state": "open",
    "why": "It sets the stock in the cut list."
   },
   {
    "about": [
-    "s-8911f984cc",
-    "s-73aaa73b98"
+    "s-1f16948185",
+    "s-0f626f37cc"
    ],
    "field": "parts",
-   "id": "q-06e39edfd6",
+   "id": "q-fa302f3c7a",
    "kind": "conflict",
    "options": [],
-   "prompt": "The channel's top piece is called a half-inch by 1.5 inch trim in one deck and a 3/4 inch thick 1x2 in another. Which do we use?",
+   "prompt": "One deck rests the beadboard on a half by 1.5 inch utility channel trim; another lists a 3/4 inch thick 1x2 upper lath. If these are the same piece in two versions, which size should new builds use?",
    "state": "open",
    "why": "It changes the top edge height of the channel."
   },
   {
-   "about": [],
+   "about": [
+    "s-7acd212676"
+   ],
    "field": "dimensions",
-   "id": "q-e0499a32db",
+   "id": "q-0ce0f4280f",
    "kind": "gap",
    "options": [],
-   "prompt": "The channel bottom is at 9-1/8 inches and the beadboard bottom at 11-5/8 inches on one floor, while another slide says 13-1/8 inches. What is the finished height of the channel on each floor?",
+   "prompt": "The channel bottom is always at 9-1/8 inches, and the height to beadboard is 11-5/8 on one floor and 13-1/8 on the other. Which floor gets which height?",
    "state": "open",
    "why": ""
   }
@@ -60,7 +62,7 @@
   },
   {
    "field": "what",
-   "id": "s-e5ea3a973c",
+   "id": "s-bc573236a4",
    "sources": [
     {
      "quote": "Ideally, the utility channel closure functions like an access panel for modifying electrical runs throughout the lifecycle of a house.",
@@ -70,11 +72,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The closure works like an access panel so electrical runs can be changed throughout the life of a house."
+   "text": "Ideally, the utility channel closure functions like an access panel for modifying electrical runs throughout the life of a house."
   },
   {
    "field": "parts",
-   "id": "s-623f40124c",
+   "id": "s-efd6add6c5",
    "sources": [
     {
      "quote": "Monolithic shape of channel alows simple removal - the channel is made of 1x2 material.",
@@ -84,63 +86,63 @@
     }
    ],
    "status": "sourced",
-   "text": "The channel is a single monolithic shape made of 1x2 material, which allows simple removal."
+   "text": "The monolithic shape of the channel allows simple removal; the channel is made of 1x2 material."
   },
   {
    "field": "parts",
-   "id": "s-f7faaf81d7",
+   "id": "s-2e0986d2cf",
    "sources": [
     {
-     "quote": "Utility channel consists of 1x2 lumber and 1x6 lumber",
+     "quote": "Validation Schema\nWall drywall is ½”, including 24” OC framing\nCeiling drywall is ⅝” if 24 OC ceiling\nUtility channel consists of 1x2 lumber and 1x6 lumber",
      "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
      "title": "Iconic Drywall",
      "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
     }
    ],
    "status": "sourced",
-   "text": "The drywall slides list the channel as 1x2 and 1x6 lumber."
+   "text": "A drywall validation schema says the utility channel consists of 1x2 lumber and 1x6 lumber."
   },
   {
    "field": "parts",
-   "id": "s-8911f984cc",
+   "id": "s-1f16948185",
    "sources": [
     {
-     "quote": "For walls with channel, beadboard rests on top of the utility channel 0.5x1.5” trim",
+     "quote": "Generalized Beadboard Optimization\n\nSteps\nMark studs at top of wall (bottom studs are visible, except for rare cases such as landing wall)\nFor channel-less walls: Install 2 adjustable jacks under ply, for exact height location\nFor walls with channel, beadboard rests on top of the utility channel 0.5x1.5” trim",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "In the beadboard build the beadboard rests on top of the utility channel's 0.5x1.5 inch trim."
+   "text": "In the generalized beadboard steps, for walls with a channel, the beadboard rests on top of the utility channel 0.5x1.5 inch trim."
   },
   {
    "field": "parts",
-   "id": "s-73aaa73b98",
+   "id": "s-0f626f37cc",
    "sources": [
     {
-     "quote": "Utility Channel Upper Lath (¾” thick 1x2)",
+     "quote": "First Floor - Bottom of Beadboard Determines:\nTop of 9 foot module - 96” up\nWall Module Frame - 5.5” or 3.5” thick\nFlat blocking - Midpoint of 2x4 \nFlat Cover Beadboard (⅜” thick)\nUtility Channel Upper Lath (¾” thick 1x2)",
      "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
      "title": "SEH 4 Electrical Build",
      "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
     }
    ],
    "status": "sourced",
-   "text": "The electrical deck lists the channel's upper lath as 3/4 inch thick 1x2."
+   "text": "In the list of what the bottom of the beadboard determines on the first floor, the utility channel upper lath is 3/4 inch thick 1x2."
   },
   {
    "field": "joints",
-   "id": "s-0511a80444",
+   "id": "s-0a040d71e2",
    "sources": [
     {
-     "quote": "a U-shaped utility channel that simply goes on as a last step, and is removable with trim screws. Joints may be caulked.",
+     "quote": "In the case of drywall and other sheathing - the method evolves to standard finish of interior sheathing, and a U-shaped utility channel that simply goes on as a last step, and is removable with trim screws. Joints may be caulked.",
      "sha256": "8fb78339fa93bffb78e7327915b9f22c43805de3dd8e4acfca5b767bc3a07f12",
      "title": "Utility Channel",
      "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel"
     }
    ],
    "status": "sourced",
-   "text": "The channel goes on last, is removable with trim screws, and its joints may be caulked."
+   "text": "With drywall and other sheathing, the U-shaped utility channel simply goes on as a last step and is removable with trim screws; joints may be caulked."
   },
   {
    "field": "boundary",
@@ -186,17 +188,17 @@
   },
   {
    "field": "dimensions",
-   "id": "s-ece2c47205",
+   "id": "s-7acd212676",
    "sources": [
     {
-     "quote": "9-⅛” magic number for bottom of channel - always\n11-⅝” for bottom of beadboard",
+     "quote": "9-⅛” magic number for bottom of channel - always\n11-⅝” for bottom of beadboard\nThus, the only difference between first and second floor is 11-⅝” vs 13-⅛” height to beadboard - meaning a wider bottom beadboard piece on 1st floor.",
      "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
      "title": "SEH 4 Electrical Build",
      "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
     }
    ],
    "status": "sourced",
-   "text": "The channel's bottom is always at 9-1/8 inches, and the bottom of the beadboard is at 11-5/8 inches."
+   "text": "The bottom of the channel is always at 9-1/8 inches and the bottom of the beadboard at 11-5/8 inches; the only difference between first and second floor is 11-5/8 versus 13-1/8 inches height to beadboard, meaning a wider bottom beadboard piece on the first floor."
   },
   {
    "field": "why",
@@ -214,5 +216,5 @@
   }
  ],
  "title": "Utility Channel Closure",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

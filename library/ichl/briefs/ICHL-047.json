@@ -8,23 +8,23 @@
   {
    "about": [
     "s-f025adf5df",
-    "s-80e1f2b3da"
+    "s-86dbe2f413"
    ],
    "field": "variants",
-   "id": "q-412080e286",
+   "id": "q-1e58da0d3d",
    "kind": "confirm",
    "options": [],
-   "prompt": "The slides show both a straddling base and a fork, and one slide says the fork is not needed and only the mid guide works. Is the mid guide alone the design we build?",
+   "prompt": "One slide says the modified base either straddles the material or is elongated, and another says a fork is not necessary and only the mid guide works well. Is the mid guide alone the design we build?",
    "state": "open",
    "why": "It decides which parts the saw guide has."
   },
   {
    "about": [],
    "field": "tools",
-   "id": "q-b47706093c",
+   "id": "q-0187aedbf3",
    "kind": "gap",
    "options": [],
-   "prompt": "The slides leave open how to adjust the guide, comparing it to a simple MDF step jig. How is the guide set for different cut lengths?",
+   "prompt": "How is the saw guide set or adjusted for different cut lengths?",
    "state": "open",
    "why": "The build instructions need the adjustment method."
   }
@@ -47,21 +47,21 @@
   },
   {
    "field": "what",
-   "id": "s-b3af5a4c0d",
+   "id": "s-4a57f8384d",
    "sources": [
     {
-     "quote": "Innovate: simplest base for cutting by using edge of workpiece as the guide.",
+     "quote": "Innovate: simplest base for cutting by using edge of workpiece as the guide. ,Turning your circular saw into edge-guided cutoff saw",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The saw guide is a simple base that uses the edge of the workpiece or of a guiding material to guide a circular saw as an edge-guided cutoff saw."
+   "text": "The idea is the simplest base for cutting, using the edge of the workpiece as the guide, which turns a circular saw into an edge-guided cutoff saw."
   },
   {
    "field": "function",
-   "id": "s-d8e656aa17",
+   "id": "s-e060bbf1ac",
    "sources": [
     {
      "quote": "Solution: Modified base is a raised rail, and it rides along the edge of the guiding material..",
@@ -71,11 +71,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The modified saw base is a raised rail that rides along the edge of the guiding material."
+   "text": "The modified base is a raised rail that rides along the edge of the guiding material."
   },
   {
    "field": "function",
-   "id": "s-ecd65924a7",
+   "id": "s-21f4b267eb",
    "sources": [
     {
      "quote": "Wherever you ride this rail you cut. So you can cut on 2 sides of the stud",
@@ -85,7 +85,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Because the rail rides on either side of a stud edge, the cut can be made on two sides of the stud."
+   "text": "Wherever you ride the rail you cut, so you can cut on 2 sides of the stud."
   },
   {
    "field": "variants",
@@ -103,21 +103,21 @@
   },
   {
    "field": "parameters",
-   "id": "s-80e1f2b3da",
+   "id": "s-86dbe2f413",
    "sources": [
     {
-     "quote": "Fork not necessary - only mid guide works well. Can straddle 2x8 lumber",
+     "quote": "Fork not necessary - only mid guide works well. Can straddle 2x8 lumber\nEdge-guiding material\nSimple Edge Guide Jig  Allows Cutting of Exact Lengths Without Measuring",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "On one version only the mid guide works well and it can straddle 2x8 lumber."
+   "text": "On the Simple Edge Guide Jig slide, a fork is not necessary, only the mid guide works well, and it can straddle 2x8 lumber."
   },
   {
    "field": "tools",
-   "id": "s-4cd67ef886",
+   "id": "s-a97db7ba95",
    "sources": [
     {
      "quote": "Quick release from base with 4 toggle clamps",
@@ -127,7 +127,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The jig releases quickly from the saw base with 4 toggle clamps."
+   "text": "Quick release from the base is with 4 toggle clamps."
   },
   {
    "field": "parts",
@@ -142,22 +142,8 @@
    ],
    "status": "sourced",
    "text": "The back of the guide is raised."
-  },
-  {
-   "field": "best_source",
-   "id": "s-7936a43e18",
-   "sources": [
-    {
-     "quote": "Saw Guide Problem Statement",
-     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
-     "title": "Build 4",
-     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
-    }
-   ],
-   "status": "sourced",
-   "text": "The deck slides titled 'Saw Guide Problem Statement' and 'Saw Jig CAD' document the design."
   }
  ],
  "title": "Saw Guide Jig",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

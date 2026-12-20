@@ -14,22 +14,22 @@
   {
    "about": [],
    "field": "tools",
-   "id": "q-01fe82f41e",
+   "id": "q-a397d6b571",
    "kind": "gap",
    "options": [],
-   "prompt": "Which tape do you use on OSB seams, on the rigid roof insulation, and on the house wrap? The decks say only seam tape and red tape.",
+   "prompt": "Which tape do you use on OSB seams, on the rigid roof insulation, and on the house wrap?",
    "state": "open",
    "why": "A parts list needs the tape product for each use."
   },
   {
    "about": [
-    "s-24d47fe93d"
+    "s-5607269f70"
    ],
    "field": "tools",
-   "id": "q-47fac64d82",
+   "id": "q-74e25f5420",
    "kind": "confirm",
    "options": [],
-   "prompt": "The batt time estimate of about 2 minutes per cavity came from a Build 6 slide. Is that still what a first-timer crew gets?",
+   "prompt": "One slide estimates that 2 minutes per batt cavity may be correct on average. Is that what a first-timer crew gets?",
    "state": "open",
    "why": "Sets the time target a learner works toward."
   }
@@ -52,7 +52,7 @@
   },
   {
    "field": "tools",
-   "id": "s-86e50edd46",
+   "id": "s-a6d424302a",
    "sources": [
     {
      "quote": "Post-OSB - install house wrap using cap nailer. House wrap hung on a hanger.",
@@ -62,11 +62,11 @@
     }
    ],
    "status": "sourced",
-   "text": "House wrap is hung on a hanger and fastened over the OSB with a cap nailer."
+   "text": "After the OSB, house wrap is installed using a cap nailer; the house wrap is hung on a hanger."
   },
   {
    "field": "tools",
-   "id": "s-ba159e23e4",
+   "id": "s-6f73b95964",
    "sources": [
     {
      "quote": "Roof Insulation - insulation stapler. See above link.",
@@ -76,21 +76,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Roof insulation is fastened with an insulation stapler."
+   "text": "Roof insulation uses an insulation stapler."
   },
   {
    "field": "tools",
-   "id": "s-5bbb8e0109",
+   "id": "s-5b830d654b",
    "sources": [
     {
-     "quote": "Problem Statement - smooth unrolling of 9’ wide insulation, with only 1 person",
+     "quote": "House Wrap Unroller\nProblem Statement - smooth unrolling of 9’ wide insulation, with only 1 person",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "A house wrap unroller was designed so one person can unroll a 9 ft wide roll smoothly."
+   "text": "The house wrap unroller's problem statement is smooth unrolling of 9 foot wide insulation with only 1 person."
   },
   {
    "field": "tools",
@@ -111,7 +111,7 @@
    "id": "s-3e0289b454",
    "sources": [
     {
-     "quote": "Good cutting knife. Does spray foam insulation knife work? Yes.",
+     "quote": "Batt insulation workflow\n\nGood cutting knife. Does spray foam insulation knife work? Yes.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
@@ -122,17 +122,17 @@
   },
   {
    "field": "tools",
-   "id": "s-24d47fe93d",
+   "id": "s-5607269f70",
    "sources": [
     {
-     "quote": "20 seconds per cavity. Maybe call it 20 sec per cavity, and ½ minute per each cut and feature: 1.5 min above thus makes sense for a typical cavity.",
+     "quote": "20 seconds per cavity. Maybe call it 20 sec per cavity, and ½ minute per each cut and feature: 1.5 min above thus makes sense for a typical cavity. 1.5 min to 6 min for complex ones. Most are typical, add  50% complex, so 2 min may be correct on average.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Batt time was estimated at about 20 seconds per cavity plus half a minute per cut or feature, about 2 minutes per cavity on average."
+   "text": "A batt time estimate says maybe 20 seconds per cavity plus half a minute per cut and feature, 1.5 to 6 minutes for complex cavities, so 2 minutes may be correct on average."
   },
   {
    "field": "tools",
@@ -150,19 +150,19 @@
   },
   {
    "field": "joints",
-   "id": "s-1028efa08d",
+   "id": "s-f512dfccf8",
    "sources": [
     {
-     "quote": "Insulation - screwed in with 6” screws and taped with red tape.",
+     "quote": "Roof is priority before sides? It should be:\nInsulation - screwed in with 6” screws and taped with red tape.",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Roof insulation layers are held with 6 inch screws and taped with red tape."
+   "text": "In the roof workflow, insulation is screwed in with 6 inch screws and taped with red tape."
   }
  ],
  "title": "Insulation and air/weather barrier",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:04+00:00"
 }

@@ -4,18 +4,7 @@
  "key": "ICHL-084",
  "members": [],
  "parking_lot": [],
- "questions": [
-  {
-   "about": [],
-   "field": "dimensions",
-   "id": "q-3025a30c87",
-   "kind": "gap",
-   "options": [],
-   "prompt": "The 7.25 inch trim stack at the garage door is noted as 1/8 inch off because OSB is 0.44 inch, not 0.5. What dimension do we draw?",
-   "state": "open",
-   "why": "The drawing needs one number for this stack."
-  }
- ],
+ "questions": [],
  "registry_revision": 339153,
  "statements": [
   {
@@ -34,7 +23,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-1f5758d49e",
+   "id": "s-e28205e79b",
    "sources": [
     {
      "quote": "Visual diagram of all trim",
@@ -44,63 +33,49 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki Exterior Trim page links a visual diagram of all trim in Build Doc Part 2."
-  },
-  {
-   "field": "best_source",
-   "id": "s-4d43c33cef",
-   "sources": [
-    {
-     "quote": "Front door trim correction",
-     "sha256": "940add09b16b3a051a668752f32eaef13013c60c68f26b10da02e340e62a7c65",
-     "title": "13 Exterior Trim",
-     "url": "https://wiki.opensourceecology.org/wiki/13_Exterior_Trim"
-    }
-   ],
-   "status": "sourced",
-   "text": "The same page links door trim slides: front door trim correction, garage door trim, and a triangular trim for plumb correction."
+   "text": "The page links a visual diagram of all trim."
   },
   {
    "field": "parts",
-   "id": "s-e198f7c094",
+   "id": "s-ed7f32b2f8",
    "sources": [
     {
-     "quote": "1x8 outer trim 1x2 inner trim 1x4 baseboard trim 1x10 top trim",
+     "quote": "Garage Build 4 Add top plate and Trim Notes 2x8 top plate on right side 2x6 top plate on front and back 2x8 top plate (20’, spans over front and back) 2x6 top plate (trim is larger) 1x8 outer trim 1x2 inner trim 1x4 baseboard trim 1x10 top trim",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Garage deck trim set: 1x8 outer, 1x2 inner, 1x4 baseboard and 1x10 top trim."
+   "text": "Garage build step 4 trim notes: 1x8 outer trim, 1x2 inner trim, 1x4 baseboard trim and 1x10 top trim."
   },
   {
    "field": "parts",
-   "id": "s-44104080df",
+   "id": "s-1edac2b377",
    "sources": [
     {
-     "quote": "Top: 1x10 Out: 1x8 In: 1x2 Bottom: 1x4 Back: 1x8",
+     "quote": "Stain top, outside, inside. Stain back 3 verticals, + deck sheathing. Top: 1x10 Out: 1x8 In: 1x2 Bottom: 1x4 Back: 1x8 But: also 1x10 at garage door",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Stained garage trim uses 1x10 on top, 1x8 outside, 1x2 inside, 1x4 bottom and 1x8 back."
+   "text": "Stained trim: top 1x10, outside 1x8, inside 1x2, bottom 1x4, back 1x8, and also 1x10 at the garage door."
   },
   {
    "field": "parts",
-   "id": "s-5376d60a85",
+   "id": "s-8a5ad0522f",
    "sources": [
     {
-     "quote": "[6] Corner Trims, [3] back verticals, [2] door trims (front and garage)",
+     "quote": "[6] Corner Trims, [3] back verticals, [2] door trims (front and garage) [10] Windows (unless windows have built-in J-channel)",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The trim count for the garage deck is 6 corner trims, 3 back verticals and 2 door trims."
+   "text": "A trim count: 6 corner trims, 3 back verticals, 2 door trims (front and garage), and 10 windows unless the windows have built-in J-channel."
   },
   {
    "field": "dimensions",
@@ -132,73 +107,73 @@
   },
   {
    "field": "dimensions",
-   "id": "s-7e439ff4ff",
+   "id": "s-46c7db2b90",
    "sources": [
     {
-     "quote": "Front flange extends 6.25” to each side.",
+     "quote": "Garage Door Trim - measure and make the 2 vertical angles. Both white and stained are same length. Front is 1x6 and treated is 1x8. Scrail with a couple scrails. Angle assemblies are made by predrilling and holding with trim screws, then scrail it. Measure cross width,and make top assembly. Front flange extends 6.25” to each side.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Garage door trim front flange extends 6.25 inches to each side."
+   "text": "On the garage door trim, the front flange of the top assembly extends 6.25 inches to each side."
   },
   {
    "field": "sequence",
-   "id": "s-d87b5052c9",
+   "id": "s-e521ae4c70",
    "sources": [
     {
-     "quote": "Measure on door to verify dimensions below",
+     "quote": "Trim Correction Build Sequence: Measure on door to verify dimensions below Cut boards Paint Build side trim assembly, 2 sides Finish nail from back side for clean attachment. Use some deck screws with hole predrill for durability Mount side trim assembly to door, do both sides Use siding or framing nails into house. Build top trim assembly. Mount top assembly",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Front door trim correction: measure the door, cut boards, paint, build the two side assemblies, mount them, then build and mount the top."
+   "text": "Trim correction sequence: measure on the door to verify dimensions, cut boards, paint, build the 2 side trim assemblies, mount them to the door, then build and mount the top trim assembly."
   },
   {
    "field": "joints",
-   "id": "s-0e8ff4e3aa",
+   "id": "s-5c846112db",
    "sources": [
     {
-     "quote": "Use some deck screws with hole predrill for durability",
+     "quote": "Build side trim assembly, 2 sides Finish nail from back side for clean attachment. Use some deck screws with hole predrill for durability",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Door trim side assemblies are finish nailed from the back and add predrilled deck screws for durability."
+   "text": "The side trim assemblies are finish nailed from the back side for clean attachment, with some predrilled deck screws for durability."
   },
   {
    "field": "joints",
-   "id": "s-f0b82dbc7f",
+   "id": "s-532036006b",
    "sources": [
     {
-     "quote": "Mount top assembly - framing nails into house, deck screw + predrill on top",
+     "quote": "Mount side trim assembly to door, do both sides Use siding or framing nails into house. Build top trim assembly. Mount top assembly - framing nails into house, deck screw + predrill on top",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Door trim assemblies mount to the house with siding or framing nails; the top assembly uses framing nails plus a predrilled deck screw on top."
+   "text": "The side trim assemblies mount with siding or framing nails into the house; the top assembly uses framing nails into the house plus a predrilled deck screw on top."
   },
   {
    "field": "materials",
-   "id": "s-0a8faeb946",
+   "id": "s-2594ad7995",
    "sources": [
     {
-     "quote": "LP 1x4 - 80’8”+103’+37’2-½” ~221’ - 13.8 sticks of 16’",
+     "quote": "Window + Door: LP 1x4 - 80’8”+103’+37’2-½” ~221’ - 13.8 sticks of 16’",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Window and door trim in LP 1x4 totals about 221 feet, or 13.8 sticks of 16 feet."
+   "text": "Window and door trim: LP 1x4, about 221 feet in all, or 13.8 sticks of 16 feet."
   },
   {
    "field": "mistakes",
@@ -216,5 +191,5 @@
   }
  ],
  "title": "Exterior Trim",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

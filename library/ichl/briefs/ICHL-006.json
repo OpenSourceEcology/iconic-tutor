@@ -13,11 +13,11 @@
    "options": [],
    "prompt": "For the slab, how wide is the horizontal insulation skirt, how thick, and how deep is it buried?",
    "state": "open",
-   "why": "The slab pages name the skirt but give no numbers; the 12 inch and 2 foot figures belong to other details."
+   "why": "The slab pages name the skirt but give no numbers; the 12 inch figure belongs to the gravel skirt box detail."
   },
   {
    "about": [
-    "s-49018894e7"
+    "s-7739fd5fc6"
    ],
    "field": "mistakes",
    "id": "q-18de9d27b6",
@@ -49,7 +49,7 @@
    "id": "s-7d20651513",
    "sources": [
     {
-     "quote": "P2 - Horizontal Insulation Skirt",
+     "quote": "Build Procedure - Slab\nPage 18 - SH2 forms and digging. SH4 - P5. \nP1 - squaring. For squaring a non-square of SH4 - P3\nP28 - rough plumbing\nP9 - Frost Protected Shallow Foundation \nP2 - Horizontal Insulation Skirt",
      "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
      "title": "Foundation - Incremental Housing Construction Set",
      "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
@@ -60,7 +60,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-0a8505f930",
+   "id": "s-9846197605",
    "sources": [
     {
      "quote": "Dig rim for 18“ Frost Protected Shallow Foundation - 14” down for 4” gravel.",
@@ -70,25 +70,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The frost protected rim for the slab is dug 18 inches, which is 14 inches down plus 4 inches of gravel."
+   "text": "For an 18 inch frost protected shallow foundation, the rim is dug 14 inches down for 4 inches of gravel."
   },
   {
    "field": "parts",
-   "id": "s-8de6ebcbc8",
+   "id": "s-c27987f540",
    "sources": [
     {
-     "quote": "Stained 2x6 next to the vinyl foundation insulation skirt - part of a long box that is 12\" wide - all around house.",
+     "quote": "Gravel Skirt Box - CAD\nConcept:\nStained 2x6 next to the vinyl foundation insulation skirt - part of a long box that is 12\" wide - all around house.\n2\" of vinyl skirt exposed above, so top of box is 2\" below start of vinyl siding\nHorizontal insulation below box 12\" wide",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "A gravel skirt box 12 inches wide runs all around the house over horizontal insulation, next to the vinyl foundation insulation skirt."
+   "text": "The gravel skirt box is a stained 2x6 next to the vinyl foundation insulation skirt, part of a 12 inch wide box all around the house, with 12 inch wide horizontal insulation below it."
   },
   {
    "field": "dimensions",
-   "id": "s-e9cd729ffd",
+   "id": "s-8eea8ff625",
    "sources": [
     {
      "quote": "2\" of vinyl skirt exposed above, so top of box is 2\" below start of vinyl siding",
@@ -98,11 +98,11 @@
     }
    ],
    "status": "sourced",
-   "text": "About 2 inches of vinyl skirt is left exposed so the top of the box sits 2 inches below the start of the vinyl siding."
+   "text": "2 inches of vinyl skirt stay exposed above the box, so the top of the box is 2 inches below the start of the vinyl siding."
   },
   {
    "field": "mistakes",
-   "id": "s-49018894e7",
+   "id": "s-7739fd5fc6",
    "sources": [
     {
      "quote": "What is industry standard for protecting buried horizontal insulation from rodents?",
@@ -112,9 +112,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The crew asked what the industry standard is for protecting buried horizontal insulation from rodents."
+   "text": "A deck note asks, as an open question, what the industry standard is for protecting buried horizontal insulation from rodents."
   }
  ],
  "title": "Slab Foundation Frost Protected Footer",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

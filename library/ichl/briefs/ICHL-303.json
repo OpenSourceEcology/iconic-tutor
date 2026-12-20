@@ -20,7 +20,7 @@
   },
   {
    "about": [
-    "s-502bdb4313"
+    "s-6074bb2e6a"
    ],
    "field": "neighbors",
    "id": "q-a1420761ad",
@@ -33,10 +33,10 @@
   {
    "about": [],
    "field": "cuts",
-   "id": "q-1bb44f037e",
+   "id": "q-c9696f203b",
    "kind": "gap",
    "options": [],
-   "prompt": "In the 9 to 10 foot case the slides show a 10 foot sheet cut down with 'lots of waste'. How is the sheet laid out and what happens with the offcut?",
+   "prompt": "For 9 to 10 foot walls, how are the drywall sheets laid out, and what happens with the offcut?",
    "state": "open",
    "why": ""
   }
@@ -56,34 +56,6 @@
    ],
    "status": "sourced",
    "text": "Interior sheathing. Scope: defines drywall technique. Intefaces with studs and blocking underneath, surface trim, surface-mounted devices, penetrations (wiring, plumbing, HVAC), and edge/corner trim."
-  },
-  {
-   "field": "best_source",
-   "id": "s-dcfc6e2a69",
-   "sources": [
-    {
-     "quote": "Iconic Drywall - 8’ case",
-     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
-     "title": "Iconic Drywall",
-     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
-    }
-   ],
-   "status": "sourced",
-   "text": "The 'Iconic Drywall' slides cover the drywall design for an 8 ft case."
-  },
-  {
-   "field": "best_source",
-   "id": "s-dfeb41749c",
-   "sources": [
-    {
-     "quote": "Beadboard or drywall cases",
-     "sha256": "2cdf8432007111b59af4103c2c61762f6269dbf456bc18de355fc32306c96b72",
-     "title": "31 Drywall + Utility Channel",
-     "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki links a slide on 'Beadboard or drywall cases'."
   },
   {
    "field": "dimensions",
@@ -115,7 +87,7 @@
   },
   {
    "field": "function",
-   "id": "s-671271f1d5",
+   "id": "s-2f6bd7a250",
    "sources": [
     {
      "quote": "⅝” drywall is standard for 24” oc to reduce sag over time between joists.",
@@ -125,35 +97,35 @@
     }
    ],
    "status": "sourced",
-   "text": "5/8 inch drywall is standard on 24 inch centers to reduce sag over time between joists."
+   "text": "5/8 inch drywall is standard for 24 inch on center to reduce sag over time between joists."
   },
   {
    "field": "cuts",
-   "id": "s-6645ad92c2",
+   "id": "s-64bdc6f5fd",
    "sources": [
     {
-     "quote": "Ceiling - long sides perpendicular to joists",
+     "quote": "Ceiling - long sides perpendicular to joists, but ⅝” drywall is standard for 24” oc to reduce sag over time between joists. Short edges must end up on joists.",
      "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
      "title": "Iconic Drywall",
      "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
     }
    ],
    "status": "sourced",
-   "text": "On the ceiling the long sides run perpendicular to the joists and short edges must end on joists."
+   "text": "On the ceiling the long sides run perpendicular to the joists and short edges must end up on joists."
   },
   {
    "field": "cuts",
-   "id": "s-50e5c814b3",
+   "id": "s-eb9db634a6",
    "sources": [
     {
-     "quote": "Walls - unsupported edge at bottom can exist - if protected by a utility channel.",
+     "quote": "Walls - unsupported edge at bottom can exist - if protected by a utility channel. Channel protects bottom 2”, and more robust if 3-4” are covered.",
      "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
      "title": "Iconic Drywall",
      "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
     }
    ],
    "status": "sourced",
-   "text": "On walls an unsupported bottom edge can exist if a utility channel protects it."
+   "text": "On walls an unsupported edge at the bottom can exist if protected by a utility channel; the channel protects the bottom 2 inches, and it is more robust if 3-4 inches are covered."
   },
   {
    "field": "parts",
@@ -171,35 +143,35 @@
   },
   {
    "field": "sequence",
-   "id": "s-201ee65b6f",
+   "id": "s-701fa84c42",
    "sources": [
     {
-     "quote": "Ceiling drywall installed first",
+     "quote": "Ceiling drywall installed first\nInstall drywall backing strips for ceiling drywall on all walls",
      "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
      "title": "Iconic Drywall",
      "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
     }
    ],
    "status": "sourced",
-   "text": "Ceiling drywall is installed first, with backing strips for it on all walls."
+   "text": "Ceiling drywall is installed first, with drywall backing strips for the ceiling drywall installed on all walls."
   },
   {
    "field": "materials",
-   "id": "s-cb5935ec70",
+   "id": "s-013a94c9a9",
    "sources": [
     {
-     "quote": "Easy Sand 45 and Plus 3 for drywall",
+     "quote": "Build Schema\nEasy Sand 45 and Plus 3 for drywall",
      "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
      "title": "Iconic Drywall",
      "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
     }
    ],
    "status": "sourced",
-   "text": "The build schema names Easy Sand 45 and Plus 3 for drywall."
+   "text": "The build schema lists Easy Sand 45 and Plus 3 for drywall."
   },
   {
    "field": "neighbors",
-   "id": "s-502bdb4313",
+   "id": "s-6074bb2e6a",
    "sources": [
     {
      "quote": "For drywall, we are migrating to recessed outlets so that we can cover drywall and then cut out electrical boxes with magnetic location.",
@@ -209,9 +181,9 @@
     }
    ],
    "status": "sourced",
-   "text": "For drywall the plan is to move to recessed outlets, cover the wall with drywall, then cut out the electrical boxes using magnetic location."
+   "text": "For drywall, OSE is migrating to recessed outlets so the drywall can cover them and the electrical boxes are then cut out using magnetic location."
   }
  ],
  "title": "Drywall",
- "updated": "2026-12-20T21:02:21+00:00"
+ "updated": "2026-12-20T21:28:23+00:00"
 }

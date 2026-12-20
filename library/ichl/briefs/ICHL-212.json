@@ -7,24 +7,24 @@
  "questions": [
   {
    "about": [
-    "s-dd2efd15b7",
-    "s-ff7dd7303a"
+    "s-668fc9c36f",
+    "s-2f5d6ad065"
    ],
    "field": "dimensions",
-   "id": "q-6b279ed44f",
+   "id": "q-36ecb69a3c",
    "kind": "conflict",
    "options": [],
-   "prompt": "Build 4 puts the first floor vanity boxes at 90 inches from the floor, but Build 8 says the mirror top is level with the top of the box at 44 inches. Which height is the box on each floor?",
+   "prompt": "Build 4 puts the first floor vanity light boxes 90 inches from the floor, and Build 8 sets the mirror top 44 inches above the vanity, even with the top of the box. Which should new builds follow?",
    "state": "open",
-   "why": "The two heights cannot both describe the box."
+   "why": "The two builds place the box differently."
   },
   {
    "about": [],
    "field": "dimensions",
-   "id": "q-0d646f7804",
+   "id": "q-b8f75d4d47",
    "kind": "gap",
    "options": [],
-   "prompt": "The Build 4 slide asks whether the lights should be at the same separation and height but centered over the sinks on a double vanity. What is the rule?",
+   "prompt": "On a double vanity, do the lights keep the same separation and height, or sit centered over each sink?",
    "state": "open",
    "why": "The slide leaves it as a question."
   }
@@ -47,7 +47,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-43d93bb9d2",
+   "id": "s-36286ce47a",
    "sources": [
     {
      "quote": "*Vanity light locations example [",
@@ -57,56 +57,56 @@
     }
    ],
    "status": "sourced",
-   "text": "The Vanity Lights wiki page links a vanity light locations example in Build 4."
+   "text": "The Vanity Lights wiki page links a vanity light locations example."
   },
   {
    "field": "parts",
-   "id": "s-92daa98787",
+   "id": "s-9e586f812a",
    "sources": [
     {
-     "quote": "2 square boxes, 20 ci needed for receiver + light. Second light has no receiver.",
+     "quote": "Box B39-40 - Vanity Lights First Floor + Bath GFCI 1 = Box BG1\n\n2 square boxes, 20 ci needed for receiver + light. Second light has no receiver.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Each vanity uses 2 square 20 ci boxes; the first holds a receiver and light and the second light has no receiver."
+   "text": "For the first floor vanity lights (boxes B39-40), 2 square boxes are used; 20 ci is needed for receiver plus light, and the second light has no receiver."
   },
   {
    "field": "dimensions",
-   "id": "s-dd2efd15b7",
+   "id": "s-668fc9c36f",
    "sources": [
     {
-     "quote": "90” from floor (sill plate included)",
+     "quote": "Box B39-40 - Vanity Lights First Floor + Bath GFCI 1 = Box BG1\n\n2 square boxes, 20 ci needed for receiver + light. Second light has no receiver.\n90” from floor (sill plate included)",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "On the first floor the vanity boxes are 90 inches from the floor, sill plate included."
+   "text": "The Build 4 slide for the first floor vanity light boxes gives 90 inches from the floor, sill plate included."
   },
   {
    "field": "dimensions",
-   "id": "s-ff7dd7303a",
+   "id": "s-2f5d6ad065",
    "sources": [
     {
-     "quote": "Mark location - 42”/44” (1st/2nd) high and between lights, horizontal orientation",
+     "quote": "Vanity Mirror\nMark location - 42”/44” (1st/2nd) high and between lights, horizontal orientation\nQC height - 5” + 34” + 5” above vanity = 44” - even with top of electrical box. 42” on first floor.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The vanity mirror is located 42 inches high on the first floor and 44 inches on the second."
+   "text": "In Build 8 the vanity mirror is marked 42 inches high on the 1st floor and 44 inches on the 2nd, between the lights; the QC height, 5 + 34 + 5 inches above the vanity = 44 inches, is even with the top of the electrical box."
   },
   {
    "field": "neighbors",
    "id": "s-75446941da",
    "sources": [
     {
-     "quote": "Interconnection: 8’11” of 14/2  wire feeds upstream to B34.",
+     "quote": "Box B39-40 - Vanity Lights First Floor + Bath GFCI 1 = Box BG1\n\n2 square boxes, 20 ci needed for receiver + light. Second light has no receiver.\n90” from floor (sill plate included)\nInterconnection: 8’11” of 14/2  wire feeds upstream to B34.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
@@ -120,7 +120,7 @@
    "id": "s-be9a1b27eb",
    "sources": [
     {
-     "quote": "Interconnection: 10’3” of 14/2  wire feeds upstream to B34.",
+     "quote": "Box B41-42 -  Vanity Lights Second Floor + Box BG2 GFCI - CAD\n2 square boxes, 20 ci needed for receiver + light. Second light has no receiver.\nInterconnection: 10’3” of 14/2  wire feeds upstream to B34.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
@@ -131,7 +131,7 @@
   },
   {
    "field": "neighbors",
-   "id": "s-e86aa5ef10",
+   "id": "s-2ea0552e31",
    "sources": [
     {
      "quote": "Vanity wire goes thru same subfloor wire hole as wire to Bath 1 ceiling light.",
@@ -141,9 +141,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The first floor vanity wire goes through the same subfloor wire hole as the wire to the Bath 1 ceiling light."
+   "text": "The vanity wire goes through the same subfloor wire hole as the wire to the Bath 1 ceiling light."
   }
  ],
  "title": "Vanity Lights",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

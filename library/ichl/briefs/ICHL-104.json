@@ -8,14 +8,14 @@
   {
    "about": [
     "s-2fd680f572",
-    "s-d3c8ab80b1",
-    "s-45d829dba7"
+    "s-7f807845e9",
+    "s-67f614048b"
    ],
    "field": "dimensions",
-   "id": "q-699be98927",
+   "id": "q-1b42c6e043",
    "kind": "conflict",
    "options": [],
-   "prompt": "The through-wall hole in the vinyl is given as 2.75 inches, 2 inches, and 2.5 inches in three Build 5 slides. Which do we drill?",
+   "prompt": "Three slides give the hole through the vinyl as 2.75 inches, 2 inches and 2.5 inches. Which do we drill?",
    "state": "open",
    "why": "The hole saw and the template depend on it."
   },
@@ -25,22 +25,22 @@
     "s-237adc4869"
    ],
    "field": "sequence",
-   "id": "q-972da1c647",
+   "id": "q-cca72eaf9c",
    "kind": "confirm",
    "options": [],
-   "prompt": "Do we fit the through-tube under the vinyl or outside it? The steps say under, a note says the actual build went outside.",
+   "prompt": "The steps mount the tube flush with the vinyl siding; a note says the actual build fitted outside the vinyl, not inside. Which way should we document?",
    "state": "open",
    "why": "The order and siding cut depend on it."
   },
   {
    "about": [
-    "s-c168a953a8"
+    "s-644d61f125"
    ],
    "field": "dimensions",
-   "id": "q-4f8d284d2e",
+   "id": "q-ac3490191b",
    "kind": "confirm",
    "options": [],
-   "prompt": "One slide says the blocking is 14 inches, SH4 used 15, and the current blueprint says go down to about 13. Which height is final?",
+   "prompt": "The main hole preview marks 14 inches, says SH4 did 15 and missed, and says the current blueprint is more like 13. Which is final?",
    "state": "open",
    "why": "The blocking and hole location come from it."
   }
@@ -63,7 +63,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-fea32cac3f",
+   "id": "s-b19e7da594",
    "sources": [
     {
      "quote": "Critical conduit for entry around which transfer switch and main breaker panel are hung",
@@ -73,7 +73,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The page calls the through-tube critical conduit that the transfer switch and main breaker panel hang from."
+   "text": "The page's work doc link calls it the critical conduit for entry, around which the transfer switch and main breaker panel are hung."
   },
   {
    "field": "parts",
@@ -105,7 +105,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-d3c8ab80b1",
+   "id": "s-7f807845e9",
    "sources": [
     {
      "quote": "Drill 2” through vinyl. Drill 2.75” exterior sheathing hole from inside.",
@@ -115,39 +115,39 @@
     }
    ],
    "status": "sourced",
-   "text": "The cheat sheet drills 2 inches through the vinyl and a 2.75 inch hole through the sheathing."
+   "text": "Another sequence says drill 2 inches through the vinyl, and drill the 2.75 inch exterior sheathing hole from inside."
   },
   {
    "field": "dimensions",
-   "id": "s-45d829dba7",
+   "id": "s-67f614048b",
    "sources": [
     {
-     "quote": "Hole through vinyl is 2.5”",
+     "quote": "Hole through vinyl is 2.5” Hole through OSB is 2.75”",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "A preview slide gives the hole through the vinyl as 2.5 inches."
+   "text": "A third slide gives the hole through the vinyl as 2.5 inches and the hole through the OSB as 2.75 inches."
   },
   {
    "field": "dimensions",
-   "id": "s-c168a953a8",
+   "id": "s-644d61f125",
    "sources": [
     {
-     "quote": "Go down more like 13” according to current blueprint.",
+     "quote": "Exterior Preview for Main Hole Location (FYI only, only relevant info is clamps location, length of conduit, length of 3” riser) 14” (correct 14” arrow) Did 15” in SH4 - missed - Go down more like 13” according to current blueprint. See pic - shift down 6” all together - move blocking down one vinyl row - measure from knockout to mid of next lower vinyl row for correct blocking location.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The slide says to go down more like 13 inches per the current blueprint for the blocking location."
+   "text": "The exterior preview for the main hole location marks 14 inches, notes SH4 did 15 inches and missed, and says go down more like 13 inches according to the current blueprint, moving the blocking down one vinyl row."
   },
   {
    "field": "parameters",
-   "id": "s-535bf914eb",
+   "id": "s-a9ff7c6397",
    "sources": [
     {
      "quote": "Oversize this hole by 1” over fitting flange to allow for easy tolerancing for the interior beadboard.",
@@ -157,7 +157,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The interior hole is oversized 1 inch past the fitting flange to allow tolerance for the beadboard."
+   "text": "Oversize this hole by 1 inch over the fitting flange to allow easy tolerancing for the interior beadboard."
   },
   {
    "field": "sequence",
@@ -203,5 +203,5 @@
   }
  ],
  "title": "Main Panel Through Tube",
- "updated": "2026-12-20T21:02:10+00:00"
+ "updated": "2026-12-20T21:28:13+00:00"
 }

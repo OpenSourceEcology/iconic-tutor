@@ -8,26 +8,26 @@
   {
    "about": [
     "s-22308580c4",
-    "s-2eaeffa08c"
+    "s-e57f9208b6"
    ],
    "field": "function",
-   "id": "q-b34d04b9ab",
+   "id": "q-d738a5e45d",
    "kind": "conflict",
    "options": [],
-   "prompt": "The RLF template says 50 kW of PV on the roof, but the runner slides show 98 panels at 33 kW peak. How much PV does the RLF carry?",
+   "prompt": "The RLF page says 50 kW of PV on the roof, but the seven-column runner slide shows 98 panels at 33 kW peak. How much PV does the RLF carry?",
    "state": "open",
    "why": "It sets the runner count and the electrical design."
   },
   {
    "about": [
-    "s-2eaeffa08c",
-    "s-b71a876140"
+    "s-e57f9208b6",
+    "s-dcfb7292f0"
    ],
    "field": "dimensions",
-   "id": "q-e4a014ce41",
+   "id": "q-1ec5b9182e",
    "kind": "conflict",
    "options": [],
-   "prompt": "One runner slide has seven columns and 98 panels. Another has six sets at 8 ft centers and 84 panels. Which layout is built?",
+   "prompt": "The slides show two RLF runner layouts: seven sets with 98 panels, and six sets at 8 ft centers with 84 panels. Which one is built?",
    "state": "open",
    "why": "The runner cut list differs."
   },
@@ -131,78 +131,64 @@
    "text": "The RLF PV rails run north-south just as they do on the Hangar."
   },
   {
-   "field": "best_source",
-   "id": "s-a3dd626ebf",
-   "sources": [
-    {
-     "quote": "Roof edge detail",
-     "sha256": "8a10b4c43b5a7865a6d52b90494803a9dc310b48d2afa2b1686cf8b5a06f2b23",
-     "title": "Iconic Rapid Learning Facility",
-     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Rapid_Learning_Facility"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Iconic Rapid Learning Facility page links the PV rails, design considerations and roof edge detail slides."
-  },
-  {
    "field": "dimensions",
-   "id": "s-f7632a97a0",
+   "id": "s-f8649865ba",
    "sources": [
     {
-     "quote": "RLF Runners · 68′ × 52′ - [66] 2x6x16",
+     "quote": "RLF Runners · 68′ × 52′ - [66] 2x6x16 \n\nEach run: five 16′ boards + one nominal 8′ piece\n\n52′ east–west · 6 sets at 8′ centers\nN\nS\n1\n2\n3\n4\n5\n6\nCenter aisle: 7′ 11.1″\n68′ north–south",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "The RLF PV layout covers 68 ft north-south by 52 ft east-west, with runners from [66] 2x6x16 boards."
+   "text": "The RLF six-set runner layout is 68 ft north-south by 52 ft east-west, with [66] 2x6x16 runners."
   },
   {
    "field": "parts",
-   "id": "s-9cbb06d201",
+   "id": "s-0de2affbde",
    "sources": [
     {
-     "quote": "Each run: five 16′ boards + one nominal 8′ piece",
+     "quote": "RLF Runners · 7 Columns \nEach run: five 16′ boards + one nominal 8′ piece",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "Each RLF runner is five 16 ft boards plus one nominal 8 ft piece."
+   "text": "Each RLF runner run is five 16 ft boards plus one nominal 8 ft piece."
   },
   {
    "field": "dimensions",
-   "id": "s-2eaeffa08c",
+   "id": "s-e57f9208b6",
    "sources": [
     {
-     "quote": "98 panels: 7 sets × 14\n10″ gaps between panel ends\n6.4″ clearance at east / west edges\nRunner lines shown in orange\n33kW Peak",
+     "quote": "RLF Runners · 7 Columns \nEach run: five 16′ boards + one nominal 8′ piece\n70 whole boards + 7 boards cut into halves\n\n52′ east–west · 7 sets · 10″ gaps\nN\nS\n68′ north–south\n98 panels: 7 sets × 14\n10″ gaps between panel ends\n6.4″ clearance at east / west edges\nRunner lines shown in orange\n33kW Peak",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "The seven-column layout has 98 panels, 7 sets of 14, at 33kW peak."
+   "text": "The RLF seven-column runner layout has 98 panels, 7 sets of 14, at 33kW peak."
   },
   {
    "field": "dimensions",
-   "id": "s-b71a876140",
+   "id": "s-dcfb7292f0",
    "sources": [
     {
-     "quote": "84 panels: 6 sets × 14",
+     "quote": "52′ east–west · 6 sets at 8′ centers\nN\nS\n1\n2\n3\n4\n5\n6\nCenter aisle: 7′ 11.1″\n68′ north–south\n84 panels: 6 sets × 14",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "The six-set layout has 84 panels, 6 sets of 14."
+   "text": "The six-set layout, at 8 ft centers, has 84 panels, 6 sets of 14."
   },
   {
    "field": "dimensions",
-   "id": "s-b414362129",
+   "id": "s-a2186fd852",
    "sources": [
     {
      "quote": "Roof perimeter: 2 × (68′ + 52′) = 240 linear ft",
@@ -212,11 +198,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The roof perimeter is 240 linear feet."
+   "text": "The roof perimeter, 2 x (68 ft + 52 ft), is 240 linear feet."
   },
   {
    "field": "materials",
-   "id": "s-fefbf5711f",
+   "id": "s-0646e01c9c",
    "sources": [
     {
      "quote": "$200 in ½” XPS for puncture-proofing under runners",
@@ -226,11 +212,11 @@
     }
    ],
    "status": "sourced",
-   "text": "About $200 of 1/2 inch XPS goes under the runners for puncture-proofing."
+   "text": "$200 in 1/2 inch XPS is for puncture-proofing under the runners."
   },
   {
    "field": "checks",
-   "id": "s-8cd29b7521",
+   "id": "s-5060b2e09b",
    "sources": [
     {
      "quote": "Ceiling is defined as the bottom face of the bottom chords of ceiling trusses",
@@ -240,7 +226,7 @@
     }
    ],
    "status": "sourced",
-   "text": "For RLF drywall the ceiling is defined as the bottom face of the bottom chords of the ceiling trusses."
+   "text": "The drywall procedure defines the ceiling as the bottom face of the bottom chords of the ceiling trusses."
   },
   {
    "field": "materials",
@@ -258,5 +244,5 @@
   }
  ],
  "title": "Rapid Learning Facility",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

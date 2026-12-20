@@ -19,15 +19,15 @@
  "questions": [
   {
    "about": [
-    "s-41dc16697b"
+    "s-2b85746d9b"
    ],
    "field": "parameters",
-   "id": "q-28ae7315cd",
+   "id": "q-f96ff8faec",
    "kind": "confirm",
    "options": [],
-   "prompt": "The separate meter-base ground rod comes from Ameren's rules. Is that required wherever we build, or does it change with the utility?",
+   "prompt": "Ameren requires a ground at the meter base, while some utilities run a ground wire from the meter base to the power center. Do we design for Ameren everywhere, or change it with the utility?",
    "state": "open",
-   "why": "If it changes, the rod belongs under a utility option."
+   "why": "If it changes, the meter base ground belongs under a utility option."
   }
  ],
  "registry_revision": null,
@@ -48,17 +48,17 @@
   },
   {
    "field": "joints",
-   "id": "s-0f9f55fab2",
+   "id": "s-3da3a71fb5",
    "sources": [
     {
-     "quote": "Use antioxidant conductive paste. NEC does not require it, but it makes better contact.",
+     "quote": "Strip (both sides) + Connect main wires  \nHold neutral with channel locks\nUse antioxidant conductive paste. NEC does not require it, but it makes better contact.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Antioxidant conductive paste is used on the main connections, though code does not require it."
+   "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact."
   },
   {
    "field": "joints",
@@ -76,7 +76,7 @@
   },
   {
    "field": "joints",
-   "id": "s-cadfd90a4f",
+   "id": "s-3f39b9f4ea",
    "sources": [
     {
      "quote": "Hold neutral with channel locks or grips when tightening (375 in lb is a lot)",
@@ -86,7 +86,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The neutral is held with channel locks while tightening."
+   "text": "Hold the neutral with channel locks or grips when tightening, since 375 in lb is a lot."
   },
   {
    "field": "joints",
@@ -118,21 +118,21 @@
   },
   {
    "field": "why",
-   "id": "s-280c47ba6d",
+   "id": "s-33996ce6eb",
    "sources": [
     {
-     "quote": "Bonding occurs at this panel to allow all faults to run through the neutral wire.",
+     "quote": "Main breaker panel: First disconnect for grid. Needs ground rod. Any device following the main breaker is either a load or a subpanel. Bonding occurs at this panel to allow all faults to run through the neutral wire.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Bonding at the main breaker panel lets all faults run through the neutral wire."
+   "text": "The main breaker panel is the first disconnect for grid and needs a ground rod; bonding occurs there to allow all faults to run through the neutral wire."
   },
   {
    "field": "why",
-   "id": "s-b160c0b22a",
+   "id": "s-e721741345",
    "sources": [
     {
      "quote": "Challenge: pre-wiring and fitting, such that box is mounted in minutes to a predesigned, pre-blocked, pre-apertured location",
@@ -142,11 +142,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Equipment is prewired so a box can mount in minutes at a pre-blocked, pre-apertured location."
+   "text": "The challenge is pre-wiring and fitting so a box mounts in minutes at a predesigned, pre-blocked, pre-apertured location."
   },
   {
    "field": "why",
-   "id": "s-8a45cc287f",
+   "id": "s-ed181acc86",
    "sources": [
     {
      "quote": "Anything subject to ‘rampant lawnmowers’ needs protection. Thus higher and underground connections are Sch. 40.",
@@ -156,11 +156,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Above-ground and underground connections are Sch 40 because anything exposed to lawnmowers needs protection."
+   "text": "Anything subject to rampant lawnmowers needs protection, so higher and underground connections are Sch. 40."
   },
   {
    "field": "tools",
-   "id": "s-274542c89b",
+   "id": "s-7981a0ca54",
    "sources": [
     {
      "quote": "Mount main panel + meter box - 15 min",
@@ -170,7 +170,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Mounting the main panel and meter box takes about 15 minutes."
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes."
   },
   {
    "field": "tools",
@@ -188,7 +188,7 @@
   },
   {
    "field": "parameters",
-   "id": "s-41dc16697b",
+   "id": "s-2b85746d9b",
    "sources": [
     {
      "quote": "Conclusion: some utilities run a ground wire from meter base to main power center. Ameren does not allow this below. They require a ground at the meter base.",
@@ -198,11 +198,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Utilities differ on meter base grounding; Ameren requires a ground at the meter base and disallows a wire to the main power center."
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base."
   },
   {
    "field": "cuts",
-   "id": "s-c057d908d9",
+   "id": "s-cc3264f6e7",
    "sources": [
     {
      "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
@@ -212,9 +212,9 @@
     }
    ],
    "status": "sourced",
-   "text": "PVC bell ends go over spigots, and spigots never go inside pipe."
+   "text": "The bell end goes over the spigot; spigots never go inside pipe."
   }
  ],
  "title": "Electrical service, power center and grounding",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:04+00:00"
 }

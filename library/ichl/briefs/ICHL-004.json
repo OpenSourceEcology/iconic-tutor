@@ -27,15 +27,16 @@
   },
   {
    "about": [
-    "s-337a5c8420"
+    "s-6b90065c15",
+    "s-6a7f9672db"
    ],
    "field": "materials",
-   "id": "q-0de6f5e010",
+   "id": "q-898bdc9eb3",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the 10 yard, 40k lb slab figure still right for the current 1300 sf slab with thickened footer?",
+   "prompt": "An older design guide puts the foundation at about 10 yards, 40 thousand pounds of concrete. Is that still right for the 1300 square foot version?",
    "state": "open",
-   "why": "It comes from the Design Guide for the earlier 16x32 house."
+   "why": "It comes from design guide version v20.10.17, not a current build doc."
   }
  ],
  "registry_revision": 339153,
@@ -56,21 +57,21 @@
   },
   {
    "field": "best_source",
-   "id": "s-ee55227bee",
+   "id": "s-7017c2e77a",
    "sources": [
     {
-     "quote": "2 slab types, slab and stabilized subgrade",
+     "quote": "=Build Docs=\n*2 slab types, slab and stabilized subgrade",
      "sha256": "f2e7230a693f0f0be6b58844b3810353f658d5b413626b689200ca1938dd62b0",
      "title": "3 Foundation (Slab or Portable)",
      "url": "https://wiki.opensourceecology.org/wiki/3_Foundation_(Slab_or_Portable)"
     }
    ],
    "status": "sourced",
-   "text": "The Foundation page points to a build-doc slide deck that covers both slab and stabilized subgrade foundations."
+   "text": "The Build Docs section of the Foundation page lists 2 slab types, slab and stabilized subgrade."
   },
   {
    "field": "variants",
-   "id": "s-0607aedb94",
+   "id": "s-6a7f9672db",
    "sources": [
     {
      "quote": "The 1300 sf version has full garage, and is the as-built for the Mayville 1005 Sycamore Dr, Missouri.",
@@ -80,28 +81,28 @@
     }
    ],
    "status": "sourced",
-   "text": "The 1300 sf house with a full garage is the as-built Mayville house."
+   "text": "The 1300 sf version has a full garage and is the as-built for 1005 Sycamore Dr, Mayville, Missouri."
   },
   {
    "field": "neighbors",
-   "id": "s-d23dbfcea3",
+   "id": "s-02ffa9d744",
    "sources": [
     {
-     "quote": "the foundation goes out exactly 4’ in front of the house for an attached garage.",
+     "quote": "When we use the slab foundation for the garage,  the foundation goes out exactly 4’ in front of the house for an attached garage. This makes the garage wall a regular size - 4’ wide.",
      "sha256": "bfb22bc265254f8f1839129bfc66c185a8146a7834d45a109dcc6f2e1ff4f224",
      "title": "SH4 Interface Design",
      "url": "https://docs.google.com/presentation/d/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08"
     }
    ],
    "status": "sourced",
-   "text": "With an attached garage on the slab, the foundation extends exactly 4 feet in front of the house so the garage wall is a regular 4 foot module."
+   "text": "When the slab foundation is used for an attached garage, it goes out exactly 4 feet in front of the house, which makes the garage wall a regular size, 4 feet wide."
   },
   {
    "field": "neighbors",
    "id": "s-34a312e6ff",
    "sources": [
     {
-     "quote": "Garage side - can be on the East or West side of house.",
+     "quote": "House Orientation - the default is that the front of the house is South-facing.\nGarage side - can be on the East or West side of house.",
      "sha256": "bfb22bc265254f8f1839129bfc66c185a8146a7834d45a109dcc6f2e1ff4f224",
      "title": "SH4 Interface Design",
      "url": "https://docs.google.com/presentation/d/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08"
@@ -112,7 +113,7 @@
   },
   {
    "field": "checks",
-   "id": "s-6e0a8bf55c",
+   "id": "s-7449e426d1",
    "sources": [
     {
      "quote": "½” accuracy over 10’ (p28, American Concrete Institute). OSE standards preferred:  ½ of this for polished floors, or +/- ⅜” over entire foundation from mid point.",
@@ -122,25 +123,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Standard concrete flatness is 1/2 inch over 10 feet; OSE prefers half that for polished floors, or plus or minus 3/8 inch over the whole foundation measured from the mid point."
+   "text": "The cited American Concrete Institute figure is 1/2 inch accuracy over 10 feet; OSE's preferred standard is half of that for polished floors, or plus or minus 3/8 inch over the entire foundation from the mid point."
   },
   {
    "field": "function",
-   "id": "s-c899527e11",
+   "id": "s-04bbe27533",
    "sources": [
     {
-     "quote": "Use polished concrete - the shine comes from smoothness, not sealer.",
+     "quote": "Floor Design Guide\nUse polished concrete - the shine comes from smoothness, not sealer.",
      "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
      "title": "Seed Eco-Home Design Guide",
      "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
     }
    ],
    "status": "sourced",
-   "text": "The floor is finished by polishing, and shine comes from smoothness rather than sealer."
+   "text": "The floor design guide says to use polished concrete; the shine comes from smoothness, not sealer."
   },
   {
    "field": "materials",
-   "id": "s-337a5c8420",
+   "id": "s-6b90065c15",
    "sources": [
     {
      "quote": "Foundation itself is about 40k lb of concrete, 10 yd at 4klb/yd.",
@@ -150,9 +151,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The slab foundation is estimated at about 10 cubic yards, roughly 40k lb of concrete."
+   "text": "The foundation itself is about 40k lb of concrete, 10 yards at 4k lb per yard."
   }
  ],
  "title": "Foundation",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

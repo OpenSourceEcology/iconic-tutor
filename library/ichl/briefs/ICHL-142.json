@@ -7,22 +7,22 @@
  "questions": [
   {
    "about": [
-    "s-d12dc8c2c7",
+    "s-31a64011d0",
     "s-197fe6d4d1",
-    "s-0acd217de8"
+    "s-5260bbbf42"
    ],
    "field": "variants",
-   "id": "q-b07135f9c3",
+   "id": "q-fb8b824834",
    "kind": "conflict",
    "options": [],
-   "prompt": "The SEH4 deck names a BluePower TP6048 inverter and the Build 3 deck names a Sungold 6kW inverter. The hangar deck uses a PowMR 10.7kW. Which inverter is the standard for the house, and which for the hangar?",
+   "prompt": "Build 3 names a Sungold 6kW inverter, Build 6 a Bluepower TP6048, and the Hangar and RLF cheatsheets a PowMR. Which should new house builds use, and does the PowMR stand for the hangar?",
    "state": "open",
    "why": "Mounting, terminals and string limits all depend on the model."
   },
   {
    "about": [
-    "s-3c3dd4a056",
-    "s-6f8206076d"
+    "s-72c600c5ac",
+    "s-51e96f4014"
    ],
    "field": "parameters",
    "id": "q-54a84597c3",
@@ -33,14 +33,16 @@
    "why": "If the model changed, the string design changes."
   },
   {
-   "about": [],
+   "about": [
+    "s-636cc114d9"
+   ],
    "field": "neighbors",
-   "id": "q-4ef7e048e1",
+   "id": "q-8d0194d631",
    "kind": "gap",
    "options": [],
-   "prompt": "The inverter module has no battery connection described. Is a battery ever connected to this inverter, and where does it go?",
+   "prompt": "Setting 5 puts loads before battery charging. Is a battery ever connected to this inverter, and where does it go?",
    "state": "open",
-   "why": "The battery module has no sources at all."
+   "why": "No battery connection is described."
   }
  ],
  "registry_revision": 339153,
@@ -61,7 +63,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-18341f73e8",
+   "id": "s-72044bf3bb",
    "sources": [
     {
      "quote": "*Wiring has major terminals on bottom",
@@ -71,21 +73,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page's work doc is the Build 6 inverter cheatsheet, with wiring notes in the Build 5 deck."
+   "text": "A linked slide notes that the wiring has major terminals on the bottom."
   },
   {
    "field": "parts",
-   "id": "s-28dd88557a",
+   "id": "s-74a9b73b0c",
    "sources": [
     {
-     "quote": "Drill out 3 LFNC holes - DC power, AC power, and power out",
+     "quote": "Prepare the inverter module\nTake off cover\nDrill out 3 LFNC holes - DC power, AC power, and power out",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The inverter module gets three LFNC holes drilled in it for DC power, AC power and power out."
+   "text": "To prepare the inverter module, take off the cover and drill out 3 LFNC holes: DC power, AC power and power out."
   },
   {
    "field": "parts",
@@ -103,87 +105,87 @@
   },
   {
    "field": "dimensions",
-   "id": "s-fbbfdf13bf",
+   "id": "s-8652bd170d",
    "sources": [
     {
-     "quote": "4.5” output to transfer switch.",
+     "quote": "Cut 3 conduit to length (DC in, AC in, AC out), add insert on one side\n4.5” output to transfer switch.  - ______________________ actual",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The output conduit to the transfer switch is 4.5 inches."
+   "text": "The conduit cut length for the output to the transfer switch is given as 4.5 inches, with a blank for the actual length."
   },
   {
    "field": "dimensions",
-   "id": "s-280c01c610",
+   "id": "s-9311d4d84f",
    "sources": [
     {
-     "quote": "12” to AC disconnect.",
+     "quote": "Cut 3 conduit to length (DC in, AC in, AC out), add insert on one side\n4.5” output to transfer switch.  - ______________________ actual\n12” to AC disconnect. - ______________________ actual",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The conduit to the AC disconnect is 12 inches."
+   "text": "The conduit cut length to the AC disconnect is given as 12 inches, with a blank for the actual length."
   },
   {
    "field": "dimensions",
-   "id": "s-bef89ccd18",
+   "id": "s-d9034fc52a",
    "sources": [
     {
-     "quote": "14” to DC disconnect.",
+     "quote": "Cut 3 conduit to length (DC in, AC in, AC out), add insert on one side\n4.5” output to transfer switch.  - ______________________ actual\n12” to AC disconnect. - ______________________ actual\n14” to DC disconnect. - ______________________ actual",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The conduit to the DC disconnect is 14 inches."
+   "text": "The conduit cut length to the DC disconnect is given as 14 inches, with a blank for the actual length."
   },
   {
    "field": "parts",
-   "id": "s-9eb8ff38af",
+   "id": "s-becabd8761",
    "sources": [
     {
-     "quote": "15” 10/3 to transfer switch",
+     "quote": "Cut  wires to length \n15” 10/3 to transfer switch  - ______________________ actual. (2 go to switch, neutral bar, ground bar)",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Wire to the transfer switch is 15 inches of 10/3."
+   "text": "Wire cut to length for the transfer switch is given as 15 inches of 10/3, with a blank for the actual length; 2 go to the switch, plus neutral bar and ground bar."
   },
   {
    "field": "parts",
-   "id": "s-34f943c047",
+   "id": "s-4b6ff2570e",
    "sources": [
     {
-     "quote": "22” 10/3 to AC disconnect",
+     "quote": "Cut  wires to length \n15” 10/3 to transfer switch  - ______________________ actual. (2 go to switch, neutral bar, ground bar)\n22” 10/3 to AC disconnect  - ______________________ actual.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Wire to the AC disconnect is 22 inches of 10/3."
+   "text": "Wire cut to length for the AC disconnect is given as 22 inches of 10/3, with a blank for the actual length."
   },
   {
    "field": "parts",
-   "id": "s-d8f00a4c9d",
+   "id": "s-7e8e14e423",
    "sources": [
     {
-     "quote": "24” 10/2 to DC disconnect.",
+     "quote": "Cut  wires to length \n15” 10/3 to transfer switch  - ______________________ actual. (2 go to switch, neutral bar, ground bar)\n22” 10/3 to AC disconnect  - ______________________ actual. (2 switch, neutral feed-through, ground bar)\n24” 10/2 to DC disconnect. - ______________________ actual.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Wire to the DC disconnect is 24 inches of 10/2."
+   "text": "Wire cut to length for the DC disconnect is given as 24 inches of 10/2, with a blank for the actual length."
   },
   {
    "field": "joints",
@@ -201,73 +203,73 @@
   },
   {
    "field": "sequence",
-   "id": "s-730390ea56",
+   "id": "s-34ecf34157",
    "sources": [
     {
-     "quote": "Connect PV and AC in once the DC and AC disconnects are mounted",
+     "quote": "Mount the inverter using 4 deck screws\nConnect the AC out to the inverter now\nConnect PV and AC in once the DC and AC disconnects are mounted",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "AC out is connected to the inverter first; PV and AC in are connected once the DC and AC disconnects are mounted."
+   "text": "After mounting, AC out is connected to the inverter right away; PV and AC in are connected once the DC and AC disconnects are mounted."
   },
   {
    "field": "parameters",
-   "id": "s-3c3dd4a056",
+   "id": "s-72c600c5ac",
    "sources": [
     {
-     "quote": "Inverter voltage limit is 450V - 120-430 recommended",
+     "quote": "BluePower TP6048 Inverter voltage limit is 450V - 120-430 recommended",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "The SEH4 inverter's DC voltage limit is 450V, with 120-430V recommended."
+   "text": "The BluePower TP6048 inverter voltage limit is 450V, with 120-430 recommended."
   },
   {
    "field": "parameters",
-   "id": "s-6f8206076d",
+   "id": "s-51e96f4014",
    "sources": [
     {
-     "quote": "27 ADC  solar input amperage max",
+     "quote": "BluePower TP6048 Inverter voltage limit is 450V - 120-430 recommended\nMax 450 VDC OC Voltage\n27 ADC  solar input amperage max",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "The inverter accepts a maximum of 27 ADC solar input."
+   "text": "The BluePower TP6048 solar input amperage max is 27 ADC, and max open-circuit voltage 450 VDC."
   },
   {
    "field": "checks",
-   "id": "s-f06fbfe4ed",
+   "id": "s-636cc114d9",
    "sources": [
     {
-     "quote": "Set setting 5 to load priority - loads are before battery charging",
+     "quote": "Set inverter to SUB mode.\t\nThat is the default\nSet setting 5 to load priority - loads are before battery charging",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "At commissioning the inverter is set to SUB mode, with setting 5 on load priority so loads come before battery charging."
+   "text": "In the power-on steps the inverter is set to SUB mode, the default, and setting 5 to load priority, so loads come before battery charging."
   },
   {
    "field": "parts",
-   "id": "s-d12dc8c2c7",
+   "id": "s-31a64011d0",
    "sources": [
     {
-     "quote": "Bluepower TP6048 allows",
+     "quote": "Bluepower TP6048 allows\n 450Vdc strings with Vmpp of 130-430Vdc\nMax amps 27A",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The SEH4 deck names the BluePower TP6048 inverter."
+   "text": "Build 6 says the Bluepower TP6048 allows 450Vdc strings with Vmpp of 130-430Vdc, max 27A."
   },
   {
    "field": "parts",
@@ -285,7 +287,7 @@
   },
   {
    "field": "parts",
-   "id": "s-0acd217de8",
+   "id": "s-5260bbbf42",
    "sources": [
     {
      "quote": "3 strings of 11 - give max handling capacity of inverter (10.7kw for the PowMR)",
@@ -295,9 +297,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The hangar deck uses a PowMR inverter rated at 10.7 kW."
+   "text": "The Hangar and RLF cheatsheets say 3 strings of 11 give the max handling capacity of the inverter, 10.7 kW for the PowMR."
   }
  ],
  "title": "Inverter",
- "updated": "2026-12-20T21:02:13+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

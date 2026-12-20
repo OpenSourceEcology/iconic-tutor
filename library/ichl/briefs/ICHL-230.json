@@ -7,26 +7,15 @@
  "questions": [
   {
    "about": [
-    "s-d8ba2b7e51",
-    "s-a90bc37a7a"
+    "s-4b4d0a247f"
    ],
-   "field": "joints",
-   "id": "q-8e37420fd3",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "Is the cooktop wire run 78 feet or 79 feet to the subpanel?",
-   "state": "open",
-   "why": "Build 6 says 78 feet, Build 4 says 60 plus 19 feet, and Build 7 asks 75 or 79."
-  },
-  {
-   "about": [],
    "field": "sequence",
    "id": "q-49edce506e",
    "kind": "gap",
    "options": [],
    "prompt": "Does the cooktop go in with a pigtail, or a surface box with a fitting?",
    "state": "open",
-   "why": "Build 4 gives both options but no final choice."
+   "why": "One slide gives both options but no final choice."
   },
   {
    "about": [],
@@ -54,20 +43,6 @@
    ],
    "status": "sourced",
    "text": "Kitchen appliance. Scope: Defines induction cooktop cutout/envelope, support, electrical interface, ventilation/clearances, and countertop relationship. Boundary: excludes cabinet/countertop fabrication beyond the cutout and branch-circuit routing upstream."
-  },
-  {
-   "field": "best_source",
-   "id": "s-f229c4e551",
-   "sources": [
-    {
-     "quote": "*Geometry, fan hole, wiring",
-     "sha256": "738dee77271a2f5f2324200f013525e859cb6cbfd9bf2311eb825771d8b4f0aa",
-     "title": "Induction Cooktop",
-     "url": "https://wiki.opensourceecology.org/wiki/Induction_Cooktop"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page links wiring detail, SH4 dimensions and parts, and geometry, fan hole and wiring slides."
   },
   {
    "field": "dimensions",
@@ -113,7 +88,7 @@
   },
   {
    "field": "joints",
-   "id": "s-488a365317",
+   "id": "s-4affbaec95",
    "sources": [
     {
      "quote": "Note that cooktops use 240 or 240/120, so you can use same 4 prong plug, no neutral wire in 240 case. Run 10/3 for robustness.",
@@ -123,11 +98,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Cooktops use 240 or 240/120, so one 4-prong plug works with 10/3 run for robustness."
+   "text": "Cooktops use 240 or 240/120, so the same 4 prong plug can be used, with no neutral wire in the 240 case; run 10/3 for robustness."
   },
   {
    "field": "dimensions",
-   "id": "s-6a6a89d695",
+   "id": "s-79ed27c3ff",
    "sources": [
     {
      "quote": "Induction cooktop box -26” from left wall to center",
@@ -137,49 +112,49 @@
     }
    ],
    "status": "sourced",
-   "text": "The induction junction box is 26 inches from the left wall to its center."
+   "text": "The induction cooktop box is 26 inches from the left wall to its center."
   },
   {
    "field": "sequence",
-   "id": "s-01e563321b",
+   "id": "s-4b4d0a247f",
    "sources": [
     {
-     "quote": "If we prep the cooktop with wire pigtail, then we plug right in after we install the cabinets.",
+     "quote": "If we prep the cooktop with wire pigtail, then we plug right in after we install the cabinets.\nOtherwise, need a surface box with fitting for wire, would take longer at appliance installation step",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "With a wire pigtail on the cooktop, it plugs in right after the cabinets are installed."
+   "text": "If the cooktop is prepped with a wire pigtail, it plugs right in after the cabinets are installed; otherwise it needs a surface box with a fitting for the wire, which would take longer at the appliance installation step."
   },
   {
    "field": "joints",
-   "id": "s-d8ba2b7e51",
+   "id": "s-767a4538d6",
    "sources": [
     {
-     "quote": "78’ 10/3 to subpanel",
+     "quote": "Build upon former wiring of Module 15:\nMinimum turn takes 1.5D if bend radius is D.\n8’ of 14/2 to B32 \n\n78’ 10/3 to subpanel (inside wall cavity then to back wall)",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The 10/3 run to the subpanel is 78 feet."
+   "text": "In the Module 15 wiring, 78 feet of 10/3 runs to the subpanel, inside the wall cavity then to the back wall."
   },
   {
    "field": "joints",
-   "id": "s-a90bc37a7a",
+   "id": "s-496a6cc710",
    "sources": [
     {
-     "quote": "Wire length: to Light Channel Wiring Point - 60’+19’=79’.",
+     "quote": "Cutout size (WxD) : 22.05' 'x 19.29''\nPlug vs hardwire considerations:\nIf we prep the cooktop with wire pigtail, then we plug right in after we install the cabinets.\nOtherwise, need a surface box with fitting for wire, would take longer at appliance installation step\n\n\n\n\nBox is added to at K1\nWire length: to Light Channel Wiring Point - 60’+19’=79’.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The wire length to the light channel wiring point is 60 plus 19 feet, 79 feet."
+   "text": "After the cooktop cutout and plug notes, the slide gives the wire length to the light channel wiring point as 60 plus 19 feet, 79 feet."
   },
   {
    "field": "materials",
@@ -197,5 +172,5 @@
   }
  ],
  "title": "Induction Cooktop",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

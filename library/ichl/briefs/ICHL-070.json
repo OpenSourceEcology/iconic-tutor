@@ -18,10 +18,10 @@
   {
    "about": [],
    "field": "parts",
-   "id": "q-fec42ee2dd",
+   "id": "q-2096b01f07",
    "kind": "gap",
    "options": [],
-   "prompt": "How is a tapered truss built differently from the flat 16 inch truss (web, chords, scabs)?",
+   "prompt": "How is a tapered truss built differently from a regular truss, in its webs, chords and scabs?",
    "state": "open",
    "why": "No source describes the tapered truss members."
   }
@@ -44,33 +44,33 @@
   },
   {
    "field": "variants",
-   "id": "s-4174903427",
+   "id": "s-2d8d776027",
    "sources": [
     {
-     "quote": "SH7 for tapered truss roof",
+     "quote": "=Build Doc folder=\n*[[Seed Eco-Home 4 Build Instructions]]\n*SH7 for tapered truss roof",
      "sha256": "9a45289b74767786d90f3e7677ca4e0054e3968a07a78f0240a4a24b9fdbcff5",
      "title": "11 Roof",
      "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
     }
    ],
    "status": "sourced",
-   "text": "Tapered trusses came in with Seed Eco-Home 7, and the SH7 documents cover the tapered truss roof."
+   "text": "The Roof page's build doc folder list points to SH7 for the tapered truss roof."
   },
   {
    "field": "variants",
-   "id": "s-a75fc45d87",
+   "id": "s-160c128445",
    "sources": [
     {
-     "quote": "SH2-4 for 2x12 joist roof with tapers",
+     "quote": "=Build Doc folder=\n*[[Seed Eco-Home 4 Build Instructions]]\n*SH7 for tapered truss roof\n*SH6 for i-truss roof\n*SH2-4 for 2x12 joist roof with tapers",
      "sha256": "9a45289b74767786d90f3e7677ca4e0054e3968a07a78f0240a4a24b9fdbcff5",
      "title": "11 Roof",
      "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
     }
    ],
    "status": "sourced",
-   "text": "Roofs in Seed Eco-Home 2 to 4 use 2x12 joists with tapers rather than tapered trusses."
+   "text": "The same build doc folder list points to SH6 for an i-truss roof and SH2-4 for a 2x12 joist roof with tapers."
   }
  ],
  "title": "Tapered Truss",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:10+00:00"
 }

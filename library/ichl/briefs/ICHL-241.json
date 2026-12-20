@@ -7,20 +7,7 @@
  "questions": [
   {
    "about": [
-    "s-4b1cb482ed",
-    "s-8e147eb5fb"
-   ],
-   "field": "joints",
-   "id": "q-de8669c4ea",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide says Ramset the sill plate on the first floor and screw into joists on the second. Another says the sill plate is nailed into the edge joist only, 12 at a splice. Which applies to the first floor?",
-   "state": "open",
-   "why": "The fastener and count depend on it."
-  },
-  {
-   "about": [
-    "s-4d060bf164"
+    "s-b3454c2393"
    ],
    "field": "variants",
    "id": "q-fed9b6e1ad",
@@ -49,21 +36,21 @@
   },
   {
    "field": "parts",
-   "id": "s-f1437d2b20",
+   "id": "s-dc4a4613f4",
    "sources": [
     {
-     "quote": "Made from 12’ members or minimum that spans whole length",
+     "quote": "Module Generators: Rollout Goals\nBathroom wall modules - general interior wall module generator\nInterior Sill Plate Generator\nLocation -define based on functional units (bath, laundry, closet)\nMade from 12’ members or minimum that spans whole length",
      "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
      "title": "SEH 4 Build Doc",
      "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
     }
    ],
    "status": "sourced",
-   "text": "The interior sill plate is made from 12 foot members, or the minimum length that spans the whole run."
+   "text": "Among module generator rollout goals, the Interior Sill Plate Generator locates the sill plate by functional units (bath, laundry, closet), made from 12 foot members or the minimum that spans the whole length."
   },
   {
    "field": "dimensions",
-   "id": "s-69484044db",
+   "id": "s-11bda0fa33",
    "sources": [
     {
      "quote": "Standard RO needs to be 82.5 for interior doors. Cusomizable. Note this means 81.0 on first floor since there is a sill plate.",
@@ -73,25 +60,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The first floor sits on a sill plate, which lowers the standard interior rough opening from 82.5 to 81.0."
+   "text": "The standard rough opening for interior doors is 82.5 (customizable), which means 81.0 on the first floor since there is a sill plate."
   },
   {
    "field": "dimensions",
-   "id": "s-cd19bc874d",
+   "id": "s-53b20fdd8b",
    "sources": [
     {
-     "quote": "=extdoorheight - 1.5in * firstfloortoggle",
+     "quote": "Z Location of header is based on Height of Exterior Door (extdoorheight)\n=extdoorheight - 1.5in * firstfloortoggle\nIf first floor, toggle is 1. Meaning the header is lower in the module, as the module sits on a sill plate",
      "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
      "title": "SEH 4 Build Doc",
      "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
     }
    ],
    "status": "sourced",
-   "text": "The exterior door header sits 1.5 inches lower on the first floor because of the sill plate."
+   "text": "The exterior door header's height is the exterior door height minus 1.5 inches on the first floor, lower in the module because the module sits on a sill plate."
   },
   {
    "field": "variants",
-   "id": "s-a9a688b9cc",
+   "id": "s-ed337ea9e3",
    "sources": [
     {
      "quote": "Floor 1 vs 2. Slight difference in doors on floor 2 as there is no sill plate on floor 2",
@@ -101,11 +88,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The second floor has no sill plate under its doors."
+   "text": "There is no sill plate on floor 2, so doors there differ slightly."
   },
   {
    "field": "variants",
-   "id": "s-4d060bf164",
+   "id": "s-b3454c2393",
    "sources": [
     {
      "quote": "Second floor - sill plate is marked only, top plate is a 1x, and ⅜” gap exists on top?",
@@ -115,11 +102,11 @@
     }
    ],
    "status": "sourced",
-   "text": "On the second floor the sill plate is only marked, and the top plate is a 1x with a gap that the slide marks with a question."
+   "text": "On the second floor the sill plate is marked only and the top plate is a 1x; whether a 3/8 inch gap exists on top is posed as a question."
   },
   {
    "field": "joints",
-   "id": "s-4b1cb482ed",
+   "id": "s-59b54aa690",
    "sources": [
     {
      "quote": "Sill plate - into edge joist only. 12 at splice.",
@@ -129,7 +116,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The sill plate is nailed into the edge joist only, with 12 nails at a splice."
+   "text": "The rooftop nailing notes say: sill plate into edge joist only, 12 at splice."
   },
   {
    "field": "joints",
@@ -147,21 +134,21 @@
   },
   {
    "field": "checks",
-   "id": "s-e717f68610",
+   "id": "s-eea18da5c0",
    "sources": [
     {
-     "quote": "Requires +/- ⅛” on the foundation level. Obtainable via sill plate grinding to get it exactly to +/1 1/8” and flow is perfect",
+     "quote": "Starter Strip integrated with exterior wall modules\nRequires +/- ⅛” on the foundation level. Obtainable via sill plate grinding to get it exactly to +/1 1/8” and flow is perfect",
      "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
      "title": "SEH 4 Build Doc",
      "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
     }
    ],
    "status": "sourced",
-   "text": "The foundation level must be within plus or minus 1/8 inch, reached by grinding the sill plate."
+   "text": "A starter strip integrated with exterior wall modules requires plus or minus 1/8 inch on the foundation level, obtainable via sill plate grinding."
   },
   {
    "field": "tools",
-   "id": "s-0de2930a26",
+   "id": "s-3e32877879",
    "sources": [
     {
      "quote": "Install sill plate. 1 hr from marked location.",
@@ -171,9 +158,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Installing the sill plate takes about 1 hour from the marked locations."
+   "text": "Installing the sill plate is listed as 1 hr from the marked location."
   }
  ],
  "title": "Sill Plate",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

@@ -6,14 +6,12 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [
-    "s-75de7f0da6"
-   ],
+   "about": [],
    "field": "sequence",
-   "id": "q-b428bb2e4f",
-   "kind": "confirm",
+   "id": "q-22ba44b0b2",
+   "kind": "gap",
    "options": [],
-   "prompt": "The sources say we should be able to pair everything on the bench, label it, and then install. Have you done that, and does it work?",
+   "prompt": "Can all switches and receivers be paired and labeled on the bench before they are installed?",
    "state": "open",
    "why": "The Build 4 slide says should be able, not that it was done."
   },
@@ -32,10 +30,10 @@
   {
    "about": [],
    "field": "parts",
-   "id": "q-343855462c",
+   "id": "q-cbf7d5c055",
    "kind": "gap",
    "options": [],
-   "prompt": "What is the Load side of kinetic switch controller reading of 60V AC in the off position, and is it a problem?",
+   "prompt": "What voltage should the load side of the kinetic switch controller show when it is off?",
    "state": "open",
    "why": "The build notes record the reading with no explanation."
   }
@@ -55,20 +53,6 @@
    ],
    "status": "sourced",
    "text": "Wireless/kinetic control device. Scope: Defines kinetic switch placement, mounting, user interaction, and pairing/control interface. Boundary: excludes receiver/load equipment and general branch wiring."
-  },
-  {
-   "field": "best_source",
-   "id": "s-25e2995b7b",
-   "sources": [
-    {
-     "quote": "*How to pair - [",
-     "sha256": "41491161144ffb468b718cc61b26ab70831d832bb944f6a0237fd910ae7673e6",
-     "title": "Kinetic Switches",
-     "url": "https://wiki.opensourceecology.org/wiki/Kinetic_Switches"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Kinetic Switches wiki page links an instructions slide in Build 7 and a how to pair slide in Build 4."
   },
   {
    "field": "sequence",
@@ -100,17 +84,17 @@
   },
   {
    "field": "function",
-   "id": "s-b368b8217a",
+   "id": "s-8c23dc7d41",
    "sources": [
     {
-     "quote": "there is no reason why the same switch could not be paired to as many other receivers as we like.",
+     "quote": "there is no reason why the same switch could not be paired to as many other receivers as we like.  \nIf we press the same receiver for 3 seconds to enable pairing, then there is no reason why as many switches as you like could not be paired to the same receiver.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "One switch can be paired to several receivers, and several switches to one receiver."
+   "text": "The slide reasons that there is no reason the same switch could not be paired to as many receivers as we like, or as many switches as we like to the same receiver."
   },
   {
    "field": "mistakes",
@@ -128,7 +112,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-3309fb2fdf",
+   "id": "s-9ecffe33d0",
    "sources": [
     {
      "quote": "2 Way Controller - was not compatible with former purchased single controllers. On a different frequency regime.",
@@ -138,23 +122,23 @@
     }
    ],
    "status": "sourced",
-   "text": "A 2-way controller was not compatible with the earlier single controllers because it is on a different frequency regime."
+   "text": "A 2-way controller was not compatible with the single controllers purchased before; it is on a different frequency regime."
   },
   {
    "field": "variants",
-   "id": "s-0bdf199d2b",
+   "id": "s-d0e5143f27",
    "sources": [
     {
-     "quote": "Canopy light\nFront garage lights\nGarage light\nTerrace light",
+     "quote": "Used:\n[2] living room light\n[2] upstairs hallway light\n[2] stair lights\nCanopy light\nFront garage lights\nGarage light\nTerrace light",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Kinetic switches are used for the canopy, front garage, garage and terrace lights, among others."
+   "text": "A list headed 'Used' names living room, upstairs hallway, stair, canopy, front garage, garage and terrace lights."
   }
  ],
  "title": "Kinetic Switches",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

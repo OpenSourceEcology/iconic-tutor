@@ -8,10 +8,10 @@
   {
    "about": [],
    "field": "parts",
-   "id": "q-7b76144382",
+   "id": "q-771fc74e40",
    "kind": "gap",
    "options": [],
-   "prompt": "One slide asks 'Needs OSB?' on a wall. Is there an interior OSB sheathing layer under the beadboard or drywall, and where?",
+   "prompt": "Which interior walls get sheathing under the beadboard or drywall, and is it OSB?",
    "state": "open",
    "why": ""
   }
@@ -34,21 +34,21 @@
   },
   {
    "field": "sequence",
-   "id": "s-b978ffc2ef",
+   "id": "s-647d7b7559",
    "sources": [
     {
-     "quote": "Wiring and other conduits - need to install prior to sheathing, but after penetrations.",
+     "quote": "Needs to consider: Penetrations - can’t close up access prior to all wire runs or other conduit, etc. Wiring and other conduits - need to install prior to sheathing, but after penetrations.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Wiring and other conduits are installed before sheathing, but after penetrations."
+   "text": "Wiring and other conduits need to go in before sheathing but after penetrations; access cannot be closed up before all wire runs and conduit are in."
   },
   {
    "field": "sequence",
-   "id": "s-1ff23a1a91",
+   "id": "s-9a417f5112",
    "sources": [
     {
      "quote": "Blocking - need specific locations of mounts, prior to sheathing",
@@ -58,9 +58,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Blocking mount locations must be known before sheathing."
+   "text": "Blocking needs specific mount locations before sheathing."
   }
  ],
  "title": "Interior Sheathing",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

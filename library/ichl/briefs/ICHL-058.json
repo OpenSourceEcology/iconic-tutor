@@ -7,42 +7,42 @@
  "questions": [
   {
    "about": [
-    "s-55d6da0664",
-    "s-8332ab011d",
-    "s-a4ae3f145c",
-    "s-31c87050c4"
+    "s-0d67094dbf",
+    "s-869984d817",
+    "s-1b6a1db333",
+    "s-dbbd5975d3"
    ],
    "field": "tools",
-   "id": "q-3ad4a19ef2",
+   "id": "q-cb24ffa387",
    "kind": "conflict",
    "options": [],
-   "prompt": "Two slides give different module install rates: 1 minute from beside the wall (129 minutes for 43 modules) against 3 minutes (260 minutes), and 5.75 hours against 3 hours to build all interior modules. Which rate do we plan with?",
+   "prompt": "An earlier slide sets 1 minute to install a module and 5.75 hours to build all interior modules; the later Module Build Rate Achievement slide says 3 minutes and 3 hours. Which should new plans use?",
    "state": "open",
    "why": "Every time target is derived from the per-module rate."
   },
   {
    "about": [
-    "s-31c87050c4",
-    "s-76ed7b581d"
+    "s-dbbd5975d3",
+    "s-771f84df6d"
    ],
    "field": "tools",
-   "id": "q-3b550af0b4",
+   "id": "q-6d39ad0c7c",
    "kind": "confirm",
    "options": [],
-   "prompt": "The plumbing build is 5 minutes extra on one slide and 11 minutes on the other. Which is the measured time?",
+   "prompt": "The earlier slide gives plus 5 minutes for a module with plumbing, and the later slide gives 11 minutes. Which should new plans use?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
     "s-91ee4444e2",
-    "s-3eb8e6f255"
+    "s-3e3089fb75"
    ],
    "field": "tools",
-   "id": "q-8a6042e32c",
+   "id": "q-8cb9e223cf",
    "kind": "gap",
    "options": [],
-   "prompt": "Is the 5 day crew-of-24 target for the whole house and at what floor area? The Time to Build page cites about 2 man hours per square foot for ordinary builds.",
+   "prompt": "A 5 day build method for a trained crew of 24 is being developed. For what house size is that target set?",
    "state": "open",
    "why": ""
   }
@@ -65,21 +65,21 @@
   },
   {
    "field": "tools",
-   "id": "s-55d6da0664",
+   "id": "s-0d67094dbf",
    "sources": [
     {
-     "quote": "1 minute install from next to wall, 2 minutes to carry from trailer",
+     "quote": "Requirements: \n1 minute install from next to wall, 2 minutes to carry from trailer",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "A first interior-wall plan assumes 1 minute to install a module from next to the wall and 2 minutes to carry it from the trailer."
+   "text": "One slide sets as requirements 1 minute to install a module from next to the wall and 2 minutes to carry it from the trailer."
   },
   {
    "field": "tools",
-   "id": "s-8332ab011d",
+   "id": "s-869984d817",
    "sources": [
     {
      "quote": "5 minute build for simple module. 5.75 hr build of all interior modules",
@@ -89,39 +89,39 @@
     }
    ],
    "status": "sourced",
-   "text": "The same plan gives a 5 minute build for a simple module and 5.75 hours for all interior modules."
+   "text": "The same slide gives a 5 minute build for a simple module and 5.75 hours for all interior modules."
   },
   {
    "field": "tools",
-   "id": "s-a4ae3f145c",
+   "id": "s-1b6a1db333",
    "sources": [
     {
-     "quote": "3 minute install from next to wall,4.5 minutes including carry from trailer",
+     "quote": "Module Build Rate Achievement\n\n\n\n\n\n\n\nRequirements: \n3 minute install from next to wall,4.5 minutes including carry from trailer",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "A later slide, headed Module Build Rate Achievement, assumes 3 minutes to install next to the wall and 4.5 minutes including carry from the trailer."
+   "text": "A later slide, headed Module Build Rate Achievement, sets as requirements 3 minutes to install next to the wall and 4.5 minutes including carry from the trailer."
   },
   {
    "field": "tools",
-   "id": "s-31c87050c4",
+   "id": "s-dbbd5975d3",
    "sources": [
     {
-     "quote": "5 minute build for simple module. 3 hr build of all interior modules.",
+     "quote": "5 minute build for simple module. 3 hr build of all interior modules.\n8 minute for build with electrical including cutting/stripping\n11 minute for build with plumbing\n15 minutes for build with water",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The later slide gives a 5 minute simple module build and 3 hours for all interior modules."
+   "text": "The later slide gives a 5 minute simple module build and 3 hours for all interior modules, 8 minutes for a build with electrical, 11 minutes for a build with plumbing and 15 minutes for a build with water."
   },
   {
    "field": "tools",
-   "id": "s-76ed7b581d",
+   "id": "s-771f84df6d",
    "sources": [
     {
      "quote": "8 minute for build w/ electrical including cutting/stripping=120 min +5 minute for build with plumbing - x9= 90 min 15 minutes for build with water - x4=60 min.",
@@ -131,25 +131,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Module build times by type: 8 minutes with electrical, plus 5 minutes with plumbing, 15 minutes with water."
+   "text": "The earlier slide gives 8 minutes for a build with electrical including cutting and stripping (120 minutes), +5 minutes for a build with plumbing (x9, 90 minutes) and 15 minutes for a build with water (x4, 60 minutes)."
   },
   {
    "field": "tools",
-   "id": "s-8520831179",
+   "id": "s-8cbb588638",
    "sources": [
     {
-     "quote": "20 seconds per cavity. Maybe call it 20 sec per cavity",
+     "quote": "20 seconds per cavity. Maybe call it 20 sec per cavity, and ½ minute per each cut and feature: 1.5 min above thus makes sense for a typical cavity. 1.5 min to 6 min for complex ones. Most are typical, add  50% complex, so 2 min may be correct on average.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Batt insulation is estimated at 20 seconds per typical cavity."
+   "text": "Maybe 20 seconds per cavity plus half a minute per cut and feature, so about 1.5 minutes for a typical cavity and 1.5 to 6 minutes for complex ones; 2 minutes may be right on average."
   },
   {
    "field": "tools",
-   "id": "s-1c791a40e7",
+   "id": "s-df67155b03",
    "sources": [
     {
      "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
@@ -159,7 +159,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Predicted dig time for the site utility trenches is 8 hours if no pipes are in the way, and it was derailed by unmapped crossing pipes."
+   "text": "Total predicted dig time was 8 hours if no pipes were in the way; it was derailed by unmapped crossing pipes."
   },
   {
    "field": "tools",
@@ -177,19 +177,19 @@
   },
   {
    "field": "tools",
-   "id": "s-3eb8e6f255",
+   "id": "s-3e3089fb75",
    "sources": [
     {
-     "quote": "- 2 man years per house - 6 men 4 mos. Size is assumed average of 2333 sf",
+     "quote": "2 man years per house - 6 men 4 mos. Size is assumed average of 2333 sf [https://www.google.com/search?q=average+size+of+new+hime&oq=average+size+of+new+hime&aqs=chrome..69i57.5934j0j4&client=ms-android-verizon&sourceid=chrome-mobile&ie=UTF-8]\n*Or 2 man hours per sf average.",
      "sha256": "d670435555e4951e203ecccad401428e49e6e04996fa0ff7928e507b58707ec3",
      "title": "Time to Build a House",
      "url": "https://wiki.opensourceecology.org/wiki/Time_to_Build_a_House"
     }
    ],
    "status": "sourced",
-   "text": "The reference estimate is about 2 man hours per square foot, or 2 man years per house with 6 men over 4 months."
+   "text": "The page's summary is 2 man years per house, 6 men for 4 months, for an assumed average of 2333 square feet, or 2 man hours per square foot on average."
   }
  ],
  "title": "Build Rate Specifications",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

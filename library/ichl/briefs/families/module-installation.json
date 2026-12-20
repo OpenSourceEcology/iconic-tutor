@@ -17,12 +17,12 @@
   {
    "about": [],
    "field": "joints",
-   "id": "q-edfb265d79",
+   "id": "q-61957b405e",
    "kind": "gap",
    "options": [],
-   "prompt": "How are two adjoining wall modules clamped and then fastened to each other and to the sill plate: what fastener, how many, and at what spacing?",
+   "prompt": "How is a wall module fastened to the sill plate: what fastener, how many, and at what spacing?",
    "state": "open",
-   "why": "The decks cover module building and beadboard nailing but never state the module-to-module or base fastening schedule."
+   "why": "The nailing schedule template leaves the wall module to sill plate line blank."
   },
   {
    "about": [],
@@ -63,21 +63,21 @@
   },
   {
    "field": "sequence",
-   "id": "s-642779b1d5",
+   "id": "s-a9b41ff563",
    "sources": [
     {
-     "quote": "Install sill plate. 1 hr from marked location.\nInstall top plate. 1 hr from marked location.",
+     "quote": "Install sill plate. 1 hr from marked location.\nInstall top plate. 1 hr from marked location.\nMake wall modules with boxes, pigtails, plumbing, PEX assemblies, others.\nInstall wall modules",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "On SH4, wall modules are installed after the sill plate and top plate, and plumbing and electrical are interconnected as the modules go in."
+   "text": "In the Build 4 task list, the sill plate and top plate are installed, wall modules are made with boxes, pigtails, plumbing and PEX assemblies, and then the wall modules are installed."
   },
   {
    "field": "why",
-   "id": "s-290acbe5dd",
+   "id": "s-6de77e4f28",
    "sources": [
     {
      "quote": "Design for tolerancing - addressed by starting from critical dimensions, spilling over to extra space\nUses non-measurement (landmarks) as much as possible.",
@@ -87,7 +87,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Modules are sized by starting from critical dimensions and spilling extra space over, and landmarks are used instead of measuring wherever possible."
+   "text": "Tolerancing is handled by starting from critical dimensions and spilling over to extra space, and landmarks are used instead of measuring as much as possible."
   },
   {
    "field": "parameters",
@@ -105,21 +105,21 @@
   },
   {
    "field": "tools",
-   "id": "s-635ed3b9e6",
+   "id": "s-2ca6084649",
    "sources": [
     {
-     "quote": "Hoist + Forks = Zero lifting of modules during build and loading -> effort can be sustained for 8 hour days with minimal fatigue",
+     "quote": "Overhead hoist to forks to trailer\nHoist + Forks = Zero lifting of modules during build and loading -> effort can be sustained for 8 hour days with minimal fatigue",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "An overhead hoist with forks means modules are not lifted by hand during the build or when loading the trailer."
+   "text": "An overhead hoist with forks to the trailer means zero lifting of modules during build and loading, so effort can be sustained for 8 hour days with minimal fatigue."
   },
   {
    "field": "why",
-   "id": "s-417be9ba5f",
+   "id": "s-33991ad578",
    "sources": [
     {
      "quote": "We account for ergonomics. For example, landing to be built right after sill plates, as it is harder to install it after the walls are in place (requires lifting)",
@@ -129,21 +129,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Landing is built right after the sill plates because installing it after the walls are up requires lifting."
-  },
-  {
-   "field": "tools",
-   "id": "s-1439d6210e",
-   "sources": [
-    {
-     "quote": "Tools:\nCordless framing nailer",
-     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
-     "title": "Build 4",
-     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
-    }
-   ],
-   "status": "sourced",
-   "text": "Cordless framing nailer is on the SH4 interior-modules tool list."
+   "text": "As an ergonomics example, the landing is built right after the sill plates, as it is harder to install after the walls are in place (requires lifting)."
   },
   {
    "field": "tools",
@@ -161,5 +147,5 @@
   }
  ],
  "title": "Setting and fastening modules",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:04+00:00"
 }

@@ -7,13 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-d4fa895e94"
+    "s-f71aed30b1"
    ],
    "field": "variants",
-   "id": "q-d7b503f9ca",
+   "id": "q-f32f0de761",
    "kind": "confirm",
    "options": [],
-   "prompt": "The $3k electric panel lift is compared to a $160 option. Which is the $160 one, and which do we actually use for wall modules?",
+   "prompt": "A slide says the electric panel lift is only $3k compared to $160. What is the $160 item, and which one do we use?",
    "state": "open",
    "why": "The slide does not say what the $160 item is."
   },
@@ -45,20 +45,6 @@
    "text": "Construction tool / equipment. Scope: Defines use and relevant configuration of the panel lift for ICHL construction. Boundary: excludes the building component being acted on and unrelated equipment capabilities."
   },
   {
-   "field": "best_source",
-   "id": "s-4daa56a0b9",
-   "sources": [
-    {
-     "quote": "*Actual jack used",
-     "sha256": "8b117f5d8e94b896a9f4568d5fe37b333bd89f41cb5b59c4065b07a9c7872132",
-     "title": "Panel Lift",
-     "url": "https://wiki.opensourceecology.org/wiki/Panel_Lift"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page points to a video of the lift in Build 4 and to the jack actually used in Build 5."
-  },
-  {
    "field": "tools",
    "id": "s-4174b356ee",
    "sources": [
@@ -74,7 +60,7 @@
   },
   {
    "field": "tools",
-   "id": "s-d4fa895e94",
+   "id": "s-f71aed30b1",
    "sources": [
     {
      "quote": "Only $3k compared to $160.",
@@ -84,7 +70,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The electric panel lift costs about $3k, compared to $160 for the alternative."
+   "text": "The electric panel lift is only $3k compared to $160."
   },
   {
    "field": "tools",
@@ -102,21 +88,21 @@
   },
   {
    "field": "tools",
-   "id": "s-13324db7e3",
+   "id": "s-4db7e1c45e",
    "sources": [
     {
-     "quote": "Lift head off the trunk. There is no head lock, it is slip fit + gravity",
+     "quote": "3. Release on base allows base to fold up\n3. Release on drive wheel lets drive wheel fold up\nNo need to take apart head - knob sticks right in and spins freely, just gravity attachment\nDisassembly:\nLift head off the trunk. There is no head lock, it is slip fit + gravity\nLift trunk off base. No lock either, just gravity fit with notches",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The drywall jack is a gravity-fit assembly: the head just lifts off the trunk with no lock, and the base and drive wheel fold up."
+   "text": "On the drywall jack, releases let the base and the drive wheel fold up; the head lifts off the trunk with no head lock (slip fit plus gravity), and the trunk lifts off the base, also a gravity fit with notches."
   },
   {
    "field": "mistakes",
-   "id": "s-5a069c2997",
+   "id": "s-c348e1f291",
    "sources": [
     {
      "quote": "Limiting factor is knowing where to nail",
@@ -126,9 +112,9 @@
     }
    ],
    "status": "sourced",
-   "text": "For ceiling sheets the limiting factor is knowing where to nail, so joist locations are marked on the walls before the sheets hide them."
+   "text": "In nailing off ceiling sheets, the limiting factor is knowing where to nail."
   }
  ],
  "title": "Panel Lift",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

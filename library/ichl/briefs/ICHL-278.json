@@ -6,14 +6,16 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-1f28c8ecec"
+   ],
    "field": "what",
-   "id": "q-29a00f3141",
+   "id": "q-e285fd37b4",
    "kind": "gap",
    "options": [],
-   "prompt": "Is a cant strip used on the main roof of Seed Eco-Home 4, or only at the garage deck? If used, what size and material?",
+   "prompt": "The build doc shows a cant strip at the garage deck. Is one also used on the main roof?",
    "state": "open",
-   "why": "The roof-edge details in the decks show no cant strip."
+   "why": "Its use beyond the garage deck is not stated."
   }
  ],
  "registry_revision": 339153,
@@ -34,33 +36,33 @@
   },
   {
    "field": "variants",
-   "id": "s-0a6cffd185",
+   "id": "s-1f28c8ecec",
    "sources": [
     {
-     "quote": "Garage Deck Detail - With Cant Strip",
+     "quote": "Garage Deck Detail - With Cant Strip\n(house side, missed the front + back)",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The only cant strip in the decks is on the garage deck detail, with EPDM over it."
+   "text": "The SEH 4 build doc has a garage deck detail with cant strip, on the house side; the front and back were missed."
   },
   {
    "field": "why",
-   "id": "s-179546a640",
+   "id": "s-0eb35b0289",
    "sources": [
     {
-     "quote": "Leave gap so edge can dry. Use EPDM coverage for UV protection.",
+     "quote": "Carpet and Moisture\nFront of Door View\nCant Strip\n\n\n1”\nCarpet\nLeave gap so edge can dry. Use EPDM coverage for UV protection.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "On the garage deck a gap is left so the edge can dry, and EPDM covers for UV protection."
+   "text": "A carpet and moisture slide showing the cant strip at the front of the door says to leave a gap so the edge can dry and use EPDM coverage for UV protection."
   }
  ],
  "title": "Cant Strip",
- "updated": "2026-12-20T21:02:20+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

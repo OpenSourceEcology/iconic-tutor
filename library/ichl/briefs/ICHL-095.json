@@ -7,7 +7,7 @@
  "questions": [
   {
    "about": [
-    "s-c8a2bf2cae",
+    "s-ce11f12884",
     "s-fe3f6766e1"
    ],
    "field": "variants",
@@ -36,22 +36,8 @@
    "text": "Electrical installation phase / system. Scope: Defines concealed boxes, raceways/cables, routing, supports, and rough-in before finish devices are installed. Boundary: excludes finish devices/fixtures and service-side equipment when separately modeled."
   },
   {
-   "field": "best_source",
-   "id": "s-a6c6ddafae",
-   "sources": [
-    {
-     "quote": "Main map in utility wall",
-     "sha256": "98cf6828d92d05d986f45fe48c4bf7573356686cbfbced6bee9eb1bc477bd941",
-     "title": "30 Rough Electrical",
-     "url": "https://wiki.opensourceecology.org/wiki/30_Rough_Electrical"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page points to a main map and a final check, both in the utility wall deck."
-  },
-  {
    "field": "sequence",
-   "id": "s-3f2c12728a",
+   "id": "s-ec43fc87b3",
    "sources": [
     {
      "quote": "Add boxes = Locate Boxes - reading location from blueprints, add the card stock + magnet.",
@@ -61,11 +47,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Boxes are located first from the blueprints, with card stock and a magnet."
+   "text": "Boxes are located by reading their location from the blueprints, then adding the card stock and magnet."
   },
   {
    "field": "sequence",
-   "id": "s-674b2c84bf",
+   "id": "s-43610b5c56",
    "sources": [
     {
      "quote": "Run wire + fasten wire in location - out of way of future routing",
@@ -75,14 +61,14 @@
     }
    ],
    "status": "sourced",
-   "text": "Next the wire is run and fastened out of the way of future routing."
+   "text": "Wire is run and fastened in location, out of the way of future routing."
   },
   {
    "field": "sequence",
    "id": "s-d45358ee3a",
    "sources": [
     {
-     "quote": "Test terminal points",
+     "quote": "Test terminal points\nFrame Front Wall + blocking",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
@@ -93,17 +79,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-dce55de15d",
+   "id": "s-60134087e7",
    "sources": [
     {
-     "quote": "Add recessed boxes, wire together and test the termini",
+     "quote": "Add Beadboard\nRoute boxes\nAdd recessed boxes, wire together and test the termini",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "After the beadboard goes on, the recessed boxes are added, wired together, and the ends tested."
+   "text": "After the beadboard is added and the boxes routed, the recessed boxes are added, wired together, and the termini tested."
   },
   {
    "field": "checks",
@@ -121,7 +107,7 @@
   },
   {
    "field": "variants",
-   "id": "s-c8a2bf2cae",
+   "id": "s-ce11f12884",
    "sources": [
     {
      "quote": "Sometimes non-quad build may be necessary in absence of skill or prep.",
@@ -131,14 +117,14 @@
     }
    ],
    "status": "sourced",
-   "text": "A non-quad build is sometimes needed when skill or prep is missing."
+   "text": "A non-quad build may sometimes be necessary in the absence of skill or prep."
   },
   {
    "field": "variants",
    "id": "s-fe3f6766e1",
    "sources": [
     {
-     "quote": "(1) module build, (2) installation, (3) insulation, (4) beadboard are the steps.",
+     "quote": "In the quad module route - \n(1) module build, (2) installation, (3) insulation, (4) beadboard are the steps.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
@@ -149,33 +135,33 @@
   },
   {
    "field": "mistakes",
-   "id": "s-a308e3525b",
+   "id": "s-38512a2f14",
    "sources": [
     {
-     "quote": "so only one side can be worked at a time. Bottleneck.",
+     "quote": "Non-quad path actually becomes quite complicated, because modules are not self-contained and access is difficult if all framing is done at once - so only one side can be worked at a time. Bottleneck.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "In the non-quad path only one wall side can be worked at a time, which is a bottleneck."
+   "text": "The non-quad path becomes complicated because modules are not self-contained and access is difficult if all framing is done at once, so only one side can be worked at a time, a bottleneck."
   },
   {
    "field": "mistakes",
-   "id": "s-91a7f62acd",
+   "id": "s-a81189188c",
    "sources": [
     {
-     "quote": "thus need to do all the stapling prior to installation of second wall",
+     "quote": "Noe that after the 2nd of the double wall is added - stapling will be harder - thus need to do all the stapling prior to installation of second wall",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "All stapling is done before the second wall goes on."
+   "text": "Stapling is harder after the second wall of the double wall is added, so all the stapling is done before the second wall is installed."
   }
  ],
  "title": "Rough Electrical",
- "updated": "2026-12-20T21:02:10+00:00"
+ "updated": "2026-12-20T21:28:12+00:00"
 }

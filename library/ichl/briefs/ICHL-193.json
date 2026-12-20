@@ -6,14 +6,16 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-22c58d5d1f"
+   ],
    "field": "parts",
    "id": "q-a325a0b06e",
    "kind": "gap",
    "options": [],
    "prompt": "What is the water source doubler, and what does it connect to at the bathroom sink?",
    "state": "open",
-   "why": "The decks name it but never describe it."
+   "why": "The checklist names it but does not describe it."
   }
  ],
  "registry_revision": 339153,
@@ -33,25 +35,11 @@
    "text": "Fixture water finish connection. Scope: Defines final hot/cold connection from rough-in valves/stubs to the bathroom sink faucet/fixture. Boundary: excludes upstream water distribution and drain plumbing."
   },
   {
-   "field": "best_source",
-   "id": "s-916c28bbf7",
-   "sources": [
-    {
-     "quote": "Water connections and doubler",
-     "sha256": "372caec5465fd97147db8b5f9dd0557df893bc485fd520a9605f24eab5dd3fb8",
-     "title": "Bathroom Sink Water Connection",
-     "url": "https://wiki.opensourceecology.org/wiki/Bathroom_Sink_Water_Connection"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki points to a Water connections and doubler slide in the Build 8 deck."
-  },
-  {
    "field": "parts",
    "id": "s-22c58d5d1f",
    "sources": [
     {
-     "quote": "Water source doubler",
+     "quote": "Bath Finalization Checklist\n\n\nWater source doubler",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
@@ -62,5 +50,5 @@
   }
  ],
  "title": "Bathroom Sink Water Connection",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

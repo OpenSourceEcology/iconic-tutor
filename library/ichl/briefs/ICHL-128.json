@@ -7,25 +7,15 @@
  "questions": [
   {
    "about": [
-    "s-ff24bd252b"
+    "s-61243f63bb"
    ],
    "field": "mistakes",
-   "id": "q-fb15301982",
+   "id": "q-1f35ccf2c7",
    "kind": "confirm",
    "options": [],
-   "prompt": "The slide first says to use a rubber gasket under the tub basket, then concludes only the gasket between shoe and tub is needed. Is the shoe-to-tub gasket alone the rule?",
+   "prompt": "The tub drain notes say only a gasket between the drain shoe and the tub is required, with no sealant. Is that the rule we teach?",
    "state": "open",
    "why": "The drain leak test depends on it."
-  },
-  {
-   "about": [],
-   "field": "what",
-   "id": "q-f9e8d4a81e",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The registry lists this tub-shower and ICHL-221 as one target. Is it one object with two process references?",
-   "state": "open",
-   "why": "Registry flag on both entries."
   }
  ],
  "registry_revision": 339153,
@@ -43,20 +33,6 @@
    ],
    "status": "sourced",
    "text": "Bathroom fixture assembly. Scope: Defines tub/shower unit geometry, mounting, enclosure/drain/water interface locations, and surrounding finish clearances. Boundary: excludes upstream water distribution and downstream DWV beyond connection points. Registry flag: Same canonical target also appears at ICHL-221. Confirm whether rough-plumbing and fixture-installation contexts need separate objects or only separate process references."
-  },
-  {
-   "field": "best_source",
-   "id": "s-0ddbc0f470",
-   "sources": [
-    {
-     "quote": "*Leak proofing in outlet of tub [",
-     "sha256": "d20cc65a7e164a6be44955e3da181ea7102bda1c91b445feaca5c7835ab425eb",
-     "title": "29 Tub/Shower",
-     "url": "https://wiki.opensourceecology.org/wiki/29_Tub/Shower"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Tub/Shower wiki page links two build slide sections: install trim and water supply, and leak proofing the tub outlet."
   },
   {
    "field": "dimensions",
@@ -116,17 +92,17 @@
   },
   {
    "field": "joints",
-   "id": "s-ff24bd252b",
+   "id": "s-61243f63bb",
    "sources": [
     {
-     "quote": "gasket between shoe and tub - only that is required.",
+     "quote": "Beware about sealant with drain shoe gasket. Sealant will make gasket slide and slip out instead of compressing. This is how it’s done: gasket between shoe and tub - only that is required.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The only seal required at the tub drain is a gasket between the drain shoe and the tub."
+   "text": "Do not use sealant with the drain shoe gasket; the way it is done is a gasket between the shoe and the tub, and only that is required."
   },
   {
    "field": "mistakes",
@@ -144,19 +120,19 @@
   },
   {
    "field": "mistakes",
-   "id": "s-da648c79e0",
+   "id": "s-98df5f081e",
    "sources": [
     {
-     "quote": "Thread tape between shoe and strainer (‘tub basket’)",
+     "quote": "Solution for a busted bottom gasket: Top gasket is tight Thread tape between shoe and strainer (‘tub basket’) This has the effect of sealing leaks from the top, even if there are leaks at the shoe gasket - because water does not leak through the shoe threads to the outside.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "If the bottom gasket leaks, thread tape between shoe and strainer seals the leak from the top."
+   "text": "For a busted bottom gasket: keep the top gasket tight and put thread tape between the shoe and the strainer; this seals leaks from the top even if the shoe gasket leaks."
   }
  ],
  "title": "Tub Shower",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:14+00:00"
 }

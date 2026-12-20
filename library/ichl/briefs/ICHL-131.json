@@ -6,14 +6,17 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-7dafaa9377",
+    "s-c834279c33"
+   ],
    "field": "boundary",
-   "id": "q-03efcf04fe",
+   "id": "q-2dfdca5946",
    "kind": "gap",
    "options": [],
-   "prompt": "Does the heater pressure relief discharge drain into the pan and then to the house drain through a trap, or somewhere else, in the version we build now?",
+   "prompt": "Does the heater discharge drain into the pan and then to the house drain through a trap, or somewhere else, in the version we build now?",
    "state": "open",
-   "why": "The SH4 deck shows both options and the Build 4 list has the heater drain and the pan as two separate assemblies."
+   "why": "One slide drains the discharge into the pan but says it could be drained elsewhere."
   },
   {
    "about": [],
@@ -23,7 +26,7 @@
    "options": [],
    "prompt": "What pipe size and material runs from the drain pan to the house drain?",
    "state": "open",
-   "why": "The sources only say it must be a drain line and not a water-supply type."
+   "why": "No source gives the size or material of the line from the pan."
   }
  ],
  "registry_revision": 339153,
@@ -44,49 +47,49 @@
   },
   {
    "field": "function",
-   "id": "s-470a3eb37e",
+   "id": "s-05fbbefeaf",
    "sources": [
     {
-     "quote": "Must not be connected directly to drainage system. Air gap addresses this.",
+     "quote": "Regulations for discharge pipe:\nPipe same size as outlet (¾” for us)\nMust have air gap - 1.5-6” if above pan\nCPVC, copper, or galvanized pipe allowed\nCan drain into drain pan of water heater\nDischarge must be visible\nMust not be connected directly to drainage system. Air gap addresses this.",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "The heater discharge pipe must not be connected directly to the drainage system; an air gap addresses this."
+   "text": "Under the regulations for the water heater discharge pipe, it must not be connected directly to the drainage system; an air gap addresses this."
   },
   {
    "field": "dimensions",
-   "id": "s-cb99230b9d",
+   "id": "s-f0816e8224",
    "sources": [
     {
-     "quote": "Must have air gap - 1.5-6” if above pan",
+     "quote": "Regulations for discharge pipe:\nPipe same size as outlet (¾” for us)\nMust have air gap - 1.5-6” if above pan",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "The discharge pipe needs an air gap of 1.5 to 6 inches if above the pan."
+   "text": "The discharge pipe regulations listed: pipe the same size as the outlet (3/4 inch for us), and an air gap of 1.5 to 6 inches if above the pan."
   },
   {
    "field": "joints",
-   "id": "s-8cdc74bd92",
+   "id": "s-7dafaa9377",
    "sources": [
     {
-     "quote": "By draining into drain pan, the final exit of discharge pipe and drain pan is the same - it is down the house drain into sewer.",
+     "quote": "Here we drain discharge into drain pan - it could be drained elsewhere. By draining into drain pan, the final exit of discharge pipe and drain pan is the same - it is down the house drain into sewer.",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "The discharge can drain into the drain pan of the water heater, so the final exit of the discharge pipe and the pan is the same, down the house drain to the sewer."
+   "text": "Here the discharge drains into the drain pan, though it could be drained elsewhere; that way the discharge pipe and drain pan have the same final exit, down the house drain into the sewer."
   },
   {
    "field": "mistakes",
-   "id": "s-6a2c104f45",
+   "id": "s-c834279c33",
    "sources": [
     {
      "quote": "How to Drain to drain system of house - must have a trap for sewer gases",
@@ -96,11 +99,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A drain that connects to the house drain system must have a trap for sewer gases."
+   "text": "Draining to the drain system of the house requires a trap for sewer gases."
   },
   {
    "field": "checks",
-   "id": "s-229e6ceee9",
+   "id": "s-59a4cf718f",
    "sources": [
     {
      "quote": "Connect Vacuum Gauge to heater drain overflow",
@@ -110,11 +113,11 @@
     }
    ],
    "status": "sourced",
-   "text": "For the vacuum test a vacuum gauge is connected to the heater drain overflow."
+   "text": "One slide says to connect a vacuum gauge to the heater drain overflow."
   },
   {
    "field": "parts",
-   "id": "s-d6bbed25ac",
+   "id": "s-eff92d3069",
    "sources": [
     {
      "quote": "Drain pan requirements - plastic 0.04”, metal 0.02”",
@@ -124,9 +127,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The drain pan must be plastic at 0.04 inch or metal at 0.02 inch."
+   "text": "Drain pan requirements: plastic 0.04 inch, metal 0.02 inch."
   }
  ],
  "title": "Minitank Heater Overflow",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:14+00:00"
 }

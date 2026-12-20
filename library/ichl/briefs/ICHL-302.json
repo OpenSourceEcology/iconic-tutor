@@ -7,29 +7,16 @@
  "questions": [
   {
    "about": [
-    "s-a7cbdc46bf",
+    "s-b69cada227",
     "s-9c87d7421e"
    ],
    "field": "dimensions",
-   "id": "q-cb92bfc038",
+   "id": "q-71079cdfbd",
    "kind": "conflict",
    "options": [],
-   "prompt": "Header height: 11.25 inches in the wall module spec and 14 inches in the nailing notes. Which is built?",
+   "prompt": "The wall module spec gives an 11.25 inch standard header, but the nailing notes say there are 14 inch headers above all apertures. Is that the same header measured differently, and which should new door framing use?",
    "state": "open",
    "why": "The header sets the stud lengths above the opening."
-  },
-  {
-   "about": [
-    "s-8a3d960a3b",
-    "s-641179559b"
-   ],
-   "field": "dimensions",
-   "id": "q-4230efd5b9",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "Interior door rough opening: 82.5 inches in one slide and 84 inches in the CAD. Which is right?",
-   "state": "open",
-   "why": "It sets the header height."
   },
   {
    "about": [],
@@ -102,21 +89,21 @@
   },
   {
    "field": "sequence",
-   "id": "s-43f9ae1195",
+   "id": "s-36b45d906c",
    "sources": [
     {
-     "quote": "Notch on bottom to cut out bottom post-installation - this is our standard for construction and expansion.",
+     "quote": "Door & Expansion Placeholder Door\nFloor 1 vs 2. Slight difference in doors on floor 2 as there is no sill plate on floor 2\nHeader or headerless - for interior or exterior\nNotch on bottom to cut out bottom post-installation - this is our standard for construction and expansion.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The door module has a notch on the bottom to cut out the bottom plate after installation; this is the standard for construction and expansion."
+   "text": "For the door and expansion placeholder door, a notch on the bottom lets the bottom be cut out after installation; this is called our standard for construction and expansion."
   },
   {
    "field": "dimensions",
-   "id": "s-a7cbdc46bf",
+   "id": "s-b69cada227",
    "sources": [
     {
      "quote": "Header assy if window and door. 11.25” standard header.",
@@ -126,7 +113,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The standard header assembly for a window and door is 11.25 inches."
+   "text": "A header assembly is used if there is a window or door; the standard header is 11.25 inches."
   },
   {
    "field": "dimensions",
@@ -144,7 +131,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-8a3d960a3b",
+   "id": "s-0746f063b7",
    "sources": [
     {
      "quote": "Standard RO needs to be 82.5 for interior doors. Cusomizable. Note this means 81.0 on first floor since there is a sill plate.",
@@ -154,7 +141,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The standard rough opening is 82.5 inches for interior doors, 81.0 on the first floor because of the sill plate."
+   "text": "The standard rough opening needs to be 82.5 for interior doors, customizable; this means 81.0 on the first floor since there is a sill plate."
   },
   {
    "field": "dimensions",
@@ -172,5 +159,5 @@
   }
  ],
  "title": "Door Framing",
- "updated": "2026-12-20T21:02:21+00:00"
+ "updated": "2026-12-20T21:28:23+00:00"
 }

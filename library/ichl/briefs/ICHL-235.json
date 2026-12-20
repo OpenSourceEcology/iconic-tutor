@@ -34,7 +34,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-8259398626",
+   "id": "s-22f525d876",
    "sources": [
     {
      "quote": "*Appliance connections at cabinet phase",
@@ -44,25 +44,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page links two Build 8 slides, appliance connections at cabinet phase and Connections."
+   "text": "The Appliance Connections page links a Build 8 slide on appliance connections at the cabinet phase."
   },
   {
    "field": "sequence",
-   "id": "s-90a41affed",
+   "id": "s-45ffdcea6f",
    "sources": [
     {
-     "quote": "Notch drain in sink cabinet. Notch dishwasher drain. Hole for dishwasher power. Hole for oven power",
+     "quote": "Cut out back of 2 cabinets.\nNotch drain in sink cabinet.\nNotch dishwasher drain.\nHole for dishwasher power.\nHole for oven power\nHole for induction stove power\nHole for cooktop vent fan\nWater source hole to on-demand",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Cabinet backs get a notched sink drain and holes for dishwasher power, oven power, induction power and the cooktop vent fan."
+   "text": "The backs of 2 cabinets are cut out, the sink cabinet is notched for the drain, the dishwasher drain is notched, and holes are made for dishwasher, oven and induction stove power, the cooktop vent fan, and the water source to the on-demand."
   },
   {
    "field": "checks",
-   "id": "s-cbde4931f2",
+   "id": "s-239e72ebd3",
    "sources": [
     {
      "quote": "QC: are conductors wired to separate phases in multiwire circuit?",
@@ -72,23 +72,23 @@
     }
    ],
    "status": "sourced",
-   "text": "On multiwire circuits, check that conductors are wired to separate phases."
+   "text": "A QC item asks whether the conductors in a multiwire circuit are wired to separate phases."
   },
   {
    "field": "checks",
-   "id": "s-668281f8d7",
+   "id": "s-ccfd1c80fd",
    "sources": [
     {
-     "quote": "Incorrect - red light is on. No code exists for this, which happens with accidental wiring at 240.",
+     "quote": "Proper test is 2 orange lights on.\nIncorrect - red light is on. No code exists for this, which happens with accidental wiring at 240.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "A red light on the outlet tester means a 240V miswire, which has no error code."
+   "text": "In a Build 7 test note, 2 orange lights is the proper result; a red light is incorrect and has no code, which happens with accidental wiring at 240."
   }
  ],
  "title": "Appliance Connections",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

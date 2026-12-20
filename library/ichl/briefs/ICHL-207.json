@@ -6,7 +6,9 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-bb6cf73e27"
+   ],
    "field": "tools",
    "id": "q-30754dec5b",
    "kind": "gap",
@@ -90,17 +92,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-6a0d558d86",
+   "id": "s-64c2e0da03",
    "sources": [
     {
-     "quote": "Calculate the square root of a2+b2 to obtain ccalc.",
+     "quote": "Measure a to begin process of triangulation.\nMeasure B, the distance between the wall where angle bracket is attached, and the very end of the horizontal track. Horizontal track is suspended from ceiling or propped with ladder etc.\nCalculate the square root of a2+b2 to obtain ccalc.\nMesure c and set c=ccalc to determine the angle of b.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Square the rails by measuring a and b, computing c as the square root of a squared plus b squared, then setting the end so the diagonal equals c."
+   "text": "To square the horizontal track, measure a; measure b, from the wall where the angle bracket is attached to the very end of the horizontal track; calculate c as the square root of a squared plus b squared; then measure c and set it to the calculated value to set the angle of b."
   },
   {
    "field": "checks",
@@ -146,19 +148,19 @@
   },
   {
    "field": "checks",
-   "id": "s-887c07dfec",
+   "id": "s-bb6cf73e27",
    "sources": [
     {
-     "quote": "QC: Take a picture of tape measure at both diagonals.",
+     "quote": "QC: Take a picture of tape measure at both diagonals. Do this with one person - using a smart attachment point at flag bracket.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Take a picture of the tape measure at both diagonals as the record."
+   "text": "Take a picture of the tape measure at both diagonals, with one person, using a smart attachment point at the flag bracket."
   }
  ],
  "title": "Garage Door Upper Rail",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

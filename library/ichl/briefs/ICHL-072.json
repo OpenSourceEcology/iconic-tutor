@@ -7,43 +7,44 @@
  "questions": [
   {
    "about": [
-    "s-5e6796984a",
-    "s-3e2b58f7dc",
-    "s-814293089c"
+    "s-91abe4a902",
+    "s-25f4977a01",
+    "s-1d4802903e"
    ],
    "field": "parts",
-   "id": "q-93e9623c01",
+   "id": "q-5e67628281",
    "kind": "conflict",
    "options": [],
-   "prompt": "Some slides show a U-style or U-Snap gutter and another shows a K snap vinyl gutter at 2.5 by 2.5 inches. Which profile do we buy?",
+   "prompt": "The garage gutter slide and one materials note use a U-Snap or u-style vinyl gutter, and another slide lists a K snap vinyl gutter, 2.5 by 2.5 inches. Which profile should new builds use, or do both stand for different places?",
    "state": "open",
    "why": "The hangers and fittings differ by profile."
   },
   {
    "about": [
-    "s-5e6796984a",
-    "s-795a2a3666"
+    "s-91abe4a902",
+    "s-168ad484d2"
    ],
    "field": "best_source",
-   "id": "q-18a36e9929",
+   "id": "q-7a931100cb",
    "kind": "confirm",
    "options": [],
-   "prompt": "The terrace gutter concept is in the SEH 4 deck and the final design is in Build 3. Is the SEH 4 vinyl parts list outdated?",
+   "prompt": "One materials note lists two 10 foot sticks of u-style vinyl gutter, 8 u-type hangers and 20 feet of termination bar. Is that parts list still current?",
    "state": "open",
-   "why": "It points builders to the right deck."
+   "why": "The wiki links this deck as the terrace gutter concept and links a final design separately."
   },
   {
    "about": [
-    "s-476384b3fe",
-    "s-66018cb0a3"
+    "s-a490fc1143",
+    "s-4e5c948698",
+    "s-5d63144ed3"
    ],
    "field": "dimensions",
-   "id": "q-5a7a4f08b9",
+   "id": "q-d845f7eb48",
    "kind": "gap",
    "options": [],
-   "prompt": "The slides say to CAD the hanger and joint layout for a blueprint, and the vinyl gutter run has no slope given. What hanger spacing and fall do you use?",
+   "prompt": "The slides say to CAD the hanger layout for a blueprint and to start laying gutter at the downspout end, but give no slope. What fall does the gutter get toward the downspout?",
    "state": "open",
-   "why": "A blueprint needs both numbers."
+   "why": "A blueprint needs the slope."
   }
  ],
  "registry_revision": 339153,
@@ -64,35 +65,35 @@
   },
   {
    "field": "best_source",
-   "id": "s-b0113db392",
+   "id": "s-3648659940",
    "sources": [
     {
-     "quote": "Main pvc gutter installation",
+     "quote": "Main pvc gutter installation [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
      "sha256": "79aefcdac240544b0d82248e7b749e5d33ee4c0900d5b098fbdf1a87120024c4",
      "title": "14 Gutter",
      "url": "https://wiki.opensourceecology.org/wiki/14_Gutter"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page links the main PVC gutter installation in the Build 3 deck."
+   "text": "The gutter page links the main PVC gutter installation slides."
   },
   {
    "field": "best_source",
-   "id": "s-0543ed5225",
+   "id": "s-d802804235",
    "sources": [
     {
-     "quote": "PVC gutter Parts",
+     "quote": "PVC gutter Parts - [https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
      "sha256": "79aefcdac240544b0d82248e7b749e5d33ee4c0900d5b098fbdf1a87120024c4",
      "title": "14 Gutter",
      "url": "https://wiki.opensourceecology.org/wiki/14_Gutter"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page links a PVC gutter parts slide in the SEH 4 Build Doc Part 2 deck."
+   "text": "The gutter page links a PVC gutter parts slide."
   },
   {
    "field": "best_source",
-   "id": "s-b667b6441c",
+   "id": "s-b32b2ce7d4",
    "sources": [
     {
      "quote": "SH4 - standard detail for flat roof",
@@ -102,7 +103,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page names SH4 as the standard detail for a flat roof."
+   "text": "The gutter page links an SH4 slide as the standard detail for a flat roof."
   },
   {
    "field": "variants",
@@ -120,49 +121,49 @@
   },
   {
    "field": "boundary",
-   "id": "s-97a27d27ee",
+   "id": "s-16a5db6e1f",
    "sources": [
     {
-     "quote": "is a lined, wooden design",
+     "quote": "[[Large Gutter]] is a lined, wooden design",
      "sha256": "79aefcdac240544b0d82248e7b749e5d33ee4c0900d5b098fbdf1a87120024c4",
      "title": "14 Gutter",
      "url": "https://wiki.opensourceecology.org/wiki/14_Gutter"
     }
    ],
    "status": "sourced",
-   "text": "The Large Gutter is a separate lined, wooden design."
+   "text": "The Large Gutter is a lined, wooden design."
   },
   {
    "field": "parts",
-   "id": "s-5e6796984a",
+   "id": "s-91abe4a902",
    "sources": [
     {
-     "quote": "(2) 10 ft sticks of u-style vinyl gutter + 1 joint connector + 1 drop outlet + 2 end caps",
+     "quote": "So we'll also need (2) 10 ft sticks of u-style vinyl gutter + 1 joint connector + 1 drop outlet + 2 end caps",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The vinyl gutter kit is two 10 ft sticks of u-style gutter, a joint connector, a drop outlet and two end caps."
+   "text": "A materials note lists (2) 10 ft sticks of u-style vinyl gutter, 1 joint connector, 1 drop outlet and 2 end caps."
   },
   {
    "field": "materials",
-   "id": "s-795a2a3666",
+   "id": "s-168ad484d2",
    "sources": [
     {
-     "quote": "20 ft total of termination bar and (8) u-type gutter hangers",
+     "quote": "In the meantime, in terms of materials, you'll need: 20 ft total of termination bar and (8) u-type gutter hangers",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "A 20 ft run needs 20 ft of termination bar and 8 u-type gutter hangers."
+   "text": "The same materials note lists 20 ft total of termination bar and 8 u-type gutter hangers."
   },
   {
    "field": "parts",
-   "id": "s-3e2b58f7dc",
+   "id": "s-25f4977a01",
    "sources": [
     {
      "quote": "K snap vinyl gutter 2.5”x2.5”",
@@ -172,49 +173,49 @@
     }
    ],
    "status": "sourced",
-   "text": "One gutter is described as K snap vinyl gutter, 2.5 inches by 2.5 inches."
+   "text": "One slide lists K snap vinyl gutter, 2.5 inches by 2.5 inches."
   },
   {
    "field": "parts",
-   "id": "s-814293089c",
+   "id": "s-1d4802903e",
    "sources": [
     {
-     "quote": "U-Snap Gutter",
+     "quote": "Garage Gutter Install \nOSB\nTrim\nU-Snap Gutter",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The garage gutter detail is drawn with a U-Snap gutter."
+   "text": "The Garage Gutter Install slide shows a U-Snap gutter."
   },
   {
    "field": "dimensions",
-   "id": "s-476384b3fe",
+   "id": "s-a490fc1143",
    "sources": [
     {
-     "quote": "attach at 2’ + 2.5’  spacing at start half",
+     "quote": "Install Gutter - cut trellis for downspout, sting line, mark hangers, attach at 2’ + 2.5’  spacing at start half, drill ¼” holes for hangers",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Hangers are attached at 2 ft and 2.5 ft spacing on the start half."
+   "text": "The Install Gutter step says to mark hangers and attach at 2 ft + 2.5 ft spacing at start half, then drill 1/4 inch holes for the hangers."
   },
   {
    "field": "dimensions",
-   "id": "s-66018cb0a3",
+   "id": "s-4e5c948698",
    "sources": [
     {
-     "quote": "Attach hangers so that gutter ends up half way between 2 hangers so that joints do not interfere with hangers",
+     "quote": "Attach hangers so that gutter ends up half way between 2 hangers so that joints do not interfere with hangers (CAD this for a blueprint)",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Hangers are placed so each joint falls halfway between two hangers."
+   "text": "Attach hangers so that the gutter ends up half way between 2 hangers, so that joints do not interfere with hangers; the slide says to CAD this for a blueprint."
   },
   {
    "field": "sequence",
@@ -232,21 +233,21 @@
   },
   {
    "field": "joints",
-   "id": "s-e274854e7f",
+   "id": "s-b3dfbda6a9",
    "sources": [
     {
-     "quote": "Mount house side first, then snap in other side. Screw heads must be low to mount house side. Can’t use deck screws.",
+     "quote": "Attach gutter to hangers. Mount house side first, then snap in other side. Screw heads must be low to mount house side. Can’t use deck screws.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The house side of the gutter is mounted to the hangers first, then the other side is snapped in; deck screws cannot be used."
+   "text": "Attach the gutter to the hangers: mount the house side first, then snap in the other side; screw heads must be low to mount the house side, and deck screws cannot be used."
   },
   {
    "field": "joints",
-   "id": "s-53cfd9f8f8",
+   "id": "s-b6398111b0",
    "sources": [
     {
      "quote": "Attach connectors to trailing end of gutter sections. Use clamp to set PVC glue.",
@@ -256,11 +257,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Connectors are glued to the trailing end of each section with PVC glue and clamped while it sets."
+   "text": "Connectors are attached to the trailing end of gutter sections, and a clamp is used to set the PVC glue."
   },
   {
    "field": "dimensions",
-   "id": "s-0acb81b754",
+   "id": "s-48f3a918ff",
    "sources": [
     {
      "quote": "Drill 2 holes. ¼” size - for play in vinyl siding so it can slide under gutter.",
@@ -270,7 +271,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Two quarter inch holes are drilled so the vinyl siding can slide under the gutter."
+   "text": "Two 1/4 inch holes are drilled, for play in the vinyl siding so it can slide under the gutter."
   },
   {
    "field": "cuts",
@@ -316,19 +317,19 @@
   },
   {
    "field": "neighbors",
-   "id": "s-4c3b3fb64b",
+   "id": "s-0f747ac311",
    "sources": [
     {
-     "quote": "Make sure we have  enough overhang to go into gutter,  and probably run gutter higher, right under drip cap",
+     "quote": "Drip cap here is about 1”, barely beyond  siding. Make sure we have  enough overhang to go into gutter,  and probably run gutter higher, right under drip cap",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The drip cap overhang must reach into the gutter, and the gutter probably runs higher, right under the drip cap."
+   "text": "On one slide the drip cap is about 1 inch, barely beyond the siding; make sure there is enough overhang to go into the gutter, and probably run the gutter higher, right under the drip cap."
   }
  ],
  "title": "Gutter",
- "updated": "2026-12-20T21:02:08+00:00"
+ "updated": "2026-12-20T21:28:10+00:00"
 }

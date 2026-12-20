@@ -4,46 +4,7 @@
  "key": "ICHL-282",
  "members": [],
  "parking_lot": [],
- "questions": [
-  {
-   "about": [
-    "s-8aae385123",
-    "s-0603a0cc3b"
-   ],
-   "field": "dimensions",
-   "id": "q-c061367445",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "Where does the front drip edge top sit: 3 inches down from the roof, or 4 inches? The earlier procedure says 3 with a question mark, the later one says 4.",
-   "state": "open",
-   "why": "Everything above it, termination bar and top band, is placed from it."
-  },
-  {
-   "about": [
-    "s-0bef2beb05",
-    "s-ab1bdb5d23"
-   ],
-   "field": "dimensions",
-   "id": "q-3a5e78fa12",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "Do side drip edges sit 2 inches down, or higher than the front as the later procedure says?",
-   "state": "open",
-   "why": "The two procedures disagree on side height."
-  },
-  {
-   "about": [
-    "s-cfb6c0a720"
-   ],
-   "field": "dimensions",
-   "id": "q-e4aa4e3274",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The foundation drip cap is 1.5 inches in the garage slides, but a roof slide says the drip cap is 1.25 inches. Which size do we use on the roof edge?",
-   "state": "open",
-   "why": "One slide says 1.25 and needs a CAD fix; the garage slides say 1.5."
-  }
- ],
+ "questions": [],
  "registry_revision": 339153,
  "statements": [
   {
@@ -59,20 +20,6 @@
    ],
    "status": "sourced",
    "text": "Roof-edge flashing component. Scope: Defines drip-edge/drip-cap profile, laps, fastening, and interface between roof membrane/deck and fascia/edge. Boundary: excludes gutter system and roof membrane field away from the edge."
-  },
-  {
-   "field": "best_source",
-   "id": "s-2f8bd8e30a",
-   "sources": [
-    {
-     "quote": "*Drip cap detail",
-     "sha256": "666055f92fccb5c290b9b7de6e0c22a17a096334fc3a05f318e312bd6a36dad9",
-     "title": "Membrane Detail",
-     "url": "https://wiki.opensourceecology.org/wiki/Membrane_Detail"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page links a drip cap detail slide in the Seed Eco-Home 4 Build Doc Part 1."
   },
   {
    "field": "dimensions",
@@ -104,7 +51,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-0603a0cc3b",
+   "id": "s-b989a4d3c4",
    "sources": [
     {
      "quote": "Install drip edge on the front, using a string line 4” from the roof. Top of drip edge is 4” down from the roof.",
@@ -114,37 +61,23 @@
     }
    ],
    "status": "sourced",
-   "text": "A later procedure puts the front drip edge top 4 inches down from the roof."
+   "text": "Another procedure installs the front drip edge using a string line 4 inches from the roof, with the top of the drip edge 4 inches down from the roof."
   },
   {
    "field": "neighbors",
-   "id": "s-ab1bdb5d23",
+   "id": "s-434ec78067",
    "sources": [
     {
-     "quote": "Install drip edge on sides and back, with the bend of the drip edge marking the bottom of the Roof Edge Trim.",
+     "quote": "Install drip edge on sides and back, with the bend of the drip edge marking the bottom of the Roof Edge Trim. \nThis means that the side and back drip edge is higher than the front drip edge because the front also has a termination bar.",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "On sides and back the bend of the drip edge marks the bottom of the roof edge trim, so it sits higher than the front."
-  },
-  {
-   "field": "dimensions",
-   "id": "s-cfb6c0a720",
-   "sources": [
-    {
-     "quote": "1.5” drip cap starts ½” above foundation (need to nail into OSB)",
-     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
-     "title": "SEH 4 Build Doc Part 2",
-     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
-    }
-   ],
-   "status": "sourced",
-   "text": "The drip cap on the foundation is 1.5 inches."
+   "text": "On the sides and back the bend of the drip edge marks the bottom of the Roof Edge Trim, so the side and back drip edge is higher than the front, which also has a termination bar."
   }
  ],
  "title": "Roof Drip Cap - Drip Edge",
- "updated": "2026-12-20T21:02:20+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

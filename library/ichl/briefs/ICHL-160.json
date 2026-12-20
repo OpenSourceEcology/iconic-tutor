@@ -8,15 +8,17 @@
   {
    "about": [],
    "field": "dimensions",
-   "id": "q-d171271424",
+   "id": "q-c516b18267",
    "kind": "gap",
    "options": [],
-   "prompt": "What spacing and plant list does the standard landscape plan use around the house?",
+   "prompt": "What plant list and spacing should the landscape plan use around the house?",
    "state": "open",
-   "why": "The plan counts 15 and 28 holes but gives no spacing."
+   "why": "The garden plan slides count holes but give no spacing."
   },
   {
-   "about": [],
+   "about": [
+    "s-5e7a08000b"
+   ],
    "field": "boundary",
    "id": "q-69e7f640e5",
    "kind": "gap",
@@ -47,7 +49,7 @@
    "id": "s-5e7a08000b",
    "sources": [
     {
-     "quote": "Landscape plan",
+     "quote": "=Build Doc folder=\n*Landscape plan [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
      "sha256": "caf28298b19e297fd20a7a9d91c37edfda5ef193e1fcf343e30b36677cae64de",
      "title": "26 Landscape",
      "url": "https://wiki.opensourceecology.org/wiki/26_Landscape"
@@ -61,7 +63,7 @@
    "id": "s-72235c6ceb",
    "sources": [
     {
-     "quote": "Seeding grass",
+     "quote": "*Seeding grass - [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
      "sha256": "caf28298b19e297fd20a7a9d91c37edfda5ef193e1fcf343e30b36677cae64de",
      "title": "26 Landscape",
      "url": "https://wiki.opensourceecology.org/wiki/26_Landscape"
@@ -72,31 +74,31 @@
   },
   {
    "field": "sequence",
-   "id": "s-10f4b6a387",
+   "id": "s-0dcf1a9845",
    "sources": [
     {
-     "quote": "Lay out plants in location",
+     "quote": "Garden Plan\nSteps\nLay out plants in location",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Planting starts by laying out the plants in location."
+   "text": "The garden plan steps start with laying out the plants in location."
   },
   {
    "field": "sequence",
-   "id": "s-4530607c27",
+   "id": "s-6a38686aa3",
    "sources": [
     {
-     "quote": "Cover plants with landscape fabric",
+     "quote": "Auger remaining holes and plant\nSeed remaining grass\nLay straw erosion blanket\nSpread straw on remaining locations\nCover plants with landscape fabric\nAll of ‘raised bed’\nAround base of Green Giants",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Plants are covered with landscape fabric after planting."
+   "text": "Later garden plan steps plant the remaining holes, then cover plants with landscape fabric: all of the raised bed and around the base of the Green Giants."
   },
   {
    "field": "dimensions",
@@ -117,7 +119,7 @@
    "id": "s-02cd3786c2",
    "sources": [
     {
-     "quote": "Landscape fabric Topsoil bags Wood chips Grass erosion blanket Wood chip mulch",
+     "quote": "Supplies\nLandscape fabric\nTopsoil bags\nWood chips\nGrass erosion blanket\nWood chip mulch",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
@@ -142,7 +144,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-d8bb190160",
+   "id": "s-498946e40f",
    "sources": [
     {
      "quote": "Large hole: 7 holes. Dig outer holes, scoop outwards so it doesn’t cave it",
@@ -152,23 +154,23 @@
     }
    ],
    "status": "sourced",
-   "text": "When digging a large hole, scoop outwards so it does not cave in."
+   "text": "For a large hole made of 7 auger holes, dig the outer holes and scoop outwards so it does not cave in."
   },
   {
    "field": "tools",
-   "id": "s-7c587317b4",
+   "id": "s-b94683f21e",
    "sources": [
     {
-     "quote": "Pro installation - disk, knocker on Ditch Witch, and rapid fire stapler.",
+     "quote": "Seeding Grass\n\nRake\nPlant seed\nSteep slope - washout - needs seed erosion control blanket.\nSilt fence - for added security\nPro installation - disk, knocker on Ditch Witch, and rapid fire stapler.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Professional seeding uses a disk, a knocker on a Ditch Witch and a rapid fire stapler."
+   "text": "On the seeding grass slide, a pro installation uses a disk, a knocker on a Ditch Witch and a rapid fire stapler."
   }
  ],
  "title": "Landscape",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:17+00:00"
 }

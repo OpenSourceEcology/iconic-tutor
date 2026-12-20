@@ -18,15 +18,15 @@
   {
    "about": [
     "s-8aba355243",
-    "s-950936bf76"
+    "s-ac30f8e47f"
    ],
    "field": "joints",
-   "id": "q-7aef05ba8d",
+   "id": "q-6dd7b17baf",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the window flashing and house wrap detail from Seed Eco-Home 4 the one we build now?",
+   "prompt": "Is the Seed Eco-Home 4 window detail still current: house wrap cut out, butyl tape over the fin screw holes, and the bottom house wrap shedding water off the j-channel?",
    "state": "open",
-   "why": "It comes from the SEH 4 build deck."
+   "why": "It comes from the SEH 4 Build Doc."
   }
  ],
  "registry_revision": 339153,
@@ -47,59 +47,59 @@
   },
   {
    "field": "best_source",
-   "id": "s-df16f8f1b2",
+   "id": "s-ea0bf00855",
    "sources": [
     {
-     "quote": "*House wrap [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg/edit?slide=id.g200ba3a1157_0_31#slide=id.g200ba3a1157_0_31]",
+     "quote": "=Build Doc folder=\n*House wrap [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg/edit?slide=id.g200ba3a1157_0_31#slide=id.g200ba3a1157_0_31]",
      "sha256": "3573c7cd42a67bbe6d6a9eb1ff7198fe8cb959f07795a37503d10b993c00c033",
      "title": "7 Housewrap + Envelope Tape",
      "url": "https://wiki.opensourceecology.org/wiki/7_Housewrap_+_Envelope_Tape"
     }
    ],
    "status": "sourced",
-   "text": "The wiki 7 Housewrap + Envelope Tape page points to the House wrap slide in SEH 4 Build Doc Part 1."
+   "text": "The 7 Housewrap + Envelope Tape page lists a House wrap slide in its build doc folder."
   },
   {
    "field": "sequence",
-   "id": "s-2c2eb0ca88",
+   "id": "s-6cd6a94e43",
    "sources": [
     {
-     "quote": "Start at corner and go left",
+     "quote": "House Wrap\nFor house wrap at 11-12 feet off the ground, put a stake in the hole with friction fit to raise roll 1-2 feet off the ground.\nStart at corner and go left",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "House wrap is started at a corner and hung going left."
+   "text": "House wrap is started at a corner and run to the left."
   },
   {
    "field": "joints",
-   "id": "s-86431d7c60",
+   "id": "s-ea169fa505",
    "sources": [
     {
-     "quote": "Post-OSB - tape seams. Always a good idea.",
+     "quote": "Post-OSB - tape seams. Always a good idea.\nPost-OSB - install house wrap using cap nailer.",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "OSB seams are taped before the house wrap goes on."
+   "text": "After the OSB is on, its seams are taped; the next listed step installs the house wrap with a cap nailer."
   },
   {
    "field": "joints",
-   "id": "s-b12969fc8f",
+   "id": "s-1c0a143ee5",
    "sources": [
     {
-     "quote": "Seam tape everything.",
+     "quote": "Proposed Rooftop Workflow\nWork Flow Considerations\nNail off  everything. \nSeam tape everything.\nNail off  top 2 feet from roof. Put on House Wrap\nPut on insulation and EPDM",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Everything is seam taped before the roof insulation and EPDM go on."
+   "text": "A proposed rooftop workflow seam tapes everything, then puts on house wrap, then insulation and EPDM."
   },
   {
    "field": "joints",
@@ -117,19 +117,19 @@
   },
   {
    "field": "mistakes",
-   "id": "s-950936bf76",
+   "id": "s-ac30f8e47f",
    "sources": [
     {
-     "quote": "Bottom housewrap sends away water from the j-chan",
+     "quote": "FLashing theory:\nBottom housewrap sends away water from the j-chan\nBottom flap",
      "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
      "title": "SEH 4 Build Doc",
      "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
     }
    ],
    "status": "sourced",
-   "text": "A bottom house wrap flap sends water away from the j-channel."
+   "text": "In the window flashing theory, the bottom house wrap sends water away from the j-channel."
   }
  ],
  "title": "Housewrap Envelope Tape",
- "updated": "2026-12-20T21:02:08+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

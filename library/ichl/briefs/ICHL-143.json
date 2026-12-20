@@ -7,25 +7,25 @@
  "questions": [
   {
    "about": [
-    "s-864abe45bd"
+    "s-160c556cec"
    ],
    "field": "parts",
-   "id": "q-d78057f02d",
+   "id": "q-d5941ca3b9",
    "kind": "confirm",
    "options": [],
-   "prompt": "The Build 5 diagram shows both a 30A standard disconnect and a question mark for a 40A one. Is the AC disconnect 30A, and which part number do we buy?",
+   "prompt": "A diagram names a Square D QO 30A interior disconnect, with a note asking 40A. Is the AC disconnect 30A or 40A?",
    "state": "open",
    "why": "The breaker rating sets the part and the wire size."
   },
   {
    "about": [
-    "s-73efaca1b8"
+    "s-daa4090439"
    ],
    "field": "parts",
-   "id": "q-a95368e738",
+   "id": "q-9fda42c969",
    "kind": "gap",
    "options": [],
-   "prompt": "The sources give wire lengths to the transfer switch (62 inches in one deck) but the AC disconnect is also listed with 22 inches from the inverter. Which lengths do we put on the drawing?",
+   "prompt": "The cheatsheet says 62 inches of 10/3 wire to the transfer switch and leaves a blank for the actual length. What length should go on the drawing?",
    "state": "open",
    "why": "Both are 10/3 and builders may mix them up."
   }
@@ -48,7 +48,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-f1d2e274b5",
+   "id": "s-4935475e77",
    "sources": [
     {
      "quote": "*Build cheatsheet",
@@ -58,7 +58,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page's only build doc is the AC disconnect cheatsheet in the Build 6 deck."
+   "text": "The wiki page links a build cheatsheet."
   },
   {
    "field": "sequence",
@@ -76,21 +76,21 @@
   },
   {
    "field": "parts",
-   "id": "s-73efaca1b8",
+   "id": "s-daa4090439",
    "sources": [
     {
-     "quote": "Cut 62” of 10/3 wire to the transfer switch.",
+     "quote": "Cut 62” of 10/3 wire to the transfer switch. ______________________ actual",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "A 62 inch length of 10/3 wire runs from the AC disconnect to the transfer switch."
+   "text": "The AC disconnect cheatsheet says to cut 62 inches of 10/3 wire to the transfer switch, with a blank to write the actual length."
   },
   {
    "field": "parts",
-   "id": "s-0a6c3bfdfc",
+   "id": "s-90059cc2cf",
    "sources": [
     {
      "quote": "Cut 13”  LFNC to the transfer switch",
@@ -100,11 +100,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A 13 inch length of LFNC covers the wire to the transfer switch."
+   "text": "Cut 13 inches of LFNC to the transfer switch."
   },
   {
    "field": "joints",
-   "id": "s-af9f5cfe37",
+   "id": "s-9f43445c90",
    "sources": [
     {
      "quote": "Mount AC disconnect to wall with 2” deck screws, bottom lining up with inverter",
@@ -114,25 +114,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The AC disconnect is mounted to the wall with 2 inch deck screws."
+   "text": "The AC disconnect is mounted to the wall with 2 inch deck screws, its bottom lining up with the inverter."
   },
   {
    "field": "parts",
-   "id": "s-864abe45bd",
+   "id": "s-160c556cec",
    "sources": [
     {
-     "quote": "Square D QO 30AQO2L30SCP30A interior disconnect for usability.",
+     "quote": "Square D QO 30AQO2L30SCP30A interior disconnect for usability. Tech draw.\n40A?",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The disconnect considered is a Square D QO 30A interior unit."
+   "text": "A diagram names a Square D QO 30A interior disconnect for usability, followed by a note asking 40A."
   },
   {
    "field": "neighbors",
-   "id": "s-253ed673e7",
+   "id": "s-7cfeb2bb92",
    "sources": [
     {
      "quote": "Neutral Feed-Through, but spliced, hots to breaker. Has ground bar.",
@@ -142,9 +142,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The neutral feeds through the disconnect but is spliced, with hots going to the breaker and a ground bar present."
+   "text": "A wiring diagram notes neutral feed-through, but spliced, with hots to the breaker and a ground bar."
   }
  ],
  "title": "Inverter Ac Disconnect",
- "updated": "2026-12-20T21:02:13+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

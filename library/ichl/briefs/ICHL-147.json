@@ -7,39 +7,41 @@
  "questions": [
   {
    "about": [
-    "s-617ffd85c3",
-    "s-1e4dab9b5e"
+    "s-614bacb907",
+    "s-6696918947"
    ],
    "field": "parts",
-   "id": "q-0d79ec8080",
+   "id": "q-efaa86a868",
    "kind": "conflict",
    "options": [],
-   "prompt": "The combiner mount plate is a treated 1x10 piece in one Build 6 slide and 3/4 inch treated plywood in another, both 9x9. Which do we use?",
+   "prompt": "Two Build 6 combiner procedures differ: one cuts the 9x9 mount plate from treated 1x10, the other uses 3/4 inch treated plywood. Which should new builds use?",
    "state": "open",
    "why": "It changes the stock on the cut list."
   },
   {
    "about": [
-    "s-9f29d66e70",
-    "s-eb37049b05"
+    "s-35a03e760a",
+    "s-9cc6cea4f3"
    ],
    "field": "parts",
-   "id": "q-ab7a9771a9",
+   "id": "q-fbd832654f",
    "kind": "conflict",
    "options": [],
-   "prompt": "The combiner sits on a 40 inch 2x4 adjustment rail in one slide and a 12 inch treated 2x4 attached to the panel leg in another. Which is current?",
+   "prompt": "One Build 6 procedure mounts the combiner on a 40 inch 2x4, the other on a 12 inch treated 2x4 screwed to the panel's 2x6 leg. Which should new builds follow?",
    "state": "open",
    "why": "They are two different mounting methods."
   },
   {
    "about": [
-    "s-d2453caaf6"
+    "s-cad9e0ed62",
+    "s-08f01a1258",
+    "s-0157283841"
    ],
    "field": "materials",
-   "id": "q-478bfb0d88",
+   "id": "q-95a5d6863b",
    "kind": "gap",
    "options": [],
-   "prompt": "The Combiner Box page lists candidate boxes with 125V, 250V, 500V and 600V ratings and no chosen part. Which combiner and breaker do we buy?",
+   "prompt": "The sources list combiner boxes taking 125, 250 or 600 volts, set by the breaker rating. Which combiner and breaker do we buy?",
    "state": "open",
    "why": "No source says which one was bought."
   }
@@ -61,64 +63,50 @@
    "text": "PV electrical combining equipment. Scope: Defines combiner enclosure, string inputs, overcurrent/protection components as applicable, output, mounting, and access. Boundary: excludes PV module string geometry and inverter internals."
   },
   {
-   "field": "best_source",
-   "id": "s-4e616fa136",
-   "sources": [
-    {
-     "quote": "Design with mount plate",
-     "sha256": "e58d1a94a98092d314c9fb3571cc0bc7768eea43f37713c50c64c8e45dc85687",
-     "title": "Iconic PV Combiner",
-     "url": "https://wiki.opensourceecology.org/wiki/Iconic_PV_Combiner"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page links the combiner cheatsheet and mount plate design in the Build 6 deck, and its final location in Build 3."
-  },
-  {
    "field": "parts",
-   "id": "s-617ffd85c3",
+   "id": "s-614bacb907",
    "sources": [
     {
-     "quote": "Cut and stain a 9x9 plate, treated 1x10",
+     "quote": "PV Combiner Submodule Build Cheatsheet\n\nProcedure\nCut and stain a 9x9 plate, treated 1x10\nScrew down Combiner with 1” deck screws",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The combiner mount is a 9x9 plate cut from treated 1x10 and stained."
+   "text": "The combiner build cheatsheet starts by cutting and staining a 9x9 plate from treated 1x10, then screwing the combiner down with 1 inch deck screws."
   },
   {
    "field": "parts",
-   "id": "s-9f29d66e70",
+   "id": "s-35a03e760a",
    "sources": [
     {
-     "quote": "Cut 40” of 2x4, stain it Mount the combiner to the 2x4 lightly, with 2.5” screws - adjusted later",
+     "quote": "Cut 40” of 2x4, stain it\nMount the combiner to the 2x4 lightly, with 2.5” screws - adjusted later\nAdd the 3” mounting screws to the 2x4",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The combiner is mounted lightly to a 40 inch stained 2x4 adjustment rail with 2.5 inch screws."
+   "text": "A 40 inch 2x4 is cut and stained, the combiner is mounted to it lightly with 2.5 inch screws, adjusted later, and the 3 inch mounting screws are added to the 2x4."
   },
   {
    "field": "parts",
-   "id": "s-40b15bf190",
+   "id": "s-072737a1db",
    "sources": [
     {
-     "quote": "Measure lengths of MC4 extensions and ground required: 3’ and [2] 6’ in the current layout",
+     "quote": "Measure lengths of MC4 extensions and ground required: 3’ and [2] 6’ in the current layout, assuming mid-panel location of combiner under PV panel",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "MC4 extensions are 3 feet and two of 6 feet in the current layout, with the combiner under a mid-array panel."
+   "text": "MC4 extensions of 3 feet and two of 6 feet are needed in the current layout, assuming the combiner sits mid-panel under a PV panel."
   },
   {
    "field": "joints",
-   "id": "s-d7ca3a191c",
+   "id": "s-4421ff8b70",
    "sources": [
     {
      "quote": "Run ground wire from panels into Wago 221 connector",
@@ -128,7 +116,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The ground wire from the panels terminates in a Wago 221 inside the combiner."
+   "text": "The ground wire from the panels runs into a Wago 221 connector."
   },
   {
    "field": "dimensions",
@@ -160,17 +148,17 @@
   },
   {
    "field": "parameters",
-   "id": "s-d2453caaf6",
+   "id": "s-cad9e0ed62",
    "sources": [
     {
-     "quote": "Standard combiners go to 250V or 600V - pay attention to this. This depends on the breaker rating.",
+     "quote": "Standard combiners go to 250V or 600V - pay attention to this. This depends on the breaker rating. Fuses and lightning protection are not the limiter.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Standard combiners are rated 250V or 600V depending on the breaker rating; fuses and lightning protection are not the limit."
+   "text": "Standard combiners go to 250V or 600V depending on the breaker rating; fuses and lightning protection are not the limiter."
   },
   {
    "field": "neighbors",
@@ -188,21 +176,21 @@
   },
   {
    "field": "checks",
-   "id": "s-519d814149",
+   "id": "s-278d50fe69",
    "sources": [
     {
-     "quote": "Plug PV panels into the combiner, with breaker in off position",
+     "quote": "Start + QC Procedure manual\n\n\nPlug PV panels into the combiner, with breaker in off position",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "At commissioning the PV panels are plugged into the combiner with its breaker off."
+   "text": "In the Build 7 start and QC procedure, the PV panels are plugged into the combiner with its breaker off."
   },
   {
    "field": "materials",
-   "id": "s-1e3663336a",
+   "id": "s-08f01a1258",
    "sources": [
     {
      "quote": "250 VDC max input",
@@ -212,11 +200,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A non-UL combiner box on the Combiner Box page takes 250 VDC max input."
+   "text": "One box listed on the Combiner Box page takes 250 VDC max input."
   },
   {
    "field": "materials",
-   "id": "s-1093607fef",
+   "id": "s-0157283841",
    "sources": [
     {
      "quote": "Only 125 VDC in.",
@@ -226,11 +214,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The UL Midnite combiner box takes only 125 VDC in."
+   "text": "Another box listed on the Combiner Box page takes only 125 VDC in."
   },
   {
    "field": "parts",
-   "id": "s-1e4dab9b5e",
+   "id": "s-6696918947",
    "sources": [
     {
      "quote": "Attach 9”x 9” by 3/4” treated plywood Mount Plate",
@@ -240,11 +228,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A second Build 6 slide has a 9x9 by 3/4 inch treated plywood mount plate for the combiner."
+   "text": "Another Build 6 combiner procedure uses a 9 by 9 inch, 3/4 inch treated plywood mount plate."
   },
   {
    "field": "parts",
-   "id": "s-eb37049b05",
+   "id": "s-9cc6cea4f3",
    "sources": [
     {
      "quote": "to the edge of a 12” treated 2x4, with [2] 3” deck screws half way in for attaching to 2x6 leg of PV panel",
@@ -254,9 +242,9 @@
     }
    ],
    "status": "sourced",
-   "text": "A second Build 6 slide has the plate on a 12 inch treated 2x4 that attaches to the 2x6 leg of the PV panel."
+   "text": "In that procedure the plate goes on the edge of a 12 inch treated 2x4, with 2 deck screws of 3 inches half way in for attaching to the 2x6 leg of the PV panel."
   }
  ],
  "title": "PV Combiner",
- "updated": "2026-12-20T21:02:13+00:00"
+ "updated": "2026-12-20T21:28:16+00:00"
 }

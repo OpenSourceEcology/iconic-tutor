@@ -7,41 +7,28 @@
  "questions": [
   {
    "about": [
-    "s-dad732df33",
-    "s-a1d9b6300f"
+    "s-ad01c00d7c",
+    "s-dfe148b22f"
    ],
    "field": "boundary",
-   "id": "q-d703e9b03c",
+   "id": "q-2e6943afa0",
    "kind": "gap",
    "options": [],
-   "prompt": "The part list has screws and nails in category 2 and hand and power tools in category 37, but fasteners and tools also have their own lists. Should the part list keep those categories, or only point to the other two lists?",
+   "prompt": "The part list has screws in category 2 and hand tools in category 37. Should the part list keep fasteners and tools, or leave them out?",
    "state": "open",
    "why": "Otherwise the same screw or saw gets documented twice."
   },
   {
    "about": [
-    "s-e0fa032571",
-    "s-8e9977d31a"
+    "s-e0fa032571"
    ],
    "field": "best_source",
-   "id": "q-75c7af3acb",
-   "kind": "confirm",
+   "id": "q-cd477407ff",
+   "kind": "gap",
    "options": [],
-   "prompt": "The Truss page lists a 2024 I-joist-style design and a 2026 Truss Schema. Is the 2026 schema the truss that the part list means by OSE Truss?",
+   "prompt": "The part list names the OSE Truss under engineered lumber. Which truss design does that entry mean?",
    "state": "open",
    "why": "It decides which truss gets a part icon."
-  },
-  {
-   "about": [
-    "s-87110158fe"
-   ],
-   "field": "why",
-   "id": "q-7ff4177d25",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The 2006 truss is described as 150 feet long and about 20 inches tall. Is the 150 feet right, or was it a shorter span?",
-   "state": "open",
-   "why": "The page uses it as the reason to move to the lighter design."
   }
  ],
  "registry_revision": 339153,
@@ -62,7 +49,7 @@
   },
   {
    "field": "boundary",
-   "id": "s-b3790912d9",
+   "id": "s-59816b9fea",
    "sources": [
     {
      "quote": "As a first step, create a Master Part Library of items that are used in builds, but actively eliminate parts that are not used",
@@ -72,7 +59,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The Master Part Library holds only items actually used in builds, and unused parts are actively removed."
+   "text": "As a first step, the Master Part Library is to list items used in builds and actively eliminate parts that are not used."
   },
   {
    "field": "parts",
@@ -118,61 +105,33 @@
   },
   {
    "field": "parts",
-   "id": "s-dad732df33",
+   "id": "s-ad01c00d7c",
    "sources": [
     {
-     "quote": "'''Screws:''' wood, construction, deck, drywall, masonry, sheet-metal, machine, cabinet.",
+     "quote": "= 2. Fasteners and general hardware [https://www.menards.com/main/hardware/c-8693.htm?searchTermToCategory=hardware] =\n\n* '''Screws:''' wood, construction, deck, drywall, masonry, sheet-metal, machine, cabinet.",
      "sha256": "97760c83472f11f4b8682785e76dd5c2f357b1695b9fc733da41728878f60eca",
      "title": "Master Part List",
      "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
     }
    ],
    "status": "sourced",
-   "text": "The fasteners and general hardware section of the list covers screws: wood, construction, deck, drywall, masonry, sheet-metal, machine and cabinet."
+   "text": "Category 2, fasteners and general hardware, lists screws: wood, construction, deck, drywall, masonry, sheet-metal, machine and cabinet."
   },
   {
    "field": "parts",
-   "id": "s-a1d9b6300f",
+   "id": "s-dfe148b22f",
    "sources": [
     {
-     "quote": "'''Hand tools:''' hammers, screwdrivers, pliers, wrenches, sockets, chisels, hand saws.",
+     "quote": "= 37. Tools, equipment, and project supplies [https://www.menards.com/main/tools-hardware/c-9070.htm] =\n\n* '''Hand tools:''' hammers, screwdrivers, pliers, wrenches, sockets, chisels, hand saws.",
      "sha256": "97760c83472f11f4b8682785e76dd5c2f357b1695b9fc733da41728878f60eca",
      "title": "Master Part List",
      "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
     }
    ],
    "status": "sourced",
-   "text": "The tools section of the list covers hand tools: hammers, screwdrivers, pliers, wrenches, sockets, chisels and hand saws."
-  },
-  {
-   "field": "why",
-   "id": "s-87110158fe",
-   "sources": [
-    {
-     "quote": "About 20\" truss height, length was 150', weight was ~200 lb or so - very heavy with imbalanced load on 2 people. 2024 trusses appear much more effective.",
-     "sha256": "5d5fca76a7dacbd00582d0bcfa5818a8d8ae9815dc989dfc59ee327b473e6cbe",
-     "title": "Truss",
-     "url": "https://wiki.opensourceecology.org/wiki/Truss"
-    }
-   ],
-   "status": "sourced",
-   "text": "The older truss was about 20 inches tall and very heavy with an imbalanced load on 2 people, and the page says the 2024 trusses appear much more effective."
-  },
-  {
-   "field": "best_source",
-   "id": "s-8e9977d31a",
-   "sources": [
-    {
-     "quote": "truss.fcstd]] - I-joist modified, 2024.",
-     "sha256": "5d5fca76a7dacbd00582d0bcfa5818a8d8ae9815dc989dfc59ee327b473e6cbe",
-     "title": "Truss",
-     "url": "https://wiki.opensourceecology.org/wiki/Truss"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Truss page points to a modified I-joist design file from 2024."
+   "text": "Category 37, tools, equipment and project supplies, lists hand tools: hammers, screwdrivers, pliers, wrenches, sockets, chisels and hand saws."
   }
  ],
  "title": "Master Part List",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

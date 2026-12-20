@@ -7,8 +7,8 @@
  "questions": [
   {
    "about": [
-    "s-2c7d1fc3ec",
-    "s-49cb16dbea"
+    "s-7c12cdc0a3",
+    "s-3387fef84a"
    ],
    "field": "parts",
    "id": "q-ad0178b37b",
@@ -21,16 +21,16 @@
   {
    "about": [],
    "field": "boundary",
-   "id": "q-15162d66cb",
+   "id": "q-dc8dda2c97",
    "kind": "gap",
    "options": [],
-   "prompt": "One slide asks whether edging and the gravel skirt around the house are the same thing. Are they one module or two?",
+   "prompt": "Are the edging and the skirt the same thing, or two separate modules?",
    "state": "open",
    "why": "It decides where this module stops."
   },
   {
    "about": [
-    "s-2c7d1fc3ec"
+    "s-7c12cdc0a3"
    ],
    "field": "dimensions",
    "id": "q-c2181e7e9c",
@@ -59,7 +59,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-b3422f43ad",
+   "id": "s-7bc4cf0531",
    "sources": [
     {
      "quote": "Edger example patterns and blocks",
@@ -69,21 +69,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page points to the Build 5 deck slides for edger example patterns and blocks."
+   "text": "The Edgers page links a work doc slide of edger example patterns and blocks."
   },
   {
    "field": "materials",
-   "id": "s-2c7d1fc3ec",
+   "id": "s-7c12cdc0a3",
    "sources": [
     {
-     "quote": "Concrete 1” below paver surface at a steep angle so grass can establish. Dig a little trench 2-3” below paver.",
+     "quote": "Concrete 1” below paver surface at a steep angle so grass can establish. Dig a little trench 2-3” below paver. 2x 80 lb bags get 20-25’ of edge (10-12’ per bag).",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The paver-style edge is a concrete strip set 1 inch below the paver surface at a steep angle so grass can establish."
+   "text": "Concrete goes 1 inch below the paver surface at a steep angle so grass can establish, in a little trench dug 2 to 3 inches below the paver; two 80 lb bags make 20 to 25 feet of edge."
   },
   {
    "field": "materials",
@@ -104,7 +104,7 @@
    "id": "s-3159f033e4",
    "sources": [
     {
-     "quote": "Base correction\nGeotextile\nBase\nLeveling course\nEdger install",
+     "quote": "Driveway + Walkway\nFinish grade slope and curve\nBase correction\nGeotextile\nBase\nLeveling course\nEdger install",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
@@ -115,7 +115,7 @@
   },
   {
    "field": "tools",
-   "id": "s-49cb16dbea",
+   "id": "s-3387fef84a",
    "sources": [
     {
      "quote": "Lay edger block\n4 hr",
@@ -125,11 +125,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Laying the edger block is planned as a 4 hour task."
+   "text": "Laying edger block is listed at 4 hours."
   },
   {
    "field": "tools",
-   "id": "s-555df6fd4c",
+   "id": "s-a6e8fde3c9",
    "sources": [
     {
      "quote": "Do all edging - day to lay. Carry with bobcat.",
@@ -139,7 +139,7 @@
     }
    ],
    "status": "sourced",
-   "text": "All the edging is planned as one day of laying, with blocks carried by bobcat."
+   "text": "One planning option lists doing all edging in a day of laying, carrying with a bobcat."
   },
   {
    "field": "neighbors",
@@ -150,5 +150,5 @@
   }
  ],
  "title": "Edgers",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:18+00:00"
 }

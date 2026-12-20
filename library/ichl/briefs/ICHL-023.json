@@ -7,34 +7,21 @@
  "questions": [
   {
    "about": [
-    "s-ee242b1c96",
-    "s-902502d439",
-    "s-5eeb9c88ce"
+    "s-dbda06fd4f",
+    "s-d264da74c8",
+    "s-7c4b28ca04"
    ],
    "field": "what",
-   "id": "q-26f6bf72c7",
+   "id": "q-704b430cf2",
    "kind": "conflict",
    "options": [],
-   "prompt": "How many interior modules does the house have? The first jig version says about 33, and the later decks say 43 or 44.",
+   "prompt": "The jig v1 slide says about 33 interior modules; the module maps say 43, or 44 on a slide that also says 43 total. How many interior modules are there?",
    "state": "open",
    "why": "The count sets the module list the drawings must cover."
   },
   {
    "about": [
-    "s-a1094a7b4a",
-    "s-4462c6c10b"
-   ],
-   "field": "sequence",
-   "id": "q-c5adcb8522",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "On the second floor, is there a sill plate? One deck says it is only marked on the floor, and another says there is none.",
-   "state": "open",
-   "why": "Decides whether the second floor frame needs a bottom plate and how it is located."
-  },
-  {
-   "about": [
-    "s-a1094a7b4a"
+    "s-90489eebf2"
    ],
    "field": "sequence",
    "id": "q-3696e46fd6",
@@ -46,15 +33,15 @@
   },
   {
    "about": [
-    "s-2e1eb96923"
+    "s-69fdb54308"
    ],
    "field": "tools",
-   "id": "q-b41f9b29f4",
+   "id": "q-7e8e6ca6a6",
    "kind": "confirm",
    "options": [],
-   "prompt": "The jig note says it is to be refined so modules pop out easily. Has that been done, and which jig version do we document?",
+   "prompt": "The jig is noted as to be refined so modules pop out easily. Has that been done?",
    "state": "open",
-   "why": "Jig v1 and v2 are both in the decks."
+   "why": "The jig design to document depends on it."
   }
  ],
  "registry_revision": 339153,
@@ -75,7 +62,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-658945f88c",
+   "id": "s-04092dd0a9",
    "sources": [
     {
      "quote": "Interior walls framing - some example modules",
@@ -85,25 +72,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page lists interior wall framing example modules among its build docs."
+   "text": "A linked deck holds interior wall framing for some example modules."
   },
   {
    "field": "parts",
-   "id": "s-3f56a87c7a",
+   "id": "s-eecd02eade",
    "sources": [
     {
-     "quote": "Number of parts: 12 per module, 16 for door module.with 4 verticals.",
+     "quote": "Interior Modules - Jig v1 About 33. Number of parts: 12 per module, 16 for door module.with 4 verticals.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The first jig version made interior wall modules of 12 parts each, or 16 for a door module with 4 verticals."
+   "text": "On the jig v1 slide, interior modules have 12 parts each, or 16 for a door module with 4 verticals."
   },
   {
    "field": "parts",
-   "id": "s-60ce1e397f",
+   "id": "s-d9b49333b0",
    "sources": [
     {
      "quote": "SH4 Interior Modules Workflow\n2x4, 9’ (or 8’)",
@@ -113,67 +100,67 @@
     }
    ],
    "status": "sourced",
-   "text": "Interior modules in the SH4 workflow are cut from 2x4 stock, 9 ft or 8 ft long."
+   "text": "The SH4 interior modules workflow uses 2x4s, 9 ft (or 8 ft)."
   },
   {
    "field": "what",
-   "id": "s-ee242b1c96",
+   "id": "s-dbda06fd4f",
    "sources": [
     {
-     "quote": "43 Interior Modules",
+     "quote": "43 Interior Modules 79 Exterior Total: 122 modules",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The interior wall map slide labels 43 interior modules."
+   "text": "One deck's module map counts 43 interior modules and 79 exterior, 122 modules in all."
   },
   {
    "field": "what",
-   "id": "s-902502d439",
+   "id": "s-d264da74c8",
    "sources": [
     {
-     "quote": "44 Interior Modules",
+     "quote": "44 Interior Modules 79 Exterior Total: 122 modules Ceiling B11-12 19 Modules 1st Floor 24 Modules 2nd Floor (missing kitchen divider?) Keep this numbering for agreement with electrical 43 modules total",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The Build 4 deck counts 44 interior modules on the second floor interior module map."
+   "text": "Another deck's module map labels 44 interior modules, but the same slide lists 19 on the 1st floor and 24 on the 2nd (asking if a kitchen divider is missing) and says 43 modules total."
   },
   {
    "field": "what",
-   "id": "s-5eeb9c88ce",
+   "id": "s-7c4b28ca04",
    "sources": [
     {
-     "quote": "About 33. Number of parts",
+     "quote": "Interior Modules - Jig v1 About 33.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The first jig version lists about 33 modules."
+   "text": "The jig v1 slide gives about 33 interior modules."
   },
   {
    "field": "tools",
-   "id": "s-81954f1236",
+   "id": "s-739cb1d1c9",
    "sources": [
     {
-     "quote": "Measureless design. Cutting only is required. 8 cuts take 2 minutes.",
+     "quote": "Prior work - Jig v1 43 modules. Number of parts: 12 per module, 16 for door module.with 4 verticals. Measureless design. Cutting only is required. 8 cuts take 2 minutes.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The jig is measureless: only cutting is needed, and 8 cuts take 2 minutes."
+   "text": "The jig v1 is a measureless design: only cutting is required, and 8 cuts take 2 minutes."
   },
   {
    "field": "tools",
-   "id": "s-a755be0e80",
+   "id": "s-62b47f3649",
    "sources": [
     {
      "quote": "5 minutes per module goal - whole interior both floors done in 2.5 hours! With a team of 3 (2 carriers + 1 installer)",
@@ -183,7 +170,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The goal is 5 minutes per module, with a team of 3 (2 carriers and 1 installer) finishing both floors in 2.5 hours."
+   "text": "The goal is 5 minutes per module, with the whole interior of both floors done in 2.5 hours by a team of 3 (2 carriers and 1 installer)."
   },
   {
    "field": "sequence",
@@ -201,7 +188,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-10a8ec5dbc",
+   "id": "s-e093f7a126",
    "sources": [
     {
      "quote": "Step 3 - Install top plate, back stops on walls, and back stops for bottom plates",
@@ -211,25 +198,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Step 3 is installing the top plate and back stops for walls and bottom plates before any module goes up."
+   "text": "Step 3 is installing the top plate, back stops on walls, and back stops for bottom plates."
   },
   {
    "field": "sequence",
-   "id": "s-65e087a44f",
+   "id": "s-35509fc4b7",
    "sources": [
     {
-     "quote": "Install modules using cordless framing nailer. Back module against 2 stops, nail edges.",
+     "quote": "Step 4 - Install modules using cordless framing nailer. Back module against 2 stops, nail edges. Then press middle in or out if needed to get out bow, and nail.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Step 4 installs each module with a cordless framing nailer, backed against two stops, nailing the edges first."
+   "text": "Step 4 installs modules with a cordless framing nailer: back the module against 2 stops, nail the edges, then press the middle in or out if needed to take out bow, and nail."
   },
   {
    "field": "joints",
-   "id": "s-61b9006c39",
+   "id": "s-6f3a453ac3",
    "sources": [
     {
      "quote": "Ramset on first floor, screw into joists on second floor",
@@ -239,11 +226,11 @@
     }
    ],
    "status": "sourced",
-   "text": "On the first floor the wall bottom is fastened with Ramset, and on the second floor with screws into the joists."
+   "text": "Fastening is Ramset on the first floor and screws into the joists on the second floor."
   },
   {
    "field": "checks",
-   "id": "s-35d2be4c1f",
+   "id": "s-5ea00e82e6",
    "sources": [
     {
      "quote": "Laser align new wall for skewness in its face plane.Use shims if module does not but up against wall.",
@@ -253,35 +240,35 @@
     }
    ],
    "status": "sourced",
-   "text": "After nailing, laser-align the new wall for skew in its face plane and shim if the module does not butt against the wall."
+   "text": "Laser-align the new wall for skew in its face plane, and use shims if the module does not butt up against the wall."
   },
   {
    "field": "mistakes",
-   "id": "s-2311f5d602",
+   "id": "s-333c038fb7",
    "sources": [
     {
-     "quote": "does not address downstream skewness of modules themselves, which has to be checked for every module.",
+     "quote": "Step 2 - Mark sill plate, top plate, wall plate. Note that this aligns for perfect verticals, but does not address downstream skewness of modules themselves, which has to be checked for every module.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Marking the plates gives perfect verticals but does not catch skew in the modules themselves, so each module must be checked."
+   "text": "Marking the sill, top and wall plates aligns for perfect verticals but does not address skew in the modules themselves, which has to be checked for every module."
   },
   {
    "field": "dimensions",
-   "id": "s-abdda0be72",
+   "id": "s-25c0995433",
    "sources": [
     {
-     "quote": "Back of wall flush with stairwell header\n3/8” gap to accommodate beadboard",
+     "quote": "Maysville 1.3k - 2023 : build instructions : interior : interior walls map 1st story Left edge of wall flush with left face of joist above Module exactly right of joist at 34 ft Back of wall flush with stairwell header\n3/8” gap to accommodate beadboard",
      "sha256": "d71e4b1c186fa622dc4b22e9d1eca2f48dad2ba01d4b85a8a0721415ebd17160",
      "title": "Maysville 1.3K - 2023 : BB : Build Instructions : Interior : Interior Walls Map",
      "url": "https://docs.google.com/presentation/d/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY"
     }
    ],
    "status": "sourced",
-   "text": "On the first-story map a 3/8 inch gap is left at the back of the wall to take the beadboard."
+   "text": "On the Maysville 1.3k 1st story interior walls map, the back of the wall is flush with the stairwell header, with a 3/8 inch gap to accommodate beadboard."
   },
   {
    "field": "dimensions",
@@ -299,21 +286,21 @@
   },
   {
    "field": "neighbors",
-   "id": "s-d56e9aa3af",
+   "id": "s-2fa0e11834",
    "sources": [
     {
-     "quote": "Left edge of wall flush with left face of joist above",
+     "quote": "interior walls map 1st story Left edge of wall flush with left face of joist above",
      "sha256": "d71e4b1c186fa622dc4b22e9d1eca2f48dad2ba01d4b85a8a0721415ebd17160",
      "title": "Maysville 1.3K - 2023 : BB : Build Instructions : Interior : Interior Walls Map",
      "url": "https://docs.google.com/presentation/d/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY"
     }
    ],
    "status": "sourced",
-   "text": "A first-story wall sits with its left edge flush with the left face of the joist above."
+   "text": "On the Maysville 1.3k 1st story interior walls map, the left edge of the wall is flush with the left face of the joist above."
   },
   {
    "field": "mistakes",
-   "id": "s-2fcd1ce581",
+   "id": "s-2a51128f38",
    "sources": [
     {
      "quote": "Give ½” inset at start (tub wall) to assure tub wall  fit",
@@ -323,11 +310,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The tub wall needs a 1/2 inch inset at the start so the tub fits."
+   "text": "Give a 1/2 inch inset at the start (tub wall) to make sure the tub wall fits."
   },
   {
    "field": "tools",
-   "id": "s-2e1eb96923",
+   "id": "s-69fdb54308",
    "sources": [
     {
      "quote": "Jig is to be refined for easy pop-out",
@@ -337,11 +324,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Interior wall installation relies on a measureless jig that is still marked for refinement."
+   "text": "The jig is to be refined for easy pop-out."
   },
   {
    "field": "sequence",
-   "id": "s-a1094a7b4a",
+   "id": "s-90489eebf2",
    "sources": [
     {
      "quote": "Second floor - sill plate is marked only, top plate is a 1x, and ⅜” gap exists on top?",
@@ -351,23 +338,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Second floor: the sill plate is only marked on the floor, the top plate is a 1x, and a 3/8 inch gap may be left on top."
+   "text": "A second floor note, ending in a question mark: the sill plate is marked only, the top plate is a 1x, and a 3/8 inch gap exists on top."
   },
   {
    "field": "sequence",
-   "id": "s-4462c6c10b",
+   "id": "s-f97528ba78",
    "sources": [
     {
-     "quote": "No sill plate on 2nd floor.",
+     "quote": "Frame interior modules. Move tubs into place, mark 2nd floor sill plate. 61.5” from framing. Wall now 8” wide. Sill plate still 2x4. No sill plate on 2nd floor.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Second floor: no sill plate is used."
+   "text": "After framing interior modules and moving tubs into place, the 2nd floor sill plate is marked 61.5 inches from framing; there is no sill plate on the 2nd floor."
   }
  ],
  "title": "Interior Walls",
- "updated": "2026-12-20T21:02:05+00:00"
+ "updated": "2026-12-20T21:28:07+00:00"
 }

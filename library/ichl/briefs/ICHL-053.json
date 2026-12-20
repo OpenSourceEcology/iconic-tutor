@@ -8,10 +8,10 @@
   {
    "about": [],
    "field": "what",
-   "id": "q-7f2c9f1467",
+   "id": "q-428aa14e09",
    "kind": "gap",
    "options": [],
-   "prompt": "For a slab, when do we mix by hand versus have a truck deliver, and what crew and water ratio do we use?",
+   "prompt": "When do we mix concrete by hand in the Steele mixer instead of having a truck deliver it?",
    "state": "open",
    "why": "The sources cost bag mixing and say a truck is cheaper per yard but give no threshold."
   },
@@ -44,7 +44,7 @@
   },
   {
    "field": "materials",
-   "id": "s-99da9854d2",
+   "id": "s-03dce1d70c",
    "sources": [
     {
      "quote": "60x 60 lb bags per yard, or $240 in materials per yard. Cheaper to get a truck to deliver.\nOne 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge.",
@@ -54,7 +54,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A 60 lb bag makes 0.45 cu ft of concrete, and about 60 bags make a yard, roughly $240 in materials per yard."
+   "text": "One 60 lb bag makes 0.45 cu ft of concrete; 60 bags make a yard, or $240 in materials per yard, and it is cheaper to get a truck to deliver."
   },
   {
    "field": "tools",
@@ -86,19 +86,19 @@
   },
   {
    "field": "sequence",
-   "id": "s-42d2410956",
+   "id": "s-74fa519870",
    "sources": [
     {
-     "quote": "Assemble handles - 3 bolts each",
+     "quote": "Steele Mixer Assembly\n\n1\nAssemble handles - 3 bolts each\n2\n3\nDon axle - heads outside tub\nPlace on legs",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Steele mixer assembly: handles with 3 bolts each, then axle with heads outside the tub, then place on legs."
+   "text": "Steele mixer assembly: assemble the handles with 3 bolts each, don the axle with heads outside the tub, then place it on legs."
   }
  ],
  "title": "Concrete Mixing",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

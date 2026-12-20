@@ -7,14 +7,14 @@
  "questions": [
   {
    "about": [
-    "s-1d48babaf1",
-    "s-9ba3b071b5"
+    "s-8c090e7f91",
+    "s-d78991da9e"
    ],
    "field": "neighbors",
-   "id": "q-f3e04c7623",
+   "id": "q-215e08aa48",
    "kind": "gap",
    "options": [],
-   "prompt": "How many smoke alarms does the house have, where do they go, and are they interconnected?",
+   "prompt": "How many smoke alarms does the house have, and are they interconnected?",
    "state": "open",
    "why": "The slides show two fed from B12 and one marked with a question mark but give no total."
   },
@@ -47,7 +47,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-a84fef8258",
+   "id": "s-4a5229e197",
    "sources": [
     {
      "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
@@ -57,11 +57,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Smoke alarms are mounted 8 inches from the top on high boxes."
+   "text": "For high boxes, smoke alarms are 8 inches from top (lights 12 inches from top)."
   },
   {
    "field": "neighbors",
-   "id": "s-1d48babaf1",
+   "id": "s-8c090e7f91",
    "sources": [
     {
      "quote": "2 smoke alarms fed by 12/2 to B12",
@@ -71,23 +71,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Two smoke alarms are fed by 12/2 from B12."
+   "text": "2 smoke alarms are fed by 12/2 to B12."
   },
   {
    "field": "neighbors",
-   "id": "s-9ba3b071b5",
+   "id": "s-d78991da9e",
    "sources": [
     {
-     "quote": "Smoke alarm (L9?)",
+     "quote": "Living Room Circuit + Garage Circuit\nBoxes:\n 2 GFCI exterior outlets (front and back of house)\n 6 Garage\nGarage Door opener\nGarage Light\n2 Front Exterior Lights (L18-L19)\n2 GFCI \nCanopy light\nSmoke alarm (L9?)",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "A smoke alarm is listed among the exterior and garage wall boxes."
+   "text": "A smoke alarm, marked L9 with a question mark, is listed among the boxes of the living room and garage circuit."
   }
  ],
  "title": "Smoke Alarms",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

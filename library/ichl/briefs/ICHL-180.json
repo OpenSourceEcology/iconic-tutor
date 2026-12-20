@@ -7,33 +7,35 @@
  "questions": [
   {
    "about": [
-    "s-e6537c8165"
+    "s-deee148c4c"
    ],
    "field": "sequence",
-   "id": "q-5cac958433",
+   "id": "q-fc7f9ef6ee",
    "kind": "confirm",
    "options": [],
-   "prompt": "The house painting order comes from one deck with room names BR1, BR2, BR3, hall, stair and bath. Is that still the order for the current Seed Eco-Home?",
+   "prompt": "The paint procedure starts with the Bedroom 1 ceiling and walls, then Bedroom 2. Is that room-by-room order still what we follow?",
    "state": "open",
    "why": "The sequence is tied to one house layout."
   },
   {
-   "about": [],
+   "about": [
+    "s-e62f49740d"
+   ],
    "field": "tools",
-   "id": "q-02f6571913",
+   "id": "q-c72f5ec8bd",
    "kind": "gap",
    "options": [],
-   "prompt": "What is the planned crew size and time for painting a whole house, now that the first run took about double the 42 hour estimate?",
+   "prompt": "Painting appears to have taken around double the predicted 42 hours. What crew size and time should we plan for painting now?",
    "state": "open",
    "why": "Only the 42 hour prediction and the doubling are given."
   },
   {
    "about": [],
    "field": "sequence",
-   "id": "q-bd7b55fac8",
+   "id": "q-6a7fad8cc9",
    "kind": "gap",
    "options": [],
-   "prompt": "Is primer applied everywhere before the first paint coat, and what is the recoat wait? The slide says 'Recoat in 45 min?'",
+   "prompt": "Is primer applied everywhere before the first paint coat, and how long do we wait before recoating?",
    "state": "open",
    "why": "The sequence slide leaves the recoat time as a question."
   }
@@ -55,36 +57,22 @@
    "text": "Finishing process. Scope: Defines paint application scope and sequence for designated building surfaces. Boundary: excludes substrate construction, staining systems, and touch-up of unrelated factory-finished materials."
   },
   {
-   "field": "best_source",
-   "id": "s-c100ce9d99",
-   "sources": [
-    {
-     "quote": "*Procedure and order",
-     "sha256": "bd720aff4661591ce04ee29b323c80f8f4d89b4516666dbd34f71be8c2efb0c2",
-     "title": "32 Painting",
-     "url": "https://wiki.opensourceecology.org/wiki/32_Painting"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page lists a Build 7 slide called 'Procedure and order'."
-  },
-  {
    "field": "sequence",
-   "id": "s-e6537c8165",
+   "id": "s-deee148c4c",
    "sources": [
     {
-     "quote": "Do ceiling, Bedroom (BR) 1\nDo walls. BR1.\nDo BR2: ceiling then walls.",
+     "quote": "Procedure for actual paint (after learnings), with detail:\nDo ceiling, Bedroom (BR) 1\nDo walls. BR1.\nDo BR2: ceiling then walls.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Paint order in a house: ceiling then walls in each room, starting with Bedroom 1."
+   "text": "The procedure for actual paint, after learnings, starts with the Bedroom 1 ceiling, then the BR1 walls, then BR2 ceiling then walls."
   },
   {
    "field": "sequence",
-   "id": "s-5f4864de80",
+   "id": "s-5375608c74",
    "sources": [
     {
      "quote": "Spray distance farthest from sprayer first, so hose doesn’t rub",
@@ -94,21 +82,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Start spraying in the rooms farthest from the sprayer so the hose does not rub fresh paint."
+   "text": "Spray the distance farthest from the sprayer first, so the hose doesn't rub."
   },
   {
    "field": "sequence",
-   "id": "s-c8d345bbc4",
+   "id": "s-86c1ebc6ee",
    "sources": [
     {
-     "quote": "Start at top, go horizontally. Work downwards, so hoses do not hit already painted walls",
+     "quote": "Corridor - work with hose behind you in BR3. Start at top, go horizontally. Work downwards, so hoses do not hit already painted walls",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "In a corridor, start at the top and go horizontally, working down so hoses do not hit painted walls."
+   "text": "In the corridor, work with the hose behind you in BR3: start at top, go horizontally and work downwards, so hoses do not hit already painted walls."
   },
   {
    "field": "tools",
@@ -154,7 +142,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-b8514d1fa7",
+   "id": "s-e62f49740d",
    "sources": [
     {
      "quote": "All together, appears to be around double the predicted 42 hour time due to touchup of imperfections, trim, and rough texture.",
@@ -164,21 +152,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The full house took about double the predicted 42 hours because of touchup, trim and rough texture."
+   "text": "All together, painting appears to have taken around double the predicted 42 hours, due to touchup of imperfections, trim and rough texture."
   },
   {
    "field": "sequence",
-   "id": "s-22cbc18672",
+   "id": "s-097df30b48",
    "sources": [
     {
-     "quote": "Paint standing up with ¾” nap roller and extender handle.",
+     "quote": "Trim Paint\nLay out on floor.\nPaint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.\nSecond side edges, + 2nd coat. Let dry.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Trim is painted standing up with a 3/4 inch nap roller on an extender handle, then second side and edges and a second coat."
+   "text": "For trim paint, lay the trim out on the floor and paint standing up with a 3/4 inch nap roller and extender handle; let dry, then do the second side and edges plus a 2nd coat."
   },
   {
    "field": "tools",
@@ -196,5 +184,5 @@
   }
  ],
  "title": "Painting",
- "updated": "2026-12-20T21:02:16+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

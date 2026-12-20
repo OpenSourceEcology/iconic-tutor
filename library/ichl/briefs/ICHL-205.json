@@ -6,19 +6,6 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [
-    "s-251e772d8c",
-    "s-ec9a63b9ab"
-   ],
-   "field": "dimensions",
-   "id": "q-7e0ee1499a",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "CAD shows the top tread at 10-3/4 inch, but another slide says the exposed face is always 10 inch. Which is built?",
-   "state": "open",
-   "why": "The top landing nosing and subfloor cut depend on it."
-  },
-  {
    "about": [],
    "field": "parts",
    "id": "q-8d50e63e50",
@@ -47,17 +34,17 @@
   },
   {
    "field": "best_source",
-   "id": "s-a0a9a4e986",
+   "id": "s-6c3d96491d",
    "sources": [
     {
-     "quote": "Stairway transition strip",
+     "quote": "=Build Doc=\n*Stairway transition strip [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk/edit?slide=id.g32ab38b114e_0_0",
      "sha256": "d0b3cc2a5fe267b82811740603b7e78543ebc1bcb52342027bf7886cc797fd32",
      "title": "Stair Transition Strip",
      "url": "https://wiki.opensourceecology.org/wiki/Stair_Transition_Strip"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page points to the Build 8 slide titled Stairway transition strip."
+   "text": "Under Build Doc, the Stair Transition Strip page links the Stairway transition strip slides."
   },
   {
    "field": "dimensions",
@@ -145,19 +132,19 @@
   },
   {
    "field": "dimensions",
-   "id": "s-ec9a63b9ab",
+   "id": "s-4a6a37d446",
    "sources": [
     {
-     "quote": "Thee exposed face (not hidden by nosing) is always 10”",
+     "quote": "All treads are uncut, at 11-¼”. Thee exposed face (not hidden by nosing) is always 10”",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The exposed tread face not hidden by the nosing is always 10 inch."
+   "text": "All treads are uncut, at 11-1/4 inch; the exposed face, not hidden by the nosing, is always 10 inch."
   }
  ],
  "title": "Stair Transition Strip",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

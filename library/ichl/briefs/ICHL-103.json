@@ -7,29 +7,29 @@
  "questions": [
   {
    "about": [
-    "s-171aed1759",
-    "s-4d95c83fc4"
+    "s-e746f4b3f8",
+    "s-c3cacda78f"
    ],
    "field": "parts",
-   "id": "q-824e348f1f",
+   "id": "q-7edc4e3dd1",
    "kind": "conflict",
    "options": [],
-   "prompt": "Is the minitank circuit 15A on 14/2, or 20A on 12/3?",
+   "prompt": "One slide lists the minitank heater at 120V 20A; the circuit list gives it a dedicated 15A circuit. Which do we wire?",
    "state": "open",
-   "why": "SEH4 deck says 15A, Build 7 says 20A 12/3."
+   "why": "The breaker and wire size depend on it."
   },
   {
    "about": [
-    "s-d32047d447",
-    "s-91f66a10e6"
+    "s-3a2c98e03d",
+    "s-4fcfb5a3d4"
    ],
    "field": "parts",
-   "id": "q-fb4c3d7259",
+   "id": "q-d27e203e04",
    "kind": "conflict",
    "options": [],
-   "prompt": "Is the on-demand water heater feed 60A or 70A?",
+   "prompt": "One slide shows a 60A feed to the water heater; another says the installation manual calls for 6/2 wire and a 70A breaker. Which breaker do we use?",
    "state": "open",
-   "why": "Build 3 shows 60A and Build 5 shows 70A."
+   "why": "The breaker and wire size depend on it."
   },
   {
    "about": [],
@@ -74,7 +74,7 @@
   },
   {
    "field": "parts",
-   "id": "s-e8d9598316",
+   "id": "s-33028bb98f",
    "sources": [
     {
      "quote": "Minitank - there is no 20A power cords and appliance wire is expensive. Hardwiring is easier.",
@@ -84,11 +84,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The minitank heater is hardwired because there are no 20A power cords."
+   "text": "For the minitank there are no 20A power cords and appliance wire is expensive; hardwiring is easier."
   },
   {
    "field": "parts",
-   "id": "s-171aed1759",
+   "id": "s-e746f4b3f8",
    "sources": [
     {
      "quote": "Minitank Heater - 120V 20A",
@@ -98,67 +98,67 @@
     }
    ],
    "status": "sourced",
-   "text": "The utility wall deck lists the minitank heater as 120V 20A."
+   "text": "One slide lists the minitank heater as 120V 20A."
   },
   {
    "field": "parts",
-   "id": "s-4d95c83fc4",
+   "id": "s-c3cacda78f",
    "sources": [
     {
-     "quote": "15A. Bosch Minitank Heater. Dedicated. GFCI at outlet",
+     "quote": "Water Heater\n15A. Bosch Minitank Heater. Dedicated. GFCI at outlet",
      "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
      "title": "SEH 4 Electrical Build",
      "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
     }
    ],
    "status": "sourced",
-   "text": "The SEH 4 deck lists the Bosch Minitank heater as a dedicated 15A circuit."
+   "text": "The circuit list gives the water heater, a Bosch Minitank heater, a dedicated 15A circuit with GFCI at the outlet."
   },
   {
    "field": "parts",
-   "id": "s-d32047d447",
+   "id": "s-3a2c98e03d",
    "sources": [
     {
-     "quote": "70A breaker - fed later after Transfer Switch (TS) mounting; pass-through TS",
+     "quote": "Not needed as we can go directly through wall into heater junction clamp\nSubpanel\nMain panel\nControversy: installation manual says explicitly, 6/2 wire and 70A breaker.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The water heater breaker is 70A, fed after the transfer switch is mounted."
+   "text": "A heater wiring slide notes, as a controversy, that the installation manual says explicitly 6/2 wire and a 70A breaker."
   },
   {
    "field": "parts",
-   "id": "s-91f66a10e6",
+   "id": "s-4fcfb5a3d4",
    "sources": [
     {
-     "quote": "60A feed to water heater",
+     "quote": "Device Mount Blocking: Transfer Switch\nIssue: 1.05” OD wire must fit through\n\nTransfer Switch\nSub\nPanel\n2” fitting (from main penel\n30A feed from Inverter\n2” fitting - 2.5” hole  - PV 30A wire + SER to Subpanel\n60A feed to water heater",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The Build 3 deck lists a 60A feed to the water heater."
+   "text": "The transfer switch blocking slide shows a 60A feed to the water heater."
   },
   {
    "field": "joints",
-   "id": "s-b75d80728c",
+   "id": "s-4d9cb8dea9",
    "sources": [
     {
-     "quote": "Wire hole through wall allows simple wiring using built-in junction box of the heater",
+     "quote": "Wire hole through wall allows simple wiring using built-in junction box of the heater\nNot needed as we can go directly through wall into heater junction clamp",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The wire passes through a hole in the wall and into the heater junction clamp."
+   "text": "A wire hole through the wall allows simple wiring using the heater's built-in junction box; a note says the wire can go directly through the wall into the heater junction clamp."
   },
   {
    "field": "dimensions",
-   "id": "s-4b45d0087b",
+   "id": "s-15800667d4",
    "sources": [
     {
      "quote": "Water Heater 2: 27” to 42” from ceiling",
@@ -168,9 +168,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Water Heater 2 sits 27 to 42 inches from the ceiling."
+   "text": "For water heater 2 the slide gives 27 to 42 inches from the ceiling."
   }
  ],
  "title": "Water Heater Circuits",
- "updated": "2026-12-20T21:02:10+00:00"
+ "updated": "2026-12-20T21:28:13+00:00"
 }

@@ -7,14 +7,14 @@
  "questions": [
   {
    "about": [
-    "s-90a26bb6ea",
+    "s-fc1804147d",
     "s-eff70e627f"
    ],
    "field": "tools",
-   "id": "q-f2fb5d0276",
+   "id": "q-e4749d2440",
    "kind": "confirm",
    "options": [],
-   "prompt": "Of the panel-carrying methods tried (carrier, belt, dolly, drywall jack, furniture straps, leg lifter), which one do you actually use now?",
+   "prompt": "Of the panel carrying methods listed (carrier, belt, dolly, drywall jack, furniture straps, leg lifter), which one do you actually use now?",
    "state": "open",
    "why": "The deck lists them all with no verdict."
   },
@@ -47,7 +47,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-bc7d047578",
+   "id": "s-468c354757",
    "sources": [
     {
      "quote": "*How to use straps for beadboard and heavy boxes",
@@ -57,11 +57,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page points to the Build 4 deck for straps for beadboard and heavy boxes."
+   "text": "The Materials Handling page links a slide on how to use straps for beadboard and heavy boxes."
   },
   {
    "field": "sequence",
-   "id": "s-615896249d",
+   "id": "s-89660db513",
    "sources": [
     {
      "quote": "Unload at site - Park closest to door. Space in front must be clear. Second floor - stand up a pile of sheets vertical on truck bed rim, which is already at 6’. Lift from terrace.",
@@ -71,11 +71,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Delivery to site: park closest to the door with the space in front clear, and for the second floor stand a pile of sheets vertical on the truck bed rim, which is already at 6 feet."
+   "text": "Unloading at site: park closest to the door with the space in front clear; for the second floor, stand a pile of sheets vertical on the truck bed rim, already at 6 feet, and lift from the terrace."
   },
   {
    "field": "tools",
-   "id": "s-90a26bb6ea",
+   "id": "s-fc1804147d",
    "sources": [
     {
      "quote": "Panel Carrying - carrier, top-lift clamp, belt, panel cart, string on 2 corners, self-made hook, 6.5x15 self-made carrier, forearm carrying straps (no wrists), plywood dolly, furniture moving straps, drywall jack.",
@@ -85,7 +85,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Panel-carrying options tried include a carrier, top-lift clamp, belt, panel cart, plywood dolly, furniture moving straps and a drywall jack."
+   "text": "Panel carrying options listed include a carrier, top-lift clamp, belt, panel cart, plywood dolly, furniture moving straps and a drywall jack."
   },
   {
    "field": "tools",
@@ -103,7 +103,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-80e83e1b5a",
+   "id": "s-11367acec5",
    "sources": [
     {
      "quote": "Move pallet of 2x4x9 precut into the workshop next to work table, tractor then  precise with pallet jack",
@@ -113,25 +113,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Pre-cut 2x4x9 lumber is moved into the workshop next to the work table by tractor, then positioned precisely with a pallet jack."
+   "text": "Move the pallet of 2x4x9 precut into the workshop next to the work table, by tractor and then precisely with a pallet jack."
   },
   {
    "field": "sequence",
-   "id": "s-feb5911332",
+   "id": "s-94c9a6f573",
    "sources": [
     {
-     "quote": "Overhead hoist to forks to trailer",
+     "quote": "Slide pallets from work table via hoist\nParts\nLumber\nWork table\nOverhead hoist to forks to trailer\nHoist + Forks = Zero lifting of modules during build and loading",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Pallets are slid off the work table by hoist, and the overhead hoist hands modules to forks for the trailer."
+   "text": "Pallets slide from the work table via hoist, and modules go by overhead hoist to forks to the trailer, so there is zero lifting of modules during build and loading."
   },
   {
    "field": "materials",
-   "id": "s-c60eee2024",
+   "id": "s-70860014a8",
    "sources": [
     {
      "quote": "Bulk materials transport - ideally delivered from store to site. Yard item cannot be pulled. Fork + truck.",
@@ -141,9 +141,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Bulk materials are ideally delivered from store to site, since a yard item cannot be pulled."
+   "text": "Bulk materials are ideally delivered from store to site; a yard item cannot be pulled."
   }
  ],
  "title": "Materials Handling",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

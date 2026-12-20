@@ -7,13 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-b805a2a215"
+    "s-743d085c81"
    ],
    "field": "parts",
-   "id": "q-1271bc2bab",
+   "id": "q-0cbc435f6a",
    "kind": "confirm",
    "options": [],
-   "prompt": "The deck says 14 treads and 15 risers, but the last step has two risers. Is the count 14 and 15 on the current design?",
+   "prompt": "The stringer slide says 14 treads and 15 risers. Is that the count on the current design?",
    "state": "open",
    "why": "The cut list needs the count."
   },
@@ -33,22 +33,22 @@
     "s-59f54ffc80"
    ],
    "field": "dimensions",
-   "id": "q-deb4e9ce4b",
+   "id": "q-5adefcc3f7",
    "kind": "conflict",
    "options": [],
-   "prompt": "The CAD shows the top stringer tread at 10-3/4 inches and all others at 10, while the deck says the exposed face is always 10 inches. Which do we build?",
+   "prompt": "The CAD shows the top stringer tread at 10-3/4 inches and the others at 10, but the build note says the exposed tread face is always 10 inches. Which should new builds follow?",
    "state": "open",
    "why": "It sets the top notch of the stringer."
   },
   {
    "about": [
-    "s-c281bf77ae"
+    "s-77d3f93812"
    ],
    "field": "dimensions",
-   "id": "q-18d095f3ee",
+   "id": "q-e1ceeb3259",
    "kind": "confirm",
    "options": [],
-   "prompt": "The riser board is 7.5 inches tall but the CAD shows 7.25 inches. Which is the actual rise per step?",
+   "prompt": "The riser boards were 7.5 inches tall but the CAD shows 7.25 inches. Which height should the risers be?",
    "state": "open",
    "why": "The stringer notch depends on it."
   }
@@ -71,35 +71,35 @@
   },
   {
    "field": "best_source",
-   "id": "s-74c3d89b7e",
+   "id": "s-69e1d58872",
    "sources": [
     {
-     "quote": "Stair build procedure",
+     "quote": "=Build Doc folder=\n*Stair build procedure",
      "sha256": "d711488c654966e695b589a6c2f22a071872ccf491d07e935b769658f5e2af6c",
      "title": "5 Stairs",
      "url": "https://wiki.opensourceecology.org/wiki/5_Stairs"
     }
    ],
    "status": "sourced",
-   "text": "The Stairs wiki page points to a 'Stair build procedure' deck as the build document."
+   "text": "The Stairs wiki page lists a 'Stair build procedure' link in its build doc folder."
   },
   {
    "field": "best_source",
-   "id": "s-cda8d7d109",
+   "id": "s-9e33ff5317",
    "sources": [
     {
-     "quote": "Stringers for stairs",
+     "quote": "*Stringers for stairs - [https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY/edit?slide=id.g2a87de7e3f9_1_46#slide=id.g2a87de7e3f9_1_46]\n*Stairway framing [https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
      "sha256": "d711488c654966e695b589a6c2f22a071872ccf491d07e935b769658f5e2af6c",
      "title": "5 Stairs",
      "url": "https://wiki.opensourceecology.org/wiki/5_Stairs"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page names 'Stringers for stairs' and 'Stairway framing' sections in the Build 6 deck."
+   "text": "The Stairs wiki page links 'Stringers for stairs' and 'Stairway framing' slides in one deck."
   },
   {
    "field": "parts",
-   "id": "s-b805a2a215",
+   "id": "s-743d085c81",
    "sources": [
     {
      "quote": "Stringers - 14 Treads\u000b15 Risers",
@@ -109,7 +109,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The staircase has 14 treads and 15 risers."
+   "text": "The stringers are laid out for 14 treads and 15 risers."
   },
   {
    "field": "parts",
@@ -127,31 +127,31 @@
   },
   {
    "field": "parts",
-   "id": "s-c281bf77ae",
+   "id": "s-77d3f93812",
    "sources": [
     {
-     "quote": "15 needed got 16. 7.5” tall. CAD shows 7.25” 1/24",
+     "quote": "Riser\n15 needed got 16. 7.5” tall. CAD shows 7.25” 1/24",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Risers are bought as 7.5 inch tall boards."
+   "text": "Risers: 15 needed and 16 got, 7.5 inches tall; the CAD shows 7.25 inches."
   },
   {
    "field": "dimensions",
-   "id": "s-40ddc0bc3d",
+   "id": "s-1fe2dc2b28",
    "sources": [
     {
-     "quote": "Stringers - 14 Treads\u000b15 Risers\n177.1",
+     "quote": "Stringers - 14 Treads\u000b15 Risers\n177.1” OAL",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The stringers are 177.1 inches overall length (OAL)."
+   "text": "The stringers are 177.1 inches overall length."
   },
   {
    "field": "dimensions",
@@ -183,31 +183,31 @@
   },
   {
    "field": "sequence",
-   "id": "s-c2b456688c",
+   "id": "s-b6b62b1fbc",
    "sources": [
     {
-     "quote": "Install landing, backing into UC. \n38” should stick out. then stairs",
+     "quote": "Install utility channel\n5\n6\n5\nPicture shown as built - wires are already in but drywall isn’t in bottom \nInstall landing, backing into UC. \n38” should stick out. then stairs",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The landing goes in first, backing into the utility channel with 38 inches sticking out, then the stairs."
+   "text": "After the utility channel is installed, the landing goes in backing into the utility channel with 38 inches sticking out, then the stairs."
   },
   {
    "field": "sequence",
-   "id": "s-9ba3befd74",
+   "id": "s-a1079d7de1",
    "sources": [
     {
-     "quote": "Fix stringers to sides and to landing",
+     "quote": "Fix stringers to sides and to landing\n2\n1\nStaple wire to landing, away from trim\n2\n4\nFill landing with insulation for noise redux\n5\nInstall cross bar under stairs for attachment of drywall. Attach drywall. Fill this cavity with insulation from above.\nInstall drywall + beadboard under stairs",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Stringers are fixed to the sides and to the landing, then insulation, drywall and beadboard go under the stairs."
+   "text": "Stringers are fixed to the sides and to the landing; later steps add a cross bar under the stairs for the drywall, insulation, and drywall and beadboard under the stairs."
   },
   {
    "field": "sequence",
@@ -253,5 +253,5 @@
   }
  ],
  "title": "Stairs",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:07+00:00"
 }

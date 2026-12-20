@@ -6,26 +6,29 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-a917d1ed1b",
+    "s-1b953f6ee5"
+   ],
    "field": "parts",
-   "id": "q-5858f033a9",
+   "id": "q-8ac77dc4ad",
    "kind": "gap",
    "options": [],
-   "prompt": "Do we connect with a saddle or a shoe coupler on the city main, and who approves the tap type?",
+   "prompt": "The sources mention both a sewer saddle and a shoe coupler to the main sewer. Which one do we use to connect to the city main?",
    "state": "open",
    "why": "Both appear in the sources and they use different parts."
   },
   {
    "about": [
-    "s-913b924170"
+    "s-cafff71b9a"
    ],
    "field": "neighbors",
-   "id": "q-79de8e8faa",
+   "id": "q-0253872e25",
    "kind": "confirm",
    "options": [],
-   "prompt": "The deck says 8 to 10 feet from the manhole needs checking, but the as-built is 27 feet away. What distance does the city require?",
+   "prompt": "The finished sewer connection is 27 feet 5 inches from the manhole. Does the city require a set distance from the manhole, and what is it?",
    "state": "open",
-   "why": "The pre-work list leaves this unverified."
+   "why": "No source states a required distance."
   }
  ],
  "registry_revision": 339153,
@@ -74,7 +77,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-59f38aae0d",
+   "id": "s-0d710706b3",
    "sources": [
     {
      "quote": "Sewer main depth is 9.5’.\n4” sewer line drops 5’ into the 8” sewer main. \nSewer line is 4.5’ below ground level before it drops.",
@@ -84,11 +87,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The sewer main is 9.5 feet deep and 8 inches across, and the 4 inch line is 4.5 feet below ground before it drops 5 feet into the main."
+   "text": "The sewer main is 9.5 feet deep; the 4 inch sewer line is 4.5 feet below ground before it drops 5 feet into the 8 inch sewer main."
   },
   {
    "field": "parts",
-   "id": "s-c57f17e07f",
+   "id": "s-64b7296074",
    "sources": [
     {
      "quote": "Finished sewer,  set in 2 bags concrete each with gravel around sewer main.",
@@ -98,11 +101,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The finished tap was set in 2 bags of concrete each, with gravel around the sewer main."
+   "text": "The finished sewer was set in 2 bags of concrete each, with gravel around the sewer main."
   },
   {
    "field": "materials",
-   "id": "s-b03a98a9ad",
+   "id": "s-1b953f6ee5",
    "sources": [
     {
      "quote": "ASTM D5926 - flexible PVC for sewer saddles",
@@ -112,11 +115,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Flexible PVC sewer saddles are specified to ASTM D5926."
+   "text": "The materials slide lists ASTM D5926, flexible PVC for sewer saddles."
   },
   {
    "field": "neighbors",
-   "id": "s-913b924170",
+   "id": "s-cafff71b9a",
    "sources": [
     {
      "quote": "Distance to finished 1005 Sycamore Sewer from far edge of manhole - 27’5”\n\nDepth to sewer line - 9’6”\n36” separation\nDistance to Future  Sewer stub cap\nfrom far edge of manhole - 29’10”",
@@ -126,9 +129,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The tap is located 27 feet 5 inches from the far edge of the manhole, and a future stub cap sits 29 feet 10 inches from it."
+   "text": "The finished sewer is 27 feet 5 inches from the far edge of the manhole, and the future sewer stub cap is 29 feet 10 inches from the far edge of the manhole."
   }
  ],
  "title": "Connection To City Sewer",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:14+00:00"
 }

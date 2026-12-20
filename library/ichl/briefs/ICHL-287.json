@@ -8,15 +8,15 @@
   {
    "about": [
     "s-77bde4d3bb",
-    "s-e1488b1e04"
+    "s-c79ac8ac6b"
    ],
    "field": "dimensions",
-   "id": "q-64d214c13f",
+   "id": "q-aa887bc67c",
    "kind": "conflict",
    "options": [],
-   "prompt": "Is the roof top band 1x10 or 1x12?",
+   "prompt": "One slide says the top band is a 1x10 over 8 inch blocking; the PV procedure hoists a 1x12 trim band. Which should new builds use?",
    "state": "open",
-   "why": "Part 1 says 1x10; the Build 3 hoisting step says 1x12."
+   "why": "One deck says 1x10; the PV hoisting step says 1x12."
   }
  ],
  "registry_revision": 339153,
@@ -51,35 +51,35 @@
   },
   {
    "field": "dimensions",
-   "id": "s-e1488b1e04",
+   "id": "s-c79ac8ac6b",
    "sources": [
     {
-     "quote": "Hoist the 1x12 trim band and 2x6 roof edge near their mounting positions around perimeter.",
+     "quote": "PV Procedure\n\nHoisting. Set up hoist in middle of house (away from break in top trim band). Hoist the 1x12 trim band and 2x6 roof edge near their mounting positions around perimeter.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The Build 3 PV procedure hoists a 1x12 trim band and a 2x6 roof edge."
+   "text": "The PV procedure hoists the 1x12 trim band and 2x6 roof edge near their mounting positions around the perimeter."
   },
   {
    "field": "neighbors",
-   "id": "s-68046ae38e",
+   "id": "s-e646bda5e6",
    "sources": [
     {
-     "quote": "Top edge on back should be even with runners, bottom edge should be right above termination bar which is on top of the  drip cap.",
+     "quote": "Top Band Install. Install trim band, except at hoist location as we are still hoisting PV panels. Top edge on back should be even with runners, bottom edge should be right above termination bar which is on top of the  drip cap.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Top band bottom edge sits right above the termination bar; top edge on back is even with the runners."
+   "text": "When installing the top band, the top edge on the back should be even with the runners, and the bottom edge right above the termination bar, which is on top of the drip cap."
   },
   {
    "field": "sequence",
-   "id": "s-804a8be248",
+   "id": "s-d954e0f1d5",
    "sources": [
     {
      "quote": "Top Band Finish. When last PV panel is installed  - install last trim band and 2nd coat of paint.",
@@ -89,11 +89,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Last band piece is left off until the last PV panel is hoisted."
+   "text": "When the last PV panel is installed, the last trim band is installed and given its 2nd coat of paint."
   },
   {
    "field": "joints",
-   "id": "s-235e6f9609",
+   "id": "s-568a95ccef",
    "sources": [
     {
      "quote": "Caulk 2. EPDM caulk the band-EPDM junction on sides and back. Because we punctured the EPDM with the trim band.",
@@ -103,9 +103,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Band is nailed with a framing nailer and EPDM-caulked where nails puncture the EPDM."
+   "text": "The band-EPDM junction is EPDM-caulked on the sides and back, because the trim band punctured the EPDM."
   }
  ],
  "title": "Roof Edge Top Band",
- "updated": "2026-12-20T21:02:20+00:00"
+ "updated": "2026-12-20T21:28:23+00:00"
 }

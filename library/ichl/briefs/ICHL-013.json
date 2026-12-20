@@ -7,20 +7,7 @@
  "questions": [
   {
    "about": [
-    "s-cf3fa5fa70",
-    "s-3b31b03990"
-   ],
-   "field": "dimensions",
-   "id": "q-5492754f5d",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide gives 86.5 feet of sewer line to the house cleanout, and the correction slides give 76 feet straight to the city sewer. Which length should the route drawing use?",
-   "state": "open",
-   "why": "The pipe order and the route depend on it."
-  },
-  {
-   "about": [
-    "s-c72602d25c"
+    "s-64afca938a"
    ],
    "field": "joints",
    "id": "q-e9da98369f",
@@ -73,17 +60,17 @@
   },
   {
    "field": "dimensions",
-   "id": "s-1d065e659d",
+   "id": "s-ab5dcbb887",
    "sources": [
     {
-     "quote": "Dig Depth: 64” sewer",
+     "quote": "Dig Depth: 36” - means at house dig is 36” + 28” drop=64”",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The sewer dig depth at the house is 64 inches."
+   "text": "At the house the sewer dig is 36 inches plus a 28 inch drop, 64 inches."
   },
   {
    "field": "dimensions",
@@ -101,7 +88,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-cf3fa5fa70",
+   "id": "s-59e27a613a",
    "sources": [
     {
      "quote": "4” SDR Sewer Line 86.5’ to double cleanout at house",
@@ -111,7 +98,7 @@
     }
    ],
    "status": "sourced",
-   "text": "One 4 inch sewer line runs 86.5 feet to the double cleanout at the house."
+   "text": "The 4 inch SDR sewer line runs 86.5 feet to the double cleanout at the house."
   },
   {
    "field": "dimensions",
@@ -157,7 +144,7 @@
   },
   {
    "field": "joints",
-   "id": "s-6809635443",
+   "id": "s-9abd734f8c",
    "sources": [
     {
      "quote": "Drop first then 45 horiz. turn. Point: protect from freeze",
@@ -167,11 +154,11 @@
     }
    ],
    "status": "sourced",
-   "text": "At the house, the sewer drops first and then makes a 45 degree horizontal turn, to protect it from freezing."
+   "text": "The sewer drops first and then makes a 45 degree horizontal turn; the point is to protect it from freezing."
   },
   {
    "field": "mistakes",
-   "id": "s-c72602d25c",
+   "id": "s-64afca938a",
    "sources": [
     {
      "quote": "Yesterday uncovered a break in the tee going to a vertical drop to city sewer.\nThere is a dip in the line  ~1.5”",
@@ -181,11 +168,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A past sewer had a broken tee at the vertical drop to the city sewer and a dip of about 1.5 inches in the line."
+   "text": "One sewer was uncovered with a break in the tee going to a vertical drop to the city sewer, and a dip of about 1.5 inches in the line."
   },
   {
    "field": "checks",
-   "id": "s-7f698ad863",
+   "id": "s-6ea31f0354",
    "sources": [
     {
      "quote": "Verify 8-10’ distance from manhole is ok.",
@@ -195,9 +182,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Before digging, verify that 8-10 feet of distance from the manhole is acceptable."
+   "text": "Verify that 8-10 feet of distance from the manhole is OK."
   }
  ],
  "title": "Sewer Trenching",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

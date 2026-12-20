@@ -4,41 +4,7 @@
  "key": "ICHL-194",
  "members": [],
  "parking_lot": [],
- "questions": [
-  {
-   "about": [
-    "s-0e3f0aff41",
-    "s-ddb1d1cd75"
-   ],
-   "field": "dimensions",
-   "id": "q-1d9b6e39f3",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "The staining plan has 1x8 select for stairway wall trim. The later trim notes say take the first-floor stair trim back to 1x6 and keep 1x8 only on the second floor. Which do we build?",
-   "state": "open",
-   "why": "The stock list and cut list depend on it."
-  },
-  {
-   "about": [],
-   "field": "dimensions",
-   "id": "q-17e7d6ea6f",
-   "kind": "gap",
-   "options": [],
-   "prompt": "Corner trim is listed at both 96 inches and 95-5/8 inches. What decides which length goes where?",
-   "state": "open",
-   "why": "Both lengths appear on the same slide."
-  },
-  {
-   "about": [],
-   "field": "best_source",
-   "id": "q-0e731d3108",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "Several Build 6 trim slides are marked 'Interior trim incorrect'. Which slides are still right?",
-   "state": "open",
-   "why": "The map and details depend on them."
-  }
- ],
+ "questions": [],
  "registry_revision": 339153,
  "statements": [
   {
@@ -56,32 +22,18 @@
    "text": "Interior finish system / collection. Scope: Defines visible interior trim pieces and their placement/termination relationships across walls, doors, windows, floors, and stairs. Boundary: excludes primary wall/floor structure and cabinetry."
   },
   {
-   "field": "best_source",
-   "id": "s-9650974f02",
-   "sources": [
-    {
-     "quote": "Detail around interior framing (p18-29)",
-     "sha256": "171f1d9383bd02ec20d2785897505c61d28b1b0ec7c3e66fd63904dd247538ff",
-     "title": "36 Interior Trim",
-     "url": "https://wiki.opensourceecology.org/wiki/36_Interior_Trim"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page points to the detail around interior framing slides (p18-29) in Build 7."
-  },
-  {
    "field": "parts",
-   "id": "s-2cb83d3830",
+   "id": "s-7d1c7a7195",
    "sources": [
     {
-     "quote": "1 x 8 x 8' Select Pine Board Stairwell ledges (1st and 2nd story)",
+     "quote": "1 x 8 x 8' Select Pine Board Stairwell ledges (1st and 2nd story) Minwax - Special Walnut",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Stairwell ledges on both stories are stained 1 x 8 x 8' select pine."
+   "text": "Stairwell ledges (1st and 2nd story) are 1 x 8 x 8' select pine board, stained Minwax Special Walnut."
   },
   {
    "field": "parts",
@@ -127,17 +79,17 @@
   },
   {
    "field": "why",
-   "id": "s-61face3376",
+   "id": "s-ce8d39a678",
    "sources": [
     {
-     "quote": "1x3 on long ends but  not on short ends of house. Because the 1x3 is used for sag between centers.",
+     "quote": "1x3 on long ends but  not on short ends of house. Because the 1x3 is used for sag between centers. Don’t need it for the short sides - there are joists there into which we have screwed in teh ceiling beadboard.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The 1x3 is used on the long ends because it handles sag between centers, and is not needed on the short ends where joists carry the beadboard."
+   "text": "The 1x3 goes on the long ends of the house but not the short ends, because it is used for sag between centers; the short sides have joists into which the ceiling beadboard is screwed."
   },
   {
    "field": "dimensions",
@@ -200,7 +152,7 @@
    "id": "s-0e3f0aff41",
    "sources": [
     {
-     "quote": "Stairway Wall Trim 1x8 Select",
+     "quote": "Finish Trim Staining Plan\nFront Door\n1x6 Select Tapered\nSpecial walnut\n1\n2\n3\n4 WIndows\n1x6 Select Ripped\nDoor to Garage\n1x6 Select\n5\nStairway Wall Trim\n1x8 Select",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
@@ -211,19 +163,19 @@
   },
   {
    "field": "parts",
-   "id": "s-ddb1d1cd75",
+   "id": "s-bffda57baa",
    "sources": [
     {
-     "quote": "Thus, 2nd floor is 1x8 stained trim, but 1st floor we can make it 1x6 as there is no UC.",
+     "quote": "Take trim on stairs back to 1x6. Right now it is 6.5”. Take out ¾” to make it flush inside, and ¼” from the outside, so it’s about flush trim on the bottom.\nThus, 2nd floor is 1x8 stained trim, but 1st floor we can make it 1x6 as there is no UC.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The later trim notes make the first-floor stair trim 1x6 and keep 1x8 only on the second floor."
+   "text": "A trim note says to take trim on stairs back to 1x6 from 6.5 inches: the 2nd floor is 1x8 stained trim, but the 1st floor can be 1x6 as there is no UC."
   }
  ],
  "title": "Interior Trim",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

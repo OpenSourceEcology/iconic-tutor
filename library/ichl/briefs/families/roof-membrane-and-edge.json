@@ -17,14 +17,18 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-13151b4fbd",
+    "s-c406422b53",
+    "s-f351416c6e"
+   ],
    "field": "joints",
-   "id": "q-181901d304",
+   "id": "q-f5ca0a9498",
    "kind": "gap",
    "options": [],
-   "prompt": "Which adhesive or sealant goes where on the roof edge: mastic, EPDM glue, EPDM caulk, rubber caulk, water stop? Please say which one for each joint.",
+   "prompt": "At the roof edge, which joint gets EPDM glue, which gets EPDM caulk, and where does the water stop go?",
    "state": "open",
-   "why": "The decks name five products without a table of which goes with which."
+   "why": "The decks name these products without a table of which goes with which."
   }
  ],
  "registry_revision": null,
@@ -45,7 +49,7 @@
   },
   {
    "field": "why",
-   "id": "s-123e341843",
+   "id": "s-662ccc4a40",
    "sources": [
     {
      "quote": "No direct UV falls onto EPDM (roof trim shades it)",
@@ -55,25 +59,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Roof trim is built to shade the EPDM so no direct UV reaches it."
+   "text": "No direct UV falls onto the EPDM; the roof trim shades it."
   },
   {
    "field": "why",
-   "id": "s-bf3e298384",
+   "id": "s-13151b4fbd",
    "sources": [
     {
-     "quote": "EPDM caulk covers EPDM from UV exposure completely",
+     "quote": "Termination Bar - covers EPDM so that EPDM has minimum PV exposure. Use EPDM  glue to cover exposed EPDM completely\nEPDM caulk covers EPDM from UV exposure completely",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Exposed EPDM is also covered with EPDM glue or caulk against UV."
+   "text": "The termination bar covers the EPDM; EPDM glue covers exposed EPDM completely, and EPDM caulk covers the EPDM from UV exposure completely."
   },
   {
    "field": "joints",
-   "id": "s-ff3a6d88d5",
+   "id": "s-c406422b53",
    "sources": [
     {
      "quote": "Use water stop at the front. Install the termination bar on the front, pinching the EPDM under it. Trim the excess EPDM off.",
@@ -83,7 +87,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The front termination bar pinches the EPDM and sits over a water stop; excess EPDM is trimmed off."
+   "text": "At the front, use water stop, install the termination bar pinching the EPDM under it, and trim the excess EPDM off."
   },
   {
    "field": "joints",
@@ -129,7 +133,7 @@
   },
   {
    "field": "cuts",
-   "id": "s-ed9e3f7e15",
+   "id": "s-ec9475451b",
    "sources": [
     {
      "quote": "Thus, if we are using a strip of EPDM cutoff of about 5’ wide from 20x50’ stock (44’ long roof) - we can cut the T1-11 at the 6.5” mark.",
@@ -139,7 +143,7 @@
     }
    ],
    "status": "sourced",
-   "text": "EPDM comes as 20x50 ft stock; a 5 ft cutoff strip is also reused to size the T1-11 siding."
+   "text": "If a strip of EPDM cutoff about 5 ft wide from 20x50 ft stock (44 ft long roof) is used, the T1-11 can be cut at the 6.5 inch mark."
   },
   {
    "field": "mistakes",
@@ -157,17 +161,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-e6dddc891e",
+   "id": "s-f351416c6e",
    "sources": [
     {
-     "quote": "EPDM - with termination bar and water stop behind",
+     "quote": "Roof is priority before sides? It should be:\nInsulation - screwed in with 6” screws and taped with red tape.\nEPDM - with termination bar and water stop behind",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Roof is done before the sides: insulation, then EPDM with termination bar and water stop behind."
+   "text": "The work flow asks whether the roof is priority before the sides and says it should be: insulation screwed in with 6 inch screws and taped, then EPDM with termination bar and water stop behind."
   },
   {
    "field": "parameters",
@@ -185,5 +189,5 @@
   }
  ],
  "title": "Roof membrane, edge and ballast",
- "updated": "2026-12-20T21:02:03+00:00"
+ "updated": "2026-12-20T21:28:05+00:00"
 }

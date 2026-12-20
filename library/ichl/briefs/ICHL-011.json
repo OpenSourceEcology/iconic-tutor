@@ -7,24 +7,24 @@
  "questions": [
   {
    "about": [
-    "s-08d411940e",
-    "s-8deb72b55f"
+    "s-e88bf8e9be",
+    "s-b5463b915e"
    ],
    "field": "dimensions",
-   "id": "q-d31e742cb0",
+   "id": "q-82741f0019",
    "kind": "confirm",
    "options": [],
-   "prompt": "The meter pit sketch shows 3/4 inch type K copper, but the line to the pit is labeled 1 inch. What size is the pipe from tap to meter, and what size from meter to house?",
+   "prompt": "The hookup diagram labels the meter pit with 3/4 inch type K copper and the water line to the pit as 1 inch. Which size is each run, tap to meter and meter to house?",
    "state": "open",
    "why": "Pipe sizes set the fittings and the bill of materials."
   },
   {
    "about": [],
    "field": "neighbors",
-   "id": "q-cbb34108f7",
+   "id": "q-65378ec6b3",
    "kind": "gap",
    "options": [],
-   "prompt": "What orientation and clearance does the meter need, and does the city supply the meter and setter?",
+   "prompt": "Which way does the meter have to face in the pit, and how much room does it need around it for reading and service?",
    "state": "open",
    "why": ""
   }
@@ -47,35 +47,35 @@
   },
   {
    "field": "best_source",
-   "id": "s-384d703728",
+   "id": "s-a33999c0d5",
    "sources": [
     {
-     "quote": "Water Tap to Meter - Copper",
+     "quote": "Water Tap to Meter - Copper\n\nCan I use ⅞” copper? It is ¾”! ⅞” is OD.  Attractive at $6/ft\nK, L, M - k is heaviest by wall thickness. K is ASTM B88 - see sizes. ASTM B280 is refrigeration coil.\nCopper plumbing underground\nCompression\nFlare\nPack\nMeter Setter installation:",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Build 5 has a slide titled Water Tap to Meter - Copper covering the copper line and meter setter."
+   "text": "Build 5 has a slide, Water Tap to Meter - Copper, on underground copper pipe and meter setter installation."
   },
   {
    "field": "materials",
-   "id": "s-08d411940e",
+   "id": "s-e88bf8e9be",
    "sources": [
     {
-     "quote": "Meter Pit ¾” type k copper",
+     "quote": "Water + Sewer Hookup\n\nMeter Pit\n¾” type k copper",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The meter pit diagram specifies 3/4 inch type K copper."
+   "text": "The Water + Sewer Hookup diagram labels the meter pit with 3/4 inch type K copper."
   },
   {
    "field": "dimensions",
-   "id": "s-76c5b11897",
+   "id": "s-9afc3cf7f7",
    "sources": [
     {
      "quote": "Can I use ⅞” copper? It is ¾”! ⅞” is OD.",
@@ -85,11 +85,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Nominal 3/4 inch copper tube measures 7/8 inch outside diameter."
+   "text": "The slide answers its own question: 7/8 inch copper is 3/4 inch pipe, because 7/8 inch is the outside diameter."
   },
   {
    "field": "dimensions",
-   "id": "s-88484288c5",
+   "id": "s-1a8e863613",
    "sources": [
     {
      "quote": "Dig 4’x4’ water pit, offset to the side",
@@ -99,25 +99,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The water pit is dug 4 feet by 4 feet and offset to the side."
+   "text": "The dig procedure says to dig a 4 by 4 foot water pit, offset to the side."
   },
   {
    "field": "neighbors",
-   "id": "s-8deb72b55f",
+   "id": "s-b5463b915e",
    "sources": [
     {
-     "quote": "1” Water Line To meter pit",
+     "quote": "1” Water Line\nTo meter pit\n3’+ 24’\n8’\n29’\nHouse\nGarage\n1003 Sycamore\n1005 Sycamore\nWater + Sewer Hookup",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "A 1 inch water line runs to the meter pit."
+   "text": "The Water + Sewer Hookup diagram labels a 1 inch water line to the meter pit."
   },
   {
    "field": "tools",
-   "id": "s-1f55e8d809",
+   "id": "s-8672a4d9f2",
    "sources": [
     {
      "quote": "Dig water pit - 30 min",
@@ -127,9 +127,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Digging the water pit was estimated at 30 minutes."
+   "text": "The dig time list gives 30 minutes to dig the water pit."
   }
  ],
  "title": "Water Meter",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

@@ -8,13 +8,13 @@
   {
    "about": [
     "s-179d4bb7ce",
-    "s-0a71c961c7"
+    "s-5a413988f5"
    ],
    "field": "dimensions",
-   "id": "q-1d58c27a0a",
+   "id": "q-94e0cc4837",
    "kind": "conflict",
    "options": [],
-   "prompt": "Is Bath vent 1 or Bath vent 2 the one at 68.25 inches from the back wall, directly above or below the stack?",
+   "prompt": "The penetration list puts bath vent 1 at 68.25 inches from the back wall; the bath vent 2 procedure drills at 68.25 inches from the North wall framing. Which vent goes at 68.25 inches, or both?",
    "state": "open",
    "why": "The penetration list and the procedure give 68.25 inches to different vents."
   },
@@ -46,20 +46,6 @@
    "text": "Ventilation equipment assembly. Scope: Defines bathroom exhaust fan, duct/termination interface, power, mounting, and airflow path. Boundary: excludes whole-house HVAC equipment and bathroom finish beyond mounting/sealing."
   },
   {
-   "field": "best_source",
-   "id": "s-394bb10e8f",
-   "sources": [
-    {
-     "quote": "Locating in wall",
-     "sha256": "33a6fa4aa49f11ec6a6f9b434d87893b1f7eb6c00005cb0ab4d49b1567b16e59",
-     "title": "Bathroom Vent Fans",
-     "url": "https://wiki.opensourceecology.org/wiki/Bathroom_Vent_Fans"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki lists a wiring slide and a locating-in-wall slide."
-  },
-  {
    "field": "dimensions",
    "id": "s-179d4bb7ce",
    "sources": [
@@ -89,35 +75,35 @@
   },
   {
    "field": "dimensions",
-   "id": "s-0a71c961c7",
+   "id": "s-5a413988f5",
    "sources": [
     {
-     "quote": "Drill hole for assembly from inside the house at 68.25” from North wall framing, topped out against the top plate of the exterior wall.",
+     "quote": "Procedure - Bath Vent 2\nDrill hole for assembly from inside the house at 68.25” from North wall framing, topped out against the top plate of the exterior wall.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The second bath vent procedure drills at 68.25 inches from the North wall framing, against the top plate."
+   "text": "The Bath Vent 2 procedure drills the hole from inside the house at 68.25 inches from the North wall framing, topped out against the top plate of the exterior wall."
   },
   {
    "field": "parts",
-   "id": "s-1e3211ddba",
+   "id": "s-1caa6d7bf5",
    "sources": [
     {
-     "quote": "2x6 square block with 3” hole in center.",
+     "quote": "[2] Prep assembly for vent fan: 2x6 square block with 3” hole in center. Twice.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Each fan uses a 2x6 square block with a 3 inch hole in the center."
+   "text": "Two vent fan assemblies are prepped, each a 2x6 square block with a 3 inch hole in the center."
   },
   {
    "field": "parts",
-   "id": "s-b2653163c3",
+   "id": "s-97d422e92f",
    "sources": [
     {
      "quote": "Grate - they say 0.25” larger than size, but it fit in 3”",
@@ -127,35 +113,35 @@
     }
    ],
    "status": "sourced",
-   "text": "The exterior grate is rated 0.25 inch larger than size, but it fit in the 3 inch hole."
+   "text": "The grate is said to be 0.25 inch larger than size, but it fit in 3 inch."
   },
   {
    "field": "neighbors",
-   "id": "s-e841e5dc2c",
+   "id": "s-15f41257af",
    "sources": [
     {
-     "quote": "Interconnection: 4’5” of 14/2 wire feeds from B33 upstairs",
+     "quote": "Box B38 - Bath Vent 1\n\nBath vent fan connection\nInterconnection: 4’5” of 14/2 wire feeds from B33 upstairs",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The first bath vent box takes 4’5” of 14/2 wire from the box upstairs."
+   "text": "Box B38, for bath vent 1, is fed by 4’5” of 14/2 wire from B33 upstairs."
   },
   {
    "field": "neighbors",
-   "id": "s-8921271e2c",
+   "id": "s-335f97e2d0",
    "sources": [
     {
-     "quote": "Feed: 9’ of 14/2 wire from B33",
+     "quote": "Box B37\n\nElectrical box in vent fan.\nFeed: 9’ of 14/2 wire from B33",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "A bath fan box feeds from 9’ of 14/2 wire."
+   "text": "Box B37, the electrical box in a vent fan, is fed by 9’ of 14/2 wire from B33."
   },
   {
    "field": "parameters",
@@ -215,17 +201,17 @@
   },
   {
    "field": "neighbors",
-   "id": "s-2ef2b7142d",
+   "id": "s-05ac374cb5",
    "sources": [
     {
-     "quote": "Avoid main vent. Last time main vent went under trellis Avoid blocking. Avoid trellis. Have 4” space for vent",
+     "quote": "Bath Vent Locations\n\nConsiderations:\nAvoid main vent. Last time main vent went under trellis\nAvoid blocking. Avoid trellis. Have 4” space for vent\nPenetrate  interior module \nMount as high towards ceiling as possible",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Bath vents avoid the main vent and blocking, leave 4 inches for the vent, and mount high towards the ceiling."
+   "text": "When locating bath vents, avoid the main vent, blocking and the trellis, have 4 inches of space for the vent, and mount as high towards the ceiling as possible."
   },
   {
    "field": "joints",
@@ -243,5 +229,5 @@
   }
  ],
  "title": "Bathroom Vent Fans",
- "updated": "2026-12-20T21:02:14+00:00"
+ "updated": "2026-12-20T21:28:17+00:00"
 }

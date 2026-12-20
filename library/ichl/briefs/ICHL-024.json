@@ -10,24 +10,24 @@
     "s-55d34f40c8"
    ],
    "field": "dimensions",
-   "id": "q-135fd8f0a2",
+   "id": "q-31689533d2",
    "kind": "gap",
    "options": [],
-   "prompt": "What size and spacing are the second floor joists? The slot marks start every 24 inches, but wall studs are at 16.",
+   "prompt": "What stock size are the second floor joists, and are they 24 inches on center as the slot marks suggest?",
    "state": "open",
-   "why": "The framing sources do not give the joist stock size or on-center spacing."
+   "why": "The framing sources do not give the joist stock size."
   },
   {
    "about": [
-    "s-8e5bf696ec"
+    "s-1f49e22722"
    ],
    "field": "joints",
-   "id": "q-e8caef746f",
+   "id": "q-0b5fafafeb",
    "kind": "gap",
    "options": [],
-   "prompt": "What is the nailing schedule for subfloor to joists, and for joist hangers to rim joists? The template lines are blank.",
+   "prompt": "What is the nailing schedule for the 3/4 inch OSB subfloor to the joists: which fastener, and what spacing?",
    "state": "open",
-   "why": "The fastener counts and spacing are left empty in the nailing schedule."
+   "why": "The nailing schedule names the connection but no fastener or spacing."
   }
  ],
  "registry_revision": 339153,
@@ -48,31 +48,31 @@
   },
   {
    "field": "parts",
-   "id": "s-62e0419564",
+   "id": "s-ee03001469",
    "sources": [
     {
-     "quote": "Stubs are 4” long - 2x12 for ‘slot’, 2x4 for midway",
+     "quote": "1st Floor Ceiling - Joist ‘Slots’\nUse blocking (1&2)to localize joints - 2x12, 4” long\nAttach blocking 1&2 to rim joist (5) - to make a ‘slot’",
      "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
      "title": "Wall Module Templates",
      "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
     }
    ],
    "status": "sourced",
-   "text": "The first floor ceiling joists use 2x12 blocking stubs 4 inches long to form slots at the rim joist."
+   "text": "At the first floor ceiling, joist slots are made with 2x12 blocking 4 inches long attached to the rim joist."
   },
   {
    "field": "sequence",
-   "id": "s-0944866321",
+   "id": "s-dce9d737ba",
    "sources": [
     {
-     "quote": "Prep joists - staple + sill gasket + cut to length",
+     "quote": "Bottleneck avoidance: site installation has many tasks:\nTop plate\nMark the edge joists + make slots\nPrep joists - staple + sill gasket + cut to length",
      "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
      "title": "Wall Module Templates",
      "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
     }
    ],
    "status": "sourced",
-   "text": "Joist prep on site is stapling, sill gasket, and cutting to length."
+   "text": "Site installation tasks include preparing the joists: staple, sill gasket and cut to length."
   },
   {
    "field": "dimensions",
@@ -118,21 +118,21 @@
   },
   {
    "field": "parts",
-   "id": "s-8e5bf696ec",
+   "id": "s-1f49e22722",
    "sources": [
     {
-     "quote": "SUBFLOOR (¾” OSB) TO JOISTS",
+     "quote": "Nailing Schedule (3:4)\nSUBFLOOR (¾” OSB) TO JOISTS",
      "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
      "title": "Wall Module Templates",
      "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
     }
    ],
    "status": "sourced",
-   "text": "The subfloor is 3/4 inch OSB fastened to the joists."
+   "text": "The nailing schedule has an entry for the 3/4 inch OSB subfloor to the joists."
   },
   {
    "field": "boundary",
-   "id": "s-72c8562756",
+   "id": "s-1f7e13ac5c",
    "sources": [
     {
      "quote": "Rim Joist\n2nd Story Platform\nSubfloor",
@@ -142,9 +142,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The CAD module list names the rim joist, the 2nd story platform and the subfloor as separate items."
+   "text": "A modules list in the deck names the rim joist, the 2nd story platform and the subfloor as separate items."
   }
  ],
  "title": "Second Floor Platform",
- "updated": "2026-12-20T21:02:05+00:00"
+ "updated": "2026-12-20T21:28:07+00:00"
 }

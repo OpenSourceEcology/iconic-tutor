@@ -7,16 +7,16 @@
  "questions": [
   {
    "about": [
-    "s-64c6fae287",
+    "s-397aded309",
     "s-a29da9a17b"
    ],
    "field": "dimensions",
-   "id": "q-d50e761f84",
+   "id": "q-ad7058eeb8",
    "kind": "gap",
    "options": [],
-   "prompt": "What are the refrigerator width, depth and height, and how much clearance on each side?",
+   "prompt": "Shelves are set to fit 6 foot fridges. What width, depth and side clearance does the fridge alcove need?",
    "state": "open",
-   "why": "Shelves are set for fridges up to 6 feet but the chosen model's size is not given."
+   "why": "The chosen model's size is not given."
   }
  ],
  "registry_revision": 339153,
@@ -37,21 +37,21 @@
   },
   {
    "field": "materials",
-   "id": "s-9237a44207",
+   "id": "s-a562613b40",
    "sources": [
     {
-     "quote": "criterion-reg-18-3-cu-ft-top-freezer-refrigerator",
+     "quote": "Option Best - https://www.menards.com/main/appliances/refrigerators/top-freezer-refrigerators/criterion-reg-18-3-cu-ft-top-freezer-refrigerator",
      "sha256": "6e7b1674ce0009da3eacc7a938bb6a4629db8f9ebe801a86dc2126b89f9887d3",
      "title": "Refrigerator",
      "url": "https://wiki.opensourceecology.org/wiki/Refrigerator"
     }
    ],
    "status": "sourced",
-   "text": "The preferred refrigerator is an 18.3 cu ft top-freezer from Menards, with two Lowes options."
+   "text": "The Refrigerator page names a Criterion 18.3 cu ft top-freezer refrigerator from Menards as Option Best."
   },
   {
    "field": "dimensions",
-   "id": "s-64c6fae287",
+   "id": "s-397aded309",
    "sources": [
     {
      "quote": "Measure height so first shelf is 72.25” - to fit 6’ fridges.",
@@ -61,7 +61,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The first shelf above the refrigerator is set at 72.25 inches to fit 6 foot fridges."
+   "text": "For the fridge shelves, measure so the first shelf is at 72.25 inches, to fit 6 foot fridges."
   },
   {
    "field": "dimensions",
@@ -79,7 +79,7 @@
   },
   {
    "field": "neighbors",
-   "id": "s-204a2abfd4",
+   "id": "s-238e1b4b09",
    "sources": [
     {
      "quote": "Tight fit of counter to refrigerator wall is obtained by making the wall movable with a Mount Flange that can be attached to back wall as needed",
@@ -89,11 +89,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The refrigerator wall is movable on a mount flange to get a tight fit against the counter."
+   "text": "A tight fit of the counter to the refrigerator wall is obtained by making the wall movable, with a mount flange that can be attached to the back wall as needed."
   },
   {
    "field": "parts",
-   "id": "s-0b7274e1ed",
+   "id": "s-413020ec77",
    "sources": [
     {
      "quote": "Refrigerator 15A",
@@ -103,9 +103,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The refrigerator is on its own 15A circuit."
+   "text": "The Build 3 circuit list gives the refrigerator 15A."
   }
  ],
  "title": "Refrigerator",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

@@ -7,29 +7,16 @@
  "questions": [
   {
    "about": [
-    "s-62a37c427a",
-    "s-2cef20ee00"
+    "s-a75013c63b",
+    "s-ea1843be6a"
    ],
    "field": "dimensions",
-   "id": "q-183a14d29b",
+   "id": "q-53e704a675",
    "kind": "conflict",
    "options": [],
-   "prompt": "The gutter schema prompt uses a 7.3 inch hole with a 6 inch long coupler, and the downspout schema slide shows an 8 inch hole. Which hole size do we cut?",
+   "prompt": "A gutter schema prompt cuts a 7.3 inch hole for a PVC coupler, while the downspout schema slide labels 8 inch and 6.5 inch jigsawed holes. Which hole should new gutters use?",
    "state": "open",
    "why": "The cut and the coupler fit depend on it."
-  },
-  {
-   "about": [
-    "s-d02fb4c7df",
-    "s-b8a8338115"
-   ],
-   "field": "function",
-   "id": "q-474e444a5d",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide accepts about 200 gpm from a 6 inch pipe, and a chat answer says 300 GPM for a 6 inch drain. Which flow rate do we design to?",
-   "state": "open",
-   "why": "It sets how many outlets a 160 foot gutter needs."
   },
   {
    "about": [
@@ -62,7 +49,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-62a37c427a",
+   "id": "s-a75013c63b",
    "sources": [
     {
      "quote": "For the downspout, we have a hole 7.3” wide, with a pvc coupler of 7.3” OD and 6.6” ID and 6” long as the gutter drop.",
@@ -72,21 +59,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The gutter drop uses a 7.3 inch wide hole with a PVC coupler of 7.3 inch OD, 6.6 inch ID and 6 inches long."
+   "text": "A gutter schema prompt gives the downspout a 7.3 inch wide hole, with a PVC coupler of 7.3 inch OD, 6.6 inch ID and 6 inches long as the gutter drop."
   },
   {
    "field": "dimensions",
-   "id": "s-2cef20ee00",
+   "id": "s-ea1843be6a",
    "sources": [
     {
-     "quote": "9.25”\n(2x10 lumber)\n8” hole \n(jigsawed)",
+     "quote": "Gutter Downspout - Schema\n2 pathways - one is to ground drain connected to a pond\n\ngutter\ngutter\n9.25”\n(2x10 lumber)\n8” hole \n(jigsawed)\n6.5” hole \n(jigsawed)",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "The downspout schema shows an 8 inch jigsawed hole through the 9.25 inch (2x10) gutter side."
+   "text": "The Gutter Downspout schema slide labels an 8 inch hole and a 6.5 inch hole, both jigsawed, beside the 9.25 inch (2x10 lumber) gutter."
   },
   {
    "field": "variants",
@@ -104,7 +91,7 @@
   },
   {
    "field": "function",
-   "id": "s-d02fb4c7df",
+   "id": "s-a026a36fc5",
    "sources": [
     {
      "quote": "6” pipe\n\nAcceptable - gives 200 gpm flow rate. 1.9”/hr capacity vs 2.3”/hr if not occluded -capacity from 10000 sf roof.",
@@ -114,11 +101,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A 6 inch pipe outlet is accepted as giving 200 gpm, with 1.9 inches/hr capacity against 2.3 inches/hr if not occluded, from a 10000 sf roof."
+   "text": "A 6 inch pipe is acceptable: it gives 200 gpm flow rate, 1.9 inches/hr capacity vs 2.3 inches/hr if not occluded, capacity from a 10000 sf roof."
   },
   {
    "field": "function",
-   "id": "s-b8a8338115",
+   "id": "s-24e01144d1",
    "sources": [
     {
      "quote": "If I have a gutter with dimensions of 5.5 inches tall and 6.25 inches wide, and assuming this gutter is perfectly flat, how many gallons per minute could this gutter collect without overflowing if the gutter is 160 feet and there is a 6-inch diameter drain hole in the middle? \n300 GPM",
@@ -128,7 +115,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A chat answer gives 300 GPM for a 5.5 by 6.25 inch flat gutter 160 feet long with a 6 inch drain hole in the middle."
+   "text": "Asked how many gallons per minute a perfectly flat gutter 5.5 inches tall and 6.25 inches wide, 160 feet long with a 6 inch drain hole in the middle, could collect without overflowing, the slide answers 300 GPM."
   },
   {
    "field": "parts",
@@ -146,21 +133,21 @@
   },
   {
    "field": "parts",
-   "id": "s-5b4ddf8991",
+   "id": "s-ffcdcd458f",
    "sources": [
     {
-     "quote": "1 drop outlet + 2 end caps + downspout + downspout holder + outlet + PVC cement",
+     "quote": "So we'll also need (2) 10 ft sticks of u-style vinyl gutter + 1 joint connector + 1 drop outlet + 2 end caps + downspout + downspout holder + outlet + PVC cement",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The vinyl kit also includes a downspout, a downspout holder, an outlet and PVC cement."
+   "text": "A materials list for vinyl gutter includes 2 10 ft sticks of u-style vinyl gutter, 1 joint connector, 1 drop outlet, 2 end caps, a downspout, a downspout holder, an outlet and PVC cement."
   },
   {
    "field": "neighbors",
-   "id": "s-fcba489b5f",
+   "id": "s-1a942dd9ff",
    "sources": [
     {
      "quote": "Cut out trellis for gutter (trellis module should have cutout already)",
@@ -170,9 +157,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The trellis is cut out for the downspout, and the trellis module should have the cutout already."
+   "text": "The trellis is cut out for the gutter, and the trellis module should have the cutout already."
   }
  ],
  "title": "Gutter Downspout",
- "updated": "2026-12-20T21:02:08+00:00"
+ "updated": "2026-12-20T21:28:10+00:00"
 }

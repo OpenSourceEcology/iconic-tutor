@@ -7,20 +7,20 @@
  "questions": [
   {
    "about": [
-    "s-d1456ced5e"
+    "s-086ed341bf"
    ],
    "field": "dimensions",
-   "id": "q-ad4d2c2ff2",
+   "id": "q-69e474c521",
    "kind": "confirm",
    "options": [],
-   "prompt": "The slide shows a 33 inch drain separation marked as center to center with a question mark. Is 33 inches the final number for the two bath 2 sinks?",
+   "prompt": "The Bathroom 2 double sink slide says 33 inches of drain separation is required. Is 33 inches the final number?",
    "state": "open",
    "why": "The slide marks it critical but unverified."
   },
   {
    "about": [
-    "s-74561c3cef",
-    "s-fec97f33e1"
+    "s-3ab4bb7221",
+    "s-a832be199e"
    ],
    "field": "parts",
    "id": "q-c5a1ca0222",
@@ -48,64 +48,50 @@
    "text": "Fixture drain finish connection. Scope: Defines final visible/accessible drain connection from the bathroom sink to the previously roughed DWV point, including trap and alignment as applicable. Boundary: excludes upstream fixture geometry and concealed DWV beyond the rough-in."
   },
   {
-   "field": "best_source",
-   "id": "s-9aca5a2abf",
-   "sources": [
-    {
-     "quote": "Kitchen and bath",
-     "sha256": "c78972120e4e3829001df417317661e6aa5f20ddda3c6c0628b4a0e447bb450f",
-     "title": "Bathroom Sink Drain Finish",
-     "url": "https://wiki.opensourceecology.org/wiki/Bathroom_Sink_Drain_Finish"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page points to the Build 4 kitchen and bath slide."
-  },
-  {
    "field": "dimensions",
-   "id": "s-21deba5124",
+   "id": "s-33287946a8",
    "sources": [
     {
-     "quote": "Kitchen drains are 1.5”, bath are 1.25”",
+     "quote": "Plumbing Assy 6: Sinks \n\nNotes:\nKitchen, Bath 1, Bath 2 are similar\nKitchen drains are 1.5”, bath are 1.25”",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Bath sink drains are 1.25 inch."
+   "text": "On the sinks slide, kitchen drains are 1.5 inch and bath sink drains are 1.25 inch."
   },
   {
    "field": "dimensions",
-   "id": "s-d1456ced5e",
+   "id": "s-086ed341bf",
    "sources": [
     {
-     "quote": "Street elbow to double sanitary tee for minimum vertical height\n33” drain separation required",
+     "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height\n33” drain separation required",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Drains from a street elbow into a double sanitary tee require 33 inches of drain separation."
+   "text": "For the Bathroom 2 double sink, 33 inches of drain separation is required."
   },
   {
    "field": "parameters",
-   "id": "s-74561c3cef",
+   "id": "s-9de5c33de1",
    "sources": [
     {
-     "quote": "+/- 8” sideways \n+/-6” up and down",
+     "quote": "Plumbing Assy 6: Sink Plumbing Design for Tolerancing\n\nDesign Requirement:\nKeeps max flexibility so it can be built at rough-in and allow 10” of play around a circle.\nPlay total: \n+/- 8” sideways \n+/-6” up and down",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Sink drains are designed for a total play of plus or minus 8 inches sideways and plus or minus 6 inches up and down."
+   "text": "The sink plumbing design requirement keeps flexibility so it can be built at rough-in, with total play of plus or minus 8 inches sideways and plus or minus 6 inches up and down."
   },
   {
    "field": "parts",
-   "id": "s-fec97f33e1",
+   "id": "s-3ab4bb7221",
    "sources": [
     {
      "quote": "Oversize bath sink to allow non-use of AAV if AHJ allows",
@@ -115,11 +101,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Bath sink drains oversize the sink to allow skipping an AAV if the authority having jurisdiction allows."
+   "text": "A note says to oversize the bath sink to allow non-use of an AAV if the authority having jurisdiction allows."
   },
   {
    "field": "why",
-   "id": "s-5e211f130f",
+   "id": "s-a832be199e",
    "sources": [
     {
      "quote": "To be safe, make accommodation for AAV in tub + 3 sinks, as we have risers at each bc our utility channel is low",
@@ -129,37 +115,37 @@
     }
    ],
    "status": "sourced",
-   "text": "An AAV accommodation is made for the tub and 3 sinks because each has a riser and the utility channel is low."
+   "text": "To be safe, make accommodation for an AAV at the tub and 3 sinks, as there are risers at each because the utility channel is low."
   },
   {
    "field": "dimensions",
-   "id": "s-2d10727abd",
+   "id": "s-4deb28f79d",
    "sources": [
     {
-     "quote": "Height of outlet is 8”, but that will be more like 9” due to rise",
+     "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height\n33” drain separation required\nHeight of outlet is 8”, but that will be more like 9” due to rise",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Outlet height is 8 inches, but will be more like 9 inches due to rise."
+   "text": "For the Bathroom 2 double sink, the height of the outlet is 8 inches, but will be more like 9 inches due to rise."
   },
   {
    "field": "parts",
-   "id": "s-25f5cf8e0b",
+   "id": "s-d8bc37392c",
    "sources": [
     {
-     "quote": "Street elbow to double sanitary tee for minimum vertical height",
+     "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The double sink uses a street elbow into a double sanitary tee for minimum vertical height."
+   "text": "The Bathroom 2 double sink uses a street elbow to a double sanitary tee for minimum vertical height."
   }
  ],
  "title": "Bathroom Sink Drain Finish",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

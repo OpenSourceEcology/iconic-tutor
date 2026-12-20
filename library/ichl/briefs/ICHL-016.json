@@ -8,10 +8,10 @@
   {
    "about": [],
    "field": "dimensions",
-   "id": "q-2ad2fc576a",
+   "id": "q-ea0189b951",
    "kind": "gap",
    "options": [],
-   "prompt": "The slide shows a 36 by 48 inch window but never gives the rough opening size. How much bigger than the window is the rough opening, in width and height?",
+   "prompt": "How much bigger than the window is the rough opening, in width and height?",
    "state": "open",
    "why": "The framing layout cannot be drawn without the rough opening."
   },
@@ -20,10 +20,10 @@
     "s-c9c6656cf6"
    ],
    "field": "parts",
-   "id": "q-36abd5b236",
+   "id": "q-6aa44bdca8",
    "kind": "confirm",
    "options": [],
-   "prompt": "The header example is for a 24 foot wide, single-story building. Does the same 2x6 single header rule hold for two-story modules, or is the header sized differently there?",
+   "prompt": "The header example is a single 2x6 in a 24 foot wide, single story building. Is the header sized differently for a two-story building?",
    "state": "open",
    "why": "The span table the slide relies on depends on the load above."
   },
@@ -33,10 +33,10 @@
     "s-9fc2105af2"
    ],
    "field": "parts",
-   "id": "q-ac1c7171a8",
+   "id": "q-9cdcdeb40b",
    "kind": "gap",
    "options": [],
-   "prompt": "The slide says to read header size and jack stud count from a header span table but does not give the table. Which table do we use, and what are the header sizes for our standard window widths?",
+   "prompt": "The slide says to read header size and jack studs from a header span table but does not give the table. What header and how many jack studs does each of our window widths get?",
    "state": "open",
    "why": "The cut list needs a definite header size for each window width."
   }
@@ -59,21 +59,21 @@
   },
   {
    "field": "best_source",
-   "id": "s-c1c6e468d5",
+   "id": "s-052fd8d8c2",
    "sources": [
     {
-     "quote": "Windows - [https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8/edit?slide=id.g3da6a598bf7_0_0",
+     "quote": "=Build Docs=\n*Walls - [https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8/edit?slide=id.g3d147f3ed58_0_59#slide=id.g3d147f3ed58_0_59]\n*Windows - [https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8/edit?slide=id.g3da6a598bf7_0_0",
      "sha256": "f85e594ae4e1ae63bce4fa4fae3c8f4d38c10f70e73225492c28aed5b0f3ac27",
      "title": "4 Framing",
      "url": "https://wiki.opensourceecology.org/wiki/4_Framing"
     }
    ],
    "status": "sourced",
-   "text": "The wiki Window Framing page only points to the Seed Eco-Home 4 Framing page, whose Windows link goes to the Iconic CAD Protocol deck."
+   "text": "The 4 Framing page lists, under Build Docs, a Windows link to the slide deck that documents window framing."
   },
   {
    "field": "variants",
-   "id": "s-ed9f4ddd21",
+   "id": "s-a26ed90d86",
    "sources": [
     {
      "quote": "Use 4’ wide modules, with height of 8, 9, 10’",
@@ -83,14 +83,14 @@
     }
    ],
    "status": "sourced",
-   "text": "Window wall modules are 4 feet wide and 8, 9 or 10 feet high."
+   "text": "Use 4 foot wide modules, with a height of 8, 9 or 10 feet."
   },
   {
    "field": "parts",
    "id": "s-58f1cb6c5f",
    "sources": [
     {
-     "quote": "Window has a header directly above rough opening",
+     "quote": "Window has a header directly above rough opening\nCripples are above header.",
      "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
      "title": "Iconic CAD Protocol",
      "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
@@ -171,31 +171,31 @@
   },
   {
    "field": "dimensions",
-   "id": "s-36a446ad0b",
+   "id": "s-a029d4e1d0",
    "sources": [
     {
-     "quote": "Use precut studs, but, actual height is ⅜” lower",
+     "quote": "Use precut studs, but, actual height is ⅜” lower \nIf full length studs are used, height is full and not ⅜” lower",
      "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
      "title": "Iconic CAD Protocol",
      "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
     }
    ],
    "status": "sourced",
-   "text": "Precut studs make the module actual height 3/8 inch lower than nominal; full length studs give full height."
+   "text": "Use precut studs, but the actual height is then 3/8 inch lower; with full length studs the height is full."
   },
   {
    "field": "joints",
-   "id": "s-c7cd05af5a",
+   "id": "s-70601e4b7a",
    "sources": [
     {
-     "quote": "ignore advanced framing because this requires more explaining to code officials.",
+     "quote": "Use double top plate - \nignore advanced framing because this requires more explaining to code officials.",
      "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
      "title": "Iconic CAD Protocol",
      "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
     }
    ],
    "status": "sourced",
-   "text": "The wall uses a double top plate and does not use advanced framing, because advanced framing needs more explaining to code officials."
+   "text": "Use a double top plate and ignore advanced framing, because advanced framing requires more explaining to code officials."
   },
   {
    "field": "joints",
@@ -213,5 +213,5 @@
   }
  ],
  "title": "Window Framing",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

@@ -8,33 +8,33 @@
   {
    "about": [
     "s-4f22d21eb4",
-    "s-39dbf4156a"
+    "s-626f5fc795"
    ],
    "field": "sequence",
-   "id": "q-3b08d7af73",
+   "id": "q-2dd02ba991",
    "kind": "conflict",
    "options": [],
-   "prompt": "The wiki says build wall cabinets first to protect the floor cabinets. The Build 8 deck does base cabinets and butcher block first and the cabinets above sink and stove afterwards. Which order do we teach?",
+   "prompt": "The wiki says to start with wall cabinets so you don't damage the floor cabinets, but one procedure finishes the countertop first and does the cabinets above the sink and stove after. Which order do we teach?",
    "state": "open",
    "why": "The build order and what protects the floor cabinets depend on it."
   },
   {
    "about": [],
    "field": "parts",
-   "id": "q-1163178866",
+   "id": "q-1142baab14",
    "kind": "gap",
    "options": [],
-   "prompt": "Are the cabinet boxes bought or built, and from what? The slides give a vBOM from Menards but no box stock or thickness.",
+   "prompt": "Are the cabinet boxes bought or built, and if built, from what stock?",
    "state": "open",
    "why": "The parts list and cut list cannot start without it."
   },
   {
    "about": [],
    "field": "variants",
-   "id": "q-21a3ffbbe4",
+   "id": "q-3089dc17e0",
    "kind": "gap",
    "options": [],
-   "prompt": "Which cabinet runs do we build: the kitchen run of five base cabinets, the water heater cabinet, and the above-cooktop cabinet? Are there other layouts?",
+   "prompt": "Besides the numbered kitchen cabinet run in the cheatsheet, which other cabinet layouts need documenting?",
    "state": "open",
    "why": "Only one kitchen layout appears in the slides."
   }
@@ -57,7 +57,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-ee239c672a",
+   "id": "s-2f8715493e",
    "sources": [
     {
      "quote": "Cabinet Build Cheatsheet",
@@ -67,7 +67,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page names the Cabinet Build Cheatsheet and the base cabinets build procedure as the build docs."
+   "text": "The wiki page links a Cabinet Build Cheatsheet."
   },
   {
    "field": "sequence",
@@ -85,21 +85,21 @@
   },
   {
    "field": "sequence",
-   "id": "s-39dbf4156a",
+   "id": "s-626f5fc795",
    "sources": [
     {
-     "quote": "Do cabinet above sink.",
+     "quote": "Attach countertop\nFinish other cabinet.\nFine Finish the countertops\nSand\nButcher block oil\nDo cabinet above sink.\nDo cabinet above stove.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The Build 8 procedure installs butcher block and base cabinets first and the cabinets above the sink and stove after."
+   "text": "In one procedure the countertop is attached, finished, sanded and oiled before the cabinets above the sink and stove are done."
   },
   {
    "field": "dimensions",
-   "id": "s-b4771546d3",
+   "id": "s-5993b5fa30",
    "sources": [
     {
      "quote": "Measure cabinets, verify 34.5”",
@@ -109,21 +109,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Base cabinets must measure 34.5 inches high."
+   "text": "Cabinet alignment starts by measuring the cabinets to verify 34.5 inches."
   },
   {
    "field": "checks",
-   "id": "s-78b697988e",
+   "id": "s-bc99598226",
    "sources": [
     {
-     "quote": "Place shims at cabinet bottom locations as needed  everywhere so that there is 34.5” above shims everywhere",
+     "quote": "Shoot laser around 34.5”+ whatever unevenness of floor is: ________-___\nMeasure everywhere the laser shoots, next to wall and front, to verify that lowest height to floor is 34.5”\nPlace shims at cabinet bottom locations as needed  everywhere so that there is 34.5” above shims everywhere",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "A laser is shot around the room at 34.5 inches plus floor unevenness, and shims are set so there is 34.5 inches above them everywhere."
+   "text": "Shoot a laser around at 34.5 inches plus whatever the floor unevenness is, then place shims at cabinet bottom locations so there is 34.5 inches above the shims everywhere."
   },
   {
    "field": "dimensions",
@@ -183,7 +183,7 @@
   },
   {
    "field": "joints",
-   "id": "s-2fce4b50ed",
+   "id": "s-c2d9da910d",
    "sources": [
     {
      "quote": "Attach 8 corner brackets of cabinets to butcher block.",
@@ -193,7 +193,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The butcher block is fixed to the cabinets with corner brackets."
+   "text": "Attach 8 corner brackets from the cabinets to the butcher block."
   },
   {
    "field": "mistakes",
@@ -211,19 +211,19 @@
   },
   {
    "field": "neighbors",
-   "id": "s-a2872f913f",
+   "id": "s-43f85000a1",
    "sources": [
     {
-     "quote": "Dry fit dish-washer",
+     "quote": "Get space 5 correct \nDry fit dish-washer\nGet space 6 correct",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The dishwasher is dry fitted to set the space beside it."
+   "text": "Between getting space 5 and space 6 correct, the dishwasher is dry fitted."
   }
  ],
  "title": "Kitchen Cabinets",
- "updated": "2026-12-20T21:02:16+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

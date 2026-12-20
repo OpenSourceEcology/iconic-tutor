@@ -37,54 +37,54 @@
  "questions": [
   {
    "about": [
-    "s-090d792cfe",
-    "s-7779e99646"
+    "s-286bbbde66",
+    "s-3d156938f3"
    ],
    "field": "cuts",
-   "id": "q-0aa18bc809",
+   "id": "q-d33f9fd59c",
    "kind": "conflict",
    "options": [],
-   "prompt": "The older Iconic CAD protocol says to sheathe 9 and 10 foot walls with slices of 8 foot OSB plus a scab, because taller sheets cost disproportionately more. The new wall compiler spec uses a single 9 foot sheet up to 108 inches. Which one do we build?",
+   "prompt": "The Iconic CAD Protocol deck sheathes 9 and 10 foot walls with slices of 8 foot OSB plus a scab, since taller sheets cost disproportionately more; the Wall Module Specification uses a single 9 foot sheet up to 108 inches. Which should new walls follow?",
    "state": "open",
    "why": "It changes the OSB cut list, the joint detail and whether a stapled scab appears in every tall panel."
   },
   {
    "about": [
-    "s-776def3b5e"
+    "s-d0d84e8b18"
    ],
    "field": "joints",
-   "id": "q-9879785fba",
+   "id": "q-5b8453a409",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the stapled OSB doubling at sheet joints, with 1 inch crown staples instead of 2x blocking, now the standard for walls, floors and roof panels alike? If so, what staple spacing or count goes on the drawing?",
+   "prompt": "Is stapled OSB doubling at sheet joints, with 1 inch crown staples instead of 2x blocking, the standard for all panels? If so, what staple spacing goes on the drawing?",
    "state": "open",
    "why": "It removes blocking from every panel's cut list and adds a staple schedule to the connections."
   },
   {
    "about": [
     "s-606c077ee4",
-    "s-633a67bdf8"
+    "s-90ac267c06"
    ],
    "field": "why",
-   "id": "q-eef1306b3a",
+   "id": "q-a266de8e07",
    "kind": "conflict",
    "options": [],
-   "prompt": "Your December deck says OSE trusses cost 3 times less than joists and 6 times less than off-the-shelf I-joists; the Truss Design page says 8 times better than industry standard. Which figure should the rationale carry?",
+   "prompt": "The module specification deck says OSE trusses cost 3 times less than joists and 6 times less than off-the-shelf I-joists; the Truss Design page says 8 times better than industry standards. Which figure should we quote?",
    "state": "open",
    "why": "The design rationale for every platform and roof quotes this number."
   },
   {
    "about": [
     "s-5a0175188a",
-    "s-f8a8b8db6d"
+    "s-ab393980da"
    ],
    "field": "parts",
-   "id": "q-f6d310c9c5",
+   "id": "q-216bbb4bff",
    "kind": "conflict",
    "options": [],
-   "prompt": "The Truss Design page uses a half-inch OSB web; the truss schema says 7/16 inch. Which web thickness is current?",
+   "prompt": "The Truss Design calculations use a half-inch OSB web; the Truss Schema deck says 7/16 inch. Which should new trusses use?",
    "state": "open",
-   "why": "Web thickness sets the stock, the scab material and the shear figures the trusses were checked against."
+   "why": "Web thickness sets the stock and the shear figures the trusses were checked against."
   }
  ],
  "registry_revision": null,
@@ -119,17 +119,17 @@
   },
   {
    "field": "why",
-   "id": "s-d4b236a85d",
+   "id": "s-d8d2e45e79",
    "sources": [
     {
-     "quote": "Organization is by structural design (roof and deck are the same), not by part of the house - which facilitates integrated design across house systems.",
+     "quote": "Includes structural lumber + structural sheathing. Organization is by structural design (roof and deck are the same), not by part of the house - which facilitates integrated design across house systems.",
      "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
      "title": "Iconic CAD Module Specification",
      "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
     }
    ],
    "status": "sourced",
-   "text": "The structure library is organized by structural design, so a roof and a deck count as the same module, not by part of the house."
+   "text": "Structure modules include structural lumber and sheathing and are organized by structural design (roof and deck are the same), not by part of the house, which helps integrated design across house systems."
   },
   {
    "field": "what",
@@ -175,73 +175,73 @@
   },
   {
    "field": "parameters",
-   "id": "s-fefafbee8f",
+   "id": "s-4749647c05",
    "sources": [
     {
-     "quote": "Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
+     "quote": "The Wall and Truss Module\n4 ft × 8 ft wall\nTaller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
      "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
      "title": "Iconic CAD Module Specification",
      "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
     }
    ],
    "status": "sourced",
-   "text": "Making the 4 ft wall taller and moving studs to 16 in on center turns it into a 14 ft hangar wall, still 4 ft wide."
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide."
   },
   {
    "field": "parameters",
-   "id": "s-7ec9baf3c4",
+   "id": "s-50a58e6d03",
    "sources": [
     {
-     "quote": "Horizontal 24 OC and with 2x12 instead of 2x6 and it becomes the second  floor spanning 16’",
+     "quote": "4 ft × 8 ft wall\nHorizontal 24 OC and with 2x12 instead of 2x6 and it becomes the second  floor spanning 16’",
      "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
      "title": "Iconic CAD Module Specification",
      "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
     }
    ],
    "status": "sourced",
-   "text": "Laid horizontal at 24 in on center with 2x12 instead of 2x6, the wall module becomes the second floor spanning 16 ft."
+   "text": "Laid horizontal at 24 in on center with 2x12 instead of 2x6, the 4 ft x 8 ft wall module becomes the second floor spanning 16 ft."
   },
   {
    "field": "parameters",
-   "id": "s-2a2da0eeef",
+   "id": "s-00f99abec6",
    "sources": [
     {
-     "quote": "Replace studs with trusses and you have a 52’wide roof for hangar",
+     "quote": "4 ft × 8 ft wall\nReplace studs with trusses and you have a 52’wide roof for hangar",
      "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
      "title": "Iconic CAD Module Specification",
      "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
     }
    ],
    "status": "sourced",
-   "text": "Replacing the studs with trusses turns the module into the 52 ft wide hangar roof."
+   "text": "Replacing the studs of the 4 ft x 8 ft wall module with trusses gives a 52 ft wide roof for a hangar."
   },
   {
    "field": "parameters",
-   "id": "s-0f7ad07021",
+   "id": "s-4af7566903",
    "sources": [
     {
-     "quote": "Type of lumber: 2x2, 2x3, 2x4, 2x6, 2x8, 2x10, 2x12\nOn Center Spacing - 16”, 24”",
+     "quote": "Periodic Table of the Walls\n2\nType of lumber: 2x2, 2x3, 2x4, 2x6, 2x8, 2x10, 2x12\nOn Center Spacing - 16”, 24”",
      "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
      "title": "Iconic CAD Protocol",
      "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
     }
    ],
    "status": "sourced",
-   "text": "The wall icon allows lumber from 2x2 to 2x12 and on-center spacing of 16 or 24 in."
+   "text": "The Periodic Table of the Walls lists lumber types from 2x2 to 2x12 and on-center spacing of 16 or 24 in."
   },
   {
    "field": "joints",
-   "id": "s-919a6b61f1",
+   "id": "s-870f2f3b15",
    "sources": [
     {
-     "quote": "Schedules - 6/12 for sheathing (floor, exterior, roof);",
+     "quote": "Post-Framing - nail off everything. Schedules - 6/12 for sheathing (floor, exterior, roof);",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Sheathing on floors, exterior walls and roofs is nailed on a 6/12 schedule."
+   "text": "After framing, sheathing on floors, exterior walls and roofs is nailed off on a 6/12 schedule."
   },
   {
    "field": "joints",
@@ -273,17 +273,17 @@
   },
   {
    "field": "joints",
-   "id": "s-776def3b5e",
+   "id": "s-d0d84e8b18",
    "sources": [
     {
-     "quote": "a 1” crown 16 gauge crown stapler is the magical solution - allowing you, for example, to double up unsupported 7/16” OSB by using 1” long 1” crown staples - effectively removing need for blocking at OSB joints.",
+     "quote": "Unsupported OSB Technique  - it turns out that insteas of 2x blocking, a 1” crown 16 gauge crown stapler is the magical solution - allowing you, for example, to double up unsupported 7/16” OSB by using 1” long 1” crown staples - effectively removing need for blocking at OSB joints.",
      "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
      "title": "Iconic CAD Module Specification",
      "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
     }
    ],
    "status": "sourced",
-   "text": "A 16 gauge stapler with 1 in crown staples lets unsupported 7/16 in OSB be doubled up at joints, removing the need for 2x blocking there."
+   "text": "Instead of 2x blocking, a 1 in crown 16 gauge stapler lets you, for example, double up unsupported 7/16 in OSB with 1 in long, 1 in crown staples, removing the need for blocking at OSB joints."
   },
   {
    "field": "why",
@@ -301,17 +301,17 @@
   },
   {
    "field": "why",
-   "id": "s-633a67bdf8",
+   "id": "s-90ac267c06",
    "sources": [
     {
-     "quote": "which have geometry unsuitable for end to end overlap. '''This results in 8x cost improvement compared to industry standards.'''",
+     "quote": "The bottom line is '''4x lower material cost''' and '''2x material use efficiency''' improvement due to 24\" on center spacing instead of the typical case of i-joists, which have geometry unsuitable for end to end overlap. '''This results in 8x cost improvement compared to industry standards.'''",
      "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
      "title": "Truss Design",
      "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
     }
    ],
    "status": "sourced",
-   "text": "The Truss Design page puts the saving at 8x compared with industry standards."
+   "text": "The Truss Design page claims 4x lower material cost and 2x material use efficiency from 24 in on-center spacing instead of I-joists, giving an 8x cost improvement over industry standards."
   },
   {
    "field": "parts",
@@ -329,7 +329,7 @@
   },
   {
    "field": "parts",
-   "id": "s-f8a8b8db6d",
+   "id": "s-ab393980da",
    "sources": [
     {
      "quote": "Truss consists of 7/16” OSB web, and two 2x4 pieces of lumber on top and bottom of the OSB to one side attached to the OSB",
@@ -339,7 +339,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The truss schema specifies a 7/16 in OSB web with a 2x4 on top and bottom, both on one side of the OSB."
+   "text": "The Truss Schema deck specifies a 7/16 in OSB web with a 2x4 on top and bottom, both on one side of the OSB."
   },
   {
    "field": "parts",
@@ -357,31 +357,31 @@
   },
   {
    "field": "cuts",
-   "id": "s-090d792cfe",
+   "id": "s-286bbbde66",
    "sources": [
     {
-     "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’",
+     "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat)\nThis means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)",
      "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
      "title": "Iconic CAD Protocol",
      "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
     }
    ],
    "status": "sourced",
-   "text": "The older protocol makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 ft and taller wall modules, because price rises nonlinearly above 8 ft."
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side."
   },
   {
    "field": "cuts",
-   "id": "s-7779e99646",
+   "id": "s-3d156938f3",
    "sources": [
     {
-     "quote": "If module.height_in <= 108\": use a single 9' sheet (cut to height)",
+     "quote": "Height sourcing policy:\n* If module.height_in <= 108\": use a single 9' sheet (cut to height)",
      "sha256": "53779b0bd0ebd88df27e2d7ee237313bd8d4564414d6b0e0db6d35d79dbce5b3",
      "title": "Wall Module Specification",
      "url": "https://wiki.opensourceecology.org/wiki/Wall_Module_Specification"
     }
    ],
    "status": "sourced",
-   "text": "The wall compiler spec sheathes a wall up to 108 in tall with a single 9 ft sheet cut to height."
+   "text": "The Wall Module Specification's height sourcing policy uses a single 9 ft sheet, cut to height, for a module up to 108 in tall."
   },
   {
    "field": "cuts",
@@ -413,35 +413,35 @@
   },
   {
    "field": "dimensions",
-   "id": "s-b1d20efc5d",
+   "id": "s-b686796357",
    "sources": [
     {
-     "quote": "This way, the roof size is exactly a multiple of 2' so that standard plywood can be attached to the top, where plywood is in multiples of 2'.",
+     "quote": "Such that the end of the  last truss ends at a multiple of 2'. This way, the roof size is exactly a multiple of 2' so that standard plywood can be attached to the top, where plywood is in multiples of 2'.",
      "sha256": "a9bec5c3d228e547037dfcbde1a5ecaad1494c6d265276d87f1a158be5deaf77",
      "title": "Truss Schema",
      "url": "https://wiki.opensourceecology.org/wiki/Truss_Schema"
     }
    ],
    "status": "sourced",
-   "text": "Trusses are laid out so the overall roof length is an exact multiple of 2 ft, matching standard sheet sizes."
+   "text": "In the truss schema, trusses are placed truly 2 ft on center so the last truss ends at a multiple of 2 ft and the roof size is an exact multiple of 2 ft, so standard plywood fits on top."
   },
   {
    "field": "tools",
-   "id": "s-84605102fe",
+   "id": "s-d1f2620d41",
    "sources": [
     {
-     "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples.",
+     "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples. This saves time so you have all guns available, never needing to connect and disconnect tools.",
      "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
      "title": "Detailed 24' Truss Production Instructions",
      "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
     }
    ],
    "status": "sourced",
-   "text": "For panel and truss production, one air hose with a triple divider feeds three guns at once: 2-3/8 in nails, 3 in nails and staples."
+   "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected."
   },
   {
    "field": "tools",
-   "id": "s-7a11e60e4e",
+   "id": "s-7ba9a9cc16",
    "sources": [
     {
      "quote": "No slowdown on rapid fire at 2 [[nps]] for nails and 4 [[sps]] on staples - key is using bump mode on guns. Otherwise you are adding 4x the time on single shot mode.",
@@ -451,35 +451,35 @@
     }
    ],
    "status": "sourced",
-   "text": "Nail and staple guns run in bump mode; single-shot mode takes about 4x the time."
+   "text": "In truss production the key is bump mode on the nail and staple guns; single shot mode adds 4x the time."
   },
   {
    "field": "tools",
-   "id": "s-ebde3ec512",
+   "id": "s-a5c574c4c9",
    "sources": [
     {
-     "quote": "Use jig to hold bottom & left members + get on center spacing",
+     "quote": "Custom module. \n\nConnect 2x8 to top plate first. \n\nUse jig to hold bottom & left members + get on center spacing",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "A jig holds the bottom and left members and sets the on-center spacing."
+   "text": "For a custom wall module in Build 6, a jig holds the bottom and left members and gets the on-center spacing."
   },
   {
    "field": "tools",
-   "id": "s-aee7da3d3f",
+   "id": "s-eda89ad180",
    "sources": [
     {
-     "quote": "Measuring is eliminated, cutting only is required. 8 cuts take 2 minutes.",
+     "quote": "Interior Modules - Jig v1\n\n\nAbout 33. Number of parts: 12 per module, 16 for door module.with 4 verticals. Measuring is eliminated, cutting only is required. 8 cuts take 2 minutes.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "With the module jig, measuring is eliminated and only cutting remains."
+   "text": "With the interior modules jig v1, measuring is eliminated and only cutting is required; 8 cuts take 2 minutes."
   },
   {
    "field": "icon",
@@ -497,24 +497,24 @@
   },
   {
    "field": "icon",
-   "id": "s-3753faeb55",
+   "id": "s-5125ee6430",
    "sources": [
     {
-     "quote": "Darken whichever side the wall corresponds to E, W, N, S.",
+     "quote": "Windows \nDarken whichever side the wall corresponds to E, W, N, S.",
      "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
      "title": "Iconic CAD Protocol",
      "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
     }
    ],
    "status": "sourced",
-   "text": "The wall icon darkens the side that faces E, W, N or S."
+   "text": "On the Windows icon slide, the icon darkens whichever side the wall corresponds to: E, W, N or S."
   },
   {
    "field": "icon",
    "id": "s-a7ca6ecf9c",
    "sources": [
     {
-     "quote": "Darken right side for right-facing truss, and left side for left-facing",
+     "quote": "Truss Icon Specification\nDarken right side for right-facing truss, and left side for left-facing",
      "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
      "title": "Truss Schema",
      "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
@@ -528,7 +528,7 @@
    "id": "s-a62d4c3539",
    "sources": [
     {
-     "quote": "Icon is 64 pixels large. Thick border around icon, 4 point wide border - but border is an outline only.",
+     "quote": "Wall Icon Specification\nBoundary:\nIcon is 64 pixels large. Thick border around icon, 4 point wide border - but border is an outline only.",
      "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
      "title": "Iconic CAD Protocol",
      "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
@@ -553,5 +553,5 @@
   }
  ],
  "title": "Light-frame panels, platforms and trusses",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:04+00:00"
 }

@@ -7,7 +7,7 @@
  "questions": [
   {
    "about": [
-    "s-f4a6010daf"
+    "s-33352b7758"
    ],
    "field": "dimensions",
    "id": "q-823cd32731",
@@ -15,19 +15,20 @@
    "options": [],
    "prompt": "What J-channel size do we use for the siding we install?",
    "state": "open",
-   "why": "The slides only guess at 3/4 or 5/8 inch from a web forum, with no decision."
+   "why": "The slide weighs 3/4 or 5/8 inch from a web forum, with no decision."
   },
   {
    "about": [
-    "s-2651399c76"
+    "s-de426a2a42",
+    "s-4685ddd240"
    ],
    "field": "mistakes",
-   "id": "q-955c396097",
+   "id": "q-756f563f07",
    "kind": "confirm",
    "options": [],
-   "prompt": "The author doubts the official method of cutting the back of the J-channel and left the back uncut. Which method do we teach?",
+   "prompt": "The slide's author cut only the front of the J-channel, not the back, and questions the official method. Which method do we teach?",
    "state": "open",
-   "why": "The slide says the official method works only because the bulge is hidden."
+   "why": "One overlap is shown as a leak point, and the author's own method leaves a bulge on the back."
   }
  ],
  "registry_revision": 339153,
@@ -62,7 +63,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-f4a6010daf",
+   "id": "s-33352b7758",
    "sources": [
     {
      "quote": "J-channel sizing. Quora sez - ¾” good for ½” siding, or same nominal, but definitely ⅛” gap so ideal is ⅝” for ½” siding?",
@@ -72,11 +73,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The sizing for J-channel on 1/2 inch siding is open: 3/4 inch is said to be fine, but 5/8 inch is guessed ideal."
+   "text": "J-channel sizing is not settled: a forum says 3/4 inch is good for 1/2 inch siding, or same nominal, but with a definite 1/8 inch gap the ideal may be 5/8 inch for 1/2 inch siding."
   },
   {
    "field": "joints",
-   "id": "s-f3a8e8b356",
+   "id": "s-8fb60e6ca7",
    "sources": [
     {
      "quote": "Add the J-Channel. Attach with 1” deck screws or pole barn screws, water seal with caulk",
@@ -86,21 +87,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Window J-channel is fixed with 1 inch deck screws or pole barn screws and sealed with caulk."
+   "text": "In one trim frame build sequence, the J-channel is attached with 1 inch deck screws or pole barn screws and water sealed with caulk."
   },
   {
    "field": "joints",
-   "id": "s-16975eac95",
+   "id": "s-2102222e34",
    "sources": [
     {
-     "quote": "Use 1.5” screws into the treated lumber, towards front of J-channel away from water",
+     "quote": "Integrated Trim Assembly\nBuild Sequence:\nCut [1] 36”, [2] 63.5”, [1] 43” from 1x4\nCut [1] 36”, [2] 61.5”, [1] 39” from treated\nConnect 1x1.5 together\nScrew 1x4 to underlying 1x1.5. If needed use trim screws to connect \nCaulk the holes and cover with sealer\nAdd j-channel on 3 sides, not the bottom. Use 1.5” screws into the treated lumber, towards front of J-channel away from water",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "On the integrated trim assembly, J-channel goes on three sides, held by 1.5 inch screws driven toward the front, away from water."
+   "text": "On the integrated trim assembly, J-channel goes on 3 sides, not the bottom, with 1.5 inch screws into the treated lumber, toward the front of the J-channel away from water."
   },
   {
    "field": "variants",
@@ -132,33 +133,47 @@
   },
   {
    "field": "mistakes",
-   "id": "s-2651399c76",
+   "id": "s-de426a2a42",
    "sources": [
     {
-     "quote": "This is a leak point for any water that gets behind the siding and runs down the back of the j -channel.",
+     "quote": "If overlap like this:\n\nIf overlap like this:\nThis is a leak point for any water that gets behind the siding and runs down the back of the j -channel.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Where the cut J-channel overlaps wrongly, water behind the siding running down the back of the J-channel can leak."
+   "text": "One of the J-channel overlaps shown is a leak point for any water that gets behind the siding and runs down the back of the J-channel."
   },
   {
    "field": "neighbors",
-   "id": "s-2a1cfed8ab",
+   "id": "s-e1c82b6a9b",
    "sources": [
     {
-     "quote": "Just perforate j-chan at bottom so water could leak out to drip cap, otherwise water goes to end of j-chan where it can infiltrate into house.",
+     "quote": "Roof metal on canopy\nJ-channel diverts water to sides and into drip cap.\nJ-chan is used to hold vinyl and leak water from the bottom onto the drip cap!\nDrip Cap\nNot! Just perforate j-chan at bottom so water could leak out to drip cap, otherwise water goes to end of j-chan where it can infiltrate into house.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "At the canopy, the bottom of the J-channel is perforated so water drains onto the drip cap instead of reaching the end."
+   "text": "At the canopy, rather than relying on the J-channel to divert water to the sides, the J-channel is just perforated at the bottom so water can leak out to the drip cap; otherwise water goes to the end of the J-channel where it can infiltrate the house."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-4685ddd240",
+   "sources": [
+    {
+     "quote": "Ideal would be to not cut the back of the j-chan, only front. I did that. Works if hidden. A bulge is on the back, but it it not seen thus I question this official method.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The slide's author cut only the front of the J-channel, not the back; it works if hidden, but a bulge forms on the back, and he questions the official method."
   }
  ],
  "title": "J-Channel",
- "updated": "2026-12-20T21:02:20+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

@@ -7,27 +7,28 @@
  "questions": [
   {
    "about": [
-    "s-e90ce8fc98",
-    "s-4897f2964a"
+    "s-ac19cf9466",
+    "s-0d00f7604c",
+    "s-9b0418e342"
    ],
    "field": "dimensions",
-   "id": "q-c5d336f80a",
-   "kind": "conflict",
+   "id": "q-8267888452",
+   "kind": "gap",
    "options": [],
-   "prompt": "One slide says the vanity overhangs not at all. Others say the top hangs 1/2 inch over the right side and sits 1/2 inch off the back wall, both with a question mark. Which is right?",
+   "prompt": "One slide says the vanity overhangs not at all; two others ask whether the top hangs half an inch over the right side, or sits half an inch off the back wall. Where does the vanity top sit on the cabinet?",
    "state": "open",
    "why": "The countertop size and cabinet interface depend on it."
   },
   {
    "about": [
-    "s-8b4e4c6737",
+    "s-b71fedb1b0",
     "s-c63ffc7e4b"
    ],
    "field": "variants",
-   "id": "q-5b2645928f",
+   "id": "q-41c760c94e",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the double vanity 61 inches and the single 49 inches, or do other widths exist?",
+   "prompt": "The sources show a 49 inch and a 61 inch bath cabinet. Are those the only two widths?",
    "state": "open",
    "why": "Only two sizes appear."
   }
@@ -49,36 +50,22 @@
    "text": "Millwork assembly. Scope: Defines bathroom vanity/cabinet assemblies, mounting, storage geometry, and sink/counter interfaces. Boundary: excludes the sink fixture, plumbing rough-in, mirror, and unrelated bathroom accessories."
   },
   {
-   "field": "best_source",
-   "id": "s-49d680061f",
-   "sources": [
-    {
-     "quote": "Bath cabinet cheatsheet",
-     "sha256": "dbbd1a6053b6f3786979866882b6d898c74f8b06de447aa80ba194580aa2171f",
-     "title": "35 Bathroom Cabinets",
-     "url": "https://wiki.opensourceecology.org/wiki/35_Bathroom_Cabinets"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page names the Bath cabinet cheatsheet and vanity installation slides in Build 8."
-  },
-  {
    "field": "parts",
-   "id": "s-6ded43f860",
+   "id": "s-1250ef01c0",
    "sources": [
     {
-     "quote": "Build the floor assembly consisting of edge glued pine and three runners underneath cut to a precise dimension.",
+     "quote": "Base. Build the floor assembly consisting of edge glued pine and three runners underneath cut to a precise dimension. Sand and Wax.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The base is edge-glued pine with three runners underneath."
+   "text": "The base is a floor assembly of edge glued pine with three runners underneath cut to a precise dimension, sanded and waxed."
   },
   {
    "field": "parts",
-   "id": "s-20095de317",
+   "id": "s-0d7d577105",
    "sources": [
     {
      "quote": "Make edge glued side with precisely cut oak veneer pinned + glued.",
@@ -88,14 +75,14 @@
     }
    ],
    "status": "sourced",
-   "text": "The sides are edge-glued stock with precisely cut oak veneer pinned and glued."
+   "text": "The side is edge glued, with precisely cut oak veneer pinned and glued."
   },
   {
    "field": "parts",
    "id": "s-6997f8e335",
    "sources": [
     {
-     "quote": "Take 6 oak pieces and assemble the front frame which is essentially a frame with a vertical in the middle of it.",
+     "quote": "Take 6 oak pieces and assemble the front frame which is essentially a frame with a vertical in the middle of it. It is oad bearing down the middle.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
@@ -120,21 +107,21 @@
   },
   {
    "field": "joints",
-   "id": "s-011fdb0557",
+   "id": "s-01977aaf9d",
    "sources": [
     {
-     "quote": "connect all of them using corner brackets.",
+     "quote": "Assemble. Put in the bottom, put in the side and put in the front and add the cleat on the left hand side connect all of them using corner brackets.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Bottom, side, front and cleat are connected with corner brackets."
+   "text": "In assembly, the bottom, side, front and the cleat on the left hand side are put in and connected using corner brackets."
   },
   {
    "field": "dimensions",
-   "id": "s-8b4e4c6737",
+   "id": "s-b71fedb1b0",
    "sources": [
     {
      "quote": "Verify cabinet is 49”",
@@ -144,35 +131,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The first cabinet is checked to be 49 inches wide."
+   "text": "A tech drawing note says to verify the cabinet is 49 inches."
   },
   {
    "field": "dimensions",
-   "id": "s-378ce03979",
+   "id": "s-1b4aa36a62",
    "sources": [
     {
-     "quote": "Drain is 10-⅜” from back wall. Drain is 7.5” below vanity surface",
+     "quote": "Floor 2: Tee on floor 2. Drain is 10-⅜” from back wall. Drain is 7.5” below vanity surface (not top of backsplash).",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "On the second floor the drain is 7.5 inches below the vanity surface and 10-3/8 inches from the back wall."
-  },
-  {
-   "field": "checks",
-   "id": "s-9e15444789",
-   "sources": [
-    {
-     "quote": "QC height - 5” + 34” + 5” above vanity = 44” - even with top of electrical box. 42” on first floor.",
-     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
-     "title": "Build 8 - Cabinets + Stairs + Floor",
-     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
-    }
-   ],
-   "status": "sourced",
-   "text": "The mirror is mounted 44 inches high on the second floor and 42 inches on the first floor."
+   "text": "On floor 2 the drain is 10-3/8 inches from the back wall and 7.5 inches below the vanity surface (not the top of the backsplash)."
   },
   {
    "field": "sequence",
@@ -204,47 +177,61 @@
   },
   {
    "field": "function",
-   "id": "s-e90ce8fc98",
+   "id": "s-b61b16ece9",
    "sources": [
     {
-     "quote": "Wax, don’t stain.",
+     "quote": "Base Tech Drawing\n\n\nUses 24” edge glued stock\nWax, don’t stain.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The base is waxed and not stained."
+   "text": "The base tech drawing uses 24 inch edge glued stock, waxed, not stained."
   },
   {
    "field": "dimensions",
-   "id": "s-4897f2964a",
+   "id": "s-ac19cf9466",
    "sources": [
     {
-     "quote": "Vanity overhangs not at all.",
+     "quote": "Mount on vanity cabinet and let dry.\nVanity overhangs not at all.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "One slide says the vanity top overhangs the cabinet not at all."
+   "text": "The vanity installation procedure mounts the sink on the vanity cabinet and says the vanity overhangs not at all."
   },
   {
    "field": "dimensions",
-   "id": "s-6715d65271",
+   "id": "s-0d00f7604c",
    "sources": [
     {
-     "quote": "Vanity top hangs ½” over the right side of cabinet?",
+     "quote": "Bath Cabinet 2 - Front Face\nVanity top hangs ½” over the right side of cabinet?",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Another slide says the vanity top hangs 1/2 inch over the right side of the cabinet, with a question mark."
+   "text": "On the Bath Cabinet 2 front face slide, the vanity top hangs 1/2 inch over the right side of the cabinet, with a question mark."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9b0418e342",
+   "sources": [
+    {
+     "quote": "Countertop. Attach the faucet to the countertop and then install the countertop with silicone\nCountertop even with right edge, but away from back wall by ½”?",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bath cabinet cheatsheet has the countertop even with the right edge but 1/2 inch away from the back wall, with a question mark."
   }
  ],
  "title": "Bathroom Cabinets",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

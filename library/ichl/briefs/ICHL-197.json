@@ -20,12 +20,12 @@
     "s-e5063057ce"
    ],
    "field": "dimensions",
-   "id": "q-351ad6d3e8",
+   "id": "q-aaf04baf99",
    "kind": "confirm",
    "options": [],
-   "prompt": "The deck gives a 3.5 inch top nosing and a 1.25 inch overhang on treads. Which of these do we draw for the top step?",
+   "prompt": "The top stair detail gives a 3.5 inch top nosing and a maximum nosing overhang of 1.5 inches. What overhang do we draw on the treads?",
    "state": "open",
-   "why": "They appear on the same step."
+   "why": "Only a maximum is given."
   }
  ],
  "registry_revision": 339153,
@@ -43,20 +43,6 @@
    ],
    "status": "sourced",
    "text": "Stair finish assembly. Scope: Defines visible finish layers on stair treads/risers/stringer edges as applicable. Boundary: excludes primary stair structure, handrail, and landing structure."
-  },
-  {
-   "field": "best_source",
-   "id": "s-28d3867144",
-   "sources": [
-    {
-     "quote": "Finish polyurethane coat - 4x minimum",
-     "sha256": "81df54818a8252e0b8f22005e0df62d55dd5f56207ae9eaa3ce94714ddcccbf6",
-     "title": "Stair Finish",
-     "url": "https://wiki.opensourceecology.org/wiki/Stair_Finish"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Stair Finish wiki page lists build slides for polyurethane, the top transition strip, riser and tread finishing, and the tread gauge."
   },
   {
    "field": "materials",
@@ -88,7 +74,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-eb8a9b0b64",
+   "id": "s-dcad2f85e3",
    "sources": [
     {
      "quote": "3 deg bevel on riser top to put adhesive into",
@@ -98,7 +84,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A 3 degree bevel on the riser top holds the adhesive."
+   "text": "There is a 3 degree bevel on the riser top to put adhesive into."
   },
   {
    "field": "joints",
@@ -130,7 +116,7 @@
   },
   {
    "field": "tools",
-   "id": "s-1b16706d0f",
+   "id": "s-358345ce25",
    "sources": [
     {
      "quote": "Use ⅛” spacers to level the treads (8) - vinyl flooring cuts are good for this.",
@@ -140,9 +126,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Use 1/8 inch spacers (vinyl flooring offcuts) to level treads."
+   "text": "Use 1/8 inch spacers to level the treads; vinyl flooring cuts are good for this."
   }
  ],
  "title": "Stair Finish",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

@@ -4,34 +4,7 @@
  "key": "ICHL-154",
  "members": [],
  "parking_lot": [],
- "questions": [
-  {
-   "about": [
-    "s-2383ed93cb",
-    "s-1762581d57"
-   ],
-   "field": "dimensions",
-   "id": "q-32b4c826b5",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "Where is the indoor unit mounted: 91 inches or higher from the floor, or 8 inches from the ceiling? Which edge of the unit is measured?",
-   "state": "open",
-   "why": "Two slides give two heights."
-  },
-  {
-   "about": [
-    "s-e16144885f",
-    "s-7255c7b413"
-   ],
-   "field": "parts",
-   "id": "q-16f138e1f4",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "Is the interface plate built from 1x4 or 1x6 stock?",
-   "state": "open",
-   "why": "The cheatsheet shows a 1x4 and the assembly slide shows 1x6."
-  }
- ],
+ "questions": [],
  "registry_revision": 339153,
  "statements": [
   {
@@ -50,35 +23,35 @@
   },
   {
    "field": "best_source",
-   "id": "s-0224a313e7",
+   "id": "s-96749fb009",
    "sources": [
     {
-     "quote": "Interface plate cheatsheet",
+     "quote": "*Interface plate cheatsheet [https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
      "sha256": "b903b38a9d78f05b715af05cd4a185be9e22ed5a193f3f0ecc5a08b24d25a6ab",
      "title": "Heat Pump Interior Unit",
      "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Interior_Unit"
     }
    ],
    "status": "sourced",
-   "text": "The wiki lists the SH4 mounting plate design, a mounting plate concept and an interface plate cheatsheet."
+   "text": "The Heat Pump Interior Unit page links an interface plate cheatsheet."
   },
   {
    "field": "dimensions",
-   "id": "s-0eb03cf76c",
+   "id": "s-b6747ef665",
    "sources": [
     {
-     "quote": "measure indoor unit, verify it is 47” long and 13.5 tall on the back face",
+     "quote": "Verify: measure indoor unit, verify it is 47” long and 13.5 tall on the back face\nBuild the Interface below to exactly the verified dimensions. Start with Top Horizontal.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The indoor unit is verified at 47 inches long and 13.5 inches tall on the back face, and the interface plate is built to those measured sizes."
+   "text": "Measure the indoor unit and verify it is 47 inches long and 13.5 tall on the back face, then build the interface to exactly the verified dimensions, starting with the top horizontal."
   },
   {
    "field": "dimensions",
-   "id": "s-2383ed93cb",
+   "id": "s-a0836bd16e",
    "sources": [
     {
      "quote": "Install indoor unit 91” or higher from floor",
@@ -88,7 +61,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The Senville notes put the indoor unit 91 inches or higher from the floor."
+   "text": "The Senville installation notes say to install the indoor unit 91 inches or higher from the floor."
   },
   {
    "field": "dimensions",
@@ -120,35 +93,35 @@
   },
   {
    "field": "parts",
-   "id": "s-d0e667b467",
+   "id": "s-0b84619ebb",
    "sources": [
     {
-     "quote": "Top horizontal is select pine. All else is standard pine. 1x2 can be MDF.",
+     "quote": "Interface Plate + Mounting Plate + Indoor Unit\n\nTop horizontal is select pine. All else is standard pine. 1x2 can be MDF.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The interface plate top horizontal is select pine, the rest is standard pine, and the 1x2 can be MDF."
+   "text": "For the interface plate, the top horizontal is select pine, all else is standard pine, and the 1x2 can be MDF."
   },
   {
    "field": "parts",
-   "id": "s-e16144885f",
+   "id": "s-9d5584b699",
    "sources": [
     {
-     "quote": "Top Horizontal 1x4",
+     "quote": "Interface Plate + Mounting Plate + Indoor Unit\n\nTop horizontal is select pine. All else is standard pine. 1x2 can be MDF.\n1x2 trim on edge\n1x4 centered on factory mount\nTop Horizontal 1x4",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The cheatsheet shows a 1x4 interface plate top horizontal."
+   "text": "The interface plate drawing labels the top horizontal as a 1x4, centered on the factory mount, with 1x2 trim on edge."
   },
   {
    "field": "parts",
-   "id": "s-7255c7b413",
+   "id": "s-45c1d75c80",
    "sources": [
     {
      "quote": "Interface plate adds about 14 lb (1 lb/ft for 1x6) Or 9 lb for 1x4",
@@ -158,21 +131,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The assembly slide figures the plate weight as about 14 lb for 1x6 and 9 lb for 1x4."
+   "text": "The interface plate adds about 14 lb with 1x6 (1 lb per foot), or 9 lb with 1x4."
   },
   {
    "field": "joints",
-   "id": "s-cf2d63a275",
+   "id": "s-a43495fbff",
    "sources": [
     {
-     "quote": "attach with [4] 3” deck screws (red) at the exposed part of the Top Horizontal.",
+     "quote": "Unit is now ready for hanging on the wall. To hang, insert plumbing bundle through hole in wall, and attach with [4] 3” deck screws (red) at the exposed part of the Top Horizontal.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The unit hangs on the plate with 4 deck screws, 3 inch long, at the exposed top horizontal."
+   "text": "To hang the assembled unit on the wall, insert the plumbing bundle through the wall hole and attach with 4 deck screws, 3 inch, at the exposed part of the top horizontal."
   },
   {
    "field": "joints",
@@ -190,17 +163,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-58c84cc331",
+   "id": "s-ff162744df",
    "sources": [
     {
-     "quote": "Attach the Mounting Plate to the Interface. Now we have a sandwich:",
+     "quote": "Build the Interface below to exactly the verified dimensions. Start with Top Horizontal.\nMatch the above Interface to the Indoor Unit, and mark the exact mounting location of the \nMounting Plate for attaching the Interface\nAttach the Mounting Plate to the Interface. Now we have a sandwich:\nIndoor Unit\nFactory Mounting Plate\nInterface Plate",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The factory mounting plate is attached to the indoor unit, then to the interface plate."
+   "text": "Build the interface, match it to the indoor unit and mark the mounting plate location, then attach the mounting plate to the interface, making a sandwich of indoor unit, factory mounting plate and interface plate."
   },
   {
    "field": "sequence",
@@ -218,7 +191,7 @@
   },
   {
    "field": "neighbors",
-   "id": "s-30964cb332",
+   "id": "s-26db4ee748",
    "sources": [
     {
      "quote": "Wall through-hole must slope down slighly to the outside to facilitate drainage",
@@ -228,7 +201,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The wall through-hole slopes slightly down to the outside for drainage."
+   "text": "The wall through-hole must slope down slightly to the outside to help drainage."
   },
   {
    "field": "mistakes",
@@ -246,5 +219,5 @@
   }
  ],
  "title": "Heat Pump Interior Unit",
- "updated": "2026-12-20T21:02:14+00:00"
+ "updated": "2026-12-20T21:28:17+00:00"
 }

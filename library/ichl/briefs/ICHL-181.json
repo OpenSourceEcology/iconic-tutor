@@ -7,26 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-66fcb0ae6d",
-    "s-1a8d7b78db"
-   ],
-   "field": "materials",
-   "id": "q-f2422d7eec",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide prices 1 inch masking tape at 2 cents per foot; another says 1.5 cents, or 1 cent on Amazon. Which supplier and price do we use?",
-   "state": "open",
-   "why": "The bill of materials needs one price."
-  },
-  {
-   "about": [
     "s-b03f1e784c"
    ],
    "field": "mistakes",
-   "id": "q-eade019527",
+   "id": "q-5ee2793351",
    "kind": "confirm",
    "options": [],
-   "prompt": "The Build 8 touchup notes say masking tape did not come off well above the front door and that painter's tape should be used instead. Which tape do we specify for the final build?",
+   "prompt": "The Build 8 touchup notes say masking tape did not come off well above the front door, where it was used instead of painter's tape. Should we specify painter's tape there?",
    "state": "open",
    "why": "It changes the materials line."
   }
@@ -49,17 +36,17 @@
   },
   {
    "field": "best_source",
-   "id": "s-0bc944573e",
+   "id": "s-9b72dfa6a0",
    "sources": [
     {
-     "quote": "Taping and sheet",
+     "quote": "=Build Docs=\n*Taping and sheet [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
      "sha256": "bcb9137a30afbf3defefd84f9e4026d04d1eedbd9689ed9c2628574e3448eb55",
      "title": "Masking",
      "url": "https://wiki.opensourceecology.org/wiki/Masking"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page points to a Build 7 slide on taping and sheeting."
+   "text": "The Masking page lists one build doc: a Build 7 slide titled Taping and sheet."
   },
   {
    "field": "materials",
@@ -119,7 +106,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-450579921c",
+   "id": "s-2f08f97a04",
    "sources": [
     {
      "quote": "Vent fan - 1” mask on edge. Saran wrap. Don’t use saran, too sticky.",
@@ -129,11 +116,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Saran wrap on a vent fan is too sticky."
+   "text": "The vent fan gets 1 inch mask on its edge; do not use saran wrap on it, it is too sticky."
   },
   {
    "field": "sequence",
-   "id": "s-e6335ca659",
+   "id": "s-d563fc580e",
    "sources": [
     {
      "quote": "Mask hinges\nTaper stair treads so you can paint behind them.  \nMask vent grates\nRemove smoke alarms, tape up.",
@@ -143,11 +130,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Hinges, vent grates and smoke alarms are masked or removed and taped."
+   "text": "Hinges and vent grates are masked; smoke alarms are removed and taped up."
   },
   {
    "field": "materials",
-   "id": "s-66fcb0ae6d",
+   "id": "s-953f1f896c",
    "sources": [
     {
      "quote": "2c/ft for 1”\nOr 3c/ft for 2”",
@@ -157,7 +144,7 @@
     }
    ],
    "status": "sourced",
-   "text": "1 inch tape costs 2 cents per foot and 2 inch tape 3 cents per foot."
+   "text": "The paint prep slide notes 2 cents per foot for 1 inch, or 3 cents per foot for 2 inch, without naming the item."
   },
   {
    "field": "materials",
@@ -189,5 +176,5 @@
   }
  ],
  "title": "Masking",
- "updated": "2026-12-20T21:02:16+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

@@ -6,26 +6,28 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-f147cef51c"
+   ],
    "field": "sequence",
-   "id": "q-01f8af83f9",
+   "id": "q-b5024127c5",
    "kind": "gap",
    "options": [],
-   "prompt": "The slide called How to make water connection has no steps in the text. What are the steps to connect into a live water pipe, and who has to be present?",
+   "prompt": "What are the steps to make a water connection into a live water pipe, and who has to be present?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-04e582631f"
+    "s-c5a145a6b6"
    ],
    "field": "sequence",
-   "id": "q-acad8197c5",
+   "id": "q-0cb5579b0d",
    "kind": "confirm",
    "options": [],
-   "prompt": "The SH7 order of build is for a small cabin with a 1 inch poly supply. Does it apply to the standard house?",
+   "prompt": "The order of build for the 11 by 10 cabin connects to a 1 inch poly supply. Does that order and supply apply to the house?",
    "state": "open",
-   "why": "The house builds use different pipe."
+   "why": "It comes from a cabin build."
   }
  ],
  "registry_revision": 339153,
@@ -46,7 +48,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-7454abb90e",
+   "id": "s-f147cef51c",
    "sources": [
     {
      "quote": "*Water connection, and how to make a water connection into a live water pipe",
@@ -56,11 +58,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The Water Hookup page points to a Build 5 slide section on making a water connection into a live water pipe."
+   "text": "The Water Hookup page links a slide on the water connection and how to make a water connection into a live water pipe."
   },
   {
    "field": "sequence",
-   "id": "s-289da34358",
+   "id": "s-eb3994ad0c",
    "sources": [
     {
      "quote": "Plan to dig water trench and install water pipe prior to sewer, as it likely needs to go deeper and both are next to each other (can’t dig under cleanout once installed)",
@@ -70,37 +72,37 @@
     }
    ],
    "status": "sourced",
-   "text": "Dig the water trench and install the water pipe before the sewer, because it likely goes deeper and the two sit side by side."
+   "text": "Plan to dig the water trench and install the water pipe before the sewer, as it likely needs to go deeper and both are next to each other; you can't dig under the cleanout once it is installed."
   },
   {
    "field": "checks",
-   "id": "s-b68dbb1d3c",
+   "id": "s-5d5aad02ed",
    "sources": [
     {
-     "quote": "Verify on sewer/water: that we can turn the water on ourselves at the pit.",
+     "quote": "Verify on sewer/water: that we can turn the water on ourselves at the pit. So we finish interior as needed",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Before the dig, confirm that the crew can turn the water on themselves at the pit."
+   "text": "Verify on sewer and water that we can turn the water on ourselves at the pit, so the interior can be finished as needed."
   },
   {
    "field": "sequence",
-   "id": "s-04e582631f",
+   "id": "s-c5a145a6b6",
    "sources": [
     {
-     "quote": "Order of build Trench water Connect to water supply - which is 1” poly",
+     "quote": "11x10 cabin 80’ 250’ Water + Sewer Order of build Trench water Connect to water supply - which is 1” poly",
      "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
      "title": "SH7 Build Working Doc",
      "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
     }
    ],
    "status": "sourced",
-   "text": "For the SH7 cabin the order starts with trenching water and connecting to the supply, which is 1 inch poly."
+   "text": "For the 11x10 cabin, the order of build starts with trenching water, then connecting to the water supply, which is 1 inch poly."
   }
  ],
  "title": "Water Hookup",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:13+00:00"
 }

@@ -7,38 +7,38 @@
  "questions": [
   {
    "about": [
-    "s-ca50f5b273",
-    "s-abadf43f92",
-    "s-9e18a2e194"
+    "s-1ed1b5baec",
+    "s-8084969b4e",
+    "s-6ce464e358"
    ],
    "field": "dimensions",
-   "id": "q-7b088e487e",
+   "id": "q-d3024d0698",
    "kind": "conflict",
    "options": [],
-   "prompt": "How far does the foundation stub stick out above the slab, and at what height is the main drain? Build 3 says 4 inches for a 7 inch main drain, Build 4 says to verify for an 8 inch main drain, and the SH4 deck says 5 inches above concrete.",
+   "prompt": "Build 3 says the pipe sticks out exactly 4 inches for a 7 inch main drain height, Build 4 leaves it blank for an 8 inch height, and the SEH 4 plumbing deck says the stub should be 5 inches above concrete. Which should new builds use?",
    "state": "open",
    "why": "Every first floor drain height hangs off this number and nobody wants to recut pipe after rough-in."
   },
   {
    "about": [
-    "s-cef0e52529",
-    "s-0bac7dbd2e"
+    "s-8e27a78158",
+    "s-42297276f8"
    ],
    "field": "dimensions",
-   "id": "q-834f5c25b6",
+   "id": "q-4915c32520",
    "kind": "confirm",
    "options": [],
-   "prompt": "The 54.5 inch and 12 inch box numbers come from the SH4 rough-in sheet. Are they still the current foundation plumbing positions for the modular design?",
+   "prompt": "The SEH 4 plumbing deck puts the box 12 inches from wall I1, about 54.5 inches from the foundation edge, but the SEH 4 page says positionally correct plumbing is not done yet. Are those box positions still current?",
    "state": "open",
    "why": "The SH4 page itself says the positionally correct plumbing is not finished."
   },
   {
    "about": [],
    "field": "boundary",
-   "id": "q-85f54d6daa",
+   "id": "q-9632a22e93",
    "kind": "gap",
    "options": [],
-   "prompt": "The scope says stub-outs are capped before the pour. What cap or blocking do we use on the foundation stubs, and where does the foundation plumbing hand off to the sewer connection?",
+   "prompt": "What cap or blocking goes on the foundation stubs before the pour, and where does the foundation plumbing hand off to the sewer line?",
    "state": "open",
    "why": "No source gives the pour cap or the exact handoff point."
   }
@@ -61,7 +61,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-7381d4b49e",
+   "id": "s-219e70c52a",
    "sources": [
     {
      "quote": "Rough plumbing dimensions - SH4 -",
@@ -71,11 +71,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page points to a Build 4 slide titled \"Box inside slab foundation\" and an SH4 rough plumbing dimensions slide."
+   "text": "The wiki page links a slide of SH4 rough plumbing dimensions."
   },
   {
    "field": "best_source",
-   "id": "s-cef0e52529",
+   "id": "s-8e27a78158",
    "sources": [
     {
      "quote": "However, the fully updated plumbing including positionally correct is not done yet.",
@@ -85,39 +85,39 @@
     }
    ],
    "status": "sourced",
-   "text": "The SH4 plumbing page warns that fully updated, positionally correct plumbing is not done yet."
+   "text": "The SEH 4 Plumbing page says the fully updated plumbing, including positionally correct plumbing, is not done yet."
   },
   {
    "field": "parts",
-   "id": "s-c78722aee8",
+   "id": "s-4e509548a1",
    "sources": [
     {
-     "quote": "4” PVC, 10’\n4”-3” closet flange\n3” sweep elbow",
+     "quote": "Rough Plumbing\n\nBOM:\n4” PVC, 10’\n4”-3” closet flange\n3” sweep elbow",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "The foundation rough bill of materials is a 10 foot 4 inch PVC pipe, a 4 inch to 3 inch closet flange, and a 3 inch sweep elbow."
+   "text": "The Rough Plumbing BOM lists 4 inch PVC, 10 feet; a 4 inch to 3 inch closet flange; and a 3 inch sweep elbow."
   },
   {
    "field": "dimensions",
-   "id": "s-0bac7dbd2e",
+   "id": "s-42297276f8",
    "sources": [
     {
-     "quote": "Box depth must be 12” from wall I1, or about 54.5” from foundation edge",
+     "quote": "Dimensions are measured as inner box dimensions. Box width determined by closest fit of 2 drains. Box is fit in place.  Box depth must be 12” from wall I1, or about 54.5” from foundation edge",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "The rough-in box depth must be 12 inches from wall I1, or about 54.5 inches from the foundation edge, measured as inner box dimensions."
+   "text": "The box depth must be 12 inches from wall I1, or about 54.5 inches from the foundation edge, with dimensions measured as inner box dimensions."
   },
   {
    "field": "dimensions",
-   "id": "s-5ff97ad703",
+   "id": "s-df09bb1eec",
    "sources": [
     {
      "quote": "Foundation forms include insulation, so that actual build needs to add 2” to all of these values.",
@@ -127,7 +127,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Foundation forms include insulation, so the actual build adds 2 inches to the rough-in values."
+   "text": "Foundation forms include insulation, so the actual build needs to add 2 inches to all of the dimensions on that slide."
   },
   {
    "field": "dimensions",
@@ -145,7 +145,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-ca50f5b273",
+   "id": "s-1ed1b5baec",
    "sources": [
     {
      "quote": "Actual: tee bottoms out at 3.5” above floor. If joint goes 1.5” in for 3” pipe, then stub should be 5” above concrete.",
@@ -155,11 +155,11 @@
     }
    ],
    "status": "sourced",
-   "text": "In the SH4 build the tee bottomed out 3.5 inches above the floor, so with a 1.5 inch joint insertion into the 3 inch pipe the stub should be 5 inches above concrete."
+   "text": "The SEH 4 Plumbing deck records that the tee actually bottoms out at 3.5 inches above floor; if the joint goes 1.5 inches in for 3 inch pipe, the stub should be 5 inches above concrete."
   },
   {
    "field": "dimensions",
-   "id": "s-abadf43f92",
+   "id": "s-8084969b4e",
    "sources": [
     {
      "quote": "Pipe Sticks out exactly at 4”. Verify for 7” height of main drain",
@@ -169,25 +169,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Build 3 says the pipe sticks out exactly 4 inches, to be verified for a 7 inch height of the main drain."
+   "text": "The Build 3 deck says the pipe sticks out exactly 4 inches, and to verify this for a 7 inch height of main drain."
   },
   {
    "field": "dimensions",
-   "id": "s-9e18a2e194",
+   "id": "s-6ce464e358",
    "sources": [
     {
-     "quote": "Verify for 8” height of main drain",
+     "quote": "Pipe should stick out _____”. Verify for 8” height of main drain",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Build 4 leaves the stub length blank and says to verify for an 8 inch height of the main drain."
+   "text": "The Build 4 deck leaves how far the pipe should stick out blank, and says to verify for an 8 inch height of main drain."
   },
   {
    "field": "joints",
-   "id": "s-666fa10525",
+   "id": "s-0a58a9a9ac",
    "sources": [
     {
      "quote": "Use a 3” coupler there. \nTrim flush with concrete, use coupler so \nModule I1 snaps right into the 3” pipe",
@@ -197,25 +197,25 @@
     }
    ],
    "status": "sourced",
-   "text": "A 3 inch coupler is trimmed flush with the concrete so Module I1 snaps into the 3 inch pipe."
+   "text": "Use a 3 inch coupler there: trim flush with concrete and use the coupler so Module I1 snaps right into the 3 inch pipe."
   },
   {
    "field": "mistakes",
-   "id": "s-f1b9516ec0",
+   "id": "s-b6ae030edd",
    "sources": [
     {
-     "quote": "in SH2, main drain was placed mistakenly right in front of tub, but since then we switched to a cavity wall with plumbing in the cavity",
+     "quote": "in SH2, main drain was placed mistakenly right in front of tub, but since then we switched to a cavity wall with plumbing in the cavity - further away from the tub.",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "In SH2 the main drain was placed by mistake right in front of the tub; the move to a cavity wall put it further from the tub."
+   "text": "In SH2 the main drain was placed by mistake right in front of the tub; the deck says they have since switched to a cavity wall with plumbing in the cavity, further away from the tub."
   },
   {
    "field": "neighbors",
-   "id": "s-2786ad8c41",
+   "id": "s-e01bcc2b85",
    "sources": [
     {
      "quote": "Break out the toilet flange first. 23” right + 19” back from main drain.",
@@ -225,7 +225,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The toilet flange is broken out first, 23 inches right and 19 inches back from the main drain."
+   "text": "A Build 4 note says to break out the toilet flange first, 23 inches right and 19 inches back from main drain."
   },
   {
    "field": "neighbors",
@@ -243,5 +243,5 @@
   }
  ],
  "title": "Foundation Plumbing",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

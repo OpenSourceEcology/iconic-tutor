@@ -14,23 +14,23 @@
   {
    "about": [
     "s-f87b235bf8",
-    "s-996c632efe"
+    "s-e75d0e14e0"
    ],
    "field": "parameters",
-   "id": "q-20797ee2bf",
+   "id": "q-6e82a56606",
    "kind": "conflict",
    "options": [],
-   "prompt": "The slope is given as 1/4 to 1/2 inch per foot in one place and as a 1/4 inch per foot maximum in another. What range do we allow, and what is the minimum?",
+   "prompt": "The materials slide gives 1/4 to 1/2 inch per foot for 4 inch pipe, while the leveling plan says 1/4 inch per foot max. What fall do we allow?",
    "state": "open",
-   "why": "The validator needs a single allowed range for the fall."
+   "why": "The trench bottom and the grade checks depend on one allowed range."
   },
   {
    "about": [],
    "field": "why",
-   "id": "q-f4bce61a3e",
+   "id": "q-4ab3f46d41",
    "kind": "gap",
    "options": [],
-   "prompt": "Is the tracer wire required on every sewer service, and is the buried warning tape also standard?",
+   "prompt": "Besides tracer wire, is buried warning tape standard over the sewer line, and how far above it?",
    "state": "open",
    "why": ""
   }
@@ -67,7 +67,7 @@
   },
   {
    "field": "parameters",
-   "id": "s-996c632efe",
+   "id": "s-e75d0e14e0",
    "sources": [
     {
      "quote": "Do a drop of ¼” per foot max - 10” for 40’",
@@ -77,11 +77,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The fall is capped at 1/4 inch per foot in the leveling plan, which is 10 inches over 40 feet."
+   "text": "The leveling work plan says to do a drop of 1/4 inch per foot max, 10 inches for 40 feet."
   },
   {
    "field": "joints",
-   "id": "s-0ca4540cf4",
+   "id": "s-d3efa7602c",
    "sources": [
     {
      "quote": "Glue long pipe runs - Bell uphill for sewer",
@@ -91,11 +91,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Long sewer pipe runs are glued up beside the trench, with the bell end uphill."
+   "text": "Glue long pipe runs with the bell uphill for sewer."
   },
   {
    "field": "joints",
-   "id": "s-7630cb43ea",
+   "id": "s-9431bfeb9f",
    "sources": [
     {
      "quote": "Lay out sewer pipe, next to trench, and preglue full sections (leave ends)",
@@ -105,11 +105,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Full pipe sections are laid out next to the trench and pre-glued, leaving the ends unglued."
+   "text": "Lay out sewer pipe next to the trench and preglue full sections, leaving the ends."
   },
   {
    "field": "why",
-   "id": "s-f1904da851",
+   "id": "s-ba7c41da6b",
    "sources": [
     {
      "quote": "Tracer wire for sewer line - Yes, should be used.",
@@ -119,11 +119,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Tracer wire is run with the sewer line."
+   "text": "Tracer wire should be used for the sewer line."
   },
   {
    "field": "tools",
-   "id": "s-fb9384ff2f",
+   "id": "s-f4073b3450",
    "sources": [
     {
      "quote": "Use plane or rotary laser, not transit as here. Transit requires 2 people.",
@@ -133,25 +133,25 @@
     }
    ],
    "status": "sourced",
-   "text": "A plane or rotary laser is used for grade rather than a transit, which needs two people."
+   "text": "Use a plane or rotary laser, not a transit; a transit requires 2 people."
   },
   {
    "field": "tools",
-   "id": "s-2607eeebcb",
+   "id": "s-6e8c642fd4",
    "sources": [
     {
-     "quote": "Use depth stick as gauge,  and when close (starting 7’ deep), use 3’ probing rod",
+     "quote": "Switch bucket to 2’ and dig  sewer pit. Use depth stick as gauge,  and when close (starting 7’ deep), use 3’ probing rod",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "A depth stick is used as a gauge for sewer depth, and a 3 foot probing rod is used once the dig is near 7 feet deep."
+   "text": "When digging the sewer pit with a 2 foot bucket, use a depth stick as a gauge, and when close (starting at 7 feet deep), use a 3 foot probing rod."
   },
   {
    "field": "tools",
-   "id": "s-9453e7a6a1",
+   "id": "s-6cc8aa3df7",
    "sources": [
     {
      "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
@@ -161,9 +161,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The dig plan allowed 8 hours of backhoe digging for sewer, power and water together, derailed by unmapped crossing pipes."
+   "text": "Total predicted dig time was 8 hours, which would be nice if no pipes were in the way; it was derailed by unmapped crossing pipes."
   }
  ],
  "title": "Sewer service",
- "updated": "2026-12-20T21:02:03+00:00"
+ "updated": "2026-12-20T21:28:05+00:00"
 }

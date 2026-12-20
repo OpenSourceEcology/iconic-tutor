@@ -11,10 +11,10 @@
     "s-5b6dd74911"
    ],
    "field": "parts",
-   "id": "q-ef98a8d4fc",
+   "id": "q-b00495685a",
    "kind": "conflict",
    "options": [],
-   "prompt": "Railing top plate: one slide says 2x8 on the right side and 2x6 on front and back, another says the top plate is a 2x8 over the front and back walls. Which is built?",
+   "prompt": "One railing slide says a 2x8 top plate on the right side and 2x6 on front and back; another says the top plate is a 2x8 that goes over the front and back walls. Do these agree, and if not, which should new builds follow?",
    "state": "open",
    "why": "The top plate size sets the cut list and the blocking height."
   },
@@ -31,10 +31,10 @@
   {
    "about": [],
    "field": "sequence",
-   "id": "q-ffe10c5e62",
+   "id": "q-70aea32361",
    "kind": "gap",
    "options": [],
-   "prompt": "In what order do the garage front top wall, the side walls and the railing go up, and what must be done before the sheathing goes on?",
+   "prompt": "In what order do the garage walls and the railing go up, and what must be done before the sheathing goes on?",
    "state": "open",
    "why": "The slides show Garage Build 1, 2 and 3 as pictures with little order text."
   }
@@ -56,20 +56,6 @@
    "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the garage, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing."
   },
   {
-   "field": "best_source",
-   "id": "s-3997056e53",
-   "sources": [
-    {
-     "quote": "Garage framing modules [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
-     "sha256": "277f1ee7e3c06f751751c71c345f6c36d55b0b6149b45cfe0ebe65fc82595199",
-     "title": "Garage Framing",
-     "url": "https://wiki.opensourceecology.org/wiki/Garage_Framing"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page Garage Framing points to the Garage framing modules slides in the SEH 4 Build Doc Part 1 deck."
-  },
-  {
    "field": "neighbors",
    "id": "s-61fcf1e242",
    "sources": [
@@ -85,21 +71,21 @@
   },
   {
    "field": "dimensions",
-   "id": "s-70299653e7",
+   "id": "s-cd60422dec",
    "sources": [
     {
-     "quote": "Railing Assembly with Sides is 228” (19’)",
+     "quote": "Garage Build 3\nRailing\nRailing Assembly with Sides is 228” (19’)",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "The garage railing assembly with its sides is 228 inches (19 feet), fitting between the front and back garage walls."
+   "text": "On Garage Build 3, the railing assembly with sides is 228 inches (19 feet)."
   },
   {
    "field": "joints",
-   "id": "s-569aabff89",
+   "id": "s-7b830d5471",
    "sources": [
     {
      "quote": "Nail off triple on garage door. 12 feet up. This pattern should be every 3”. Double row.",
@@ -109,7 +95,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The garage door opening is nailed off triple, 12 feet up, in a double row at 3 inch spacing."
+   "text": "Nail off triple on the garage door, 12 feet up, every 3 inches in a double row."
   },
   {
    "field": "joints",
@@ -130,7 +116,7 @@
    "id": "s-53c33744c7",
    "sources": [
     {
-     "quote": "2x8 top plate on right side\n2x6 top plate on front and back",
+     "quote": "Railing Assembly with Sides is 228” (19’)\nOSB extends 1.5” above the railing - to the top plate of railing (38” total)\nBuild 3 posts first, then fit in blocking for OSB\n2x8 top plate on right side\n2x6 top plate on front and back",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
@@ -144,7 +130,7 @@
    "id": "s-5b6dd74911",
    "sources": [
     {
-     "quote": "Top plate is 2x8. It goes over the front and back walls",
+     "quote": "Railing Profile\n\nNotch out this T1-11\nNotes\nT1-11 is 36.5”, but OSB on outside is 38”\nTop plate is 2x8. It goes over the front and back walls",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
@@ -169,17 +155,17 @@
   },
   {
    "field": "mistakes",
-   "id": "s-6ad948059d",
+   "id": "s-63ed343223",
    "sources": [
     {
-     "quote": "60 min. 2.5 hr actual - bending header to straight; notching lumber for hurricane ties. 8 hangers used, 4 outside ones - no way to nail them in to wall modules.",
+     "quote": "60 min. 2.5 hr actual - bending header to straight; notching lumber for hurricane ties. 8 hangers used, 4 outside ones - no way to nail them in to wall modules.Next day - added nailing board for hurricane straps, nailed off, straightened using top plate. Another 2 hr of work/figure out.  Mount front wall module frames  on Garage",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Mounting the front garage wall module frames was planned at 60 min and took 2.5 hr actual, because the header had to be straightened and lumber notched for hurricane ties; of 8 hangers used, 4 outside ones could not be nailed into the wall modules."
+   "text": "Mounting the front wall module frames on the garage was given 60 min and took 2.5 hr actual, with bending the header straight and notching lumber for hurricane ties; of 8 hangers used, the 4 outside ones could not be nailed into the wall modules."
   },
   {
    "field": "checks",
@@ -197,35 +183,35 @@
   },
   {
    "field": "tools",
-   "id": "s-03a385269e",
+   "id": "s-4d5a418fa4",
    "sources": [
     {
-     "quote": "Rope (pulling up modules)\nPalm nailer\nCompressor\nHurricane ties + nails - front garage",
+     "quote": "Tools and Materials\nRope (pulling up modules)\nPalm nailer\nCompressor\nHurricane ties + nails - front garage",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Tools listed for the garage front: rope for pulling up modules, a palm nailer, a compressor, and hurricane ties with nails."
+   "text": "Tools and materials listed: rope for pulling up modules, a palm nailer, a compressor, and hurricane ties with nails for the front garage."
   },
   {
    "field": "dimensions",
-   "id": "s-475653e588",
+   "id": "s-6392bb6ca8",
    "sources": [
     {
-     "quote": "Why not do 4’ widths?\nYes, 4’ verticals.",
+     "quote": "Garage Sheathing\nThis would require blocking.\nWhy not do 4’ widths?\nYes, 4’ verticals.",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Garage sheathing is considered in vertical 4 foot widths rather than other layouts."
+   "text": "On the garage sheathing slide, a note says one layout would require blocking, asks why not 4 foot widths, and answers yes, 4 foot verticals."
   },
   {
    "field": "best_source",
-   "id": "s-96715729f2",
+   "id": "s-1462d2cf2a",
    "sources": [
     {
      "quote": "Garage sheathing pattern must be selected for optimized material use",
@@ -235,9 +221,9 @@
     }
    ],
    "status": "sourced",
-   "text": "A listed page note: the build and sheathing process is derived from the sheathing requirements, and the sheathing pattern is chosen to use material well."
+   "text": "The Garage Framing page says the garage sheathing pattern must be selected for optimized material use."
   }
  ],
  "title": "Garage Framing",
- "updated": "2026-12-20T21:02:05+00:00"
+ "updated": "2026-12-20T21:28:07+00:00"
 }

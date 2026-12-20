@@ -7,48 +7,52 @@
  "questions": [
   {
    "about": [
-    "s-907d9d621f",
-    "s-cbeb20dc21"
+    "s-ad0d15c325",
+    "s-9d6a727365"
    ],
    "field": "dimensions",
-   "id": "q-351bb250d7",
+   "id": "q-f62a2dbc5a",
    "kind": "conflict",
    "options": [],
-   "prompt": "One slide gives the initial skirt depth as 7.5 inches, another as 7. Which is right?",
+   "prompt": "A finish grade detail gives 7.5 inches initial for the skirt, while a later note says the bucket gets the skirt next to the house exactly to 7 inches. These may be two versions; which depth should new builds use?",
    "state": "open",
    "why": "The excavation and bucket pass depend on it."
   },
   {
    "about": [
+    "s-93b93b2bfa",
     "s-5c5d0822f0"
    ],
    "field": "dimensions",
-   "id": "q-83833fe678",
+   "id": "q-f5721fefbd",
    "kind": "confirm",
    "options": [],
-   "prompt": "Skirt detail v1 shows an 8.5 inch excavation, v2 and v3 show 9. Is 9 inches current?",
+   "prompt": "Skirt detail v1 shows an 8.5 inch excavation and v2 shows 9 inches. Is 9 inches current?",
    "state": "open",
-   "why": "Three versions are in Build 5."
+   "why": "Several versions of the detail are in one deck."
   },
   {
    "about": [
-    "s-b36119bad7"
+    "s-c148fc18ff",
+    "s-7b5565553d"
    ],
    "field": "variants",
-   "id": "q-265abdf4fd",
+   "id": "q-dfc83cf66a",
    "kind": "confirm",
    "options": [],
-   "prompt": "Do we still build the 12 inch stained gravel box, or has the paver edger skirt replaced it?",
+   "prompt": "Do we still build the 12 inch stained gravel skirt box, or has a Holland paver skirt replaced it?",
    "state": "open",
-   "why": "The box concept is in Build 4, the pavers in Build 5."
+   "why": "Both ideas appear in the decks."
   },
   {
-   "about": [],
+   "about": [
+    "s-5b2327af0e"
+   ],
    "field": "materials",
-   "id": "q-03214d568f",
+   "id": "q-fbc0833841",
    "kind": "gap",
    "options": [],
-   "prompt": "Which edger layout is standard: long way Holland, short way, square or long dog? The slide lists prices and traits but not which trait goes with which.",
+   "prompt": "Which edger layout is standard: long way Holland, short way Holland, square, or long dog?",
    "state": "open",
    "why": "Edge cost and labor differ by layout."
   },
@@ -80,53 +84,25 @@
    "text": "Foundation exterior finish / landscape-edge assembly. Scope: Defines foundation skirt protection/finish together with bordering edger relationship at grade. Boundary: excludes structural foundation, general siding field, and broader landscape layout."
   },
   {
-   "field": "best_source",
-   "id": "s-69aa9adf1f",
-   "sources": [
-    {
-     "quote": "Transition from front door",
-     "sha256": "a9b305f96e2efe7bd5ff543b39688ef29bde232ebb826b0018b48bbc86ecc05b",
-     "title": "24 Skirt",
-     "url": "https://wiki.opensourceecology.org/wiki/24_Skirt"
-    }
-   ],
-   "status": "sourced",
-   "text": "The skirt page links a Build 5 slide on the transition from the front door."
-  },
-  {
-   "field": "best_source",
-   "id": "s-6cc68cfdf6",
-   "sources": [
-    {
-     "quote": "Edger example patterns and blocks",
-     "sha256": "024652f839c8673e9030811961d00b0fd274535722690842751bde2127a5537a",
-     "title": "Edgers",
-     "url": "https://wiki.opensourceecology.org/wiki/Edgers"
-    }
-   ],
-   "status": "sourced",
-   "text": "The edgers page links Build 5 example patterns and blocks."
-  },
-  {
    "field": "dimensions",
-   "id": "s-87518d4abe",
+   "id": "s-93b93b2bfa",
    "sources": [
     {
-     "quote": "9” excavation for skirt",
+     "quote": "House Skirt Detail v2\n\n\n\n\n\n\n\n\n\n\n\nFoundation\n2”\n\n9” excavation for skirt",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Skirt details v2 and v3 show a 9 inch excavation for the skirt."
+   "text": "House skirt detail v2 shows a 9 inch excavation for the skirt."
   },
   {
    "field": "dimensions",
    "id": "s-5c5d0822f0",
    "sources": [
     {
-     "quote": "8.5” excavation for skirt",
+     "quote": "Skirt Detail v1\n\n\n\n\n\n\n\n\n\n\n\nFoundation\n2-⅜”\n\n8.5” excavation for skirt",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
@@ -137,21 +113,21 @@
   },
   {
    "field": "dimensions",
-   "id": "s-907d9d621f",
+   "id": "s-ad0d15c325",
    "sources": [
     {
-     "quote": "7.5” initial for skirt",
+     "quote": "Finish Grade Detail\n2-⅜” paver\n2-⅜” paver\n9” at 10’\nInitial and final\n7.5” initial for skirt",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Initial skirt depth is 7.5 inches on the v2 detail."
+   "text": "A finish grade detail gives 7.5 inches initial for the skirt."
   },
   {
    "field": "dimensions",
-   "id": "s-cbeb20dc21",
+   "id": "s-9d6a727365",
    "sources": [
     {
      "quote": "Skirt next to house - side to side with bucket gets it exactly to 7”",
@@ -161,11 +137,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Initial skirt depth is 7 inches on the slope detail, reached by running the bucket side to side next to the house."
+   "text": "Next to the house, running the bucket side to side gets the skirt exactly to 7 inches."
   },
   {
    "field": "parts",
-   "id": "s-bceb1c046b",
+   "id": "s-795302e8c3",
    "sources": [
     {
      "quote": "4x8x2-⅜” tall 54 c 5.8 lb",
@@ -175,11 +151,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The edger block listed is 4x8x2-3/8 inches tall, 54 cents, 5.8 lb."
+   "text": "One block option listed is 4x8x2-3/8 inches tall, 54 cents, 5.8 lb."
   },
   {
    "field": "materials",
-   "id": "s-c8323c0a52",
+   "id": "s-5b2327af0e",
    "sources": [
     {
      "quote": "TOTAL EDGE: 420’ Long Way Holland - $320 Short Way Holland - $640 Square - $370 Long Dog - $410",
@@ -189,53 +165,39 @@
     }
    ],
    "status": "sourced",
-   "text": "Edge totals 420 feet; listed prices: long way Holland $320, short way $640, square $370, long dog $410."
+   "text": "Total edge is 420 feet; listed prices: long way Holland $320, short way Holland $640, square $370, long dog $410."
   },
   {
    "field": "materials",
-   "id": "s-de0a3173e2",
+   "id": "s-c148fc18ff",
    "sources": [
     {
-     "quote": "Cost for 400 pavers needed is only $200!",
+     "quote": "Which makes me think: why not use the holland stone edging as the gravel skirt? Cost for 400 pavers needed is only $200!",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Build 4 estimates 400 Holland pavers as the gravel skirt for $200."
+   "text": "A slide asks why not use the Holland stone edging as the gravel skirt, and says the 400 pavers needed cost only $200."
   },
   {
    "field": "variants",
-   "id": "s-b36119bad7",
+   "id": "s-7b5565553d",
    "sources": [
     {
-     "quote": "Stained 2x6 next to the vinyl foundation insulation skirt - part of a long box that is 12\" wide - all around house.",
+     "quote": "Build Cheatsheets: Gravel Skirt Box - CAD\nConcept:\nStained 2x6 next to the vinyl foundation insulation skirt - part of a long box that is 12\" wide - all around house.\n2\" of vinyl skirt exposed above, so top of box is 2\" below start of vinyl siding\nHorizontal insulation below box 12\" wide\nFilled with dirt\npolyethylene + Landscape fabric on top of dirt, then 2\" of pea gravel",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "An earlier concept was a stained 2x6 box 12 inches wide around the house, filled with dirt and 2 inches of pea gravel."
-  },
-  {
-   "field": "variants",
-   "id": "s-33d51ef8df",
-   "sources": [
-    {
-     "quote": "why not use the holland stone edging as the gravel skirt?",
-     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
-     "title": "Build 4",
-     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
-    }
-   ],
-   "status": "sourced",
-   "text": "Build 4 asks why not use the Holland stone edging as the gravel skirt."
+   "text": "The gravel skirt box concept is a stained 2x6 next to the vinyl foundation insulation skirt, part of a 12 inch wide box all around the house, filled with dirt, then polyethylene and landscape fabric and 2 inches of pea gravel."
   },
   {
    "field": "sequence",
-   "id": "s-93baf14428",
+   "id": "s-e72febc090",
    "sources": [
     {
      "quote": "Concept: uncover all, then cover back after skirt is done",
@@ -245,7 +207,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Concept: uncover all the soil, then cover back after the skirt is done."
+   "text": "Concept: uncover all, then cover back after the skirt is done."
   },
   {
    "field": "sequence",
@@ -263,7 +225,7 @@
   },
   {
    "field": "joints",
-   "id": "s-4213e7c4d7",
+   "id": "s-8d3410950e",
    "sources": [
     {
      "quote": "3” treated wood washer ramset into foundation holds insulation in place",
@@ -273,7 +235,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Foundation insulation is held in place with a 3 inch treated wood washer ramset into the foundation."
+   "text": "A 3 inch treated wood washer ramset into the foundation holds the insulation in place."
   },
   {
    "field": "tools",
@@ -291,5 +253,5 @@
   }
  ],
  "title": "Foundation Skirt With Edgers",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:17+00:00"
 }

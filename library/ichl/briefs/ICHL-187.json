@@ -33,36 +33,22 @@
    "text": "Fixture plumbing integration assembly. Scope: Defines water and drain connections immediately serving the kitchen sink within cabinet/counter geometry. Boundary: excludes upstream rough-water/DWV systems and the sink/cabinet geometry except interfaces."
   },
   {
-   "field": "best_source",
-   "id": "s-25546f9f8a",
-   "sources": [
-    {
-     "quote": "Kitchen sink, water heater",
-     "sha256": "eaa53ae2791c6bf4e6f0e3c14d4334c87986623d09a97dabb607e7d65edcab35",
-     "title": "Kitchen Sink Plumbing",
-     "url": "https://wiki.opensourceecology.org/wiki/Kitchen_Sink_Plumbing"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page points to the Build 8 slides on the kitchen sink and water heater."
-  },
-  {
    "field": "sequence",
-   "id": "s-8245a57a19",
+   "id": "s-02eee292ee",
    "sources": [
     {
-     "quote": "Mount sink from underside, use caulk",
+     "quote": "Kitchen Finalization\n\nSink. \nAttach faucet. (move to dishwasher)\nMount sink from underside, use caulk",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The sink is mounted from the underside with caulk."
+   "text": "In kitchen finalization, the faucet is attached, then the sink is mounted from the underside with caulk."
   },
   {
    "field": "parts",
-   "id": "s-34de94263a",
+   "id": "s-1303f65ff7",
    "sources": [
     {
      "quote": "Silicone for sink (any) or kitchen sink (clear). Undermount nozzle.",
@@ -72,7 +58,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Kitchen sink silicone is clear, applied with an undermount nozzle."
+   "text": "A materials list gives silicone for sinks (any) or for the kitchen sink (clear), with an undermount nozzle."
   },
   {
    "field": "sequence",
@@ -90,19 +76,19 @@
   },
   {
    "field": "mistakes",
-   "id": "s-a5df020631",
+   "id": "s-234a5f4ed0",
    "sources": [
     {
-     "quote": "Do high loop behind sink",
+     "quote": "Solution\nExtension is already included, peek inside dishwasher \nDo high loop behind sink",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The dishwasher drain hose gets a high loop behind the sink."
+   "text": "For the dishwasher drain, the extension is already included inside the dishwasher, and the hose gets a high loop behind the sink."
   }
  ],
  "title": "Kitchen Sink Plumbing",
- "updated": "2026-12-20T21:02:16+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

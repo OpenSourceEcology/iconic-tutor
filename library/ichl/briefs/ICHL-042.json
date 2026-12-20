@@ -7,44 +7,32 @@
  "questions": [
   {
    "about": [
-    "s-bec95bad87",
-    "s-b0428e5b7e"
+    "s-1398c93719",
+    "s-2dd04f14c1"
    ],
    "field": "tools",
-   "id": "q-7e9644fe55",
+   "id": "q-6fce1c2c0d",
    "kind": "gap",
    "options": [],
-   "prompt": "The tool page promises 101 tools in 1 hour but lists only 20 operations, all with the cordless circular saw. Which other tools and operations belong in the first hour?",
+   "prompt": "The tool literacy steps we have are cordless circular saw cuts. Which other tools and operations belong in a first tool lesson?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-bfe625aaab"
+    "s-0179eeedb8"
    ],
    "field": "what",
-   "id": "q-ac7ec08ff6",
+   "id": "q-6574139085",
    "kind": "gap",
    "options": [],
-   "prompt": "Alignment Leverage names one case, nailing a 2x3 to a 2x6 on a corner module. How do you actually apply leverage to bring those two into line?",
+   "prompt": "Alignment Leverage says to apply leverage strategically to things that do not want to move. Can you walk through one example of how you do it?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-399c46ee17"
-   ],
-   "field": "mistakes",
-   "id": "q-4e08649fe5",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "Is a 2 inch 15 ga DA finish nail the right one for ceiling beadboard, since the 2.5 inch nails did not seat?",
-   "state": "open",
-   "why": "The note comes from a single build."
-  },
-  {
-   "about": [
-    "s-2431b6193b"
+    "s-aab088fd20"
    ],
    "field": "why",
    "id": "q-e9dc6e94f4",
@@ -72,20 +60,6 @@
    "text": "Technique / design-for-build knowledge. Scope: Defines reusable OSE construction techniques and execution principles intended to make the house fast, teachable, and modular. Boundary: excludes individual module geometry unless needed to explain the technique."
   },
   {
-   "field": "best_source",
-   "id": "s-a4160738b7",
-   "sources": [
-    {
-     "quote": "[[Tool Literacy 101]]",
-     "sha256": "34b4c6d31af08a778e6ad0e194961726af8b13ecd77c40ddaecedc7cbf2b0372",
-     "title": "Iconic Build Technique",
-     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Build_Technique"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Iconic Build Technique page is only a list of three links: Tool Literacy 101, Integrated Tool Pedagogy and Alignment Leverage."
-  },
-  {
    "field": "what",
    "id": "s-e1dfee9b43",
    "sources": [
@@ -101,21 +75,21 @@
   },
   {
    "field": "what",
-   "id": "s-bfe625aaab",
+   "id": "s-0179eeedb8",
    "sources": [
     {
-     "quote": "Wood is never straight, and things never align perfectly.",
+     "quote": "Wood is never straight, and things never align perfectly. Here we explore how to align things, many of which do not want to move, in which case we apply leverage strategically.",
      "sha256": "420f9079d2ad6b493d4851d27fd0f68443ebf415ee1f98fb54145880749ca89f",
      "title": "Alignment Leverage",
      "url": "https://wiki.opensourceecology.org/wiki/Alignment_Leverage"
     }
    ],
    "status": "sourced",
-   "text": "Wood is never straight, so the Alignment Leverage technique is about aligning things that do not want to move, by applying leverage strategically."
+   "text": "Wood is never straight and things never align perfectly; Alignment Leverage is about how to align things, many of which do not want to move, by applying leverage strategically."
   },
   {
    "field": "why",
-   "id": "s-6677b2a7e1",
+   "id": "s-ee0d568e7f",
    "sources": [
     {
      "quote": "If a build design makes it difficult to build using known tools, one can consider a redesign which is easier to build.",
@@ -125,53 +99,53 @@
     }
    ],
    "status": "sourced",
-   "text": "If a design is hard to build with known tools, the design can be changed to make it easier to build."
+   "text": "If a build design is difficult to build with known tools, one can consider a redesign that is easier to build."
   },
   {
    "field": "why",
-   "id": "s-2431b6193b",
+   "id": "s-aab088fd20",
    "sources": [
     {
-     "quote": "redesign something or design something out, get a better tool, create a jig, mechanize it, or automate it.",
+     "quote": "The golden pentad - before beginning any work, and with sufficient time ahead and planning - ask if you can facilitate progress in this order of priority or ease: redesign something or design something out, get a better tool, create a jig, mechanize it, or automate it.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Before work, ask in this order whether you can redesign it out, get a better tool, make a jig, mechanize it, or automate it."
+   "text": "The golden pentad: before beginning any work, ask whether you can facilitate progress in this order of priority or ease: redesign or design something out, get a better tool, create a jig, mechanize it, or automate it."
   },
   {
    "field": "mistakes",
-   "id": "s-2378707326",
+   "id": "s-1fdbe2fb3c",
    "sources": [
     {
-     "quote": "Even the most simple tasks can be done much more efficiently - or even avoided - by careful consideration of Procedure.",
+     "quote": "don’t be deceived by simple looking tasks. Even the most simple tasks can be done much more efficiently - or even avoided - by careful consideration of Procedure.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Simple looking tasks can usually be done much more efficiently or avoided by planning the procedure."
+   "text": "Do not be deceived by simple looking tasks: even the most simple tasks can be done much more efficiently, or even avoided, by careful consideration of procedure."
   },
   {
    "field": "mistakes",
-   "id": "s-399c46ee17",
+   "id": "s-53dbfca062",
    "sources": [
     {
-     "quote": "2.5” 15 ga DA finishing nails don’t go in 100%, needed to punch down 30-50% of them with a hammer.",
+     "quote": "Just witnessed that 2.5” 15 ga DA finishing nails don’t go in 100%, needed to punch down 30-50% of them with a hammer. This effectively doubled the ceiling beadboard install time over using a 2” 15 ga DA finish nail.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "A fastener that is only slightly too long can double install time: 2.5 inch 15 ga DA finishing nails did not seat and had to be punched down."
+   "text": "On one build, 2.5 inch 15 ga DA finishing nails did not go in fully and 30-50% had to be punched down with a hammer, which effectively doubled ceiling beadboard install time compared with 2 inch 15 ga DA finish nails."
   },
   {
    "field": "tools",
-   "id": "s-270ca07cb7",
+   "id": "s-61f42602c8",
    "sources": [
     {
      "quote": "if one is doing several workflows in one day, it may be more effective to bring a general function tool as opposed to too many of the specific tools simply because of tool logistics.",
@@ -181,51 +155,51 @@
     }
    ],
    "status": "sourced",
-   "text": "When several workflows run in one day, bring a general tool rather than many specific ones, because of tool logistics."
+   "text": "If one is doing several workflows in one day, it may be more effective to bring a general function tool than too many specific tools, simply because of tool logistics."
   },
   {
    "field": "tools",
-   "id": "s-bec95bad87",
+   "id": "s-1398c93719",
    "sources": [
     {
-     "quote": "Measure and mark the cut line with a speed square. Set blade depth about 1/4 in. below the workpiece.",
+     "quote": "|Cordless Circular Saw - [[DeWalt DCS391B]]\n|Cross Cut\n|Measure and mark the cut line with a speed square. Set blade depth about 1/4 in. below the workpiece.",
      "sha256": "27ad38e5567e9b8a0fb26c442e64362c9eead54d94e8020c227e877422f7564d",
      "title": "Tool Literacy 101",
      "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
     }
    ],
    "status": "sourced",
-   "text": "A crosscut with the cordless circular saw starts by marking the line with a speed square and setting blade depth about 1/4 in. below the workpiece."
+   "text": "For a cross cut with the cordless circular saw, measure and mark the cut line with a speed square and set blade depth about 1/4 in. below the workpiece."
   },
   {
    "field": "cuts",
-   "id": "s-b0428e5b7e",
+   "id": "s-2dd04f14c1",
    "sources": [
     {
-     "quote": "Clamp a stop block at the required measurement. Measure only once, then cut each workpiece against the stop for consistent lengths.",
+     "quote": "|Cordless Circular Saw\n|Repeated Identical Cuts\n|Clamp a stop block at the required measurement. Measure only once, then cut each workpiece against the stop for consistent lengths.",
      "sha256": "27ad38e5567e9b8a0fb26c442e64362c9eead54d94e8020c227e877422f7564d",
      "title": "Tool Literacy 101",
      "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
     }
    ],
    "status": "sourced",
-   "text": "For repeated identical cuts, clamp a stop block and measure only once."
+   "text": "For repeated identical cuts with the cordless circular saw, clamp a stop block at the required measurement, measure only once, and cut each workpiece against the stop."
   },
   {
    "field": "why",
-   "id": "s-c67afd139d",
+   "id": "s-08736c757f",
    "sources": [
     {
-     "quote": "A precise cut can take up to an order of magnitude longer than a rough cut.",
+     "quote": "Tolerancing - this is perhaps the most important and overlooked aspect of building. Do you understand tolerancing requirements, which have significant impact on the speed of a task? A precise cut can take up to an order of magnitude longer than a rough cut.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "A precise cut can take up to ten times longer than a rough cut, so tolerance should be set deliberately."
+   "text": "Tolerancing is called perhaps the most important and overlooked aspect of building, with significant impact on the speed of a task: a precise cut can take up to an order of magnitude longer than a rough cut."
   }
  ],
  "title": "Iconic Build Technique",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

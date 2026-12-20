@@ -7,20 +7,20 @@
  "questions": [
   {
    "about": [
-    "s-abfe2e5f52",
+    "s-4f30bed513",
     "s-415db790b1"
    ],
    "field": "dimensions",
-   "id": "q-ddeeef65d8",
+   "id": "q-8161361d8c",
    "kind": "gap",
    "options": [],
-   "prompt": "What block size and total wall height do we use? The slides give 9 courses but no block dimensions or finished height.",
+   "prompt": "The plan lays 6 courses, then 3 more, but gives no block size or finished height. What block size and total wall height do we use?",
    "state": "open",
    "why": "The course count alone does not fix the geometry."
   },
   {
    "about": [
-    "s-abfe2e5f52"
+    "s-4f30bed513"
    ],
    "field": "sequence",
    "id": "q-434a9f0613",
@@ -32,7 +32,7 @@
   },
   {
    "about": [
-    "s-26fb67fae5"
+    "s-53ba537e77"
    ],
    "field": "neighbors",
    "id": "q-77d001929e",
@@ -61,7 +61,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-f0e7145043",
+   "id": "s-8b0c868c86",
    "sources": [
     {
      "quote": "How to cut into hillside for retaining wall",
@@ -71,35 +71,35 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page links to Build 5 slides on cutting into a hillside for a retaining wall and on stabilizing with geotextile."
+   "text": "The wiki page links a slide on how to cut into a hillside for a retaining wall."
   },
   {
    "field": "sequence",
-   "id": "s-1a3e9accbf",
+   "id": "s-c83ede2ab7",
    "sources": [
     {
-     "quote": "Dig & Cut Shape to 10” below house\nCompact\nCorrect the base",
+     "quote": "Retaining Wall\nDig & Cut Shape to 10” below house\nCompact\nCorrect the base",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Excavation starts by cutting the shape to 10 inches below the house, then compacting and correcting the base."
+   "text": "The retaining wall plan starts: dig and cut the shape to 10 inches below the house, compact, and correct the base."
   },
   {
    "field": "sequence",
-   "id": "s-abfe2e5f52",
+   "id": "s-4f30bed513",
    "sources": [
     {
-     "quote": "Geotextile up wall\n2” gravel + 2” leveling gravel\nFirst course level\nLay 6 courses.",
+     "quote": "Geotextile up wall\n2” gravel + 2” leveling gravel\nFirst course level\nLay 6 courses. 10:10 hr.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The first layers are geotextile up the wall, 2 inch gravel plus 2 inch leveling gravel, a level first course, then 6 courses."
+   "text": "Next in the plan: geotextile up the wall, 2 inch gravel plus 2 inch leveling gravel, first course level, then lay 6 courses, marked 10:10 hr."
   },
   {
    "field": "sequence",
@@ -145,19 +145,19 @@
   },
   {
    "field": "dimensions",
-   "id": "s-26fb67fae5",
+   "id": "s-53ba537e77",
    "sources": [
     {
-     "quote": "Needs to do layers\n3.9  yard for 12” space behind",
+     "quote": "Gravel spread for skirt retaining wall\n15 min\nNeeds to do layers\n3.9  yard for 12” space behind",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The gravel behind the wall is estimated at 3.9 yards for a 12 inch space behind, placed in layers."
+   "text": "For gravel spread for the skirt retaining wall, the time plan says it needs to be done in layers and gives 3.9 yard for a 12 inch space behind."
   }
  ],
  "title": "Retaining Walls",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:18+00:00"
 }

@@ -7,24 +7,26 @@
  "questions": [
   {
    "about": [
-    "s-6c377d0170",
-    "s-4e37a5325b"
+    "s-3ccf7ea589",
+    "s-c6f3ce6f7a"
    ],
    "field": "joints",
-   "id": "q-b581ae6647",
+   "id": "q-30d4293248",
    "kind": "confirm",
    "options": [],
-   "prompt": "The Build 3 slide for the second floor tub drain is marked reference only, and the wiki says the design was modified to use solid fittings. Is the Build 4 version the one we build now?",
+   "prompt": "The tub drain slide is marked reference only, not as built, and the wiki says the design was modified to use solid fittings. Is the solid-fitting design the one we build now?",
    "state": "open",
-   "why": "The Build 3 assembly may not match the current fittings."
+   "why": "The slide's assembly may not match the current fittings."
   },
   {
-   "about": [],
+   "about": [
+    "s-c6f3ce6f7a"
+   ],
    "field": "parts",
-   "id": "q-49ebc3cc5e",
+   "id": "q-3e0a732a6d",
    "kind": "gap",
    "options": [],
-   "prompt": "The Build 3 slides list a 3.56 inch and a 5.8 inch square size marked not for future builds. What is the current tub drain kit and what size is its cutout?",
+   "prompt": "The tub drain slide lists 3.56 inch and 5.8 inch squares marked not future builds. What cutout size does the current tub drain need?",
    "state": "open",
    "why": "No current kit or cutout is named."
   }
@@ -47,31 +49,31 @@
   },
   {
    "field": "best_source",
-   "id": "s-9122ddafd0",
+   "id": "s-10e4460c70",
    "sources": [
     {
-     "quote": "Design was modified slightly from this.",
+     "quote": "*2nd floor bath drain - [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g251b8087080_0_113#slide=id.g251b8087080_0_113]\n*Design was modified slightly from this.",
      "sha256": "ad71a5b911fd7d29cbcc6f71efaf0e449709b0cf9f6b604fa710ad78af7f9c7e",
      "title": "Second Floor Bath Tub Drain",
      "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page says the second floor tub drain design in the Build 4 deck was modified slightly from the Build 3 design."
+   "text": "The wiki page links a 2nd floor bath drain slide and says the design was modified slightly from it."
   },
   {
    "field": "why",
-   "id": "s-6c377d0170",
+   "id": "s-3ccf7ea589",
    "sources": [
     {
-     "quote": "Goal is to use solid fittings as code requires solid pvc when drain is concealed",
+     "quote": "Design was modified slightly from this. Goal is to use solid fittings as code requires solid pvc when drain is concealed",
      "sha256": "ad71a5b911fd7d29cbcc6f71efaf0e449709b0cf9f6b604fa710ad78af7f9c7e",
      "title": "Second Floor Bath Tub Drain",
      "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
     }
    ],
    "status": "sourced",
-   "text": "The redesign uses solid fittings because code requires solid PVC when the drain is concealed."
+   "text": "The goal of the modified design is to use solid fittings, as code requires solid PVC when the drain is concealed."
   },
   {
    "field": "dimensions",
@@ -89,17 +91,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-2a5b67b55a",
+   "id": "s-20f990ab94",
    "sources": [
     {
-     "quote": "Drill 4” hole thru floor for PVC elbow",
+     "quote": "11. Floor 2 shower\n11\nVerify fit to Tub Drain Kit when shopping\nWasher goes on top of tub\n\nInstructions:\nDrill 4” hole thru floor for PVC elbow",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "A 4 inch hole is drilled through the floor for the PVC elbow."
+   "text": "The Floor 2 shower slide's instructions start with drilling a 4 inch hole through the floor for the PVC elbow."
   },
   {
    "field": "joints",
@@ -117,24 +119,24 @@
   },
   {
    "field": "parts",
-   "id": "s-443e035133",
+   "id": "s-25b1738072",
    "sources": [
     {
-     "quote": "Insert 2 slip joints",
+     "quote": "PVC glue all, with elbow going straight down\nInsert 2 slip joints\nAttach to tub",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Two slip joints are inserted in the second floor tub drain assembly."
+   "text": "After gluing, the instructions say to insert 2 slip joints and attach to the tub."
   },
   {
    "field": "parts",
    "id": "s-df876d7a1e",
    "sources": [
     {
-     "quote": "Drain Washer goes on top of tub",
+     "quote": "Drain Washer goes on top of tub\nOverflow gasket goes outside of tub",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
@@ -145,19 +147,19 @@
   },
   {
    "field": "checks",
-   "id": "s-4e37a5325b",
+   "id": "s-c6f3ce6f7a",
    "sources": [
     {
-     "quote": "Reference only, not as built.",
+     "quote": "Reference only, not as built. \n3.56”x3.56”\n5.8”x5.8”\nnot future builds",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The drain slide is marked as reference only, not as built."
+   "text": "The slide is marked reference only, not as built, and lists 3.56 by 3.56 inch and 5.8 by 5.8 inch with the note not future builds."
   }
  ],
  "title": "Second Floor Bath Tub Drain",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

@@ -7,19 +7,6 @@
  "questions": [
   {
    "about": [
-    "s-adbfe2eb8a",
-    "s-6a91797c02"
-   ],
-   "field": "joints",
-   "id": "q-555d616338",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide says the ridge plates go on with 1.5 inch nails, another with 2-3/8 inch nails or a siding nailer as temporary attachment. Which do we use, and are they temporary or final?",
-   "state": "open",
-   "why": "The two Build 4 slides for the crane differ on the nail and on whether it is temporary."
-  },
-  {
-   "about": [
     "s-c0f80a1a4f"
    ],
    "field": "joints",
@@ -49,21 +36,21 @@
   },
   {
    "field": "what",
-   "id": "s-21dfe04303",
+   "id": "s-5adc17e78d",
    "sources": [
     {
-     "quote": "Hang from existing ridge using OSB bonding plates",
+     "quote": "Overhead Crane\noverheadrail.fcstd\n\nDesign Rationale:\nHang from existing ridge using OSB bonding plates",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The overhead crane in the workshop is a carriage on a rail hung from the existing roof ridge."
+   "text": "The overhead crane design rationale is to hang it from the existing ridge using OSB bonding plates."
   },
   {
    "field": "parts",
-   "id": "s-6419d47f71",
+   "id": "s-ed746169ad",
    "sources": [
     {
      "quote": "Core is a strongback made from 2x4 connected to a 2x6, hung with OSB and reinforced on the bottom with ¾” OSB or plywood",
@@ -73,7 +60,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The rail core is a strongback of 2x4 connected to a 2x6, hung with OSB and reinforced underneath with 3/4 inch OSB or plywood."
+   "text": "The core is a strongback made from 2x4 connected to a 2x6, hung with OSB and reinforced on the bottom with 3/4 inch OSB or plywood."
   },
   {
    "field": "parts",
@@ -119,7 +106,7 @@
   },
   {
    "field": "function",
-   "id": "s-09a14bf7c3",
+   "id": "s-65cf1e8bb3",
    "sources": [
     {
      "quote": "600 lb design strength",
@@ -129,7 +116,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The crane is designed for 600 lb."
+   "text": "The design strength is 600 lb."
   },
   {
    "field": "sequence",
@@ -147,7 +134,7 @@
   },
   {
    "field": "cuts",
-   "id": "s-cc279e64a7",
+   "id": "s-c984b16161",
    "sources": [
     {
      "quote": "Use 16’ long members if possible, but stagger the breaks and span each workshop bay junction",
@@ -157,7 +144,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Use 16 foot rail members where possible, staggering the breaks and spanning each workshop bay junction."
+   "text": "Use 16 foot long members if possible, but stagger the breaks and span each workshop bay junction."
   },
   {
    "field": "joints",
@@ -189,5 +176,5 @@
   }
  ],
  "title": "Overhead Crane",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

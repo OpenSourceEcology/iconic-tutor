@@ -11,34 +11,32 @@
     "s-18e26e8916"
    ],
    "field": "parts",
-   "id": "q-87c3c1a44e",
+   "id": "q-54980625e1",
    "kind": "conflict",
    "options": [],
-   "prompt": "One slide says the railing top plate is a 2x8 on the right side and 2x6 on front and back. Another says the top plate is 2x8 and goes over the front and back walls. Which is right?",
+   "prompt": "One slide says a 2x8 top plate on the right side and 2x6 on front and back. Another says the top plate is 2x8 and goes over the front and back walls. Is it 2x8 all round, or only on the right side?",
    "state": "open",
    "why": "The top plate size sets the cut list and the sheathing width it connects to."
   },
   {
-   "about": [
-    "s-caa3b1c8a4"
-   ],
+   "about": [],
    "field": "what",
-   "id": "q-5162fa3a55",
-   "kind": "confirm",
+   "id": "q-08c1ac61c4",
+   "kind": "gap",
    "options": [],
-   "prompt": "The terrace framing page links only the railing slides. Is terrace framing the railing and posts on the garage roof deck, or does it also include the floor framing under it?",
+   "prompt": "The sources describe only the terrace railing and its posts. Does terrace framing also include the deck framing under it?",
    "state": "open",
    "why": "The sources describe only the railing, so the module boundary is unclear."
   },
   {
    "about": [
-    "s-2eb08222b6"
+    "s-96b3598392"
    ],
    "field": "joints",
-   "id": "q-9015b13f80",
+   "id": "q-f1174cc169",
    "kind": "gap",
    "options": [],
-   "prompt": "The railing parts list shows 13 hurricane ties, but the nailing slides say to attach them to modules only. How many hurricane ties go on a terrace, and what do they connect?",
+   "prompt": "The slides say to attach hurricane ties to modules only. How many hurricane ties go on a terrace, and what do they connect?",
    "state": "open",
    "why": "The count and pattern are needed for the bill of materials."
   }
@@ -60,25 +58,11 @@
    "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the terrace, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing."
   },
   {
-   "field": "best_source",
-   "id": "s-caa3b1c8a4",
-   "sources": [
-    {
-     "quote": "*Railing Tech Drawing [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg/edit?slide=id.g1c4d1fcf8a6_0_198",
-     "sha256": "59d3b8477a0747dcb43575a5ed30d943fce2841a1bfbae75ea30f1c9c8cb242c",
-     "title": "Terrace Framing",
-     "url": "https://wiki.opensourceecology.org/wiki/Terrace_Framing"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki Terrace Framing page links the Railing Tech Drawing slide in the SEH 4 Build Doc Part 1 deck."
-  },
-  {
    "field": "parts",
    "id": "s-cada9417e8",
    "sources": [
     {
-     "quote": "Sheathing is T1-11 on the inside\nSheathing is ½” OSB on the outside",
+     "quote": "Railing Tech Drawing\nRailing\nNotes\nSheathing is T1-11 on the inside\nSheathing is ½” OSB on the outside",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
@@ -89,31 +73,17 @@
   },
   {
    "field": "parts",
-   "id": "s-05a33a7c05",
+   "id": "s-8d3f46d7ce",
    "sources": [
     {
-     "quote": "Sheathing is ½” OSB on the outside",
+     "quote": "Railing BOM\nRailing\nItemized\n[3] railing post kits\n[8] T1-11 sheets - inside of railing\n[13] hurricane ties (front railing to garage deck)\n[5.5] sheets of ½” OSB\n [6] 2x4x20 - ideally. Can do 2x4x16 and rest to fit\nNote the length is 19’ (fits between front and back walls of garage\n[3] 4x4 posts, 40” long [10’ total]",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Outside sheathing is 1/2 inch OSB."
-  },
-  {
-   "field": "parts",
-   "id": "s-cb6da8c4cb",
-   "sources": [
-    {
-     "quote": "[3] 4x4 posts, 40” long [10’ total]",
-     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
-     "title": "SEH 4 Build Doc Part 1",
-     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
-    }
-   ],
-   "status": "sourced",
-   "text": "The railing has three 4x4 posts, 40 inches long."
+   "text": "The railing parts list has three 4x4 posts, 40 inches long."
   },
   {
    "field": "parts",
@@ -145,7 +115,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-fa533249ea",
+   "id": "s-1627e4993a",
    "sources": [
     {
      "quote": "Sheathing is 38” wide, allowing connection to top plate (2x8)",
@@ -155,21 +125,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The railing sheathing is 38 inches wide, which lets it connect to the top plate."
+   "text": "The sheathing is 38 inches wide, allowing connection to the 2x8 top plate."
   },
   {
    "field": "dimensions",
-   "id": "s-96546d79ba",
+   "id": "s-de96df73d3",
    "sources": [
     {
-     "quote": "3.5” water drainage gap",
+     "quote": "Blocking is fit to place for edges of exterior and interior sheathing of railing\n3.5” water drainage gap",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "The railing has a 3.5 inch water drainage gap."
+   "text": "The railing drawing shows a 3.5 inch water drainage gap."
   },
   {
    "field": "dimensions",
@@ -243,7 +213,7 @@
   },
   {
    "field": "joints",
-   "id": "s-2eb08222b6",
+   "id": "s-96b3598392",
    "sources": [
     {
      "quote": "Attach hurricane tie - to modules only.",
@@ -253,7 +223,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Hurricane ties are attached to the wall modules only."
+   "text": "Hurricane ties are attached to modules only."
   },
   {
    "field": "tools",
@@ -271,7 +241,7 @@
   },
   {
    "field": "tools",
-   "id": "s-4d4e658e0c",
+   "id": "s-77b6c7bb90",
    "sources": [
     {
      "quote": "Actual: 3:45 to do front OSB, railing OSB, and railing T1-11. Does not include small band below gutter. 15 sheets. 15 minutes per sheet.",
@@ -281,9 +251,9 @@
     }
    ],
    "status": "sourced",
-   "text": "On the first build, front OSB, railing OSB and railing T1-11 took 3 hours 45 minutes for 15 sheets, about 15 minutes per sheet."
+   "text": "Front OSB, railing OSB and railing T1-11 actually took 3 hours 45 minutes for 15 sheets, 15 minutes per sheet, not counting the small band below the gutter."
   }
  ],
  "title": "Terrace Framing",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

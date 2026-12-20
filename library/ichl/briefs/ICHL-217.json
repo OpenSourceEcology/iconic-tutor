@@ -18,12 +18,12 @@
   {
    "about": [],
    "field": "checks",
-   "id": "q-087b7351f5",
+   "id": "q-32ec75af42",
    "kind": "gap",
    "options": [],
-   "prompt": "The Build 7 notes record an exterior GFCI test trip showing open neutral. How was it fixed?",
+   "prompt": "If an exterior GFCI test trip shows open neutral, what is the fix?",
    "state": "open",
-   "why": "The slide records the symptom only."
+   "why": "The build notes record the symptom only."
   }
  ],
  "registry_revision": 339153,
@@ -41,34 +41,6 @@
    ],
    "status": "sourced",
    "text": "Electrical finish installation. Scope: Defines installation/termination of receptacle devices into prepared boxes and verification of mounting/orientation. Boundary: excludes concealed branch wiring and the electrical box rough-in."
-  },
-  {
-   "field": "parts",
-   "id": "s-418adbc092",
-   "sources": [
-    {
-     "quote": "22.5 CI duplex combo. Use 25ci box.",
-     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
-     "title": "Build 7 - Utility Wall",
-     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
-    }
-   ],
-   "status": "sourced",
-   "text": "A duplex combo box needs 22.5 ci, so a 25 ci box is used."
-  },
-  {
-   "field": "parts",
-   "id": "s-b0335ac489",
-   "sources": [
-    {
-     "quote": "Duplex, 2 devices - 28 CI;",
-     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
-     "title": "Build 7 - Utility Wall",
-     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
-    }
-   ],
-   "status": "sourced",
-   "text": "A duplex box with 2 devices is 28 CI."
   },
   {
    "field": "mistakes",
@@ -100,17 +72,17 @@
   },
   {
    "field": "mistakes",
-   "id": "s-08d661b784",
+   "id": "s-f342d7cd03",
    "sources": [
     {
-     "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain.",
+     "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain. Drill weepholes in bottom plug. Only way to do this right is a threaded nipple through wall for water tight connection on back. No way to fix this if this is not set up at the rough-in stage.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Exterior GFCI boxes get butyl tape on the vinyl, a loose bottom knockout and weep holes so water drains, and a threaded nipple through the wall must be set at rough-in."
+   "text": "For exterior GFCI boxes, butyl tape is a waterproof addition to vinyl; leave the bottom knockout loose so water can drain and drill weepholes in the bottom plug. The only way to do it right is a threaded nipple through the wall, and this cannot be fixed if it is not set up at the rough-in stage."
   },
   {
    "field": "function",
@@ -128,5 +100,5 @@
   }
  ],
  "title": "Receptacle Installation",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

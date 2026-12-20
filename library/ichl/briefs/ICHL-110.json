@@ -7,36 +7,39 @@
  "questions": [
   {
    "about": [
-    "s-c092f7831a",
-    "s-8c55deb0f1"
+    "s-c3af18ef54",
+    "s-713241e8fe"
    ],
    "field": "variants",
-   "id": "q-e76573db45",
+   "id": "q-04b1489ff6",
    "kind": "confirm",
    "options": [],
-   "prompt": "SH6 has two entrance builds, one with a 3/4 inch check valve and one for module i1 stepping 1 inch down to 3/4. Which one do we build now?",
+   "prompt": "The SH7 entrance uses a 3/4 inch pressure reducer, and the module i1 water source in the crash course deck uses a 1 inch reducer going to 3/4. Which should new builds follow, or do both stand for different cases?",
    "state": "open",
    "why": "They have different parts lists."
   },
   {
-   "about": [],
+   "about": [
+    "s-4f20bdb389"
+   ],
    "field": "dimensions",
-   "id": "q-b9c9f30f9a",
+   "id": "q-aa4b02ae48",
    "kind": "gap",
    "options": [],
-   "prompt": "The build sheet shows PEX stub lengths of 3.5, 3 and 2.5 inches with blanks beside them. Are those cut lengths, and what are they measured from?",
+   "prompt": "The build step lists PEX stubs with 3.5, 3 and 2.5 inches written beside them. Are those cut lengths, and what are they measured from?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-2fc3c1381f"
+    "s-4417924d8c",
+    "s-3d2c2931d1"
    ],
    "field": "best_source",
-   "id": "q-77fdfa3c47",
+   "id": "q-26c11cba0c",
    "kind": "confirm",
    "options": [],
-   "prompt": "The page says the SH4 design was simplified later. Is SH7 the current design to copy?",
+   "prompt": "The page says the SH4 design was simplified later. Is the SH7 entrance the current design to copy?",
    "state": "open",
    "why": ""
   }
@@ -59,7 +62,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-2fc3c1381f",
+   "id": "s-4417924d8c",
    "sources": [
     {
      "quote": "SH4 - tools used - design was simplified in later version to [[5 Minute Design]].",
@@ -69,63 +72,63 @@
     }
    ],
    "status": "sourced",
-   "text": "The Water Service Entrance page lists SH4 as simplified in a later version, with SH6 and SH7 build docs."
+   "text": "The Water Service Entrance page says the SH4 design was simplified in a later version to the 5 Minute Design."
   },
   {
    "field": "best_source",
-   "id": "s-85dd8d49d2",
+   "id": "s-3d2c2931d1",
    "sources": [
     {
-     "quote": "Based on Sharkbite Fittings vBOM.",
+     "quote": "Water Service Entrance - SH7\n\nBased on Sharkbite Fittings vBOM.",
      "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
      "title": "SH7 Build Working Doc",
      "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
     }
    ],
    "status": "sourced",
-   "text": "The SH7 build deck has the water service entrance slide, based on the Sharkbite fittings vBOM."
+   "text": "The SH7 water service entrance slide is based on the Sharkbite fittings vBOM."
   },
   {
    "field": "parts",
-   "id": "s-8c55deb0f1",
+   "id": "s-c3af18ef54",
    "sources": [
     {
-     "quote": "¾” Pressure Reducer",
+     "quote": "Water Service Entrance - SH7\n\nBased on Sharkbite Fittings vBOM. \nSee also Water System Design Guide.\n¾” Pressure Reducer",
      "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
      "title": "SH7 Build Working Doc",
      "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
     }
    ],
    "status": "sourced",
-   "text": "The assembly includes a 3/4 inch pressure reducer."
+   "text": "The SH7 water service entrance uses a 3/4 inch pressure reducer."
   },
   {
    "field": "parts",
-   "id": "s-0743c6e04c",
+   "id": "s-57109916ad",
    "sources": [
     {
-     "quote": "Sharkbite hose bib Cold supply",
+     "quote": "¾” Pressure Reducer\n$30\n$7 \n¾”-½” Reducer\n$4\n¾” Check Valve”\n$8\nSharkbite hose bib\nCold supply",
      "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
      "title": "SH7 Build Working Doc",
      "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
     }
    ],
    "status": "sourced",
-   "text": "The assembly includes a Sharkbite hose bib on the cold supply."
+   "text": "After the 3/4 inch pressure reducer, the SH7 slide lists a 3/4 to 1/2 inch reducer, a 3/4 inch check valve, a Sharkbite hose bib and a cold supply."
   },
   {
    "field": "sequence",
-   "id": "s-6c9e684cf6",
+   "id": "s-4f20bdb389",
    "sources": [
     {
-     "quote": "Cut and ream PEX stubs,",
+     "quote": "Build:\nCut and ream PEX stubs, \n[1] 1” - __________3.5”\n[2] 3/4” - __________3”\n[1] 1/2” - ___________2.5”",
      "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
      "title": "SH7 Build Working Doc",
      "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
     }
    ],
    "status": "sourced",
-   "text": "The PEX stubs are cut and reamed first."
+   "text": "The first build step is to cut and ream PEX stubs: one 1 inch, two 3/4 inch and one 1/2 inch, with 3.5, 3 and 2.5 inches written beside them."
   },
   {
    "field": "sequence",
@@ -143,7 +146,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-582bcdf52d",
+   "id": "s-9295101068",
    "sources": [
     {
      "quote": "Gap for removal tool",
@@ -153,25 +156,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The diagram leaves a gap for the removal tool."
+   "text": "The SH7 build slide marks a gap for the removal tool."
   },
   {
    "field": "variants",
-   "id": "s-c092f7831a",
+   "id": "s-713241e8fe",
    "sources": [
     {
-     "quote": "1” Pressure Reducer. Go to ¾”",
+     "quote": "Water Source - System in 1 hr - Module i1\nTo heater\nMinitank heater needs one.\nBased on Water Supply vBOM:\n2\n1” Pressure\nReducer. Go to ¾”",
      "sha256": "c50b8406923001079c2dc1c018c6aedf4025ccd0664defbc3d4d0e6b8db0eb9e",
      "title": "Builder Crash Course",
      "url": "https://docs.google.com/presentation/d/10tPwEa_B8MqIVGYKhP3-JYvfBJcMC06Ec3X4arX7Cu0"
     }
    ],
    "status": "sourced",
-   "text": "SH6 also documents a water source for module i1 that uses a 1 inch pressure reducer stepped down to 3/4 inch."
+   "text": "The Builder Crash Course deck (linked from the page as SH6) has a slide titled Water Source - System in 1 hr - Module i1 that uses a 1 inch pressure reducer going to 3/4 inch."
   },
   {
    "field": "neighbors",
-   "id": "s-377c969a77",
+   "id": "s-f426bac630",
    "sources": [
     {
      "quote": "Water - hose bib; water supply entrance from under the ground",
@@ -181,23 +184,23 @@
     }
    ],
    "status": "sourced",
-   "text": "The water supply enters the house from under the ground, listed with the hose bib among exterior penetrations."
+   "text": "In the Build 4 penetration notes, water penetrations are the hose bib and the water supply entrance from under the ground."
   },
   {
    "field": "neighbors",
-   "id": "s-90f248537d",
+   "id": "s-7351156b12",
    "sources": [
     {
-     "quote": "electrical boxes, appliances, heat pump MEP hole, washer, water supply, water shutoff compartment.",
+     "quote": "(3) Interior device mounting penetrations - through interior sheathing  - electrical boxes, appliances, heat pump MEP hole, washer, water supply, water shutoff compartment.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Interior device penetrations include the water supply and a water shutoff compartment."
+   "text": "Interior device mounting penetrations through the interior sheathing include the water supply and a water shutoff compartment."
   }
  ],
  "title": "Water Service Entrance",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:13+00:00"
 }

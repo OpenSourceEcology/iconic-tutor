@@ -6,27 +6,31 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-7c9e002ca2",
+    "s-a920a817fb",
+    "s-e1740b8453"
+   ],
    "field": "variants",
    "id": "q-7de2ec87f4",
    "kind": "gap",
    "options": [],
    "prompt": "Which bathroom sink drain versions do we build: single sink, double vanity, or both, and on which floors?",
    "state": "open",
-   "why": "Floor 1 has a single drain slide and floor 2 a double sink at 33 inches."
+   "why": "Bathroom 2 has a double sink with 33 inches of drain separation, and drain positions are given for floor 1 and floor 2."
   },
   {
    "about": [
-    "s-2ddc92a3f0",
-    "s-728a53adf9"
+    "s-a920a817fb",
+    "s-e1740b8453"
    ],
    "field": "dimensions",
-   "id": "q-1a3cebddf2",
+   "id": "q-9f652034e3",
    "kind": "confirm",
    "options": [],
-   "prompt": "The 10-3/8 inch from the back wall and 7.5 inch below vanity surface come from Build 8. Are they the final rough-in numbers for the vanity drain?",
+   "prompt": "Build 8 puts the vanity drain 10-3/8 inches from the back wall and 7.5 inches below the vanity surface. Are those the final rough-in numbers?",
    "state": "open",
-   "why": "Earlier slides give 10 or 15 inches from the wall."
+   "why": "They come from one build's notes."
   }
  ],
  "registry_revision": 339153,
@@ -47,7 +51,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-72ae72b77b",
+   "id": "s-a3e574ba31",
    "sources": [
     {
      "quote": "Second floor - goes into the utility wall",
@@ -57,7 +61,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page lists Build 3 slides for kitchen and bath drains and Build 4 slides for the second floor drain going into the utility wall, the vanities and finish trim."
+   "text": "A linked slide notes that on the second floor it goes into the utility wall."
   },
   {
    "field": "best_source",
@@ -75,35 +79,35 @@
   },
   {
    "field": "best_source",
-   "id": "s-a1e3d13f95",
+   "id": "s-f4eb710f6e",
    "sources": [
     {
-     "quote": "refers to the most complete CAD set - for Seed Eco-Home 4",
+     "quote": "refers to the most complete CAD set - for Seed Eco-Home 4 - [[Seed Eco-Home 4 3D CAD]]\n\nThis is main basis for Iconic CAD completion, minus later iterations of modular trusses and modularized power center and modularized heat pump.",
      "sha256": "9bf49f9611c5a93182eb212e88665499535436be63800c1879fa8554b42186e6",
      "title": "Master CAD",
      "url": "https://wiki.opensourceecology.org/wiki/Master_CAD"
     }
    ],
    "status": "sourced",
-   "text": "The Master CAD is the most complete set, for Seed Eco-Home 4, and is missing later modular trusses, power center and heat pump."
+   "text": "Master CAD is the most complete CAD set, for Seed Eco-Home 4, and the main basis for Iconic CAD, minus later iterations of modular trusses, the modularized power center and the modularized heat pump."
   },
   {
    "field": "dimensions",
-   "id": "s-c5abb502e2",
+   "id": "s-7c9e002ca2",
    "sources": [
     {
-     "quote": "33” critical dimension",
+     "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height\n33” drain separation required",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "A double bathroom sink needs a 33 inch critical dimension between the drains."
+   "text": "The double sink in Bathroom 2 requires 33 inches of drain separation."
   },
   {
    "field": "dimensions",
-   "id": "s-2ddc92a3f0",
+   "id": "s-a920a817fb",
    "sources": [
     {
      "quote": "Floor 2: Tee on floor 2. Drain is 10-⅜” from back wall. Drain is 7.5” below vanity surface (not top of backsplash). Drains are ~14” from edge.",
@@ -113,11 +117,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The vanity drain is 10-3/8 inches from the back wall and 7.5 inches below the vanity surface, with drains about 14 inches from the edge."
+   "text": "On floor 2 there is a tee; the drain is 10-3/8 inches from the back wall and 7.5 inches below the vanity surface (not the top of the backsplash), and drains are about 14 inches from the edge."
   },
   {
    "field": "dimensions",
-   "id": "s-728a53adf9",
+   "id": "s-e1740b8453",
    "sources": [
     {
      "quote": "Floor 1: Drain is about 24.5” from edge (half way), 10-⅜” from back wall",
@@ -127,25 +131,25 @@
     }
    ],
    "status": "sourced",
-   "text": "On floor 1 the bathroom drain is about 24.5 inches from the edge and 10-3/8 inches from the back wall."
+   "text": "On floor 1 the drain is about 24.5 inches from the edge (half way) and 10-3/8 inches from the back wall."
   },
   {
    "field": "parts",
-   "id": "s-eb611f5e08",
+   "id": "s-42cabd6466",
    "sources": [
     {
-     "quote": "We can avoid this hell  labor persective - 12 glue joints, 24 parts) with 2 parts, no glue.",
+     "quote": "Send pipe to back wall - more space available.\nBut this is hell from the labor + part count perspective.\nWe can avoid this hell  labor persective - 12 glue joints, 24 parts) with 2 parts, no glue.",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "Rigid PVC under a double sink takes 12 glue joints and 24 parts, while the flexible alternative takes 2 parts and no glue."
+   "text": "Sending the pipe to the back wall this way is hell for labor and part count, 12 glue joints and 24 parts; it can be done instead with 2 parts and no glue."
   },
   {
    "field": "why",
-   "id": "s-c5ddeb4fd4",
+   "id": "s-81b7e9d540",
    "sources": [
     {
      "quote": "Oversize bath sink to allow non-use of AAV if AHJ allows",
@@ -155,9 +159,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The bath sink is oversized so an air admittance valve can be skipped if the authority having jurisdiction allows."
+   "text": "Oversize the bath sink to allow not using an air admittance valve, if the authority having jurisdiction allows."
   }
  ],
  "title": "Bathroom Sink Drain Assembly",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

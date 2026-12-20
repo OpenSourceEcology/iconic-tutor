@@ -7,27 +7,14 @@
  "questions": [
   {
    "about": [
-    "s-e1439e4ca2",
-    "s-153aa397e7"
-   ],
-   "field": "materials",
-   "id": "q-5fc8c19e8c",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One note says residential floors get no guard, but the summary and another note use a polish or stain guard before the last step. Do we use a guard?",
-   "state": "open",
-   "why": "It decides the product list and the final sequence step."
-  },
-  {
-   "about": [
     "s-aebdb02bca",
     "s-3235a08959"
    ],
    "field": "materials",
-   "id": "q-dc7b20cee9",
-   "kind": "conflict",
+   "id": "q-965ddec4aa",
+   "kind": "confirm",
    "options": [],
-   "prompt": "The page lists a lithium densifier, but also says potassium silicate lasts longest and lithium is shiniest. Which one do we use?",
+   "prompt": "The page lists a lithium densifier, and says potassium silicate gives the longest lasting floor while lithium is shiniest. Do we stay with lithium?",
    "state": "open",
    "why": "The densifier sets the purchase and timing."
   },
@@ -36,15 +23,19 @@
     "s-04a70e73d0"
    ],
    "field": "parameters",
-   "id": "q-e045bfe5fa",
+   "id": "q-dbcd1b49f9",
    "kind": "confirm",
    "options": [],
-   "prompt": "The page says to start with 5000 PSI concrete for polishing, while the slab page says M20 at about 2900 PSI is the official word. What strength is our slab?",
+   "prompt": "The page says to start with 5000 PSI concrete, not 3500, because it polishes better. What strength is our slab?",
    "state": "open",
    "why": "It decides if the slab can be polished well."
   },
   {
-   "about": [],
+   "about": [
+    "s-ff751bea72",
+    "s-575d37b9e2",
+    "s-f14a306594"
+   ],
    "field": "sequence",
    "id": "q-c0cb2056df",
    "kind": "gap",
@@ -86,7 +77,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-4b202bf6f3",
+   "id": "s-a39fef8fc5",
    "sources": [
     {
      "quote": "Dry advantage - no cleanup and shinier.",
@@ -96,11 +87,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Dry grinding and polishing has no cleanup and is shinier than wet."
+   "text": "Dry has the advantage of no cleanup and a shinier result."
   },
   {
    "field": "sequence",
-   "id": "s-49bf05a7e9",
+   "id": "s-ff751bea72",
    "sources": [
     {
      "quote": "Start with 50 grit dry - $10 for one",
@@ -110,7 +101,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Start with 50 grit dry, after bulk grinding of rough spots."
+   "text": "Start with 50 grit dry; one disc is $10."
   },
   {
    "field": "mistakes",
@@ -142,45 +133,45 @@
   },
   {
    "field": "tools",
-   "id": "s-da121d2376",
+   "id": "s-6aa427cf14",
    "sources": [
     {
-     "quote": "Use 6 of these at one time mounted to a common bar, if you have open space to work with. Each is under 4 lb, so 24 lb total + mounting bar. 3A each for a total of 18A",
+     "quote": "Use 6 of these at one time mounted to a common bar, if you have open space to work with. Each is under 4 lb, so 24 lb total + mounting bar. 3A each for a total of 18A\n**Hercules- [https://www.harborfreight.com/3-amp-corded-5-in-variable-speed-random-orbital-sander-56458.html]",
      "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
      "title": "Concrete Polishing",
      "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
     }
    ],
    "status": "sourced",
-   "text": "Use 6 orbital sanders mounted to a common bar, each under 4 lb and 3A, for 24 lb and 18A total plus the bar."
+   "text": "Use 6 random orbital sanders, such as the Hercules 3 amp, at one time on a common bar if there is open space; each is under 4 lb, so 24 lb total plus the bar, and 3A each for 18A total."
   },
   {
    "field": "tools",
-   "id": "s-a227ef1a2d",
+   "id": "s-4b34aa2e7d",
    "sources": [
     {
-     "quote": "15 seconds per foot travel rate:",
+     "quote": "=How to Use an Orbital Sander=\n*15 seconds per foot travel rate:",
      "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
      "title": "Concrete Polishing",
      "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
     }
    ],
    "status": "sourced",
-   "text": "The sander travel rate is 15 seconds per foot."
+   "text": "The orbital sander travel rate is 15 seconds per foot."
   },
   {
    "field": "tools",
-   "id": "s-d46a37e404",
+   "id": "s-36f66ca766",
    "sources": [
     {
-     "quote": "meaning 5.2 hours per 500 sf pad. Save 20% by not doing under stairs and cabinets, you have 4.7 hours per pass. 5 sander gang gets that down to 1 hour.",
+     "quote": "Calculations - if 15 seconds per foot, we have 39 passes lengthwise for one passthrough - meaning 1248 feet - meaning 5.2 hours per 500 sf pad. Save 20% by not doing under stairs and cabinets, you have 4.7 hours per pass. 5 sander gang gets that down to 1 hour.",
      "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
      "title": "Concrete Polishing",
      "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
     }
    ],
    "status": "sourced",
-   "text": "One pass over a 500 sf pad takes about 5.2 hours, or 4.7 hours per pass without the areas under stairs and cabinets; a 5 sander gang gets that down to 1 hour."
+   "text": "At 15 seconds per foot, one pass over a 500 sf pad is 39 lengthwise passes, 1248 feet, or 5.2 hours; skipping under stairs and cabinets saves 20%, giving 4.7 hours per pass; a 5 sander gang gets that down to 1 hour."
   },
   {
    "field": "mistakes",
@@ -212,7 +203,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-6963304a20",
+   "id": "s-f14a306594",
    "sources": [
     {
      "quote": "200-400 grit step most of the time.",
@@ -222,7 +213,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Densify at the 200-400 grit step most of the time, or early if the concrete is really soft."
+   "text": "Densify at the 200-400 grit step most of the time."
   },
   {
    "field": "checks",
@@ -282,31 +273,31 @@
   },
   {
    "field": "parameters",
-   "id": "s-abc840b960",
+   "id": "s-eb8198d4a5",
    "sources": [
     {
-     "quote": "Densifier seals cracks up to 0.7 mm",
+     "quote": "Densifier seals cracks up to 0.7 mm  [https://www.ecohome.net/guides/2199/finishing-concrete-floors-with-silicate-densifiers/]\n*Use cementitious filler for cracks",
      "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
      "title": "Concrete Polishing",
      "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
     }
    ],
    "status": "sourced",
-   "text": "Densifier seals cracks up to 0.7 mm; use cementitious filler for larger ones."
+   "text": "Densifier seals cracks up to 0.7 mm; use cementitious filler for cracks."
   },
   {
    "field": "why",
-   "id": "s-e1439e4ca2",
+   "id": "s-30fa0e4848",
    "sources": [
     {
-     "quote": "For residential - no guard.",
+     "quote": "For residential - no guard. \n**Guard wears out. Shine is harder and lasts longer = lower maintenance cost + better look.",
      "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
      "title": "Concrete Polishing",
      "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
     }
    ],
    "status": "sourced",
-   "text": "For residential use no guard, because guard wears out while the shine lasts longer."
+   "text": "For residential, no guard: guard wears out, while shine is harder and lasts longer, for lower maintenance cost and a better look."
   },
   {
    "field": "sequence",
@@ -324,7 +315,7 @@
   },
   {
    "field": "materials",
-   "id": "s-c87e2bfd0e",
+   "id": "s-4400866e9f",
    "sources": [
     {
      "quote": "$3-12/sf [https://www.concretenetwork.com",
@@ -334,7 +325,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Professional polishing costs $3-12/sf."
+   "text": "The cost is $3-12/sf."
   },
   {
    "field": "tools",
@@ -352,5 +343,5 @@
   }
  ],
  "title": "Polished Concrete",
- "updated": "2026-12-20T21:02:21+00:00"
+ "updated": "2026-12-20T21:28:23+00:00"
 }

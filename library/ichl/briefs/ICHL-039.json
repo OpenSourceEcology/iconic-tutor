@@ -7,13 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-dce3920b25"
+    "s-35b1d429ac"
    ],
    "field": "tools",
-   "id": "q-130f445fa3",
+   "id": "q-39e4ccf2ec",
    "kind": "gap",
    "options": [],
-   "prompt": "The Master Tool List page has only a diagram and a photo link, with no tool names. Where is the canonical list, or should we build it from the tools named on the cheat sheets?",
+   "prompt": "Where is the master tool list kept, or should we build it from the tools named on the build cheat sheets?",
    "state": "open",
    "why": "Every task's tool list is meant to point at this registry."
   }
@@ -36,7 +36,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-dce3920b25",
+   "id": "s-35b1d429ac",
    "sources": [
     {
      "quote": "Photos from Builds=\n*SH4 - [https://photos.google.com/share",
@@ -46,11 +46,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The Master Tool List page holds one diagram and one photo album from the SH4 build; the tool names themselves are not on the page."
+   "text": "The Master Tool List page links a photo album from the SH4 build."
   },
   {
    "field": "tools",
-   "id": "s-e29b35b46e",
+   "id": "s-448aed03e4",
    "sources": [
     {
      "quote": "Tools:\n1” crown stapler + hoses\n3” framing nailer\nCordless circular saw\nCordless drill\nCordless impact\nChalk line + tape measure",
@@ -60,23 +60,23 @@
     }
    ],
    "status": "sourced",
-   "text": "One Hangar cheat sheet lists its tools as a 1 inch crown stapler with hoses, a 3 inch framing nailer, cordless circular saw, cordless drill, cordless impact, and chalk line with tape measure."
+   "text": "One build cheat sheet lists its tools as a 1 inch crown stapler with hoses, a 3 inch framing nailer, cordless circular saw, cordless drill, cordless impact, and chalk line with tape measure."
   },
   {
    "field": "tools",
-   "id": "s-0a998e5329",
+   "id": "s-e36b542024",
    "sources": [
     {
-     "quote": "Cordless circular saw\nCordless impact\nString line \ntape measure",
+     "quote": "Tools:\nCordless circular saw\nCordless impact\nString line \ntape measure",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "Another cheat sheet lists a cordless circular saw, cordless impact, string line and tape measure."
+   "text": "Another build cheat sheet lists its tools as a cordless circular saw, cordless impact, string line and tape measure."
   }
  ],
  "title": "Master Tool List",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

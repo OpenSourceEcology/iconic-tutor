@@ -6,14 +6,16 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-d1b7fbdc70"
+   ],
    "field": "dimensions",
-   "id": "q-027544e6ba",
+   "id": "q-1cd56fc3f4",
    "kind": "gap",
    "options": [],
-   "prompt": "How wide is a standard walkway, and what grade does it take to the porch?",
+   "prompt": "The notes give a walkway of up to 4 by 30 feet. What slope should the walkway have?",
    "state": "open",
-   "why": "Only a 4 by 30 foot area is given."
+   "why": "Only the area is given."
   }
  ],
  "registry_revision": 339153,
@@ -48,19 +50,19 @@
   },
   {
    "field": "joints",
-   "id": "s-c6ef7d3df5",
+   "id": "s-019580292f",
    "sources": [
     {
-     "quote": "Use geogrid + Holland stone edging identical to the way the driveway is done",
+     "quote": "Driveway to Walkway\n50’  to road\nPorch\nGarage\nRoad\nUse geogrid + Holland stone edging identical to the way the driveway is done",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The walkway uses geogrid and Holland stone edging identical to the driveway."
+   "text": "On the Driveway to Walkway slide: use geogrid and Holland stone edging, identical to the way the driveway is done."
   }
  ],
  "title": "Walkway",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:18+00:00"
 }

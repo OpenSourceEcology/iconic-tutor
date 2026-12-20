@@ -7,31 +7,21 @@
  "questions": [
   {
    "about": [
-    "s-815f442f42",
-    "s-108ead10f3"
+    "s-79b2339568"
    ],
-   "field": "parts",
-   "id": "q-c421308218",
-   "kind": "conflict",
+   "field": "what",
+   "id": "q-053ae88102",
+   "kind": "confirm",
    "options": [],
-   "prompt": "One slide asks for a 0.2 mm (8 mil) poly barrier, another has a 0.8 mm underlayment with a note that it may already be a vapor barrier. What layers go under the floor on the concrete slab?",
+   "prompt": "One installation slide references the EZ Plank instructions. What floor product do we install now?",
    "state": "open",
-   "why": "The substrate layers set the parts list and the floor height at doors."
+   "why": "The underlayment, cutting tools and gap rules depend on the product."
   },
   {
    "about": [
-    "s-757b378aae"
+    "s-6a7bfcb49f",
+    "s-336c3608fe"
    ],
-   "field": "what",
-   "id": "q-de7a104393",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The older slides cite laminate and EZ Plank instructions, while the later ones say vinyl plank. Is the floor laminate or vinyl plank now?",
-   "state": "open",
-   "why": "The underlayment, cutting tools and gap rules differ between the two."
-  },
-  {
-   "about": [],
    "field": "parts",
    "id": "q-5df0b12555",
    "kind": "gap",
@@ -59,49 +49,49 @@
   },
   {
    "field": "best_source",
-   "id": "s-2cf580aebd",
+   "id": "s-7b18caced9",
    "sources": [
     {
-     "quote": "Hallway flooring procedure",
+     "quote": "=Build Doc folder=\n*Hallway flooring procedure [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk/edit?slide=id.g32c213d823c_0_0",
      "sha256": "62bd20e96859557762e51988181b005c9495c02021e50a67b447af68875f63f7",
      "title": "36.5 Flooring",
      "url": "https://wiki.opensourceecology.org/wiki/36.5_Flooring"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page lists the hallway flooring procedure slides as a build document."
+   "text": "Under Build Doc folder, the Flooring page links slides for the hallway flooring procedure."
   },
   {
    "field": "best_source",
-   "id": "s-1a317705f5",
+   "id": "s-efce3e40e3",
    "sources": [
     {
-     "quote": "Installation hints and cheatsheet",
+     "quote": "=Build Doc folder=\n*Hallway flooring procedure [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk/edit?slide=id.g32c213d823c_0_0#slide=id.g32c213d823c_0_0]\n*Installation hints and cheatsheet [",
      "sha256": "62bd20e96859557762e51988181b005c9495c02021e50a67b447af68875f63f7",
      "title": "36.5 Flooring",
      "url": "https://wiki.opensourceecology.org/wiki/36.5_Flooring"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page lists an installation hints and cheatsheet slide."
+   "text": "The Flooring page's Build Doc folder also links slides of installation hints and a cheatsheet."
   },
   {
    "field": "dimensions",
-   "id": "s-81b192dc48",
+   "id": "s-79b2339568",
    "sources": [
     {
-     "quote": "Direction: perp to front door",
+     "quote": "Flooring Installation\nReference doc. EZ Plank Instructions\nMake sure that you can tilt up when installing.\nTransition to garage\nDirection: perp to front door",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Plank direction is perpendicular to the front door."
+   "text": "The Flooring Installation slide, which references the EZ Plank instructions, gives the direction as perpendicular to the front door."
   },
   {
    "field": "function",
-   "id": "s-757b378aae",
+   "id": "s-ed8a9d4a26",
    "sources": [
     {
      "quote": "Concrete n Concrete subfloors shall be cured for at least 90 days before beginning the installation (Moisture Test: Moisture vapor transmission shall not exceed 3 lbs./1000 sq.ft./24 hours per ASTM F 1869 Calcium Chloride Test).",
@@ -111,35 +101,35 @@
     }
    ],
    "status": "sourced",
-   "text": "Concrete subfloor must cure at least 90 days before flooring installation, with moisture vapor transmission not above 3 lbs per 1000 sq ft per 24 hours."
+   "text": "Concrete subfloors shall be cured at least 90 days before beginning the installation; moisture vapor transmission shall not exceed 3 lbs per 1000 sq ft per 24 hours per the ASTM F 1869 calcium chloride test."
   },
   {
    "field": "parts",
-   "id": "s-108ead10f3",
+   "id": "s-6a7bfcb49f",
    "sources": [
     {
-     "quote": "Underlayment is 0.8 mm",
+     "quote": "Underlayment is 0.8 mm \nIs moisture barrier needed in addition to underlayment? Seems that all-in-one underlayment does both.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The underlayment is 0.8 mm thick."
+   "text": "The underlayment is 0.8 mm; the slide asks whether a moisture barrier is needed in addition and says it seems the all-in-one underlayment does both."
   },
   {
    "field": "parts",
-   "id": "s-815f442f42",
+   "id": "s-336c3608fe",
    "sources": [
     {
-     "quote": "Needs .2 mm poly barrier (8 mil). 6 mil even if it has vapor barrier.",
+     "quote": "Install instrux - \nNeeds .2 mm poly barrier (8 mil). 6 mil even if it has vapor barrier. But if underlayment has vapor barrier?",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "One slide calls for a .2 mm (8 mil) poly barrier, and 6 mil even when the underlayment has a vapor barrier."
+   "text": "A floor detail slide notes from the install instructions: needs a .2 mm (8 mil) poly barrier, 6 mil even if it has a vapor barrier; it then asks what applies if the underlayment has a vapor barrier."
   },
   {
    "field": "parts",
@@ -157,7 +147,7 @@
   },
   {
    "field": "parameters",
-   "id": "s-872ab6083a",
+   "id": "s-907ab4f9ff",
    "sources": [
     {
      "quote": "T-molding if 30’ L or W",
@@ -167,7 +157,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A T-molding is needed if the floor is 30 feet in length or width."
+   "text": "Use a T-molding if the floor is 30 feet in length or width."
   },
   {
    "field": "mistakes",
@@ -185,5 +175,5 @@
   }
  ],
  "title": "Flooring",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

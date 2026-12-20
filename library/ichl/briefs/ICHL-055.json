@@ -7,19 +7,19 @@
  "questions": [
   {
    "about": [
-    "s-b4fcf2d34d"
+    "s-33d916c4ca"
    ],
    "field": "field_sheet",
-   "id": "q-1b52c81364",
+   "id": "q-fefcf930a8",
    "kind": "gap",
    "options": [],
-   "prompt": "Which three or four of these planning points do you drill into a new builder first, and how do you check that they did the thinking before starting?",
+   "prompt": "Which of these planning points do you drill into a new builder first?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-abc4bbb4b8"
+    "s-036958c621"
    ],
    "field": "why",
    "id": "q-68eb61befd",
@@ -48,7 +48,7 @@
   },
   {
    "field": "what",
-   "id": "s-8c3435faa5",
+   "id": "s-e7652c3b78",
    "sources": [
     {
      "quote": "Building is a mental game, not a physical game. Even for heavy work such as building and hoisting modules: each can be designed out, tooled, jigged, mechanized, and automated.",
@@ -58,53 +58,53 @@
     }
    ],
    "status": "sourced",
-   "text": "Building is treated as a mental game: even heavy work such as hoisting modules can be designed out, tooled, jigged, mechanized or automated."
+   "text": "Building is a mental game, not a physical game: even heavy work such as building and hoisting modules can be designed out, tooled, jigged, mechanized and automated."
   },
   {
    "field": "what",
-   "id": "s-b4fcf2d34d",
+   "id": "s-33d916c4ca",
    "sources": [
     {
-     "quote": "make sure that you master each of these points - thinking about them and taking notes on them before starting any work.",
+     "quote": "For every build step, make sure that you master each of these points - thinking about them and taking notes on them before starting any work.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "For every build step, think through the checklist points and take notes before starting any work."
+   "text": "For every build step, master each of the listed points, thinking about them and taking notes on them before starting any work."
   },
   {
    "field": "why",
-   "id": "s-abc4bbb4b8",
+   "id": "s-036958c621",
    "sources": [
     {
-     "quote": "This efficiency can easily be up to about 10x faster for the proper way",
+     "quote": "Variable Efficiency - the range of speed or efficiency of a build can vary tremendously between good skill/technique/efficiency/effectiveness - and amateur work. This efficiency can easily be up to about 10x faster for the proper way",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Speed can differ by up to about 10 times between amateur work and the proper way."
+   "text": "The speed or efficiency of a build can vary tremendously between good technique and amateur work; the proper way can easily be up to about 10x faster."
   },
   {
    "field": "mistakes",
-   "id": "s-20532cfe83",
+   "id": "s-f231aa1957",
    "sources": [
     {
-     "quote": "Tolerancing - this is perhaps the most important and overlooked aspect of building.",
+     "quote": "Tolerancing - this is perhaps the most important and overlooked aspect of building. Do you understand tolerancing requirements, which have significant impact on the speed of a task?",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Tolerancing is called the most important and most overlooked aspect of building, because it drives the speed of a task."
+   "text": "Tolerancing is called perhaps the most important and overlooked aspect of building; tolerancing requirements have significant impact on the speed of a task."
   },
   {
    "field": "mistakes",
-   "id": "s-5e6187ba17",
+   "id": "s-8fe2c2aa90",
    "sources": [
     {
      "quote": "the sequence of steps to be followed must be attended to carefully. This could be a huge difference in difficulty, depending on order of build.",
@@ -114,21 +114,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Step order can make a huge difference in how hard a job is."
+   "text": "The sequence of steps must be attended to carefully; it could make a huge difference in difficulty, depending on order of build."
   },
   {
    "field": "tools",
-   "id": "s-103c427efb",
+   "id": "s-62672b4639",
    "sources": [
     {
-     "quote": "can parts of the work be batched together, or is there too much overhead in keeping track of/moving batched parts?",
+     "quote": "Batch - can parts of the work be batched together, or is there too much overhead in keeping track of/moving batched parts?",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Batching parts of the work is worth it only if the overhead of tracking and moving batched parts is small."
+   "text": "Ask whether parts of the work can be batched together, or whether there is too much overhead in keeping track of and moving batched parts."
   },
   {
    "field": "why",
@@ -146,5 +146,5 @@
   }
  ],
  "title": "Building As A Mental Game",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

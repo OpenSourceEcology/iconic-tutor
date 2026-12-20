@@ -8,16 +8,16 @@
   {
    "about": [],
    "field": "what",
-   "id": "q-40a4731cd0",
+   "id": "q-22bc7fdce6",
    "kind": "gap",
    "options": [],
-   "prompt": "The page covers only steel. How do you turn a module's geometry into counts of studs, sheets and fasteners, and what waste allowance do you add?",
+   "prompt": "How do you turn a module's geometry into counts of studs, sheets and fasteners, and what waste allowance do you add?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-2735a9f49f"
+    "s-e14ea9e92f"
    ],
    "field": "what",
    "id": "q-9af4dbb98d",
@@ -45,46 +45,32 @@
    "text": "Calculation / engineering process. Scope: Defines methods for deriving material quantities from geometry, BOM assumptions, waste factors, and build scope. Boundary: excludes procurement policy and the physical material itself."
   },
   {
-   "field": "best_source",
-   "id": "s-7331dbad52",
-   "sources": [
-    {
-     "quote": "Types of steel and weights:",
-     "sha256": "ce6c2b718e2698d164e5992aa72a5067c6c82a83599fa339d549058548a7078d",
-     "title": "Material calculations",
-     "url": "https://wiki.opensourceecology.org/wiki/Material_calculations"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Material calculations wiki page holds only links to steel types, steel weights and material strengths."
-  },
-  {
    "field": "what",
-   "id": "s-2735a9f49f",
+   "id": "s-e14ea9e92f",
    "sources": [
     {
-     "quote": "In our model, there is zero waste and every piece of material is accounted for.",
+     "quote": "The key is 100% digital design - a full CAD model - which never happens in practice because the build is left to the contractors and trades. In our model, there is zero waste and every piece of material is accounted for.",
      "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
      "title": "Seed Eco-Home Design Guide",
      "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
     }
    ],
    "status": "sourced",
-   "text": "The design aim is no waste: every piece of material is accounted for from the full CAD model."
+   "text": "With 100% digital design in a full CAD model, OSE's model has zero waste and every piece of material is accounted for."
   },
   {
    "field": "what",
-   "id": "s-85e036a937",
+   "id": "s-d5180b9e70",
    "sources": [
     {
-     "quote": "Total cost and weight compilers",
+     "quote": "CAD Compiler - generates FreeCAD file of any stock part.\nIcon Compiler - generates icon from real pictures in a consistent format\nLayout Validator for major building types\nTotal cost and weight compilers",
      "sha256": "2bc7ccc959a8c386aba149bb45ba75e0effdd003963124fe6d9218de189faa4e",
      "title": "Iconic CAD House",
      "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE"
     }
    ],
    "status": "sourced",
-   "text": "The library plans total cost and weight compilers."
+   "text": "A list of compilers, next to the CAD compiler and icon compiler, includes total cost and weight compilers."
   },
   {
    "field": "materials",
@@ -102,7 +88,7 @@
   },
   {
    "field": "materials",
-   "id": "s-2350564a09",
+   "id": "s-7238cbd4ea",
    "sources": [
     {
      "quote": "60x 60 lb bags per yard, or $240 in materials per yard.",
@@ -112,9 +98,9 @@
     }
    ],
    "status": "sourced",
-   "text": "A cubic yard of concrete takes 60 bags of 60 lb, about $240 in materials."
+   "text": "A yard of concrete takes 60 bags of 60 lb, or $240 in materials."
   }
  ],
  "title": "Material Calculations",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

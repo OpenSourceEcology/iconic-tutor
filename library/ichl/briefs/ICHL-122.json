@@ -7,29 +7,16 @@
  "questions": [
   {
    "about": [
-    "s-d0ace40268",
-    "s-568b781fec"
+    "s-3c1bcbc3ff",
+    "s-d3690d26c7"
    ],
    "field": "dimensions",
-   "id": "q-6d36b8b66f",
+   "id": "q-9036ff5360",
    "kind": "conflict",
    "options": [],
-   "prompt": "One slide has the trench 4 feet deep at the house ending 3 feet deep, another marks 64 inches at the house, 28 at the dip and 45 at the sewer. Which is the current plan?",
+   "prompt": "The sewer line detail says dig 4 feet deep at the house, ending 3 feet deep at the lower spot, but the prep work marks 64 inches at the house, 28 at the dip and 45 at the sewer. Which depths are right, or do they measure from different points?",
    "state": "open",
    "why": "The two depth plans give different drops for the same lateral."
-  },
-  {
-   "about": [
-    "s-05f01ff12b",
-    "s-0e0dc73360"
-   ],
-   "field": "best_source",
-   "id": "q-1f3ade693d",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "Is the Build 5 deck from September 2023 still the one to follow, or has the hookup procedure been revised since?",
-   "state": "open",
-   "why": "The slides are dated Sep 23, 2023."
   },
   {
    "about": [],
@@ -59,8 +46,8 @@
    "text": "Sewer service interface. Scope: Defines the house-to-external sewer connection, including lateral pipe, slope, transition, and accessible connection point. Boundary: excludes interior branch drains and municipal sewer beyond the property/connection boundary."
   },
   {
-   "field": "best_source",
-   "id": "s-05f01ff12b",
+   "field": "dimensions",
+   "id": "s-6b48663663",
    "sources": [
     {
      "quote": "*Sewer depth calculations - critical for slope. Note that over 100 feet - at 1/4\" per foot drop - the overall drop is 24 inches.",
@@ -70,11 +57,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page points to the sewer grading and depth calculation slides in the Build 5 deck."
+   "text": "The wiki notes that sewer depth calculations are critical for slope: over 100 feet at 1/4 inch per foot drop, the overall drop is 24 inches."
   },
   {
    "field": "best_source",
-   "id": "s-0e0dc73360",
+   "id": "s-aa75a4d86e",
    "sources": [
     {
      "quote": "*Build procedure for water and sewer",
@@ -84,25 +71,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page also lists a build procedure for water and sewer, a vBOM for the hookup parts and planning considerations in the same deck."
+   "text": "The wiki page links a build procedure for water and sewer."
   },
   {
    "field": "mistakes",
-   "id": "s-d82e7d2c7e",
+   "id": "s-6268374c1c",
    "sources": [
     {
-     "quote": "If they are deep, you need to dig a large pit and you need to step down to the bottom so that it doesn't cave in on you, or use trench boxes or shoring .",
+     "quote": "Typically, sewer lines are deep. If they are deep, you need to dig a large pit and you need to step down to the bottom so that it doesn't cave in on you, or use trench boxes or shoring .",
      "sha256": "e4e2f3104d6e4ab87d1e44a32ae6929d1b197c0aa2bd4d8aa12cc409c02f4f72",
      "title": "21 Sewer Hookup",
      "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
     }
    ],
    "status": "sourced",
-   "text": "Sewer lines are typically deep, so the pit needs steps, trench boxes or shoring, and the fill must be rock, compacted well."
+   "text": "Sewer lines are typically deep; if so, dig a large pit and step down to the bottom so it does not cave in on you, or use trench boxes or shoring."
   },
   {
    "field": "mistakes",
-   "id": "s-7dc006e398",
+   "id": "s-f873c4f9cd",
    "sources": [
     {
      "quote": "So make sure that you use rock and compact it properly so that the sewer connection does not break off at the point where it transitions from horizontal to the vertical of the sewer.",
@@ -112,21 +99,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Poor compaction can break the sewer connection where it turns from horizontal to vertical."
+   "text": "Use rock and compact it properly so the sewer connection does not break off where it transitions from horizontal to vertical."
   },
   {
    "field": "dimensions",
-   "id": "s-0dcc0440ac",
+   "id": "s-fea76278d3",
    "sources": [
     {
-     "quote": "4” sewer line drops 5’ into the 8” sewer main.",
+     "quote": "1005 Sycamore  Sewer Hookup\n\nSewer main depth is 9.5’.\n4” sewer line drops 5’ into the 8” sewer main.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The 4 inch sewer line drops 5 feet into the 8 inch sewer main."
+   "text": "At the 1005 Sycamore hookup, the 4 inch sewer line drops 5 feet into the 8 inch sewer main."
   },
   {
    "field": "sequence",
@@ -144,7 +131,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-990617e46f",
+   "id": "s-4c8192fbbc",
    "sources": [
     {
      "quote": "Plan to dig water trench and install water pipe prior to sewer, as it likely needs to go deeper and both are next to each other (can’t dig under cleanout once installed)",
@@ -154,51 +141,51 @@
     }
    ],
    "status": "sourced",
-   "text": "Dig the water trench and install the water pipe before the sewer, because both sit side by side and one cannot dig under the cleanout once it is installed."
+   "text": "Plan to dig the water trench and install the water pipe before the sewer, as it likely needs to go deeper and the two are next to each other (you cannot dig under the cleanout once it is installed)."
   },
   {
    "field": "sequence",
-   "id": "s-d0ace40268",
+   "id": "s-3c1bcbc3ff",
    "sources": [
     {
-     "quote": "Dig 4’ deep starting at house, straight line, so that you end up 3’ deep at the lower spot",
+     "quote": "Sewer Line Procedure Detail:\nDig 4’ deep starting at house, straight line, so that you end up 3’ deep at the lower spot\nDrop the 30” after the cleanout, add 6” for gravel",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The sewer trench starts 4 feet deep at the house and ends 3 feet deep at the lower spot, with gravel added in the bottom."
+   "text": "Sewer line detail: dig 4 feet deep starting at the house, in a straight line, so you end up 3 feet deep at the lower spot; drop the 30 inches after the cleanout and add 6 inches for gravel."
   },
   {
    "field": "checks",
-   "id": "s-a6820795dd",
+   "id": "s-92c7204f6c",
    "sources": [
     {
-     "quote": "Once gravel is tamped for final gravel level - install pipe and glue",
+     "quote": "Run a string line from beginning to end, and Mark exact level near inside bottom of trench with white spray paint\nWork against string line to smooth + tamp gravel with backhoe bucket\nOnce gravel is tamped for final gravel level - install pipe and glue",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Grade is checked with a string line and laser level marked at the trench bottom, then gravel tamped to that mark before the pipe is glued."
+   "text": "Run a string line from beginning to end and mark the exact level near the inside bottom of the trench with white spray paint; smooth and tamp gravel against the string line, then install and glue the pipe."
   },
   {
    "field": "dimensions",
-   "id": "s-568b781fec",
+   "id": "s-d3690d26c7",
    "sources": [
     {
-     "quote": "Mark depths - 64, 28, 45” - at house, dip, and sewer",
+     "quote": "Overall Sewer + Water Build  Procedure - Prep Work\n\nWork Planning:\nMount the meter base - Blocking + thru-hole - Meter Base + Main Panel\nMark Lines - sewer and water\nUse white spray paint\nRun string line\nMark water pit, sewer tap hole, water tap hole\nMark depths - 64, 28, 45” - at house, dip, and sewer",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The prep list marks sewer depths of 64, 28 and 45 inches at the house, the dip and the sewer."
+   "text": "The sewer and water prep work says to mark depths of 64, 28 and 45 inches at the house, the dip and the sewer."
   }
  ],
  "title": "Sewer Hookup",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:14+00:00"
 }

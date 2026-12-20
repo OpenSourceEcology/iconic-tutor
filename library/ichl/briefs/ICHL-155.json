@@ -7,29 +7,16 @@
  "questions": [
   {
    "about": [
-    "s-18e638355a",
-    "s-df755a0944"
+    "s-441a0340f6",
+    "s-53b2790677"
    ],
    "field": "dimensions",
-   "id": "q-7103d32d7e",
+   "id": "q-165b4c6248",
    "kind": "conflict",
    "options": [],
-   "prompt": "Is the outdoor unit about 2 feet off the ground or on a mount 33 inches high, and what is each measured from?",
+   "prompt": "One slide puts the outdoor unit about 2 feet from the ground; another puts its mount 33 inches high. Are these different builds or measured from different points, and which should new builds use?",
    "state": "open",
    "why": "Two slides give different heights."
-  },
-  {
-   "about": [
-    "s-ac1a10f137",
-    "s-edfce70a80"
-   ],
-   "field": "parts",
-   "id": "q-f1d6fc0885",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "What size blocking carries the outdoor unit: 2x8, 2x10, or 2x12?",
-   "state": "open",
-   "why": "The Build 4 slide says 2x8 and the Build 5 slide says 2x10."
   }
  ],
  "registry_revision": 339153,
@@ -49,36 +36,22 @@
    "text": "HVAC equipment submodule. Scope: Defines outdoor heat-pump unit geometry, pad/mounting, clearances, refrigerant/power/drain interfaces. Boundary: excludes indoor unit and site landscape beyond required clearances."
   },
   {
-   "field": "best_source",
-   "id": "s-2a702839b8",
-   "sources": [
-    {
-     "quote": "Exterior unit steps",
-     "sha256": "08a5bcc335670c8278098f36d3fd2176a4c7251041db1ca9a3ca80e4348832d3",
-     "title": "Heat Pump Exterior Unit",
-     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Exterior_Unit"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki lists blocking design in framing, an exterior penetrations cheatsheet, a vBOM and procedure, and exterior unit steps."
-  },
-  {
    "field": "dimensions",
-   "id": "s-18e638355a",
+   "id": "s-441a0340f6",
    "sources": [
     {
-     "quote": "33” high, second module from corner, 2nd and 3rd bay looking from inside.",
+     "quote": "Add wide blocking for Outdoor Unit - for good vibration control - place fiberglass insulation behind it for vibration control, double blocking. Mount  - 33” high, second module from corner, 2nd and 3rd bay looking from inside.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The outdoor unit mount sits 33 inches high, in the second module from the corner, across the 2nd and 3rd bays."
+   "text": "The outdoor unit mount is 33 inches high, in the second module from the corner, 2nd and 3rd bay looking from inside."
   },
   {
    "field": "dimensions",
-   "id": "s-df755a0944",
+   "id": "s-53b2790677",
    "sources": [
     {
      "quote": "Outdoor unit ~2’ from ground - easy to mount",
@@ -88,11 +61,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A Build 4 slide puts the outdoor unit about 2 feet from the ground."
+   "text": "Another slide puts the outdoor unit about 2 feet from the ground, easy to mount."
   },
   {
    "field": "parts",
-   "id": "s-d0c3da047e",
+   "id": "s-d1ed718c44",
    "sources": [
     {
      "quote": "Add wide blocking for Outdoor Unit - for good vibration control - place fiberglass insulation behind it for vibration control, double blocking.",
@@ -102,25 +75,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Wide blocking behind the outdoor unit is doubled, with fiberglass insulation behind it for vibration control."
+   "text": "Add wide, double blocking for the outdoor unit, with fiberglass insulation behind it, for vibration control."
   },
   {
    "field": "parts",
-   "id": "s-ac1a10f137",
+   "id": "s-32d9dd8a5d",
    "sources": [
     {
-     "quote": "Blocking 2- 2x8 Blocking 2x6",
+     "quote": "Blocking 2- 2x8\nBlocking 2x6\nOutdoor unit ~2’ from ground - easy to mount",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Build 4 lists two blockings for the devices as 2x8 and 2x6."
+   "text": "The slide that puts the outdoor unit about 2 feet from the ground also lists blocking 2- 2x8 and blocking 2x6."
   },
   {
    "field": "parts",
-   "id": "s-edfce70a80",
+   "id": "s-77b7dbcb34",
    "sources": [
     {
      "quote": "2x10 blocking Double blocking Insulation Behind",
@@ -130,67 +103,67 @@
     }
    ],
    "status": "sourced",
-   "text": "The Build 5 measures slide lists 2x10 blocking, double, with insulation behind."
+   "text": "A slide lists 2x10 blocking, double blocking and insulation behind."
   },
   {
    "field": "joints",
-   "id": "s-a36e39e465",
+   "id": "s-73d6ed40da",
    "sources": [
     {
-     "quote": "Probe +Prescrew lags with horizontal",
+     "quote": "Attach exterior unit from outside using lift table. Probe +Prescrew lags with horizontal",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Lag screws are probed and pre-screwed horizontally before the unit goes up, then driven with an impact wrench."
+   "text": "Attach the exterior unit from outside using a lift table; probe and prescrew the lags with horizontal."
   },
   {
    "field": "tools",
-   "id": "s-c09a9c5754",
+   "id": "s-d1f9fb1a10",
    "sources": [
     {
-     "quote": "Screw down with impact wrench",
+     "quote": "Reattach bar to outdoor unit assembly\nLift into place with lift table\nScrew down with impact wrench",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The unit is screwed down with an impact wrench."
+   "text": "Reattach the bar to the outdoor unit assembly, lift it into place with a lift table, and screw down with an impact wrench."
   },
   {
    "field": "neighbors",
-   "id": "s-66dcd80a0f",
+   "id": "s-15d4b6cbf3",
    "sources": [
     {
-     "quote": "Attach 64” of ½” LFNC with connector to left knockout.",
+     "quote": "Prep outdoor unit: \nMount it on the  mount \nAttach 64” of ½” LFNC with connector to left knockout.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Outdoor unit prep attaches 64” of ½” LFNC with a connector to the left knockout."
+   "text": "To prep the outdoor unit, mount it on the mount and attach 64 inches of ½ inch LFNC with a connector to the left knockout."
   },
   {
    "field": "neighbors",
-   "id": "s-3df79f3e61",
+   "id": "s-4f55ac0dd9",
    "sources": [
     {
-     "quote": "Send water 12” away from house, beyond the skirt pavers.",
+     "quote": "PVC drain: \nMeasure, cut, make a bend in ½” PVC water outlet, and run provided water drain into this PVC. Butyl tape the connection. \nSend water 12” away from house, beyond the skirt pavers.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Condensate water is sent 12” away from the house, beyond the skirt pavers."
+   "text": "The PVC drain sends the water 12 inches away from the house, beyond the skirt pavers."
   },
   {
    "field": "parts",
-   "id": "s-e6c60a1110",
+   "id": "s-cc914b590f",
    "sources": [
     {
      "quote": "Measure, cut, make a bend in ½” PVC water outlet, and run provided water drain into this PVC. Butyl tape the connection.",
@@ -200,7 +173,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The provided drain hose runs into a bent ½” PVC outlet, joined with butyl tape."
+   "text": "Measure, cut and bend a ½ inch PVC water outlet, run the provided water drain into it, and butyl tape the connection."
   },
   {
    "field": "mistakes",
@@ -218,7 +191,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-a207fe1077",
+   "id": "s-eb4ef94068",
    "sources": [
     {
      "quote": "Make thru-tube end up not on a vinyl seam.",
@@ -228,9 +201,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Do not leave the through-tube on a vinyl seam, and plug the through-hole only inside and uphill so it does not get wet."
+   "text": "Make the thru-tube end up not on a vinyl seam."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-590209c79c",
+   "sources": [
+    {
+     "quote": "Through-Hole - plug it up with insulation, but only internally + uphill from aperture so it doesn’t get wet.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plug the through-hole with insulation, but only internally and uphill from the aperture so it doesn't get wet."
   }
  ],
  "title": "Heat Pump Exterior Unit",
- "updated": "2026-12-20T21:02:14+00:00"
+ "updated": "2026-12-20T21:28:17+00:00"
 }

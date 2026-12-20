@@ -7,25 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-973e1c1cf2"
+    "s-23b55f438b"
    ],
    "field": "tools",
-   "id": "q-1968ea0d10",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The deck says 27 steps become 3 in one place and 25 steps with 2 left in another. Which count do we teach?",
-   "state": "open",
-   "why": "The two counts appear in the same slide, so a learner would see both."
-  },
-  {
-   "about": [
-    "s-57353dedad"
-   ],
-   "field": "tools",
-   "id": "q-97e6ce1757",
+   "id": "q-15db8a32f0",
    "kind": "gap",
    "options": [],
-   "prompt": "The wire pulling jig has to be set up for clockwise or counterclockwise pull-off. Which do we use?",
+   "prompt": "The wire pulling jig needs setting up for clockwise or counterclockwise pull-off. How do you decide which?",
    "state": "open",
    "why": "The slide says it must be set up for one but does not say which."
   }
@@ -48,7 +36,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-7d6b608654",
+   "id": "s-52d889313d",
    "sources": [
     {
      "quote": "Concept for reducing '''27 steps into 3'''",
@@ -58,7 +46,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page names the idea of cutting wiring from 27 steps to 3."
+   "text": "The wiki page links a concept for reducing 27 steps into 3."
   },
   {
    "field": "tools",
@@ -118,7 +106,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-021aa3f35b",
+   "id": "s-434987369a",
    "sources": [
     {
      "quote": "The spooling strategy should be documented prior to build, can save 2-5x the wire pulling time",
@@ -128,11 +116,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A written spooling strategy before the build can save 2 to 5 times the wire pulling time."
+   "text": "The spooling strategy should be documented before the build; it can save 2-5x the wire pulling time."
   },
   {
    "field": "mistakes",
-   "id": "s-b549946255",
+   "id": "s-8c22101349",
    "sources": [
     {
      "quote": "Understand useless round boxes where protrusions prevent ability to lock round box in",
@@ -142,37 +130,37 @@
     }
    ],
    "status": "sourced",
-   "text": "Round boxes with protrusions can not be locked in, so they are useless in a wall."
+   "text": "Round boxes are useless where protrusions prevent locking the round box in."
   },
   {
    "field": "tools",
-   "id": "s-03678edb72",
+   "id": "s-b2cf31e6ea",
    "sources": [
     {
-     "quote": "Should be able to pull right through a stud-mounted dispenser and through a 1” hole.",
+     "quote": "Wire pulling jig: \nHas stud-mounting bracket\nShould be able to pull right through a stud-mounted dispenser and through a 1” hole.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The wire pulling jig has a stud-mounting bracket and pulls through a stud-mounted dispenser and a 1 inch hole."
+   "text": "The wire pulling jig has a stud-mounting bracket and should be able to pull right through a stud-mounted dispenser and a 1 inch hole."
   },
   {
    "field": "dimensions",
-   "id": "s-57353dedad",
+   "id": "s-23b55f438b",
    "sources": [
     {
-     "quote": "For bidirectional pulling - use 2 measurements - one to each end. Place spool near wall hole.",
+     "quote": "Need to set up specifically for clockwise vs counterclockwise pullof\nFor bidirectional pulling - use 2 measurements - one to each end. Place spool near wall hole.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "For bidirectional pulling, measure to each end and place the spool near the wall hole."
+   "text": "The jig needs setting up specifically for clockwise or counterclockwise pull-off; for bidirectional pulling, measure to each end and place the spool near the wall hole."
   }
  ],
  "title": "Electrical Wiring Ergonomics",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

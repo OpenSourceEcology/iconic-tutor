@@ -6,7 +6,10 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-5a9d540df3",
+    "s-6146e838bb"
+   ],
    "field": "dimensions",
    "id": "q-7b2da38460",
    "kind": "gap",
@@ -20,10 +23,10 @@
     "s-39e5407475"
    ],
    "field": "parts",
-   "id": "q-81ae572f51",
+   "id": "q-6d287306be",
    "kind": "confirm",
    "options": [],
-   "prompt": "Build 4 says kitchen drains are 1.5 inch and bath drains 1.25 inch, but most drains in the rough-in are 2 inch. Is 1.5 and 1.25 the trap and tailpiece, with 2 inch for the branch behind the wall?",
+   "prompt": "Build 4 says kitchen drains are 1.5 inch and bath drains 1.25 inch. Is 1.5 inch the kitchen trap and tailpiece size, and what size is the branch behind the wall?",
    "state": "open",
    "why": "The part list needs the size at each step."
   }
@@ -46,21 +49,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-04b1bf41e6",
-   "sources": [
-    {
-     "quote": "See also [[Bathroom Sink Drain Assembly]]",
-     "sha256": "d42e1bbc55cbfcdd829dc678a709bf9bf6bf768edf56cc1af4bf2d3dd3d69b44",
-     "title": "Kitchen Sink Drain Assembly",
-     "url": "https://wiki.opensourceecology.org/wiki/Kitchen_Sink_Drain_Assembly"
-    }
-   ],
-   "status": "sourced",
-   "text": "The kitchen sink drain page only points to the Bathroom Sink Drain Assembly page, whose work docs include the Build 3 slides on kitchen and bath drains."
-  },
-  {
-   "field": "best_source",
-   "id": "s-2a68b2bdbf",
+   "id": "s-44077dc7ae",
    "sources": [
     {
      "quote": "Kitchen and bath on Floor 1 of SH4 -",
@@ -70,7 +59,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The bathroom sink page lists Build 4 slides for the kitchen and bath on floor 1 of SH4 and for the finish trim."
+   "text": "The Bathroom Sink Drain Assembly page links a Build 4 slide for the kitchen and bath on Floor 1 of SH4."
   },
   {
    "field": "parts",
@@ -91,7 +80,7 @@
    "id": "s-a09ab2d362",
    "sources": [
     {
-     "quote": "3 main sections of sink drain are tailpiece, tailpiece extension, and p-trap.",
+     "quote": "3 main sections of sink drain are tailpiece, tailpiece extension, and p-trap.\nWith a dishwasher - we also have a dishwasher tee",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
@@ -116,7 +105,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-68e8974b74",
+   "id": "s-44a2b22b6c",
    "sources": [
     {
      "quote": "Design for 8” minimum under sink outlet for tailpiece + extension - ie, the drop to the horizontal",
@@ -126,39 +115,39 @@
     }
    ],
    "status": "sourced",
-   "text": "The sink plumbing is designed for a minimum of 8 inches under the sink outlet for the tailpiece and extension."
+   "text": "The sink plumbing is designed for a minimum of 8 inches under the sink outlet for the tailpiece and extension, that is, the drop to the horizontal."
   },
   {
    "field": "dimensions",
-   "id": "s-fe51422df9",
+   "id": "s-5a9d540df3",
    "sources": [
     {
-     "quote": "Stub as short as possible to keep space free under sink, keeping as  close to the center of sink as possible while allowing for up to 6” sideways tolerance.",
+     "quote": "2” stubbed fro from wall, center of vertical at about 4” from wall.  Stub as short as possible to keep space free under sink, keeping as  close to the center of sink as possible while allowing for up to 6” sideways tolerance.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The kitchen drain stub should be as short as possible to keep the space under the sink free, close to the center of the sink, allowing up to 6 inches of sideways tolerance."
+   "text": "In one Build 4 version the rough stub comes 2 inches from the wall, with the center of the vertical about 4 inches out; the stub is kept as short as possible to keep space free under the sink, as close to the sink's center as possible, allowing up to 6 inches of sideways tolerance."
   },
   {
    "field": "mistakes",
-   "id": "s-74c7777834",
+   "id": "s-74ec077fd9",
    "sources": [
     {
-     "quote": "Currently the trap goes below the bottom board of cabinet in Sink 1 & 2\nNeed to raise it.\nUse an elbow up here\nTo raise the pipe\nNeeds 4” rise",
+     "quote": "Currently the trap goes below the bottom board of cabinet in Sink 1 & 2\nNeed to raise it.\nUse an elbow up here\nTo raise the pipe\nNeeds 4” rise\nIf we build our own cabinet, this is ok for bathrooms.",
      "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
      "title": "SEH 4 Plumbing",
      "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
     }
    ],
    "status": "sourced",
-   "text": "In SH4 the trap hung below the bottom board of the sink cabinet, and the pipe needed a 4 inch rise using an elbow."
+   "text": "In the SEH 4 plumbing deck, the trap went below the bottom board of the cabinet in Sinks 1 and 2 and needed raising with an elbow, a 4 inch rise; the slide adds this is ok for bathrooms if we build our own cabinet."
   },
   {
    "field": "sequence",
-   "id": "s-c2ebe6b5c4",
+   "id": "s-3a135ef30d",
    "sources": [
     {
      "quote": "Notch drain in sink cabinet.",
@@ -168,7 +157,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The drain is notched into the sink cabinet."
+   "text": "The sink cabinet is notched for the drain."
   },
   {
    "field": "joints",
@@ -183,8 +172,22 @@
    ],
    "status": "sourced",
    "text": "The flexible tailpiece needs 4 inches of vertical expansion, so the tee sits right above the elbow and no higher."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6146e838bb",
+   "sources": [
+    {
+     "quote": "5” stubbed fro from wall, center of vertical at about 6” from wall.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "In another Build 4 version the rough stub comes 5 inches from the wall, with the center of the vertical about 6 inches out."
   }
  ],
  "title": "Kitchen Sink Drain Assembly",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

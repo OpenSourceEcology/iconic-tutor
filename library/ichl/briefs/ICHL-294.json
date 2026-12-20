@@ -7,13 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-6a76a22468"
+    "s-97b8d5aea3"
    ],
    "field": "materials",
-   "id": "q-0a2d67c7de",
+   "id": "q-e3900eb7b8",
    "kind": "confirm",
    "options": [],
-   "prompt": "One slide says 1/2 inch drywall for fire rating. Is 1/2 inch regular drywall the garage firewall layer, or do we need 5/8 inch Type X?",
+   "prompt": "One slide says 1/2 inch drywall for fire rating. Is that the thickness and type we use for the whole garage firewall?",
    "state": "open",
    "why": "It sets the drywall thickness and the inspection answer."
   },
@@ -60,21 +60,21 @@
   },
   {
    "field": "function",
-   "id": "s-8ab913afd9",
+   "id": "s-4736b3d0ac",
    "sources": [
     {
-     "quote": "Needs drywall as firewall",
+     "quote": "Garage\n\n\n\n\n\n\n\nNeeds Light. Mid Bay (bay with blocking for railing. 3” hole saw cutout.\nNeeds drywall as firewall",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The house-garage wall needs drywall as a firewall."
+   "text": "A Garage slide notes that it needs drywall as a firewall."
   },
   {
    "field": "parts",
-   "id": "s-5352dde762",
+   "id": "s-f12dcb6420",
    "sources": [
     {
      "quote": "Garage side sheathing - 3 layers",
@@ -84,7 +84,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A garage wall has three layers: beadboard, drywall and OSB."
+   "text": "Garage side sheathing is 3 layers."
   },
   {
    "field": "dimensions",
@@ -102,17 +102,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-6758a26f12",
+   "id": "s-62241d89e1",
    "sources": [
     {
-     "quote": "penetrations are done only after garage beadboard is installed",
+     "quote": "When we do the Subpanel, only wires can be run, and penetrations are done only after garage beadboard is installed (as we penetrate beadboard-drywall-OSB all at the same time)",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Penetrations through the garage wall are done only after the garage beadboard is installed."
+   "text": "For the subpanel, only wires can be run at first; penetrations are done only after the garage beadboard is installed, as beadboard, drywall and OSB are penetrated all at the same time."
   },
   {
    "field": "joints",
@@ -130,19 +130,19 @@
   },
   {
    "field": "materials",
-   "id": "s-6a76a22468",
+   "id": "s-97b8d5aea3",
    "sources": [
     {
-     "quote": "100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door. ½” drywall for fire rating",
+     "quote": "Subpanel Wiring\n\n50’ wire to on-demand water heater\nLP212 manual.\nMarey 14.5kW\nvBOM\n100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door. ½” drywall for fire rating",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "One slide gives 1/2 inch drywall for fire rating, on a wall carrying 100A SER cable."
+   "text": "The subpanel wiring slide, which runs 100A SER cable through 1.5 inch holes in studs and above the door, notes 1/2 inch drywall for fire rating."
   }
  ],
  "title": "Garage Drywall Firewall",
- "updated": "2026-12-20T21:02:21+00:00"
+ "updated": "2026-12-20T21:28:23+00:00"
 }

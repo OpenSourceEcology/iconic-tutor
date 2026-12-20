@@ -11,33 +11,33 @@
     "s-6ea8090688"
    ],
    "field": "boundary",
-   "id": "q-4e7989f73b",
-   "kind": "conflict",
+   "id": "q-3760a6e324",
+   "kind": "confirm",
    "options": [],
-   "prompt": "The wiki calls the power center the indoor part after the service entrance, yet the decks put the main breaker panel and transfer switch hub on the exterior wall. Which pieces are in the power center?",
+   "prompt": "The wiki calls the power center the indoor part after the service entrance, and Build 3 puts the main breaker panel and disconnect outside next to the meter base. Is that outdoor main panel part of the power center or of the service entrance?",
    "state": "open",
-   "why": "The registry scope includes metering and the main disconnect, so the boundary with the service entrance is unclear."
+   "why": "It sets where this module stops."
   },
   {
    "about": [
-    "s-05a4346eb8",
-    "s-e74127c364"
+    "s-c1bd2d6292",
+    "s-690d744660"
    ],
    "field": "parts",
-   "id": "q-c5200b91cb",
+   "id": "q-c5ca12505e",
    "kind": "conflict",
    "options": [],
-   "prompt": "Build 3 shows a Sungold 6kW inverter and Build 4 shows a TP6048. Which inverter does the power center use?",
+   "prompt": "Build 3 lists a Sungold 6kW inverter and Build 4 lists a TP6048. Which should new builds use?",
    "state": "open",
-   "why": "Inverter size sets the 30A feed and disconnects."
+   "why": "The inverter sets the feeds and disconnects around it."
   },
   {
    "about": [],
    "field": "sequence",
-   "id": "q-fb99fe6131",
+   "id": "q-621c5c1179",
    "kind": "gap",
    "options": [],
-   "prompt": "How many inches of 6/2 heater wire stay sticking out of the rear knockout when the transfer switch is hung?",
+   "prompt": "How many inches of water heater wire should be left sticking out through the transfer switch wall hole?",
    "state": "open",
    "why": "The Build 5 slide leaves that length blank."
   }
@@ -88,7 +88,7 @@
   },
   {
    "field": "parts",
-   "id": "s-d87633e1d7",
+   "id": "s-bcac4ba003",
    "sources": [
     {
      "quote": "Submodules for Exterior Penetrations: Power Meter Power Center Transfer Switch",
@@ -98,11 +98,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Build 5 lists the power meter, power center, transfer switch and others as exterior-penetration submodules."
+   "text": "Build 5 lists Power Meter, Power Center and Transfer Switch among the submodules for exterior penetrations."
   },
   {
    "field": "function",
-   "id": "s-8f2e4e9e83",
+   "id": "s-128f5d55f4",
    "sources": [
     {
      "quote": "Main panel disconnects service to house, while PV can still provide solar power even if main panel is switched off or grid goes down in the daytime",
@@ -112,7 +112,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The main panel cuts grid service to the house while PV can still supply power."
+   "text": "The main panel disconnects service to the house, while PV can still provide solar power even if the main panel is switched off or the grid goes down in the daytime."
   },
   {
    "field": "function",
@@ -144,35 +144,35 @@
   },
   {
    "field": "sequence",
-   "id": "s-80f2f21f5c",
+   "id": "s-88b3f202b7",
    "sources": [
     {
-     "quote": "Box mounted after beadboard - so build order is blocking/apertures/preassembly/beadboard/box mounting.",
+     "quote": "Power Center Pre-assemblies: DC Disconnect\n\nNotes:\n½” LFMC feeds the box from the back\nChallenge: pre-wiring and fitting, such that box is mounted in minutes to a predesigned, pre-blocked, pre-apertured location\nBox mounted after beadboard - so build order is blocking/apertures/preassembly/beadboard/box mounting.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Boxes mount after beadboard: blocking, apertures, preassembly, beadboard, then box mounting."
+   "text": "The DC disconnect box is mounted after beadboard, so the build order is blocking, apertures, preassembly, beadboard, then box mounting."
   },
   {
    "field": "checks",
-   "id": "s-70fbf1fd19",
+   "id": "s-c406b79500",
    "sources": [
     {
-     "quote": "QC: measure standby load, verify if it is zero when loads are less than available solar power",
+     "quote": "Under normal operation, inverter should draw no power from the grid if available solar power exceeds power demand\nQC: measure standby load, verify if it is zero when loads are less than available solar power",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Standby grid draw should read zero when loads are below available solar power."
+   "text": "In normal operation the inverter should draw no grid power when solar exceeds demand; the QC check is to measure standby load and verify it is zero when loads are less than available solar power."
   },
   {
    "field": "why",
-   "id": "s-e4588841d2",
+   "id": "s-789eab31e5",
    "sources": [
     {
      "quote": "Everything downstream of Transfer switch is protected, but any shorts between transfer switch or inverter and mains is not protected.",
@@ -182,11 +182,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Wiring downstream of the transfer switch is breaker-protected, but shorts between the transfer switch or inverter and the mains are not."
+   "text": "Everything downstream of the transfer switch is protected, but shorts between the transfer switch or inverter and the mains are not."
   },
   {
    "field": "neighbors",
-   "id": "s-3c31b59eaa",
+   "id": "s-e07251faf2",
    "sources": [
     {
      "quote": "Main breaker has a 100A breaker to subpanel in SH4",
@@ -196,7 +196,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The main breaker feeds a 100A breaker to the subpanel in SH4."
+   "text": "The main breaker has a 100A breaker to the subpanel in SH4."
   },
   {
    "field": "neighbors",
@@ -214,7 +214,7 @@
   },
   {
    "field": "parts",
-   "id": "s-05a4346eb8",
+   "id": "s-c1bd2d6292",
    "sources": [
     {
      "quote": "Sungold 6kW Inverter + Manual. Has islanding protection.",
@@ -224,11 +224,11 @@
     }
    ],
    "status": "sourced",
-   "text": "An early PV design used a Sungold 6kW inverter."
+   "text": "Build 3 lists a Sungold 6kW inverter with manual; it has islanding protection."
   },
   {
    "field": "parts",
-   "id": "s-e74127c364",
+   "id": "s-690d744660",
    "sources": [
     {
      "quote": "Inverter - TP6048",
@@ -238,9 +238,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Build 4 shows a TP6048 inverter."
+   "text": "Build 4 lists a TP6048 inverter."
   }
  ],
  "title": "Power Center",
- "updated": "2026-12-20T21:02:10+00:00"
+ "updated": "2026-12-20T21:28:12+00:00"
 }

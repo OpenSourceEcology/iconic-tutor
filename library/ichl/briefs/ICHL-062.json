@@ -6,7 +6,9 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-4078c54587"
+   ],
    "field": "dimensions",
    "id": "q-04996061b5",
    "kind": "gap",
@@ -16,12 +18,14 @@
    "why": "The check for caulk-or-not needs a number."
   },
   {
-   "about": [],
+   "about": [
+    "s-19ab42320d"
+   ],
    "field": "checks",
-   "id": "q-7200e9b7ee",
+   "id": "q-fa928ec6d9",
    "kind": "gap",
    "options": [],
-   "prompt": "One slide says the protrusion up should be no more than 1/2 inch to meet spec. What is that measuring, and what is the target?",
+   "prompt": "The caulking slide says protrusion up should be no more than 1/2 inch to meet spec. What is that protrusion measured on?",
    "state": "open",
    "why": "The slide gives a limit without naming the piece it applies to."
   }
@@ -44,7 +48,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-875e0de1ff",
+   "id": "s-e57c9a6568",
    "sources": [
     {
      "quote": "Examples where to do it in case of beadboard and trim",
@@ -54,53 +58,53 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page points to Build 7 slides showing where to caulk on beadboard and trim."
+   "text": "The Caulking page's build docs link gives examples of where to caulk in the case of beadboard and trim."
   },
   {
    "field": "sequence",
-   "id": "s-a440461cb8",
+   "id": "s-f309edf0ec",
    "sources": [
     {
-     "quote": "Corners between trim, gaps between beadboard and trim\nBreaks in trim\nTrim to beadboard lengthwise",
+     "quote": "Caulking\n\nUnderside and top side of Utility Channel 1x2. Perpendicular to BB grooves.\nCorners between trim, gaps between beadboard and trim\nBreaks in trim\nTrim to beadboard lengthwise",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Caulk goes in corners between trim, gaps between beadboard and trim, breaks in trim, and trim to beadboard lengthwise."
+   "text": "The Caulking slide lists the underside and top side of the utility channel 1x2, corners between trim, gaps between beadboard and trim, breaks in trim, and trim to beadboard lengthwise."
   },
   {
    "field": "dimensions",
-   "id": "s-9c74b7d11a",
+   "id": "s-76864cf63a",
    "sources": [
     {
-     "quote": "¼” gap needs 2 passes",
+     "quote": "Caulking\n\nUnderside and top side of Utility Channel 1x2. Perpendicular to BB grooves.\nCorners between trim, gaps between beadboard and trim\nBreaks in trim\nTrim to beadboard lengthwise\n¼” gap needs 2 passes",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "A quarter-inch gap needs two passes of caulk."
+   "text": "The Caulking slide says a quarter-inch gap needs 2 passes."
   },
   {
    "field": "checks",
-   "id": "s-2ee6f8f8d4",
+   "id": "s-19ab42320d",
    "sources": [
     {
-     "quote": "No dark gaps.",
+     "quote": "Caulking\n\nUnderside and top side of Utility Channel 1x2. Perpendicular to BB grooves.\nCorners between trim, gaps between beadboard and trim\nBreaks in trim\nTrim to beadboard lengthwise\n¼” gap needs 2 passes\nProtrusion up should be no more than 1/2” to meet spec. No dark gaps.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The caulk spec is no dark gaps."
+   "text": "On the Caulking slide, protrusion up should be no more than 1/2 inch to meet spec, and there should be no dark gaps."
   },
   {
    "field": "tools",
-   "id": "s-015b1a32df",
+   "id": "s-167d3b79ee",
    "sources": [
     {
      "quote": "Caulk gun has a cutting blade. Caulk baseboards. Sand down trim edges. Use wet tile sponge + finger for caulk.",
@@ -110,23 +114,37 @@
     }
    ],
    "status": "sourced",
-   "text": "A caulk gun with a built-in cutting blade is used, with a wet tile sponge and a finger to tool the bead."
+   "text": "The caulk gun has a cutting blade, and a wet tile sponge and a finger are used for caulk."
   },
   {
    "field": "sequence",
-   "id": "s-736bc23588",
+   "id": "s-0e661f8e72",
    "sources": [
     {
-     "quote": "Damage - fix with brads + fill with caulk.",
+     "quote": "Caulking 2\n\nDamage - fix with brads + fill with caulk.\nFind outstanding gaps in trim.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Trim damage is fixed with brads and filled with caulk."
+   "text": "The Caulking 2 slide says to fix damage with brads and fill with caulk, then find outstanding gaps in trim."
+  },
+  {
+   "field": "checks",
+   "id": "s-4078c54587",
+   "sources": [
+    {
+     "quote": "Fill small chinks in BB with strip of BB + brad nail\n1/32” or smaller gaps can be painted over?",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The same slide asks whether gaps of 1/32 inch or smaller can be painted over."
   }
  ],
  "title": "Caulking",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

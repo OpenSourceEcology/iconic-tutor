@@ -8,16 +8,16 @@
   {
    "about": [],
    "field": "parts",
-   "id": "q-b1ff80edf6",
+   "id": "q-c09ef229be",
    "kind": "gap",
    "options": [],
-   "prompt": "What insulation product do we use in wall cavities (batt type, R-value, unfaced) and what is a cavity depth in the 2x4 and 2x6 walls?",
+   "prompt": "What insulation product and R-value do we use in the wall cavities?",
    "state": "open",
    "why": "The decks give 1.5 inch and unfaced but no product or R-value."
   },
   {
    "about": [
-    "s-945f069188"
+    "s-6e5e7134b8"
    ],
    "field": "dimensions",
    "id": "q-2e889c08b6",
@@ -30,10 +30,10 @@
   {
    "about": [],
    "field": "joints",
-   "id": "q-f11dbdd2ca",
+   "id": "q-fb9d67b615",
    "kind": "gap",
    "options": [],
-   "prompt": "Are batts face-stapled or inset-stapled? A Build 6 slide asks but gives no answer.",
+   "prompt": "Are wall batts face-stapled or inset-stapled?",
    "state": "open",
    "why": "Sets the fastening step."
   }
@@ -55,36 +55,22 @@
    "text": "Thermal-envelope material/assembly. Scope: Defines insulation placement, thickness, continuity, and fit within the building envelope area covered by this icon. Boundary: excludes foundation/roof insulation when separately modeled and exterior/interior finish layers."
   },
   {
-   "field": "best_source",
-   "id": "s-13cc258c57",
+   "field": "tools",
+   "id": "s-d127390cad",
    "sources": [
     {
-     "quote": "[[Seed Eco-Home 4 Build Instructions]]",
-     "sha256": "04cbfbfcedaf1f4ef75bee77de9b2f8412e99d6bd26212a995502b2162c2e74e",
-     "title": "6 Insulation",
-     "url": "https://wiki.opensourceecology.org/wiki/6_Insulation"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki 6 Insulation page points to the Seed Eco-Home 4 Build Instructions page, which has no insulation section of its own."
-  },
-  {
-   "field": "best_source",
-   "id": "s-3ca2848285",
-   "sources": [
-    {
-     "quote": "Batt insulation workflow",
+     "quote": "Batt insulation workflow\n\nGood cutting knife. Does spray foam insulation knife work? Yes.\nPeeling layers\n4 minute per batt with electrical cutout. 1.5 min for second.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The Build 6 deck has a Batt insulation workflow section."
+   "text": "A batt insulation workflow slide says a spray foam insulation knife works for cutting, and times 4 minutes per batt with an electrical cutout and 1.5 minutes for the second."
   },
   {
    "field": "sequence",
-   "id": "s-332555cbc4",
+   "id": "s-dda6222661",
    "sources": [
     {
      "quote": "Install wall modules Interconnect plumbing and electrical as you go along. Fill insulation. Do beadboard and trim.",
@@ -94,11 +80,11 @@
     }
    ],
    "status": "sourced",
-   "text": "For wall modules: install the module, run interconnect wires, fill insulation, then cover with beadboard."
+   "text": "Install wall modules, interconnecting plumbing and electrical as you go along, then fill insulation, then do beadboard and trim."
   },
   {
    "field": "dimensions",
-   "id": "s-945f069188",
+   "id": "s-6e5e7134b8",
    "sources": [
     {
      "quote": "1.5” insulation between studs",
@@ -108,11 +94,11 @@
     }
    ],
    "status": "sourced",
-   "text": "One Build 6 drawing shows 1.5 in of insulation between studs."
+   "text": "One drawing notes 1.5 in of insulation between studs."
   },
   {
    "field": "mistakes",
-   "id": "s-e39077a96a",
+   "id": "s-29b0ee838f",
    "sources": [
     {
      "quote": "Note for the dead space in corners - that needs to be insulated at the module build step as it is later inaccessible",
@@ -122,7 +108,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Corner dead space must be insulated while the module is built, because it is inaccessible later."
+   "text": "The dead space in corners needs to be insulated at the module build step, as it is later inaccessible."
   },
   {
    "field": "mistakes",
@@ -140,7 +126,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-ce9f70eff0",
+   "id": "s-478ea66b0b",
    "sources": [
     {
      "quote": "Note that shiners complicate the insulation for outer walls when going under blocking.",
@@ -150,37 +136,37 @@
     }
    ],
    "status": "sourced",
-   "text": "Shiners complicate insulating outer walls where batts go under blocking."
+   "text": "Shiners complicate the insulation for outer walls when going under blocking."
   },
   {
    "field": "materials",
-   "id": "s-0a826f85fa",
+   "id": "s-62c7972d0c",
    "sources": [
     {
-     "quote": "Then entire cavity is filled with unfaced insulation.",
+     "quote": "Cut out all of cavity rectangle and save on drilling 9 holes: shower 2, main vent, cold water to 2nd shower, wires (4 including 2GFCI), hot water, 2nd sink drain. Then entire cavity is filled with unfaced insulation.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "A cavity cut out for plumbing is filled with unfaced insulation."
+   "text": "Where the whole cavity rectangle is cut out instead of drilling 9 holes for plumbing and wires, the entire cavity is then filled with unfaced insulation."
   },
   {
    "field": "neighbors",
-   "id": "s-558f8fa097",
+   "id": "s-2a2cf92079",
    "sources": [
     {
-     "quote": "No insulation in garage, insulation in main house",
+     "quote": "Ceiling Beadboard + Insulation\nNotes\nNo insulation in garage, insulation in main house",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The garage ceiling has no insulation while the house ceiling does."
+   "text": "The ceiling beadboard and insulation notes say no insulation in the garage, insulation in the main house."
   }
  ],
  "title": "Insulation",
- "updated": "2026-12-20T21:02:08+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

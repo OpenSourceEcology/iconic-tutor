@@ -7,23 +7,23 @@
  "questions": [
   {
    "about": [
-    "s-5bc6917b99"
+    "s-8d9b17c2ac"
    ],
    "field": "checks",
-   "id": "q-aaee5e83a4",
+   "id": "q-65b03d6bd8",
    "kind": "confirm",
    "options": [],
-   "prompt": "The wiki punch list looks like a generic new-house template (garage door openers, sprinklers, fences). Which items apply to our housing modules?",
+   "prompt": "The wiki's final punch list has paint, drywall and walkthrough items like any new house. Which of its items apply to our houses?",
    "state": "open",
    "why": "It keeps the closeout list to what the build has."
   },
   {
    "about": [],
    "field": "checks",
-   "id": "q-dba42e092d",
+   "id": "q-a165ec78a2",
    "kind": "gap",
    "options": [],
-   "prompt": "Who signs off the punch list and what counts as done before handoff?",
+   "prompt": "Who signs off the final punch list before handoff?",
    "state": "open",
    "why": "The list has a walkthrough item but no pass criteria."
   }
@@ -45,64 +45,50 @@
    "text": "Quality-control process / punch-list artifact. Scope: Defines final inspection items, cosmetic/functional corrections, and closeout checks before occupancy or handoff. Boundary: excludes major redesign or incomplete primary construction that should have been resolved earlier."
   },
   {
-   "field": "best_source",
-   "id": "s-049f5c7581",
+   "field": "checks",
+   "id": "s-8d9b17c2ac",
    "sources": [
     {
-     "quote": "=Work Doc=\n*Punch list",
+     "quote": "=== Paint & Drywall ===\n* [[Touch Up Interior Paint]]\n* [[Touch Up Exterior Paint]]\n* [[Repair Drywall Dings]]\n* [[Repair Nail Pops]]\n* [[Caulk Gaps at Trim]]\n* [[Caulk Countertops]]\n* [[Repaint Patched Areas]]\n* [[Remove Paint Drips]]\n* [[Clean Overspray]]",
      "sha256": "7ecd7ec3267e8588b45e65b411359bea6f79d4fb9a18d978e23e206672f34e15",
      "title": "Final Touchup List",
      "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page links a punch list slide in Build 8 and then lists a general new construction final punch list."
+   "text": "Paint and drywall items on the punch list: touch up interior and exterior paint, repair drywall dings and nail pops, caulk gaps at trim and countertops, repaint patched areas, remove paint drips, clean overspray."
   },
   {
    "field": "checks",
-   "id": "s-5bc6917b99",
+   "id": "s-2c827278bc",
    "sources": [
     {
-     "quote": "=== Paint & Drywall ===\n* [[Touch Up Interior Paint]]",
+     "quote": "=== Final Walkthrough ===\n* [[Verify All Punch List Items Complete]]\n* [[Verify No Cosmetic Damage]]\n* [[Verify No Water Leaks]]",
      "sha256": "7ecd7ec3267e8588b45e65b411359bea6f79d4fb9a18d978e23e206672f34e15",
      "title": "Final Touchup List",
      "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
     }
    ],
    "status": "sourced",
-   "text": "Paint and drywall items on the punch list: touch up interior and exterior paint, repair drywall dings and nail pops, caulk trim gaps and countertops, remove paint drips, clean overspray."
-  },
-  {
-   "field": "checks",
-   "id": "s-e481cbc37a",
-   "sources": [
-    {
-     "quote": "* [[Verify All Punch List Items Complete]]",
-     "sha256": "7ecd7ec3267e8588b45e65b411359bea6f79d4fb9a18d978e23e206672f34e15",
-     "title": "Final Touchup List",
-     "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
-    }
-   ],
-   "status": "sourced",
-   "text": "The final walkthrough ends with verifying all punch list items complete and accepting the builder walkthrough."
+   "text": "The final walkthrough section starts by verifying all punch list items are complete, no cosmetic damage and no water leaks."
   },
   {
    "field": "mistakes",
-   "id": "s-c89896e731",
+   "id": "s-6e00519eb9",
    "sources": [
     {
-     "quote": "Front door - some stains. Remedy: 1000 grit + solvent",
+     "quote": "Front door - some stains. Remedy: 1000 grit + solvent\nFront door - 1000 grit rids of primer mist",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Primer mist and stains on the front door are removed with 1000 grit and solvent."
+   "text": "Stains on the front door are remedied with 1000 grit and solvent, and 1000 grit rids it of primer mist."
   },
   {
    "field": "mistakes",
-   "id": "s-d986823d45",
+   "id": "s-839d811749",
    "sources": [
     {
      "quote": "Masking defects. Remedy: sand with 1000 grit, feather it out with a little bit of additional stain.",
@@ -112,7 +98,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Masking defects on stained trim are sanded with 1000 grit and feathered out with a little more stain."
+   "text": "Masking defects are sanded with 1000 grit and feathered out with a little more stain."
   },
   {
    "field": "sequence",
@@ -130,5 +116,5 @@
   }
  ],
  "title": "Final Touchup List",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

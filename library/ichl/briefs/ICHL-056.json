@@ -7,19 +7,19 @@
  "questions": [
   {
    "about": [
-    "s-fc99b5093b"
+    "s-96e189131c"
    ],
    "field": "tools",
-   "id": "q-5c8fff5e2f",
+   "id": "q-5b26d8155e",
    "kind": "confirm",
    "options": [],
-   "prompt": "The hackathon plan assumes 120 modules with 16 people each, but the library now has about 301 modules. Does a team of 16 per module still hold?",
+   "prompt": "The design guide plans 120 modules with a team of 16 each, in 3 shifts of 8 hours. Is that still the plan for a design swarm?",
    "state": "open",
-   "why": "The module count has grown."
+   "why": "The plan may predate the current module list."
   },
   {
    "about": [
-    "s-fc99b5093b"
+    "s-96e189131c"
    ],
    "field": "sequence",
    "id": "q-e85ebf797c",
@@ -31,7 +31,7 @@
   },
   {
    "about": [
-    "s-5980282401"
+    "s-07f4c425c2"
    ],
    "field": "sequence",
    "id": "q-7da51083f6",
@@ -59,20 +59,6 @@
    "text": "Collaboration process. Scope: Defines high-parallelism team coordination, role handoffs, and swarm-build working methods. Boundary: excludes the physical modules being built and formal organizational governance beyond the build process."
   },
   {
-   "field": "best_source",
-   "id": "s-2d1a2c3228",
-   "sources": [
-    {
-     "quote": "[[Iconic Extreme Collaboration|Extreme Collaboration]]",
-     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
-     "title": "Iconic CAD Housing Library",
-     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
-    }
-   ],
-   "status": "sourced",
-   "text": "The library links this module to a wiki page named Iconic Extreme Collaboration."
-  },
-  {
    "field": "what",
    "id": "s-ad615f8567",
    "sources": [
@@ -88,7 +74,7 @@
   },
   {
    "field": "what",
-   "id": "s-4ab05cc498",
+   "id": "s-30a9a89f86",
    "sources": [
     {
      "quote": "The critical ingredient to making this work is Collaborative Literacy - understanding how to work with a crew of 2000 so this doesn't become an ugly out of control mess.",
@@ -98,11 +84,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Collaborative literacy is the skill of working with a very large crew without it becoming an out-of-control mess."
+   "text": "The design guide calls Collaborative Literacy the critical ingredient: understanding how to work with a crew of 2000 so it does not become an out-of-control mess."
   },
   {
    "field": "tools",
-   "id": "s-fc99b5093b",
+   "id": "s-96e189131c",
    "sources": [
     {
      "quote": "120 modules - team of 16 each. 3 shifts of 8 hours - 6000 people participate in all. Tag-team method: learn how to take off from where someone left.",
@@ -112,65 +98,65 @@
     }
    ],
    "status": "sourced",
-   "text": "The hackathon plan has a team of 16 per module on 120 modules, in 3 shifts of 8 hours, with a tag-team method for taking over where someone left off."
+   "text": "The design guide plans 120 modules with a team of 16 each, in 3 shifts of 8 hours, 6000 people in all, using a tag-team method: learn how to take off from where someone left."
   },
   {
    "field": "tools",
-   "id": "s-5980282401",
+   "id": "s-07f4c425c2",
    "sources": [
     {
-     "quote": "Swarm of 24 minimum, but better with 48 people.",
+     "quote": "Nonprofit route - Redevelopment route with Community Swarm, where free materials donated by the community (banks, Re-Store) allow for a low cost build.\nOSE flat $50k fee - management, 12 person crew, 5 days + swarm.\nSwarm of 24 minimum, but better with 48 people.\nEasy finish in 5 days.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "An on-site swarm needs at least 24 people, better 48."
+   "text": "In the community swarm build route, a swarm of 24 is the minimum, but it is better with 48 people, for an easy finish in 5 days."
   },
   {
    "field": "sequence",
-   "id": "s-2d32247444",
+   "id": "s-d46fcd072a",
    "sources": [
     {
-     "quote": "For speed, do a large redundant swarm. Applicable wherever speed is necessary.",
+     "quote": "Individual small programs merged into folders in one Designer.\nConclusion:\nFor a one man team, easiest to do a more monolithic approach (as long as code is stable)\nRelevant in personnel-scarce situation\nFor speed, do a large redundant swarm. Applicable wherever speed is necessary.\nRelevant to a large team when time is short.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "When speed matters and the team is large, individual small programs are written in parallel and merged at the end."
+   "text": "For the designer programs, the notes conclude that a one-person team is easiest with a monolithic approach, while for speed with a large team and short time, do a large redundant swarm of small programs merged into one Designer."
   },
   {
    "field": "mistakes",
-   "id": "s-2dbce9b3b3",
+   "id": "s-010ae4aa45",
    "sources": [
     {
-     "quote": "Cons: Lots of redundancy - waste of effort. Separate coordination step at the end combines all parts into one file.",
+     "quote": "Pros: Fast. Most modular, can be swarmed to build this code rapidly, without initial coordination. Just requires effective Module Breakdown up front, without getting into much detail. Divide and conquer.\nCons: Lots of redundancy - waste of effort. Separate coordination step at the end combines all parts into one file.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The cost of a redundant swarm is duplicated effort and a separate step to merge the parts."
+   "text": "The swarmable approach is fast but wastes effort through redundancy and needs a separate coordination step at the end to combine all parts into one file."
   },
   {
    "field": "why",
-   "id": "s-ff25649fe2",
+   "id": "s-33b76d0492",
    "sources": [
     {
-     "quote": "Goal is full public engagement for anyone who believes that they can design things.",
+     "quote": "Iconic CAD Swarm Process Development\nGoals\nSwarms can be translated between all construction Sets, as development process is uniform with slight variations based on the Set in question\nGeneral Process is to generate a schema from AI assist, prior art, and industry standards. Uses Schema-Compiler-Validator Method\nGoal is full public engagement for anyone who believes that they can design things.",
      "sha256": "fa3c2a28bbac3eacd127bc835c39bd4004b1b7af83c7591c9bbcf98f3150c3be",
      "title": "Iconic CAD Housing Interfaces + Build Order + Validation",
      "url": "https://docs.google.com/presentation/d/17T0oAaNGr7jpFIz6awD-eabs-Rxf831s9BxTDx549Mw"
     }
    ],
    "status": "sourced",
-   "text": "The goal of the CAD swarm process is full public engagement for anyone who believes they can design things."
+   "text": "The goal of the Iconic CAD swarm process is full public engagement for anyone who believes they can design things."
   }
  ],
  "title": "Extreme Collaboration",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

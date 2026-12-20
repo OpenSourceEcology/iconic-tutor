@@ -8,13 +8,13 @@
   {
    "about": [
     "s-18c1a1844e",
-    "s-1071581850"
+    "s-e90c0b0b87"
    ],
    "field": "joints",
-   "id": "q-6c66a7ee40",
+   "id": "q-28b4d38a6a",
    "kind": "conflict",
    "options": [],
-   "prompt": "The sheathing schedule is given as double row every 6 inches and also as 6/12. What are the edge and field spacings for the exterior OSB?",
+   "prompt": "One slide nails exterior OSB to framing in a double row every 6 inches; another gives a 6/12 schedule for all sheathing. Which do we use on exterior OSB?",
    "state": "open",
    "why": "They read differently and affect fastener counts."
   },
@@ -61,17 +61,17 @@
   },
   {
    "field": "joints",
-   "id": "s-1071581850",
+   "id": "s-e90c0b0b87",
    "sources": [
     {
-     "quote": "Schedules - 6/12 for sheathing (floor, exterior, roof);",
+     "quote": "Post-Framing - nail off everything. Schedules - 6/12 for sheathing (floor, exterior, roof);",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "The general schedule for floor, exterior and roof sheathing is 6/12."
+   "text": "After framing, everything is nailed off, with a 6/12 schedule for sheathing (floor, exterior, roof)."
   },
   {
    "field": "dimensions",
@@ -89,7 +89,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-58fa5c4924",
+   "id": "s-21f7ca8044",
    "sources": [
     {
      "quote": "Post-OSB - tape seams. Always a good idea.",
@@ -99,9 +99,9 @@
     }
    ],
    "status": "sourced",
-   "text": "After the OSB is on, the seams are taped, then the house wrap goes on with a cap nailer."
+   "text": "After the OSB is on, tape the seams; always a good idea."
   }
  ],
  "title": "Exterior Sheathing / OSB Band",
- "updated": "2026-12-20T21:02:20+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

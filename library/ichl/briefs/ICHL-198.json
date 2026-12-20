@@ -43,46 +43,32 @@
    "text": "Stair platform assembly. Scope: Defines landing geometry, support, floor-elevation interfaces, and usable clear area between stair runs/levels. Boundary: excludes stair flight finish and handrail unless integral."
   },
   {
-   "field": "best_source",
-   "id": "s-cd64cd7db9",
-   "sources": [
-    {
-     "quote": "Structure blueprint",
-     "sha256": "830cc7b43ea219e0a37bad1386e284bcbcb437eb8281248a2f0a6dc1946b810e",
-     "title": "Stair Landing",
-     "url": "https://wiki.opensourceecology.org/wiki/Stair_Landing"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Stair Landing wiki page points to a 'Structure blueprint' slide in the Build 6 deck."
-  },
-  {
    "field": "dimensions",
-   "id": "s-3c13cea5d2",
+   "id": "s-b90c62974c",
    "sources": [
     {
-     "quote": "38” should stick out. then stairs",
+     "quote": "Install utility channel\n5\n6\n5\nPicture shown as built - wires are already in but drywall isn’t in bottom \nInstall landing, backing into UC. \n38” should stick out. then stairs",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The landing backs into the utility channel and 38 inches should stick out."
+   "text": "After the utility channel (UC), the landing is installed backing into the UC; 38 inches should stick out, then stairs."
   },
   {
    "field": "dimensions",
-   "id": "s-9f68d3e08b",
+   "id": "s-2b3481a72e",
    "sources": [
     {
-     "quote": "½” crack. Why? BC underneath is Drywall = fireproof, covering crack.",
+     "quote": "Landing backs out against bottom of UC, symmetric with exterior wall UC\n½” crack. Why? BC underneath is Drywall = fireproof, covering crack. No crack in drywall, crack in beadboard. Works for fire.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "A 1/2 inch crack is left where the landing meets the bottom of the utility channel."
+   "text": "The landing backs out against the bottom of the UC, and the slide notes a 1/2 inch crack; it works for fire because the drywall underneath covers it, with the crack in the beadboard, not the drywall."
   },
   {
    "field": "checks",
@@ -114,5 +100,5 @@
   }
  ],
  "title": "Stair Landing",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

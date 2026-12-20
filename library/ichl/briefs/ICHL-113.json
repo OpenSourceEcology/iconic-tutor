@@ -7,24 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-52abd44231",
-    "s-0021c8876a"
+    "s-52ed2742d5"
    ],
-   "field": "function",
-   "id": "q-318eb8fdf7",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide says the expansion tank is not needed, and the next says the Bosch minitank requires a half gallon on the cold side. Do we always install one?",
-   "state": "open",
-   "why": "Decides whether it is a standard part of the water rough-in."
-  },
-  {
-   "about": [],
    "field": "neighbors",
-   "id": "q-05bf615b6f",
+   "id": "q-881fb364ae",
    "kind": "gap",
    "options": [],
-   "prompt": "One slide puts the expansion tank in the cabinet, another puts it 24 inches from the wall at 8 inches high. Where does it end up?",
+   "prompt": "The expansion tank connects 24 inches, plus or minus 4, from the wall at 8 inches high. Which wall is that measured from, and what holds the tank?",
    "state": "open",
    "why": "The mating position depends on it."
   }
@@ -75,21 +64,21 @@
   },
   {
    "field": "function",
-   "id": "s-0021c8876a",
+   "id": "s-e494f058c8",
    "sources": [
     {
-     "quote": "Expansion tank not needed, but it is recommended for the minitank.",
+     "quote": "On-Demand Heater Install 6/2 wire Ground it - has 2 hots for 240V and 1 ground wire in 6/2 wire Expansion tank not needed, but it is recommended for the minitank.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "An expansion tank is not needed on the heater but is recommended for the minitank."
+   "text": "In the on-demand heater install notes: expansion tank not needed, but it is recommended for the minitank."
   },
   {
    "field": "mistakes",
-   "id": "s-dd6008f4ea",
+   "id": "s-09a9d106be",
    "sources": [
     {
      "quote": "Expansion Tank life is 5-10 years.",
@@ -99,7 +88,7 @@
     }
    ],
    "status": "sourced",
-   "text": "An expansion tank lasts 5 to 10 years."
+   "text": "Expansion tank life is 5 to 10 years."
   },
   {
    "field": "sequence",
@@ -117,5 +106,5 @@
   }
  ],
  "title": "Expansion Tank Assembly",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:13+00:00"
 }

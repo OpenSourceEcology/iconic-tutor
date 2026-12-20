@@ -16,12 +16,14 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-f88e0bb586"
+   ],
    "field": "joints",
-   "id": "q-4f7e827051",
+   "id": "q-2367526b1b",
    "kind": "gap",
    "options": [],
-   "prompt": "What screws, anchors or adhesive do you use to mount bathroom accessories like hooks, dispensers and the mirror onto the blocking?",
+   "prompt": "What screws, anchors or adhesive do you use to mount bathroom accessories and the mirror onto the blocking?",
    "state": "open",
    "why": "The sources only mention blocking, not the fasteners or sealant for these accessories."
   }
@@ -44,7 +46,7 @@
   },
   {
    "field": "joints",
-   "id": "s-07a16696e6",
+   "id": "s-f88e0bb586",
    "sources": [
     {
      "quote": "Add 2x blocking - blocking added flush mount boxes and other features such as mirror mounting or any other device that requires wall mount structures.",
@@ -54,37 +56,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Wall-mounted devices such as mirrors get 2x blocking added in the wall for mounting."
+   "text": "Add 2x blocking for flush mount boxes and for features such as mirror mounting or any other device that needs wall mount structure."
   },
   {
    "field": "tools",
-   "id": "s-4cf0cc9a18",
+   "id": "s-175b933e1c",
    "sources": [
     {
-     "quote": "Gentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
+     "quote": "Shower: straight + elbow\nEscutcheons work with push-fit fittings\nGentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Brass escutcheons were wrenched gently and the brass finish was protected with electrical tape."
-  },
-  {
-   "field": "tools",
-   "id": "s-209681814d",
-   "sources": [
-    {
-     "quote": "Use wet tile sponge + finger for caulk.",
-     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
-     "title": "Build 7 - Utility Wall",
-     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
-    }
-   ],
-   "status": "sourced",
-   "text": "Caulk is cleaned up with a wet tile sponge and a finger."
+   "text": "On the shower water supply, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape."
   }
  ],
  "title": "Bathroom fixtures, trim and accessories",
- "updated": "2026-12-20T21:02:01+00:00"
+ "updated": "2026-12-20T21:28:03+00:00"
 }

@@ -8,10 +8,10 @@
   {
    "about": [],
    "field": "boundary",
-   "id": "q-91b7c13dc8",
+   "id": "q-5fc78ba69a",
    "kind": "gap",
    "options": [],
-   "prompt": "Where does a hole stop being a fill job and become a structural repair? The slide says 'Structural damage - correct with Bondo?' with a question mark.",
+   "prompt": "Where does a hole stop being a fill job and become a structural repair?",
    "state": "open",
    "why": "The module boundary excludes structural repair."
   },
@@ -58,7 +58,7 @@
   },
   {
    "field": "materials",
-   "id": "s-7a97a65e9a",
+   "id": "s-32fa908643",
    "sources": [
     {
      "quote": "Dynapatch and light spackle works",
@@ -68,7 +68,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Dynapatch and light spackle work for filling."
+   "text": "Dynapatch and light spackle work."
   },
   {
    "field": "materials",
@@ -86,7 +86,7 @@
   },
   {
    "field": "materials",
-   "id": "s-e0b2259403",
+   "id": "s-74b31f4162",
    "sources": [
     {
      "quote": "Quickwood is wood epoxy - stronger than wood. Can use it to build up wood.",
@@ -96,21 +96,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Quickwood is a wood epoxy said to be stronger than wood and usable to build up wood."
+   "text": "Quickwood is a wood epoxy, stronger than wood, and can be used to build up wood."
   },
   {
    "field": "sequence",
-   "id": "s-5d0dc70951",
+   "id": "s-ee8930b37a",
    "sources": [
     {
-     "quote": "Need to spackle screw heads prior to paint",
+     "quote": "Solution: predrill trim, and regular 1.25” deck screws or interior star drive will work to suck in the beadboard. Need to spackle screw heads prior to painting.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Screw heads on beadboard trim are spackled before paint."
+   "text": "When trim is predrilled and screwed to suck in the beadboard, the screw heads need spackle before painting."
   },
   {
    "field": "sequence",
@@ -128,5 +128,5 @@
   }
  ],
  "title": "Filling Holes",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

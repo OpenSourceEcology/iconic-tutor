@@ -7,14 +7,14 @@
  "questions": [
   {
    "about": [
-    "s-650dc5a86e",
-    "s-fde9b2f6be"
+    "s-0b97b6b40f",
+    "s-538c0e131d"
    ],
    "field": "dimensions",
-   "id": "q-81a1003622",
+   "id": "q-18885d601d",
    "kind": "conflict",
    "options": [],
-   "prompt": "Window trim lengths differ across decks: the trim strategy gives 43 inch tops and 63.5 inch sides in 1x4, while Build 4 gives 68-1/4 inch height and 43-1/2 inch width on the stained trim, and Build 3 gives 43.25 and 63.5. Which set is current?",
+   "prompt": "One trim cut list gives 43 inch tops in 1x4 trim, with a blank for the real length, while Build 4 measures 43-1/2 inches for the width on its stained trim. Which should new builds use, or do both stand for different trim types?",
    "state": "open",
    "why": "The cut list for window trim depends on it."
   },
@@ -24,10 +24,10 @@
     "s-df0890d498"
    ],
    "field": "variants",
-   "id": "q-80893a3ace",
+   "id": "q-167272fb73",
    "kind": "confirm",
    "options": [],
-   "prompt": "Which windows get which trim assembly now: the bottom-window assembly installed after siding, or the integrated J-channel assembly installed before siding?",
+   "prompt": "First floor windows with integrated J-channel get their trim after siding, and second floor flange-only windows get a trim assembly with J-channel before siding. Is that still the rule?",
    "state": "open",
    "why": "The sequence and J-channel parts change with it."
   }
@@ -47,20 +47,6 @@
    ],
    "status": "sourced",
    "text": "Opening trim assembly. Scope: Defines exterior window trim pieces, joints, clearances, and interfaces to window and cladding. Boundary: excludes window unit/frame and general siding field."
-  },
-  {
-   "field": "best_source",
-   "id": "s-69172ecd48",
-   "sources": [
-    {
-     "quote": "Modules that are installed as one-",
-     "sha256": "28491c8dc2bc953d6fdc65b405172fb81030c2269906c4e26ade5ea58d878aba",
-     "title": "Window Trim Assemblies",
-     "url": "https://wiki.opensourceecology.org/wiki/Window_Trim_Assemblies"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki Window Trim Assemblies page links Build 4 slides on modules installed as one and on the exterior edge added."
   },
   {
    "field": "variants",
@@ -92,35 +78,35 @@
   },
   {
    "field": "parts",
-   "id": "s-8e63deb703",
+   "id": "s-ec63b5c5d2",
    "sources": [
     {
-     "quote": "Add j-channel on 3 sides, not the bottom. Use 1.5” screws into the treated lumber, towards front of J-channel away from water",
+     "quote": "Screw 1x4 to underlying 1x1.5. If needed use trim screws to connect \nCaulk the holes and cover with sealer\nAdd j-channel on 3 sides, not the bottom. Use 1.5” screws into the treated lumber, towards front of J-channel away from water",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The integrated trim assembly is 1x4 screwed to underlying treated stock, with J-channel on three sides and none on the bottom."
+   "text": "In the trim assembly, 1x4 is screwed to the underlying 1x1.5, and J-channel is added on 3 sides, not the bottom, with 1.5 inch screws into the treated lumber."
   },
   {
    "field": "dimensions",
-   "id": "s-12b89827a7",
+   "id": "s-d66f875d2e",
    "sources": [
     {
-     "quote": "Undersize circled dimensions by ¼”, as those are nominal window dimensions and actual size is ½” less. This leaves a ⅛” tolerance.",
+     "quote": "Bottom Window Trim\n1st Floor\nOverview\nInstalled after siding (for j-channel-integrated windows).\nBuild frame. Build window box, paint it.\nUndersize circled dimensions by ¼”, as those are nominal window dimensions and actual size is ½” less. This leaves a ⅛” tolerance.",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Bottom window trim parts are undersized by 1/4 inch from nominal window size, leaving a 1/8 inch tolerance."
+   "text": "On the 1st floor Bottom Window Trim slide, the circled dimensions are undersized by 1/4 inch because they are nominal window dimensions and the actual size is 1/2 inch less; this leaves a 1/8 inch tolerance."
   },
   {
    "field": "dimensions",
-   "id": "s-a0c8f20d59",
+   "id": "s-e194782f9b",
    "sources": [
     {
      "quote": "Actual: 42” wide  - ½” inset on each side to hide window frame frames",
@@ -130,11 +116,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Window outside trim in Build 4 is 42 inches wide, inset 1/2 inch each side to hide the window frame."
+   "text": "A Build 4 trim note reads: actual 42 inches wide, with a 1/2 inch inset on each side to hide the window frame."
   },
   {
    "field": "dimensions",
-   "id": "s-eadf83ceee",
+   "id": "s-3b241a8ad1",
    "sources": [
     {
      "quote": "12.5 gallon window boxes Weight about 10 lb per gallon. Plan for 200 lb planter weight when full",
@@ -144,11 +130,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Window box design load is 200 lb, from a 12.5 gallon box at about 10 lb per gallon."
+   "text": "A calculation note for 12.5 gallon window boxes says they weigh about 10 lb per gallon and to plan for 200 lb planter weight when full."
   },
   {
    "field": "joints",
-   "id": "s-2532be4ea1",
+   "id": "s-c5b1a9ffd3",
    "sources": [
     {
      "quote": "Attach window box to framing using deck screws for 200 lb design load.  Caulk holes. 4 deck screws, 4 framing nails.",
@@ -158,67 +144,67 @@
     }
    ],
    "status": "sourced",
-   "text": "The bottom window box attaches to framing with 4 deck screws and 4 framing nails."
+   "text": "The window box attaches to framing with deck screws for a 200 lb design load: 4 deck screws and 4 framing nails, with the holes caulked."
   },
   {
    "field": "joints",
-   "id": "s-577526fbb8",
+   "id": "s-8b349b00eb",
    "sources": [
     {
-     "quote": "Add the J-Channel. Attach with 1” deck screws or pole barn screws, water seal with caulk",
+     "quote": "Drill pocket holes, 1 at outer edge. Screw together.\nCaulk the holes and cover with sealer.\nAdd the J-Channel. Attach with 1” deck screws or pole barn screws, water seal with caulk",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Top window trim frames use pocket-hole screws, with the J-channel attached by 1 inch deck screws and sealed with caulk."
+   "text": "The frame pieces are joined with pocket holes and screws, then J-channel is attached with 1 inch deck screws or pole barn screws and water sealed with caulk."
   },
   {
    "field": "sequence",
-   "id": "s-a4782e6b3c",
+   "id": "s-42759b8c5b",
    "sources": [
     {
-     "quote": "Build Procedure (10 windows, 40 pieces):",
+     "quote": "Window Outside Trim\nSee Window Trim. See CAD.\nBuild Procedure (10 windows, 40 pieces):",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Window outside trim is cut for 10 windows, 40 pieces."
+   "text": "The Build 4 window outside trim procedure covers 10 windows, 40 pieces."
   },
   {
    "field": "checks",
-   "id": "s-3a0c88be63",
+   "id": "s-18322f6b2d",
    "sources": [
     {
-     "quote": "When attaching front layer, measure cross diagonals to ⅛”",
+     "quote": "QC - plane should be stable, but can parallelogram. When attaching front layer, measure cross diagonals to ⅛”",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Trim planes can parallelogram, so cross diagonals are measured to 1/8 inch when the front layer is attached."
+   "text": "QC: the plane should be stable but can parallelogram; when attaching the front layer, measure cross diagonals to 1/8 inch."
   },
   {
    "field": "dimensions",
-   "id": "s-650dc5a86e",
+   "id": "s-0b97b6b40f",
    "sources": [
     {
-     "quote": "[10] 43” - All windows - Top.",
+     "quote": "Windows (1x4 trim):\n[10] 43” - All windows - Top. Real:_______________________________________________. Seal edges",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The trim strategy slide cuts 10 window tops at 43 inches."
+   "text": "For windows in 1x4 trim, 10 top pieces are listed at 43 inches for all windows, with a blank left to record the real length."
   },
   {
    "field": "dimensions",
-   "id": "s-fde9b2f6be",
+   "id": "s-538c0e131d",
    "sources": [
     {
      "quote": "Now measure  the 68-1/4” for the height and 43-½” for the width on the stained trim pieces",
@@ -228,7 +214,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Build 4 measures window outside trim at 68-1/4 inches high and 43-½” wide on the stained trim."
+   "text": "The Build 4 procedure says to measure 68-1/4 inches for the height and 43-1/2 inches for the width on the stained trim pieces."
   },
   {
    "field": "neighbors",
@@ -246,5 +232,5 @@
   }
  ],
  "title": "Window Trim Assemblies",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

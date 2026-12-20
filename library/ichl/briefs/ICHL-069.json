@@ -8,13 +8,13 @@
   {
    "about": [
     "s-997230e110",
-    "s-0082b640ba"
+    "s-cedf67f343"
    ],
    "field": "dimensions",
-   "id": "q-9985a49061",
+   "id": "q-98fe2915ed",
    "kind": "conflict",
    "options": [],
-   "prompt": "The page says the trusses are 52 feet; the hold-down check in the Hangar deck uses a 60 foot truss. Which length is built?",
+   "prompt": "The page says the Hangar top cover uses 52 foot modules; a tiedown slide counts screws along a 60 foot truss. Is that the same truss, and which length is built?",
    "state": "open",
    "why": "The screw count at the walls depends on the length."
   },
@@ -23,10 +23,10 @@
     "s-17d5b93ffe"
    ],
    "field": "parts",
-   "id": "q-f65151fa92",
+   "id": "q-9a7a895935",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the 52 foot truss made of a 24 foot and two 16 foot sections with 2 foot overlaps, as the Hangar roof slides suggest?",
+   "prompt": "Is the 52 foot truss made of a 24 foot and two 16 foot sections with 2 foot overlaps?",
    "state": "open",
    "why": "The pieces are not listed anywhere in text."
   },
@@ -73,7 +73,7 @@
   },
   {
    "field": "joints",
-   "id": "s-74e7a07408",
+   "id": "s-3eaa05d2c5",
    "sources": [
     {
      "quote": "5 of the 52' long trusses can be bound together with roof OSB, rim boards, and soffit - and lifted in 52'x8' modules.",
@@ -83,7 +83,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Five of the 52 foot trusses are bound together with roof OSB, rim boards and soffit into a 52 by 8 foot module."
+   "text": "Five of the 52 foot trusses can be bound together with roof OSB, rim boards and soffit and lifted in 52 by 8 foot modules."
   },
   {
    "field": "parts",
@@ -101,24 +101,24 @@
   },
   {
    "field": "dimensions",
-   "id": "s-1490e96043",
+   "id": "s-38c4a8c24d",
    "sources": [
     {
-     "quote": "to achieve a 32' clear section in the middle: 20' effective span + 6' support on each side",
+     "quote": "This is the design we are using for the [[Hangar]] to achieve a 32' clear section in the middle: 20' effective span + 6' support on each side",
      "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
      "title": "Truss Design",
      "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
     }
    ],
    "status": "sourced",
-   "text": "The Hangar design gives a 32 foot clear section in the middle: 20 foot effective span with 6 foot of support on each side."
+   "text": "The design used for the Hangar achieves a 32 foot clear section in the middle: 20 foot effective span plus 6 feet of support on each side."
   },
   {
    "field": "dimensions",
    "id": "s-a3f9470f98",
    "sources": [
     {
-     "quote": "2’ overlap of trusses",
+     "quote": "Hangar Roof Connection Master Assembly 5\nOSB\nOSB\nTop OSB - 5 sheets\n2’ overlap of trusses",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
@@ -129,7 +129,7 @@
   },
   {
    "field": "checks",
-   "id": "s-0082b640ba",
+   "id": "s-cedf67f343",
    "sources": [
     {
      "quote": "Minimum for is 1200 lb per truss along entire 60’ truss - 12 screws, 24 nails.",
@@ -139,7 +139,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The hold-down check for the Hangar trusses uses a 60 foot truss length."
+   "text": "A hurricane tiedown slide calls for a minimum of 1200 lb per truss along an entire 60 foot truss: 12 screws, 24 nails."
   },
   {
    "field": "sequence",
@@ -150,5 +150,5 @@
   }
  ],
  "title": "52 Truss Assembly",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:10+00:00"
 }

@@ -6,25 +6,12 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [
-    "s-71ffdae6a8",
-    "s-1b6fab368c"
-   ],
-   "field": "parts",
-   "id": "q-4641f35d57",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide says 2 stairway or hallway lights, doubled on both sides for 4 lights, while the wiring slides count 2 stair lights and 2 upstairs hallway lights. How many lights are on the stairs and hallway in total?",
-   "state": "open",
-   "why": "Build 8 and Build 4 count them differently."
-  },
-  {
    "about": [],
    "field": "parts",
-   "id": "q-079137ad70",
+   "id": "q-044fd776ae",
    "kind": "gap",
    "options": [],
-   "prompt": "What fixture do we buy for each type: hallway, bedroom, kitchen and living room channel?",
+   "prompt": "What fixture do we buy for each light: vanity, bathroom ceiling, kitchen, stair and hallway?",
    "state": "open",
    "why": "The slides list locations but not the fixture models."
   }
@@ -47,35 +34,35 @@
   },
   {
    "field": "best_source",
-   "id": "s-c66ccd2f6a",
+   "id": "s-72cc0695d5",
    "sources": [
     {
-     "quote": "*List of lights [",
+     "quote": "=Build Doc=\n*List of lights [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
      "sha256": "b270869ada157fe2fea471b0b05f9845476873992b87c9e003a7cc3962ec27f8",
      "title": "Interior Lights",
      "url": "https://wiki.opensourceecology.org/wiki/Interior_Lights"
     }
    ],
    "status": "sourced",
-   "text": "The Interior Lights wiki page links a list of lights in Build 8 and examples for the hallway, bedroom and second floor bath in Build 4."
+   "text": "The Interior Lights page links a list of lights in the Build 8 deck."
   },
   {
    "field": "parts",
-   "id": "s-71ffdae6a8",
+   "id": "s-7e8ed24870",
    "sources": [
     {
-     "quote": "4 vanity lights. Cheatsheet\nBathroom 1 light channel lights\nBathroom 2 ceiling light\n2 stairway/hallway lights. Double on both sides, 4 lights total.",
+     "quote": "Lights\n\n\n\n4 vanity lights. Cheatsheet\nBathroom 1 light channel lights\nBathroom 2 ceiling light\n2 stairway/hallway lights. Double on both sides, 4 lights total.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The Build 8 list has 4 vanity lights, a bathroom 1 light channel light, a bathroom 2 ceiling light, and 4 stairway and hallway lights."
+   "text": "The Build 8 lights list has 4 vanity lights, bathroom 1 light channel lights, a bathroom 2 ceiling light, and 2 stairway/hallway lights doubled on both sides, 4 lights total."
   },
   {
    "field": "parts",
-   "id": "s-713b304e3f",
+   "id": "s-945300f5e5",
    "sources": [
     {
      "quote": "Round box in 2nd floor bath ceiling needs 12 ci, use 18 ci box",
@@ -85,11 +72,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The round ceiling box in the second floor bath needs 12 ci, and an 18 ci box is used."
+   "text": "The round box in the second floor bath ceiling needs 12 ci; use an 18 ci box."
   },
   {
    "field": "parts",
-   "id": "s-578a2892b4",
+   "id": "s-ed0b8433a1",
    "sources": [
     {
      "quote": "Round box - has receiver for light switch. 16 ci, with clamps. Heavy fixture box (on Kitchen Lights circuit). Light in center of kitchen accounting for cabinets.",
@@ -99,7 +86,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The kitchen light is a round 16 ci box with clamps and a heavy fixture box, placed in the center of the kitchen accounting for cabinets."
+   "text": "The kitchen light box is round, 16 ci, with clamps and a receiver for the light switch; it is a heavy fixture box on the Kitchen Lights circuit, with the light in the center of the kitchen accounting for cabinets."
   },
   {
    "field": "dimensions",
@@ -117,21 +104,21 @@
   },
   {
    "field": "sequence",
-   "id": "s-199a299a74",
+   "id": "s-091f8b2a3f",
    "sources": [
     {
-     "quote": "Turn off power and Install ceiling light\nTest light",
+     "quote": "Ceiling Light\nTurn off power and Install ceiling light\nTest light",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "A ceiling light is installed by turning off power, installing the light, and testing it."
+   "text": "For the ceiling light: turn off power, install the light, then test it."
   },
   {
    "field": "mistakes",
-   "id": "s-66f352d353",
+   "id": "s-ad80ad9439",
    "sources": [
     {
      "quote": "Hallway light was not set up for light switch. Had to fix, sucked up  lot of time to trace wiring",
@@ -141,23 +128,23 @@
     }
    ],
    "status": "sourced",
-   "text": "The hallway light was not set up for a light switch, which took a lot of time to trace and fix."
+   "text": "The hallway light was not set up for a light switch; fixing it took a lot of time to trace the wiring."
   },
   {
    "field": "parts",
-   "id": "s-1b6fab368c",
+   "id": "s-f48cc2c836",
    "sources": [
     {
-     "quote": "[2] upstairs hallway light\n[2] stair lights",
+     "quote": "Used:\n[2] living room light\n[2] upstairs hallway light\n[2] stair lights",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The wiring slides count 2 upstairs hallway lights and 2 stair lights."
+   "text": "A Build 4 list of lights used includes 2 living room lights, 2 upstairs hallway lights and 2 stair lights."
   }
  ],
  "title": "Interior Lights",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

@@ -7,36 +7,39 @@
  "questions": [
   {
    "about": [
-    "s-11e5b154a0"
+    "s-92d222c871",
+    "s-1bce9ac5df"
    ],
    "field": "dimensions",
-   "id": "q-bf7ff09f8c",
+   "id": "q-c7de53f7d9",
    "kind": "confirm",
    "options": [],
-   "prompt": "One slide shows the as-built sewer falling 1/6 inch per foot, but the planning notes say 1/4 to 1/2 inch per foot. Is 1/6 a typo, and which do we build?",
+   "prompt": "One slide marks a drop of 1/6 inch per foot, but the materials slide says 1/4 to 1/2 inch per foot for 4 inch pipe. Is 1/6 a typo, and which slope do we build to?",
    "state": "open",
    "why": "The slope sets the pipe depth at the house."
   },
   {
    "about": [
     "s-59e27a613a",
-    "s-064fa912fd"
+    "s-effec8f0af"
    ],
    "field": "dimensions",
-   "id": "q-080cfb6ae8",
+   "id": "q-921d3d0489",
    "kind": "confirm",
    "options": [],
-   "prompt": "The line lengths and depths come from the 1005 Sycamore lot. Which of these numbers are fixed for every house, and which depend on the lot?",
+   "prompt": "Of these sewer lengths and depths, which are fixed for every house and which depend on the lot?",
    "state": "open",
    "why": "Only lot-independent numbers can go in the standard design."
   },
   {
-   "about": [],
+   "about": [
+    "s-091ee5e699"
+   ],
    "field": "materials",
-   "id": "q-8f1148fd3e",
+   "id": "q-68875e68de",
    "kind": "gap",
    "options": [],
-   "prompt": "The materials slide lists SDR35 and Sch 40 side by side. Which is the lateral pipe, and which parts are Sch 40?",
+   "prompt": "The materials slide lists both SDR35 and Sch 40. Which is the sewer pipe itself, and which parts are Sch 40?",
    "state": "open",
    "why": ""
   }
@@ -87,7 +90,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-11e5b154a0",
+   "id": "s-92d222c871",
    "sources": [
     {
      "quote": "1/6” drop per foot",
@@ -97,35 +100,35 @@
     }
    ],
    "status": "sourced",
-   "text": "A slide labels the as-built fall as 1/6 inch per foot."
+   "text": "One slide marks a drop of 1/6 inch per foot."
   },
   {
    "field": "materials",
-   "id": "s-d46e0fb5f8",
+   "id": "s-091ee5e699",
    "sources": [
     {
-     "quote": "SDR35\nASTM D3034",
+     "quote": "Sewer Hookup - Materials and Costs\n\nCan clamp a pipe shut under pressure\nGravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot\nTracer wire for sewer line - Yes, should be used.\nASTM D2729\nseptic\n$18\nSDR35\nASTM D3034\nSewer $26\nASTM D 4396\nSch 40",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The materials slide lists SDR35 sewer pipe to ASTM D3034."
+   "text": "The sewer hookup materials slide lists SDR35 to ASTM D3034, marked sewer, and also lists Sch 40."
   },
   {
    "field": "dimensions",
-   "id": "s-064fa912fd",
+   "id": "s-effec8f0af",
    "sources": [
     {
-     "quote": "Dig Depth: 36” - means at house dig is 36” + 28” drop=64”",
+     "quote": "Drop from corner of house to corner of parcel = 28”.\nDig Depth: 36” - means at house dig is 36” + 28” drop=64”",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The sewer depth at the house was 64 inches, from a 36 inch dig plus a 28 inch drop from house corner to parcel corner."
+   "text": "The dig at the house is 64 inches: a 36 inch dig depth plus the 28 inch drop from the corner of the house to the corner of the parcel."
   },
   {
    "field": "parts",
@@ -140,8 +143,22 @@
    ],
    "status": "sourced",
    "text": "Warning tape is buried 2 feet above the sewer."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1bce9ac5df",
+   "sources": [
+    {
+     "quote": "Gravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The materials slide gives the slope for 4 inch pipe as 1/4 to 1/2 inch per foot."
   }
  ],
  "title": "Sewer Pipe And Connection",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

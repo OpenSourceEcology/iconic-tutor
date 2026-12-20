@@ -6,12 +6,14 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-d750ccbffd"
+   ],
    "field": "neighbors",
-   "id": "q-26fdd0d96c",
+   "id": "q-8e82433a41",
    "kind": "gap",
    "options": [],
-   "prompt": "The top course can end with undersill trim per the manufacturer, or with caulk and silicone. Which do we use on the top row?",
+   "prompt": "The top row can finish with undersill trim, as the manufacturer says, or be caulk-connected with silicone, as a contractor suggests. Which do we use?",
    "state": "open",
    "why": "The slides list both and do not say which was chosen."
   }
@@ -33,36 +35,22 @@
    "text": "Exterior cladding system. Scope: Defines the primary siding field, course/layout logic, fastening, and coverage boundaries. Boundary: excludes structural sheathing, weather barrier, trim/J-channel, and special penetrations as separate details."
   },
   {
-   "field": "best_source",
-   "id": "s-5d67d07505",
-   "sources": [
-    {
-     "quote": "Vinyl - [https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4/edit?slide=id.g20fa93bdc62_0_0#slide=id.g20fa93bdc62_0_0]",
-     "sha256": "d2eb920e3fdd9be26e6e982efa4e3c5cb3d7d24e81c19626a14726d1724a2cbf",
-     "title": "9 Siding",
-     "url": "https://wiki.opensourceecology.org/wiki/9_Siding"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki Siding page points to the vinyl slides in Build Doc Part 2 and a slide on the siding joint pattern."
-  },
-  {
    "field": "variants",
-   "id": "s-4e91140363",
+   "id": "s-854b12da4d",
    "sources": [
     {
-     "quote": "Given the specific 12” vinyl siding width, we can plan for this",
+     "quote": "There is a complication in terms of alignment of some exterior devices so that penetrations do not go through the ribs of vinyl siding to minimize water intrusion. Given the specific 12” vinyl siding width, we can plan for this - such as height of the meter base, main panel, heat pump disconnect, main stack vent.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The house siding is vinyl in 12 inch width, which lets exterior penetrations be planned around the rib spacing."
+   "text": "Exterior devices are aligned so penetrations do not go through the ribs of the vinyl siding, to minimize water intrusion; with the 12 inch siding width this can be planned for the meter base, main panel, heat pump disconnect and main stack vent."
   },
   {
    "field": "variants",
-   "id": "s-57ad54f6f0",
+   "id": "s-697162257a",
    "sources": [
     {
      "quote": "Back Vinyl Siding - using 12’ lengths",
@@ -72,25 +60,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The back wall was sided in 12 foot lengths."
+   "text": "The back vinyl siding used 12 foot lengths."
   },
   {
    "field": "cuts",
-   "id": "s-947cb63c2d",
+   "id": "s-343931f9fe",
    "sources": [
     {
-     "quote": "Use 2-4-6-8-10 or 3-6-9-12 pattern - separate joints by 3 rows",
+     "quote": "Pattern: \nUse 2-4-6-8-10 or 3-6-9-12 pattern - separate joints by 3 rows\nDo not stair step",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "Vinyl end joints follow a 2-4-6-8-10 or 3-6-9-12 row pattern, with joints separated by 3 rows and no stair stepping."
+   "text": "Use a 2-4-6-8-10 or 3-6-9-12 pattern, separating joints by 3 rows, and do not stair step."
   },
   {
    "field": "cuts",
-   "id": "s-5922609b65",
+   "id": "s-a7a9b88c7c",
    "sources": [
     {
      "quote": "Pattern on the side - don't repeat for 6 rows",
@@ -100,11 +88,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki also notes a side pattern that should not repeat for 6 rows."
+   "text": "The Siding page links a slide on the pattern on the side: don't repeat for 6 rows."
   },
   {
    "field": "sequence",
-   "id": "s-ca5fa19856",
+   "id": "s-4bbb09c85d",
    "sources": [
     {
      "quote": "Mount first full lengths of siding in Bay 1 at bottom, top, mid low, and joint. Hang on a mid elongated slot.",
@@ -114,11 +102,11 @@
     }
    ],
    "status": "sourced",
-   "text": "In each bay, full lengths are first mounted at bottom, top, mid low and joint, hung in a mid elongated slot."
+   "text": "In Bay 1, the first full lengths of siding are mounted at bottom, top, mid low and joint, hung on a mid elongated slot."
   },
   {
    "field": "sequence",
-   "id": "s-a9cce48284",
+   "id": "s-e47fb66b9b",
    "sources": [
     {
      "quote": "Install first stained trim - all way to the top. This determines the first bay width.",
@@ -128,11 +116,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The first stained vertical trim, run to the top, sets the width of the first bay."
+   "text": "The first stained trim, installed all the way to the top, determines the first bay width."
   },
   {
    "field": "sequence",
-   "id": "s-2ebcad4a08",
+   "id": "s-702980de52",
    "sources": [
     {
      "quote": "Install j-channel at the bottom. Finish top of house later to save a trip to roof",
@@ -142,11 +130,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The top J-channel is done last, ideally from the roof, to save a trip up."
+   "text": "Install the bottom J-channel; finish the top of the house later to save a trip to the roof."
   },
   {
    "field": "tools",
-   "id": "s-7ff59c5fc9",
+   "id": "s-f6288ad6ce",
    "sources": [
     {
      "quote": "E side: 150 sf in 90 min =1.7 sf/min inc starter strip",
@@ -156,11 +144,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The east side went at 150 square feet in 90 minutes including the starter strip."
+   "text": "The east side took 90 minutes for 150 square feet, 1.7 square feet per minute, including starter strip."
   },
   {
    "field": "tools",
-   "id": "s-bc4c90c839",
+   "id": "s-f8406bf948",
    "sources": [
     {
      "quote": "Start the vinyl. 1 hr prediction for bottom 8 feet.",
@@ -170,11 +158,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Planned time for the bottom 8 feet of the back wall was one hour."
+   "text": "Starting the vinyl, the prediction was 1 hour for the bottom 8 feet."
   },
   {
    "field": "checks",
-   "id": "s-09eabed051",
+   "id": "s-fd20fd95b3",
    "sources": [
     {
      "quote": "Hang a string line from the top so the verticals can be perfect and no issues arise with vinyl fit.",
@@ -184,37 +172,37 @@
     }
    ],
    "status": "sourced",
-   "text": "A hanging string line keeps the trim verticals straight so the vinyl fits."
+   "text": "Hang a string line from the top so the verticals are perfect and the vinyl fits without issues."
   },
   {
    "field": "neighbors",
-   "id": "s-33fb491cf9",
+   "id": "s-d750ccbffd",
    "sources": [
     {
-     "quote": "Use undersill trim as the finish on top. Sez manufacturer.",
+     "quote": "Use undersill trim as the finish on top. Sez manufacturer. This leaves out an edge condition: siding ending up with slotted area on top. This is addressed in this video: caulk-connect the top row. This 30-year contractor (AlwaysFloored) suggests silicone (instead of undersill trim + tabs).",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "The manufacturer says to finish the top course with undersill trim."
+   "text": "The manufacturer says to use undersill trim as the finish on top; a contractor video instead suggests caulk-connecting the top row with silicone."
   },
   {
    "field": "mistakes",
-   "id": "s-c609b0e049",
+   "id": "s-9c76bff200",
    "sources": [
     {
-     "quote": "Corner of trellis scratches vinyl",
+     "quote": "Going Over the Edge 4\nPull top rope\nPull top rope\nCorner of trellis scratches vinyl",
      "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
      "title": "SEH 4 Build Doc Part 2",
      "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
     }
    ],
    "status": "sourced",
-   "text": "A trellis corner scratches the vinyl when it is dropped over the edge."
+   "text": "When the trellis goes over the edge, its corner scratches the vinyl."
   }
  ],
  "title": "Siding",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

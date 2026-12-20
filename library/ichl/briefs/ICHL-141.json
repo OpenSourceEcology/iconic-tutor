@@ -19,25 +19,25 @@
   },
   {
    "about": [
-    "s-740ade2209"
+    "s-03bb6b5fa9"
    ],
    "field": "parts",
-   "id": "q-d15c8f5b54",
+   "id": "q-90c0f482ca",
    "kind": "confirm",
    "options": [],
-   "prompt": "The cheatsheet lists 17 PSI for the test cap and 30 PSI for the 4 inch balloon. Are those the cap ratings, and which cap do you actually use at the cleanout?",
+   "prompt": "The cheatsheet closes the cleanout with a 4 inch balloon at 30 PSI, or a 17 PSI test cap, or a regular cap. Which do you actually use there?",
    "state": "open",
-   "why": "The slide gives the numbers with no label."
+   "why": "The slide gives three options."
   },
   {
    "about": [
-    "s-f649661b43"
+    "s-a151fc921b"
    ],
    "field": "checks",
-   "id": "q-bf44d0edbe",
+   "id": "q-77ecb7609f",
    "kind": "gap",
    "options": [],
-   "prompt": "Does the local inspector accept the vacuum test, or do you still need the 10 foot water column? How have you handled that so far?",
+   "prompt": "Does the local inspector accept the vacuum test, or do you still need the 10 foot extension above the stack vent?",
    "state": "open",
    "why": "The slide says the water column over the stack vent is unresolved."
   }
@@ -59,22 +59,8 @@
    "text": "Validation process / record. Scope: Defines inspection/testing of drain-waste-vent and associated plumbing for leakage, flow, venting, and correct connections. Boundary: excludes domestic-water pressure testing and physical construction except corrective work."
   },
   {
-   "field": "best_source",
-   "id": "s-8628eda700",
-   "sources": [
-    {
-     "quote": "Vacuum test cheatsheet",
-     "sha256": "df6a9c707882ae7ce333f6a9cd964437e423d361486fa7eef879944bcd4f063f",
-     "title": "Plumbing System Test",
-     "url": "https://wiki.opensourceecology.org/wiki/Plumbing_System_Test"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Build 7 deck has a vacuum test cheatsheet and a caps and test slide."
-  },
-  {
    "field": "why",
-   "id": "s-576c96e534",
+   "id": "s-4a74b17242",
    "sources": [
     {
      "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent)",
@@ -84,35 +70,35 @@
     }
    ],
    "status": "sourced",
-   "text": "The vacuum test lets a common shop vac be used and avoids water, which can be a problem when water is not connected yet, in winter, or with inspectors who want a 10 foot extension above the stack vent."
+   "text": "A vacuum test lets a common shop vac be used while avoiding water; a water column test may be problematic when water is not connected yet, in winter, or with tough inspectors (a 10 foot extension on top of the stack vent)."
   },
   {
    "field": "tools",
-   "id": "s-fce0edf706",
+   "id": "s-d0db8b1b28",
    "sources": [
     {
-     "quote": "The only big extra is a $10 pressure gauge.",
+     "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent), mess if a test cap blows. The only big extra is a $10 pressure gauge.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The only big extra tool for the vacuum test is a $10 pressure gauge."
+   "text": "For the vacuum test, the only big extra is a $10 pressure gauge."
   },
   {
    "field": "sequence",
-   "id": "s-740ade2209",
+   "id": "s-03bb6b5fa9",
    "sources": [
     {
-     "quote": "Disconnect overflows  from 2 tubs, cap it using assembly at right\n2\nClose cleanout with 4” balloon.",
+     "quote": "Disconnect overflows  from 2 tubs, cap it using assembly at right\n2\nClose cleanout with 4” balloon.\n30 PSI for 4”- needs bike pump or valve extender\n17 PSI test cap\nor regular cap",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Disconnect the overflows from the 2 tubs and cap them, then close the cleanout with a 4 inch balloon."
+   "text": "Disconnect the overflows from the 2 tubs and cap them, then close the cleanout with a 4 inch balloon (30 PSI for 4 inch, needs a bike pump or valve extender), or a 17 PSI test cap or regular cap."
   },
   {
    "field": "sequence",
@@ -200,21 +186,21 @@
   },
   {
    "field": "checks",
-   "id": "s-f1b28335b3",
+   "id": "s-a455fd46ad",
    "sources": [
     {
-     "quote": "Fill 2nd floor tub to bath-tub overflow, letting it fill all of 2nd floor plumbing.",
+     "quote": "Plumbing 2: Cap the 2 1st floor sinks, plug exterior cleanout and toilet 1 with 4” plugs, and 2nd floor toilet with 3” plug. Fill 2nd floor tub to bath-tub overflow, letting it fill all of 2nd floor plumbing. Look for leaks while overflowing.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "As a water alternative, fill the second floor tub to its overflow, fill all the second floor plumbing, and look for leaks."
+   "text": "In the water test, cap the 2 first floor sinks, plug the exterior cleanout and toilet 1 with 4 inch plugs and the 2nd floor toilet with a 3 inch plug, then fill the 2nd floor tub to its overflow so it fills all the 2nd floor plumbing, and look for leaks while it overflows."
   },
   {
    "field": "checks",
-   "id": "s-f649661b43",
+   "id": "s-a151fc921b",
    "sources": [
     {
      "quote": "10’ test: some inspectors will have you add 10’ above stack vent",
@@ -224,9 +210,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Some inspectors will have you add 10 feet above the stack vent for the water column test."
+   "text": "For the 10 foot test, some inspectors will have you add 10 feet above the stack vent."
   }
  ],
  "title": "Plumbing System Test",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

@@ -7,41 +7,41 @@
  "questions": [
   {
    "about": [
-    "s-ca6e324bc4",
-    "s-5462d70afd"
+    "s-091a36ffda",
+    "s-c1131551f9"
    ],
    "field": "why",
-   "id": "q-c8202fb14d",
+   "id": "q-4ac7bdff22",
    "kind": "conflict",
    "options": [],
-   "prompt": "Do we use new work boxes, or old work boxes with clamps?",
+   "prompt": "One deck prefers new work boxes as simplest; another says design-for-tolerancing uses old work boxes with built-in clamps. Which should new builds use, or does each fit a different case?",
    "state": "open",
    "why": "One deck prefers new work, another builds on old work for tolerance."
   },
   {
    "about": [
-    "s-4810b3eec5",
-    "s-c64489d40b"
+    "s-c1b309e7be",
+    "s-4a4ee1dd56"
    ],
    "field": "why",
-   "id": "q-f89d0ff839",
+   "id": "q-5c80348132",
    "kind": "conflict",
    "options": [],
-   "prompt": "Do we mark box locations before the panel goes up, or locate them magnetically after?",
+   "prompt": "The Design Guide rejects transfer marking because the panel is lifted twice, and the box deck uses magnetic marking that transfers the mark automatically. Which marking method should new builds use?",
    "state": "open",
-   "why": "The Design Guide says do not pre-mark, and the utility wall deck uses magnets and a story stick."
+   "why": "The Design Guide and the box deck describe different marking methods."
   },
   {
    "about": [
     "s-3e33bcc72b"
    ],
    "field": "dimensions",
-   "id": "q-a3f3a830f7",
+   "id": "q-55e6cff76a",
    "kind": "gap",
    "options": [],
-   "prompt": "What are the final box heights above the floor and above kitchen counters?",
+   "prompt": "The wiki lists 48 inches to the top of a box, with a question mark. What is the final box height?",
    "state": "open",
-   "why": "The wiki lists 48 inches to top of box and 6 inches above cabinets with question marks."
+   "why": "The wiki marks the height as uncertain."
   }
  ],
  "registry_revision": 339153,
@@ -62,21 +62,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-ef136b736f",
-   "sources": [
-    {
-     "quote": "Final box list",
-     "sha256": "64f6a429d6f0e1bbea031243caf51d51cb24a6dd743a75733e934c1b3937a307",
-     "title": "Electrical Boxes",
-     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Boxes"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page lists a final box list and a box types slide."
-  },
-  {
-   "field": "best_source",
-   "id": "s-f400940613",
+   "id": "s-c6e6c729d8",
    "sources": [
     {
      "quote": "Next step is 3D printing so that routing is facilitated with the smoothest geometry for magnetically-located boxes.",
@@ -86,11 +72,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The next step noted is 3D printing boxes for smooth routing geometry with magnetic location."
+   "text": "The wiki page says the next step is 3D printing, so that routing is facilitated with the smoothest geometry for magnetically-located boxes."
   },
   {
    "field": "parts",
-   "id": "s-55aee0b355",
+   "id": "s-31e06a565e",
    "sources": [
     {
      "quote": "First box of  12 ga multiwire is always double (20.25 ci), or 14 ga is 18.25 ci.",
@@ -100,7 +86,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The first box of a 12 ga multiwire run is a double box of 20.25 ci, and for 14 ga it is 18.25 ci."
+   "text": "The first box of 12 ga multiwire is always a double (20.25 ci); for 14 ga it is 18.25 ci."
   },
   {
    "field": "parts",
@@ -132,7 +118,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-5f53ee4787",
+   "id": "s-2f1d45e4c0",
    "sources": [
     {
      "quote": "If we use beadboard, box must stick out ⅜” to match the face of the beadboard",
@@ -142,7 +128,7 @@
     }
    ],
    "status": "sourced",
-   "text": "With beadboard, the box sticks out 3/8 inch to match the beadboard face."
+   "text": "If beadboard is used, the box must stick out 3/8 inch to match the face of the beadboard."
   },
   {
    "field": "dimensions",
@@ -174,24 +160,24 @@
   },
   {
    "field": "dimensions",
-   "id": "s-c6bbbde14b",
+   "id": "s-02d260064e",
    "sources": [
     {
-     "quote": "Wall switch - 48” to bottom of switch",
+     "quote": "Heights: \nWall switch - 48” to bottom of switch",
      "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
      "title": "Electrical Design Guide",
      "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
     }
    ],
    "status": "sourced",
-   "text": "A wall switch sits 48 inches to the bottom of the switch."
+   "text": "Under heights, the Design Guide gives a wall switch as 48 inches to the bottom of the switch."
   },
   {
    "field": "joints",
    "id": "s-30f6a059c2",
    "sources": [
     {
-     "quote": "use the stud second from left to attach the box on the right hand side of the stud",
+     "quote": "As a default, use the stud second from left to attach the box on the right hand side of the stud",
      "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
      "title": "Electrical Design Guide",
      "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
@@ -202,35 +188,35 @@
   },
   {
    "field": "mistakes",
-   "id": "s-5d64e1fe72",
+   "id": "s-8cc9d9a721",
    "sources": [
     {
-     "quote": "Old work lever failure - this failed because horizontal blocking was in the way.",
+     "quote": "Old work lever failure - this failed because horizontal blocking was in the way. Good solution is brad nails, but they can break the box if no backing exists.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Old work levers fail when horizontal blocking is in the way."
+   "text": "An old work lever failed because horizontal blocking was in the way; brad nails are a good solution, but they can break the box if no backing exists."
   },
   {
    "field": "mistakes",
-   "id": "s-449a4ed8c6",
+   "id": "s-40e6632eeb",
    "sources": [
     {
-     "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain.",
+     "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain. Drill weepholes in bottom plug.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Exterior GFCI boxes need butyl tape, a loose bottom knockout, and weep holes."
+   "text": "For exterior GFCI boxes, butyl tape is a waterproof addition to vinyl; leave the bottom knockout loose so water can drain, and drill weepholes in the bottom plug."
   },
   {
    "field": "why",
-   "id": "s-ca6e324bc4",
+   "id": "s-091a36ffda",
    "sources": [
     {
      "quote": "New work Preferred. New work boxes are simplest.",
@@ -240,11 +226,11 @@
     }
    ],
    "status": "sourced",
-   "text": "New work boxes are preferred as the simplest."
+   "text": "New work is preferred; new work boxes are simplest."
   },
   {
    "field": "why",
-   "id": "s-5462d70afd",
+   "id": "s-c1131551f9",
    "sources": [
     {
      "quote": "Design-for-tolerancing (independent cut of beadboard and box locating) uses old work boxes with built-in circuit clamps",
@@ -254,35 +240,35 @@
     }
    ],
    "status": "sourced",
-   "text": "Old work boxes with built-in clamps fit the design-for-tolerancing approach."
+   "text": "Design-for-tolerancing, cutting the beadboard and locating the box independently, uses old work boxes with built-in circuit clamps."
   },
   {
    "field": "why",
-   "id": "s-4810b3eec5",
+   "id": "s-c1b309e7be",
    "sources": [
     {
-     "quote": "Pre-Marking Box Locations: Don’t",
+     "quote": "Pre-Marking Box Locations: Don’t\n\nTransfer marking appears great. Except you need to lift the panel - twice. That works, but why not do better? Mark a panel prior to putting it on the wall - by designing box locations with such efficiency in mind.",
      "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
      "title": "Electrical Design Guide",
      "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
     }
    ],
    "status": "sourced",
-   "text": "The Design Guide says not to pre-mark box locations."
+   "text": "The Design Guide says don't for pre-marking box locations: transfer marking needs the panel lifted twice, so mark the panel before it goes on the wall by designing box locations for that."
   },
   {
    "field": "why",
-   "id": "s-c64489d40b",
+   "id": "s-4a4ee1dd56",
    "sources": [
     {
-     "quote": "magnetic marking reduces marking requirement 50%",
+     "quote": "Automation of marking - magnetic marking reduces marking requirement 50% - mark is ‘transferred’ automatically",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Magnetic marking cuts marking effort by half."
+   "text": "Magnetic marking reduces the marking requirement 50%, because the mark is transferred automatically."
   },
   {
    "field": "dimensions",
@@ -300,5 +286,5 @@
   }
  ],
  "title": "Electrical Boxes",
- "updated": "2026-12-20T21:02:10+00:00"
+ "updated": "2026-12-20T21:28:12+00:00"
 }

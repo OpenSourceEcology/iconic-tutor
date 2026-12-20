@@ -17,28 +17,14 @@
  "questions": [
   {
    "about": [
-    "s-9663458cdb",
-    "s-0a1d19c179",
-    "s-6003d8dfc6"
-   ],
-   "field": "dimensions",
-   "id": "q-e71fc16902",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "How far should wire stick out at a box: 8 inches from the clamp, 6 inches from the clamp and 3 inches past the box front, or 12 inches from the back of the box?",
-   "state": "open",
-   "why": "Each source gives a different stub length, and that decides the length of every cut wire."
-  },
-  {
-   "about": [
     "s-0f6dfbea59",
-    "s-8199ced0b7"
+    "s-12aecda661"
    ],
    "field": "joints",
-   "id": "q-e7517f6a17",
+   "id": "q-50ce7d1322",
    "kind": "conflict",
    "options": [],
-   "prompt": "What is the stapling rule: every 4 to 6 inches, or every 4.5 feet and within 12 inches of a box?",
+   "prompt": "The SEH 4 electrical build staples horizontal runs every 4.5 feet and within 12 inches of boxes, and the Design Guide says stapled every 4 to 6 inches. Which should new builds use?",
    "state": "open",
    "why": "The staple count and the cable support callouts depend on it."
   },
@@ -89,7 +75,7 @@
   },
   {
    "field": "joints",
-   "id": "s-8199ced0b7",
+   "id": "s-12aecda661",
    "sources": [
     {
      "quote": "Must be stapled every 4-6 inches",
@@ -99,21 +85,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The Design Guide says the cable must be stapled every 4-6 inches."
+   "text": "The Design Guide's box notes say must be stapled every 4-6 inches, without naming what."
   },
   {
    "field": "joints",
-   "id": "s-41b2f3194e",
+   "id": "s-6dfaa60bf2",
    "sources": [
     {
-     "quote": "after the 2nd of the double wall is added - stapling will be harder",
+     "quote": "after the 2nd of the double wall is added - stapling will be harder - thus need to do all the stapling prior to installation of second wall.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Wires are stapled to the first wall before the second wall of the double wall goes up, because stapling gets harder afterward."
+   "text": "All the stapling is done before the second wall of the double wall is installed, because stapling will be harder after it is added."
   },
   {
    "field": "joints",
@@ -159,73 +145,73 @@
   },
   {
    "field": "dimensions",
-   "id": "s-6003d8dfc6",
+   "id": "s-bb048748d8",
    "sources": [
     {
-     "quote": "This makes wire stick out 12” from back of box",
+     "quote": "Add 24” until termination at floor outlet on ech end, 4’ total\nThis makes wire stick out 12” from back of box",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Wire is cut so it sticks out 12 inches from the back of the box."
+   "text": "In the wire length formula, adding 24 inches at each end, 4 feet total, makes the wire stick out 12 inches from the back of the box."
   },
   {
    "field": "why",
-   "id": "s-1b2ec823a5",
+   "id": "s-4caad1befc",
    "sources": [
     {
-     "quote": "Integrated design-build calls for reducing the 27 steps to 3: module step + interconnect + finish wire",
+     "quote": "Integrated design-build calls for reducing the 27 steps to 3: module step + interconnect + finish wire\nDesign + module build stage addresses most of the work up to stripping wires, ready for device wiring",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Electrical rough-in is built into the wall modules so wire running is done once at module build, not in place."
+   "text": "Integrated design-build calls for reducing the 27 steps to 3, module step, interconnect and finish wire, with the design and module build stage doing most of the work up to stripping wires."
   },
   {
    "field": "why",
-   "id": "s-04e7b158c3",
+   "id": "s-055507d6fc",
    "sources": [
     {
-     "quote": "Drilling through studs is unnecessary, time intensive, and it weakens the structure.",
+     "quote": "Use a utility channel, avoid drilling through all the studs. Drilling through studs is unnecessary, time intensive, and it weakens the structure. You have to thread the wire through the studs.",
      "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
      "title": "Electrical Design Guide",
      "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
     }
    ],
    "status": "sourced",
-   "text": "A utility channel is used so wire does not have to be threaded through drilled studs."
+   "text": "The Design Guide says to use a utility channel and avoid drilling through all the studs, which is unnecessary, time intensive, weakens the structure, and means threading the wire through the studs."
   },
   {
    "field": "tools",
-   "id": "s-01aaea8f89",
+   "id": "s-4aaf63e6f2",
    "sources": [
     {
-     "quote": "1.5” sufficient to take out wire, small enough to cover with blank plate.",
+     "quote": "Wire hold and location - 1.5” hole would work, and allow for surface mounted box.\nDrilling 1.5” is fast\nLocation possible with magnet\n1.5” sufficient to take out wire, small enough to cover with blank plate.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Surface-box and wire openings are drilled with a 1.5 inch hole, which is fast, sits over a magnet, and is small enough for a blank plate to cover."
+   "text": "For wire hold and location, a 1.5 inch hole would work and allow a surface mounted box; drilling it is fast, location is possible with a magnet, and it is enough to take out wire and small enough to cover with a blank plate."
   },
   {
    "field": "tools",
-   "id": "s-8232acc24b",
+   "id": "s-6e1b62ff60",
    "sources": [
     {
-     "quote": "There may be 30 boxes. Each takes 2 minutes to route.",
+     "quote": "There may be 30 boxes. Each takes 2 minutes to route. Template would also take 2 minute to route. Thus,  2 hours of routing after locating.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Routing about 30 boxes at 2 minutes each takes about 2 hours after the boxes are located."
+   "text": "There may be 30 boxes; each takes 2 minutes to route and the template also 2 minutes, so about 2 hours of routing after locating."
   },
   {
    "field": "cuts",
@@ -285,5 +271,5 @@
   }
  ],
  "title": "Electrical rough-in",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:03+00:00"
 }

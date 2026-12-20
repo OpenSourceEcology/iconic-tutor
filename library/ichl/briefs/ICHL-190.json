@@ -7,14 +7,14 @@
  "questions": [
   {
    "about": [
-    "s-8d5da7707d",
-    "s-3c870a9ebc"
+    "s-eb97a160e3",
+    "s-dc70d0b381"
    ],
    "field": "variants",
-   "id": "q-c707f472c9",
+   "id": "q-87f1e0f722",
    "kind": "conflict",
    "options": [],
-   "prompt": "One slide puts the rough stub 2 inches from the wall and another puts it 5 inches. Which do we build for the kitchen, and does it matter for 10 inch versus 15 inch drain location?",
+   "prompt": "The sinks with street elbow slide puts the rough stub 2 inches from the wall, and another sinks slide puts it 5 inches. These look like two versions; which should new kitchen builds use?",
    "state": "open",
    "why": "The elbow and slip joint positions change with it."
   },
@@ -46,20 +46,6 @@
    "text": "Fixture drain finish connection. Scope: Defines final visible/accessible drain connection from the kitchen sink to the previously roughed DWV point, including trap and alignment as applicable. Boundary: excludes upstream fixture geometry and concealed DWV beyond the rough-in."
   },
   {
-   "field": "best_source",
-   "id": "s-9aca5a2abf",
-   "sources": [
-    {
-     "quote": "Kitchen and bath",
-     "sha256": "c78972120e4e3829001df417317661e6aa5f20ddda3c6c0628b4a0e447bb450f",
-     "title": "Kitchen Sink Drain Finish",
-     "url": "https://wiki.opensourceecology.org/wiki/Kitchen_Sink_Drain_Finish"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page points to the Build 4 kitchen and bath slide."
-  },
-  {
    "field": "dimensions",
    "id": "s-6b2fbf4829",
    "sources": [
@@ -89,7 +75,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-5de2c73f9a",
+   "id": "s-abe9dc583a",
    "sources": [
     {
      "quote": "Design for 8” minimum under sink outlet for tailpiece + extension - ie, the drop to the horizontal",
@@ -99,25 +85,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The design leaves 8 inches minimum under the sink outlet for the tailpiece and extension, the drop to the horizontal."
+   "text": "Design for 8 inches minimum under the sink outlet for the tailpiece and extension, that is, the drop to the horizontal."
   },
   {
    "field": "parameters",
-   "id": "s-b899cf71d2",
+   "id": "s-f41b2cc035",
    "sources": [
     {
-     "quote": "Easy adjustment with flexible traps allows for complete pre-build from street elbow on: about 2” tolerance in each direction.",
+     "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height\n33” drain separation required\nHeight of outlet is 8”, but that will be more like 9” due to rise\nEasy adjustment with flexible traps allows for complete pre-build from street elbow on: about 2” tolerance in each direction.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Flexible traps give about 2 inches of tolerance in each direction, allowing the assembly to be pre-built from the street elbow on."
+   "text": "On the bathroom 2 double sink assembly, easy adjustment with flexible traps allows complete pre-build from the street elbow on, with about 2 inches of tolerance in each direction."
   },
   {
    "field": "parts",
-   "id": "s-818d197194",
+   "id": "s-bf92f312b3",
    "sources": [
     {
      "quote": "Vertical expansion requirement for flexible tailpiece - 4”. Easy extension. Thus, Tee should be right above elbow, no higher.",
@@ -127,7 +113,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A flexible tailpiece needs 4 inches of vertical expansion, so the tee sits right above the elbow, no higher."
+   "text": "The vertical expansion requirement for a flexible tailpiece is 4 inches, so the tee should be right above the elbow, no higher."
   },
   {
    "field": "dimensions",
@@ -145,33 +131,33 @@
   },
   {
    "field": "dimensions",
-   "id": "s-8d5da7707d",
+   "id": "s-eb97a160e3",
    "sources": [
     {
-     "quote": "If rough plumbing stub is 2” from wall, elbow at 4” away, and slip joint at 6”",
+     "quote": "Plumbing Assy 6: Sinks With Street Elbow \n\nNotes:\nKitchen, Bath 1, Bath 2 are similar\nKitchen drains are 1.5”, bath are 1.25”\nStandard cabinets are 24”, countertops are 25”, and sinks are 22” deep\nOur drain is about 10” or 15” from back wall\nIf rough plumbing stub is 2” from wall, elbow at 4” away, and slip joint at 6”",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "With a rough stub 2 inches from the wall, the elbow is 4 inches out and the slip joint 6 inches out."
+   "text": "On the sinks with street elbow slide, if the rough plumbing stub is 2 inches from the wall, the elbow is 4 inches away and the slip joint at 6 inches."
   },
   {
    "field": "dimensions",
-   "id": "s-3c870a9ebc",
+   "id": "s-dc70d0b381",
    "sources": [
     {
-     "quote": "If rough plumbing stub is 5” from wall, elbow at 7” away, and slip joint at 9”",
+     "quote": "Plumbing Assy 6: Sinks \n\nNotes:\nKitchen, Bath 1, Bath 2 are similar\nKitchen drains are 1.5”, bath are 1.25”\nStandard cabinets are 24”, countertops are 25”, and sinks are 22” deep\nOur drain is about 10” or 15” from back wall\nIf rough plumbing stub is 5” from wall, elbow at 7” away, and slip joint at 9”",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "With a rough stub 5 inches from the wall, the elbow is 7 inches out and the slip joint 9 inches out."
+   "text": "On another sinks slide, if the rough plumbing stub is 5 inches from the wall, the elbow is 7 inches away and the slip joint at 9 inches."
   }
  ],
  "title": "Kitchen Sink Drain Finish",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

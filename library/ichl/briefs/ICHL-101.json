@@ -7,21 +7,21 @@
  "questions": [
   {
    "about": [
-    "s-2599aed8b8",
-    "s-3f3491dbbe"
+    "s-40dec862e8",
+    "s-c85a079fb5"
    ],
    "field": "function",
-   "id": "q-dde7ba09e9",
-   "kind": "conflict",
+   "id": "q-cb057f2ec0",
+   "kind": "gap",
    "options": [],
-   "prompt": "The wiki wants an automatic transfer switch with remote control and manual override, but the build decks use a hand-operated switch. Which do we build?",
+   "prompt": "The wiki asks for an automatic 100 amp transfer switch with remote control and manual override at campus scale, and the PV startup steps say to switch it to the inverter side. Is the switch in our builds automatic or manual?",
    "state": "open",
-   "why": "It sets the part, its control terminals and the cost."
+   "why": "It sets the part, its control terminals and the cost. No source says the build switch is hand-operated, so this is not a proven conflict."
   },
   {
    "about": [
-    "s-372b82fb0b",
-    "s-fce6d871e4"
+    "s-3f193362b9",
+    "s-42e00209d1"
    ],
    "field": "joints",
    "id": "q-2c8063e1b3",
@@ -50,21 +50,21 @@
   },
   {
    "field": "function",
-   "id": "s-2599aed8b8",
+   "id": "s-40dec862e8",
    "sources": [
     {
-     "quote": "For campus scale, transfer switching from photovoltaics should allow an automatic 100A transfer switch, switched via remote control with manual override.",
+     "quote": "=Requirement=\n*For campus scale, transfer switching from photovoltaics should allow an automatic 100A transfer switch, switched via remote control with manual override.",
      "sha256": "14b12c10504f0147d8f38fedcb57c9a7a76b03442fab8e78121ab3f86052d7b9",
      "title": "Automatic Transfer Switch",
      "url": "https://wiki.opensourceecology.org/wiki/Automatic_Transfer_Switch"
     }
    ],
    "status": "sourced",
-   "text": "At campus scale the requirement is an automatic 100A transfer switch, remote controlled with manual override."
+   "text": "The wiki's requirement: for campus scale, transfer switching from photovoltaics should allow an automatic 100A transfer switch, switched by remote control with manual override."
   },
   {
    "field": "function",
-   "id": "s-b518807ed1",
+   "id": "s-5fe56d5ed1",
    "sources": [
     {
      "quote": "Feed with grid and local PV - 2 feeds in, with lockout",
@@ -74,21 +74,21 @@
     }
    ],
    "status": "sourced",
-   "text": "It takes two feeds, grid and local PV, with a lockout."
+   "text": "It is fed with grid and local PV: 2 feeds in, with a lockout."
   },
   {
    "field": "function",
-   "id": "s-3f3491dbbe",
+   "id": "s-c85a079fb5",
    "sources": [
     {
-     "quote": "Switch the transfer switch to the inverter side",
+     "quote": "Turn on combiner\nTurn on inverter\nSwitch the transfer switch to the inverter side",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The build decks have the operator switch the transfer switch to the inverter side by hand."
+   "text": "In the PV startup steps, after turning on the inverter, switch the transfer switch to the inverter side."
   },
   {
    "field": "function",
@@ -106,45 +106,45 @@
   },
   {
    "field": "dimensions",
-   "id": "s-0d39dc4e73",
+   "id": "s-6e3a130457",
    "sources": [
     {
-     "quote": "2.5” hole for 2” knockout",
+     "quote": "Transfer Switch\n2.5” hole for 2” knockout",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The 2 inch knockout for the main feed gets a 2.5 inch hole."
+   "text": "On the transfer switch, the 2 inch knockout gets a 2.5 inch hole."
   },
   {
    "field": "dimensions",
-   "id": "s-41782b9fc5",
+   "id": "s-3243ff2c82",
    "sources": [
     {
-     "quote": "1-1/8” hole for 3/4” knockout - 6/2 to heater",
+     "quote": "Transfer Switch\n2.5” hole for 2” knockout\n7/8” hole for 1/2” knockout \nto AC disconnect\n1.75” hole for 1.25” knockout to subpanel\n1-1/8” hole for 3/4” knockout - 6/2 to heater",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The 3/4 inch knockout for the 6/2 heater wire gets a 1-1/8 inch hole."
+   "text": "On the transfer switch, the 3/4 inch knockout for the 6/2 to the heater gets a 1-1/8 inch hole."
   },
   {
    "field": "dimensions",
-   "id": "s-b900df9b76",
+   "id": "s-6f824ca591",
    "sources": [
     {
-     "quote": "7/8” hole for 1/2” knockout to AC disconnect",
+     "quote": "Transfer Switch\n2.5” hole for 2” knockout\n7/8” hole for 1/2” knockout to AC disconnect",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The 1/2 inch knockout to the AC disconnect gets a 7/8 inch hole."
+   "text": "On the transfer switch, the 1/2 inch knockout to the AC disconnect gets a 7/8 inch hole."
   },
   {
    "field": "sequence",
@@ -162,7 +162,7 @@
   },
   {
    "field": "joints",
-   "id": "s-372b82fb0b",
+   "id": "s-3f193362b9",
    "sources": [
     {
      "quote": "Mount transfer switch using 2” screws",
@@ -172,11 +172,11 @@
     }
    ],
    "status": "sourced",
-   "text": "One Build 6 slide mounts the transfer switch with 2 inch screws."
+   "text": "One slide says to mount the transfer switch using 2 inch screws."
   },
   {
    "field": "joints",
-   "id": "s-fce6d871e4",
+   "id": "s-42e00209d1",
    "sources": [
     {
      "quote": "Mount the transfer switch on wall with [4] 2.5” screws",
@@ -186,7 +186,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Another Build 6 slide mounts it with four 2.5 inch screws."
+   "text": "Another slide says to mount the transfer switch on the wall with four 2.5 inch screws."
   },
   {
    "field": "parts",
@@ -204,5 +204,5 @@
   }
  ],
  "title": "Automatic Transfer Switch",
- "updated": "2026-12-20T21:02:10+00:00"
+ "updated": "2026-12-20T21:28:13+00:00"
 }

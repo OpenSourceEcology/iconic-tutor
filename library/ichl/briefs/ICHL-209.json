@@ -8,10 +8,10 @@
   {
    "about": [],
    "field": "best_source",
-   "id": "q-286df02418",
+   "id": "q-c9e08c2d18",
    "kind": "gap",
    "options": [],
-   "prompt": "The Finish Electrical page has empty CAD and build doc folders. Which deck or slides do you point a newcomer to for the finish electrical steps?",
+   "prompt": "Which deck or slides do you point a newcomer to for the finish electrical steps?",
    "state": "open",
    "why": "The wiki page gives only a picture folder and a bill of materials."
   }
@@ -33,22 +33,8 @@
    "text": "Electrical finishing process / collection. Scope: Defines completion of accessible electrical devices and fixtures after rough-in, including device termination and covers as applicable. Boundary: excludes service equipment and concealed rough wiring except where terminated."
   },
   {
-   "field": "best_source",
-   "id": "s-ec03462435",
-   "sources": [
-    {
-     "quote": "https://docs.google.com/spreadsheets/d/1gdLj8JvYkAdIkUwGFVTFmwaP_HZ9aqMLucWQEEtCTTk/edit?gid=974819817#gid=974819817",
-     "sha256": "bdac935652c992cf7d88b7624606f422b566d788625f9e2bd6cbfbc6cf2259e8",
-     "title": "37.5 Finish Electrical",
-     "url": "https://wiki.opensourceecology.org/wiki/37.5_Finish_Electrical"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Finish Electrical wiki page links a bill of materials spreadsheet; its picture folder link is the only other content."
-  },
-  {
    "field": "mistakes",
-   "id": "s-20d07a512f",
+   "id": "s-7497e3f2c9",
    "sources": [
     {
      "quote": "Box Straightness - boxes may be slightly slanted, because elongated device mount screw on the device itself allows for such minor adjustment",
@@ -58,11 +44,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Boxes may sit slightly slanted, because the elongated device mounting screw slot on the device allows for minor adjustment."
+   "text": "Boxes may be slightly slanted, because the elongated device mount screw on the device itself allows for such minor adjustment."
   },
   {
    "field": "mistakes",
-   "id": "s-d3f0d46a48",
+   "id": "s-8cc9d9a721",
    "sources": [
     {
      "quote": "Old work lever failure - this failed because horizontal blocking was in the way. Good solution is brad nails, but they can break the box if no backing exists.",
@@ -72,11 +58,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The old work box lever failed because horizontal blocking was in the way; brad nails fix it but can break the box if there is no backing."
+   "text": "An old work lever failed because horizontal blocking was in the way; brad nails are a good solution, but they can break the box if no backing exists."
   },
   {
    "field": "mistakes",
-   "id": "s-4564ddca08",
+   "id": "s-d4bdea8813",
    "sources": [
     {
      "quote": "Heat Loss - insulate around edge if needed. Make a neat cutout to leave insulation intact as much as possible.",
@@ -86,9 +72,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Where heat loss matters, insulate around the box edge with a neat cutout that leaves the insulation intact."
+   "text": "For heat loss, insulate around the edge if needed, and make a neat cutout to leave the insulation intact as much as possible."
   }
  ],
  "title": "Finish Electrical",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

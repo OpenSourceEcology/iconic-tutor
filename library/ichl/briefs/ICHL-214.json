@@ -6,22 +6,24 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-17c18c023f"
+   ],
    "field": "joints",
-   "id": "q-7aeffd7aeb",
+   "id": "q-d828abb04c",
    "kind": "gap",
    "options": [],
-   "prompt": "If the garage light must sit on a solid surface, the slide says the vinyl mounting block needs a hard spacer underneath. What spacer do we use?",
+   "prompt": "If the light must sit on a solid surface, the vinyl mounting block needs a hard spacer underneath. What spacer do we use?",
    "state": "open",
    "why": "The spacer is not specified."
   },
   {
    "about": [],
    "field": "parts",
-   "id": "q-53fb1323c3",
+   "id": "q-3b258797e0",
    "kind": "gap",
    "options": [],
-   "prompt": "The garage slide asks whether a square box is easier because blocking is easier to build around it. Which box do we use?",
+   "prompt": "Which box do we use behind the exterior light, round or square?",
    "state": "open",
    "why": "The slide leaves it as a question."
   }
@@ -43,22 +45,8 @@
    "text": "Lighting fixture assembly. Scope: Defines exterior lights fixture geometry, mounting, electrical connection, clearance, and intended location. Boundary: excludes branch-circuit routing and unrelated lighting-control logic."
   },
   {
-   "field": "best_source",
-   "id": "s-a222f03e45",
-   "sources": [
-    {
-     "quote": "*Garage exterior light - [",
-     "sha256": "7af1a9a8a8758351d35125dcd64cbe55a626c4cb8771a5b66b366350ded00b6a",
-     "title": "Exterior Lights",
-     "url": "https://wiki.opensourceecology.org/wiki/Exterior_Lights"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Exterior Lights wiki page links the garage exterior light slide in Build 3."
-  },
-  {
    "field": "parts",
-   "id": "s-fd620791f4",
+   "id": "s-c4a113ed6d",
    "sources": [
     {
      "quote": "7” wood block (2x8)\nLight base rests on wood block, not on vinyl mounting block\n1.5” deep box",
@@ -68,21 +56,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The garage light sits on a 7 inch wood block cut from 2x8 and a 1.5 inch deep box."
+   "text": "The light mounting drawing shows a 7 inch wood block (2x8) that the light base rests on, and a 1.5 inch deep box."
   },
   {
    "field": "joints",
-   "id": "s-4f8cb4cb33",
+   "id": "s-17c18c023f",
    "sources": [
     {
-     "quote": "Light base rests on wood block, not on vinyl mounting block",
+     "quote": "If this must be a solid surface, then vinyl mounting block (7.6”)must have a hard spacer underneath.\n3.5”\n7” wood block (2x8)\nLight base rests on wood block, not on vinyl mounting block",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The garage light base rests on the wood block, not on the vinyl mounting block."
+   "text": "The light base rests on the wood block, not on the vinyl mounting block; if this must be a solid surface, the vinyl mounting block (7.6 inches) must have a hard spacer underneath."
   },
   {
    "field": "parts",
@@ -114,17 +102,17 @@
   },
   {
    "field": "mistakes",
-   "id": "s-1c6e537188",
+   "id": "s-baa86080fe",
    "sources": [
     {
-     "quote": "Tape up the canopy light gasket. Prior to hanging.",
+     "quote": "Tape up the canopy light gasket. Prior to hanging. Once hung, working upside down at height is much more difficult. This gasket falls out with gravity, must be taped.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Tape up the canopy light gasket before hanging, because it falls out with gravity once the light is up."
+   "text": "Tape up the canopy light gasket before hanging: once hung, working upside down at height is much harder, and the gasket falls out with gravity."
   },
   {
    "field": "mistakes",
@@ -142,7 +130,7 @@
   },
   {
    "field": "neighbors",
-   "id": "s-54e5b86737",
+   "id": "s-9d7f76dd76",
    "sources": [
     {
      "quote": "L18+L19 should be connected to L13 which is closer, not L12.",
@@ -152,9 +140,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The front exterior lights L18 and L19 should be connected to L13, which is closer, not L12."
+   "text": "L18 and L19 should be connected to L13, which is closer, not L12."
   }
  ],
  "title": "Exterior Lights",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

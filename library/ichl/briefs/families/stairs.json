@@ -14,20 +14,20 @@
   {
    "about": [],
    "field": "parameters",
-   "id": "q-90f07d4c4c",
+   "id": "q-ed692cf442",
    "kind": "gap",
    "options": [],
-   "prompt": "What rise and run do we hold on every staircase, and what range can a designer change them within?",
+   "prompt": "What rise and run should every staircase hold?",
    "state": "open",
    "why": "The decks show one built stair; the shared rise/run rule is never stated."
   },
   {
    "about": [],
    "field": "tools",
-   "id": "q-24d7557c08",
+   "id": "q-1d1036dfed",
    "kind": "gap",
    "options": [],
-   "prompt": "How many people and how long does it take to build a full flight with the tread gauge, for a first-timer and for a practiced crew?",
+   "prompt": "How many people and how many hours does a practiced crew need to build a full stair flight?",
    "state": "open",
    "why": "No crew size or time is given in any stair slide."
   }
@@ -50,7 +50,7 @@
   },
   {
    "field": "joints",
-   "id": "s-74a11fa8c4",
+   "id": "s-358958d414",
    "sources": [
     {
      "quote": "Brad nail bottom-mid-top of risers at left, then 2 into mid stringer and 2 into right stringer. While using glue on stringers.",
@@ -60,11 +60,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Risers are glued to the stringers and brad nailed, with 2 brads into the mid stringer and 2 into the right stringer."
+   "text": "Risers are brad nailed bottom, mid and top at the left, then 2 into the mid stringer and 2 into the right stringer, while using glue on the stringers."
   },
   {
    "field": "joints",
-   "id": "s-b6b7cf1ce8",
+   "id": "s-b55444cd34",
    "sources": [
     {
      "quote": "Predrill risers from back where you can screw in to the back of each riser into tread. Use 4 screws.",
@@ -74,67 +74,67 @@
     }
    ],
    "status": "sourced",
-   "text": "Each riser is screwed through its back into the tread below, 4 screws, predrilled from the back."
+   "text": "Risers are predrilled from the back so 4 screws can go through the back of each riser into the tread."
   },
   {
    "field": "joints",
-   "id": "s-475a4956bc",
+   "id": "s-4edd96306f",
    "sources": [
     {
-     "quote": "Finish nails: 1 left, 1 right, one mid, and 3-4 more into the front of tread into top of riser",
+     "quote": "Apply glue to back edge of tread and on the stringers to attach tread.\nFinish nails: 1 left, 1 right, one mid, and 3-4 more into the front of tread into top of riser",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Treads are glued to the stringers and the riser, then finish nailed 1 left, 1 right, 1 mid, plus 3-4 into the riser top."
+   "text": "Glue goes on the back edge of the tread and on the stringers; finish nails go 1 left, 1 right, one mid, and 3-4 more through the front of the tread into the top of the riser."
   },
   {
    "field": "sequence",
-   "id": "s-82452e4012",
+   "id": "s-fe594f3983",
    "sources": [
     {
-     "quote": "Start at bottom, to screw through back of riser into the back edge of tread. This can be done only by leaving tread above open.",
+     "quote": "Treads and Risers\nStart at bottom, to screw through back of riser into the back edge of tread. This can be done only by leaving tread above open.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Stairs are assembled from the bottom, because the back-of-riser screws can only be driven while the tread above is still off."
+   "text": "Treads and risers start at the bottom, to screw through the back of the riser into the back edge of the tread, which can be done only by leaving the tread above open."
   },
   {
    "field": "sequence",
-   "id": "s-a18ab9d4e2",
+   "id": "s-c2213f1de5",
    "sources": [
     {
-     "quote": "Add temporary treads, filling with insulation on way up, to access edge of DW+BB and add Mid blocking.",
+     "quote": "Stair Finish\n\n1\nInstall drywall amd beadboard, first full sheet. Add block to side walls to hold drywall + BB. \n2\nAdd temporary treads, filling with insulation on way up, to access edge of DW+BB and add Mid blocking.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Temporary treads are installed first so the crew can climb to place insulation, drywall and blocking under the stairs."
+   "text": "In stair finish, after the first full sheet of drywall and beadboard, temporary treads are added, filling with insulation on the way up, to reach the edge of the drywall and beadboard and add mid blocking."
   },
   {
    "field": "cuts",
-   "id": "s-5e263ed019",
+   "id": "s-3fbcccb6ab",
    "sources": [
     {
-     "quote": "Mark top stringer with stair pattern.",
+     "quote": "Mark top stringer with stair pattern.\nCut to 1-¾” depth to transfer cut the pattern to the next stringer\nUnscrew top stringer and cut the second, then repeat for the 3rd",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The three stringers are cut from one pattern: the top stringer is marked, cut, then used to transfer the pattern to the next."
+   "text": "The top stringer is marked with the stair pattern and cut to 1-3/4 inch depth to transfer the pattern to the next stringer; then the top stringer is unscrewed, the second cut, and the same repeated for the 3rd."
   },
   {
    "field": "cuts",
-   "id": "s-3b57039078",
+   "id": "s-e42c35993f",
    "sources": [
     {
      "quote": "Screw 3 stringer source boards together. Use clamps to hold them together, and pipe clamp bend them into straight  tightly.",
@@ -144,7 +144,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The three stringer source boards are screwed together and clamped straight before marking."
+   "text": "The 3 stringer source boards are screwed together, held together with clamps, and pipe clamped straight."
   },
   {
    "field": "tools",
@@ -190,5 +190,5 @@
   }
  ],
  "title": "Stairs",
- "updated": "2026-12-20T21:02:03+00:00"
+ "updated": "2026-12-20T21:28:05+00:00"
 }

@@ -17,38 +17,26 @@
  "questions": [
   {
    "about": [
-    "s-6970b9c4f9",
-    "s-68ac61a096"
-   ],
-   "field": "tools",
-   "id": "q-b452549188",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide says a 517 tip for walls and another says a 515 for beginners, and the fine tip is called 310 in one place and 311 in another. Which tips do we standardize on for walls and for detail?",
-   "state": "open",
-   "why": "The tool list and the paint-quantity estimate depend on the tip."
-  },
-  {
-   "about": [
     "s-9d2f0f3f57"
    ],
    "field": "tools",
-   "id": "q-6e088bda70",
+   "id": "q-5643f04576",
    "kind": "confirm",
    "options": [],
-   "prompt": "The spray roller attachment is marked 'does it actually work?' in one deck and called the best option in another. Do we use it for production painting?",
+   "prompt": "Walls are sprayed and then back-rolled with an 18 inch roller. Do we use a spray roller attachment for production painting instead?",
    "state": "open",
    "why": "It decides whether the spray roller goes on the standard tool list."
   },
   {
    "about": [
-    "s-cca010b6c1"
+    "s-11dce24442",
+    "s-144eb2be8c"
    ],
    "field": "tools",
-   "id": "q-e7bba87ebd",
+   "id": "q-ba8de1a727",
    "kind": "gap",
    "options": [],
-   "prompt": "What is the standard solvent sequence for cleaning the sprayer after water-based paint versus after shellac primer, and is diesel still the storage fluid?",
+   "prompt": "What is the standard way to clean and store the sprayer after water-based paint, and after shellac primer?",
    "state": "open",
    "why": "The slides show several cleaning sequences and no single final one."
   }
@@ -71,7 +59,7 @@
   },
   {
    "field": "tools",
-   "id": "s-6970b9c4f9",
+   "id": "s-ddaa8e9cf5",
    "sources": [
     {
      "quote": "515 amd 40” extension, and 18” backroller",
@@ -81,21 +69,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The main paint tool is an airless sprayer with a 515 tip, a 40 inch extension and an 18 inch back roller."
+   "text": "A spray painting note lists a 515 with a 40 inch extension, and an 18 inch backroller."
   },
   {
    "field": "tools",
-   "id": "s-68ac61a096",
+   "id": "s-67b7baed79",
    "sources": [
     {
-     "quote": "515 and 310 are all you need. Latter for detail, doors, gutters.",
+     "quote": "Tips:\n517 tip for walls\nBedford lower cost  tips work\n515 and 310 are all you need. Latter for detail, doors, gutters.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "A 515 tip and a 310 tip are enough; the 310 is for detail, doors and gutters."
+   "text": "Under Tips, the slide gives a 517 tip for walls, and says 515 and 310 are all you need, the 310 for detail, doors and gutters."
   },
   {
    "field": "tools",
@@ -113,7 +101,7 @@
   },
   {
    "field": "tools",
-   "id": "s-cdbbe6e8bd",
+   "id": "s-7f3e9cd368",
    "sources": [
     {
      "quote": "60 gal lifetime of production tip, 20 gal for finish tip.",
@@ -123,11 +111,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Spray tips wear out: a production tip lasts about 60 gallons and a finish tip about 20 gallons."
+   "text": "A production tip has a 60 gallon lifetime, a finish tip 20 gallons."
   },
   {
    "field": "why",
-   "id": "s-b3fbeb1343",
+   "id": "s-15aca75597",
    "sources": [
     {
      "quote": "Install devices prior to painting. This assures any mistakes are caught without need to take panels off and repaint.",
@@ -137,11 +125,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Electrical devices are installed before painting so mistakes are found without removing panels and repainting."
+   "text": "Devices are installed before painting, so any mistakes are caught without taking panels off and repainting."
   },
   {
    "field": "why",
-   "id": "s-43d30cb9d8",
+   "id": "s-d0a2c30391",
    "sources": [
     {
      "quote": "Paint summary: stain all in place, paint white separate, mount white after structure has been stained.",
@@ -151,25 +139,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Stained trim is stained in place and white trim is painted separately, then mounted after the structure is stained."
+   "text": "Paint summary: stain everything in place, paint the white separately, and mount the white after the structure has been stained."
   },
   {
    "field": "mistakes",
-   "id": "s-be73027f5e",
+   "id": "s-11dce24442",
    "sources": [
     {
-     "quote": "Alcohol in BIN shellac will gunk out latex (loosens and releases) from inside system - careful.",
+     "quote": "Alcohol in BIN shellac will gunk out latex (loosens and releases) from inside system - careful. If clog - run ammonia?",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Alcohol in BIN shellac primer can loosen latex paint inside the sprayer and clog it."
+   "text": "Alcohol in BIN shellac loosens and releases latex from inside the system; the slide asks whether to run ammonia if it clogs."
   },
   {
    "field": "mistakes",
-   "id": "s-4290ce8ab6",
+   "id": "s-faa5396144",
    "sources": [
     {
      "quote": "Primer runs on top trim, floor 1, and other primer overspray as no mask was used.",
@@ -179,21 +167,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Primer overspray ran onto top trim and floor 1 when no mask was used."
+   "text": "Primer ran on the top trim and floor 1, with other primer overspray, as no mask was used."
   },
   {
    "field": "mistakes",
-   "id": "s-63794a5f1c",
+   "id": "s-849d6de962",
    "sources": [
     {
-     "quote": "Above front door - masking tape did not come off well. Used masking instead of painter’s.",
+     "quote": "Above front door - masking tape did not come off well. Used masking instead of painter’s. Tape solvent: Butcher Block Conditioner->Murphy Oil->Staining Wax->Pre-Stain Conditioner. Oil-based things dissolve adhesive?",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Masking tape left residue; an oil-based product dissolved the adhesive, and using masking tape instead of painter's tape was part of the problem."
+   "text": "Above the front door, masking tape was used instead of painter's tape and did not come off well; the slide lists tape solvents tried and asks whether oil-based things dissolve the adhesive."
   },
   {
    "field": "checks",
@@ -211,17 +199,17 @@
   },
   {
    "field": "parameters",
-   "id": "s-4703371f0c",
+   "id": "s-6796e3ed75",
    "sources": [
     {
-     "quote": "Light, weak, fast drying, easily sandable, immediately paintable. Need to prime before paint.",
+     "quote": "Plug up nail holes with spackle\nLarger holes with wood filler\nStructural damage - correct with Bondo?\n1\n2\nLight, weak, fast drying, easily sandable, immediately paintable. Need to prime before paint.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "A light, weak, fast-drying spackle exists that is easily sanded and paintable right away, but it needs priming before paint."
+   "text": "Nail holes are plugged with spackle and larger holes with wood filler; one option is light, weak, fast drying, easily sandable and immediately paintable, but needs priming before paint."
   },
   {
    "field": "field_sheet",
@@ -239,19 +227,19 @@
   },
   {
    "field": "tools",
-   "id": "s-cca010b6c1",
+   "id": "s-144eb2be8c",
    "sources": [
     {
-     "quote": "Graco - main point is not to dry the hoses - keep them wet.",
+     "quote": "Graco - main point is not to dry the hoses - keep them wet. Run cleaner through at high pressure. Do not leave water in pump, it will corrode. Use an oily cleaner.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Airless sprayer cleanup: keep the hoses wet, never leave water in the pump, and store with an oily fluid."
+   "text": "Per Graco, the main point of sprayer cleanup is to keep the hoses wet: run cleaner through at high pressure, do not leave water in the pump as it will corrode, and use an oily cleaner."
   }
  ],
  "title": "Painting and finishing processes",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:04+00:00"
 }

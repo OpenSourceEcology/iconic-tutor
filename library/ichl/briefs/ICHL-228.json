@@ -23,10 +23,10 @@
     "s-a25289fb8a"
    ],
    "field": "dimensions",
-   "id": "q-b6cd1d1c9e",
+   "id": "q-ccd46e9bd1",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is 49 inches from the wall the center of the big heater, and measured to which face?",
+   "prompt": "A slide puts the center of the heater 49 inches from the wall. Which heater is that, and from which wall?",
    "state": "open",
    "why": "The slide gives the number without saying which heater it applies to."
   }
@@ -63,7 +63,7 @@
   },
   {
    "field": "why",
-   "id": "s-425a177f3c",
+   "id": "s-f620bb0ad8",
    "sources": [
     {
      "quote": "Seed Eco-Home features superefficient operation that can be powered completely by solar energy if an eco-conscious user chooses to do so using an 8 gallon minitank heater.",
@@ -73,21 +73,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The Seed Eco-Home can run entirely on solar using an 8 gallon minitank heater."
+   "text": "The Seed Eco-Home can be powered completely by solar energy, if the user chooses, using an 8 gallon minitank heater."
   },
   {
    "field": "why",
-   "id": "s-c132042454",
+   "id": "s-e918e509ea",
    "sources": [
     {
-     "quote": "Transition between the two modes is as simple as flipping a switch to turn on a grid-powered heater.",
+     "quote": "A non-conscious user can run fully from the grid if they choose to.\nTransition between the two modes is as simple as flipping a switch to turn on a grid-powered heater.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "A user switches to grid power by flipping a switch that turns on a grid-powered heater."
+   "text": "A user can also run fully from the grid; switching between the two modes is as simple as flipping a switch to turn on a grid-powered heater."
   },
   {
    "field": "neighbors",
@@ -119,7 +119,7 @@
   },
   {
    "field": "tools",
-   "id": "s-144d39798f",
+   "id": "s-08c8dc0820",
    "sources": [
     {
      "quote": "Suggested mode for low hot water demand is to turn off the hot water heater at the water heater or at the breaker.",
@@ -129,7 +129,7 @@
     }
    ],
    "status": "sourced",
-   "text": "For low hot water demand, turn the heater off at the heater or at the breaker."
+   "text": "The suggested mode for low hot water demand is to turn off the water heater at the heater or at the breaker."
   },
   {
    "field": "best_source",
@@ -161,5 +161,5 @@
   }
  ],
  "title": "Water Heater",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

@@ -21,24 +21,26 @@
  "questions": [
   {
    "about": [
-    "s-77e35e7b11",
-    "s-e0e675c367"
+    "s-d0efda37b0",
+    "s-9b162ea6e0"
    ],
    "field": "dimensions",
-   "id": "q-f9d083679a",
+   "id": "q-6a41928678",
    "kind": "conflict",
    "options": [],
-   "prompt": "The foundation spec says the slab body is 3.5 inches thick, but the Design Guide cross-section says 4 inch concrete slab. Which do we pour?",
+   "prompt": "The slab foundation spec gives 3.5 inches for the slab body, and the Seed Eco-Home Design Guide drawing says 4 inch concrete slab. Which should new builds pour?",
    "state": "open",
    "why": "Slab thickness sets concrete volume, form height and gravel depth."
   },
   {
-   "about": [],
+   "about": [
+    "s-0ba7902e04"
+   ],
    "field": "parameters",
-   "id": "q-12a579abe4",
+   "id": "q-5238a3e092",
    "kind": "gap",
    "options": [],
-   "prompt": "What is the rule for choosing rebar spacing between 12 and 24 inches, and what sets it for a given site?",
+   "prompt": "The rebar schedule is 18 inches for light residential but can be 12 to 24 inches. What decides the spacing on a given build?",
    "state": "open",
    "why": "The spec allows a 12 to 24 inch range with no stated trigger."
   }
@@ -61,17 +63,17 @@
   },
   {
    "field": "parameters",
-   "id": "s-dd047e0256",
+   "id": "s-60f08c2519",
    "sources": [
     {
-     "quote": "3000 PSI concrete",
+     "quote": "Iconic Foundation: Slab\nFoundation Specifications \n3000 PSI concrete",
      "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
      "title": "Foundation - Incremental Housing Construction Set",
      "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
     }
    ],
    "status": "sourced",
-   "text": "Slab concrete is specified at 3000 PSI."
+   "text": "The slab foundation specifications call for 3000 PSI concrete."
   },
   {
    "field": "parameters",
@@ -89,17 +91,17 @@
   },
   {
    "field": "dimensions",
-   "id": "s-77e35e7b11",
+   "id": "s-d0efda37b0",
    "sources": [
     {
-     "quote": "3.5” thick for body of foundation",
+     "quote": "Iconic Foundation: Slab\nFoundation Specifications \n3000 PSI concrete\n3.5” thick for body of foundation",
      "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
      "title": "Foundation - Incremental Housing Construction Set",
      "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
     }
    ],
    "status": "sourced",
-   "text": "The slab body is 3.5 inches thick in the foundation specification."
+   "text": "The slab foundation specifications give 3.5 inches thick for the body of the foundation."
   },
   {
    "field": "dimensions",
@@ -120,7 +122,7 @@
    "id": "s-a43cd6e1bc",
    "sources": [
     {
-     "quote": "Use ½” masonry bitwith hammer drill for ⅝” screw anchor, and ⅜” bit for ½” screw anchor.",
+     "quote": "Build Procedure - Slab\nPage 18 - SH2 forms and digging. SH4 - P5. \nP1 - squaring. For squaring a non-square of SH4 - P3\nP28 - rough plumbing\nP9 - Frost Protected Shallow Foundation \nP2 - Horizontal Insulation Skirt\nUse ½” masonry bitwith hammer drill for ⅝” screw anchor, and ⅜” bit for ½” screw anchor.",
      "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
      "title": "Foundation - Incremental Housing Construction Set",
      "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
@@ -145,33 +147,33 @@
   },
   {
    "field": "cuts",
-   "id": "s-c18145f854",
+   "id": "s-8aaf74bc81",
    "sources": [
     {
-     "quote": "Use 2x4 cutoffs + forming stakes",
+     "quote": "Do forms.\nUse 2x4 cutoffs + forming stakes \nAccording to this CAD, we use a 2x8 for the form, and 2x4 for the support.",
      "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
      "title": "Maysville SH4 Working Doc",
      "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
     }
    ],
    "status": "sourced",
-   "text": "Form supports are made from 2x4 cutoffs plus forming stakes."
+   "text": "For forms, use 2x4 cutoffs plus forming stakes; according to the CAD, a 2x8 is the form and a 2x4 the support."
   },
   {
    "field": "dimensions",
-   "id": "s-e0e675c367",
+   "id": "s-9b162ea6e0",
    "sources": [
     {
-     "quote": "4” concrete slab",
+     "quote": "6 mil polyethylene vapor barrier\n4” of gravel\n4” concrete slab",
      "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
      "title": "Seed Eco-Home Design Guide",
      "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
     }
    ],
    "status": "sourced",
-   "text": "The Design Guide cross-section shows a 4 inch concrete slab over 4 inches of gravel."
+   "text": "The Seed Eco-Home Design Guide drawing lists a 6 mil polyethylene vapor barrier, 4 inches of gravel and a 4 inch concrete slab."
   }
  ],
  "title": "Slab foundation and concrete work",
- "updated": "2026-12-20T21:02:02+00:00"
+ "updated": "2026-12-20T21:28:04+00:00"
 }

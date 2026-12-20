@@ -7,35 +7,23 @@
  "questions": [
   {
    "about": [
-    "s-74fa41e9d4"
-   ],
-   "field": "neighbors",
-   "id": "q-ede19f73a6",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "Two notes give 112 inches: the powerhead strap is 112 inches behind the front wall, and the door opener prewire is 112 inches. Is that the same dimension or two?",
-   "state": "open",
-   "why": "One quote is the mount position and the other is wire length."
-  },
-  {
-   "about": [
-    "s-229cd8c772"
+    "s-0a9dfd0c19"
    ],
    "field": "variants",
-   "id": "q-4aeece52c3",
+   "id": "q-618b3bc59a",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the Genie 7055-TPV the only opener we use, and does the wired door control stay in the design?",
+   "prompt": "The programming slide covers the Genie 1 hp belt opener, model 7055-TPV. Is that the opener we use on every build?",
    "state": "open",
    "why": "The programming notes cover only this model."
   },
   {
    "about": [],
    "field": "sequence",
-   "id": "q-9f92f7f37c",
+   "id": "q-7913211463",
    "kind": "gap",
    "options": [],
-   "prompt": "The force-setting step lists a chart but no values. What force setting do we use?",
+   "prompt": "What force setting do we use on the opener, or is the factory setting enough?",
    "state": "open",
    "why": "The notes defer to the manual chart."
   }
@@ -57,32 +45,18 @@
    "text": "Powered door equipment. Scope: Defines opener motor/rail/control equipment, mounting, travel, power, and connection to garage door. Boundary: excludes garage-door structural opening and door panels/track except interfaces."
   },
   {
-   "field": "best_source",
-   "id": "s-c6a6d5da1f",
-   "sources": [
-    {
-     "quote": "*Installation",
-     "sha256": "eee8862a06caaa39ed3d07d4825265c4415ada6d405619acad18c94d101c0e33",
-     "title": "37 Garage Door Opener",
-     "url": "https://wiki.opensourceecology.org/wiki/37_Garage_Door_Opener"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page links installation and programming slides in Build 8."
-  },
-  {
    "field": "materials",
-   "id": "s-229cd8c772",
+   "id": "s-0a9dfd0c19",
    "sources": [
     {
-     "quote": "Official instructions for Genie 1 hp Belt Garage Opener model 7055-TPV at Menards",
+     "quote": "Genie Door Opener Programming\n\n\nOfficial instructions for Genie 1 hp Belt Garage Opener model 7055-TPV at Menards",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The opener is a Genie 1 hp belt opener, model 7055-TPV, from Menards."
+   "text": "The Genie Door Opener Programming slide points to the official instructions for the Genie 1 hp belt garage opener, model 7055-TPV, at Menards."
   },
   {
    "field": "dimensions",
@@ -114,24 +88,24 @@
   },
   {
    "field": "joints",
-   "id": "s-b8ce8c9e4a",
+   "id": "s-455a6697f4",
    "sources": [
     {
-     "quote": "Attach door bracket to reinforcement bracket with pin at level of top door roller.",
+     "quote": "Attach door bracket to reinforcement  bracket with pin at level of top door roller.\nPin\n1a\nPredrill holes using ⅛” bit, using door bracket as template.\nConnect with self-tapping screws, not bolts.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The door bracket attaches to the reinforcement bracket with a pin at the level of the top door roller, using self-tapping screws and not bolts."
+   "text": "The door bracket attaches to the reinforcement bracket with a pin at level of the top door roller; holes are predrilled with a 1/8 inch bit using the door bracket as template, and it is connected with self-tapping screws, not bolts."
   },
   {
    "field": "joints",
    "id": "s-f1a9b4ac5c",
    "sources": [
     {
-     "quote": "Screw with 2 #14x5/8” sheet metal screws",
+     "quote": "Door Opener - Reinforcement Bracket\nProcedure:\nRemove screw from L angle on top of door at the center\nSlide bracket under where the screw was located\nScrew with 2 #14x5/8” sheet metal screws",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
@@ -156,7 +130,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-841ca7a0f3",
+   "id": "s-3affaf7b7b",
    "sources": [
     {
      "quote": "Attach arm to door bracket like a check mark. Angle about 20-30 degrees.",
@@ -166,28 +140,28 @@
     }
    ],
    "status": "sourced",
-   "text": "The opener arm is attached like a check mark at about 20 to 30 degrees."
+   "text": "The arm is attached to the door bracket like a check mark, at an angle of about 20 to 30 degrees."
   },
   {
    "field": "sequence",
-   "id": "s-1fdfaa3c86",
+   "id": "s-e17f4a135e",
    "sources": [
     {
-     "quote": "Once tensioned so it’s ¼” from bottom, lock the turnbuckle.",
+     "quote": "Thread belt through, close belt and tighten using turnbuckle. Once tensioned so it’s ¼” from bottom, lock the turnbuckle.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Belt is tensioned until it is 1/4 inch from the bottom, then the turnbuckle is locked."
+   "text": "Thread the belt through, close it and tighten with the turnbuckle; once tensioned so it is 1/4 inch from bottom, lock the turnbuckle."
   },
   {
    "field": "checks",
    "id": "s-02529ee1ad",
    "sources": [
     {
-     "quote": "Put a 2x4 on the floor at the bottom.",
+     "quote": "Reversal test\nPut a 2x4 on the floor at the bottom.\nTest the door by closing. \nDoor will reverse after hitting the board",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
@@ -198,7 +172,7 @@
   },
   {
    "field": "neighbors",
-   "id": "s-c17614570c",
+   "id": "s-8c12e3f361",
    "sources": [
     {
      "quote": "⅜” hole for 24’ of 14/2 signal wire to opener 2” away from box",
@@ -208,11 +182,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A 14/2 signal wire runs to the opener through a 3/8 inch hole."
+   "text": "A 3/8 inch hole, 2 inches away from the box, takes 24 feet of 14/2 signal wire to the opener."
   },
   {
    "field": "neighbors",
-   "id": "s-5b8b172fe9",
+   "id": "s-da68e22acb",
    "sources": [
     {
      "quote": "Garage door opener\nNeeds GFCI outlet",
@@ -222,9 +196,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The opener's power is on a GFCI outlet."
+   "text": "The garage door opener needs a GFCI outlet."
   }
  ],
  "title": "Garage Door Opener",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

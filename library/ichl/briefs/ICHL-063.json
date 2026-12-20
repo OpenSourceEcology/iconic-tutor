@@ -8,22 +8,12 @@
   {
    "about": [],
    "field": "boundary",
-   "id": "q-f75898a9cd",
+   "id": "q-1e74656d10",
    "kind": "gap",
    "options": [],
-   "prompt": "The only cleanup source we found is the pre-paint touchup slide, which is about dirt and sanding. Is there a debris and tool-reset routine between tasks that is not written down?",
+   "prompt": "The sources give a touchup slide and an end-of-job cleaning list. Is there a debris and tool-reset routine between tasks that is not written down?",
    "state": "open",
    "why": "The module is about debris and work-area condition and the slides barely cover it."
-  },
-  {
-   "about": [],
-   "field": "sequence",
-   "id": "q-c3d3d224e4",
-   "kind": "gap",
-   "options": [],
-   "prompt": "What does the work area have to look like before painting starts and after it ends?",
-   "state": "open",
-   "why": "No source gives the condition required between tasks."
   }
  ],
  "registry_revision": 339153,
@@ -44,7 +34,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-4fe4332067",
+   "id": "s-93d039d605",
    "sources": [
     {
      "quote": "Touchup - sanding, scraches, dirt, etc",
@@ -54,11 +44,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki page points to a Build 7 slide on touchup: sanding, scratches and dirt."
+   "text": "The Cleanup wiki page links one slide, on touchup: sanding, scratches, dirt."
   },
   {
    "field": "sequence",
-   "id": "s-54d1dba3e2",
+   "id": "s-7cb95e2b41",
    "sources": [
     {
      "quote": "=== Cleaning ===\n* [[Remove Construction Debris]]",
@@ -68,11 +58,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The final punch list has a Cleaning group that starts with removing construction debris."
+   "text": "The Final Touchup List has a Cleaning group whose first item is Remove Construction Debris."
   },
   {
    "field": "sequence",
-   "id": "s-e9dfdfc686",
+   "id": "s-e7f7b4f09b",
    "sources": [
     {
      "quote": "* [[Remove Protective Film]]\n* [[Remove Window Stickers]]",
@@ -82,9 +72,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The punch list also calls for removing protective film and window stickers."
+   "text": "The Cleaning group also lists Remove Protective Film and Remove Window Stickers."
   }
  ],
  "title": "Cleanup",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

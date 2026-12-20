@@ -7,26 +7,27 @@
  "questions": [
   {
    "about": [
-    "s-5a3c1b493e",
-    "s-08a8d3bc46"
+    "s-5f8bbdc0e9",
+    "s-08a8d3bc46",
+    "s-208f6bcd5e"
    ],
    "field": "sequence",
-   "id": "q-090644a965",
+   "id": "q-107dae6cb1",
    "kind": "confirm",
    "options": [],
-   "prompt": "The tub trim gets three brushed coats over about two days. Do the pine stained pieces elsewhere get the same schedule?",
+   "prompt": "The tub oak trim gets three brushed coats of stain and a wax and fine-sand finish. Do other stained trim pieces get the same schedule?",
    "state": "open",
    "why": "The three-coat recipe is written only for the oak tub trim."
   },
   {
    "about": [],
    "field": "boundary",
-   "id": "q-29d6b1a2a7",
+   "id": "q-bed0aea362",
    "kind": "gap",
    "options": [],
-   "prompt": "Which stained pieces count as this module: only the tub oak, or also stair, landing, hallway and window jamb trim?",
+   "prompt": "Which stained pieces count as this module: only the tub oak trim, or also exterior trim like the garage door gap closure?",
    "state": "open",
-   "why": "The staining plan lists many pieces; the wiki lists four docs."
+   "why": "The sources stain both, with different products."
   }
  ],
  "registry_revision": 339153,
@@ -46,32 +47,18 @@
    "text": "Wood/trim finish system. Scope: Defines staining/sealing of designated trim pieces and the visual/coverage boundary. Boundary: excludes painted trim, trim geometry/fabrication, and unrelated wood surfaces."
   },
   {
-   "field": "best_source",
-   "id": "s-948679ec8f",
-   "sources": [
-    {
-     "quote": "Oak trim - staining for tub",
-     "sha256": "0bd0a5e4b7ce2f89e598b30a56af1caf2b4ea938d4ff9025fd047165d2054253",
-     "title": "Stained Trim",
-     "url": "https://wiki.opensourceecology.org/wiki/Stained_Trim"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page lists the garage door, terrace, back of house and oak trim for the tub as the stained trim build docs."
-  },
-  {
    "field": "materials",
-   "id": "s-ca169c8e4a",
+   "id": "s-bc68e586f2",
    "sources": [
     {
-     "quote": "(4) red oak 1x3x8\n(4) red oak 1x3x6\nMinwax stain special walnut",
+     "quote": "Tub Trim\nAerate and dethatch lawn\nBOM:\n(4) red oak 1x3x8\n(4) red oak 1x3x6\nMinwax stain special walnut",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Tub trim is four red oak 1x3x8 and four red oak 1x3x6 boards, stained with Minwax special walnut."
+   "text": "The tub trim BOM is four red oak 1x3x8 and four red oak 1x3x6 boards, with Minwax special walnut stain."
   },
   {
    "field": "cuts",
@@ -89,7 +76,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-ac61ce65a9",
+   "id": "s-1b7d70296a",
    "sources": [
     {
      "quote": "Sand 1 face and 2 edges of each board with 120 grit disk on palm sander so surface is smooth and even.",
@@ -99,21 +86,21 @@
     }
    ],
    "status": "sourced",
-   "text": "Sand one face and two edges of each board with a 120 grit disk on a palm sander before staining."
+   "text": "Sand 1 face and 2 edges of each board with a 120 grit disk on a palm sander so the surface is smooth and even."
   },
   {
    "field": "sequence",
-   "id": "s-5a3c1b493e",
+   "id": "s-5f8bbdc0e9",
    "sources": [
     {
-     "quote": "Apply 1 coat of stain with brush to all sanded sides of the boards.",
+     "quote": "Apply 1 coat of stain with brush to all sanded sides of the boards. It shouldn't be dripping, but needs to be wet (unlike rag staining which dries instantly). We want to get as much stain in the wood as possible. Let dry for about 1 hour.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "First coat is brushed on wet, not dripping, and dries about an hour."
+   "text": "Apply 1 coat of stain with a brush to all sanded sides of the boards; it should not be dripping but needs to be wet, and it dries for about 1 hour."
   },
   {
    "field": "sequence",
@@ -131,7 +118,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-c6108a0eca",
+   "id": "s-208f6bcd5e",
    "sources": [
     {
      "quote": "Once the 3rd coat is dry, there will be dark spots on the boards - this is stain that didn't get absorbed. Apply a bit of Wax and Feed on a rag and spread it well on all stained sides of the boards. Then, with the wax still wet, gently run very fine sandpaper (1000 grit or so) over the stain",
@@ -141,11 +128,11 @@
     }
    ],
    "status": "sourced",
-   "text": "After the third coat, dark spots of unabsorbed stain are rubbed out with Wax and Feed and very fine sandpaper (about 1000 grit)."
+   "text": "Once the third coat is dry, dark spots of stain that did not get absorbed appear; spread Wax and Feed on a rag over the stained sides, then with the wax still wet gently run very fine sandpaper (1000 grit or so) over the stain."
   },
   {
-   "field": "why",
-   "id": "s-b815fa7991",
+   "field": "sequence",
+   "id": "s-206ce9f58c",
    "sources": [
     {
      "quote": "Paint summary: stain all in place, paint white separate, mount white after structure has been stained.",
@@ -155,23 +142,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Stain is applied after the structure is built and the white trim is painted separately and mounted afterwards."
+   "text": "One paint summary says: stain all in place, paint the white separately, and mount the white after the structure has been stained."
   },
   {
    "field": "variants",
-   "id": "s-f7c673efc6",
+   "id": "s-996afd9ae9",
    "sources": [
     {
-     "quote": "Australian Timber Oil - Jarrah Brown",
+     "quote": "EXTERIOR TRIM\n1 x 2 x 8' Red Cedar Board\nGarage Door Gap Closure\nAustralian Timber Oil - Jarrah Brown",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Exterior trim is stained with Australian Timber Oil in Jarrah Brown rather than Minwax walnut."
+   "text": "In one materials list, exterior trim (a 1x2x8 red cedar board for the garage door gap closure) is finished with Australian Timber Oil, Jarrah Brown."
   }
  ],
  "title": "Stained Trim",
- "updated": "2026-12-20T21:02:16+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

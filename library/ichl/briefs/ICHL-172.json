@@ -6,17 +6,24 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-34eaa9e8ec",
+    "s-c7fa59c2c6",
+    "s-5b9c387401"
+   ],
    "field": "parts",
-   "id": "q-7a6b72b36f",
+   "id": "q-214e28d1d4",
    "kind": "gap",
    "options": [],
-   "prompt": "The window slides show 1x4 MDF pieces and a ripped 1x6 select jamb. Which piece is which: head, sill, side casing, jamb?",
+   "prompt": "The window trim slides show 1x4 MDF casing and a jamb ripped flush with the beadboard, and the side jambs are 1x6 select pine. Which stock goes on the head, the sill and the sides?",
    "state": "open",
    "why": "The slides label stock sizes without naming the pieces."
   },
   {
-   "about": [],
+   "about": [
+    "s-34eaa9e8ec",
+    "s-c7fa59c2c6"
+   ],
    "field": "variants",
    "id": "q-abe941f706",
    "kind": "gap",
@@ -24,18 +31,6 @@
    "prompt": "Casing is narrow side out on floor two but narrow side up or down in places on floor one. When does each apply?",
    "state": "open",
    "why": "The two window trim slides differ in casing orientation."
-  },
-  {
-   "about": [
-    "s-e039993c95"
-   ],
-   "field": "best_source",
-   "id": "q-2767329cea",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "Several trim slides in the Build 6 deck say 'Interior trim incorrect'. Is the window trim assembly slide still right?",
-   "state": "open",
-   "why": "The wiki points to this deck as the build doc."
   }
  ],
  "registry_revision": 339153,
@@ -55,76 +50,48 @@
    "text": "Interior opening trim. Scope: Defines visible interior trim around windows and its joints/returns to wall finish and frame. Boundary: excludes window unit, exterior trim, and general wall finish."
   },
   {
-   "field": "best_source",
-   "id": "s-b86e73f961",
-   "sources": [
-    {
-     "quote": "Interior window trim assembly",
-     "sha256": "c878554a678e8738d1a13c37bd24836832314c34ed9b1e61ebd1fbab0e058d1f",
-     "title": "Interior Window Trim",
-     "url": "https://wiki.opensourceecology.org/wiki/Interior_Window_Trim"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page points to the Build 6 deck slide for the interior window trim assembly."
-  },
-  {
    "field": "dimensions",
-   "id": "s-dffaa436fb",
+   "id": "s-34eaa9e8ec",
    "sources": [
     {
-     "quote": "Rip Jamb flush with beadboard.",
+     "quote": "Window Trim - Floor 1 Module Map Rip Jamb flush with beadboard. 1 1x4 MDF 1x4 MDF Casing (narrow side out) Casing (narrow side out) 1x4 MDF Casing(narrow side up) 1x4 MDF Casing (narrow side up) Casing (narrow side down)",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The window jamb is ripped flush with the beadboard."
+   "text": "Window trim, floor 1: rip the jamb flush with the beadboard; the 1x4 MDF casing is labeled narrow side out on some pieces and narrow side up or down on others."
   },
   {
    "field": "parts",
-   "id": "s-9a4579f573",
+   "id": "s-c7fa59c2c6",
    "sources": [
     {
-     "quote": "Casing (narrow side out)",
+     "quote": "Window Trim - Floor 2 Module Map Rip Jamb flush with beadboard. 1 1x4 MDF 1x4 MDF Casing (narrow side out) Casing (narrow side out) 1x4 MDF Casing (narrow side out) 1x4 MDF Casing (narrow side out)",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Window casing is placed with its narrow side out on the second-floor windows."
+   "text": "Window trim, floor 2: rip the jamb flush with the beadboard; every 1x4 MDF casing is labeled narrow side out."
   },
   {
    "field": "parts",
-   "id": "s-f7bf72df84",
+   "id": "s-5b9c387401",
    "sources": [
     {
-     "quote": "1 x 6 x 8' Select Pine Board Window and door side jambs + garage door",
+     "quote": "1 x 6 x 8' Select Pine Board Window and door side jambs + garage door Minwax - Special Walnut",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Window and door side jambs are stained 1 x 6 x 8' select pine boards."
-  },
-  {
-   "field": "best_source",
-   "id": "s-e039993c95",
-   "sources": [
-    {
-     "quote": "Interior trim incorrect",
-     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
-     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
-    }
-   ],
-   "status": "sourced",
-   "text": "Some slides in the window trim section of Build 6 are marked as incorrect."
+   "text": "Window and door side jambs (and the garage door) are 1 x 6 x 8 ft select pine boards, finished Minwax Special Walnut."
   }
  ],
  "title": "Interior Window Trim",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:18+00:00"
 }

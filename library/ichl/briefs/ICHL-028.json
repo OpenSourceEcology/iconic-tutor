@@ -7,15 +7,15 @@
  "questions": [
   {
    "about": [
-    "s-92a681c18b"
+    "s-18e6bb4988"
    ],
    "field": "what",
-   "id": "q-b5dff4c9c3",
+   "id": "q-f38a29493a",
    "kind": "confirm",
    "options": [],
-   "prompt": "The wiki page calls quad modules wall modules with plumbing, electrical and penetrations included. Do we also mean four wall modules combined into one structural unit?",
+   "prompt": "The wiki page calls quad modules house modules with mechanical, electrical and plumbing included, plus penetrations. Do we also mean four modules combined into one structural unit?",
    "state": "open",
-   "why": "The Build 4 deck uses 'quad' only for a quad electrical box (60 cubic inch, 1 outlet), so it is unclear which meaning applies."
+   "why": "The page meaning and the module list meaning may differ."
   },
   {
    "about": [],
@@ -46,31 +46,31 @@
   },
   {
    "field": "what",
-   "id": "s-92a681c18b",
+   "id": "s-18e6bb4988",
    "sources": [
     {
-     "quote": "House modules with mechanical, electrical, and plumbing included in addition to structural elements.",
+     "quote": "House modules with mechanical, electrical, and plumbing included in addition to structural elements. '''Also includes penetrations'''.",
      "sha256": "201da7515ae864acc88a20e8f81cc6c8ed46c702a4a4641915937545e2ac6dd8",
      "title": "Quad Modules",
      "url": "https://wiki.opensourceecology.org/wiki/Quad_Modules"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page describes quad modules as house modules that include mechanical, electrical and plumbing as well as structure, and also penetrations."
+   "text": "The Quad Modules page describes them as house modules with mechanical, electrical and plumbing included in addition to structure, and says they also include penetrations."
   },
   {
    "field": "best_source",
-   "id": "s-607f6f37ae",
+   "id": "s-93666d1bd5",
    "sources": [
     {
-     "quote": "How to generate electrical box blueprints for quad modules",
+     "quote": "=Working Doc=\n*How to generate electrical box blueprints for quad modules",
      "sha256": "201da7515ae864acc88a20e8f81cc6c8ed46c702a4a4641915937545e2ac6dd8",
      "title": "Quad Modules",
      "url": "https://wiki.opensourceecology.org/wiki/Quad_Modules"
     }
    ],
    "status": "sourced",
-   "text": "The Quad Modules page links to a slide on how to generate electrical box blueprints for quad modules in the Build 4 deck."
+   "text": "The Quad Modules page lists, as a working doc, a slide on how to generate electrical box blueprints for quad modules."
   },
   {
    "field": "why",
@@ -88,19 +88,19 @@
   },
   {
    "field": "why",
-   "id": "s-7f25cc532f",
+   "id": "s-7a52ff4575",
    "sources": [
     {
-     "quote": "Strategy: eliminate penetrations whenever possible, prioritize notches over holes whenever possible.",
+     "quote": "In cases where we cannot avoid penetrations - we notch studs instead of drilling to avoid threading wire through holes, and then use protector plates. In rare cases only must we drill.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Where wire must cross framing, the studs are notched rather than drilled, with protector plates."
+   "text": "Where a penetration cannot be avoided, studs are notched instead of drilled and then covered with protector plates; drilling is only for rare cases."
   }
  ],
  "title": "Quad Modules",
- "updated": "2026-12-20T21:02:05+00:00"
+ "updated": "2026-12-20T21:28:07+00:00"
 }

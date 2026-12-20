@@ -8,14 +8,14 @@
   {
    "about": [
     "s-186c579991",
-    "s-2a4ec55d77",
+    "s-02ef12d520",
     "s-b83b629cb2"
    ],
    "field": "joints",
-   "id": "q-06ec5f627d",
+   "id": "q-46bee07268",
    "kind": "conflict",
    "options": [],
-   "prompt": "The Build 5 instructions assemble an expansion coupling at the meter base, a later slide says do not use one and use a slip meter riser, and a wiki note credits the coupling with preventing frost-heave breakage. Which do we build?",
+   "prompt": "The meter base build steps assemble an expansion coupling, another slide says use a threaded slip meter riser instead, and the breaker panel page says the coupling prevents frost-heave breakage. Which should new builds use?",
    "state": "open",
    "why": "The coupling decides the fittings, the fixed clamp point and the frost protection."
   }
@@ -38,7 +38,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-4c8655334f",
+   "id": "s-ce6d00e2f6",
    "sources": [
     {
      "quote": "Main vBOM + build instruction",
@@ -48,11 +48,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The Meter Submodule page points to a Build 5 slide with the main vBOM and build instruction."
+   "text": "The Power Meter Submodule page links the main vBOM and build instruction."
   },
   {
    "field": "best_source",
-   "id": "s-062d5804a7",
+   "id": "s-efe69be4b1",
    "sources": [
     {
      "quote": "Conduit and trenching to meter base",
@@ -62,7 +62,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The page also links the conduit and trenching slides for the meter base."
+   "text": "The page also links a slide on conduit and trenching to the meter base."
   },
   {
    "field": "parts",
@@ -136,7 +136,7 @@
   },
   {
    "field": "joints",
-   "id": "s-2a4ec55d77",
+   "id": "s-02ef12d520",
    "sources": [
     {
      "quote": "Do not use expansion coupling. Use a slip meter riser. The latter is threaded, requires fewer parts.",
@@ -146,7 +146,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A later note says not to use an expansion coupling but a threaded slip meter riser."
+   "text": "Another slide says not to use an expansion coupling but a slip meter riser, which is threaded and requires fewer parts."
   },
   {
    "field": "why",
@@ -192,7 +192,7 @@
   },
   {
    "field": "checks",
-   "id": "s-f0938abb54",
+   "id": "s-cbb8defb4e",
    "sources": [
     {
      "quote": "QC - meter base ready for mounting through 4 punched out hanging holes, with ground wire dangling and slip meter riser attached.",
@@ -202,7 +202,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The submodule is ready when it can hang from 4 punched holes, ground wire dangling, slip meter riser attached."
+   "text": "At QC the meter base is ready for mounting through 4 punched out hanging holes, with the ground wire dangling and the slip meter riser attached."
   },
   {
    "field": "function",
@@ -234,5 +234,5 @@
   }
  ],
  "title": "Power Meter Submodule",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:12+00:00"
 }

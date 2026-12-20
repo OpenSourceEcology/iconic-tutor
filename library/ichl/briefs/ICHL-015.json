@@ -7,96 +7,97 @@
  "questions": [
   {
    "about": [
-    "s-5a922ba2a5",
+    "s-0800486114",
     "s-1af3b864cc",
-    "s-1c91dbbc83",
+    "s-a1ad7cc2b5",
     "s-5f9dbc39ab"
    ],
    "field": "parts",
-   "id": "q-d4c40a83be",
+   "id": "q-09f8e17e55",
    "kind": "conflict",
    "options": [],
-   "prompt": "How many top plates does the reference wall get? Your December deck's starter wall has one, and its stud-spacing test counted three plates in total. The wall compiler spec defaults to two, and the older protocol says always double.",
+   "prompt": "The tutor deck's starter wall has one top plate, though its stud-spacing test counted three plates; the wall compiler spec defaults to two and a wall checklist says double. Should new walls get a double top plate, or does one plate stand for some cases?",
    "state": "open",
    "why": "Stud length, the cut list and the plate count in every bill of materials follow from this."
   },
   {
    "about": [
-    "s-6168865114",
+    "s-530c6f29c8",
     "s-b7e4777960",
-    "s-5a922ba2a5"
+    "s-0800486114"
    ],
    "field": "dimensions",
-   "id": "q-a7441ed95d",
+   "id": "q-12eb388db9",
    "kind": "conflict",
    "options": [],
-   "prompt": "The Seed Eco-Home 4 walls were built at 16 inches on center. The wall compiler spec and the December starter wall default to 24. Is 24 now the default, with 16 kept for tall walls like the hangar?",
+   "prompt": "The wall procedure for Seed Eco-Home 4 and 5 uses 16 inches on center, while the wall compiler spec and the tutor's starter wall use 24. Which should new walls follow, or do both stand for different cases?",
    "state": "open",
    "why": "It sets the stud count of every standard module and which variant is the reference."
   },
   {
    "about": [
-    "s-6c56f29bf8",
-    "s-433df0bb35",
-    "s-2c7cce11f3"
+    "s-30fdf55397",
+    "s-f5099db070",
+    "s-e77da1c0f7"
    ],
    "field": "parts",
-   "id": "q-8194cf02d9",
+   "id": "q-a1faecdec3",
    "kind": "conflict",
    "options": [],
-   "prompt": "The compiler spec puts a doubled 2x12 header over every opening, and Seed Eco-Home 4 used an 11 and a quarter inch header as standard. The older protocol sizes each header from the span table, so a single 2x6 can carry a 30 inch window. Is it doubled 2x12 everywhere, or sized per opening?",
+   "prompt": "The wall compiler spec uses a header of two 2x12s, and a module designer slide calls 11 and a quarter inches the standard header. A wall checklist sizes each header from the span table, so a single 2x6 can span a 30 inch window. Which should new walls follow?",
    "state": "open",
    "why": "The header rule drives the opening geometry, the cripple lengths and lumber cost."
   },
   {
    "about": [
     "s-393063275d",
-    "s-80103b37f9"
+    "s-86f356cf36"
    ],
    "field": "undecided",
-   "id": "q-0b1c2473c0",
+   "id": "q-3376917624",
    "kind": "conflict",
    "options": [],
-   "prompt": "The ICHL-015 page says compilers must be Python files, not FreeCAD macros, but its own asset table still lists macro files and the December deck allows either. Python only?",
+   "prompt": "The wall framing page says to make all compilers Python files, not FreeCAD macros, but the tutor deck says the compiler is Python or a FreeCAD macro. Python only?",
    "state": "open",
-   "why": "It fixes the file format Jack and every contributor deliver."
+   "why": "It fixes the file format every contributor delivers."
   },
   {
    "about": [
+    "s-0800486114",
     "s-5f9dbc39ab",
-    "s-3b5dd69ddd",
-    "s-6168865114"
+    "s-9bb7259bad",
+    "s-530c6f29c8"
    ],
    "field": "variants",
-   "id": "q-65ce58434f",
+   "id": "q-50014a3140",
    "kind": "confirm",
    "options": [],
-   "prompt": "Which wall is the reference instance for ICHL-015: the 4 by 8 foot wall at 16 inches on center already on the page, the 4 by 8 at 24 from the tutor deck, or the 9 foot Seed Eco-Home 4 wall? And is the second one the regeneration test?",
+   "prompt": "Which wall is the reference for this module: the existing 96 inch high wall at 16 inches on center, the 4 by 8 foot wall at 24 from the tutor deck, or the 9 foot wall at 16 from the Seed Eco-Home procedure?",
    "state": "open",
-   "why": "The pilot kickoff left the first configuration and the regeneration pair open."
+   "why": "Several reference walls appear in the sources."
   },
   {
    "about": [
-    "s-89a0ff2b95",
+    "s-d61e147f6d",
     "s-75e1890430"
    ],
    "field": "dimensions",
-   "id": "q-5887e5131c",
+   "id": "q-f9aff696c6",
    "kind": "gap",
    "options": [],
-   "prompt": "With precut studs a module is three-eighths of an inch under its nominal height. Does the module height in the schema mean the nominal height or the actual built height?",
+   "prompt": "With precut studs a wall comes out three-eighths of an inch lower. When a drawing gives the module height, is that the nominal height or the actual built height?",
    "state": "open",
    "why": "The compiler subtracts plate thickness from module height to get stud length, so the two readings give different studs."
   },
   {
    "about": [],
    "field": "joints",
-   "id": "q-f769b56dbd",
+   "id": "q-ccd38f19c3",
    "kind": "gap",
    "options": [],
-   "prompt": "The Seed Eco-Home 4 nailing schedule leaves the wall-module-to-sill-plate fastening blank. What fastens the bottom plate down, how many, and at what spacing?",
+   "prompt": "What fastens a wall module's bottom plate to the sill plate, how many, and at what spacing?",
    "state": "open",
-   "why": "It is the wall's connection to the foundation and it is missing from every source."
+   "why": "It is the wall's connection to the foundation."
   }
  ],
  "registry_revision": 339153,
@@ -131,7 +132,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-9bc4efe2b1",
+   "id": "s-cff67756a6",
    "sources": [
     {
      "quote": "The best source of truth for the 1000 sf is the main CAD file.",
@@ -141,11 +142,11 @@
     }
    ],
    "status": "sourced",
-   "text": "For the as-built Seed Eco-Home 4 (Rosebud 1000 sf) walls, the main CAD file is the best source of truth."
+   "text": "The main CAD file is the best source of truth for the 1000 sf design."
   },
   {
    "field": "parts",
-   "id": "s-5a922ba2a5",
+   "id": "s-0800486114",
    "sources": [
     {
      "quote": "Start with a 4 ft wide × 8 ft high wall. Use one bottom plate, one top plate and three studs spaced 24 in. on center.",
@@ -155,7 +156,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The December deck's starter wall is 4 ft wide by 8 ft high with one bottom plate, one top plate and three studs at 24 in on center."
+   "text": "The Iconic CAD tutor deck's starter wall is 4 ft wide by 8 ft high with one bottom plate, one top plate and three studs at 24 in on center."
   },
   {
    "field": "parts",
@@ -173,7 +174,7 @@
   },
   {
    "field": "parts",
-   "id": "s-1c91dbbc83",
+   "id": "s-a1ad7cc2b5",
    "sources": [
     {
      "quote": "Use double top plate - \nignore advanced framing because this requires more explaining to code officials.",
@@ -183,7 +184,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The older Iconic CAD protocol calls for a double top plate and skips advanced framing because it needs more explaining to code officials."
+   "text": "A wall checklist says to use a double top plate and to ignore advanced framing, because advanced framing requires more explaining to code officials."
   },
   {
    "field": "variants",
@@ -201,17 +202,17 @@
   },
   {
    "field": "dimensions",
-   "id": "s-6168865114",
+   "id": "s-530c6f29c8",
    "sources": [
     {
-     "quote": "2x6 lumber, 9’ tall, 4’ wide, 16” center spacing",
+     "quote": "Procedure: Wall Modules for Rosebud \n1300 sf (Seed Eco-Home 4) +\n 2000 sf (Seed Eco-Home 5)\ng\n\nLook at the engineering drawings, but they don’t show build instructions\nUnderstand wall module basics to derive build instructions yourself\n2x6 lumber, 9’ tall, 4’ wide, 16” center spacing",
      "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
      "title": "Wall Module Templates",
      "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
     }
    ],
    "status": "sourced",
-   "text": "Seed Eco-Home 4 wall modules were 2x6, 9 ft tall, 4 ft wide, at 16 in on center."
+   "text": "The wall module procedure for Rosebud 1300 sf (Seed Eco-Home 4) and 2000 sf (Seed Eco-Home 5) gives 2x6 lumber, 9 ft tall, 4 ft wide, 16 in center spacing."
   },
   {
    "field": "dimensions",
@@ -257,17 +258,17 @@
   },
   {
    "field": "cuts",
-   "id": "s-89a0ff2b95",
+   "id": "s-d61e147f6d",
    "sources": [
     {
-     "quote": "Use precut studs, but, actual height is ⅜” lower",
+     "quote": "Use precut studs, but, actual height is ⅜” lower \nIf full length studs are used, height is full and not ⅜” lower",
      "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
      "title": "Iconic CAD Protocol",
      "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
     }
    ],
    "status": "sourced",
-   "text": "With precut studs the actual wall height is 3/8 in under nominal."
+   "text": "With precut studs the actual height is 3/8 in lower; with full-length studs the height is full."
   },
   {
    "field": "cuts",
@@ -313,7 +314,7 @@
   },
   {
    "field": "parts",
-   "id": "s-6c56f29bf8",
+   "id": "s-30fdf55397",
    "sources": [
     {
      "quote": "Flush-built header: (2) 2x12 members, biased to Face A",
@@ -323,11 +324,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The wall compiler spec frames openings with a flush header of two 2x12s, biased to Face A."
+   "text": "The wall compiler spec's scope includes a flush-built header of two 2x12 members, biased to Face A."
   },
   {
    "field": "parameters",
-   "id": "s-2c7cce11f3",
+   "id": "s-e77da1c0f7",
    "sources": [
     {
      "quote": "Use Header Span Table for the header size (single or double)\nFor example, a single 2x6 header in a 24’ wide single story building can span 2’7” (good for a 30” window)",
@@ -337,7 +338,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The older protocol sizes headers from the header span table, single or double; a single 2x6 header spans 2 ft 7 in in a 24 ft wide single-story building."
+   "text": "A wall checklist sizes the header, single or double, from the Header Span Table; for example a single 2x6 header in a 24 ft wide single story building can span 2 ft 7 in, good for a 30 in window."
   },
   {
    "field": "joints",
@@ -383,7 +384,7 @@
   },
   {
    "field": "joints",
-   "id": "s-3db80c02aa",
+   "id": "s-62f4e69dbb",
    "sources": [
     {
      "quote": "Note the corner must have been nailed solid at module level with 3-1/2” nails, 3” min.",
@@ -393,7 +394,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Corner assemblies are nailed solid at module level with 3-1/2 in nails, 3 in minimum."
+   "text": "The corner must be nailed solid at module level with 3-1/2 in nails, 3 in minimum."
   },
   {
    "field": "why",
@@ -425,7 +426,7 @@
   },
   {
    "field": "why",
-   "id": "s-2196b8d6ac",
+   "id": "s-91b1527fda",
    "sources": [
     {
      "quote": "Ladder blocking is industry standard but it does not provide a continuous surface for screwing in OSB - therefore use continuous 2x4s instead",
@@ -435,7 +436,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Transverse walls are backed with continuous 2x4s instead of ladder blocking, which gives no continuous screwing surface."
+   "text": "Use continuous 2x4s instead of ladder blocking, which is industry standard but gives no continuous surface for screwing in OSB."
   },
   {
    "field": "checks",
@@ -453,21 +454,21 @@
   },
   {
    "field": "checks",
-   "id": "s-070f2e09bb",
+   "id": "s-c5cc8299fb",
    "sources": [
     {
-     "quote": "Note that this aligns for perfect verticals, but does not address downstream skewness of modules themselves, which has to be checked for every module.",
+     "quote": "Interior Wall Installation\n\nModule Map\n\nStep 1  - Build wall modules using Module Making Jig.\nStep 2  - Mark sill plate, top plate, wall plate. Note that this aligns for perfect verticals, but does not address downstream skewness of modules themselves, which has to be checked for every module.",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "Marking plates gives true verticals but does not catch skew in a module itself, which must be checked on every module."
+   "text": "In interior wall installation, marking the sill plate, top plate and wall plate aligns for perfect verticals but does not address skewness of the modules themselves, which has to be checked for every module."
   },
   {
    "field": "checks",
-   "id": "s-e3fc166019",
+   "id": "s-816df03f14",
    "sources": [
     {
      "quote": "Same spec input must produce identical part counts, placements, and names",
@@ -477,11 +478,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The same spec must always compile to identical part counts, placements and names."
+   "text": "The same spec input must produce identical part counts, placements and names."
   },
   {
    "field": "neighbors",
-   "id": "s-43fa1b4514",
+   "id": "s-676059e900",
    "sources": [
     {
      "quote": "Beadboad ends 96” from the top. This means exactly 11.625” from the bottom of the module.\n11.625 marks the mid-point of the blocking",
@@ -491,7 +492,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The bottom blocking is centered 11.625 in from the bottom of the module, where the beadboard ends 96 in below the top."
+   "text": "The blocking is centered 11.625 in from the bottom of the module, where the beadboard ends 96 in from the top."
   },
   {
    "field": "neighbors",
@@ -509,7 +510,7 @@
   },
   {
    "field": "tools",
-   "id": "s-f93ed4e8e5",
+   "id": "s-2732d8763f",
    "sources": [
     {
      "quote": "Metric of success - novice gets down to 15-20 minutes to build  in 4 iterations with optimized workflow",
@@ -519,11 +520,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The tutor's target is a novice building the wall in 15-20 minutes within 4 iterations."
+   "text": "The tutor's metric of success is a novice getting down to 15-20 minutes to build in 4 iterations with an optimized workflow."
   },
   {
    "field": "tools",
-   "id": "s-e7a10e9e99",
+   "id": "s-63048c52e6",
    "sources": [
     {
      "quote": "2:15 hr to install 7 wall sections. 19 minutes average - with saw + cut of last one.",
@@ -533,11 +534,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Installing 7 wall sections took 2:15 hours, 19 minutes each on average including the saw cut on the last one."
+   "text": "Installing 7 wall sections took 2:15 hours, a 19 minute average, with saw and cut of the last one."
   },
   {
    "field": "tools",
-   "id": "s-25dcc90730",
+   "id": "s-c09ae051d1",
    "sources": [
     {
      "quote": "Dec 10: 2 hour for 24 modules installed.",
@@ -547,7 +548,7 @@
     }
    ],
    "status": "sourced",
-   "text": "On the Seed Eco-Home 4 build, 24 modules were installed in 2 hours."
+   "text": "On Dec 10, 24 modules were installed in 2 hours."
   },
   {
    "field": "sequence",
@@ -565,7 +566,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-c066d826d2",
+   "id": "s-eb1c83e343",
    "sources": [
     {
      "quote": "After starter module - suck in wall modules to each other, use 3 clamps",
@@ -575,7 +576,7 @@
     }
    ],
    "status": "sourced",
-   "text": "After the starter module, each next module is pulled in against the last with 3 clamps."
+   "text": "After the starter module, wall modules are sucked in to each other using 3 clamps."
   },
   {
    "field": "undecided",
@@ -607,7 +608,7 @@
   },
   {
    "field": "undecided",
-   "id": "s-80103b37f9",
+   "id": "s-86f356cf36",
    "sources": [
     {
      "quote": "Compiler is .py or macro in FreeCAD",
@@ -617,11 +618,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The December deck says the compiler may be a .py file or a FreeCAD macro."
+   "text": "The Iconic CAD tutor deck says the compiler may be a .py file or a FreeCAD macro."
   },
   {
    "field": "parameters",
-   "id": "s-433df0bb35",
+   "id": "s-f5099db070",
    "sources": [
     {
      "quote": "Header assy if window and door. 11.25” standard header.",
@@ -631,11 +632,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The Seed Eco-Home 4 module designer used an 11.25 in header as standard for window and door modules."
+   "text": "Window and door modules get a header assembly, with an 11.25 in standard header."
   },
   {
    "field": "variants",
-   "id": "s-3b5dd69ddd",
+   "id": "s-9bb7259bad",
    "sources": [
     {
      "quote": "The H108 suffix distinguishes this 9 ft worked example from the existing 96 in high OC16 entry.",
@@ -645,9 +646,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The 9 ft (108 in) worked example is a new variant alongside the existing 96 in high, 16 in on center entry."
+   "text": "The H108 suffix sets the 9 ft worked example apart from the existing 96 in high, 16 in on center entry."
   }
  ],
  "title": "Wall Framing",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

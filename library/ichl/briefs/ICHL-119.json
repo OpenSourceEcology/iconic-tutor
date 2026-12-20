@@ -6,12 +6,14 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-12bfcb8cd2"
+   ],
    "field": "sequence",
-   "id": "q-2a1a65d806",
+   "id": "q-ffcd01791d",
    "kind": "gap",
    "options": [],
-   "prompt": "The deck says the shower head mount was an old style and a new one should be faster. What is the current head mount and install order?",
+   "prompt": "The slide says a new head mount should shave 5 minutes off the old style head mount. What is the current head mount?",
    "state": "open",
    "why": "The slide only records a 1:02 time with the old mount."
   }
@@ -34,21 +36,21 @@
   },
   {
    "field": "best_source",
-   "id": "s-7567de09d5",
+   "id": "s-6dd09eda70",
    "sources": [
     {
-     "quote": "*Install trim and water supply - [",
+     "quote": "=Build Doc folder=\n*Install trim and water supply - [",
      "sha256": "d20cc65a7e164a6be44955e3da181ea7102bda1c91b445feaca5c7835ab425eb",
      "title": "29 Tub/Shower",
      "url": "https://wiki.opensourceecology.org/wiki/29_Tub/Shower"
     }
    ],
    "status": "sourced",
-   "text": "The Tub/Shower wiki page points to a build slide section called Install trim and water supply."
+   "text": "Under Build Doc folder, the Tub/Shower page links slides titled Install trim and water supply."
   },
   {
    "field": "sequence",
-   "id": "s-c35ca75500",
+   "id": "s-a4a4956043",
    "sources": [
     {
      "quote": "Hang stem + faucet from mount.\nAttach faucet to eccentrics",
@@ -58,11 +60,11 @@
     }
    ],
    "status": "sourced",
-   "text": "For the shower stem, you hang the stem and faucet from the mount, then attach the faucet to the eccentrics."
+   "text": "Hang the stem and faucet from the mount, then attach the faucet to the eccentrics."
   },
   {
    "field": "sequence",
-   "id": "s-edb453ab79",
+   "id": "s-aad9520825",
    "sources": [
     {
      "quote": "Fit from tub side, fix from back side with 3  screws that suck in to make escutcheons tight",
@@ -72,49 +74,49 @@
     }
    ],
    "status": "sourced",
-   "text": "Escutcheons are fitted from the tub side and fixed from the back side with 3 screws that pull them tight."
+   "text": "Fit from the tub side and fix from the back side with 3 screws that suck in to make the escutcheons tight."
   },
   {
    "field": "parts",
-   "id": "s-74f76126b4",
+   "id": "s-12bfcb8cd2",
    "sources": [
     {
-     "quote": "(Mount is a 1x4 with a shorter 1x4 inset)",
+     "quote": "(Mount is a 1x4 with a shorter 1x4 inset)\n1x4\n1x4 inset\n1:02 with old style head mount, new one should shave 5 min.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The shower head mount is a 1x4 with a shorter 1x4 inset."
+   "text": "The mount is a 1x4 with a shorter 1x4 inset; the slide notes 1:02 with the old style head mount and says a new one should shave 5 minutes."
   },
   {
    "field": "dimensions",
-   "id": "s-3286fd5ca5",
+   "id": "s-3c9fca37fe",
    "sources": [
     {
-     "quote": "Drill 1-3/4 inch",
+     "quote": "Mark holes - DfF f.  head\n5\nDrill 1-3/4 inch",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The shower stem hole is drilled 1-3/4 inch."
+   "text": "Mark the holes, then drill 1-3/4 inch."
   },
   {
    "field": "dimensions",
-   "id": "s-160637b92f",
+   "id": "s-d7f158b22c",
    "sources": [
     {
-     "quote": "3” of flex exposed for tolerancing shower handles\n7/8” hole\nEscutcheon\n1/2” PEX",
+     "quote": "Shower Water Supply\n\nModule Map\n1\nShower: straight + elbow\nEscutcheons work with push-fit fittings\nGentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.\nWood block attached to tub framing \n3” of flex exposed for tolerancing shower handles\n7/8” hole\nEscutcheon\n1/2” PEX",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The tub supply stub-out has a 7/8 inch hole, a 1/2 inch PEX line, and 3 inches of flex exposed so the handles can be adjusted."
+   "text": "The Shower Water Supply slide labels 3 inches of flex exposed for tolerancing shower handles, a 7/8 inch hole, an escutcheon and 1/2 inch PEX."
   },
   {
    "field": "neighbors",
@@ -132,19 +134,19 @@
   },
   {
    "field": "checks",
-   "id": "s-6bb731a288",
+   "id": "s-8a6acf5f69",
    "sources": [
     {
-     "quote": "80 PSI water (or 50 PSI air) must hold for 15 minutes.",
+     "quote": "80 PSI water (or 50 PSI air) must hold for 15 minutes. Test both showers by running water.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The shower water supply is checked by pressure test: 80 PSI water or 50 PSI air must hold for 15 minutes."
+   "text": "In the water test, 80 PSI water (or 50 PSI air) must hold for 15 minutes, and both showers are tested by running water."
   }
  ],
  "title": "Shower Trim",
- "updated": "2026-12-20T21:02:11+00:00"
+ "updated": "2026-12-20T21:28:14+00:00"
 }

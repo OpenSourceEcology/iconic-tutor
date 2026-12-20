@@ -7,14 +7,14 @@
  "questions": [
   {
    "about": [
-    "s-ffa0edf13a",
-    "s-c4a0a52d71"
+    "s-93e143282e",
+    "s-0c4d3e45dd"
    ],
    "field": "dimensions",
-   "id": "q-dd9b867c94",
+   "id": "q-616b8a2ad8",
    "kind": "confirm",
    "options": [],
-   "prompt": "One build used 40 inches of cover and 3/4 inch copper, and a different layout shows a 1 inch water line. Which depth and size do we build now?",
+   "prompt": "One build dug the water line 40 inches deep and labels 3/4 inch type K copper at the meter pit. Is that the depth and pipe we build now?",
    "state": "open",
    "why": "Sets the trench depth and the pipe order."
   },
@@ -47,7 +47,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-ffa0edf13a",
+   "id": "s-93e143282e",
    "sources": [
     {
      "quote": "Dig Depth: 64” sewer\n40” water",
@@ -57,65 +57,65 @@
     }
    ],
    "status": "sourced",
-   "text": "Water is dug to 40 inches and sewer to 64 inches at the house."
+   "text": "Dig depth is 64 inches for the sewer and 40 inches for the water."
   },
   {
    "field": "materials",
-   "id": "s-c4a0a52d71",
+   "id": "s-0c4d3e45dd",
    "sources": [
     {
-     "quote": "¾” type k copper",
+     "quote": "Water + Sewer Hookup\n\nMeter Pit\n¾” type k copper",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The water service on one build is 3/4 inch type K copper."
+   "text": "The water and sewer hookup diagram labels 3/4 inch type K copper at the meter pit."
   },
   {
    "field": "sequence",
-   "id": "s-fdee5db108",
+   "id": "s-91fe7a8d6b",
    "sources": [
     {
-     "quote": "Dig water tap - 1 hour",
+     "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.\nDig 3’ deep line to power pole - 1 hr\nDig water tap - 1 hour",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Digging the water tap was planned at 1 hour."
+   "text": "In the predicted dig times, digging the water tap was estimated at 1 hour."
   },
   {
    "field": "checks",
-   "id": "s-978d373abf",
+   "id": "s-479f5ac731",
    "sources": [
     {
-     "quote": "Verify water location with Jeff - 40” deep. Reconcile As-Builts",
+     "quote": "Verify on sewer/water:\nthat we can turn the water on ourselves at the pit. So we finish interior as needed\nAngle of final descent to sewer - can we actually double up sewer for next lot?\nVerify water location with Jeff - 40” deep. Reconcile As-Builts",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Before digging, verify the crew can turn the water on at the pit and confirm the water depth with the local contact."
+   "text": "Verify that the water can be turned on at the pit, and verify the water location with Jeff (40 inches deep) against the as-builts."
   },
   {
    "field": "neighbors",
-   "id": "s-cf7b4b2298",
+   "id": "s-09b4fc24cc",
    "sources": [
     {
-     "quote": "Water Meter Pit + water line 6’ from sewer",
+     "quote": "1005 Sycamore Sewer Hookup Diagram\n\nWater Meter Pit + water line 6’ from sewer",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The water meter pit is 6 feet from the sewer."
+   "text": "On the 1005 Sycamore sewer hookup diagram, the water meter pit and water line are 6 feet from the sewer."
   }
  ],
  "title": "Water Trenching",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

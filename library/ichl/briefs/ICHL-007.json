@@ -8,40 +8,41 @@
   {
    "about": [
     "s-7b6c569aa8",
-    "s-0d338f5227"
+    "s-5b26183f2e"
    ],
    "field": "dimensions",
-   "id": "q-b938c4f490",
+   "id": "q-c768fa88ed",
    "kind": "conflict",
    "options": [],
-   "prompt": "How far does the moisture barrier go past the house: 4 feet, or 5 feet beyond the footprint as in the SH6 foundation steps?",
+   "prompt": "One slide says the moisture barrier reaches 4 feet beyond the base of the house; the foundation steps say 5 feet beyond the footprint. Which is right?",
    "state": "open",
    "why": "The sources give 4 feet in one place and 5 feet in another."
   },
   {
    "about": [
     "s-cf656c3db4",
-    "s-35db9de51b"
+    "s-fb5cfb7871"
    ],
    "field": "function",
-   "id": "q-85d799347d",
+   "id": "q-15ffcb65da",
    "kind": "conflict",
    "options": [],
-   "prompt": "The wiki table says 4,000 to 6,000 psf bearing, but the build deck says 1500 psf soft clay plus 1000 psf. Which number do we design to?",
+   "prompt": "The build deck says stabilization adds 1000 psf to a 1500 psf soft clay baseline; the wiki table says 4,000 to 6,000 psf with no soil named. Which should design use, or does each hold for different soils?",
    "state": "open",
    "why": "The load check for the foundation depends on it."
   },
   {
    "about": [
-    "s-20c23f1c62"
+    "s-cf656c3db4",
+    "s-d842f6f1fd"
    ],
    "field": "parts",
-   "id": "q-8042f3f7d2",
+   "id": "q-c9efe98b2e",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is 6 inches of gravel right, or 4 to 6 inches as another SH6 slide says?",
+   "prompt": "One slide says 6 inches of gravel and the foundation steps say 4 to 6 inches. Is 6 inches the target?",
    "state": "open",
-   "why": "Gravel depth drives tonnage, about 250 tons in the plan."
+   "why": "Gravel depth drives tonnage."
   }
  ],
  "registry_revision": 339153,
@@ -62,21 +63,21 @@
   },
   {
    "field": "best_source",
-   "id": "s-ad3cf2ad30",
+   "id": "s-9580c5b3f1",
    "sources": [
     {
-     "quote": "Step sequence is in slides 4-6",
+     "quote": "Build Procedure - Stabilized Subgrade\nDiagram  is on Slide 1.\nLayout is on Slide 2.\nGrade site to 10’ outside of the building footprint.\nGeneral procedure is Slide 3.\nStep sequence is in slides 4-6\nPictures of actual build are on Slide 7",
      "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
      "title": "Foundation - Incremental Housing Construction Set",
      "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
     }
    ],
    "status": "sourced",
-   "text": "The stabilized subgrade build procedure is laid out slide by slide: diagram, layout, general procedure, step sequence and photos."
+   "text": "The stabilized subgrade build procedure points to slides for the diagram, layout, general procedure, step sequence and pictures of an actual build."
   },
   {
    "field": "what",
-   "id": "s-78527bea9c",
+   "id": "s-c6340c0877",
    "sources": [
     {
      "quote": "Stabilized Subgrade Foundation\nImplemented first in SH6",
@@ -86,7 +87,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Stabilized subgrade is a graded, compacted, geotextile and gravel base that replaces a slab; it was implemented first in SH6."
+   "text": "The stabilized subgrade foundation was implemented first in SH6."
   },
   {
    "field": "function",
@@ -160,7 +161,7 @@
   },
   {
    "field": "parts",
-   "id": "s-f303c9e0b2",
+   "id": "s-e8413b866d",
    "sources": [
     {
      "quote": "6-8 anchors are needed - one at each corner, and one in middle of long for a 20x36 structure.",
@@ -170,25 +171,25 @@
     }
    ],
    "status": "sourced",
-   "text": "A 20x36 structure needs 6 to 8 earth anchors, one at each corner and one mid long side."
+   "text": "A 20x36 structure needs 6 to 8 anchors, one at each corner and one mid long side."
   },
   {
    "field": "sequence",
-   "id": "s-01b5563f2c",
+   "id": "s-8c2534a8cf",
    "sources": [
     {
-     "quote": "Correct the base - 1” clean gravel + vibratory compactor",
+     "quote": "Foundation Steps 1\n56’x48’\n56’\n1\nVibratory compactor\n2\nCorrect the base - 1” clean gravel + vibratory compactor\n3\n+\nLay down geotextile to 56’x48’",
      "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
      "title": "Stabilized Subgrade",
      "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
     }
    ],
    "status": "sourced",
-   "text": "The first steps are to compact with a vibratory compactor, correct the base with 1 inch of clean gravel, and lay geotextile."
+   "text": "Foundation Steps 1 starts with a vibratory compactor, then corrects the base with 1 inch of clean gravel and the compactor, then lays down geotextile."
   },
   {
    "field": "mistakes",
-   "id": "s-f653b21ac4",
+   "id": "s-04f16f3423",
    "sources": [
     {
      "quote": "The gravel type: clean, angular for locking, small for screeding (⅜” ideal). Sand and stone dust will hold on to water and make your pavers heave.",
@@ -198,51 +199,51 @@
     }
    ],
    "status": "sourced",
-   "text": "Sand and stone dust hold water and make pavers heave, so screed gravel should be clean, angular and small, 3/8 inch ideal."
+   "text": "For the screed layer the gravel should be clean, angular for locking and small, 3/8 inch ideal; sand and stone dust hold water and make pavers heave."
   },
   {
    "field": "dimensions",
-   "id": "s-0d338f5227",
+   "id": "s-5b26183f2e",
    "sources": [
     {
-     "quote": "Lay down moisture barrier only to 5’ beyond house footprint (2.5’ width of EPS), and",
+     "quote": "Foundation Steps 2\n56’\nLay down moisture barrier only to 5’ beyond house footprint (2.5’ width of EPS), and",
      "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
      "title": "Stabilized Subgrade",
      "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
     }
    ],
    "status": "sourced",
-   "text": "The SH6 foundation steps lay the moisture barrier only 5 feet beyond the house footprint, over 2.5 feet of EPS."
+   "text": "Foundation Steps 2 lays the moisture barrier only to 5 feet beyond the house footprint, noting 2.5 feet width of EPS."
   },
   {
    "field": "function",
-   "id": "s-35db9de51b",
+   "id": "s-fb5cfb7871",
    "sources": [
     {
-     "quote": "| 4,000–6,000 psf",
+     "quote": "! Metric\n! Conventional Concrete Slab\n! Universal Stabilized Subgrade Foundation\n|-\n| '''Compressive bearing strength'''\n| 3,000–4,000 psf\n| 4,000–6,000 psf",
      "sha256": "6d1fbc8874a97e83d88c307d4aaa37ca83cce194c939037612037a0cf466a04e",
      "title": "Universal Stabilized Subgrade Foundation",
      "url": "https://wiki.opensourceecology.org/wiki/Universal_Stabilized_Subgrade_Foundation"
     }
    ],
    "status": "sourced",
-   "text": "The Universal Stabilized Subgrade page gives its bearing strength as 4,000-6,000 psf."
+   "text": "The Universal Stabilized Subgrade Foundation page table gives compressive bearing strength as 4,000-6,000 psf, against 3,000-4,000 psf for a conventional concrete slab."
   },
   {
    "field": "parts",
-   "id": "s-20c23f1c62",
+   "id": "s-d842f6f1fd",
    "sources": [
     {
-     "quote": "Add 4-6” of clean gravel, 1”",
+     "quote": "Add 2.5’ width of EPS, fold poly over\n7\nEPS\nEPS\nHouse footprint\nAdd 4-6” of clean gravel, 1”",
      "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
      "title": "Stabilized Subgrade",
      "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
     }
    ],
    "status": "sourced",
-   "text": "A later SH6 step adds 4-6 inches of clean gravel over the EPS."
+   "text": "In the foundation steps, 4-6 inches of clean gravel is added after the EPS is placed."
   }
  ],
  "title": "Universal Stabilized Subgrade Foundation",
- "updated": "2026-12-20T21:02:04+00:00"
+ "updated": "2026-12-20T21:28:06+00:00"
 }

@@ -6,19 +6,6 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [
-    "s-ee9995d6ed",
-    "s-2eb7e0e9ea"
-   ],
-   "field": "dimensions",
-   "id": "q-4ad1246a03",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The slides give a 14 foot deeper section for 48 inches max depth, and also a 32 foot one for a 34 inch pass. Which technique do we teach as the standard?",
-   "state": "open",
-   "why": "A crew needs one number for the length of the deeper section."
-  },
-  {
    "about": [],
    "field": "tools",
    "id": "q-047aa2c690",
@@ -47,7 +34,7 @@
   },
   {
    "field": "mistakes",
-   "id": "s-bbb17a2f44",
+   "id": "s-5540b8e1ec",
    "sources": [
     {
      "quote": "If you just dig to a common point, then the second dig buries the first so that you have to finish by hand, effectively doubling build time.",
@@ -57,25 +44,25 @@
     }
    ],
    "status": "sourced",
-   "text": "When two dig directions meet at a common point, the second dig buries the first and the crew finishes by hand, which doubles the time."
+   "text": "If you just dig to a common point, the second dig buries the first, so you have to finish by hand, effectively doubling build time."
   },
   {
    "field": "sequence",
-   "id": "s-26413b38a0",
+   "id": "s-15033243b0",
    "sources": [
     {
-     "quote": "If trench needs to be 2 feet, we can dig 4 feet at the intersection",
+     "quote": "Digging deeper? Yes! Example: If trench needs to be 2 feet, we can dig 4 feet at the intersection",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Digging deeper at the meeting point lets the unintended backfill fall below trench depth, for example 4 feet deep at the intersection for a 2 foot trench."
+   "text": "The answer offered is digging deeper: for example, if the trench needs to be 2 feet, dig 4 feet at the intersection."
   },
   {
    "field": "parameters",
-   "id": "s-59b4b09bac",
+   "id": "s-3f3f1c2e7b",
    "sources": [
     {
      "quote": "Swell factor = S =  of clay is 40%",
@@ -85,39 +72,39 @@
     }
    ],
    "status": "sourced",
-   "text": "The swell factor used for clay is 40%."
+   "text": "The swell factor S of clay is 40%."
   },
   {
    "field": "dimensions",
-   "id": "s-885dd7be54",
+   "id": "s-8ab8ab8650",
    "sources": [
     {
-     "quote": "Deeper Dig Formula: L=(1+S)L’*D/D’",
+     "quote": "“Intersection” Length L\n Engaged Digger Length L’\nL=(1+S)L’*D/D’\nD’=additional depth",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The length of the deeper section is L=(1+S)L'*D/D', with L' the engaged digger length, D the trench depth and D' the additional depth."
+   "text": "The deeper dig formula is L=(1+S)L'*D/D', where L is the intersection length, L' the engaged digger length and D' the additional depth."
   },
   {
    "field": "dimensions",
-   "id": "s-ee9995d6ed",
+   "id": "s-cd16d3e9e7",
    "sources": [
     {
-     "quote": "L=(1.4)*6’*30/18=14’",
+     "quote": "Real case:\nL’=6’, D=30”, D’=18” (if max dig depth is 48”)\nL=(1.4)*6’*30/18=14’\nIn other words, dig a 14’ deeper section",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "For a 6 foot engaged digger, a 30 inch trench and 18 inches of extra depth, the deeper section is 14 feet."
+   "text": "Real case: with L' = 6 feet, D = 30 inches and D' = 18 inches (if max dig depth is 48 inches), L = 14 feet, so dig a 14 foot deeper section."
   },
   {
    "field": "checks",
-   "id": "s-2eb7e0e9ea",
+   "id": "s-14ff453ad6",
    "sources": [
     {
      "quote": "Botom line: D=34” first pass from pole to house.  is a good depth to have 3” margin of depth",
@@ -127,9 +114,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The bottom line is a 34 inch first pass from pole to house, which gives a 3 inch depth margin."
+   "text": "Bottom line: D = 34 inches on the first pass from pole to house is a good depth to have a 3 inch margin of depth."
   }
  ],
  "title": "Efficient Trenching Between Confined End Points",
- "updated": "2026-12-20T21:02:07+00:00"
+ "updated": "2026-12-20T21:28:09+00:00"
 }

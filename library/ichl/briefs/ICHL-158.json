@@ -7,26 +7,24 @@
  "questions": [
   {
    "about": [
-    "s-b2e86240b3",
-    "s-c206973411",
-    "s-073d27d58b",
-    "s-b2b57cd7b1"
+    "s-2247dd378e",
+    "s-d985b22e86"
    ],
    "field": "dimensions",
-   "id": "q-3ca41efbe9",
+   "id": "q-094a922ada",
    "kind": "conflict",
    "options": [],
-   "prompt": "Base correction is 1 inch of gravel on one slide, 1 to 2 inches on another, 1.5 inches on a third, and a 0.5 inch key layer on a fourth. Which thickness do we spec?",
+   "prompt": "The stabilized subgrade detail corrects the base with 1 to 2 inches of gravel, but another detail labels a 0.5 inch base correction as the key layer. Is the thinner layer for a different case, or which thickness should new work use?",
    "state": "open",
    "why": "The gravel quantity and the final surface height depend on it."
   },
   {
    "about": [],
    "field": "best_source",
-   "id": "q-494685efda",
+   "id": "q-7254df576e",
    "kind": "gap",
    "options": [],
-   "prompt": "The hardscape page has an empty CAD folder. Is there any CAD or drawing for the hardscape, or only the slides?",
+   "prompt": "Is there any CAD or drawing for the hardscape, or only the slides?",
    "state": "open",
    "why": "The page lists no drawings."
   }
@@ -49,21 +47,21 @@
   },
   {
    "field": "best_source",
-   "id": "s-3f3bc23633",
+   "id": "s-e9582c4680",
    "sources": [
     {
-     "quote": "Block and materials and designs",
+     "quote": "=Build Doc folder=\n*Block and materials and designs - [https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y/edit?slide=id.g23a06491a9a_0_57",
      "sha256": "5cc4852bdf0e027d3242e8b5b4c7af5cd9b4a7aef451bb78b51df603a2c78c29",
      "title": "23 Hardscape",
      "url": "https://wiki.opensourceecology.org/wiki/23_Hardscape"
     }
    ],
    "status": "sourced",
-   "text": "The hardscape page points to Build 4 for block, materials and designs."
+   "text": "Under Build Doc folder, the Hardscape page links a slide deck for block and materials and designs."
   },
   {
    "field": "neighbors",
-   "id": "s-52018c55ff",
+   "id": "s-acc2638903",
    "sources": [
     {
      "quote": "Driveway to garage interface\nDriveway to road interface\nDriveway to skirt interface",
@@ -73,11 +71,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Hardscape interfaces listed include driveway to garage, road and skirt."
+   "text": "A slide lists driveway to garage, driveway to road and driveway to skirt interfaces."
   },
   {
    "field": "neighbors",
-   "id": "s-96e824813e",
+   "id": "s-743fab763c",
    "sources": [
     {
      "quote": "Walkway to porch interface\nWalkway to driveway interface",
@@ -87,53 +85,53 @@
     }
    ],
    "status": "sourced",
-   "text": "Walkway interfaces listed include porch and driveway."
+   "text": "A slide lists walkway to porch and walkway to driveway interfaces."
   },
   {
    "field": "sequence",
-   "id": "s-da54f9545b",
+   "id": "s-ade7b30c7c",
    "sources": [
     {
-     "quote": "Do base for everything inc. retaining wall - bulk gravel moving day",
+     "quote": "Or:\nAll grading - day with bobcat\nCorrect the base - day inc moving with bobcat \nDo base for everything inc. retaining wall - bulk gravel moving day",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "One day is planned to do the base for everything, including the retaining wall, as a bulk gravel moving day."
+   "text": "One planning option lists a day of all grading with a bobcat, a day correcting the base, and a bulk gravel moving day to do the base for everything, including the retaining wall."
   },
   {
    "field": "dimensions",
-   "id": "s-b2e86240b3",
+   "id": "s-2247dd378e",
    "sources": [
     {
-     "quote": "Correct the base - 1-2” of gravel.",
+     "quote": "Detail of Stabilized Subgrade Hardscaping\n\n1\nGrade\n\n2\nTamp soil\n\n3\nCorrect the base - 1-2” of gravel.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The stabilized subgrade step is to correct the base with 1-2 inches of gravel."
+   "text": "The stabilized subgrade hardscaping detail goes: grade, tamp soil, then correct the base with 1-2 inches of gravel."
   },
   {
    "field": "dimensions",
-   "id": "s-c206973411",
+   "id": "s-c3140394c5",
    "sources": [
     {
-     "quote": "Base Correction - 1.5”",
+     "quote": "2-⅜” paver\n4” of base - 2” minus\nBase Correction - 1.5”",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "A slide shows base correction at 1.5 inches."
+   "text": "One layer callout lists a 2-3/8 inch paver, 4 inches of 2 inch minus base, and a 1.5 inch base correction."
   },
   {
    "field": "dimensions",
-   "id": "s-073d27d58b",
+   "id": "s-d985b22e86",
    "sources": [
     {
      "quote": "0.5” base correction - key layer",
@@ -143,7 +141,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A skirt detail calls the base correction a 0.5 inch key layer."
+   "text": "Another detail labels a 0.5 inch base correction as the key layer."
   },
   {
    "field": "materials",
@@ -161,21 +159,21 @@
   },
   {
    "field": "materials",
-   "id": "s-5595b2ba0c",
+   "id": "s-74d05ddff8",
    "sources": [
     {
-     "quote": "11 + 9 tons of 1” clean on trailer",
+     "quote": "Practice: \n11 + 9 tons of 1” clean on trailer\n19 ton ⅜” clean\n20 ton 3” road base",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "Gravel actually used in practice included 11 + 9 tons of 1 inch clean."
+   "text": "Under Practice, the gravel calculations list 11 + 9 tons of 1 inch clean on trailer, 19 tons of 3/8 inch clean and 20 tons of 3 inch road base."
   },
   {
    "field": "mistakes",
-   "id": "s-2b88aa688c",
+   "id": "s-69ad20aa73",
    "sources": [
     {
      "quote": "Compact and Smooth: once again the hard part.",
@@ -185,9 +183,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Compacting and smoothing is called the hard part of the pavement."
+   "text": "Compact and smooth is, once again, the hard part."
   }
  ],
  "title": "Hardscape",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:17+00:00"
 }

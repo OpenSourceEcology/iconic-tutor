@@ -7,7 +7,7 @@
  "questions": [
   {
    "about": [
-    "s-1f6ea3af7b",
+    "s-3a836cd34c",
     "s-7c5538d0eb"
    ],
    "field": "dimensions",
@@ -19,22 +19,26 @@
    "why": "The notes do not say which channel the 184 inch frame belongs to."
   },
   {
-   "about": [],
+   "about": [
+    "s-b51790f98b"
+   ],
    "field": "mistakes",
-   "id": "q-190cdbb9fd",
+   "id": "q-cb3d487027",
    "kind": "gap",
    "options": [],
-   "prompt": "The notes say the fan blows the wrong way. What was wrong, and what is the fix on the next build?",
+   "prompt": "The build notes say the light channel fan blows the wrong way. What was wrong, and what is the fix on the next build?",
    "state": "open",
    "why": "No fix is recorded."
   },
   {
-   "about": [],
+   "about": [
+    "s-b51790f98b"
+   ],
    "field": "neighbors",
-   "id": "q-d022ed7dd5",
+   "id": "q-11a2921a59",
    "kind": "gap",
    "options": [],
-   "prompt": "The notes mention 2 adapters for the fan box. Which size and kind, and where do they go?",
+   "prompt": "Two adapters were used for the fan box. Which size and kind are they, and where do they go?",
    "state": "open",
    "why": "The slide names the adapters but not their size."
   }
@@ -56,36 +60,22 @@
    "text": "Lighting fixture/support channel. Scope: Defines linear channel/profile carrying or concealing lighting components and its mounting/power interface. Boundary: excludes branch wiring upstream and general ceiling/wall finish."
   },
   {
-   "field": "best_source",
-   "id": "s-5afc519aab",
-   "sources": [
-    {
-     "quote": "*Build procedure [",
-     "sha256": "770da3ae7ca15e9b0406c69e79041b64b276e16e2fd040172d69975a9924b68b",
-     "title": "37.7 Light Channels",
-     "url": "https://wiki.opensourceecology.org/wiki/37.7_Light_Channels"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Light Channels wiki page links a build procedure slide in Build 7 and two tech drawing slides in Build 4."
-  },
-  {
    "field": "dimensions",
-   "id": "s-628a71643b",
+   "id": "s-5fc00b498c",
    "sources": [
     {
-     "quote": "Make it 22” to have ¼” space between joists.",
+     "quote": "Frame up 16’ long -3” -5”=184”. The 5” gives it 1” leeway to fit lengthwise, and then 1.5” to be held up by ends. Make it 22” to have ¼” space between joists.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Each light channel frame is 22 inches wide, which leaves a quarter inch of space between joists."
+   "text": "The framed structure is made 22 inches wide to have 1/4 inch of space between joists."
   },
   {
    "field": "dimensions",
-   "id": "s-1f6ea3af7b",
+   "id": "s-3a836cd34c",
    "sources": [
     {
      "quote": "Frame up 16’ long -3” -5”=184”. The 5” gives it 1” leeway to fit lengthwise, and then 1.5” to be held up by ends.",
@@ -95,14 +85,14 @@
     }
    ],
    "status": "sourced",
-   "text": "The first channel frame is 16 feet long less 3 inches and 5 inches, so 184 inches; the 5 inches allows 1 inch of leeway and 1.5 inches to be held up by each end."
+   "text": "The build procedure frames up 16 feet long minus 3 inches minus 5 inches, or 184 inches; the 5 inches gives 1 inch of leeway to fit lengthwise and 1.5 inches to be held up by the ends."
   },
   {
    "field": "dimensions",
    "id": "s-7c5538d0eb",
    "sources": [
     {
-     "quote": "Living - 137” long Kitchen - 115” long Bath - 64” long",
+     "quote": "Other channels\nLiving - 137” long\nKitchen - 115” long\nBath - 64” long",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
@@ -113,21 +103,21 @@
   },
   {
    "field": "dimensions",
-   "id": "s-c76d0ddff6",
+   "id": "s-0c8e7f1116",
    "sources": [
     {
-     "quote": "10.875” to bottom of light closure so light closure is flush with joists.",
+     "quote": "Beadboard to subfloor (insulation closure)\n10.875” to bottom of light closure so light closure is flush with joists.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The light closure is mounted 10.875 inches below the subfloor so it sits flush with the joists."
+   "text": "From beadboard to subfloor (insulation closure), it is 10.875 inches to the bottom of the light closure, so the light closure is flush with the joists."
   },
   {
    "field": "parts",
-   "id": "s-50dd390245",
+   "id": "s-8fff61ad71",
    "sources": [
     {
      "quote": "Cut 1x12 down by ½” to accommodate duct height, and make ‘duct’",
@@ -137,11 +127,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The duct inside the channel is framed from 1x12 lumber cut down by a half inch."
+   "text": "1x12 is cut down by 1/2 inch to accommodate duct height, and made into the 'duct'."
   },
   {
    "field": "parts",
-   "id": "s-265770fe10",
+   "id": "s-a6595e951b",
    "sources": [
     {
      "quote": "Slit 2x4s for the edge",
@@ -151,11 +141,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The 2x4s for the channel edge are slit."
+   "text": "2x4s are slit for the edge."
   },
   {
    "field": "joints",
-   "id": "s-a7211652bb",
+   "id": "s-922657f413",
    "sources": [
     {
      "quote": "Trim edge with 2.25” casing, fat side to the outside of closure. 18 ga brads",
@@ -165,7 +155,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The light closure edge is trimmed with 2.25 inch casing, fat side outside, using 18 gauge brads."
+   "text": "The closure edge is trimmed with 2.25 inch casing, fat side to the outside, with 18 gauge brads."
   },
   {
    "field": "joints",
@@ -183,31 +173,31 @@
   },
   {
    "field": "sequence",
-   "id": "s-655327fd6b",
+   "id": "s-05dc1dce67",
    "sources": [
     {
-     "quote": "Snap chalk line on floor, keeping one side straight.\nCut and mount beadboard + seams, but don’t attach vent side beadboard.\nMake duct, attach to BB, and route it out.",
+     "quote": "Procedure:\nMake frame - 22” wide by corresponding length\nSnap chalk line on floor, keeping one side straight.\nCut and mount beadboard + seams, but don’t attach vent side beadboard.\nMake duct, attach to BB, and route it out.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The frame is built first, then a chalk line is snapped on the floor, then beadboard is cut and mounted except the vent side, then the duct is made and routed out."
+   "text": "The procedure makes the frame 22 inches wide first, then snaps a chalk line on the floor, cuts and mounts beadboard and seams without the vent side beadboard, then makes the duct, attaches it to the beadboard and routes it out."
   },
   {
    "field": "sequence",
-   "id": "s-357a69b14c",
+   "id": "s-3fe33f363b",
    "sources": [
     {
-     "quote": "Wire. Add box and wire both boxes. Mount using under-supports",
+     "quote": "Make light box hole, and measure height of reinforcement to mount box at the correct height. Notch reinforcement at correct height to mount box properly.\nAttach fan-end beadboard.\nWire. Add box and wire both boxes. Mount using under-supports",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "The light box hole is cut after measuring reinforcement height; both boxes are wired and mounted using under-supports."
+   "text": "Next, make the light box hole and measure the reinforcement height so the box mounts at the correct height, notching the reinforcement; attach the fan-end beadboard; then wire, add the box, wire both boxes and mount using under-supports."
   },
   {
    "field": "mistakes",
@@ -225,17 +215,17 @@
   },
   {
    "field": "mistakes",
-   "id": "s-cdce93d5b7",
+   "id": "s-6c290933b1",
    "sources": [
     {
-     "quote": "Attach insulation using insulation holders so it doesn’t droop over time",
+     "quote": "Attach insulation using insulation holders so it doesn’t droop over time, or use a beadboard panel attached to top blocking",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Attach the insulation with insulation holders so it does not droop over time."
+   "text": "Attach the insulation using insulation holders so it doesn't droop over time, or use a beadboard panel attached to top blocking."
   },
   {
    "field": "neighbors",
@@ -278,8 +268,22 @@
    ],
    "status": "sourced",
    "text": "The light channel trim is casing."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-b51790f98b",
+   "sources": [
+    {
+     "quote": "Light Channel Build\n\nModule Map\nShorten structure to Beadboard-Beadboard distance, otherwise risk not fitting, or squeezing insulation, or hitting the joist hanger. Note that joist hanger had to be banged down.\n2 adapters were used for the fan box.\nFan blows the wrong way.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Light channel build notes record that 2 adapters were used for the fan box and that the fan blows the wrong way."
   }
  ],
  "title": "Light Channels",
- "updated": "2026-12-20T21:02:18+00:00"
+ "updated": "2026-12-20T21:28:20+00:00"
 }

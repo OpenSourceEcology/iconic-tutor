@@ -7,20 +7,19 @@
  "questions": [
   {
    "about": [
-    "s-98a36ae322",
-    "s-447bbea2de"
+    "s-157478058d"
    ],
    "field": "joints",
-   "id": "q-8e509593be",
+   "id": "q-872bdb1ceb",
    "kind": "gap",
    "options": [],
-   "prompt": "The Master Fastener List has headings for types, counts, use cases and the calculations, but no entries. Is the schedule itself in the Fastener Schedules slides, and which fasteners are approved for each use?",
+   "prompt": "The Master Fastener List names fastener types, counts, use cases and calculations as its headings. Where is the actual schedule of which fastener to use for each job?",
    "state": "open",
    "why": "Counts and uses are what the bill of materials needs."
   },
   {
    "about": [
-    "s-5a42ff5b7f"
+    "s-9e62820119"
    ],
    "field": "function",
    "id": "q-3b4cddad00",
@@ -34,25 +33,26 @@
    "about": [
     "s-ebb68f57a2",
     "s-8cc0dd2364",
-    "s-216dcf002e"
+    "s-963cb5573e"
    ],
    "field": "materials",
-   "id": "q-b5c1b4b2bb",
+   "id": "q-0a2bca8c3e",
    "kind": "confirm",
    "options": [],
-   "prompt": "The prices on the Fasteners page come from Menards and Amazon listings, and one is dated 2021. Should we refresh them, and are the Spax 1/4 by 6 inch screws still available?",
+   "prompt": "The Fasteners page prices deck screws at 5.3 and 26 cents and the 8 inch structural screw at about $1.50. Should those prices be refreshed before they go into the parts list?",
    "state": "open",
-   "why": "The page itself asks whether one of them is discontinued."
+   "why": "Prices go straight into the bill of materials."
   },
   {
    "about": [
-    "s-3ddc208bb7"
+    "s-8303a2cc22",
+    "s-9e62820119"
    ],
    "field": "parts",
-   "id": "q-c86471d5a0",
+   "id": "q-5fa94ab1d6",
    "kind": "confirm",
    "options": [],
-   "prompt": "The Strong Drive 3 inch part number is written SDSW22300DB and the 5 inch one SDWS22500DB. Which prefix is correct?",
+   "prompt": "The 3 inch Strong Drive part number is written SDSW22300DB, but the same Simpson screw is called SDWS elsewhere on the page. Which spelling is correct?",
    "state": "open",
    "why": "A wrong part number breaks automated sourcing."
   }
@@ -75,35 +75,21 @@
   },
   {
    "field": "best_source",
-   "id": "s-98a36ae322",
+   "id": "s-157478058d",
    "sources": [
     {
-     "quote": "What types of fasteners to use\n*How many to use\n*Use cases in which to use them\n*First principles calculations behind this",
+     "quote": "=Master Fasteners Schedules=\n*What types of fasteners to use\n*How many to use\n*Use cases in which to use them\n*First principles calculations behind this",
      "sha256": "c5acd8d1807d21f06f07618733d934140a62441f8db731bcacec54a5154e4780",
      "title": "Master Fastener List",
      "url": "https://wiki.opensourceecology.org/wiki/Master_Fastener_List"
     }
    ],
    "status": "sourced",
-   "text": "The fastener schedule is meant to say which fasteners, how many, in which uses, and the first-principles calculations behind them."
-  },
-  {
-   "field": "best_source",
-   "id": "s-447bbea2de",
-   "sources": [
-    {
-     "quote": "=Working Doc from [[Fastener Schedules]]=",
-     "sha256": "5bdce2c0c2b592f435b8deaa36c71963223d64e70e48141af56bd7a61310e411",
-     "title": "Fasteners",
-     "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Fasteners page is a working document taken from the Fastener Schedules page, with an embedded slide deck."
+   "text": "The Master Fasteners Schedules section lists as its headings: what types of fasteners to use, how many to use, the use cases for them, and the first principles calculations behind this."
   },
   {
    "field": "parts",
-   "id": "s-1cb6003307",
+   "id": "s-46fbae954f",
    "sources": [
     {
      "quote": "=Deck Screws=\nUsed for exterior construction",
@@ -113,7 +99,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Deck screws are listed as the exterior construction screw."
+   "text": "Deck screws are used for exterior construction."
   },
   {
    "field": "materials",
@@ -145,49 +131,49 @@
   },
   {
    "field": "materials",
-   "id": "s-216dcf002e",
+   "id": "s-963cb5573e",
    "sources": [
     {
-     "quote": "*3/8\" monsters, about $1.50, 8\" T40",
+     "quote": "=Lag Screws or Structural Wood Screws=\n==8\"==\n*3/8\" monsters, about $1.50, 8\" T40",
      "sha256": "5bdce2c0c2b592f435b8deaa36c71963223d64e70e48141af56bd7a61310e411",
      "title": "Fasteners",
      "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
     }
    ],
    "status": "sourced",
-   "text": "An 8 inch, 3/8 inch structural screw with a T40 drive is about $1.50."
+   "text": "Under lag screws or structural wood screws, an 8 inch, 3/8 inch screw with a T40 drive is about $1.50."
   },
   {
    "field": "tools",
-   "id": "s-3ddc208bb7",
+   "id": "s-8303a2cc22",
    "sources": [
     {
-     "quote": "SDSW22300DB - 3\" 50 cents. Uses T40 bit.",
+     "quote": "=Strong Drive=\n*SDSW22300DB - 3\" 50 cents. Uses T40 bit.",
      "sha256": "5bdce2c0c2b592f435b8deaa36c71963223d64e70e48141af56bd7a61310e411",
      "title": "Fasteners",
      "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
     }
    ],
    "status": "sourced",
-   "text": "The Simpson Strong Drive 3 inch screw uses a T40 bit."
+   "text": "The Strong Drive SDSW22300DB 3 inch screw costs 50 cents and uses a T40 bit."
   },
   {
    "field": "function",
-   "id": "s-5a42ff5b7f",
+   "id": "s-9e62820119",
    "sources": [
     {
-     "quote": "(about 2x the strength of the Simpson Strong Tie SDWS) - 300 lb pullout, 900 lb shear",
+     "quote": "{{check}}5/16\" Spax T40 bit 3\" long 50 cents [https://www.menards.com/main/hardware/fasteners-connectors/bolts/lag-screws/spax-reg-5-16-t-star-drive-hcr-exterior-coated-washer-head-lag-screws/4581820800765/p-1561357831067-c-8742.htm?tid=-1716202991703934359&ipos=10] (about 2x the strength of the Simpson Strong Tie SDWS) - 300 lb pullout, 900 lb shear",
      "sha256": "5bdce2c0c2b592f435b8deaa36c71963223d64e70e48141af56bd7a61310e411",
      "title": "Fasteners",
      "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
     }
    ],
    "status": "sourced",
-   "text": "A Spax screw is described as about twice the strength of the Simpson SDWS, with 300 lb pullout and 900 lb shear."
+   "text": "A 5/16 inch, 3 inch long Spax screw (T40 bit, 50 cents) is noted as about 2x the strength of the Simpson Strong Tie SDWS, with 300 lb pullout and 900 lb shear; the line is marked for checking."
   },
   {
    "field": "parts",
-   "id": "s-16ed12d2fd",
+   "id": "s-86eb7c03b4",
    "sources": [
     {
      "quote": "2-⅜” ring shank nails, 0.120 gauge, bright, 30 degree. Offset round head.",
@@ -197,25 +183,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The ring shank nail for the truss is 2-3/8 inch, 0.120 gauge, bright, 30 degree, with an offset round head."
+   "text": "One slide's materials list names 2-3/8 inch ring shank nails, 0.120 gauge, bright, 30 degree, with an offset round head."
   },
   {
    "field": "mistakes",
-   "id": "s-509604cde0",
+   "id": "s-3272668c76",
    "sources": [
     {
-     "quote": "T25 identifies the drive, not drywall fastener suitability.",
+     "quote": "User specifies 1-1/4-inch T25 screws for temporary holding only. T25 identifies the drive, not drywall fastener suitability.",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "T25 names the drive only; it does not say the screw suits drywall."
+   "text": "1-1/4 inch T25 screws are specified for temporary holding only; T25 identifies the drive, not drywall fastener suitability."
   },
   {
    "field": "parts",
-   "id": "s-1e21f8dc45",
+   "id": "s-1efab52dc1",
    "sources": [
     {
      "quote": "LedgerLOK - more expensive, thinner than Simson .220",
@@ -225,9 +211,9 @@
     }
    ],
    "status": "sourced",
-   "text": "LedgerLOK is a ledger screw that costs more and is thinner than the Simpson .220 screw."
+   "text": "LedgerLOK is more expensive and thinner than the Simpson .220."
   }
  ],
  "title": "Master Fastener List",
- "updated": "2026-12-20T21:02:06+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

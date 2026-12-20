@@ -7,41 +7,27 @@
  "questions": [
   {
    "about": [
-    "s-744ea64d97",
-    "s-4121777e91",
-    "s-df0d71f091"
+    "s-9283938be0",
+    "s-5127bb15f0"
    ],
    "field": "parameters",
-   "id": "q-9acac22fc7",
+   "id": "q-dd1e721493",
    "kind": "conflict",
    "options": [],
-   "prompt": "The 3-string array is quoted at Vmpp 277V in the Build 6 deck, 270V per string in the Build 7 commissioning notes, and 230V after derating in the Build 4 deck. Which number do we design and test to?",
-   "state": "open",
-   "why": "Combiner, wire and breaker ratings follow the string voltage."
-  },
-  {
-   "about": [
-    "s-6ea300a175",
-    "s-97e2363468"
-   ],
-   "field": "parameters",
-   "id": "q-35d299e013",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "The hangar deck gives both 3 strings of 11 and 4 strings of 8 for the same 10.7 kW inverter. Which string layout do we build?",
+   "prompt": "The Hangar and RLF cheatsheet says both 3 strings of 11 and 4 strings of 8 fill the PowMR inverter's 10.7 kW. Which should new builds use, or does each fit a different case?",
    "state": "open",
    "why": "The panel count per inverter and the wiring differ."
   },
   {
    "about": [
-    "s-1d747c0faa",
-    "s-68ebc7de68"
+    "s-2a950b3213",
+    "s-0a1419c6d4"
    ],
    "field": "variants",
-   "id": "q-793cf3cf19",
+   "id": "q-33f2e98d76",
    "kind": "confirm",
    "options": [],
-   "prompt": "The SEH4 string numbers are tied to a 450V inverter and the 60-cell panel. If the panel or inverter has changed, do we still use 3 strings of 9?",
+   "prompt": "The 3 strings of 9 were set from the Bluepower TP6048 limits of 450 volts and 27 amps. If the inverter has changed, do we still use 3 strings of 9?",
    "state": "open",
    "why": "String design is recalculated from the equipment."
   }
@@ -64,7 +50,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-da8cf04be3",
+   "id": "s-192b25f221",
    "sources": [
     {
      "quote": "Start with [[Determining String Design for an Inverter]]",
@@ -74,39 +60,39 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki how-to starts with 'Determining String Design for an Inverter'; the actual SEH4 design is in the Build 3 deck."
+   "text": "The PV Array Design Guide says to start with Determining String Design for an Inverter."
   },
   {
    "field": "parameters",
-   "id": "s-f8f5c3fb25",
+   "id": "s-583aa90e9e",
    "sources": [
     {
-     "quote": "if 11 can fit, and string design involves 8 panels",
+     "quote": "how many can fit in the N-S direction according to the {{check}}'''[[PV Runner Schema]]'''. Provide a JPG image for the AI to parse the schema.\n*For example, if 11 can fit, and string design involves 8 panels (such as 4 strings of 2 panels each), then use 8 panels per sting to simplify the wiring.",
      "sha256": "594f5f094438663356543dcdec228bc8cdae8f60d829914140bb5c05e6938010",
      "title": "PV Array Design Guide",
      "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
     }
    ],
    "status": "sourced",
-   "text": "If 11 panels fit north-south but the string design needs 8, use 8 per string to simplify the wiring."
+   "text": "For example, if 11 panels fit in the N-S direction and the string design involves 8 panels, such as 4 strings of 2, use 8 panels per string to simplify the wiring."
   },
   {
    "field": "parameters",
-   "id": "s-1d747c0faa",
+   "id": "s-2a950b3213",
    "sources": [
     {
-     "quote": "Thus, 3 strings of 9 are:",
+     "quote": "Bluepower TP6048 allows\n 450Vdc strings with Vmpp of 130-430Vdc\nMax amps 27A\nThus, 3 strings of 9 are:",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The SEH4 string design is 3 strings of 9 panels."
+   "text": "From the Bluepower TP6048 inverter limits, the Build 6 deck sets 3 strings of 9."
   },
   {
    "field": "parameters",
-   "id": "s-610650e470",
+   "id": "s-6d896751ac",
    "sources": [
     {
      "quote": "3 strings - 27 panels - are 24A SC and 335V - 6210W",
@@ -116,11 +102,11 @@
     }
    ],
    "status": "sourced",
-   "text": "With 27 panels in 3 strings the array is 24A short circuit and 335V."
+   "text": "The Build 3 deck gives 3 strings of 27 panels as 24A short circuit, 335V and 6210W."
   },
   {
    "field": "parameters",
-   "id": "s-68ebc7de68",
+   "id": "s-0a1419c6d4",
    "sources": [
     {
      "quote": "Bluepower TP6048 allows 450Vdc strings with Vmpp of 130-430Vdc Max amps 27A",
@@ -130,25 +116,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The SEH4 inverter takes 450 Vdc strings with Vmpp of 130-430 Vdc and 27A max."
+   "text": "The Bluepower TP6048 inverter allows 450Vdc strings with Vmpp of 130-430Vdc and max amps of 27A."
   },
   {
    "field": "parameters",
-   "id": "s-782bbf06b7",
+   "id": "s-97e459b2b3",
    "sources": [
     {
-     "quote": "without going to 518V of [2] 14 panel strings",
+     "quote": "BluePower TP6048 Inverter voltage limit is 450V - 120-430 recommended\nMax 450 VDC OC Voltage\n27 ADC  solar input amperage max\nOur case: 8.0A SC, 37.3V OC, Vmpp 31 VDC\nCan’t handle 4 strings\n3 strings - 27 panels -are 24A SC and 335V\nGets us almost full max of 28 panels, without going to 518V of [2] 14 panel strings.",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Two 14-panel strings would reach 518V, over the inverter limit."
+   "text": "The SEH 4 build doc gives the BluePower TP6048 voltage limit as 450V, and 3 strings of 27 panels get almost the full 28 panels without going to the 518V of 2 strings of 14 panels."
   },
   {
    "field": "parameters",
-   "id": "s-9edbdaf130",
+   "id": "s-e379f5b2fa",
    "sources": [
     {
      "quote": "Number of panels per string is determined by voltage of inverter=500VDC. Use Voc for design - here 43.2V 11 panels max",
@@ -158,11 +144,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Hangar string design: designed on Voc of 43.2V on a 500 VDC inverter, with 11 panels max per string."
+   "text": "The Hangar + RLF cheatsheet deck sets panels per string by the 500VDC inverter voltage, using Voc (here 43.2V) for design, for 11 panels max."
   },
   {
    "field": "parameters",
-   "id": "s-6ea300a175",
+   "id": "s-9283938be0",
    "sources": [
     {
      "quote": "4 strings of 8 - give max handling capacity of inverter (10.7kw for the PowMR)",
@@ -172,11 +158,11 @@
     }
    ],
    "status": "sourced",
-   "text": "One hangar layout is 4 strings of 8 panels on the PowMR inverter."
+   "text": "One slide of the Hangar + RLF cheatsheet deck says 4 strings of 8 give the max handling capacity of the inverter, 10.7kw for the PowMR."
   },
   {
    "field": "parameters",
-   "id": "s-97e2363468",
+   "id": "s-5127bb15f0",
    "sources": [
     {
      "quote": "3 strings of 11 - give max handling capacity of inverter (10.7kw for the PowMR)",
@@ -186,11 +172,11 @@
     }
    ],
    "status": "sourced",
-   "text": "Another hangar layout is 3 strings of 11 on the same PowMR inverter."
+   "text": "Another slide of the same deck says 3 strings of 11 give the max handling capacity of the inverter, 10.7kw for the PowMR."
   },
   {
    "field": "parameters",
-   "id": "s-d1fa4b9aa9",
+   "id": "s-f82d43314e",
    "sources": [
     {
      "quote": "PV fuses - requires 1.25 Isc, derating for temperature (10% for 20C)",
@@ -200,25 +186,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Fuses are sized at 1.25 times Isc, with derating for temperature."
+   "text": "PV fuses require 1.25 Isc, with derating for temperature (10% for 20C)."
   },
   {
    "field": "parameters",
-   "id": "s-744ea64d97",
+   "id": "s-6da26e2b65",
    "sources": [
     {
-     "quote": "Voc is 336 V Vmpp=277 V",
+     "quote": "Thus, 3 strings of 9 are:\n Isc are 24A and \nVoc is 336 V\nVmpp=277 V\nNow for actual derating -",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The Build 6 deck quotes the string at Voc 336V and Vmpp 277V."
+   "text": "The Build 6 deck gives 3 strings of 9 as Isc 24A, Voc 336 V and Vmpp 277 V, before derating."
   },
   {
    "field": "parameters",
-   "id": "s-4121777e91",
+   "id": "s-b84bc56098",
    "sources": [
     {
      "quote": "DC feed - at combiner -  each of 3 strings = 270 V",
@@ -228,23 +214,23 @@
     }
    ],
    "status": "sourced",
-   "text": "The Build 7 commissioning notes expect each of the 3 strings at 270 V."
+   "text": "The Build 7 deck lists the DC feed at the combiner as each of 3 strings = 270 V."
   },
   {
    "field": "parameters",
-   "id": "s-df0d71f091",
+   "id": "s-88e3017823",
    "sources": [
     {
-     "quote": "After derating, Vmp=230Vdc",
+     "quote": "After derating, Vmp=230Vdc, \n3 strings of 9 combined",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The Build 4 deck gives Vmp as 230Vdc after derating."
+   "text": "The Build 4 deck gives Vmp as 230Vdc after derating, for 3 strings of 9 combined."
   }
  ],
  "title": "PV String Design",
- "updated": "2026-12-20T21:02:13+00:00"
+ "updated": "2026-12-20T21:28:16+00:00"
 }

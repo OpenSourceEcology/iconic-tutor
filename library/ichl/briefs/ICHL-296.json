@@ -7,8 +7,8 @@
  "questions": [
   {
    "about": [
-    "s-d94539e61d",
-    "s-beb3350320"
+    "s-637e014bc4",
+    "s-5e2de203bf"
    ],
    "field": "function",
    "id": "q-df12bcaab5",
@@ -20,24 +20,28 @@
   },
   {
    "about": [
+    "s-5e2de203bf",
     "s-beb3350320",
-    "s-64573b2f64"
+    "s-96975877dc"
    ],
    "field": "parts",
-   "id": "q-a66c1c9ec6",
+   "id": "q-24731904f7",
    "kind": "confirm",
    "options": [],
-   "prompt": "One slide says a 20 minute fire rated door and the guide says 16 gauge steel. Which garage door do we specify?",
+   "prompt": "One slide has a 20 minute fire rated door; the design guide says fire proof doors are 16 gauge steel and fire resistant ones 24 gauge. Which door do we specify for the garage?",
    "state": "open",
    "why": ""
   },
   {
-   "about": [],
+   "about": [
+    "s-637e014bc4",
+    "s-7ee2da78ee"
+   ],
    "field": "function",
-   "id": "q-39f1b7ccd3",
+   "id": "q-6b80dc78af",
    "kind": "gap",
    "options": [],
-   "prompt": "Apart from the garage wall and the stair routing, which other fire measures does the house have, such as firestops at penetrations or detector layout?",
+   "prompt": "Apart from the garage wall and the drywall under the stairs, which other fire measures does the house have, such as firestops at penetrations or detector layout?",
    "state": "open",
    "why": ""
   }
@@ -60,17 +64,17 @@
   },
   {
    "field": "function",
-   "id": "s-d94539e61d",
+   "id": "s-637e014bc4",
    "sources": [
     {
-     "quote": "Wall must have ½” drywall or some fire proofing.",
+     "quote": "Steel door or some form of fire-protective door must be used for garages, and walls should be flame resistant as a good practice. Read more about myths and realities of this. \nWall must have ½” drywall or some fire proofing. Just use steel roofing? Code",
      "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
      "title": "Seed Eco-Home Design Guide",
      "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
     }
    ],
    "status": "sourced",
-   "text": "The design guide says the garage wall must have half-inch drywall or some fire proofing."
+   "text": "In the fire code notes on garages, the wall must have 1/2 inch drywall or some fire proofing; the note then asks whether to just use steel roofing, and says Code."
   },
   {
    "field": "function",
@@ -102,91 +106,77 @@
   },
   {
    "field": "parts",
-   "id": "s-64573b2f64",
+   "id": "s-96975877dc",
    "sources": [
     {
-     "quote": "20 minute fire rated door. Wire routed on top.",
+     "quote": "Subpanel Wiring\n\n50’ wire to on-demand water heater\nLP212 manual.\nMarey 14.5kW\nvBOM\n100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door. ½” drywall for fire rating\n20 minute fire rated door. Wire routed on top.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "A build slide lists a 20 minute fire rated door with the wire routed on top."
+   "text": "The subpanel wiring slide notes a 20 minute fire rated door, with the wire routed on top."
   },
   {
    "field": "neighbors",
-   "id": "s-8f3ac9976f",
+   "id": "s-781ea4731f",
    "sources": [
     {
-     "quote": "Needs drywall as firewall",
+     "quote": "Needs drywall as firewall\nPower Meter\nGFCI outlet on other side\nWiring for 2 lights",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The garage house-side wall needs drywall as a firewall where the garage meets the house."
+   "text": "A wall noted with a power meter and a GFCI outlet on the other side needs drywall as a firewall."
   },
   {
    "field": "joints",
-   "id": "s-1a2ac45f64",
+   "id": "s-5bccda3ebc",
    "sources": [
     {
-     "quote": "½” drywall for fire rating",
+     "quote": "100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door. ½” drywall for fire rating",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Service cable passing through studs above the door relies on half-inch drywall for fire rating."
+   "text": "The 100A SER cable runs directly through a 1.5 inch hole in the studs and above the door, with 1/2 inch drywall for fire rating."
   },
   {
    "field": "sequence",
-   "id": "s-6147eec73c",
+   "id": "s-cd37913cde",
    "sources": [
     {
-     "quote": "Sheathing - firestop included",
+     "quote": "Penetrations - can’t close up access prior to all wire runs or other conduit, etc.\nWiring and other conduits - need to install prior to sheathing, but after penetrations.\nBlocking - need specific locations of mounts, prior to sheathing\nSheathing - firestop included",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Sheathing is installed after penetrations, wiring and blocking, and the sheathing includes the firestop."
+   "text": "Wiring and other conduits go in after penetrations and before sheathing, blocking also goes in before sheathing, and the sheathing includes the firestop."
   },
   {
    "field": "mistakes",
-   "id": "s-219deacb2d",
+   "id": "s-7ee2da78ee",
    "sources": [
     {
-     "quote": "We route ¾” through beadboard to close fire pathway by inserting drywall into routed gap",
+     "quote": "Under stairs there is drywall and beadboard\nWe route ¾” through beadboard to close fire pathway by inserting drywall into routed gap",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Under the stairs, the beadboard is routed so drywall can be inserted into the gap to close a fire pathway; this is hard to route and the drywall will not fit unless side beadboard is removed."
-  },
-  {
-   "field": "materials",
-   "id": "s-25252b7840",
-   "sources": [
-    {
-     "quote": "Sealants - caulking, mastic, fire sealant, mouseproofing",
-     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
-     "title": "Iconic CAD Housing Library",
-     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
-    }
-   ],
-   "status": "sourced",
-   "text": "Fire sealant is among the sealants used on exterior and interior joints."
+   "text": "Under the stairs there is drywall and beadboard; 3/4 inch is routed through the beadboard to close the fire pathway by inserting drywall into the routed gap."
   },
   {
    "field": "dimensions",
-   "id": "s-621b2020ce",
+   "id": "s-7ef3348b1d",
    "sources": [
     {
      "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
@@ -196,9 +186,23 @@
     }
    ],
    "status": "sourced",
-   "text": "Smoke alarm boxes are set 8 inches from the top and lights 12 inches from the top."
+   "text": "For high boxes, lights are 12 inches from the top and smoke alarms 8 inches from the top."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-3573862508",
+   "sources": [
+    {
+     "quote": "Line is too difficult to route. Only feasible way would be to slit with circular saw. Ideally, a 2 blade circular saw. Otherwise, it’s a small detail.\nAnd- it would be impossible to insert the drywall in there, unless beadboard is taken off the sides! Drywall would be ¾” wider than available space",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The routed line under the stairs is too difficult to route, and the drywall would be impossible to insert unless the beadboard is taken off the sides, as it would be 3/4 inch wider than the available space."
   }
  ],
  "title": "Fire Protection",
- "updated": "2026-12-20T21:02:21+00:00"
+ "updated": "2026-12-20T21:28:23+00:00"
 }

@@ -8,20 +8,20 @@
   {
    "about": [],
    "field": "parts",
-   "id": "q-5f6546a7f4",
+   "id": "q-a0129d1cd4",
    "kind": "gap",
    "options": [],
-   "prompt": "What board stock and thickness are the shelves? The slides give widths but no material.",
+   "prompt": "What board stock and thickness are the shelves made from?",
    "state": "open",
    "why": "The cut list needs it."
   },
   {
    "about": [],
    "field": "joints",
-   "id": "q-9ce3aaeebe",
+   "id": "q-90a0d77f61",
    "kind": "gap",
    "options": [],
-   "prompt": "Is the washer header reinforcement on top or bottom of the shelf? The slide asks which looks cleaner.",
+   "prompt": "Does the washer closet header reinforcement go on top of the shelf or underneath?",
    "state": "open",
    "why": "It is left open in the slide."
   }
@@ -44,31 +44,31 @@
   },
   {
    "field": "best_source",
-   "id": "s-d246e28e59",
+   "id": "s-06fb756218",
    "sources": [
     {
-     "quote": "Refrigerator closet shelves",
+     "quote": "*Refrigerator closet shelves [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
      "sha256": "d6c156ddfed490069875bedfdc67e4984e22dd38d9760db1c8bc60b0c3960128",
      "title": "36.7 Shelves + Closets",
      "url": "https://wiki.opensourceecology.org/wiki/36.7_Shelves_+_Closets"
     }
    ],
    "status": "sourced",
-   "text": "The wiki page lists laundry closet shelves, refrigerator closet shelves and laundry closet build slides in Build 8."
+   "text": "The Shelves + Closets page links a refrigerator closet shelves slide."
   },
   {
    "field": "joints",
-   "id": "s-c14cbc09f1",
+   "id": "s-33be7fbcd9",
    "sources": [
     {
-     "quote": "Mount 1.5” support strips on wall (3 sides) with brad nails at 45 degree downward angle to maximize penetration through beadboard.",
+     "quote": "Washer Closet Shelves\nWasher Shelves:\nCut 1.5” from existing edges of boards on table saw.\nMount 1.5” support strips on wall (3 sides) with brad nails at 45 degree downward angle to maximize penetration through beadboard. Can go direct if on stud.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Washer shelf support strips are 1.5 inches wide, nailed to three walls with brad nails angled 45 degrees downward to get through the beadboard."
+   "text": "Washer closet shelves: mount 1.5 inch support strips on the wall on 3 sides with brad nails at a 45 degree downward angle to maximize penetration through the beadboard; go direct if on a stud."
   },
   {
    "field": "sequence",
@@ -86,35 +86,35 @@
   },
   {
    "field": "dimensions",
-   "id": "s-bbae6f07bb",
+   "id": "s-5fefc182d2",
    "sources": [
     {
-     "quote": "Space second shelf half way up.",
+     "quote": "Bottom shelf clears the washer water supply and power outlet.\nSpace second shelf half way up.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The washer closet has two shelves, the bottom clearing the supply and outlet and the second half way up."
+   "text": "The bottom shelf clears the washer water supply and power outlet; the second shelf is spaced half way up."
   },
   {
    "field": "parts",
-   "id": "s-ad8892db8d",
+   "id": "s-c88294e988",
    "sources": [
     {
-     "quote": "Use 2 shelf levels, using 2 shelves of 12” and 16” width.",
+     "quote": "Refrigerator Closet Shelves\nFridge Shelves:\nUse 2 shelf levels, using 2 shelves of 12” and 16” width.\nUse wide shelf in back so it has extra support point on back wall.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The fridge closet has two shelves, 12 and 16 inches wide, with the wide one at the back."
+   "text": "Refrigerator closet shelves: use 2 shelf levels, with shelves of 12 and 16 inch width, the wide shelf in back so it has an extra support point on the back wall."
   },
   {
    "field": "dimensions",
-   "id": "s-22290dfc89",
+   "id": "s-b11ee015a5",
    "sources": [
     {
      "quote": "Measure height so first shelf is 72.25” - to fit 6’ fridges.",
@@ -124,11 +124,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The first fridge shelf is 72.25 inches high to fit 6 foot fridges."
+   "text": "Measure so the first shelf is at 72.25 inches, to fit 6 foot fridges."
   },
   {
    "field": "joints",
-   "id": "s-df9d5b6d59",
+   "id": "s-89bd9ba291",
    "sources": [
     {
      "quote": "Use 4 screw brackets with ½” screws. 2 per edge, one at back - 5 total for rear shelf and  4 total for front shelf on the fridge.",
@@ -138,37 +138,37 @@
     }
    ],
    "status": "sourced",
-   "text": "Fridge shelves use four screw brackets with 1/2 inch screws: five for the rear shelf and four for the front."
+   "text": "The slide says to use 4 screw brackets with 1/2 inch screws, 2 per edge and one at back: 5 total for the rear shelf and 4 total for the front shelf."
   },
   {
    "field": "dimensions",
-   "id": "s-1be9a34267",
+   "id": "s-f42b402485",
    "sources": [
     {
-     "quote": "Fit to folding door. 81” is the height of door, with the shelf capping door.",
+     "quote": "Shelves - Laundry\nLaundry CAD  \nProcedure:\nFit to folding door. 81” is the height of door, with the shelf capping door.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "The laundry shelf caps the folding door at 81 inches."
+   "text": "Laundry shelves are fit to the folding door: 81 inches is the door height, with the shelf capping the door."
   },
   {
    "field": "mistakes",
-   "id": "s-70a95d9c4b",
+   "id": "s-c5a8c634f6",
    "sources": [
     {
-     "quote": "Can’t have space behind shelf - push shelf back",
+     "quote": "Shelves - Fridge\nFridge Nook CAD \nProcedure:\n\nMatch shelves.\nMark locations on nook - vertical height and bracket location\nMount shelves using steel brackets + deck screws + ¾” screws.\n1\nCan’t have space behind shelf - push shelf back",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "Shelves must be notched at the closet trim, and there can be no gap behind a shelf."
+   "text": "For the fridge nook shelves, there can't be space behind a shelf; push the shelf back."
   }
  ],
  "title": "Shelves Or Closets",
- "updated": "2026-12-20T21:02:17+00:00"
+ "updated": "2026-12-20T21:28:19+00:00"
 }

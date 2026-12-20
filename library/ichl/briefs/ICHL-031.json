@@ -11,35 +11,37 @@
     "s-5c7155c2e8"
    ],
    "field": "parts",
-   "id": "q-b59565be20",
+   "id": "q-e4fcfcacba",
    "kind": "conflict",
    "options": [],
-   "prompt": "One slide prices 51 spanning trusses of 32 ft, and another lists 85 trusses of 24 ft with 53 still needed. Which truss length and count does the 48 by 160 hangar use?",
+   "prompt": "One slide prices 51 spanning trusses 32 ft long; another slide lists 24 ft trusses with 53 needed. Are these two versions, and which should new hangar work follow, or are both used in different places?",
    "state": "open",
    "why": "The cut list and truss module depend on it."
   },
   {
    "about": [
-    "s-80e1e1b32a"
+    "s-ce695d72da",
+    "s-a1cbac5e14",
+    "s-5c7155c2e8"
    ],
    "field": "checks",
-   "id": "q-520cd31233",
+   "id": "q-5afbb05edc",
    "kind": "confirm",
    "options": [],
-   "prompt": "The tie-down check says at least 1200 lb per truss along an entire 60 ft truss, but the hangar trusses are 24 or 32 ft. Is that 60 ft figure from an older building?",
+   "prompt": "The tie-down check says at least 1200 lb per truss along an entire 60 ft truss, but other slides list 24 and 32 ft trusses. Does that check apply to the hangar?",
    "state": "open",
    "why": "The check would otherwise be written against the wrong span."
   },
   {
    "about": [
-    "s-6fcd829109",
-    "s-a44cd2317a"
+    "s-650fefca82",
+    "s-94d7a9d0f7"
    ],
    "field": "dimensions",
-   "id": "q-a88e16fa88",
+   "id": "q-c61943eaf3",
    "kind": "gap",
    "options": [],
-   "prompt": "The cheatsheet says to add 10 ft walls on the shop-built bases, but the wall module jig builds 14 ft modules. What height is each wall in the hangar, and where does each go?",
+   "prompt": "The cheatsheet says to add 10 ft walls, but the hangar wall module jig builds 14 ft modules. Where in the hangar does each wall height go?",
    "state": "open",
    "why": "Both heights appear and neither slide says where it is used."
   }
@@ -62,7 +64,7 @@
   },
   {
    "field": "what",
-   "id": "s-335a74a861",
+   "id": "s-38d4e3db45",
    "sources": [
     {
      "quote": "Building layout retained from the native side-bays plan: 48×160ft, center32×160ft, twenty8×16ft side bays.",
@@ -72,21 +74,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The hangar is a 48 by 160 ft building made of a 32 by 160 ft center with twenty 8 by 16 ft side bays."
-  },
-  {
-   "field": "best_source",
-   "id": "s-aabac0cf25",
-   "sources": [
-    {
-     "quote": "Hangar tilt-up construction",
-     "sha256": "77ef176bac5a545ffa4a022b90e83d2afcde56228be08d888dc8a6f23fc3a2b3",
-     "title": "Iconic Hangar",
-     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Hangar"
-    }
-   ],
-   "status": "sourced",
-   "text": "The Iconic Hangar wiki page is a list of slide links in the Build Cheatsheets deck, including hangar tilt-up construction."
+   "text": "The building layout is 48 by 160 ft: a 32 by 160 ft center with twenty 8 by 16 ft side bays."
   },
   {
    "field": "variants",
@@ -118,17 +106,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-6fcd829109",
+   "id": "s-650fefca82",
    "sources": [
     {
-     "quote": "Build 8x16 bases, trusses, walls 10’ in shop\nInstall bases on ground, fix with augers all way down to ground\nAdd 10’walls\nSpan 32’ Trusses",
+     "quote": "Build 8x16 bases, trusses, walls 10’ in shop\nInstall bases on ground, fix with augers all way down to ground\nAdd 10’walls\nSpan 32’ Trusses\nAdd overhang trusses. Decide on 2, 4, 6’ overhang\nHangar Build Cheatsheet",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "The build cheatsheet starts with 8x16 bases, trusses and walls built in the shop, then bases are augered to the ground and the 32 ft trusses are spanned."
+   "text": "The hangar build cheatsheet order is: build 8x16 bases, trusses and 10 ft walls in the shop; install the bases on the ground, fixed with augers; add the 10 ft walls; span the 32 ft trusses; add overhang trusses (2, 4 or 6 ft overhang still to decide)."
   },
   {
    "field": "tools",
@@ -146,7 +134,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-a63129befb",
+   "id": "s-6c7095d151",
    "sources": [
     {
      "quote": "Attach cross modules at a Tee orientation. [3] 3” screws + nail off",
@@ -156,95 +144,95 @@
     }
    ],
    "status": "sourced",
-   "text": "Tilt-up sections are assembled with cross modules attached in a tee orientation using three 3 inch screws and nails."
+   "text": "Cross modules are attached at a tee orientation with three 3 inch screws, then nailed off."
   },
   {
    "field": "mistakes",
-   "id": "s-9ca1ec61aa",
+   "id": "s-6a7ec695fc",
    "sources": [
     {
-     "quote": "Pokayoke blocking must be used to facilitate location",
+     "quote": "Tilt up 16’ sections with tees\nTilt up 36’ sections if reinforced\nPokayoke blocking must be used to facilitate location",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "Poka-yoke location blocking is used so tilt-up sections land in the right place."
+   "text": "Sections are tilted up 16 ft long with tees, or 36 ft if reinforced, and poka-yoke blocking must be used to help locate them."
   },
   {
    "field": "tools",
-   "id": "s-ca4dbd0103",
+   "id": "s-667c10df7b",
    "sources": [
     {
-     "quote": "Lay 6 members - 5 minutes.",
+     "quote": "14’ Wall Module 1 Person Build Time Calculation\nLay 6 members - 5 minutes.",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "On the hangar wall module jig, laying out the 6 members takes a single person 5 minutes."
+   "text": "For one person building a 14 ft wall module, laying the 6 members takes 5 minutes."
   },
   {
    "field": "joints",
-   "id": "s-a44cd2317a",
+   "id": "s-94d7a9d0f7",
    "sources": [
     {
-     "quote": "Nail all ends rapid fire with [3] 3” nails each",
+     "quote": "Hangar - 14’ Wall Module Jig\nLay 1 end in place, punch down\n\nLay 14’ members\n\nLay 2nd end in place\n\nNail all ends rapid fire with [3] 3” nails each",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "On the hangar wall module jig, ends are nailed with three 3 inch nails each."
+   "text": "On the hangar 14 ft wall module jig, all ends are nailed rapid fire with three 3 inch nails each."
   },
   {
    "field": "joints",
-   "id": "s-e7aa213392",
+   "id": "s-00972c37cb",
    "sources": [
     {
-     "quote": "Nail off with 2-⅜” nails with 6” schedule on edges and 12” in the field",
+     "quote": "Cut off end of OSB. Use cutoff for next module.\n\nNail off with 2-⅜” nails with 6” schedule on edges and 12” in the field",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "OSB on the hangar wall module is nailed with 2-3/8 inch nails at a 6 inch schedule on edges and 12 inch in the field."
+   "text": "After the end of the OSB is cut off, the wall module is nailed off with 2-3/8 inch nails at a 6 inch schedule on edges and 12 inch in the field."
   },
   {
    "field": "function",
-   "id": "s-a5d36a314e",
+   "id": "s-e1e032d18a",
    "sources": [
     {
-     "quote": "Conclusion: no gaps more than 5 feet long under wall.",
+     "quote": "25 psf is snow, so until snow, we can double the span to 5 feet before proper structural filler grout.\nConclusion: no gaps more than 5 feet long under wall.",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "Wall bottoms must have ground contact with no gap longer than 5 feet under a wall."
+   "text": "Until snow load arrives, the unsupported span under a wall can be doubled to 5 feet before structural filler grout goes in, so no gap under a wall may be more than 5 feet long."
   },
   {
    "field": "mistakes",
-   "id": "s-bf5ca2d163",
+   "id": "s-5feb78d7ff",
    "sources": [
     {
-     "quote": "Shims can be inserted any time prior to roof loading (50 psf)",
+     "quote": "No gaps under teh wall more than this. Use treated ply shims. \nShims can be inserted any time prior to roof loading (50 psf)",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "Gaps under walls are filled with treated ply shims, which can go in any time before roof loading."
+   "text": "Treated ply shims are used under the wall, and they can be inserted any time before roof loading (50 psf)."
   },
   {
    "field": "parameters",
-   "id": "s-7e906863b1",
+   "id": "s-13eb0070a3",
    "sources": [
     {
      "quote": "Concept: hangar has 2 rows. Each row is level. Both don’t have to be on the same plane.",
@@ -254,21 +242,21 @@
     }
    ],
    "status": "sourced",
-   "text": "The hangar is built as two rows that are each level but need not be on the same plane."
+   "text": "The hangar has two rows; each row is level, but both do not have to be on the same plane."
   },
   {
    "field": "checks",
-   "id": "s-80e1e1b32a",
+   "id": "s-ce695d72da",
    "sources": [
     {
-     "quote": "Check # screws  on top plate per truss. Minimum for is 1200 lb per truss along entire 60’ truss - 12 screws, 24  nails.",
+     "quote": "Hurricane Tiedowns\n\nCheck # screws  on top plate per truss. Minimum for is 1200 lb per truss along entire 60’ truss - 12 screws, 24  nails.",
      "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
      "title": "Build Cheatsheets - Hangar + RLF",
      "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
     }
    ],
    "status": "sourced",
-   "text": "Each truss needs at least 1200 lb of tie-down on the top plate, given as 12 screws and 24 nails."
+   "text": "For hurricane tie-downs, check the number of screws on the top plate per truss: the minimum is 1200 lb per truss along the entire 60 ft truss, 12 screws and 24 nails."
   },
   {
    "field": "materials",
@@ -300,5 +288,5 @@
   }
  ],
  "title": "Hangar",
- "updated": "2026-12-20T21:02:05+00:00"
+ "updated": "2026-12-20T21:28:08+00:00"
 }

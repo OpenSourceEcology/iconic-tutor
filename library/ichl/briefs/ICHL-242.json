@@ -7,13 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-7112de62c7"
+    "s-146bb755fc"
    ],
    "field": "what",
-   "id": "q-2316ea4571",
+   "id": "q-33cceeefba",
    "kind": "confirm",
    "options": [],
-   "prompt": "This page is mostly about mixing slab concrete, with one line about a bagged self-leveling underlayment at $1/sf. Is self-leveling concrete in our houses the bagged underlayment, or the poured mix?",
+   "prompt": "The page lists a bagged self-leveling concrete underlayment at $1/sf. Is the self-leveling concrete in our houses that bagged underlayment, or a poured mix?",
    "state": "open",
    "why": "The cost, thickness and tools depend on which one it is."
   },
@@ -46,17 +46,17 @@
   },
   {
    "field": "materials",
-   "id": "s-7112de62c7",
+   "id": "s-146bb755fc",
    "sources": [
     {
-     "quote": "*$1/sf [https://www.homedepot.com/p/Rapid-Set-50-lb-CTS-Indoor-Outdoor-Self-Leveling-Concrete-Underlayment",
+     "quote": "*$1/sf [https://www.homedepot.com/p/Rapid-Set-50-lb-CTS-Indoor-Outdoor-Self-Leveling-Concrete-Underlayment-186010050/204414391#overlay] on pavers",
      "sha256": "94a26e1885b154c87294d250230ad4e86941c009d14d4ac1af5ce5f03c139c1f",
      "title": "Self-Leveling Concrete",
      "url": "https://wiki.opensourceecology.org/wiki/Self-Leveling_Concrete"
     }
    ],
    "status": "sourced",
-   "text": "A Rapid Set 50 lb CTS indoor/outdoor self-leveling concrete underlayment is listed at about $1/sf, on pavers."
+   "text": "The page lists $1/sf, linking a Rapid Set 50 lb CTS indoor-outdoor self-leveling concrete underlayment, with the note on pavers."
   },
   {
    "field": "materials",
@@ -74,7 +74,7 @@
   },
   {
    "field": "materials",
-   "id": "s-82210a86e9",
+   "id": "s-2f6eca654d",
    "sources": [
     {
      "quote": "5 bags Portland per yard of concrete.",
@@ -84,14 +84,14 @@
     }
    ],
    "status": "sourced",
-   "text": "Mixing your own takes 5 bags of Portland cement per yard of concrete."
+   "text": "The page notes 5 bags of Portland per yard of concrete."
   },
   {
    "field": "tools",
    "id": "s-75ef7fefaa",
    "sources": [
     {
-     "quote": "Throughput is the same - Mudmixer mixes a yard an hour",
+     "quote": "The Automatic Version of the $200 [[Steele Mixer]]=\n*Throughput is the same - Mudmixer mixes a yard an hour",
      "sha256": "ef18b1dd1a81fbadbf8961d6ccf535cc14cdbe49bbaa8c30edc41cf9bf1fb4f6",
      "title": "Mudmixer",
      "url": "https://wiki.opensourceecology.org/wiki/Mudmixer"
@@ -119,7 +119,7 @@
    "id": "s-4b7628c9cb",
    "sources": [
     {
-     "quote": "Does a yard an hour, about 40 bags of 80 lb.",
+     "quote": "SpecMix - [https://www.specmix.com/d2w-workhorse/]. Does a yard an hour, about 40 bags of 80 lb.",
      "sha256": "ef18b1dd1a81fbadbf8961d6ccf535cc14cdbe49bbaa8c30edc41cf9bf1fb4f6",
      "title": "Mudmixer",
      "url": "https://wiki.opensourceecology.org/wiki/Mudmixer"
@@ -127,22 +127,8 @@
    ],
    "status": "sourced",
    "text": "The SpecMix does a yard an hour, about 40 bags of 80 lb."
-  },
-  {
-   "field": "parameters",
-   "id": "s-142883208c",
-   "sources": [
-    {
-     "quote": "Probably not. Official word is M20+.",
-     "sha256": "94a26e1885b154c87294d250230ad4e86941c009d14d4ac1af5ce5f03c139c1f",
-     "title": "Self-Leveling Concrete",
-     "url": "https://wiki.opensourceecology.org/wiki/Self-Leveling_Concrete"
-    }
-   ],
-   "status": "sourced",
-   "text": "The page says official guidance for a house slab is M20 or better."
   }
  ],
  "title": "Self-Leveling Concrete",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

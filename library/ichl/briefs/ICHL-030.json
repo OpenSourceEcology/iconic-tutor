@@ -6,19 +6,6 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [
-    "s-15d32ddef1",
-    "s-3de6558229"
-   ],
-   "field": "dimensions",
-   "id": "q-7d41695783",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "The roof drawing says 4 inches of insulation, but the Seed Eco-Home 4 roof was built with 5 inches (1.5, 1.5 and 2). Which thickness is the standard?",
-   "state": "open",
-   "why": "Thickness sets the screw length and the top band height."
-  },
-  {
    "about": [],
    "field": "joints",
    "id": "q-ab7a0913b3",
@@ -30,14 +17,14 @@
   },
   {
    "about": [
-    "s-af4edbb401",
-    "s-cce6372960"
+    "s-acbacd89a7",
+    "s-fd6dd02611"
    ],
    "field": "function",
-   "id": "q-9bc944b601",
+   "id": "q-be3b21d25c",
    "kind": "confirm",
    "options": [],
-   "prompt": "The sources call this EPS foam in one place and rigid insulation in another. Is it EPS, and what R-value per inch?",
+   "prompt": "The wiki calls the roof insulation EPS solid foam and the build slide calls it rigid insulation. Is it EPS, and what R-value per inch?",
    "state": "open",
    "why": "Needed for the bill of materials and the thermal requirement."
   }
@@ -60,7 +47,7 @@
   },
   {
    "field": "best_source",
-   "id": "s-af4edbb401",
+   "id": "s-acbacd89a7",
    "sources": [
     {
      "quote": "Staggered insulation pattern for EPS solid foam insulation",
@@ -70,11 +57,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The wiki Roof Insulation page links the staggered insulation pattern for EPS solid foam in the SEH 4 Build Doc Part 1."
+   "text": "The Roof Insulation page links a build doc slide on the staggered insulation pattern for EPS solid foam insulation."
   },
   {
    "field": "parts",
-   "id": "s-cce6372960",
+   "id": "s-fd6dd02611",
    "sources": [
     {
      "quote": "Rigid Insulation - 1.5+1.5+2 = 5”",
@@ -84,7 +71,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The roof insulation is rigid foam in three layers of 1.5 in, 1.5 in and 2 in, 5 in total."
+   "text": "Rigid insulation is listed as 1.5 plus 1.5 plus 2, for 5 inches."
   },
   {
    "field": "joints",
@@ -102,7 +89,7 @@
   },
   {
    "field": "dimensions",
-   "id": "s-3de6558229",
+   "id": "s-92ffd2acd7",
    "sources": [
     {
      "quote": "Note insulation is 4”. We have 5”. We can lower the top band to keep same proportionality.",
@@ -112,23 +99,23 @@
     }
    ],
    "status": "sourced",
-   "text": "The CAD showed 4 in of roof insulation but the build has 5 in, so the top band was lowered to keep the same proportions."
+   "text": "A note says insulation is 4 inches but we have 5 inches, and that the top band can be lowered to keep the same proportionality."
   },
   {
    "field": "sequence",
-   "id": "s-67b403647f",
+   "id": "s-1867f0d574",
    "sources": [
     {
-     "quote": "Nail off  top 2 feet from roof. Put on House Wrap",
+     "quote": "Proposed Rooftop Workflow\nWork Flow Considerations\nNail off  everything. \nSeam tape everything.\nNail off  top 2 feet from roof. Put on House Wrap\nPut on insulation and EPDM",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "On the roof, the top 2 feet are nailed off and house wrap goes on, then insulation and EPDM."
+   "text": "A proposed rooftop workflow says to nail off the top 2 feet from the roof, put on house wrap, then put on insulation and EPDM."
   }
  ],
  "title": "Roof Insulation",
- "updated": "2026-12-20T21:02:05+00:00"
+ "updated": "2026-12-20T21:28:07+00:00"
 }

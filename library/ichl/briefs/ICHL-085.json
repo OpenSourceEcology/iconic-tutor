@@ -8,13 +8,13 @@
   {
    "about": [
     "s-4334726e17",
-    "s-f615bbdb4b"
+    "s-2538d5770c"
    ],
    "field": "dimensions",
-   "id": "q-87724a7dbd",
+   "id": "q-bc87f2b25d",
    "kind": "conflict",
    "options": [],
-   "prompt": "One slide sizes the box at 12.5 gallons (about 1.7 cu ft), another at 1.2 cu ft per box. What is the inside volume we build?",
+   "prompt": "One slide says 12.5 gallon window boxes; the planting calculation gives 1.2 cu ft per box. Which volume should new boxes hold?",
    "state": "open",
    "why": "Volume sets the box size and the 200 lb load."
   },
@@ -31,10 +31,10 @@
   {
    "about": [],
    "field": "parts",
-   "id": "q-33db8f99d8",
+   "id": "q-7b7de01a94",
    "kind": "gap",
    "options": [],
-   "prompt": "How many of each board does one box use? The materials list gives 12, 1 and 4 beside the boards without saying what they count.",
+   "prompt": "How many of each board does one box use?",
    "state": "open",
    "why": "The parts list needs counts."
   }
@@ -54,34 +54,6 @@
    ],
    "status": "sourced",
    "text": "Exterior accessory assembly. Scope: Defines window-mounted/adjacent planter box geometry, supports, drainage, and facade connection. Boundary: excludes window structural frame and landscape planting beyond the box."
-  },
-  {
-   "field": "best_source",
-   "id": "s-d8ec7c05c6",
-   "sources": [
-    {
-     "quote": "Cheatsheet [https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
-     "sha256": "c67db6f175395aaff296e965de21b2752d423ab5b3dd591d2ff75d99dd59cc76",
-     "title": "Window Boxes",
-     "url": "https://wiki.opensourceecology.org/wiki/Window_Boxes"
-    }
-   ],
-   "status": "sourced",
-   "text": "The window boxes page links the cheatsheet in Build 6."
-  },
-  {
-   "field": "best_source",
-   "id": "s-783f49fd99",
-   "sources": [
-    {
-     "quote": "Planting - [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
-     "sha256": "c67db6f175395aaff296e965de21b2752d423ab5b3dd591d2ff75d99dd59cc76",
-     "title": "Window Boxes",
-     "url": "https://wiki.opensourceecology.org/wiki/Window_Boxes"
-    }
-   ],
-   "status": "sourced",
-   "text": "The window boxes page links the planting slides in Build 7."
   },
   {
    "field": "parts",
@@ -127,17 +99,17 @@
   },
   {
    "field": "materials",
-   "id": "s-8a7c2ab9c0",
+   "id": "s-cf263add36",
    "sources": [
     {
-     "quote": "Australian Timber Oil - Jarrah Brown",
+     "quote": "WINDOW BOXES\n2 x 8 x 12' Ground Contact Green Pressure Treated Lumber\nBottom of window boxes\nAustralian Timber Oil - Jarrah Brown",
      "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
      "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
      "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
     }
    ],
    "status": "sourced",
-   "text": "The boxes are finished with Australian Timber Oil in Jarrah Brown."
+   "text": "The window box lumber list pairs the boards with Australian Timber Oil in Jarrah Brown."
   },
   {
    "field": "dimensions",
@@ -155,21 +127,21 @@
   },
   {
    "field": "dimensions",
-   "id": "s-f615bbdb4b",
+   "id": "s-2538d5770c",
    "sources": [
     {
-     "quote": "1.2 cu ft/box - need 5 cu ft",
+     "quote": "Window Boxes\nHowto\n\nDrill holes on bottom - [3] ½” holes in bottom\nFor light weight, add styrofoam at bottom\nLine with plastic to save planter; fabric to minimize silt flow; Fill with lightweight, coarse soil\nPlant sedum\n\nCalculations:\n1.2 cu ft/box - need 5 cu ft",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Planting calculation: 1.2 cu ft per box, 5 cu ft needed."
+   "text": "The window boxes calculation gives 1.2 cu ft per box, and 5 cu ft needed."
   },
   {
    "field": "function",
-   "id": "s-e045823323",
+   "id": "s-f746ecc36a",
    "sources": [
     {
      "quote": "Weight about 10 lb per gallon. Plan for 200 lb planter weight when full",
@@ -179,7 +151,7 @@
     }
    ],
    "status": "sourced",
-   "text": "A full box weighs about 10 lb per gallon; plan for 200 lb."
+   "text": "Weight is about 10 lb per gallon; plan for 200 lb planter weight when full."
   },
   {
    "field": "joints",
@@ -211,7 +183,7 @@
   },
   {
    "field": "sequence",
-   "id": "s-1a1a6c3974",
+   "id": "s-d287865999",
    "sources": [
     {
      "quote": "Drill holes on bottom - [3] ½” holes in bottom",
@@ -221,7 +193,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Drill three 1/2 inch drain holes in the bottom of the box."
+   "text": "Drill three 1/2 inch holes in the bottom."
   },
   {
    "field": "variants",
@@ -239,5 +211,5 @@
   }
  ],
  "title": "Window Boxes",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

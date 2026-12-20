@@ -7,14 +7,15 @@
  "questions": [
   {
    "about": [
-    "s-03e08a43f1",
-    "s-213f1c8ea7"
+    "s-403f30be39",
+    "s-213f1c8ea7",
+    "s-9927f0e5dd"
    ],
    "field": "sequence",
-   "id": "q-59a956a73f",
+   "id": "q-d11232322a",
    "kind": "confirm",
    "options": [],
-   "prompt": "The Build 3 first floor tub steps are labeled concept only and simplified by two parts. Do the steps match what you build today?",
+   "prompt": "The slide with these tub drain steps is marked concept only and simplified by 2 parts. Do the steps match what you build today?",
    "state": "open",
    "why": "The slide is marked concept only."
   },
@@ -47,17 +48,17 @@
   },
   {
    "field": "best_source",
-   "id": "s-2a4ebe748c",
+   "id": "s-73e386d006",
    "sources": [
     {
-     "quote": "First floor tub drain",
+     "quote": "=Work Docs=\n*First floor tub drain [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g251b8087080_0_191",
      "sha256": "c6753e806835708a04a4040fdff42083b2fa7599bf8867adf21113581947e28a",
      "title": "First Floor Bath Tub Drain",
      "url": "https://wiki.opensourceecology.org/wiki/First_Floor_Bath_Tub_Drain"
     }
    ],
    "status": "sourced",
-   "text": "The Build 3 and Build 4 decks both carry the first floor tub drain slide."
+   "text": "Under Work Docs, the First Floor Bath Tub Drain page links a slide for the first floor tub drain."
   },
   {
    "field": "neighbors",
@@ -89,17 +90,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-03e08a43f1",
+   "id": "s-403f30be39",
    "sources": [
     {
-     "quote": "Clean out drain pit, and expose toilet flange",
+     "quote": "Plumbing Assy 1: Shower 1 \n\nInstructions:\nClean out drain pit, and expose toilet flange",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "Clean out the drain pit and expose the toilet flange before starting."
+   "text": "The instructions for Plumbing Assembly 1, Shower 1, start with cleaning out the drain pit and exposing the toilet flange."
   },
   {
    "field": "sequence",
@@ -145,21 +146,21 @@
   },
   {
    "field": "dimensions",
-   "id": "s-9d9b2f6bcd",
+   "id": "s-9927f0e5dd",
    "sources": [
     {
-     "quote": "Break out the toilet frange first. 23” right + 19” back from main drain.",
+     "quote": "Concept only\nSimplified by 2 parts\nBreak out the toilet frange first. 23” right + 19” back from main drain.",
      "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
      "title": "Build 3",
      "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
     }
    ],
    "status": "sourced",
-   "text": "The toilet flange is broken out first, 23 inches right and 19 inches back from the main drain."
+   "text": "The slide, marked concept only and simplified by 2 parts, says to break out the toilet flange first, and gives 23 inches right and 19 inches back from the main drain."
   },
   {
    "field": "dimensions",
-   "id": "s-82d20a3c2a",
+   "id": "s-d607bae799",
    "sources": [
     {
      "quote": "Most drains are 2” except for 1.5” tub drains",
@@ -169,9 +170,9 @@
     }
    ],
    "status": "sourced",
-   "text": "Tub drains are 1.5 inch."
+   "text": "Most drains are 2 inch, except tub drains, which are 1.5 inch."
   }
  ],
  "title": "First Floor Bath Tub Drain",
- "updated": "2026-12-20T21:02:12+00:00"
+ "updated": "2026-12-20T21:28:15+00:00"
 }

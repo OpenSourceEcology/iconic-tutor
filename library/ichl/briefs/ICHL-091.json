@@ -7,24 +7,13 @@
  "questions": [
   {
    "about": [
-    "s-ff3d871e3c",
-    "s-a44dae137e"
+    "s-e7f9dcd373"
    ],
-   "field": "parts",
-   "id": "q-ee24445b46",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "The earlier plan uses 2.5 inch conduit from the utility spec, and the later build uses 3 inch Schedule 80 with a 2.5 to 3 inch expander. Which size do we document?",
-   "state": "open",
-   "why": "Sets the conduit, fittings and meter riser on the bill of materials."
-  },
-  {
-   "about": [],
    "field": "dimensions",
-   "id": "q-f9be48c119",
+   "id": "q-159a55c2d6",
    "kind": "gap",
    "options": [],
-   "prompt": "How far should the trench run past the pole elbow, and how high above ground does the pole end rise?",
+   "prompt": "A 6 inch stub is glued to the last elbow at the pole. How high above ground should the conduit end at the pole?",
    "state": "open",
    "why": "The pole end is described only as a 6 inch stub."
   }
@@ -75,21 +64,21 @@
   },
   {
    "field": "parts",
-   "id": "s-95a8834c79",
+   "id": "s-36b5c705ad",
    "sources": [
     {
-     "quote": "46” - or length such that Expander is 3” underground.",
+     "quote": "46” - or length such that Expander is 3” underground.\n3” Schedule 80 \nMeter Riser",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "The meter riser is 46 inches, or a length that leaves the expander 3 inches underground."
+   "text": "The 3 inch Schedule 80 meter riser is 46 inches, or a length such that the expander is 3 inches underground."
   },
   {
    "field": "parts",
-   "id": "s-30dea768eb",
+   "id": "s-e7f9dcd373",
    "sources": [
     {
      "quote": "Glue 6” stub to last elbow at pole",
@@ -99,11 +88,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The pole end has a 6 inch stub glued to the last elbow."
+   "text": "A 6 inch stub is glued to the last elbow at the pole."
   },
   {
    "field": "joints",
-   "id": "s-c29be84617",
+   "id": "s-323ac08144",
    "sources": [
     {
      "quote": "Add the 3” conduit clamp 14” below meter base, same height as other clamps.",
@@ -113,11 +102,11 @@
     }
    ],
    "status": "sourced",
-   "text": "A conduit clamp goes 14 inches below the meter base, at the same height as the other clamps."
+   "text": "The 3 inch conduit clamp goes 14 inches below the meter base, at the same height as the other clamps."
   },
   {
    "field": "parts",
-   "id": "s-01a9c8dce6",
+   "id": "s-083f856a1a",
    "sources": [
     {
      "quote": "Straighten ground wire, send through 50” of conduit, glue conduit at fitting, attach conduit mounting clamp at 14” below meter base",
@@ -127,25 +116,25 @@
     }
    ],
    "status": "sourced",
-   "text": "The ground wire runs through 50 inches of conduit, glued at the fitting, with a clamp 14 inches below the meter base."
+   "text": "The ground wire is sent through 50 inches of conduit, glued at the fitting, with a mounting clamp 14 inches below the meter base."
   },
   {
    "field": "sequence",
-   "id": "s-d89010714c",
+   "id": "s-e9d56d9d51",
    "sources": [
     {
-     "quote": "Send fish tape through the meter base, ending it at pole end.",
+     "quote": "Fish Tape. Send fish tape through the meter base, ending it at pole end. Leave the fish tape in the meter base enclosure, and put duct tape on other end so end doesn’t get clogged.",
      "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
      "title": "Build 5",
      "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
     }
    ],
    "status": "sourced",
-   "text": "A fish tape is run through the meter base to the pole end and the pole end is taped to avoid clogging."
+   "text": "A fish tape is sent through the meter base to the pole end and left in the meter base enclosure, with duct tape on the other end so it doesn't get clogged."
   },
   {
    "field": "function",
-   "id": "s-ff3d871e3c",
+   "id": "s-ed5b9a6881",
    "sources": [
     {
      "quote": "Ameren specs calls for 2-1/2\" conduit.  Ameren will pull in 3/0-1/0-3/0 UG Service cable",
@@ -155,11 +144,11 @@
     }
    ],
    "status": "sourced",
-   "text": "The Ameren spec calls for 2-1/2 inch conduit, and Ameren pulls in its own service cable."
+   "text": "The Ameren spec calls for 2-1/2 inch conduit, and Ameren will pull in 3/0-1/0-3/0 underground service cable."
   },
   {
    "field": "materials",
-   "id": "s-a44dae137e",
+   "id": "s-68e6fef18c",
    "sources": [
     {
      "quote": "3” system can be sourced locally in big box stores, 2.5” system cannot",
@@ -169,9 +158,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The 3 inch system can be bought at big box stores, and the 2.5 inch system cannot."
+   "text": "The 3 inch system can be sourced locally in big box stores, and the 2.5 inch system cannot."
   }
  ],
  "title": "Trenching And Conduit",
- "updated": "2026-12-20T21:02:09+00:00"
+ "updated": "2026-12-20T21:28:12+00:00"
 }

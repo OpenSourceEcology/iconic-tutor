@@ -7,25 +7,15 @@
  "questions": [
   {
    "about": [
-    "s-0d55b4accd"
+    "s-e0340e4032"
    ],
    "field": "what",
-   "id": "q-5669a56ab4",
+   "id": "q-02ac4ce770",
    "kind": "confirm",
    "options": [],
-   "prompt": "The polycarbonate page is written for a greenhouse. Which of marine vinyl, acrylic or polycarbonate goes in the house windows and doors?",
+   "prompt": "The Glazing page lists marine vinyl, acrylic and polycarbonate. Which one do we use, and where?",
    "state": "open",
    "why": "The glazing page lists all three with no choice."
-  },
-  {
-   "about": [],
-   "field": "materials",
-   "id": "q-538c444351",
-   "kind": "confirm",
-   "options": [],
-   "prompt": "The acrylic page says 1/32 inch polycarbonate in 4x8 sheets costs about $70. Is that thickness right?",
-   "state": "open",
-   "why": "Greenhouse sheet is normally much thicker."
   }
  ],
  "registry_revision": 339153,
@@ -46,73 +36,59 @@
   },
   {
    "field": "variants",
-   "id": "s-0d55b4accd",
+   "id": "s-e0340e4032",
    "sources": [
     {
-     "quote": "*[[Marine Vinyl]].\n*[[Acrylic]]\n*[[Polycarbonate]]",
+     "quote": "=Options=\n*[[Marine Vinyl]].\n*[[Acrylic]]\n*[[Polycarbonate]]",
      "sha256": "d1350f94f4e2272bc508874e8ef97db06900e249ac948eb21df7a3525068869b",
      "title": "Glazing",
      "url": "https://wiki.opensourceecology.org/wiki/Glazing"
     }
    ],
    "status": "sourced",
-   "text": "Three glazing options are listed: marine vinyl, acrylic and polycarbonate."
-  },
-  {
-   "field": "best_source",
-   "id": "s-d79afcb238",
-   "sources": [
-    {
-     "quote": "https://www.marinevinylfabric.com/products/clear-marine-vinyl",
-     "sha256": "56b5c931df15690952e6a13289e034b57148791611c18bcc0fe3e7dd0984aec6",
-     "title": "Marine Vinyl",
-     "url": "https://wiki.opensourceecology.org/wiki/Marine_Vinyl"
-    }
-   ],
-   "status": "sourced",
-   "text": "The marine vinyl page is only a supplier link."
+   "text": "The Glazing page lists three options: marine vinyl, acrylic and polycarbonate."
   },
   {
    "field": "function",
-   "id": "s-1e71b88353",
+   "id": "s-6cec05f71a",
    "sources": [
     {
-     "quote": "1.5 for twin wall, 6 mm, and 1.7 for 8 mm, compared to 1 for glass. R=3 for five-wall polycarbonate.",
+     "quote": "=R Value=\n*1.5 for twin wall, 6 mm, and 1.7 for 8 mm, compared to 1 for glass. R=3 for five-wall polycarbonate.",
      "sha256": "c6ae10b134dc4ff2d3167ca5e81403991242b8e2caedd5f16832919efe0df828",
      "title": "Polycarbonate",
      "url": "https://wiki.opensourceecology.org/wiki/Polycarbonate"
     }
    ],
    "status": "sourced",
-   "text": "Twin wall polycarbonate is R 1.5 at 6 mm and R 1.7 at 8 mm, against 1 for glass."
+   "text": "The R value of twin wall polycarbonate is 1.5 at 6 mm and 1.7 at 8 mm, compared to 1 for glass; five-wall polycarbonate is R 3."
   },
   {
    "field": "why",
-   "id": "s-c19fea00f8",
+   "id": "s-845eb6df9b",
    "sources": [
     {
-     "quote": "it is more cost effective to do 2 layers of double wall polycarbonate than a single five-wall system",
+     "quote": "Since Double wall polycarbonate is $1.5/sf (R=1.5) and five-wall (R=3) is $5/sf, it is more cost effective to do 2 layers of double wall polycarbonate than a single five-wall system",
      "sha256": "c6ae10b134dc4ff2d3167ca5e81403991242b8e2caedd5f16832919efe0df828",
      "title": "Polycarbonate",
      "url": "https://wiki.opensourceecology.org/wiki/Polycarbonate"
     }
    ],
    "status": "sourced",
-   "text": "Two layers of double wall polycarbonate are preferred over one five-wall sheet for cost."
+   "text": "With double wall polycarbonate at $1.5/sf (R 1.5) and five-wall (R 3) at $5/sf, 2 layers of double wall are more cost effective than a single five-wall system."
   },
   {
    "field": "materials",
-   "id": "s-3667e7467e",
+   "id": "s-53dfde24ce",
    "sources": [
     {
-     "quote": "Standard is 6 mm, $1.50/sf, 8 mm = $1.92, 10 mm = $2.29.",
+     "quote": "*Regal Plastic - [http://www.regalplastic.com/polycarbonate/multiwall/plasic-sheet]\n:*They carry 35 mm plastic - [http://www.regalplastic.com/polycarbonate/multiwall/sheet/62535mm48tgcl]\n:*Standard is 6 mm, $1.50/sf, 8 mm = $1.92, 10 mm = $2.29.",
      "sha256": "c6ae10b134dc4ff2d3167ca5e81403991242b8e2caedd5f16832919efe0df828",
      "title": "Polycarbonate",
      "url": "https://wiki.opensourceecology.org/wiki/Polycarbonate"
     }
    ],
    "status": "sourced",
-   "text": "Standard multiwall is 6 mm at $1.50/sf, 8 mm at $1.92 and 10 mm at $2.29 from Regal Plastic."
+   "text": "From Regal Plastic, standard multiwall is 6 mm at $1.50/sf, 8 mm at $1.92 and 10 mm at $2.29."
   },
   {
    "field": "parts",
@@ -130,7 +106,7 @@
   },
   {
    "field": "materials",
-   "id": "s-8124ee3fb6",
+   "id": "s-d3b17713dd",
    "sources": [
     {
      "quote": "Menards 3 sf, 0.08 - $3/sf",
@@ -140,7 +116,7 @@
     }
    ],
    "status": "sourced",
-   "text": "Menards lists 0.08 acrylic at $3/sf."
+   "text": "Menards acrylic, 3 sf at 0.08 thickness, is $3/sf."
   },
   {
    "field": "materials",
@@ -158,5 +134,5 @@
   }
  ],
  "title": "Glazing",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:22+00:00"
 }

@@ -7,15 +7,15 @@
  "questions": [
   {
    "about": [
-    "s-94ea198088",
+    "s-316618e0b1",
     "s-268538dd9c",
-    "s-2feb95e357"
+    "s-205c0a22f5"
    ],
    "field": "sequence",
-   "id": "q-6565d22f84",
+   "id": "q-6a62c1e376",
    "kind": "confirm",
    "options": [],
-   "prompt": "The envelope order (nail off, tape OSB seams, house wrap, roof insulation, foundation base, trim, siding) comes from Seed Eco-Home 4. Is that still the order?",
+   "prompt": "The build process list goes roof insulation, foundation base, exterior trim, then siding, with house wrap on at the top before the roof. Is that still the envelope order?",
    "state": "open",
    "why": "Becomes the build order for the whole envelope."
   },
@@ -47,32 +47,18 @@
    "text": "Envelope process / integration. Scope: Defines the coordinated sequence and continuity principles for insulation, air/water control layers, openings, siding, and trim. Boundary: excludes individual component schemas where they can be referenced separately."
   },
   {
-   "field": "best_source",
-   "id": "s-4d8dfbf255",
-   "sources": [
-    {
-     "quote": "From roof to siding",
-     "sha256": "dddcdad1ef31d94d21ae67001f91654f81743c06847ade47902cc8044134b84d",
-     "title": "Envelope Process",
-     "url": "https://wiki.opensourceecology.org/wiki/Envelope_Process"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki Envelope Process page points to a roof-to-siding slide in SEH 4 Build Doc Part 1."
-  },
-  {
    "field": "sequence",
-   "id": "s-94ea198088",
+   "id": "s-316618e0b1",
    "sources": [
     {
-     "quote": "Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.",
+     "quote": "Roof Insulation - insulation stapler. See above link.\nFoundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.\nExterior Trim - \nSiding -big job. Requires scaffolding.",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "Foundation base work (insulation, vinyl flashing, starter strip) comes before vinyl siding."
+   "text": "The build process list goes roof insulation, then foundation base (insulation, vinyl flashing, starter strip, which gets the house ready for vinyl), then exterior trim, then siding."
   },
   {
    "field": "sequence",
@@ -90,33 +76,33 @@
   },
   {
    "field": "sequence",
-   "id": "s-2feb95e357",
+   "id": "s-205c0a22f5",
    "sources": [
     {
-     "quote": "But - house wrap must be on by then at the top.",
+     "quote": "Roof is priority before sides? It should be:\nInsulation - screwed in with 6” screws and taped with red tape.\nEPDM - with termination bar and water stop behind\n16’ runners for PV protect the EPDM from wind.\nBut - house wrap must be on by then at the top.\nTop must be nailed off.",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "House wrap has to be on at the top before the roof insulation and EPDM go on."
+   "text": "When the roof (insulation, EPDM, PV runners) is done before the sides, the house wrap must be on at the top by then, and the top must be nailed off."
   },
   {
    "field": "why",
-   "id": "s-c7bb8f327d",
+   "id": "s-c3e611d80f",
    "sources": [
     {
-     "quote": "If we do the roof, we protect from rain. That is important.",
+     "quote": "If we do the roof, we protect from rain. That is important.\nRoof is priority before sides? It should be:",
      "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
      "title": "SEH 4 Build Doc Part 1",
      "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
     }
    ],
    "status": "sourced",
-   "text": "The roof is done before the sides to keep rain out."
+   "text": "Doing the roof protects from rain, so the roof should be the priority before the sides."
   }
  ],
  "title": "Envelope Process",
- "updated": "2026-12-20T21:02:08+00:00"
+ "updated": "2026-12-20T21:28:11+00:00"
 }

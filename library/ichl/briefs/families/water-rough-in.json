@@ -19,12 +19,15 @@
  "parking_lot": [],
  "questions": [
   {
-   "about": [],
+   "about": [
+    "s-21a8b4f892",
+    "s-1d3dcbad9d"
+   ],
    "field": "joints",
-   "id": "q-e3b4baf54f",
+   "id": "q-0e91fe3027",
    "kind": "gap",
    "options": [],
-   "prompt": "The family description says crimped or clamped, but every deck shows push-fit Sharkbite fittings. Do we crimp or clamp PEX anywhere, or is it all push-fit?",
+   "prompt": "The sources show Sharkbite push-fit fittings on PEX. Do we crimp or clamp PEX anywhere, or is it all push-fit?",
    "state": "open",
    "why": "Decides which tools and fittings the family lists."
   }
@@ -47,21 +50,21 @@
   },
   {
    "field": "why",
-   "id": "s-ed6d058eb4",
+   "id": "s-21a8b4f892",
    "sources": [
     {
-     "quote": "Uses Sharkbite quick connect for rapid assembly, and PEX tubing for flexibility",
+     "quote": "Provides water source to the outside water hose, kitchen, and bathroom\nRequirements:\nUses Sharkbite quick connect for rapid assembly, and PEX tubing for flexibility",
      "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
      "title": "Seed Eco-Home Design Guide",
      "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
     }
    ],
    "status": "sourced",
-   "text": "The water system uses Sharkbite quick-connect fittings for fast assembly and PEX tubing for flexibility."
+   "text": "A module that provides water to the outside hose, kitchen and bathroom is required to use Sharkbite quick connect for rapid assembly and PEX tubing for flexibility."
   },
   {
    "field": "tools",
-   "id": "s-c78e3daf82",
+   "id": "s-7c7e87322c",
    "sources": [
     {
      "quote": "Build PEX assemblies. 1 hr from cheatsheets + parts. Do while picking parts.",
@@ -71,11 +74,11 @@
     }
    ],
    "status": "sourced",
-   "text": "PEX assemblies are built ahead of time in about 1 hour from cheatsheets and parts, while picking parts."
+   "text": "Build PEX assemblies: 1 hr from cheatsheets and parts, done while picking parts."
   },
   {
    "field": "tools",
-   "id": "s-4041f32c86",
+   "id": "s-3111d7e64f",
    "sources": [
     {
      "quote": "Sharkbite removal tool PEX cutters PEX deburr",
@@ -85,7 +88,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The tool list for water includes a Sharkbite removal tool, PEX cutters and a PEX deburring tool."
+   "text": "A tool list includes a Sharkbite removal tool, PEX cutters and a PEX deburr tool."
   },
   {
    "field": "joints",
@@ -103,7 +106,7 @@
   },
   {
    "field": "joints",
-   "id": "s-26d23bf06e",
+   "id": "s-a6dadc7bc2",
    "sources": [
     {
      "quote": "Clamp 24” away, so pex can be pulled 8” inside cavity wall",
@@ -113,65 +116,65 @@
     }
    ],
    "status": "sourced",
-   "text": "Clamp the water line 24 inches from where it enters the wall so it can be pulled 8 inches inside the cavity."
+   "text": "Clamp 24 inches away, so the PEX can be pulled 8 inches inside the cavity wall."
   },
   {
    "field": "parameters",
-   "id": "s-a40145fda2",
+   "id": "s-849cf42bf9",
    "sources": [
     {
-     "quote": "IRC is silent on PEX to heaters, UPC doesn’t allow, needs the 18”.",
+     "quote": "P relief not needed in tankless. PEX can’t be within 18” of heater. IRC is silent on PEX to heaters, UPC doesn’t allow, needs the 18”.",
      "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
      "title": "Build 8 - Cabinets + Stairs + Floor",
      "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
     }
    ],
    "status": "sourced",
-   "text": "PEX must stay at least 18 inches from a tankless heater under UPC; IRC is silent on it."
+   "text": "In the tankless heater notes, PEX can't be within 18 inches of the heater: IRC is silent on PEX to heaters, UPC doesn't allow it and needs the 18 inches."
   },
   {
    "field": "parts",
-   "id": "s-9cf29b00f3",
+   "id": "s-a800620125",
    "sources": [
     {
-     "quote": "PEX hanger clamps, ½” & ¾”",
+     "quote": "PEX pipe, ½”&¾”\nPEX hanger clamps, ½” & ¾”",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "Supply pipe is PEX in 1/2 inch and 3/4 inch sizes with matching hanger clamps."
+   "text": "The parts list has PEX pipe in 1/2 inch and 3/4 inch, and PEX hanger clamps in 1/2 inch and 3/4 inch."
   },
   {
    "field": "mistakes",
-   "id": "s-72c0d68a4f",
+   "id": "s-1d3dcbad9d",
    "sources": [
     {
-     "quote": "Gentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
+     "quote": "Shower: straight + elbow\nEscutcheons work with push-fit fittings\nGentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Push-fit fittings need gentle wrenching; tape the brass finish with electrical tape to protect it."
+   "text": "At the shower, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape."
   },
   {
    "field": "mistakes",
-   "id": "s-a0ddc67339",
+   "id": "s-e61ff7dbe6",
    "sources": [
     {
-     "quote": "Make sure there are no nails sticking out anywhere close to the tubing.",
+     "quote": "Make sure there are no nails sticking out anywhere close to the tubing. Route the tubing so the slack moves in a controlled, predictable way (no binding upon pulling",
      "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
      "title": "Build 7 - Utility Wall",
      "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
     }
    ],
    "status": "sourced",
-   "text": "Keep nails away from the tubing so slack moves in a controlled way when pulled."
+   "text": "Make sure no nails stick out close to the tubing, and route the tubing so the slack moves in a controlled, predictable way with no binding when pulled."
   }
  ],
  "title": "Domestic water rough-in (PEX)",
- "updated": "2026-12-20T21:02:03+00:00"
+ "updated": "2026-12-20T21:28:05+00:00"
 }

@@ -17,15 +17,15 @@
   },
   {
    "about": [
-    "s-b224592089"
+    "s-a3da8027c4"
    ],
    "field": "neighbors",
-   "id": "q-b40a1af109",
+   "id": "q-3d35a28e03",
    "kind": "confirm",
    "options": [],
-   "prompt": "Is the washer on the same 12/2/2 run as the dishwasher, or on its own circuit?",
+   "prompt": "A Build 7 note says the dishwasher and washer are on 12/2/2. Do they share one circuit, or does the washer get its own?",
    "state": "open",
-   "why": "Build 7 says they share one run, which the circuit list in other decks may not show."
+   "why": "The note does not say whether they share a circuit."
   }
  ],
  "registry_revision": 339153,
@@ -45,20 +45,6 @@
    "text": "Appliance. Scope: Defines clothes-washer envelope, placement, leveling, water/drain/power interfaces, service clearances, and restraint if needed. Boundary: excludes rough utility-system design and appliance internal mechanisms."
   },
   {
-   "field": "best_source",
-   "id": "s-b6ab633d54",
-   "sources": [
-    {
-     "quote": "SH4 Washer pictures",
-     "sha256": "b7b5b518d19d697efd8036c841ce0c7e35f08d2687e707456474cb560722428e",
-     "title": "Washer",
-     "url": "https://wiki.opensourceecology.org/wiki/Washer"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page points to SH4 washer pictures and a work doc, which is the Build 7 - Utility Wall deck."
-  },
-  {
    "field": "neighbors",
    "id": "s-646d70762b",
    "sources": [
@@ -74,35 +60,35 @@
   },
   {
    "field": "dimensions",
-   "id": "s-11e67feebb",
+   "id": "s-80cfbf9675",
    "sources": [
     {
-     "quote": "Trailing edge 1.25” inset from module edge",
+     "quote": "Washer \nTrailing edge 1.25” inset from module edge",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The washer box trailing edge is inset 1.25 inches from the module edge."
+   "text": "A Build 4 note under Washer says the trailing edge is inset 1.25 inches from the module edge."
   },
   {
    "field": "checks",
-   "id": "s-cc400eb1be",
+   "id": "s-c21aa0f25d",
    "sources": [
     {
-     "quote": "GFCI is used if outlet is used to service washer area, not just washer.",
+     "quote": "Washer outlet-  use  a GFCI even through codes don’t require it for a washer. GFCI is used if outlet is used to service washer area, not just washer.",
      "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
      "title": "Build 4",
      "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
     }
    ],
    "status": "sourced",
-   "text": "The washer outlet is a GFCI even though code does not require one, so that it also serves the washer area."
+   "text": "The washer outlet uses a GFCI even though codes don't require it for a washer; a GFCI is used if the outlet serves the washer area, not just the washer."
   },
   {
    "field": "neighbors",
-   "id": "s-023c594d42",
+   "id": "s-a63915f71f",
    "sources": [
     {
      "quote": "Bottom shelf clears the washer water supply and power outlet.",
@@ -112,7 +98,7 @@
     }
    ],
    "status": "sourced",
-   "text": "The bottom closet shelf must clear the washer water supply and power outlet."
+   "text": "The bottom shelf clears the washer water supply and power outlet."
   },
   {
    "field": "mistakes",
@@ -130,7 +116,7 @@
   },
   {
    "field": "parts",
-   "id": "s-b224592089",
+   "id": "s-a3da8027c4",
    "sources": [
     {
      "quote": "Dishwasher + washer is on 12/2/2",
@@ -140,9 +126,9 @@
     }
    ],
    "status": "sourced",
-   "text": "The dishwasher and washer are on one 12/2/2 run."
+   "text": "A Build 7 note says the dishwasher and washer are on 12/2/2."
   }
  ],
  "title": "Washer",
- "updated": "2026-12-20T21:02:19+00:00"
+ "updated": "2026-12-20T21:28:21+00:00"
 }

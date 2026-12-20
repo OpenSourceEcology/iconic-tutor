@@ -7,36 +7,38 @@
  "questions": [
   {
    "about": [
-    "s-7e13649dab",
-    "s-fdf8187998"
+    "s-0fda7abd75",
+    "s-7610082222"
    ],
    "field": "neighbors",
-   "id": "q-6e4b32219a",
+   "id": "q-107f9c53a6",
    "kind": "conflict",
    "options": [],
-   "prompt": "The wiki says outlets go above the channel and the channel is only an access cover. The 8 foot drywall slides put the outlet box inside the channel. Which one do we build?",
+   "prompt": "The wiki says the standard is outlets above the channel, with the channel only an access cover. The 8 foot drywall case builds the outlet box into the channel in favorable jurisdictions. Which should new builds use, or do both stand?",
    "state": "open",
    "why": "It decides the channel depth and where the drywall is notched."
   },
   {
-   "about": [],
+   "about": [
+    "s-ff3f535944"
+   ],
    "field": "dimensions",
-   "id": "q-3e83de0d90",
+   "id": "q-ebfde3f64b",
    "kind": "gap",
    "options": [],
-   "prompt": "The drywall slides leave the corner cases empty, with only 'check all possible corner cases'. How does the channel and drywall meet at interior and exterior corners?",
+   "prompt": "Apart from notching the channel so wires pass, how do the channel and drywall meet at interior and exterior corners?",
    "state": "open",
    "why": ""
   },
   {
    "about": [
-    "s-3fa6a5aa58"
+    "s-1cfbdd1181"
    ],
    "field": "dimensions",
-   "id": "q-4de7055a2f",
+   "id": "q-7604bcace4",
    "kind": "confirm",
    "options": [],
-   "prompt": "The channel is said to protect the bottom 2 inches of drywall. Is 2 inches the real height of the channel, or is it more like 3 to 4?",
+   "prompt": "The channel protects the bottom 2 inches of drywall, and covering 3 to 4 inches is more robust. Which do we build to?",
    "state": "open",
    "why": "The channel height sets the blocking and the baseboard height."
   }
@@ -58,34 +60,6 @@
    "text": "Interior finish / service-access assembly. Scope: Defines drywall integration with the intentionally accessible utility-channel zone and its boundaries. Boundary: interfaces with concealed rough electrical/plumbing systems and unrelated wall finishes. The utility channel may be located anywhere, including high mounted as in workshops, or baseboard mounted in homes. interfaces with surface mounted or recessed receptacles and devices."
   },
   {
-   "field": "best_source",
-   "id": "s-9d6e115bf3",
-   "sources": [
-    {
-     "quote": "Utility channel trim with beadboard",
-     "sha256": "2cdf8432007111b59af4103c2c61762f6269dbf456bc18de355fc32306c96b72",
-     "title": "31 Drywall + Utility Channel",
-     "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
-    }
-   ],
-   "status": "sourced",
-   "text": "The wiki page links the 'Utility channel trim with beadboard' slide for how the channel meets the finish."
-  },
-  {
-   "field": "variants",
-   "id": "s-3b41e1732d",
-   "sources": [
-    {
-     "quote": "Iconic Drywall - 8’ case",
-     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
-     "title": "Iconic Drywall",
-     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
-    }
-   ],
-   "status": "sourced",
-   "text": "There is an 8 ft wall case for drywall with utility channel."
-  },
-  {
    "field": "variants",
    "id": "s-ca3094dd80",
    "sources": [
@@ -101,17 +75,17 @@
   },
   {
    "field": "dimensions",
-   "id": "s-3fa6a5aa58",
+   "id": "s-1cfbdd1181",
    "sources": [
     {
-     "quote": "Channel protects bottom 2”, and more robust if 3-4” are covered.",
+     "quote": "Walls - unsupported edge at bottom can exist - if protected by a utility channel. Channel protects bottom 2”, and more robust if 3-4” are covered.",
      "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
      "title": "Iconic Drywall",
      "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
     }
    ],
    "status": "sourced",
-   "text": "Where the bottom edge of a wall is unsupported, the channel protects the bottom 2 inches, and covering 3 to 4 inches is more robust."
+   "text": "On walls, an unsupported bottom drywall edge can exist if a utility channel protects it; the channel protects the bottom 2 inches, and it is more robust if 3 to 4 inches are covered."
   },
   {
    "field": "dimensions",
@@ -143,7 +117,7 @@
   },
   {
    "field": "parts",
-   "id": "s-fe3b693ed7",
+   "id": "s-52c32dc778",
    "sources": [
     {
      "quote": "4”x5.5” Tab (made of 1x6 lumber) on back side connects sections",
@@ -153,25 +127,25 @@
     }
    ],
    "status": "sourced",
-   "text": "Sections of pre-built channel are joined on the back by a 4 by 5.5 inch tab made of 1x6."
+   "text": "A 4 by 5.5 inch tab, made of 1x6 lumber, on the back side connects sections."
   },
   {
    "field": "neighbors",
-   "id": "s-7e13649dab",
+   "id": "s-0fda7abd75",
    "sources": [
     {
-     "quote": "The standard procedure for outlets is to put them above the utility channel, such that a new utility channel design, simply an access cover.",
+     "quote": "For drywall, we are migrating to recessed outlets so that we can cover drywall and then cut out electrical boxes with magnetic location. The standard procedure for outlets is to put them above the utility channel, such that a new utility channel design, simply an access cover.",
      "sha256": "2cdf8432007111b59af4103c2c61762f6269dbf456bc18de355fc32306c96b72",
      "title": "31 Drywall + Utility Channel",
      "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
     }
    ],
    "status": "sourced",
-   "text": "The standard procedure is to put outlets above the utility channel, making the channel simply an access cover."
+   "text": "For drywall, OSE is migrating to recessed outlets, with boxes cut out after the drywall is up using magnetic location; the standard procedure is to put outlets above the utility channel, so the channel is simply an access cover."
   },
   {
    "field": "neighbors",
-   "id": "s-fdf8187998",
+   "id": "s-7610082222",
    "sources": [
     {
      "quote": "Outlet box is installed right in the utility channel in the 8’ wall case to create a modular utility channel with outlets built right in favorable jurisdictions",
@@ -181,7 +155,7 @@
     }
    ],
    "status": "sourced",
-   "text": "In the 8 ft wall case the outlet box is installed right in the channel to make a modular channel with outlets built in."
+   "text": "In the 8 ft wall case the outlet box is installed right in the utility channel, to make a modular channel with outlets built in, in favorable jurisdictions."
   },
   {
    "field": "sequence",
@@ -199,17 +173,17 @@
   },
   {
    "field": "sequence",
-   "id": "s-aebaed4ded",
+   "id": "s-8ebf7fd6d9",
    "sources": [
     {
-     "quote": "Use ‘successive overlap’ method - going clockwise, each section locks in the next section such that one section for each channel can be pulled off",
+     "quote": "Build channel in long sections\nConnect straight runs with a tab\nUse ‘successive overlap’ method - going clockwise, each section locks in the next section such that one section for each channel can be pulled off",
      "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
      "title": "Iconic Drywall",
      "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
     }
    ],
    "status": "sourced",
-   "text": "Pre-built channel is made in long sections, joined on straight runs with a tab, and each section locks in the next going clockwise so one section can be pulled off."
+   "text": "Channel is built in long sections, straight runs are connected with a tab, and with 'successive overlap' each section locks in the next going clockwise, so one section for each channel can be pulled off."
   },
   {
    "field": "mistakes",
@@ -227,5 +201,5 @@
   }
  ],
  "title": "Drywall + Utility Channel",
- "updated": "2026-12-20T21:02:15+00:00"
+ "updated": "2026-12-20T21:28:18+00:00"
 }
