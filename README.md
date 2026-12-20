@@ -27,6 +27,8 @@ The [Slides workbench](http://127.0.0.1:8766/slide-icons.html) reads a public Sl
 
 Open the [hosted workshop](https://ose-tutor.goodancestor.com/coach.html) or the [reviewer desk](https://ose-tutor.goodancestor.com/review.html) with your pilot invitation. [Builder and reviewer handoff](docs/workshop-handoff.md)
 
+If you have built a module, the [module interview](https://ose-tutor.goodancestor.com/extract.html) asks what the wiki does not already say about it, one question at a time, by voice or keyboard. Each answer is kept in your words and becomes the starting point for whoever documents that module. [How the interview works](docs/expert-interview.md)
+
 Start with the [OSE module tutor](https://opensourceecology.github.io/iconic-tutor/coach.html). Follow one wall from source evidence through all eleven schemas to a wiki handoff. The public walkthrough runs in a browser. A [hosted workshop](docs/coach-workshop.md) or [personal Studio](http://127.0.0.1:8766/coach.html) adds conversation, confirmed edits and real CAD generation.
 
 For a single wiki contribution, open the [wall fastening question](https://opensourceecology.github.io/iconic-tutor/contribute.html?task=wall-fastening) or the [window opening question](https://opensourceecology.github.io/iconic-tutor/contribute.html?task=window-opening). Compare the evidence, prepare a proposed answer or an open question, and copy a draft for the module discussion. [Contributor pilot and review exercise](docs/wiki-contribution-pilot.md)

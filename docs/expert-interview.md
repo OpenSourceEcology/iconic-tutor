@@ -1,6 +1,6 @@
 # Expert interviews for module briefs
 
-A module brief records what is known about one housing module: what it is, its pieces, dimensions, joints, build order and the rest of the facts a contributor needs before starting its drawings and instructions. Every statement in it carries its source: a quoted wiki revision, or the words of a named person on a date.
+A module brief records what is known about one housing module: what it is, its pieces, dimensions, joints, build order and the rest of the facts a contributor needs before starting its drawings and instructions. Every statement in it carries its source: the exact words quoted from a wiki page or build deck, or the words of a named person on a date.
 
 The interview fills the brief from the people who built the houses. It asks only what the wiki does not already say, in order of what blocks contributors most.
 
@@ -29,7 +29,7 @@ Each answer is kept word for word, with the name of the signed-in person and the
 
 A statement has one of three standings:
 
-- **Sourced**: quoted from a wiki page or document, with a link to the exact revision.
+- **Sourced**: quoted from a wiki page or build deck, with a link to it. The quote was checked word for word against the text that was read, and a statement may not give a number its quote does not.
 - **Expert**: said by a reviewer such as the designer of the module.
 - **Draft**: said by a contributor. It waits for a reviewer, who confirms it, corrects it or withdraws it.
 
