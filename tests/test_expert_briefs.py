@@ -120,8 +120,15 @@ def test_retract_is_for_reviewers_or_the_speaker():
     assert err.value.status == 403
     with pytest.raises(author.RequestError) as err:
         call("POST", "/api/briefs/ICHL-015/retract", {"version": 1, "statement_id": mine},
-             reviewer=False, label="Builder Two")
+             reviewer=False, label="Builder Two", account="two")
     assert err.value.status == 403
+    # The same display name on another account is still another person.
+    with pytest.raises(author.RequestError) as err:
+        call("POST", "/api/briefs/ICHL-015/retract", {"version": 1, "statement_id": mine},
+             reviewer=False, label="Builder One", account="impostor")
+    assert err.value.status == 403
+    assert view(reviewer=False, label="Builder One", account="impostor")["yours"] == []
+    assert state["yours"] == [mine]
     state = call("POST", "/api/briefs/ICHL-015/retract", {"version": 1, "statement_id": mine, "reason": "Wrong module."},
                  reviewer=False, label="Builder One")
     assert next(s for s in state["brief"]["statements"] if s["id"] == mine)["retracted"] is True

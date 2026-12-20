@@ -16,6 +16,8 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS expert_briefs (
  key TEXT NOT NULL, version INTEGER NOT NULL, recorded_at TEXT NOT NULL, account TEXT NOT NULL,
  label TEXT NOT NULL, action TEXT NOT NULL, state TEXT NOT NULL, PRIMARY KEY(key, version));
+CREATE TABLE IF NOT EXISTS expert_brief_speakers (
+ key TEXT NOT NULL, statement TEXT NOT NULL, account TEXT NOT NULL, PRIMARY KEY(key, statement));
 """
 ROUTE = re.compile(r"/api/briefs/([^/]+)(?:/(answer|set-aside|retract|import|export))?")
 NUMBER = re.compile(r"\d+(?:[./]\d+)?")
@@ -155,14 +157,20 @@ def catalog(db):
     return out
 
 
-def view(brief, family, version, reviewer, label, model_json):
+def spoken(db, key, account):
+    """The statements this account recorded. A display name is not an identity: two people can share one."""
+    return [row[0] for row in db.execute(
+        "SELECT statement FROM expert_brief_speakers WHERE key=? AND account=? ORDER BY statement", (key, account))]
+
+
+def view(db, brief, family, version, account, reviewer, label, model_json):
     return {"key": brief["key"], "version": version, "brief": brief, "family": family,
             "queue": module_brief.queue(brief, family), "coverage": module_brief.coverage(brief, family),
             "by_field": module_brief.by_field(brief, family), "can_confirm": reviewer, "name": label,
-            "model": model_ready(model_json)}
+            "yours": spoken(db, brief["key"], account), "model": model_ready(model_json)}
 
 
-def store(db, brief, version, account, label, action):
+def store(db, brief, version, account, label, action, said=()):
     problems = module_brief.validate(brief)
     if problems:
         raise author.RequestError("The brief could not be stored: " + problems[0], 500)
@@ -170,6 +178,8 @@ def store(db, brief, version, account, label, action):
         with db:
             db.execute("INSERT INTO expert_briefs VALUES(?,?,?,?,?,?,?)",
                        (brief["key"], version, author.timestamp(), account, label, action, author.encoded(brief)))
+            db.executemany("INSERT OR IGNORE INTO expert_brief_speakers VALUES(?,?,?)",
+                           [(brief["key"], statement, account) for statement in said])
     except sqlite3.IntegrityError as exc:
         raise author.RequestError("The brief changed. Reload and try again.", 409) from exc
     return version
@@ -242,7 +252,7 @@ def dispatch(db, method, path, query, body, account, reviewer, label, model_json
     brief, family, version = current(db, key)
     if method == "GET":
         if action is None:
-            return view(brief, family, version, reviewer, label, model_json)
+            return view(db, brief, family, version, account, reviewer, label, model_json)
         if action != "export":
             raise author.RequestError("Unknown brief action.", 404)
         kind = (parse_qs(query or "").get("format") or ["json"])[0]
@@ -258,6 +268,7 @@ def dispatch(db, method, path, query, body, account, reviewer, label, model_json
     if body.get("version") != version:
         raise author.RequestError("The brief changed. Reload and try again.", 409)
     extra = {}
+    had = {row["id"] for row in brief["statements"]}
     if action == "answer":
         question_id = author.short_text(body.get("question_id"), 64, "Question")
         text = author.short_text(body.get("text"), ANSWER_LIMIT, "Answer")
@@ -285,7 +296,7 @@ def dispatch(db, method, path, query, body, account, reviewer, label, model_json
         row = next((s for s in brief["statements"] if s["id"] == statement_id), None)
         if row is None:
             raise author.RequestError("That statement is not in this brief.", 404)
-        if not reviewer and row.get("by") != label:
+        if not reviewer and statement_id not in spoken(db, key, account):
             raise author.RequestError("Only a reviewer or the person who said it can withdraw this.", 403)
         module_brief.retract(brief, statement_id, label, note(body, "reason"))
     elif action == "import":
@@ -297,8 +308,9 @@ def dispatch(db, method, path, query, body, account, reviewer, label, model_json
         applied = packets.apply_answers(brief, parsed, by=label, expert=reviewer, family=family)
         extra = {"problems": [*parsed.get("problems", []), *(applied or {}).get("problems", [])],
                  "imported": {k: v for k, v in (applied or {}).items() if k != "problems"}}
-    version = store(db, brief, version + 1, account, label, action)
-    return {**view(brief, family, version, reviewer, label, model_json), **extra}
+    said = [row["id"] for row in brief["statements"] if row["id"] not in had]
+    version = store(db, brief, version + 1, account, label, action, said)
+    return {**view(db, brief, family, version, account, reviewer, label, model_json), **extra}
 
 
 def packet_module():

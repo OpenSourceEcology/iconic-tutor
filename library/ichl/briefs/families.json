@@ -1,0 +1,514 @@
+{
+ "status": "proposed",
+ "generated": "2026-12-20T20:46:35+00:00",
+ "families": [
+  {
+   "key": "family:light-frame-panel",
+   "title": "Light-frame panels, platforms and trusses",
+   "why": "Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
+   "members": [
+    "ICHL-015",
+    "ICHL-016",
+    "ICHL-017",
+    "ICHL-018",
+    "ICHL-019",
+    "ICHL-020",
+    "ICHL-021",
+    "ICHL-023",
+    "ICHL-024",
+    "ICHL-025",
+    "ICHL-026",
+    "ICHL-027",
+    "ICHL-028",
+    "ICHL-068",
+    "ICHL-069",
+    "ICHL-070",
+    "ICHL-237",
+    "ICHL-239",
+    "ICHL-240",
+    "ICHL-245",
+    "ICHL-267",
+    "ICHL-268",
+    "ICHL-269",
+    "ICHL-272",
+    "ICHL-276",
+    "ICHL-279",
+    "ICHL-285",
+    "ICHL-291",
+    "ICHL-302"
+   ]
+  },
+  {
+   "key": "family:sill-plates-and-connectors",
+   "title": "Sill plates, plates, blocking and connectors",
+   "why": "Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors.",
+   "members": [
+    "ICHL-241",
+    "ICHL-246",
+    "ICHL-250",
+    "ICHL-251",
+    "ICHL-252",
+    "ICHL-258",
+    "ICHL-259",
+    "ICHL-261",
+    "ICHL-262",
+    "ICHL-263",
+    "ICHL-264",
+    "ICHL-265",
+    "ICHL-266",
+    "ICHL-277",
+    "ICHL-292",
+    "ICHL-295"
+   ]
+  },
+  {
+   "key": "family:module-installation",
+   "title": "Setting and fastening modules",
+   "why": "Lifting prefabricated panels into place, clamping, plumbing and squaring them, then nailing them off, using the same lift equipment and fastening schedule each time.",
+   "members": [
+    "ICHL-043",
+    "ICHL-044",
+    "ICHL-049",
+    "ICHL-253",
+    "ICHL-254",
+    "ICHL-255",
+    "ICHL-256",
+    "ICHL-257"
+   ]
+  },
+  {
+   "key": "family:stairs",
+   "title": "Stairs",
+   "why": "Stringers, treads, landings and rails laid out from the same rise/run rules and cut from dimensional lumber.",
+   "members": [
+    "ICHL-022",
+    "ICHL-197",
+    "ICHL-198",
+    "ICHL-199",
+    "ICHL-260"
+   ]
+  },
+  {
+   "key": "family:foundation-concrete",
+   "title": "Slab foundation and concrete work",
+   "why": "Forms, subgrade, frost-protected footer, insulation, pour, finishing, relief cuts and form removal for the slab, sharing concrete mixing, placement and layout methods.",
+   "members": [
+    "ICHL-004",
+    "ICHL-005",
+    "ICHL-006",
+    "ICHL-007",
+    "ICHL-008",
+    "ICHL-053",
+    "ICHL-066",
+    "ICHL-136",
+    "ICHL-247",
+    "ICHL-248",
+    "ICHL-249",
+    "ICHL-271",
+    "ICHL-297"
+   ]
+  },
+  {
+   "key": "family:trenching-sitework",
+   "title": "Site plan, grading and trenching",
+   "why": "Earthwork laid out from the site plan: grading and utility trenches dug to depth and grade with bedding and backfill, whatever pipe or conduit goes in them.",
+   "members": [
+    "ICHL-001",
+    "ICHL-002",
+    "ICHL-009",
+    "ICHL-010",
+    "ICHL-013",
+    "ICHL-052",
+    "ICHL-091",
+    "ICHL-124"
+   ]
+  },
+  {
+   "key": "family:sewer-service",
+   "title": "Sewer service",
+   "why": "The building sewer from the house exit to the city main: pipe, cleanout, pump vault and the tap, built with the same PVC solvent-weld and slope rules.",
+   "members": [
+    "ICHL-014",
+    "ICHL-122",
+    "ICHL-123",
+    "ICHL-125",
+    "ICHL-126"
+   ]
+  },
+  {
+   "key": "family:water-service-entry",
+   "title": "Water service entry",
+   "why": "City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements.",
+   "members": [
+    "ICHL-011",
+    "ICHL-106",
+    "ICHL-108",
+    "ICHL-109",
+    "ICHL-110"
+   ]
+  },
+  {
+   "key": "family:water-rough-in",
+   "title": "Domestic water rough-in (PEX)",
+   "why": "PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test.",
+   "members": [
+    "ICHL-107",
+    "ICHL-111",
+    "ICHL-112",
+    "ICHL-113",
+    "ICHL-114",
+    "ICHL-115",
+    "ICHL-116",
+    "ICHL-117",
+    "ICHL-118",
+    "ICHL-121",
+    "ICHL-192",
+    "ICHL-193"
+   ]
+  },
+  {
+   "key": "family:dwv-drains",
+   "title": "Drain, waste and vent (PVC)",
+   "why": "PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
+   "members": [
+    "ICHL-003",
+    "ICHL-127",
+    "ICHL-129",
+    "ICHL-130",
+    "ICHL-131",
+    "ICHL-132",
+    "ICHL-133",
+    "ICHL-134",
+    "ICHL-135",
+    "ICHL-137",
+    "ICHL-138",
+    "ICHL-139",
+    "ICHL-140",
+    "ICHL-141",
+    "ICHL-187",
+    "ICHL-190",
+    "ICHL-191"
+   ]
+  },
+  {
+   "key": "family:bath-fixtures-and-accessories",
+   "title": "Bathroom fixtures, trim and accessories",
+   "why": "Setting manufactured bathroom fixtures and accessories (tub-shower, toilet, trim, hooks, dispensers, mirror) onto prepared rough-ins and blocking with screws and sealant.",
+   "members": [
+    "ICHL-119",
+    "ICHL-120",
+    "ICHL-128",
+    "ICHL-220",
+    "ICHL-221",
+    "ICHL-222",
+    "ICHL-223",
+    "ICHL-224",
+    "ICHL-225"
+   ]
+  },
+  {
+   "key": "family:appliances-and-water-heaters",
+   "title": "Appliances and water heaters",
+   "why": "Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
+   "members": [
+    "ICHL-226",
+    "ICHL-227",
+    "ICHL-228",
+    "ICHL-229",
+    "ICHL-230",
+    "ICHL-231",
+    "ICHL-232",
+    "ICHL-233",
+    "ICHL-234",
+    "ICHL-235"
+   ]
+  },
+  {
+   "key": "family:electrical-service",
+   "title": "Electrical service, power center and grounding",
+   "why": "Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code.",
+   "members": [
+    "ICHL-012",
+    "ICHL-089",
+    "ICHL-090",
+    "ICHL-092",
+    "ICHL-093",
+    "ICHL-094",
+    "ICHL-100",
+    "ICHL-101",
+    "ICHL-102",
+    "ICHL-104",
+    "ICHL-293"
+   ]
+  },
+  {
+   "key": "family:electrical-rough-in",
+   "title": "Electrical rough-in",
+   "why": "Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules.",
+   "members": [
+    "ICHL-045",
+    "ICHL-095",
+    "ICHL-096",
+    "ICHL-097",
+    "ICHL-098",
+    "ICHL-099",
+    "ICHL-103",
+    "ICHL-105",
+    "ICHL-275"
+   ]
+  },
+  {
+   "key": "family:electrical-finish-and-lighting",
+   "title": "Electrical finish, lighting and controls",
+   "why": "Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps.",
+   "members": [
+    "ICHL-201",
+    "ICHL-209",
+    "ICHL-210",
+    "ICHL-211",
+    "ICHL-212",
+    "ICHL-213",
+    "ICHL-214",
+    "ICHL-215",
+    "ICHL-216",
+    "ICHL-217",
+    "ICHL-218"
+   ]
+  },
+  {
+   "key": "family:pv-system",
+   "title": "PV array and power conversion",
+   "why": "Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
+   "members": [
+    "ICHL-074",
+    "ICHL-075",
+    "ICHL-142",
+    "ICHL-143",
+    "ICHL-144",
+    "ICHL-145",
+    "ICHL-146",
+    "ICHL-147",
+    "ICHL-148",
+    "ICHL-149",
+    "ICHL-150"
+   ]
+  },
+  {
+   "key": "family:hvac-ventilation",
+   "title": "Heat pump and ventilation",
+   "why": "Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances.",
+   "members": [
+    "ICHL-151",
+    "ICHL-152",
+    "ICHL-153",
+    "ICHL-154",
+    "ICHL-155",
+    "ICHL-156",
+    "ICHL-157"
+   ]
+  },
+  {
+   "key": "family:roof-membrane-and-edge",
+   "title": "Roof membrane, edge and ballast",
+   "why": "Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details.",
+   "members": [
+    "ICHL-067",
+    "ICHL-076",
+    "ICHL-077",
+    "ICHL-278",
+    "ICHL-282",
+    "ICHL-283",
+    "ICHL-284",
+    "ICHL-287",
+    "ICHL-288",
+    "ICHL-289"
+   ]
+  },
+  {
+   "key": "family:gutters",
+   "title": "Gutters and downspouts",
+   "why": "Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building.",
+   "members": [
+    "ICHL-071",
+    "ICHL-072",
+    "ICHL-073"
+   ]
+  },
+  {
+   "key": "family:envelope-insulation-wrap",
+   "title": "Insulation and air/weather barrier",
+   "why": "Insulation fill and boxes plus housewrap and tape that make the thermal and air layer over the framing.",
+   "members": [
+    "ICHL-030",
+    "ICHL-078",
+    "ICHL-079",
+    "ICHL-080",
+    "ICHL-270"
+   ]
+  },
+  {
+   "key": "family:siding-and-exterior-trim",
+   "title": "Siding and exterior trim",
+   "why": "Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules.",
+   "members": [
+    "ICHL-082",
+    "ICHL-083",
+    "ICHL-084",
+    "ICHL-086",
+    "ICHL-088",
+    "ICHL-273",
+    "ICHL-274",
+    "ICHL-280",
+    "ICHL-281",
+    "ICHL-286",
+    "ICHL-299",
+    "ICHL-300"
+   ]
+  },
+  {
+   "key": "family:doors-and-glazing",
+   "title": "Doors, windows and glazing",
+   "why": "Prehung or purchased doors, windows and garage doors set into framed openings, shimmed, fastened and sealed, with their hardware.",
+   "members": [
+    "ICHL-081",
+    "ICHL-171",
+    "ICHL-176",
+    "ICHL-177",
+    "ICHL-178",
+    "ICHL-179",
+    "ICHL-195",
+    "ICHL-207",
+    "ICHL-208",
+    "ICHL-238"
+   ]
+  },
+  {
+   "key": "family:drywall-and-interior-sheathing",
+   "title": "Drywall, beadboard and utility channel",
+   "why": "Sheet goods hung on interior framing (drywall, beadboard, firewall board) with the screwed utility-channel closure and drywall trim.",
+   "members": [
+    "ICHL-170",
+    "ICHL-174",
+    "ICHL-175",
+    "ICHL-196",
+    "ICHL-243",
+    "ICHL-294",
+    "ICHL-303"
+   ]
+  },
+  {
+   "key": "family:interior-trim-and-millwork",
+   "title": "Interior trim, cabinets and shelving",
+   "why": "Finish carpentry: cut-to-fit trim and cabinet, countertop and shelf assemblies fastened with finish nails and screws.",
+   "members": [
+    "ICHL-172",
+    "ICHL-173",
+    "ICHL-183",
+    "ICHL-185",
+    "ICHL-186",
+    "ICHL-188",
+    "ICHL-189",
+    "ICHL-194",
+    "ICHL-200"
+   ]
+  },
+  {
+   "key": "family:finishing-processes",
+   "title": "Painting and finishing processes",
+   "why": "Surface preparation, filling, sanding, caulking, masking, painting, touch-up and cleanup: shared consumables and the same quality checks.",
+   "members": [
+    "ICHL-059",
+    "ICHL-061",
+    "ICHL-062",
+    "ICHL-063",
+    "ICHL-180",
+    "ICHL-181",
+    "ICHL-182",
+    "ICHL-184",
+    "ICHL-236"
+   ]
+  },
+  {
+   "key": "family:flooring",
+   "title": "Flooring and concrete finishes",
+   "why": "Finish floor layers and their transitions, from vinyl and tile to sealed, polished or self-leveled concrete.",
+   "members": [
+    "ICHL-064",
+    "ICHL-202",
+    "ICHL-203",
+    "ICHL-204",
+    "ICHL-205",
+    "ICHL-206",
+    "ICHL-219",
+    "ICHL-242",
+    "ICHL-244",
+    "ICHL-298"
+   ]
+  },
+  {
+   "key": "family:landscape-and-hardscape",
+   "title": "Landscape, hardscape and planters",
+   "why": "Site finishes around the house: driveway, walkway, edgers, skirt, retaining walls, planting beds and boxes, and living walls.",
+   "members": [
+    "ICHL-085",
+    "ICHL-087",
+    "ICHL-158",
+    "ICHL-159",
+    "ICHL-160",
+    "ICHL-161",
+    "ICHL-162",
+    "ICHL-163",
+    "ICHL-164",
+    "ICHL-165",
+    "ICHL-166",
+    "ICHL-167",
+    "ICHL-168",
+    "ICHL-169",
+    "ICHL-290",
+    "ICHL-301"
+   ]
+  },
+  {
+   "key": "family:tools-and-jigs",
+   "title": "Construction tools, jigs and shop methods",
+   "why": "Shop aids and methods reused across modules: jigs, saw guides, sprayer, tool holders, marking and cutting.",
+   "members": [
+    "ICHL-046",
+    "ICHL-047",
+    "ICHL-050",
+    "ICHL-051",
+    "ICHL-057",
+    "ICHL-060"
+   ]
+  },
+  {
+   "key": "family:reference-registries",
+   "title": "Reference lists",
+   "why": "Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built.",
+   "members": [
+    "ICHL-039",
+    "ICHL-040",
+    "ICHL-041",
+    "ICHL-048"
+   ]
+  }
+ ],
+ "unassigned": [
+  "ICHL-029",
+  "ICHL-031",
+  "ICHL-032",
+  "ICHL-033",
+  "ICHL-034",
+  "ICHL-035",
+  "ICHL-036",
+  "ICHL-037",
+  "ICHL-038",
+  "ICHL-042",
+  "ICHL-054",
+  "ICHL-055",
+  "ICHL-056",
+  "ICHL-058",
+  "ICHL-065",
+  "ICHL-296"
+ ]
+}

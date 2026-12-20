@@ -84,7 +84,7 @@ function claim(statement, {takeBack = false} = {}) {
     if (statement.confirmed_by) foot.append(' · confirmed by ' + statement.confirmed_by);
   }
   if (statement.inherited) foot.append(' · from the family');
-  if (takeBack && !statement.inherited && (view.can_confirm || statement.by === view.name)) {
+  if (takeBack && !statement.inherited && (view.can_confirm || view.yours.includes(statement.id))) {
     const button = el('button', {type: 'button', className: 'take-back', textContent: 'Wrong'});
     button.title = 'Remove this statement';
     button.onclick = () => run(async () => {
