@@ -123,7 +123,7 @@ def packet(brief, family=None, limit=12):
                     prompt = " ".join(prompt.replace(s["text"], "").split())
             out.append("%d. [%s] %s" % (n, q["id"], prompt))
             if q["kind"] == "conflict":
-                out.append("   These statements disagree:")
+                out.append("   These sources differ:")
             elif rows:
                 out.append("   The statement to check:")
             for s in rows:

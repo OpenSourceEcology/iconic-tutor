@@ -5,7 +5,7 @@ import {consumeInvitation} from './workshop-invite.js';
 const $ = id => document.getElementById(id);
 const invitation = consumeInvitation();
 const params = new URLSearchParams(location.search);
-const KIND = {conflict: 'Sources disagree', gap: 'Not written down yet', confirm: 'Please confirm'};
+const KIND = {conflict: 'Sources differ', gap: 'Not written down yet', confirm: 'Please confirm'};
 const STREAMS = [['module', 'The module'], ['geometry', 'Parametric CAD Geometry'], ['connections', 'Connections and Connectors'],
   ['rationale', 'Semantics and Design Rationale'], ['bom', 'Bill of Materials'], ['instructions', 'Build Instructions'],
   ['drawings', 'Fabrication Drawings'], ['cheatsheet', 'Construction Cheat Sheets'], ['cuts', 'Cut Lists'],
@@ -58,7 +58,7 @@ function renderList() {
       const count = el('span', {className: 'count', textContent: cover.ready ? 'Ready' : cover.first_done + ' of ' + cover.first_total});
       count.dataset.ready = cover.ready;
       count.dataset.conflict = cover.conflicts > 0;
-      count.title = cover.conflicts ? cover.conflicts + ' point where sources disagree' : '';
+      count.title = cover.conflicts ? cover.conflicts + (cover.conflicts === 1 ? ' point' : ' points') + ' where sources differ' : '';
       const button = el('button', {type: 'button'},
         el('span', {className: 'name'}, row.title, el('span', {className: 'key', textContent: row.is_family ? row.members + ' modules' : row.key})), count);
       if (view && row.key === view.key) button.setAttribute('aria-current', 'true');
@@ -120,7 +120,7 @@ function show(next, {keepAnswer = false} = {}) {
   const missing = cover.missing_first.map(id => field(id).label.toLowerCase());
   $('meter-text').textContent = cover.ready
     ? 'Ready. The ' + cover.first_total + ' facts a contributor needs first are settled.'
-    : cover.first_done + ' of ' + cover.first_total + ' first facts settled. ' + (missing.length ? 'Still needed: ' + missing.join(', ') + '.' : 'One disagreement between sources is still open.');
+    : cover.first_done + ' of ' + cover.first_total + ' first facts settled. ' + (missing.length ? 'Still needed: ' + missing.join(', ') + '.' : 'A point where sources differ is still open.');
 
   question = view.queue.find(row => row.id === preferred) || view.queue[0] || null;
   preferred = null;
