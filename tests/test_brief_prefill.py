@@ -239,3 +239,18 @@ def test_a_statement_may_drop_a_number_but_never_add_one(env):
     assert not any("24 inches" in text for text in texts(brief))
     assert bp.unsupported_numbers("Treads are 11-1/4 inches, risers 7 1/2.", "treads 11-¼”, risers 7½") == []
     assert bp.unsupported_numbers("Rise is 7.5 inches.", "7.25” rise") == ["5"]
+
+
+def test_a_reviewer_withdraws_a_row_in_place_and_positions_do_not_move(env):
+    quote = "uses three 2x6 studs and two plates"
+    rows = ex(page("parts", "One panel uses three studs.", quote),
+              dict(page("parts", "Every panel in the house uses three studs.", quote), drop="says every; the quote is one panel"),
+              page("parts", "One panel uses two plates.", quote))
+    rows["questions"] = [{"field": "parts", "kind": "confirm", "prompt": "Two plates on every panel?", "about": [2]},
+                         {"field": "parts", "kind": "gap", "prompt": "Withdrawn.", "drop": "asked twice"}]
+    brief, report = bp.apply(rows)
+    assert (report["accepted"], report["dropped"], report["rejected"], report["questions"]) == (2, 2, [], 1)
+    assert not any("Every panel" in text for text in texts(brief))
+    kept = {s["id"]: s["text"] for s in brief["statements"]}
+    question = [q for q in brief["questions"] if q["prompt"].startswith("Two plates")][0]
+    assert [kept[i] for i in question["about"]] == ["One panel uses two plates."]

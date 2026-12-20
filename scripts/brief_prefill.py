@@ -229,6 +229,12 @@ def without_updated(brief):
     return mb.dump({k: v for k, v in brief.items() if k != "updated"})
 
 
+def dropped(row):
+    """A reviewer withdraws a row by giving it "drop": "<why>". It stays in the file, so the positions that
+    questions refer to do not move and the reason is kept; it never reaches the brief."""
+    return isinstance(row.get("drop"), str) and bool(row["drop"].strip())
+
+
 def apply(extraction, corpus_root=None, existing=None):
     """Build or update the brief for extraction["key"]. Returns (brief, report); raises BriefError if invalid."""
     key = check_extraction(extraction)
@@ -244,7 +250,7 @@ def apply(extraction, corpus_root=None, existing=None):
                              members=base.get("members", []), registry_revision=base.get("registry_revision"))
     root = corpus_dir(corpus_root)
     index = None
-    report = {"key": key, "accepted": 0, "rejected": [], "questions": 0, "questions_rejected": []}
+    report = {"key": key, "accepted": 0, "rejected": [], "questions": 0, "questions_rejected": [], "dropped": 0}
     ids = {}
 
     def reject(i, reason, field):
@@ -253,6 +259,9 @@ def apply(extraction, corpus_root=None, existing=None):
     for i, row in enumerate(extraction.get("statements", [])):
         if not isinstance(row, dict):
             reject(i, "malformed statement", None)
+            continue
+        if dropped(row):
+            report["dropped"] += 1
             continue
         field = row.get("field")
         if field not in mb.FIELDS:
@@ -321,6 +330,9 @@ def apply(extraction, corpus_root=None, existing=None):
                                                  "field": row.get("field") if isinstance(row, dict) else None})
         if not isinstance(row, dict):
             qreject("malformed question")
+            continue
+        if dropped(row):
+            report["dropped"] += 1
             continue
         if row.get("field") not in mb.FIELDS:
             qreject("unknown field")
@@ -526,8 +538,8 @@ def cmd_apply(paths, dry_run):
             continue
         if not dry_run:
             mb.save(brief, mb.BRIEFS)
-        print("%s accepted=%d rejected=%d questions=%d" % (report["key"], report["accepted"],
-                                                          len(report["rejected"]), report["questions"]))
+        print("%s accepted=%d rejected=%d questions=%d dropped=%d" % (
+            report["key"], report["accepted"], len(report["rejected"]), report["questions"], report["dropped"]))
         for row in report["rejected"]:
             print("  rejected statement %s (%s): %s" % (row["index"], row["field"], row["reason"]))
         for row in report["questions_rejected"]:
