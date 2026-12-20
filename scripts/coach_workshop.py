@@ -14,6 +14,7 @@ import threading
 from uuid import uuid4
 from urllib.parse import urlsplit
 
+import expert_briefs
 import part_note_handoff
 import part_reviews
 import studio_authoring as author
@@ -158,6 +159,13 @@ class Workshop(Handler):
             row = db.execute("""SELECT a.label,r.account reviewer FROM credit_accounts a
                                 LEFT JOIN workshop_reviewers r ON a.id=r.account WHERE a.id=?""",(account,)).fetchone()
             return part_reviews.handle(self,db,method,body,account,row["reviewer"] is not None,row["label"])
+        if path == "/api/briefs" or path.startswith("/api/briefs/"):
+            if method == "POST" and path.endswith("/answer"):
+                allowance(db, account, "brief answers", 400)
+            row = db.execute("""SELECT a.label,r.account reviewer FROM credit_accounts a
+                                LEFT JOIN workshop_reviewers r ON a.id=r.account WHERE a.id=?""",(account,)).fetchone()
+            return expert_briefs.handle(self,db,method,body,account,row["reviewer"] is not None,row["label"],
+                                        model_json=model_json)
         if BOARD.fullmatch(path) or REVIEWS.fullmatch(path):
             if body and body.get("project_id") is not None and not owner(db,account,body["project_id"]):
                 raise author.RequestError("Unknown workshop project.",404)

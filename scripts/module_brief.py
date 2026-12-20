@@ -52,7 +52,9 @@ def is_family(key):
     return key.startswith("family:")
 
 
-def path_for(key, root=BRIEFS):
+def path_for(key, root=None):
+    """Where a brief is kept. The folder is read at call time so a test or tool can point BRIEFS elsewhere."""
+    root = BRIEFS if root is None else root
     if not KEY.fullmatch(key):
         raise BriefError("Unknown brief key.")
     return root / "families" / (key[7:] + ".json") if is_family(key) else root / (key + ".json")
@@ -70,7 +72,7 @@ def new_brief(key, title, *, scope="", family=None, members=(), registry_revisio
     return brief
 
 
-def load(key, root=BRIEFS):
+def load(key, root=None):
     path = path_for(key, root)
     if not path.is_file():
         return None
@@ -85,7 +87,7 @@ def dump(brief):
     return json.dumps(brief, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
 
 
-def save(brief, root=BRIEFS):
+def save(brief, root=None):
     path = path_for(brief["key"], root)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(dump(brief), encoding="utf-8")
@@ -342,8 +344,8 @@ def merge(base, incoming):
         if base.get(name) is None:
             base[name] = incoming.get(name)
     base["members"] = sorted(set(base.get("members", [])) | set(incoming.get("members", [])))
-    parked = {p["question"] for p in base["parking_lot"]}
-    base["parking_lot"] += [p for p in incoming.get("parking_lot", []) if p["question"] not in parked]
+    parked = {json.dumps(p, sort_keys=True) for p in base["parking_lot"]}
+    base["parking_lot"] += [p for p in incoming.get("parking_lot", []) if json.dumps(p, sort_keys=True) not in parked]
     base["updated"] = max(base["updated"], incoming["updated"])
     return base
 
