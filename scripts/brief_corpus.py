@@ -289,13 +289,20 @@ def crawl(fetcher, seeds, cap=PAGE_CAP):
 # ---------------------------------------------------------------- mirror run
 
 def run_on_mirror(seeds):
-    """Copy this file and the seeds to the mirror's /tmp, crawl there, bring the result back."""
-    remote = f"/tmp/brief-corpus-{os.getpid()}"
+    """Copy this file and the seeds to a private folder on the mirror, crawl there, bring the result back.
+
+    The folder is made by mktemp on the mirror: new, owned by us and closed to other accounts. A name we
+    chose ourselves could be made first by someone else on that host, who could then swap the script.
+    """
     with tempfile.TemporaryDirectory() as tmp:
         seed_file, out_file = Path(tmp) / "seeds.json", Path(tmp) / "crawl.json"
         seed_file.write_text(json.dumps(seeds), encoding="utf-8")
         ssh = ["ssh", "-o", "BatchMode=yes", MIRROR_SSH]
-        subprocess.run(ssh + [f"mkdir -p {remote}"], check=True)
+        made = subprocess.run(ssh + ["mktemp -d /tmp/brief-corpus.XXXXXXXXXX"], check=True,
+                              capture_output=True, text=True).stdout.strip()
+        if not re.fullmatch(r"/tmp/brief-corpus\.[A-Za-z0-9]{10}", made):
+            raise SystemExit("The mirror did not return a working folder.")
+        remote = made
         try:
             subprocess.run(["scp", "-q", "-o", "BatchMode=yes", __file__, str(seed_file),
                             f"{MIRROR_SSH}:{remote}/"], check=True)
