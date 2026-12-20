@@ -30,19 +30,6 @@
    "prompt": "The cheatsheet installs a 1A ground fault protection breaker with a 1A fuse, but a ground fault protection detail slide says a 15A fuse is required. Which fuse goes in?",
    "state": "open",
    "why": "The fuse size sets whether the ground fault protection works."
-  },
-  {
-   "about": [
-    "s-1ebfd3386a",
-    "s-7418aeec6a"
-   ],
-   "field": "parameters",
-   "id": "q-bda179438f",
-   "kind": "conflict",
-   "options": [],
-   "prompt": "One slide rates the breaker 1000V, and another lists both 1000V and 500V on the breaker. Which breaker voltage rating do we buy?",
-   "state": "open",
-   "why": "The array voltage limit depends on it."
   }
  ],
  "registry_revision": 339153,
@@ -231,5 +218,5 @@
   }
  ],
  "title": "PV Dc Disconnect",
- "updated": "2026-12-20T21:28:15+00:00"
+ "updated": "2026-12-20T21:33:35+00:00"
 }
