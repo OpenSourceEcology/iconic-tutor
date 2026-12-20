@@ -1,0 +1,203 @@
+{
+ "family": "family:trenching-sitework",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-013",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-cf3fa5fa70",
+    "s-3b31b03990"
+   ],
+   "field": "dimensions",
+   "id": "q-5492754f5d",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide gives 86.5 feet of sewer line to the house cleanout, and the correction slides give 76 feet straight to the city sewer. Which length should the route drawing use?",
+   "state": "open",
+   "why": "The pipe order and the route depend on it."
+  },
+  {
+   "about": [
+    "s-c72602d25c"
+   ],
+   "field": "joints",
+   "id": "q-e9da98369f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the corrected detail for the horizontal-to-vertical connection at the final drop, and what caused the break?",
+   "state": "open",
+   "why": "The correction slides lay out theories but state no final answer."
+  },
+  {
+   "about": [],
+   "field": "neighbors",
+   "id": "q-bd9e49cf34",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Can the sewer be doubled up for the next lot, and at what final descent angle?",
+   "state": "open",
+   "why": "The checklist lists this as something to verify."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-e28aa310c3",
+   "sources": [
+    {
+     "quote": "Site utility trench / process. Scope: Defines the route, excavation, depth/grade, bedding/backfill, and house-entry relationship for the plumbing/sewer service. Boundary: excludes the utility equipment itself, interior distribution, and unrelated earthwork.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Site utility trench / process. Scope: Defines the route, excavation, depth/grade, bedding/backfill, and house-entry relationship for the plumbing/sewer service. Boundary: excludes the utility equipment itself, interior distribution, and unrelated earthwork."
+  },
+  {
+   "field": "best_source",
+   "id": "s-fac595505c",
+   "sources": [
+    {
+     "quote": "Sewer correction for break of horizontal-to-vertical connection at final sewer drop",
+     "sha256": "9404940cd9db85cfe5ab0fd6acae057b6983d85643e933f2507c8c8a5d21fe7d",
+     "title": "Sewer Trenching",
+     "url": "https://wiki.opensourceecology.org/wiki/Sewer_Trenching"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Sewer Trenching page points to the sewer correction slides for the break at the final sewer drop."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1d065e659d",
+   "sources": [
+    {
+     "quote": "Dig Depth: 64” sewer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sewer dig depth at the house is 64 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-8683188c3a",
+   "sources": [
+    {
+     "quote": "Mark depths - 64, 28, 45” - at house, dip, and sewer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sewer depth is marked as 64, 28 and 45 inches at the house, at the dip and at the sewer."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-cf3fa5fa70",
+   "sources": [
+    {
+     "quote": "4” SDR Sewer Line 86.5’ to double cleanout at house",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One 4 inch sewer line runs 86.5 feet to the double cleanout at the house."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-3b31b03990",
+   "sources": [
+    {
+     "quote": "Straight line from house to city sewer line is 76’",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the correction slides, the straight line from house to city sewer is 76 feet."
+  },
+  {
+   "field": "parts",
+   "id": "s-cca169a567",
+   "sources": [
+    {
+     "quote": "Tracer  wire runs from 2-way  cleanout at house end, terminates at future sewer stub cap",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A tracer wire runs from the two-way cleanout at the house to the future sewer stub cap."
+  },
+  {
+   "field": "parts",
+   "id": "s-180232889b",
+   "sources": [
+    {
+     "quote": "Warning tape buried 2’ above sewer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Warning tape is buried 2 feet above the sewer."
+  },
+  {
+   "field": "joints",
+   "id": "s-6809635443",
+   "sources": [
+    {
+     "quote": "Drop first then 45 horiz. turn. Point: protect from freeze",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "At the house, the sewer drops first and then makes a 45 degree horizontal turn, to protect it from freezing."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-c72602d25c",
+   "sources": [
+    {
+     "quote": "Yesterday uncovered a break in the tee going to a vertical drop to city sewer.\nThere is a dip in the line  ~1.5”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A past sewer had a broken tee at the vertical drop to the city sewer and a dip of about 1.5 inches in the line."
+  },
+  {
+   "field": "checks",
+   "id": "s-7f698ad863",
+   "sources": [
+    {
+     "quote": "Verify 8-10’ distance from manhole is ok.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before digging, verify that 8-10 feet of distance from the manhole is acceptable."
+  }
+ ],
+ "title": "Sewer Trenching",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

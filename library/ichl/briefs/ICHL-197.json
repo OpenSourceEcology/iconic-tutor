@@ -1,0 +1,148 @@
+{
+ "family": "family:stairs",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-197",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-ef501e9a8f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which polyurethane and stain do we use on the treads, and how long between coats?",
+   "state": "open",
+   "why": "The page says 4 coats minimum but no product or dry time."
+  },
+  {
+   "about": [
+    "s-e5063057ce"
+   ],
+   "field": "dimensions",
+   "id": "q-351ad6d3e8",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The deck gives a 3.5 inch top nosing and a 1.25 inch overhang on treads. Which of these do we draw for the top step?",
+   "state": "open",
+   "why": "They appear on the same step."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-356da5c4ff",
+   "sources": [
+    {
+     "quote": "Stair finish assembly. Scope: Defines visible finish layers on stair treads/risers/stringer edges as applicable. Boundary: excludes primary stair structure, handrail, and landing structure.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stair finish assembly. Scope: Defines visible finish layers on stair treads/risers/stringer edges as applicable. Boundary: excludes primary stair structure, handrail, and landing structure."
+  },
+  {
+   "field": "best_source",
+   "id": "s-28d3867144",
+   "sources": [
+    {
+     "quote": "Finish polyurethane coat - 4x minimum",
+     "sha256": "81df54818a8252e0b8f22005e0df62d55dd5f56207ae9eaa3ce94714ddcccbf6",
+     "title": "Stair Finish",
+     "url": "https://wiki.opensourceecology.org/wiki/Stair_Finish"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Stair Finish wiki page lists build slides for polyurethane, the top transition strip, riser and tread finishing, and the tread gauge."
+  },
+  {
+   "field": "materials",
+   "id": "s-20b7b83c53",
+   "sources": [
+    {
+     "quote": "Finish polyurethane coat - 4x minimum",
+     "sha256": "81df54818a8252e0b8f22005e0df62d55dd5f56207ae9eaa3ce94714ddcccbf6",
+     "title": "Stair Finish",
+     "url": "https://wiki.opensourceecology.org/wiki/Stair_Finish"
+    }
+   ],
+   "status": "sourced",
+   "text": "Finish is polyurethane, at least 4 coats."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e5063057ce",
+   "sources": [
+    {
+     "quote": "Top nosing: 3.5”. Max nosing overhang is 1.5”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top nosing is 3.5 inches; the maximum nosing overhang is 1.5 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-eb8a9b0b64",
+   "sources": [
+    {
+     "quote": "3 deg bevel on riser top to put adhesive into",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 3 degree bevel on the riser top holds the adhesive."
+  },
+  {
+   "field": "joints",
+   "id": "s-7b61dd3b61",
+   "sources": [
+    {
+     "quote": "Last riser - there is a double spacer, each ¾”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The last riser has a double spacer, each 3/4 inch."
+  },
+  {
+   "field": "sequence",
+   "id": "s-792eff0081",
+   "sources": [
+    {
+     "quote": "Note first riser is cut down, and landing slips under for cleaner finish.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first riser is cut down and the landing slips under it for a cleaner finish."
+  },
+  {
+   "field": "tools",
+   "id": "s-1b16706d0f",
+   "sources": [
+    {
+     "quote": "Use ⅛” spacers to level the treads (8) - vinyl flooring cuts are good for this.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Use 1/8 inch spacers (vinyl flooring offcuts) to level treads."
+  }
+ ],
+ "title": "Stair Finish",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

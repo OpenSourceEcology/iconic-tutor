@@ -1,0 +1,139 @@
+{
+ "family": "family:electrical-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-105",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-cd69d5cbc1",
+    "s-5ce7db66cb"
+   ],
+   "field": "dimensions",
+   "id": "q-fff14be563",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the subpanel blocking at 6.6 feet to its bottom or 6 feet 6 inches to its top?",
+   "state": "open",
+   "why": "The same slide gives both, and they differ by the height of the board."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-170222a420",
+   "sources": [
+    {
+     "quote": "Electrical integration / coordination object. Scope: Defines cross-subsystem electrical interfaces, spatial conflicts, service clearances, and coordinated connection logic. Boundary: excludes standalone schemas for panels, devices, PV, HVAC, or appliances.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical integration / coordination object. Scope: Defines cross-subsystem electrical interfaces, spatial conflicts, service clearances, and coordinated connection logic. Boundary: excludes standalone schemas for panels, devices, PV, HVAC, or appliances."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a13c575738",
+   "sources": [
+    {
+     "quote": "Components to integrate into framing",
+     "sha256": "5c5de706ade1388b74eac19d7a39bf0cea50e30b888d881e466e8ebe0bf66477",
+     "title": "Electrical Integration",
+     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Integration"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the slide with components to integrate into framing."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7be584a420",
+   "sources": [
+    {
+     "quote": "Max height of top breaker  is 6.5’.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top breaker is at most 6.5 feet high."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-958ecbf154",
+   "sources": [
+    {
+     "quote": "30” space requirement side to side",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Equipment needs 30 inches of working space side to side."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-cd69d5cbc1",
+   "sources": [
+    {
+     "quote": "Conclusion: one 2x6 blocking, 6.6’ to bottom of blocking, which means circuit breakers will be lower than this by design.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "One 2x6 blocking at 6.6 feet to its bottom keeps the breakers below it."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-5ce7db66cb",
+   "sources": [
+    {
+     "quote": "Mount this blocking (2x6) at 6’6” to the top, to make sure the circuits are below that.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The blocking is mounted at 6 feet 6 inches to its top."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e0a3b85556",
+   "sources": [
+    {
+     "quote": "Wiring and other conduits - need to install prior to sheathing, but after penetrations.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wiring and conduits go in before sheathing but after penetrations."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-e70ad66ba6",
+   "sources": [
+    {
+     "quote": "Penetrations - can’t close up access prior to all wire runs or other conduit, etc.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Access cannot be closed up before all wire runs are in."
+  }
+ ],
+ "title": "Electrical Integration",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

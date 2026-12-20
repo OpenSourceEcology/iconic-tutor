@@ -1,0 +1,162 @@
+{
+ "family": "family:doors-and-glazing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-238",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-0d55b4accd"
+   ],
+   "field": "what",
+   "id": "q-5669a56ab4",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The polycarbonate page is written for a greenhouse. Which of marine vinyl, acrylic or polycarbonate goes in the house windows and doors?",
+   "state": "open",
+   "why": "The glazing page lists all three with no choice."
+  },
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-538c444351",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The acrylic page says 1/32 inch polycarbonate in 4x8 sheets costs about $70. Is that thickness right?",
+   "state": "open",
+   "why": "Greenhouse sheet is normally much thicker."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5c537f3d94",
+   "sources": [
+    {
+     "quote": "Opening / envelope component. Scope: Defines glass or glazing units and their installation relationship to frames, seals, spacers, and weather barriers. Boundary: excludes the full window/door frame assembly unless inseparable from glazing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Opening / envelope component. Scope: Defines glass or glazing units and their installation relationship to frames, seals, spacers, and weather barriers. Boundary: excludes the full window/door frame assembly unless inseparable from glazing."
+  },
+  {
+   "field": "variants",
+   "id": "s-0d55b4accd",
+   "sources": [
+    {
+     "quote": "*[[Marine Vinyl]].\n*[[Acrylic]]\n*[[Polycarbonate]]",
+     "sha256": "d1350f94f4e2272bc508874e8ef97db06900e249ac948eb21df7a3525068869b",
+     "title": "Glazing",
+     "url": "https://wiki.opensourceecology.org/wiki/Glazing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Three glazing options are listed: marine vinyl, acrylic and polycarbonate."
+  },
+  {
+   "field": "best_source",
+   "id": "s-d79afcb238",
+   "sources": [
+    {
+     "quote": "https://www.marinevinylfabric.com/products/clear-marine-vinyl",
+     "sha256": "56b5c931df15690952e6a13289e034b57148791611c18bcc0fe3e7dd0984aec6",
+     "title": "Marine Vinyl",
+     "url": "https://wiki.opensourceecology.org/wiki/Marine_Vinyl"
+    }
+   ],
+   "status": "sourced",
+   "text": "The marine vinyl page is only a supplier link."
+  },
+  {
+   "field": "function",
+   "id": "s-1e71b88353",
+   "sources": [
+    {
+     "quote": "1.5 for twin wall, 6 mm, and 1.7 for 8 mm, compared to 1 for glass. R=3 for five-wall polycarbonate.",
+     "sha256": "c6ae10b134dc4ff2d3167ca5e81403991242b8e2caedd5f16832919efe0df828",
+     "title": "Polycarbonate",
+     "url": "https://wiki.opensourceecology.org/wiki/Polycarbonate"
+    }
+   ],
+   "status": "sourced",
+   "text": "Twin wall polycarbonate is R 1.5 at 6 mm and R 1.7 at 8 mm, against 1 for glass."
+  },
+  {
+   "field": "why",
+   "id": "s-c19fea00f8",
+   "sources": [
+    {
+     "quote": "it is more cost effective to do 2 layers of double wall polycarbonate than a single five-wall system",
+     "sha256": "c6ae10b134dc4ff2d3167ca5e81403991242b8e2caedd5f16832919efe0df828",
+     "title": "Polycarbonate",
+     "url": "https://wiki.opensourceecology.org/wiki/Polycarbonate"
+    }
+   ],
+   "status": "sourced",
+   "text": "Two layers of double wall polycarbonate are preferred over one five-wall sheet for cost."
+  },
+  {
+   "field": "materials",
+   "id": "s-3667e7467e",
+   "sources": [
+    {
+     "quote": "Standard is 6 mm, $1.50/sf, 8 mm = $1.92, 10 mm = $2.29.",
+     "sha256": "c6ae10b134dc4ff2d3167ca5e81403991242b8e2caedd5f16832919efe0df828",
+     "title": "Polycarbonate",
+     "url": "https://wiki.opensourceecology.org/wiki/Polycarbonate"
+    }
+   ],
+   "status": "sourced",
+   "text": "Standard multiwall is 6 mm at $1.50/sf, 8 mm at $1.92 and 10 mm at $2.29 from Regal Plastic."
+  },
+  {
+   "field": "parts",
+   "id": "s-b474da551e",
+   "sources": [
+    {
+     "quote": "Weight: 10 mm is .45 lb/sf",
+     "sha256": "c6ae10b134dc4ff2d3167ca5e81403991242b8e2caedd5f16832919efe0df828",
+     "title": "Polycarbonate",
+     "url": "https://wiki.opensourceecology.org/wiki/Polycarbonate"
+    }
+   ],
+   "status": "sourced",
+   "text": "10 mm polycarbonate weighs .45 lb/sf."
+  },
+  {
+   "field": "materials",
+   "id": "s-8124ee3fb6",
+   "sources": [
+    {
+     "quote": "Menards 3 sf, 0.08 - $3/sf",
+     "sha256": "96e2c8964a8739086ba427587ca3e12ceb392654f81e8fd9b878fd15fb3c4775",
+     "title": "Acrylic",
+     "url": "https://wiki.opensourceecology.org/wiki/Acrylic"
+    }
+   ],
+   "status": "sourced",
+   "text": "Menards lists 0.08 acrylic at $3/sf."
+  },
+  {
+   "field": "materials",
+   "id": "s-7c81d0a459",
+   "sources": [
+    {
+     "quote": "Can be laser cut if in sheet form",
+     "sha256": "96e2c8964a8739086ba427587ca3e12ceb392654f81e8fd9b878fd15fb3c4775",
+     "title": "Acrylic",
+     "url": "https://wiki.opensourceecology.org/wiki/Acrylic"
+    }
+   ],
+   "status": "sourced",
+   "text": "Acrylic can be laser cut in sheet form."
+  }
+ ],
+ "title": "Glazing",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

@@ -1,0 +1,90 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:bath-fixtures-and-accessories",
+ "members": [
+  "ICHL-119",
+  "ICHL-120",
+  "ICHL-128",
+  "ICHL-220",
+  "ICHL-221",
+  "ICHL-222",
+  "ICHL-223",
+  "ICHL-224",
+  "ICHL-225"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-4f7e827051",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What screws, anchors or adhesive do you use to mount bathroom accessories like hooks, dispensers and the mirror onto the blocking?",
+   "state": "open",
+   "why": "The sources only mention blocking, not the fasteners or sealant for these accessories."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-1db7d3ab15",
+   "sources": [],
+   "status": "draft",
+   "text": "Setting manufactured bathroom fixtures and accessories (tub-shower, toilet, trim, hooks, dispensers, mirror) onto prepared rough-ins and blocking with screws and sealant."
+  },
+  {
+   "field": "boundary",
+   "id": "s-6b96bc092d",
+   "sources": [],
+   "status": "draft",
+   "text": "These 9 modules are built the same way and share their answers: Shower Trim, Bath Tub Trim, Tub Shower, Toilet Installation, Tub-Shower, Toilet Paper Dispenser, Towel Hook, Hand Towel Hanger, Mirror Installation."
+  },
+  {
+   "field": "joints",
+   "id": "s-07a16696e6",
+   "sources": [
+    {
+     "quote": "Add 2x blocking - blocking added flush mount boxes and other features such as mirror mounting or any other device that requires wall mount structures.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wall-mounted devices such as mirrors get 2x blocking added in the wall for mounting."
+  },
+  {
+   "field": "tools",
+   "id": "s-4cf0cc9a18",
+   "sources": [
+    {
+     "quote": "Gentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Brass escutcheons were wrenched gently and the brass finish was protected with electrical tape."
+  },
+  {
+   "field": "tools",
+   "id": "s-209681814d",
+   "sources": [
+    {
+     "quote": "Use wet tile sponge + finger for caulk.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Caulk is cleaned up with a wet tile sponge and a finger."
+  }
+ ],
+ "title": "Bathroom fixtures, trim and accessories",
+ "updated": "2026-12-20T21:02:01+00:00"
+}

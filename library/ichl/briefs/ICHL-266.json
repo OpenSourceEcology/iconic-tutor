@@ -1,0 +1,261 @@
+{
+ "family": "family:sill-plates-and-connectors",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-266",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-bcd2be9df2",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The slides show hurricane ties for PV panels and garage railings, but not the ones that tie roof or floor framing to the walls. Which tie, how many per joist or rafter, and what nail pattern do you use there?",
+   "state": "open",
+   "why": "The module is defined as roof/floor-to-wall ties, and the sources only cover other uses."
+  },
+  {
+   "about": [
+    "s-5801ffa088",
+    "s-1286652841",
+    "s-612c5f9280"
+   ],
+   "field": "variants",
+   "id": "q-9ba7437c21",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The deck lists 6.5 inch and 4.5 inch ties and a Simpson 6 inch equivalent. Which length do you use where, and is the H3 on the wiki the same part?",
+   "state": "open",
+   "why": "Decides the part list and the drawing."
+  },
+  {
+   "about": [
+    "s-25da286be5",
+    "s-cbcc85c19f"
+   ],
+   "field": "function",
+   "id": "q-431a0e1529",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The 800 lb uplift and 400 lb shear figures come from the PV panel mounting with 4 ties per panel. Do they also apply as the design load for roof-to-wall ties?",
+   "state": "open",
+   "why": "The figure may not carry over to framing connections."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d76bb6dffa",
+   "sources": [
+    {
+     "quote": "Structural connector hardware. Scope: Defines metal ties connecting roof/floor framing to supporting walls against uplift/lateral loads, including fastener pattern. Boundary: excludes general framing geometry and unrelated straps/anchors.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural connector hardware. Scope: Defines metal ties connecting roof/floor framing to supporting walls against uplift/lateral loads, including fastener pattern. Boundary: excludes general framing geometry and unrelated straps/anchors."
+  },
+  {
+   "field": "parts",
+   "id": "s-5801ffa088",
+   "sources": [
+    {
+     "quote": "Hurricane tie 6.5” - and 4.5”",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The deck specifies hurricane ties in two lengths, 6.5 inch and 4.5 inch."
+  },
+  {
+   "field": "variants",
+   "id": "s-1286652841",
+   "sources": [
+    {
+     "quote": "Note Simpson equiv is 6” long",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Simpson's equivalent tie is 6 inches long, per the deck."
+  },
+  {
+   "field": "variants",
+   "id": "s-3a88e66973",
+   "sources": [
+    {
+     "quote": "Note Simpson H2.5A comes in single-sided form, while other ties come in right- and left-hand side versions",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Simpson H2.5A comes single-sided, while other ties come in right- and left-hand versions."
+  },
+  {
+   "field": "best_source",
+   "id": "s-62ae903d98",
+   "sources": [
+    {
+     "quote": "6.5\" long version",
+     "sha256": "07a7d54d8f2cbab94787ba8351018a695a60a6726748c44b7cea1bc1c12cc5ff",
+     "title": "Hurricane Tie",
+     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Tie"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki's Hurricane Tie page points to a 6.5 inch long version documented in the SEH 4 Build Doc slides."
+  },
+  {
+   "field": "function",
+   "id": "s-25da286be5",
+   "sources": [
+    {
+     "quote": "PV Screw Schedule - 800 lb uplift, 400 lb shear",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The PV mounting screw schedule, which uses the hurricane ties, is designed for 800 lb uplift and 400 lb shear."
+  },
+  {
+   "field": "joints",
+   "id": "s-cbcc85c19f",
+   "sources": [
+    {
+     "quote": "4 hurricane ties  per panel",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The PV mounting uses 4 hurricane ties per panel."
+  },
+  {
+   "field": "joints",
+   "id": "s-02f86cbba7",
+   "sources": [
+    {
+     "quote": "1.5” for going through runner from top through hurricane tie",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Screws through the runner from the top reach the tie at 1.5 inch length."
+  },
+  {
+   "field": "joints",
+   "id": "s-bb41a378f1",
+   "sources": [
+    {
+     "quote": "Attach hurricane tie - to modules only. ",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "On wall modules, the hurricane tie is attached to the modules only."
+  },
+  {
+   "field": "joints",
+   "id": "s-350bd2ce25",
+   "sources": [
+    {
+     "quote": "universal hurricane ties must be on one side only (not left- or right-hand sided)",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Universal hurricane ties go on one side of the runner only, not left- or right-handed."
+  },
+  {
+   "field": "sequence",
+   "id": "s-f5a54415f9",
+   "sources": [
+    {
+     "quote": "On front runners, mount the 2 hurricane ties, using one screw and allow to pivot for mounting PV panel later",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "In PV mounting, front ties are set with one screw so they can pivot, then fully screwed down after the panel is placed."
+  },
+  {
+   "field": "materials",
+   "id": "s-3dc43d11f8",
+   "sources": [
+    {
+     "quote": "Total for 27 panels:\n\n[14] runners $15 - usage cost - $210\n[56] triple zinc 12” straps @$1.38 \nTriple zinc - 2 more 36” long, cut into 1’ lengths\n[560] 10D nails. 1.5”, 3300 nails per bucket $80, $14 usage\n[594] 1.25” screws - [1] 5 lb box @$20 usage cost\n[216] 2.5” screws - [1] 25 lb box @ $9 usage cost\n[108] hurricane ties @45cents and $50 usage on Amazon",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hurricane ties for 27 PV panels are priced at 45 cents each, 108 total."
+  },
+  {
+   "field": "materials",
+   "id": "s-612c5f9280",
+   "sources": [
+    {
+     "quote": "*H3 size - 48 cents",
+     "sha256": "7df369fa80435669d0784dda004f4e152818286ff5c55a024433170e42c79feb",
+     "title": "Hurricane Ties",
+     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Ties"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page gives an H3-size hurricane tie at 48 cents."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-2482bbcca1",
+   "sources": [
+    {
+     "quote": "8 hangers used, 4 outside ones - no way to nail them in to wall modules.Next day - added nailing board for hurricane straps",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage wall-module install needed a nailing board added because outer hangers could not be nailed into the modules."
+  },
+  {
+   "field": "tools",
+   "id": "s-d10442cabe",
+   "sources": [
+    {
+     "quote": "Nail off  triple hurricane straps on garage with palm nailer.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Triple hurricane straps on the garage are nailed off with a palm nailer."
+  }
+ ],
+ "title": "Hurricane Ties",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

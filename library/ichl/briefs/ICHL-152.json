@@ -1,0 +1,289 @@
+{
+ "family": "family:hvac-ventilation",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-152",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-386d1f688e",
+    "s-f3b3fe8a1a"
+   ],
+   "field": "parts",
+   "id": "q-f6d9feabef",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the vent fan the Howeal 4x10 or the AC Infinity, and which sizes do we stock?",
+   "state": "open",
+   "why": "One slide names Howeal, another AC Infinity, with different size lists."
+  },
+  {
+   "about": [
+    "s-bad9327473"
+   ],
+   "field": "neighbors",
+   "id": "q-fbe2fbc8fa",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The notes say a register is needed on the other side of the wall. What size and grate go there, and how does it mount?",
+   "state": "open",
+   "why": "Only the fan side is detailed."
+  },
+  {
+   "about": [
+    "s-f8d60985a6"
+   ],
+   "field": "undecided",
+   "id": "q-78a57e0bd8",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The wiki page for these is called Wall Vents but the module is Floor Vents. Are these floor registers, wall registers, or both?",
+   "state": "open",
+   "why": "The slides describe a 4x10 floor grate in a light closure."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-81eade2e97",
+   "sources": [
+    {
+     "quote": "Air-distribution terminal component. Scope: Defines floor vent/register opening, grille/boot geometry, placement, and connection to airflow path where applicable. Boundary: excludes heat-pump equipment and general floor structure except at the opening.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Air-distribution terminal component. Scope: Defines floor vent/register opening, grille/boot geometry, placement, and connection to airflow path where applicable. Boundary: excludes heat-pump equipment and general floor structure except at the opening."
+  },
+  {
+   "field": "best_source",
+   "id": "s-f8d60985a6",
+   "sources": [
+    {
+     "quote": "Light channels with vents from SH4",
+     "sha256": "92cfc1fe5ed18ffd789becc059506215e359728e175c1e3dbf2d83c499774416",
+     "title": "Wall Vents",
+     "url": "https://wiki.opensourceecology.org/wiki/Wall_Vents"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki lists a slide section on light channels with vents from SH4."
+  },
+  {
+   "field": "best_source",
+   "id": "s-bfeb2d6af6",
+   "sources": [
+    {
+     "quote": "Grates and vent sourcing, Wallo access panels",
+     "sha256": "92cfc1fe5ed18ffd789becc059506215e359728e175c1e3dbf2d83c499774416",
+     "title": "Wall Vents",
+     "url": "https://wiki.opensourceecology.org/wiki/Wall_Vents"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki also points to a slide section on grates and vent sourcing and Wallo access panels."
+  },
+  {
+   "field": "what",
+   "id": "s-ca495b4d66",
+   "sources": [
+    {
+     "quote": "8 vent cutouts - 2 bath, 6 registers (3 double-sided) - blind holes",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The house has 8 vent cutouts: 2 bath and 6 registers, 3 of them double-sided."
+  },
+  {
+   "field": "parts",
+   "id": "s-76b2687d84",
+   "sources": [
+    {
+     "quote": "Use Wallo 7” access panel",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vent assembly uses a round Wallo 7 inch access panel."
+  },
+  {
+   "field": "parts",
+   "id": "s-386d1f688e",
+   "sources": [
+    {
+     "quote": "Use 4x10” Howeal remote control fan",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The fan is a 4x10 inch Howeal remote control fan."
+  },
+  {
+   "field": "parts",
+   "id": "s-f3b3fe8a1a",
+   "sources": [
+    {
+     "quote": "AC Infinity Fan comes in 4x10, 4x12, 6x10 sizes.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another slide says the AC Infinity fan comes in 4x10, 4x12 and 6x10 sizes."
+  },
+  {
+   "field": "parts",
+   "id": "s-49ac381ea3",
+   "sources": [
+    {
+     "quote": "4x10 floor grate",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The grate is a 4x10 floor grate over a 4x10 fan."
+  },
+  {
+   "field": "parts",
+   "id": "s-299c672f26",
+   "sources": [
+    {
+     "quote": "Fan vent box (12) is standard 20 ci box with outlet + cover plate. Vent power supply plugs into this outlet. A remote control comes with the vent.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The fan vent box is a standard 20 cubic inch box with outlet and cover plate; the vent power supply plugs into it and a remote control comes with the vent."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-d051fc7d76",
+   "sources": [
+    {
+     "quote": "Height of fan framing and closure is 10.875”",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Height of the fan framing and closure is 10.875 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ec4d81c682",
+   "sources": [
+    {
+     "quote": "Cut register hole 3” away from wall or utility channel or 4” from wall - or 6” from end of the light channel.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The register hole is cut 3 inches from the wall or utility channel, or 4 inches from the wall, or 6 inches from the end of the light channel."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-09409002fe",
+   "sources": [
+    {
+     "quote": "Living - 137” long Kitchen - 115” long Bath - 64” long",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The light channels are 137 inches (living), 115 inches (kitchen) and 64 inches (bath)."
+  },
+  {
+   "field": "joints",
+   "id": "s-4db443cf50",
+   "sources": [
+    {
+     "quote": "Trim edge with 2.25” casing, fat side to the outside of closure. 18 ga brads",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The closure edge is trimmed with 2.25 inch casing and 18 ga brads."
+  },
+  {
+   "field": "joints",
+   "id": "s-4056432244",
+   "sources": [
+    {
+     "quote": "Nail with 15 ga finish nails, 2”",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Finish nails are 15 ga, 2 inch."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e123c0378b",
+   "sources": [
+    {
+     "quote": "Grates/fans installed after floor",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Grates and fans are installed after the floor, and registers are routed after flooring."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-004eae7497",
+   "sources": [
+    {
+     "quote": "Use recessed receptacle, mounted under the register, accessible via round access panel",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The fan is plugged into a recessed receptacle mounted under the register and reached through a round access panel."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-bad9327473",
+   "sources": [
+    {
+     "quote": "Register is needed on the other side",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The register goes on the other side of the wall from the fan."
+  }
+ ],
+ "title": "Floor Vents",
+ "updated": "2026-12-20T21:02:14+00:00"
+}

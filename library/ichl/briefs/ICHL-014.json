@@ -1,0 +1,147 @@
+{
+ "family": "family:sewer-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-014",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-11e5b154a0"
+   ],
+   "field": "dimensions",
+   "id": "q-bf7ff09f8c",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One slide shows the as-built sewer falling 1/6 inch per foot, but the planning notes say 1/4 to 1/2 inch per foot. Is 1/6 a typo, and which do we build?",
+   "state": "open",
+   "why": "The slope sets the pipe depth at the house."
+  },
+  {
+   "about": [
+    "s-59e27a613a",
+    "s-064fa912fd"
+   ],
+   "field": "dimensions",
+   "id": "q-080cfb6ae8",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The line lengths and depths come from the 1005 Sycamore lot. Which of these numbers are fixed for every house, and which depend on the lot?",
+   "state": "open",
+   "why": "Only lot-independent numbers can go in the standard design."
+  },
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-8f1148fd3e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The materials slide lists SDR35 and Sch 40 side by side. Which is the lateral pipe, and which parts are Sch 40?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5dce437639",
+   "sources": [
+    {
+     "quote": "Sewer service assembly. Scope: Defines the house sewer lateral and connection at the external sewer boundary, including pipe routing/slope and connection fittings. Boundary: excludes interior fixture drains and the municipal sewer network beyond the connection point.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sewer service assembly. Scope: Defines the house sewer lateral and connection at the external sewer boundary, including pipe routing/slope and connection fittings. Boundary: excludes interior fixture drains and the municipal sewer network beyond the connection point."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-59e27a613a",
+   "sources": [
+    {
+     "quote": "4” SDR Sewer Line 86.5’ to double cleanout at house",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 4 inch SDR sewer line runs 86.5 feet to the double cleanout at the house."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ed5b9e9487",
+   "sources": [
+    {
+     "quote": "Sewer slight bend at 45’ away from cleanout",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The same diagram shows a slight bend in the sewer 45 feet from the cleanout."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-11e5b154a0",
+   "sources": [
+    {
+     "quote": "1/6” drop per foot",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A slide labels the as-built fall as 1/6 inch per foot."
+  },
+  {
+   "field": "materials",
+   "id": "s-d46e0fb5f8",
+   "sources": [
+    {
+     "quote": "SDR35\nASTM D3034",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The materials slide lists SDR35 sewer pipe to ASTM D3034."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-064fa912fd",
+   "sources": [
+    {
+     "quote": "Dig Depth: 36” - means at house dig is 36” + 28” drop=64”",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sewer depth at the house was 64 inches, from a 36 inch dig plus a 28 inch drop from house corner to parcel corner."
+  },
+  {
+   "field": "parts",
+   "id": "s-180232889b",
+   "sources": [
+    {
+     "quote": "Warning tape buried 2’ above sewer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Warning tape is buried 2 feet above the sewer."
+  }
+ ],
+ "title": "Sewer Pipe And Connection",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

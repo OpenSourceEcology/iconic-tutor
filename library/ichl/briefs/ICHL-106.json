@@ -1,0 +1,106 @@
+{
+ "family": "family:water-service-entry",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-106",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-01f8af83f9",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The slide called How to make water connection has no steps in the text. What are the steps to connect into a live water pipe, and who has to be present?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-04e582631f"
+   ],
+   "field": "sequence",
+   "id": "q-acad8197c5",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The SH7 order of build is for a small cabin with a 1 inch poly supply. Does it apply to the standard house?",
+   "state": "open",
+   "why": "The house builds use different pipe."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-98b1f42edd",
+   "sources": [
+    {
+     "quote": "Domestic-water service interface. Scope: Defines the connection from external potable-water service to the house, including transition fittings/valves and entry location. Boundary: excludes upstream utility network and downstream branch distribution.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Domestic-water service interface. Scope: Defines the connection from external potable-water service to the house, including transition fittings/valves and entry location. Boundary: excludes upstream utility network and downstream branch distribution."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7454abb90e",
+   "sources": [
+    {
+     "quote": "*Water connection, and how to make a water connection into a live water pipe",
+     "sha256": "341b9620a6bff950d4ac3b247e625ef2466368d6d1fe4abd9f3083a22e56d749",
+     "title": "20 Water Hookup",
+     "url": "https://wiki.opensourceecology.org/wiki/20_Water_Hookup"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Water Hookup page points to a Build 5 slide section on making a water connection into a live water pipe."
+  },
+  {
+   "field": "sequence",
+   "id": "s-289da34358",
+   "sources": [
+    {
+     "quote": "Plan to dig water trench and install water pipe prior to sewer, as it likely needs to go deeper and both are next to each other (can’t dig under cleanout once installed)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Dig the water trench and install the water pipe before the sewer, because it likely goes deeper and the two sit side by side."
+  },
+  {
+   "field": "checks",
+   "id": "s-b68dbb1d3c",
+   "sources": [
+    {
+     "quote": "Verify on sewer/water: that we can turn the water on ourselves at the pit.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before the dig, confirm that the crew can turn the water on themselves at the pit."
+  },
+  {
+   "field": "sequence",
+   "id": "s-04e582631f",
+   "sources": [
+    {
+     "quote": "Order of build Trench water Connect to water supply - which is 1” poly",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "For the SH7 cabin the order starts with trenching water and connecting to the supply, which is 1 inch poly."
+  }
+ ],
+ "title": "Water Hookup",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

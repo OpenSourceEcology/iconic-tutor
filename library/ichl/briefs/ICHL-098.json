@@ -1,0 +1,304 @@
+{
+ "family": "family:electrical-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-098",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-ca6e324bc4",
+    "s-5462d70afd"
+   ],
+   "field": "why",
+   "id": "q-c8202fb14d",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Do we use new work boxes, or old work boxes with clamps?",
+   "state": "open",
+   "why": "One deck prefers new work, another builds on old work for tolerance."
+  },
+  {
+   "about": [
+    "s-4810b3eec5",
+    "s-c64489d40b"
+   ],
+   "field": "why",
+   "id": "q-f89d0ff839",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Do we mark box locations before the panel goes up, or locate them magnetically after?",
+   "state": "open",
+   "why": "The Design Guide says do not pre-mark, and the utility wall deck uses magnets and a story stick."
+  },
+  {
+   "about": [
+    "s-3e33bcc72b"
+   ],
+   "field": "dimensions",
+   "id": "q-a3f3a830f7",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the final box heights above the floor and above kitchen counters?",
+   "state": "open",
+   "why": "The wiki lists 48 inches to top of box and 6 inches above cabinets with question marks."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-19590e2313",
+   "sources": [
+    {
+     "quote": "Electrical component family. Scope: Defines outlet/switch/junction box types, sizes, mounting, and wall-depth interfaces. Boundary: excludes device internals and the complete circuit wiring.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical component family. Scope: Defines outlet/switch/junction box types, sizes, mounting, and wall-depth interfaces. Boundary: excludes device internals and the complete circuit wiring."
+  },
+  {
+   "field": "best_source",
+   "id": "s-ef136b736f",
+   "sources": [
+    {
+     "quote": "Final box list",
+     "sha256": "64f6a429d6f0e1bbea031243caf51d51cb24a6dd743a75733e934c1b3937a307",
+     "title": "Electrical Boxes",
+     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Boxes"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists a final box list and a box types slide."
+  },
+  {
+   "field": "best_source",
+   "id": "s-f400940613",
+   "sources": [
+    {
+     "quote": "Next step is 3D printing so that routing is facilitated with the smoothest geometry for magnetically-located boxes.",
+     "sha256": "64f6a429d6f0e1bbea031243caf51d51cb24a6dd743a75733e934c1b3937a307",
+     "title": "Electrical Boxes",
+     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Boxes"
+    }
+   ],
+   "status": "sourced",
+   "text": "The next step noted is 3D printing boxes for smooth routing geometry with magnetic location."
+  },
+  {
+   "field": "parts",
+   "id": "s-55aee0b355",
+   "sources": [
+    {
+     "quote": "First box of  12 ga multiwire is always double (20.25 ci), or 14 ga is 18.25 ci.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first box of a 12 ga multiwire run is a double box of 20.25 ci, and for 14 ga it is 18.25 ci."
+  },
+  {
+   "field": "parts",
+   "id": "s-7bfb3c41e0",
+   "sources": [
+    {
+     "quote": "Round box - smoke alarm - needs 18 ci",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A smoke alarm round box needs 18 ci."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-d746271b1d",
+   "sources": [
+    {
+     "quote": "Standard 18 cu in box is 2.85” deep",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A standard 18 cu in box is 2.85 inches deep."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-5f53ee4787",
+   "sources": [
+    {
+     "quote": "If we use beadboard, box must stick out ⅜” to match the face of the beadboard",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "With beadboard, the box sticks out 3/8 inch to match the beadboard face."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e8dd14e60a",
+   "sources": [
+    {
+     "quote": "Bottom of beadboard cutout is 4 inches above the bottom edge of the beadboard",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bottom of the beadboard cutout is 4 inches above the bottom edge of the beadboard."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f225cfef56",
+   "sources": [
+    {
+     "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "High boxes put lights 12 inches from the top and smoke alarms 8 inches from the top."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c6bbbde14b",
+   "sources": [
+    {
+     "quote": "Wall switch - 48” to bottom of switch",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A wall switch sits 48 inches to the bottom of the switch."
+  },
+  {
+   "field": "joints",
+   "id": "s-30f6a059c2",
+   "sources": [
+    {
+     "quote": "use the stud second from left to attach the box on the right hand side of the stud",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "By default the box is attached on the right side of the second stud from the left."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-5d64e1fe72",
+   "sources": [
+    {
+     "quote": "Old work lever failure - this failed because horizontal blocking was in the way.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Old work levers fail when horizontal blocking is in the way."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-449a4ed8c6",
+   "sources": [
+    {
+     "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior GFCI boxes need butyl tape, a loose bottom knockout, and weep holes."
+  },
+  {
+   "field": "why",
+   "id": "s-ca6e324bc4",
+   "sources": [
+    {
+     "quote": "New work Preferred. New work boxes are simplest.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "New work boxes are preferred as the simplest."
+  },
+  {
+   "field": "why",
+   "id": "s-5462d70afd",
+   "sources": [
+    {
+     "quote": "Design-for-tolerancing (independent cut of beadboard and box locating) uses old work boxes with built-in circuit clamps",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Old work boxes with built-in clamps fit the design-for-tolerancing approach."
+  },
+  {
+   "field": "why",
+   "id": "s-4810b3eec5",
+   "sources": [
+    {
+     "quote": "Pre-Marking Box Locations: Don’t",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Design Guide says not to pre-mark box locations."
+  },
+  {
+   "field": "why",
+   "id": "s-c64489d40b",
+   "sources": [
+    {
+     "quote": "magnetic marking reduces marking requirement 50%",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Magnetic marking cuts marking effort by half."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-3e33bcc72b",
+   "sources": [
+    {
+     "quote": "48\" to top of box ?",
+     "sha256": "64f6a429d6f0e1bbea031243caf51d51cb24a6dd743a75733e934c1b3937a307",
+     "title": "Electrical Boxes",
+     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Boxes"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki lists 48 inches to the top of a box, marked with a question mark."
+  }
+ ],
+ "title": "Electrical Boxes",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

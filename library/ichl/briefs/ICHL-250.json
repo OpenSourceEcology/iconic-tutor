@@ -1,0 +1,80 @@
+{
+ "family": "family:sill-plates-and-connectors",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-250",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-4a0dac960e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "From which datum are sill plate and anchor positions marked: the foundation edge, the exterior face, or a layout line?",
+   "state": "open",
+   "why": "The slides say to mark the plates but not from what."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-18e20524bd",
+   "sources": [
+    {
+     "quote": "Structural layout process. Scope: Defines marking/locating sill plates and anchor positions from foundation datums before fastening. Boundary: excludes sill material fabrication and permanent anchoring.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural layout process. Scope: Defines marking/locating sill plates and anchor positions from foundation datums before fastening. Boundary: excludes sill material fabrication and permanent anchoring."
+  },
+  {
+   "field": "sequence",
+   "id": "s-79bdec7d91",
+   "sources": [
+    {
+     "quote": "Mark sill plate and top plate - interior. Helps locate everything. 2 hrs once blueprint available.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Both sill and top plates are marked on the interior first, which helps locate everything."
+  },
+  {
+   "field": "tools",
+   "id": "s-fc0ee724ad",
+   "sources": [
+    {
+     "quote": "Use string for alignment",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A string line is used for alignment when placing interior modules."
+  },
+  {
+   "field": "checks",
+   "id": "s-3fb064309a",
+   "sources": [
+    {
+     "quote": "If beadboard lines are off, they can’t be off too bad, such as ½”",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard lines may be slightly off, not more than 1/2 inch."
+  }
+ ],
+ "title": "Sill Plate Layout",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

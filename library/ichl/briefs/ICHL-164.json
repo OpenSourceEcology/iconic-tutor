@@ -1,0 +1,154 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-164",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-2c7d1fc3ec",
+    "s-49cb16dbea"
+   ],
+   "field": "parts",
+   "id": "q-ad0178b37b",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the edger actually made of: poured concrete strip, edger blocks, or pavers? What size is each block?",
+   "state": "open",
+   "why": "The slides show a concrete strip and a block-laying task but never name the stock."
+  },
+  {
+   "about": [],
+   "field": "boundary",
+   "id": "q-15162d66cb",
+   "kind": "gap",
+   "options": [],
+   "prompt": "One slide asks whether edging and the gravel skirt around the house are the same thing. Are they one module or two?",
+   "state": "open",
+   "why": "It decides where this module stops."
+  },
+  {
+   "about": [
+    "s-2c7d1fc3ec"
+   ],
+   "field": "dimensions",
+   "id": "q-c2181e7e9c",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the edge still set 1 inch below the paver surface with a trench 2 to 3 inches below the paver?",
+   "state": "open",
+   "why": "This comes from a planning slide and may have changed."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0a6b44cb6f",
+   "sources": [
+    {
+     "quote": "Landscape/hardscape boundary component. Scope: Defines edging pieces separating surfaces or planting zones, including line, elevation, anchorage, and joints. Boundary: excludes the adjacent paving/planting fields themselves.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Landscape/hardscape boundary component. Scope: Defines edging pieces separating surfaces or planting zones, including line, elevation, anchorage, and joints. Boundary: excludes the adjacent paving/planting fields themselves."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b3422f43ad",
+   "sources": [
+    {
+     "quote": "Edger example patterns and blocks",
+     "sha256": "024652f839c8673e9030811961d00b0fd274535722690842751bde2127a5537a",
+     "title": "Edgers",
+     "url": "https://wiki.opensourceecology.org/wiki/Edgers"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the Build 5 deck slides for edger example patterns and blocks."
+  },
+  {
+   "field": "materials",
+   "id": "s-2c7d1fc3ec",
+   "sources": [
+    {
+     "quote": "Concrete 1” below paver surface at a steep angle so grass can establish. Dig a little trench 2-3” below paver.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The paver-style edge is a concrete strip set 1 inch below the paver surface at a steep angle so grass can establish."
+  },
+  {
+   "field": "materials",
+   "id": "s-9bf9d6e415",
+   "sources": [
+    {
+     "quote": "One 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One 60 lb bag of concrete makes 0.45 cu ft and 10 feet of edge."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3159f033e4",
+   "sources": [
+    {
+     "quote": "Base correction\nGeotextile\nBase\nLeveling course\nEdger install",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For the driveway and walkway the edger is installed after base correction, geotextile, base and the leveling course."
+  },
+  {
+   "field": "tools",
+   "id": "s-49cb16dbea",
+   "sources": [
+    {
+     "quote": "Lay edger block\n4 hr",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Laying the edger block is planned as a 4 hour task."
+  },
+  {
+   "field": "tools",
+   "id": "s-555df6fd4c",
+   "sources": [
+    {
+     "quote": "Do all edging - day to lay. Carry with bobcat.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "All the edging is planned as one day of laying, with blocks carried by bobcat."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-8061bcf411",
+   "sources": [],
+   "status": "draft",
+   "text": "The edger forms the boundary between the geogrid-filled driveway or walkway and the adjoining grass or skirt."
+  }
+ ],
+ "title": "Edgers",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

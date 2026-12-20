@@ -1,0 +1,78 @@
+{
+ "family": "family:interior-trim-and-millwork",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-200",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e76f9acef1"
+   ],
+   "field": "variants",
+   "id": "q-7b4fc48947",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is it still true that closure and edge trim can be left off when drywall is used instead of beadboard?",
+   "state": "open",
+   "why": "The note is on the wiki page only."
+  },
+  {
+   "about": [],
+   "field": "drawing",
+   "id": "q-57b6590bf9",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How are trim segments numbered or named on the map so a crew can find one?",
+   "state": "open",
+   "why": "The map slide text gives no labels."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0397963b66",
+   "sources": [
+    {
+     "quote": "Reference / placement map. Scope: Defines where interior-trim types occur and how trim segments are identified across the house. Boundary: excludes the detailed cross-section or fabrication schema of each trim type.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Reference / placement map. Scope: Defines where interior-trim types occur and how trim segments are identified across the house. Boundary: excludes the detailed cross-section or fabrication schema of each trim type."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b009e63519",
+   "sources": [
+    {
+     "quote": "Interior trim is extensive - see map",
+     "sha256": "fc6e97378e2e05c7bb62dedf426c56ed09211b5c06321012b20b576b28243bc5",
+     "title": "Interior Trim Map",
+     "url": "https://wiki.opensourceecology.org/wiki/Interior_Trim_Map"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page says interior trim is extensive and points to a map slide in Build 6."
+  },
+  {
+   "field": "variants",
+   "id": "s-e76f9acef1",
+   "sources": [
+    {
+     "quote": "closure and edge trim can be eliminated when drywall is used.",
+     "sha256": "fc6e97378e2e05c7bb62dedf426c56ed09211b5c06321012b20b576b28243bc5",
+     "title": "Interior Trim Map",
+     "url": "https://wiki.opensourceecology.org/wiki/Interior_Trim_Map"
+    }
+   ],
+   "status": "sourced",
+   "text": "Closure and edge trim can be eliminated when drywall is used."
+  }
+ ],
+ "title": "Interior Trim Map",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

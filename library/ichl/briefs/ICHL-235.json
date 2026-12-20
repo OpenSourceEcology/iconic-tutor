@@ -1,0 +1,94 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-235",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-ce6280b1cc",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which connections are common to all appliances: valve type, outlet type, hole sizes?",
+   "state": "open",
+   "why": "The slides show each appliance separately without a shared standard."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0a6ac32457",
+   "sources": [
+    {
+     "quote": "Cross-appliance interface / connection set. Scope: Defines standardized utility and mounting connection requirements shared by appliances. Boundary: excludes the internal appliance design and upstream utility-system design beyond each connection point.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cross-appliance interface / connection set. Scope: Defines standardized utility and mounting connection requirements shared by appliances. Boundary: excludes the internal appliance design and upstream utility-system design beyond each connection point."
+  },
+  {
+   "field": "best_source",
+   "id": "s-8259398626",
+   "sources": [
+    {
+     "quote": "*Appliance connections at cabinet phase",
+     "sha256": "3f8ba856b501ed9b9eb520cc1cd3d0c7c862d36a0b6fbc509a7348d5dbc26ac6",
+     "title": "Appliance Connections",
+     "url": "https://wiki.opensourceecology.org/wiki/Appliance_Connections"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links two Build 8 slides, appliance connections at cabinet phase and Connections."
+  },
+  {
+   "field": "sequence",
+   "id": "s-90a41affed",
+   "sources": [
+    {
+     "quote": "Notch drain in sink cabinet. Notch dishwasher drain. Hole for dishwasher power. Hole for oven power",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cabinet backs get a notched sink drain and holes for dishwasher power, oven power, induction power and the cooktop vent fan."
+  },
+  {
+   "field": "checks",
+   "id": "s-cbde4931f2",
+   "sources": [
+    {
+     "quote": "QC: are conductors wired to separate phases in multiwire circuit?",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "On multiwire circuits, check that conductors are wired to separate phases."
+  },
+  {
+   "field": "checks",
+   "id": "s-668281f8d7",
+   "sources": [
+    {
+     "quote": "Incorrect - red light is on. No code exists for this, which happens with accidental wiring at 240.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A red light on the outlet tester means a 240V miswire, which has no error code."
+  }
+ ],
+ "title": "Appliance Connections",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

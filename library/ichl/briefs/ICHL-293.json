@@ -1,0 +1,178 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-293",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-fceeabaa7c",
+    "s-c16d944175",
+    "s-510efffa8e"
+   ],
+   "field": "parts",
+   "id": "q-278ff138ae",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Build 3 shows the rod conduit as 1/2 inch and Build 5 uses 3/4 inch because 1/2 is not available locally. Is 3/4 inch the final size?",
+   "state": "open",
+   "why": "The conduit and clamp sizes in the parts list depend on it."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-a87dd82328",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the ground rod's length, diameter and material, and how deep does it go?",
+   "state": "open",
+   "why": "No source gives rod size, and the cut list and bill of materials need it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-31752ab8ec",
+   "sources": [
+    {
+     "quote": "Electrical grounding electrode. Scope: Defines driven ground rod location, length/installation, clamp/conductor interface, and accessibility requirements. Boundary: excludes Ufer electrode, panel bonding, and the complete grounding system beyond connections.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical grounding electrode. Scope: Defines driven ground rod location, length/installation, clamp/conductor interface, and accessibility requirements. Boundary: excludes Ufer electrode, panel bonding, and the complete grounding system beyond connections."
+  },
+  {
+   "field": "sequence",
+   "id": "s-cfb570e686",
+   "sources": [
+    {
+     "quote": "Punch in ground rod with rotary hammer under the meter base, using the hammer function.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The ground rod is punched in under the meter base with a rotary hammer in hammer mode."
+  },
+  {
+   "field": "tools",
+   "id": "s-62a91651a7",
+   "sources": [
+    {
+     "quote": "47 seconds to punch",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Punching a rod took 47 seconds."
+  },
+  {
+   "field": "parts",
+   "id": "s-a46e7b9bd8",
+   "sources": [
+    {
+     "quote": "Need 2 ground rods for main breaker. Conduit goes all the way to ground surface",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main breaker needs two ground rods, with conduit running to the ground surface."
+  },
+  {
+   "field": "parts",
+   "id": "s-fceeabaa7c",
+   "sources": [
+    {
+     "quote": "Prepare 3/4“ conduit, 50” long for the ground rod with clamp",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each rod's conduit is 3/4 inch, 50 inches long, with a clamp, in the Build 5 instructions."
+  },
+  {
+   "field": "parts",
+   "id": "s-c16d944175",
+   "sources": [
+    {
+     "quote": "Ground Rod. ½” conduit terminates underground.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "An earlier drawing shows the rod conduit as 1/2 inch, ending underground."
+  },
+  {
+   "field": "why",
+   "id": "s-510efffa8e",
+   "sources": [
+    {
+     "quote": "¾” because ½” is not sourceable locally",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The conduit moved to 3/4 inch because 1/2 inch cannot be bought locally."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-8f8447c008",
+   "sources": [
+    {
+     "quote": "attach conduit mounting clamp at 14” below meter base",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The conduit clamp sits 14 inches below the meter base."
+  },
+  {
+   "field": "checks",
+   "id": "s-b352cc6b26",
+   "sources": [
+    {
+     "quote": "2 grounds connected, ground clamp tight. Clamps even.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before power from the pole, both grounds must be connected with tight, even clamps."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-d11cbb2119",
+   "sources": [
+    {
+     "quote": "PV can be grounded at the service entrance panel using the same ground. Use 6 ga al or 8 ga copper.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV can be grounded at the service entrance panel using the same ground, with 6 ga aluminum or 8 ga copper."
+  }
+ ],
+ "title": "Ground Rod",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

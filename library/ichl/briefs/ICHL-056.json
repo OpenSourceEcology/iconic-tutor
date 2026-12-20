@@ -1,0 +1,176 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-056",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-fc99b5093b"
+   ],
+   "field": "tools",
+   "id": "q-5c8fff5e2f",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The hackathon plan assumes 120 modules with 16 people each, but the library now has about 301 modules. Does a team of 16 per module still hold?",
+   "state": "open",
+   "why": "The module count has grown."
+  },
+  {
+   "about": [
+    "s-fc99b5093b"
+   ],
+   "field": "sequence",
+   "id": "q-e85ebf797c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "When one person hands a half-finished module to the next shift, what must the handoff note contain so the next person can continue?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-5980282401"
+   ],
+   "field": "sequence",
+   "id": "q-7da51083f6",
+   "kind": "gap",
+   "options": [],
+   "prompt": "On the build site, how do you split a swarm of 24 into roles and lanes so people are not waiting on each other?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0f6f08f098",
+   "sources": [
+    {
+     "quote": "Collaboration process. Scope: Defines high-parallelism team coordination, role handoffs, and swarm-build working methods. Boundary: excludes the physical modules being built and formal organizational governance beyond the build process.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Collaboration process. Scope: Defines high-parallelism team coordination, role handoffs, and swarm-build working methods. Boundary: excludes the physical modules being built and formal organizational governance beyond the build process."
+  },
+  {
+   "field": "best_source",
+   "id": "s-2d1a2c3228",
+   "sources": [
+    {
+     "quote": "[[Iconic Extreme Collaboration|Extreme Collaboration]]",
+     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
+     "title": "Iconic CAD Housing Library",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+    }
+   ],
+   "status": "sourced",
+   "text": "The library links this module to a wiki page named Iconic Extreme Collaboration."
+  },
+  {
+   "field": "what",
+   "id": "s-ad615f8567",
+   "sources": [
+    {
+     "quote": "Because we work with modular design, a team of any size can collaborate if the overall design is broken up clearly using the principles of modular design",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Because the design is modular, a team of any size can collaborate if the design is broken up clearly."
+  },
+  {
+   "field": "what",
+   "id": "s-4ab05cc498",
+   "sources": [
+    {
+     "quote": "The critical ingredient to making this work is Collaborative Literacy - understanding how to work with a crew of 2000 so this doesn't become an ugly out of control mess.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "Collaborative literacy is the skill of working with a very large crew without it becoming an out-of-control mess."
+  },
+  {
+   "field": "tools",
+   "id": "s-fc99b5093b",
+   "sources": [
+    {
+     "quote": "120 modules - team of 16 each. 3 shifts of 8 hours - 6000 people participate in all. Tag-team method: learn how to take off from where someone left.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hackathon plan has a team of 16 per module on 120 modules, in 3 shifts of 8 hours, with a tag-team method for taking over where someone left off."
+  },
+  {
+   "field": "tools",
+   "id": "s-5980282401",
+   "sources": [
+    {
+     "quote": "Swarm of 24 minimum, but better with 48 people.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "An on-site swarm needs at least 24 people, better 48."
+  },
+  {
+   "field": "sequence",
+   "id": "s-2d32247444",
+   "sources": [
+    {
+     "quote": "For speed, do a large redundant swarm. Applicable wherever speed is necessary.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "When speed matters and the team is large, individual small programs are written in parallel and merged at the end."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-2dbce9b3b3",
+   "sources": [
+    {
+     "quote": "Cons: Lots of redundancy - waste of effort. Separate coordination step at the end combines all parts into one file.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cost of a redundant swarm is duplicated effort and a separate step to merge the parts."
+  },
+  {
+   "field": "why",
+   "id": "s-ff25649fe2",
+   "sources": [
+    {
+     "quote": "Goal is full public engagement for anyone who believes that they can design things.",
+     "sha256": "fa3c2a28bbac3eacd127bc835c39bd4004b1b7af83c7591c9bbcf98f3150c3be",
+     "title": "Iconic CAD Housing Interfaces + Build Order + Validation",
+     "url": "https://docs.google.com/presentation/d/17T0oAaNGr7jpFIz6awD-eabs-Rxf831s9BxTDx549Mw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The goal of the CAD swarm process is full public engagement for anyone who believes they can design things."
+  }
+ ],
+ "title": "Extreme Collaboration",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

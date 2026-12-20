@@ -1,0 +1,104 @@
+{
+ "family": "family:foundation-concrete",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-053",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-7f2c9f1467",
+   "kind": "gap",
+   "options": [],
+   "prompt": "For a slab, when do we mix by hand versus have a truck deliver, and what crew and water ratio do we use?",
+   "state": "open",
+   "why": "The sources cost bag mixing and say a truck is cheaper per yard but give no threshold."
+  },
+  {
+   "about": [],
+   "field": "checks",
+   "id": "q-6ea37c82c6",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What consistency or slump do we aim for in the Steele mixer, and how do we test it?",
+   "state": "open",
+   "why": "No consistency check is stated."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-daf81e5af6",
+   "sources": [
+    {
+     "quote": "Material preparation process. Scope: Defines batching and mixing concrete to the required consistency and quantity for a construction task. Boundary: excludes formwork, reinforcement, placement geometry, and cured-concrete finishing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Material preparation process. Scope: Defines batching and mixing concrete to the required consistency and quantity for a construction task. Boundary: excludes formwork, reinforcement, placement geometry, and cured-concrete finishing."
+  },
+  {
+   "field": "materials",
+   "id": "s-99da9854d2",
+   "sources": [
+    {
+     "quote": "60x 60 lb bags per yard, or $240 in materials per yard. Cheaper to get a truck to deliver.\nOne 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 60 lb bag makes 0.45 cu ft of concrete, and about 60 bags make a yard, roughly $240 in materials per yard."
+  },
+  {
+   "field": "tools",
+   "id": "s-7daa993d09",
+   "sources": [
+    {
+     "quote": "Steele Mixer takes 1:30 min per 60 lb bag.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Steele mixer takes 1 minute 30 seconds per 60 lb bag."
+  },
+  {
+   "field": "tools",
+   "id": "s-232622be52",
+   "sources": [
+    {
+     "quote": "These are instructions for the manual Steele Mixer, the most effective manual mixer that we know of.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Steele mixer is the most effective manual mixer OSE knows of."
+  },
+  {
+   "field": "sequence",
+   "id": "s-42d2410956",
+   "sources": [
+    {
+     "quote": "Assemble handles - 3 bolts each",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Steele mixer assembly: handles with 3 bolts each, then axle with heads outside the tub, then place on legs."
+  }
+ ],
+ "title": "Concrete Mixing",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

@@ -1,0 +1,121 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-218",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-95464f5810",
+    "s-22c2462741"
+   ],
+   "field": "parts",
+   "id": "q-f42e518df7",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One Build 7 note says use a combination plate with one blank and one outlet, but another says no, they are 3 times as expensive, and use a double plate with a blank insert. Which do we use?",
+   "state": "open",
+   "why": "The two notes in the same deck disagree."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-ea1ecd4008",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Do covers go on right after the device is wired, or after paint? What is the orientation rule for the plate?",
+   "state": "open",
+   "why": "The page covers fit but gives no order or orientation."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-182f6c59a8",
+   "sources": [
+    {
+     "quote": "Electrical finish component. Scope: Defines faceplates/covers closing electrical device boxes, including fit and orientation. Boundary: excludes the device, box, and branch wiring.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical finish component. Scope: Defines faceplates/covers closing electrical device boxes, including fit and orientation. Boundary: excludes the device, box, and branch wiring."
+  },
+  {
+   "field": "best_source",
+   "id": "s-714057615d",
+   "sources": [
+    {
+     "quote": "*Double covers with blank [",
+     "sha256": "4d027969f6db70ace1dc6014d7c1b61b94f8ef69f79ee2b1315112ddfb7a0b74",
+     "title": "Outlet Covers",
+     "url": "https://wiki.opensourceecology.org/wiki/Outlet_Covers"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Outlet Covers wiki page links a Build 8 slide about double covers with a blank."
+  },
+  {
+   "field": "parts",
+   "id": "s-d1eea5f551",
+   "sources": [
+    {
+     "quote": "Double with One blank.\nBlank wall plate insert. 10 pack.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A double cover plate with one outlet hole and one blank insert is the preferred option; blank wall plate inserts come in a pack of 10."
+  },
+  {
+   "field": "why",
+   "id": "s-95464f5810",
+   "sources": [
+    {
+     "quote": "Use a double decora plate with blank insert. This saves on Distinct Part Count.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A double Decora plate with a blank insert is used because it saves on distinct part count."
+  },
+  {
+   "field": "parts",
+   "id": "s-0976248318",
+   "sources": [
+    {
+     "quote": "Cover-up Cover Plate. But only works for coverup of non- decorator because decorator doesn’t have a mid hole.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cover-up cover plates only cover non-decorator devices because a decorator device has no mid hole; an adapter covers a non-decorator with a decorator."
+  },
+  {
+   "field": "parts",
+   "id": "s-22c2462741",
+   "sources": [
+    {
+     "quote": "Use combination plate - No, these are 3x as expensive.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 7 notes first say to use a combination plate with one empty and one outlet opening, then say they are 3 times as expensive."
+  }
+ ],
+ "title": "Outlet Covers",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

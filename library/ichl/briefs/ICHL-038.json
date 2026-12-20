@@ -1,0 +1,285 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-038",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-6cb48be233",
+    "s-d3b642f181"
+   ],
+   "field": "sequence",
+   "id": "q-04d25048b5",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One source says to mask the interior door hinges before painting, the other says do not mask them and instead take the doors off at the end and clean the hinges in hot water. Which do we do?",
+   "state": "open",
+   "why": "It changes the painting steps and the order of door install."
+  },
+  {
+   "about": [
+    "s-91ee4444e2",
+    "s-081172d914"
+   ],
+   "field": "tools",
+   "id": "q-531f1b812c",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The library page plans a 5 day build with a trained crew of 24, and a financing slide plans a 12 person crew for 5 days plus a swarm. Which crew size is the target now?",
+   "state": "open",
+   "why": "The workflow and its parallel lanes depend on how many people there are."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-e89e564bfb",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The task breakdown says to gain clarity on the whole stain and paint sequence. What order do stain, primer and paint go in, for walls, trim, deck and ceiling?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-f27de3a3f1",
+    "s-9676fdb2df"
+   ],
+   "field": "checks",
+   "id": "q-4f2a5efb0f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which inspections must pass before a wall cavity or the floor cavity is closed up? The sources list rough tests and a PEX check but no single gate list.",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-4068eaf639"
+   ],
+   "field": "best_source",
+   "id": "q-a9f0e6879b",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The sequence page leans on Seed Home 2 and Seed Home 4 to 7 decks. Is the Seed Home 4 breakdown still the sequence to use for the 2026 procedure?",
+   "state": "open",
+   "why": "Several slides are from earlier builds."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-6465b0e130",
+   "sources": [
+    {
+     "quote": "Development / construction process. Scope: Defines build sequences, dependencies, parallelizable work, handoffs, and completion gates. Boundary: excludes the physical geometry of the resulting modules except where sequence depends on it.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Development / construction process. Scope: Defines build sequences, dependencies, parallelizable work, handoffs, and completion gates. Boundary: excludes the physical geometry of the resulting modules except where sequence depends on it."
+  },
+  {
+   "field": "best_source",
+   "id": "s-4068eaf639",
+   "sources": [
+    {
+     "quote": "Build diagram - stepwise - [https://docs.google.com/presentation/d/1-b0Z25VQW3Gxsj7ulpfjkD2znx9IiSWyYDNrlmzWLUk/edit",
+     "sha256": "6dcd59a851fe418997b9bac33b8546e6839e1319d848cc023d54dd356e4508b1",
+     "title": "Build Sequence and House Modules",
+     "url": "https://wiki.opensourceecology.org/wiki/Build_Sequence_and_House_Modules"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build Sequence and House Modules page points to a stepwise build diagram from Seed Home 2 as its sequence source."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0ee84e4fbc",
+   "sources": [
+    {
+     "quote": "The art of modular, swarm builds involves large-scale parallelizing of build steps - limited only by the number of participants.",
+     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
+     "title": "Iconic CAD Housing Library",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+    }
+   ],
+   "status": "sourced",
+   "text": "Modules are not built in a fixed order; build steps are parallelized as far as the number of participants allows."
+  },
+  {
+   "field": "tools",
+   "id": "s-42bc0140e2",
+   "sources": [
+    {
+     "quote": "In an ideal situation with a large number of non-expert participants such as around 200, all the modules could be prepared in a single day as the foundation is prepared, and installed on the second, with finishing on the third, and final punch list on the fourth day.",
+     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
+     "title": "Iconic CAD Housing Library",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+    }
+   ],
+   "status": "sourced",
+   "text": "With about 200 non-expert participants, modules are prepared on day one while the foundation is prepared, installed on day two, finished on day three, with a punch list on day four."
+  },
+  {
+   "field": "tools",
+   "id": "s-91ee4444e2",
+   "sources": [
+    {
+     "quote": "We are developing a 5 day build method for a trained crew of 24.",
+     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
+     "title": "Iconic CAD Housing Library",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 5 day build method for a trained crew of 24 is under development."
+  },
+  {
+   "field": "sequence",
+   "id": "s-fa61aee330",
+   "sources": [
+    {
+     "quote": "Foundation Sill Plate Structure Modules Build First Floor Platform Skin Exterior Assemblies Roof",
+     "sha256": "0b8762c1a2907eb4ed71e2fe6fd13e1ecb731f4feadd015c56dacf4c5603c545",
+     "title": "Task Breakdown",
+     "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The exterior workflow runs foundation, sill plate, structure modules, first floor platform, skin, exterior assemblies, roof."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6979646740",
+   "sources": [
+    {
+     "quote": "build order is blocking/apertures/preassembly/beadboard/box mounting.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For an electrical box on a module the order is blocking, apertures, preassembly, beadboard, then box mounting."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6c0146f77f",
+   "sources": [
+    {
+     "quote": "Wiring and other conduits - need to install prior to sheathing, but after penetrations.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Penetrations come first, then wiring and conduits, then sheathing, and blocking locations must be known before sheathing."
+  },
+  {
+   "field": "why",
+   "id": "s-ff0e8b803b",
+   "sources": [
+    {
+     "quote": "Scope of each subassembly is determined in a way that we can maximize the work done during the benchtop prep phase",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Subassembly scope is chosen to put as much work as possible in the benchtop prep phase, so little problem-solving is left for the site."
+  },
+  {
+   "field": "checks",
+   "id": "s-f27de3a3f1",
+   "sources": [
+    {
+     "quote": "Do Complete Rough Electrical Test Do Water System Pressure Test Do rough Plumbing Test",
+     "sha256": "0b8762c1a2907eb4ed71e2fe6fd13e1ecb731f4feadd015c56dacf4c5603c545",
+     "title": "Task Breakdown",
+     "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the interior workflow a complete rough electrical test, a water system pressure test and a rough plumbing test are listed after the interior walls and before beadboard and insulation."
+  },
+  {
+   "field": "checks",
+   "id": "s-becbfe8976",
+   "sources": [
+    {
+     "quote": "Definition of Done: describe what happens after self-quality control",
+     "sha256": "2bc7ccc959a8c386aba149bb45ba75e0effdd003963124fe6d9218de189faa4e",
+     "title": "Iconic CAD House",
+     "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each step's checklist is meant to say what happens to the work after the crew's own quality check."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-9676fdb2df",
+   "sources": [
+    {
+     "quote": "Careful to verify that Water Heater Inlet PEX and any other PEX is not nailed through after BB is installed on the first side of double wall",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before closing a double wall cavity, check that the water heater inlet PEX and other PEX has not been nailed through by beadboard on the first side."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6cb48be233",
+   "sources": [
+    {
+     "quote": "Install interior doors, mask the hinges",
+     "sha256": "0b8762c1a2907eb4ed71e2fe6fd13e1ecb731f4feadd015c56dacf4c5603c545",
+     "title": "Task Breakdown",
+     "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The task breakdown has interior doors installed with their hinges masked before painting."
+  },
+  {
+   "field": "sequence",
+   "id": "s-d3b642f181",
+   "sources": [
+    {
+     "quote": "Interior Doors - do not mask hinges. Take off at end and clean in hot water.",
+     "sha256": "2bc7ccc959a8c386aba149bb45ba75e0effdd003963124fe6d9218de189faa4e",
+     "title": "Iconic CAD House",
+     "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The housing module list says not to mask interior door hinges but to take the doors off at the end and clean the hinges in hot water."
+  },
+  {
+   "field": "tools",
+   "id": "s-081172d914",
+   "sources": [
+    {
+     "quote": "OSE flat $50k fee - management, 12 person crew, 5 days + swarm.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A financing slide plans an OSE management fee with a 12 person crew for 5 days plus a swarm."
+  }
+ ],
+ "title": "Build Workflows",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

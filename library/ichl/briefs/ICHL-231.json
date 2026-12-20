@@ -1,0 +1,120 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-231",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-73fa12db2f"
+   ],
+   "field": "variants",
+   "id": "q-c7aaa69a16",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the 20A oven the one we build, or has it been replaced?",
+   "state": "open",
+   "why": "Build 6 says 20A is the common size, while Build 8 gives the oven as 240V."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-2a34e1474d",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the oven cabinet opening and door-swing clearance?",
+   "state": "open",
+   "why": "The slides link an oven stand without giving the opening size."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-fbc3c46958",
+   "sources": [
+    {
+     "quote": "Kitchen appliance. Scope: Defines oven envelope, cabinet opening, support, electrical interface, ventilation, door swing, and service clearance. Boundary: excludes cabinet fabrication beyond the opening and branch wiring upstream.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Kitchen appliance. Scope: Defines oven envelope, cabinet opening, support, electrical interface, ventilation, door swing, and service clearance. Boundary: excludes cabinet fabrication beyond the opening and branch wiring upstream."
+  },
+  {
+   "field": "best_source",
+   "id": "s-2b666a98c9",
+   "sources": [
+    {
+     "quote": "*20a version [https://docs.google.com/presentation/d/1HqEL",
+     "sha256": "b58f8fbafc280e37bd5db39a7e033e50d204527a376eab3c84a6e2a5775fb30b",
+     "title": "Iconic Oven",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Oven"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links a 20a version in Build 6 and an About slide in Build 7."
+  },
+  {
+   "field": "function",
+   "id": "s-73fa12db2f",
+   "sources": [
+    {
+     "quote": "Oven 240V 2 wire",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The oven is a 240V 2-wire connection."
+  },
+  {
+   "field": "function",
+   "id": "s-03540fc3f4",
+   "sources": [
+    {
+     "quote": "Oven has built-in cooling fan",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The oven has a built-in cooling fan."
+  },
+  {
+   "field": "sequence",
+   "id": "s-d2f13308d9",
+   "sources": [
+    {
+     "quote": "Cut out induction cooktop hole. Drill out wire holes for oven and cooktop. Fit cooktop with wire, fit oven with wire. Spacing requirements. Remove appliances until top cabinet is done.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cut the cooktop hole and drill oven and cooktop wire holes, fit both appliances, then remove them until the top cabinet is done."
+  },
+  {
+   "field": "parts",
+   "id": "s-063bb35100",
+   "sources": [
+    {
+     "quote": "Stove Option: Fits in a Cabinet\n20A circuit",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stove option fits in a cabinet and is on a 20A circuit."
+  }
+ ],
+ "title": "Oven",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

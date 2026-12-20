@@ -1,0 +1,134 @@
+{
+ "family": "family:trenching-sitework",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-001",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-348c8918d7"
+   ],
+   "field": "best_source",
+   "id": "q-398f61d0a5",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The Site Plan page says to draw by hand in Inkscape, and the Iconic page says site plans are automated. Is the Inkscape template still the way, or is the automated schema the current one?",
+   "state": "open",
+   "why": "Decides which source a newcomer follows."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-64193382f6",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which items does the building department actually require on a site plan for one of our houses?",
+   "state": "open",
+   "why": "The page points to a list of artifacts but no list is given in the sources."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-14f24b34c7",
+   "sources": [
+    {
+     "quote": "Plan / reference artifact. Scope: Defines house placement, footprint, orientation, major access and utility connection reference points on the site. Includes landscape trees and plantings, hardscape, waterscape if any. Boundary: excludes detailed grading, trench, landscape, foundation, or building-component geometry.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plan / reference artifact. Scope: Defines house placement, footprint, orientation, major access and utility connection reference points on the site. Includes landscape trees and plantings, hardscape, waterscape if any. Boundary: excludes detailed grading, trench, landscape, foundation, or building-component geometry."
+  },
+  {
+   "field": "what",
+   "id": "s-ca577b33d3",
+   "sources": [
+    {
+     "quote": "The inputs are lot or land dimensions, and a building floor plan is extracted from the framing designer.",
+     "sha256": "f8784fed69375fc88edb4d19f3a57bd85e119e969b14c6061ab4bd1cea44e7b9",
+     "title": "Iconic Site Plan",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
+    }
+   ],
+   "status": "sourced",
+   "text": "Iconic CAD produces site plans automatically from lot dimensions and a floor plan taken from the framing designer."
+  },
+  {
+   "field": "parts",
+   "id": "s-a4a4874c34",
+   "sources": [
+    {
+     "quote": "library contains floor plan, landscape trees, driveway, sewer line, water line, power line, internet line.",
+     "sha256": "f8784fed69375fc88edb4d19f3a57bd85e119e969b14c6061ab4bd1cea44e7b9",
+     "title": "Iconic Site Plan",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
+    }
+   ],
+   "status": "sourced",
+   "text": "The site plan part library covers floor plan, trees, driveway, sewer, water, power and internet lines."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-9e0a0f2a68",
+   "sources": [
+    {
+     "quote": "the house compiler for walls extracts a floor plan file, which is fed into this schema.",
+     "sha256": "f8784fed69375fc88edb4d19f3a57bd85e119e969b14c6061ab4bd1cea44e7b9",
+     "title": "Iconic Site Plan",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
+    }
+   ],
+   "status": "sourced",
+   "text": "The house compiler for walls produces the floor plan file that feeds the site plan."
+  },
+  {
+   "field": "best_source",
+   "id": "s-adee6b1580",
+   "sources": [
+    {
+     "quote": "Seed Eco-Home 4 site plan",
+     "sha256": "f8784fed69375fc88edb4d19f3a57bd85e119e969b14c6061ab4bd1cea44e7b9",
+     "title": "Iconic Site Plan",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Seed Eco-Home 4 site plan slides are listed as a work doc for this module."
+  },
+  {
+   "field": "sequence",
+   "id": "s-348c8918d7",
+   "sources": [
+    {
+     "quote": "Overlay on any digital image of the site, or survey, to get property boundaries at proper scale.",
+     "sha256": "0df20f09a4a3ac1b2187b148d4bf57be5348c51ef174ed8a77e012e050d7a698",
+     "title": "Site Plan",
+     "url": "https://wiki.opensourceecology.org/wiki/Site_Plan"
+    }
+   ],
+   "status": "sourced",
+   "text": "By hand, site plans are drawn in Inkscape from OSE's icon template and overlaid on a site image or survey to get the boundary at scale."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-5d69c7aecf",
+   "sources": [
+    {
+     "quote": "Meter base is 20’ from NE corner of house between garage and house proper",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "On one Seed Eco-Home site the meter base sits 20 feet from the NE corner of the house, between garage and house."
+  }
+ ],
+ "title": "Site Plan",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

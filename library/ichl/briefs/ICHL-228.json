@@ -1,0 +1,165 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-228",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-bf252d3afa",
+    "s-5250646595"
+   ],
+   "field": "best_source",
+   "id": "q-261a3da0e1",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the 2024 vBOM the current one, and is the 2023 one outdated?",
+   "state": "open",
+   "why": "The wiki lists both and a newer build may have changed the parts."
+  },
+  {
+   "about": [
+    "s-a25289fb8a"
+   ],
+   "field": "dimensions",
+   "id": "q-b6cd1d1c9e",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is 49 inches from the wall the center of the big heater, and measured to which face?",
+   "state": "open",
+   "why": "The slide gives the number without saying which heater it applies to."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0782fd4301",
+   "sources": [
+    {
+     "quote": "Water-heating equipment. Scope: Defines water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water-heating equipment. Scope: Defines water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration."
+  },
+  {
+   "field": "best_source",
+   "id": "s-c7649e6d0c",
+   "sources": [
+    {
+     "quote": "*Water heater strategy",
+     "sha256": "55fd80a510e0cfc48a68d4fdc327c1c8cdd89c58489227b49ae8d1389517f64a",
+     "title": "Water Heater",
+     "url": "https://wiki.opensourceecology.org/wiki/Water_Heater"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links a slide on the water heater strategy."
+  },
+  {
+   "field": "why",
+   "id": "s-425a177f3c",
+   "sources": [
+    {
+     "quote": "Seed Eco-Home features superefficient operation that can be powered completely by solar energy if an eco-conscious user chooses to do so using an 8 gallon minitank heater.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Seed Eco-Home can run entirely on solar using an 8 gallon minitank heater."
+  },
+  {
+   "field": "why",
+   "id": "s-c132042454",
+   "sources": [
+    {
+     "quote": "Transition between the two modes is as simple as flipping a switch to turn on a grid-powered heater.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "A user switches to grid power by flipping a switch that turns on a grid-powered heater."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-d0164f2434",
+   "sources": [
+    {
+     "quote": "Cold inlet for Marey is on the right, in our case that inlet is hot water.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the Marey the cold inlet is on the right, which in this build takes hot water."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a25289fb8a",
+   "sources": [
+    {
+     "quote": "Center of heater 49” from wall",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The center of the heater is 49 inches from the wall."
+  },
+  {
+   "field": "tools",
+   "id": "s-144d39798f",
+   "sources": [
+    {
+     "quote": "Suggested mode for low hot water demand is to turn off the hot water heater at the water heater or at the breaker.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For low hot water demand, turn the heater off at the heater or at the breaker."
+  },
+  {
+   "field": "best_source",
+   "id": "s-bf252d3afa",
+   "sources": [
+    {
+     "quote": "vBOM, 2023 - [https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4/edit#slide=id.g23bb99adedc_0_255]",
+     "sha256": "55fd80a510e0cfc48a68d4fdc327c1c8cdd89c58489227b49ae8d1389517f64a",
+     "title": "Water Heater",
+     "url": "https://wiki.opensourceecology.org/wiki/Water_Heater"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links a 2023 vBOM."
+  },
+  {
+   "field": "best_source",
+   "id": "s-5250646595",
+   "sources": [
+    {
+     "quote": "vBOM, 2024 - [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0/edit#slide=id.g2d0b2365b8f_0_104]",
+     "sha256": "55fd80a510e0cfc48a68d4fdc327c1c8cdd89c58489227b49ae8d1389517f64a",
+     "title": "Water Heater",
+     "url": "https://wiki.opensourceecology.org/wiki/Water_Heater"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links a 2024 vBOM."
+  }
+ ],
+ "title": "Water Heater",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

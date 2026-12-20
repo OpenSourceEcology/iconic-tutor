@@ -1,0 +1,163 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-133",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "variants",
+   "id": "q-7de2ec87f4",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which bathroom sink drain versions do we build: single sink, double vanity, or both, and on which floors?",
+   "state": "open",
+   "why": "Floor 1 has a single drain slide and floor 2 a double sink at 33 inches."
+  },
+  {
+   "about": [
+    "s-2ddc92a3f0",
+    "s-728a53adf9"
+   ],
+   "field": "dimensions",
+   "id": "q-1a3cebddf2",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The 10-3/8 inch from the back wall and 7.5 inch below vanity surface come from Build 8. Are they the final rough-in numbers for the vanity drain?",
+   "state": "open",
+   "why": "Earlier slides give 10 or 15 inches from the wall."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-14bf372f28",
+   "sources": [
+    {
+     "quote": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the bathroom sink. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the bathroom sink. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection."
+  },
+  {
+   "field": "best_source",
+   "id": "s-72ae72b77b",
+   "sources": [
+    {
+     "quote": "Second floor - goes into the utility wall",
+     "sha256": "dfdfb1b89d3058726fba2fd27622d1c4d3a28478f5e77082ec4cd091e0f35c67",
+     "title": "Bathroom Sink Drain Assembly",
+     "url": "https://wiki.opensourceecology.org/wiki/Bathroom_Sink_Drain_Assembly"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists Build 3 slides for kitchen and bath drains and Build 4 slides for the second floor drain going into the utility wall, the vanities and finish trim."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b0c3accfd3",
+   "sources": [
+    {
+     "quote": "See double wall in the [[Master CAD]]",
+     "sha256": "dfdfb1b89d3058726fba2fd27622d1c4d3a28478f5e77082ec4cd091e0f35c67",
+     "title": "Bathroom Sink Drain Assembly",
+     "url": "https://wiki.opensourceecology.org/wiki/Bathroom_Sink_Drain_Assembly"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page says to see the double wall in the master CAD."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a1e3d13f95",
+   "sources": [
+    {
+     "quote": "refers to the most complete CAD set - for Seed Eco-Home 4",
+     "sha256": "9bf49f9611c5a93182eb212e88665499535436be63800c1879fa8554b42186e6",
+     "title": "Master CAD",
+     "url": "https://wiki.opensourceecology.org/wiki/Master_CAD"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Master CAD is the most complete set, for Seed Eco-Home 4, and is missing later modular trusses, power center and heat pump."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c5abb502e2",
+   "sources": [
+    {
+     "quote": "33” critical dimension",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A double bathroom sink needs a 33 inch critical dimension between the drains."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2ddc92a3f0",
+   "sources": [
+    {
+     "quote": "Floor 2: Tee on floor 2. Drain is 10-⅜” from back wall. Drain is 7.5” below vanity surface (not top of backsplash). Drains are ~14” from edge.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vanity drain is 10-3/8 inches from the back wall and 7.5 inches below the vanity surface, with drains about 14 inches from the edge."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-728a53adf9",
+   "sources": [
+    {
+     "quote": "Floor 1: Drain is about 24.5” from edge (half way), 10-⅜” from back wall",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "On floor 1 the bathroom drain is about 24.5 inches from the edge and 10-3/8 inches from the back wall."
+  },
+  {
+   "field": "parts",
+   "id": "s-eb611f5e08",
+   "sources": [
+    {
+     "quote": "We can avoid this hell  labor persective - 12 glue joints, 24 parts) with 2 parts, no glue.",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "Rigid PVC under a double sink takes 12 glue joints and 24 parts, while the flexible alternative takes 2 parts and no glue."
+  },
+  {
+   "field": "why",
+   "id": "s-c5ddeb4fd4",
+   "sources": [
+    {
+     "quote": "Oversize bath sink to allow non-use of AAV if AHJ allows",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bath sink is oversized so an air admittance valve can be skipped if the authority having jurisdiction allows."
+  }
+ ],
+ "title": "Bathroom Sink Drain Assembly",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

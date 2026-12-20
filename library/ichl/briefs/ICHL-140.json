@@ -1,0 +1,219 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-140",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-3b02c3140b",
+    "s-45e6f77cea"
+   ],
+   "field": "dimensions",
+   "id": "q-2c77eb1245",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Build 3 gives the toilet stub height as 7 inches plus or minus 2, and Build 4 gives 8 inches plus or minus 2. Which do we build?",
+   "state": "open",
+   "why": "The stub height decides whether plumbing must be re-cut after rough-in."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-b822b8469e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Both decks say the one outstanding question is the pipe height at the module midpoint, 6.5 inches in the cavity or 13 inches from the floor, and whether that works on the second floor. What did you settle on?",
+   "state": "open",
+   "why": "The slide says this height must be known to avoid re-cutting after rough-in."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-390c34b0f8",
+   "sources": [
+    {
+     "quote": "Fixture DWV rough-in. Scope: Defines the floor-specific drain branch, fitting/closet-flange or tub connection location, slope, and connection for second floor toilet drain. Boundary: excludes fixture water supply, fixture trim, and main DWV beyond the branch connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture DWV rough-in. Scope: Defines the floor-specific drain branch, fitting/closet-flange or tub connection location, slope, and connection for second floor toilet drain. Boundary: excludes fixture water supply, fixture trim, and main DWV beyond the branch connection."
+  },
+  {
+   "field": "best_source",
+   "id": "s-17f34693c0",
+   "sources": [
+    {
+     "quote": "Technical Drawings included",
+     "sha256": "cde18bf0e901ec5edbb565a9b1e27c33c44953e3bbd5e845b312333afad0fe89",
+     "title": "Second Floor Toilet Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Toilet_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links a vBOM and pictures in Build 3, and says technical drawings are included in Build 4."
+  },
+  {
+   "field": "sequence",
+   "id": "s-9535fbfaa1",
+   "sources": [
+    {
+     "quote": "Cut 5” hole for toilet and for 2nd sink drain",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cut a 5 inch hole for the toilet and for the second sink drain, then insert and mount only the toilet flange."
+  },
+  {
+   "field": "sequence",
+   "id": "s-495c7eef55",
+   "sources": [
+    {
+     "quote": "Install 2nd floor toilet assembly, connecting to toilet flange and to Wall I1 PVC assembly.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The second floor toilet assembly then connects to the toilet flange and to the Wall I1 PVC assembly."
+  },
+  {
+   "field": "joints",
+   "id": "s-4eab4ed142",
+   "sources": [
+    {
+     "quote": "Install Flange, but add ¼” spacer under flange for flooring.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The flange is installed with a 1/4 inch spacer under it for flooring."
+  },
+  {
+   "field": "sequence",
+   "id": "s-eb51c5c4a8",
+   "sources": [
+    {
+     "quote": "Once fit is verified, glue the closet elbow-pipe-heel elbow, and glue to Module 1 PVC",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The assembly is dry fit to the main double fixture tee, and the closet elbow, pipe and heel elbow are glued only after the fit is verified."
+  },
+  {
+   "field": "parts",
+   "id": "s-f218401f93",
+   "sources": [
+    {
+     "quote": "3” elbow with 2” Heel",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The toilet connection uses a 3 inch elbow with a 2 inch heel."
+  },
+  {
+   "field": "parameters",
+   "id": "s-b7df0020fe",
+   "sources": [
+    {
+     "quote": "Adjustable 1” back and forth - cut 5” hole in cavity so that toilet drain assembly can pivot slightly around toilet flange",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The toilet drain assembly is adjustable 1 inch back and forth, because the cavity hole is cut at 5 inches so the assembly can pivot around the flange."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f2d2147b78",
+   "sources": [
+    {
+     "quote": "4.8+4.5+5.6=14.9” drop verified from measured dimensions",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drop from the toilet is verified from measured dimensions as 14.9 inches."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-ff17f8c2e4",
+   "sources": [
+    {
+     "quote": "This toiletdrop determines digital location of double fixture tee of Module I1.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The toilet drop determines the digital location of the double fixture tee of Module I1."
+  },
+  {
+   "field": "parts",
+   "id": "s-7ca55743bd",
+   "sources": [
+    {
+     "quote": "Ideally 4 OD Flange + 4” ID closet flange",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The flange is ideally a 4 inch OD flange with a 4 inch ID closet flange."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-3b02c3140b",
+   "sources": [
+    {
+     "quote": "Ideally 4 OD Flange + 4” ID closet flange\n7” +/- 2”",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the Build 3 deck the stub height is given as 7 inches plus or minus 2."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-45e6f77cea",
+   "sources": [
+    {
+     "quote": "Ideally 4 OD Flange + 4” ID closet flange\n8” +/- 2”",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the Build 4 deck the stub height is given as 8 inches plus or minus 2."
+  }
+ ],
+ "title": "Second Floor Toilet Drain",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

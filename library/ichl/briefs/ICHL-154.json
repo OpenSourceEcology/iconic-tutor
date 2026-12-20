@@ -1,0 +1,250 @@
+{
+ "family": "family:hvac-ventilation",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-154",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-2383ed93cb",
+    "s-1762581d57"
+   ],
+   "field": "dimensions",
+   "id": "q-32b4c826b5",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Where is the indoor unit mounted: 91 inches or higher from the floor, or 8 inches from the ceiling? Which edge of the unit is measured?",
+   "state": "open",
+   "why": "Two slides give two heights."
+  },
+  {
+   "about": [
+    "s-e16144885f",
+    "s-7255c7b413"
+   ],
+   "field": "parts",
+   "id": "q-16f138e1f4",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the interface plate built from 1x4 or 1x6 stock?",
+   "state": "open",
+   "why": "The cheatsheet shows a 1x4 and the assembly slide shows 1x6."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-bfc7f78812",
+   "sources": [
+    {
+     "quote": "HVAC equipment submodule. Scope: Defines indoor heat-pump unit geometry, mounting, service clearance, condensate/refrigerant/power interfaces. Boundary: excludes outdoor unit and building envelope except at penetrations.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "HVAC equipment submodule. Scope: Defines indoor heat-pump unit geometry, mounting, service clearance, condensate/refrigerant/power interfaces. Boundary: excludes outdoor unit and building envelope except at penetrations."
+  },
+  {
+   "field": "best_source",
+   "id": "s-0224a313e7",
+   "sources": [
+    {
+     "quote": "Interface plate cheatsheet",
+     "sha256": "b903b38a9d78f05b715af05cd4a185be9e22ed5a193f3f0ecc5a08b24d25a6ab",
+     "title": "Heat Pump Interior Unit",
+     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Interior_Unit"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki lists the SH4 mounting plate design, a mounting plate concept and an interface plate cheatsheet."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0eb03cf76c",
+   "sources": [
+    {
+     "quote": "measure indoor unit, verify it is 47” long and 13.5 tall on the back face",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The indoor unit is verified at 47 inches long and 13.5 inches tall on the back face, and the interface plate is built to those measured sizes."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2383ed93cb",
+   "sources": [
+    {
+     "quote": "Install indoor unit 91” or higher from floor",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Senville notes put the indoor unit 91 inches or higher from the floor."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1762581d57",
+   "sources": [
+    {
+     "quote": "Indoor unit 8” from ceiling",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Build 4 slide places the indoor unit 8 inches from the ceiling."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-779e6c6f0e",
+   "sources": [
+    {
+     "quote": "double stud should start 6.5” from edge of indoor unit on the hole side",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The double stud starts 6.5 inches from the edge of the indoor unit on the hole side."
+  },
+  {
+   "field": "parts",
+   "id": "s-d0e667b467",
+   "sources": [
+    {
+     "quote": "Top horizontal is select pine. All else is standard pine. 1x2 can be MDF.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The interface plate top horizontal is select pine, the rest is standard pine, and the 1x2 can be MDF."
+  },
+  {
+   "field": "parts",
+   "id": "s-e16144885f",
+   "sources": [
+    {
+     "quote": "Top Horizontal 1x4",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cheatsheet shows a 1x4 interface plate top horizontal."
+  },
+  {
+   "field": "parts",
+   "id": "s-7255c7b413",
+   "sources": [
+    {
+     "quote": "Interface plate adds about 14 lb (1 lb/ft for 1x6) Or 9 lb for 1x4",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The assembly slide figures the plate weight as about 14 lb for 1x6 and 9 lb for 1x4."
+  },
+  {
+   "field": "joints",
+   "id": "s-cf2d63a275",
+   "sources": [
+    {
+     "quote": "attach with [4] 3” deck screws (red) at the exposed part of the Top Horizontal.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The unit hangs on the plate with 4 deck screws, 3 inch long, at the exposed top horizontal."
+  },
+  {
+   "field": "joints",
+   "id": "s-fd6bfd89bd",
+   "sources": [
+    {
+     "quote": "Mounting bracket must be attached to studs or otherwise sufficient structure",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The mounting bracket must be attached to studs or other sufficient structure."
+  },
+  {
+   "field": "sequence",
+   "id": "s-58c84cc331",
+   "sources": [
+    {
+     "quote": "Attach the Mounting Plate to the Interface. Now we have a sandwich:",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The factory mounting plate is attached to the indoor unit, then to the interface plate."
+  },
+  {
+   "field": "sequence",
+   "id": "s-f9f36eddd2",
+   "sources": [
+    {
+     "quote": "Bend tubing bundle straight out the back combining the wire (4 items). Wrap with the tape provided and electrical tape. Place the drain on the bottom.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tubing bundle is bent straight out the back, combined with the wire, wrapped with tape, with the drain on the bottom."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-30964cb332",
+   "sources": [
+    {
+     "quote": "Wall through-hole must slope down slighly to the outside to facilitate drainage",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wall through-hole slopes slightly down to the outside for drainage."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-5fdbd5cd72",
+   "sources": [
+    {
+     "quote": "If bottom is not flush, use trim screws to suck in the bottom",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "If the bottom of the unit is not flush, trim screws are used to suck it in."
+  }
+ ],
+ "title": "Heat Pump Interior Unit",
+ "updated": "2026-12-20T21:02:14+00:00"
+}

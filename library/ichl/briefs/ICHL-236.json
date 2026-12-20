@@ -1,0 +1,134 @@
+{
+ "family": "family:finishing-processes",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-236",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-5bc6917b99"
+   ],
+   "field": "checks",
+   "id": "q-aaee5e83a4",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The wiki punch list looks like a generic new-house template (garage door openers, sprinklers, fences). Which items apply to our housing modules?",
+   "state": "open",
+   "why": "It keeps the closeout list to what the build has."
+  },
+  {
+   "about": [],
+   "field": "checks",
+   "id": "q-dba42e092d",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Who signs off the punch list and what counts as done before handoff?",
+   "state": "open",
+   "why": "The list has a walkthrough item but no pass criteria."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-bd97806670",
+   "sources": [
+    {
+     "quote": "Quality-control process / punch-list artifact. Scope: Defines final inspection items, cosmetic/functional corrections, and closeout checks before occupancy or handoff. Boundary: excludes major redesign or incomplete primary construction that should have been resolved earlier.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Quality-control process / punch-list artifact. Scope: Defines final inspection items, cosmetic/functional corrections, and closeout checks before occupancy or handoff. Boundary: excludes major redesign or incomplete primary construction that should have been resolved earlier."
+  },
+  {
+   "field": "best_source",
+   "id": "s-049f5c7581",
+   "sources": [
+    {
+     "quote": "=Work Doc=\n*Punch list",
+     "sha256": "7ecd7ec3267e8588b45e65b411359bea6f79d4fb9a18d978e23e206672f34e15",
+     "title": "Final Touchup List",
+     "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links a punch list slide in Build 8 and then lists a general new construction final punch list."
+  },
+  {
+   "field": "checks",
+   "id": "s-5bc6917b99",
+   "sources": [
+    {
+     "quote": "=== Paint & Drywall ===\n* [[Touch Up Interior Paint]]",
+     "sha256": "7ecd7ec3267e8588b45e65b411359bea6f79d4fb9a18d978e23e206672f34e15",
+     "title": "Final Touchup List",
+     "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
+    }
+   ],
+   "status": "sourced",
+   "text": "Paint and drywall items on the punch list: touch up interior and exterior paint, repair drywall dings and nail pops, caulk trim gaps and countertops, remove paint drips, clean overspray."
+  },
+  {
+   "field": "checks",
+   "id": "s-e481cbc37a",
+   "sources": [
+    {
+     "quote": "* [[Verify All Punch List Items Complete]]",
+     "sha256": "7ecd7ec3267e8588b45e65b411359bea6f79d4fb9a18d978e23e206672f34e15",
+     "title": "Final Touchup List",
+     "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
+    }
+   ],
+   "status": "sourced",
+   "text": "The final walkthrough ends with verifying all punch list items complete and accepting the builder walkthrough."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-c89896e731",
+   "sources": [
+    {
+     "quote": "Front door - some stains. Remedy: 1000 grit + solvent",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Primer mist and stains on the front door are removed with 1000 grit and solvent."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-d986823d45",
+   "sources": [
+    {
+     "quote": "Masking defects. Remedy: sand with 1000 grit, feather it out with a little bit of additional stain.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Masking defects on stained trim are sanded with 1000 grit and feathered out with a little more stain."
+  },
+  {
+   "field": "sequence",
+   "id": "s-da21c6437b",
+   "sources": [
+    {
+     "quote": "Baseboard - touch it up prior to reinstall",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Baseboards are touched up before they are reinstalled."
+  }
+ ],
+ "title": "Final Touchup List",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

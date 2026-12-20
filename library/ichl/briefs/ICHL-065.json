@@ -1,0 +1,174 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-065",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-5467d4b86e"
+   ],
+   "field": "why",
+   "id": "q-3e9e6897f1",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The driveway note says make curves, not straight, with no reason given. What is the reason?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [],
+   "field": "why",
+   "id": "q-429bc0ed32",
+   "kind": "gap",
+   "options": [],
+   "prompt": "A slide asks Box height rationale? and leaves it open. Why are lights 12 inches and smoke alarms 8 inches from the top?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-58e19bc55a"
+   ],
+   "field": "why",
+   "id": "q-18211c6931",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the half-inch beadboard crack still the accepted detail at the stair landing?",
+   "state": "open",
+   "why": "It comes from one build deck."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-e3f4a29989",
+   "sources": [
+    {
+     "quote": "Design rationale / decision knowledge. Scope: Captures why a design or construction choice exists, including tradeoffs and constraints. Boundary: excludes the authoritative geometry or requirement itself; those should live in their respective objects.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Design rationale / decision knowledge. Scope: Captures why a design or construction choice exists, including tradeoffs and constraints. Boundary: excludes the authoritative geometry or requirement itself; those should live in their respective objects."
+  },
+  {
+   "field": "what",
+   "id": "s-3c80e9f0b9",
+   "sources": [
+    {
+     "quote": "Also provide a design rationale so that the interface design becomes generative - extending the prescription to edge cases.",
+     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
+     "title": "Iconic CAD Housing Library",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+    }
+   ],
+   "status": "sourced",
+   "text": "A design rationale is written with each interface so the interface design extends to edge cases."
+  },
+  {
+   "field": "why",
+   "id": "s-5ec26aadf0",
+   "sources": [
+    {
+     "quote": "You can build the shower plumbing into the wall panel, so wall modules already contain all the plumbing",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the bathroom module the shower plumbing is built into the wall panel, so wall modules already contain all the plumbing."
+  },
+  {
+   "field": "why",
+   "id": "s-f3cf849c4c",
+   "sources": [
+    {
+     "quote": "Water supply and plumbing is all on one side, reducing plumbing lengths",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water supply and plumbing sit on one side of the bathroom to keep pipe runs short."
+  },
+  {
+   "field": "why",
+   "id": "s-4ee4ff6024",
+   "sources": [
+    {
+     "quote": "Separating interior and exterior aspect is useful for build",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior and exterior parts of a penetration are separated because that is useful for the build."
+  },
+  {
+   "field": "why",
+   "id": "s-78f9cdbe53",
+   "sources": [
+    {
+     "quote": "Saves significantly on measurements - measurement consists of telescoping out to the correct width, even at angles",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage beadboard jig telescopes to the needed width so measuring is replaced by transferring the width, even at angles."
+  },
+  {
+   "field": "why",
+   "id": "s-58e19bc55a",
+   "sources": [
+    {
+     "quote": "½” crack. Why? BC underneath is Drywall = fireproof, covering crack.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A half-inch crack in the beadboard at the landing is accepted because drywall behind it covers the crack for fire."
+  },
+  {
+   "field": "why",
+   "id": "s-9f0815375c",
+   "sources": [
+    {
+     "quote": "Enables parallel, rapid builds and makes house building more accessible to more people",
+     "sha256": "6ec2de9dc6556a735bd743c65e4c08c9ec70a60bebd287e422933386cf9d7a51",
+     "title": "BCC December - House Design Crash Course",
+     "url": "https://docs.google.com/presentation/d/10BDtftOu9pa-JwrsC7xHm-0D1iRY3lHW61kk-oc1TjY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Modularity is a design priority because it enables parallel, rapid builds and makes house building accessible to more people."
+  },
+  {
+   "field": "why",
+   "id": "s-5467d4b86e",
+   "sources": [
+    {
+     "quote": "Design rationale: make curves, not straight",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Driveway design rationale: make curves, not straight lines."
+  }
+ ],
+ "title": "Design Rationale",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

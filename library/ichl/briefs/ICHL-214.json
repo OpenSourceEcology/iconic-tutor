@@ -1,0 +1,160 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-214",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-7aeffd7aeb",
+   "kind": "gap",
+   "options": [],
+   "prompt": "If the garage light must sit on a solid surface, the slide says the vinyl mounting block needs a hard spacer underneath. What spacer do we use?",
+   "state": "open",
+   "why": "The spacer is not specified."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-53fb1323c3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The garage slide asks whether a square box is easier because blocking is easier to build around it. Which box do we use?",
+   "state": "open",
+   "why": "The slide leaves it as a question."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-a90083877a",
+   "sources": [
+    {
+     "quote": "Lighting fixture assembly. Scope: Defines exterior lights fixture geometry, mounting, electrical connection, clearance, and intended location. Boundary: excludes branch-circuit routing and unrelated lighting-control logic.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Lighting fixture assembly. Scope: Defines exterior lights fixture geometry, mounting, electrical connection, clearance, and intended location. Boundary: excludes branch-circuit routing and unrelated lighting-control logic."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a222f03e45",
+   "sources": [
+    {
+     "quote": "*Garage exterior light - [",
+     "sha256": "7af1a9a8a8758351d35125dcd64cbe55a626c4cb8771a5b66b366350ded00b6a",
+     "title": "Exterior Lights",
+     "url": "https://wiki.opensourceecology.org/wiki/Exterior_Lights"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Exterior Lights wiki page links the garage exterior light slide in Build 3."
+  },
+  {
+   "field": "parts",
+   "id": "s-fd620791f4",
+   "sources": [
+    {
+     "quote": "7” wood block (2x8)\nLight base rests on wood block, not on vinyl mounting block\n1.5” deep box",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage light sits on a 7 inch wood block cut from 2x8 and a 1.5 inch deep box."
+  },
+  {
+   "field": "joints",
+   "id": "s-4f8cb4cb33",
+   "sources": [
+    {
+     "quote": "Light base rests on wood block, not on vinyl mounting block",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage light base rests on the wood block, not on the vinyl mounting block."
+  },
+  {
+   "field": "parts",
+   "id": "s-608722d719",
+   "sources": [
+    {
+     "quote": "Need to use 1.5” flat box for outside lights - receiver doesn’t fit inside",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Outside lights need a 1.5 inch flat box because the receiver does not fit inside."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-30c1731f82",
+   "sources": [
+    {
+     "quote": "Light switches, such as  Garage Light, Front Garage Light switch are self-powered - and surface mounted, no wires. AC power is in the device box.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage light switch and front garage light switch are self-powered and surface mounted with no wires, with AC power in the device box."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-1c6e537188",
+   "sources": [
+    {
+     "quote": "Tape up the canopy light gasket. Prior to hanging.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tape up the canopy light gasket before hanging, because it falls out with gravity once the light is up."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-4fb4ceeebd",
+   "sources": [
+    {
+     "quote": "Ferrules - Canopy light connection should use ferrules - wires are too small.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The canopy light connection should use ferrules because the wires are too small."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-54e5b86737",
+   "sources": [
+    {
+     "quote": "L18+L19 should be connected to L13 which is closer, not L12.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The front exterior lights L18 and L19 should be connected to L13, which is closer, not L12."
+  }
+ ],
+ "title": "Exterior Lights",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

@@ -1,0 +1,177 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-204",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e01d68b675",
+    "s-18f0b5f505"
+   ],
+   "field": "joints",
+   "id": "q-cca0ef2e40",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says the molding uses plugs, not a rail. Another calls the rail-style product LVP molding track. Which mounting do we build?",
+   "state": "open",
+   "why": "The fastener and the strip height depend on it."
+  },
+  {
+   "about": [],
+   "field": "neighbors",
+   "id": "q-f48df4a415",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which openings get a transition strip: every doorway, only between rooms of different floor, or none?",
+   "state": "open",
+   "why": "The slides list options and give no rule."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5a0cb10fd8",
+   "sources": [
+    {
+     "quote": "Flooring transition component. Scope: Defines transition strip profile, location, anchorage, and joint between adjacent floor/door/stair finish conditions. Boundary: excludes the finish-floor fields and underlying structural floor.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flooring transition component. Scope: Defines transition strip profile, location, anchorage, and joint between adjacent floor/door/stair finish conditions. Boundary: excludes the finish-floor fields and underlying structural floor."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-cad4e3b400",
+   "sources": [
+    {
+     "quote": "Vinyl must be no more than  0.5” from center",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vinyl must be no more than 0.5 inch from the center of the transition strip."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-8dff8fa613",
+   "sources": [
+    {
+     "quote": "Plugged ones - vinyl ends farther from center of transition strip",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "With plugged strips, the vinyl ends farther from the center of the strip."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-49bc67042f",
+   "sources": [
+    {
+     "quote": "Transition molding needs ⅛”- ¼” less LVP for gap",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Transition molding needs the vinyl cut 1/8 to 1/4 inch shorter to leave a gap."
+  },
+  {
+   "field": "parts",
+   "id": "s-2a22a364ed",
+   "sources": [
+    {
+     "quote": "Multitrim. Transition with plug mounts, can adjust between 2 surface heights",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Multitrim is a transition with plug mounts that can adjust between two surface heights."
+  },
+  {
+   "field": "materials",
+   "id": "s-8613640ce6",
+   "sources": [
+    {
+     "quote": "Transition strip - need spring birch color. French oak is close",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The transition strip color needed is spring birch; French oak is close."
+  },
+  {
+   "field": "joints",
+   "id": "s-e01d68b675",
+   "sources": [
+    {
+     "quote": "Molding uses plugs, not rail.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The molding uses plugs, not a rail."
+  },
+  {
+   "field": "joints",
+   "id": "s-18f0b5f505",
+   "sources": [
+    {
+     "quote": "what about the rail? It’s called LVP molding track.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The rail-style option is called LVP molding track."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-d21dc4a6aa",
+   "sources": [
+    {
+     "quote": "Measure bedroom 3 for boundary to kitchen and cut the double wall large aperture (Step 0)\nDo all the horizontal floor (1 & 2) then the vertical pattern (3). All the green is blasted over with the flooring\nDo the 2 transition strip under the door (4)",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the bedroom 3 area, two transition strips are laid under the door after the main floor."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-7be5a08345",
+   "sources": [
+    {
+     "quote": "Transition strip at every door? Only claims are on jobs with no transition at doors - sez one large distributor.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "One slide suggests using no transitions at all, and notes the only no-transition claims come from one distributor."
+  }
+ ],
+ "title": "Transition Strip",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

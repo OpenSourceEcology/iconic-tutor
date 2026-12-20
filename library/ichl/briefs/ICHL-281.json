@@ -1,0 +1,122 @@
+{
+ "family": "family:siding-and-exterior-trim",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-281",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-82b0be10e4",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What thickness and groove spacing is the T1-11 we buy, and where does it appear besides the garage railing?",
+   "state": "open",
+   "why": "The sources never give the panel spec and use T1-11 only at the railing."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0e765afa4a",
+   "sources": [
+    {
+     "quote": "Exterior panel siding. Scope: Defines T1-11 panel cladding layout, joints, fastening, edge treatment, and openings. Boundary: excludes weather barrier/sheathing where separate and other siding systems.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior panel siding. Scope: Defines T1-11 panel cladding layout, joints, fastening, edge treatment, and openings. Boundary: excludes weather barrier/sheathing where separate and other siding systems."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a889319875",
+   "sources": [
+    {
+     "quote": "https://www.youtube.com/watch?v=Ed34hSPixX8",
+     "sha256": "6e74fda4c29c911e0f71f78ff1bd2b09fe4a57837bf41ae1c6fb50657064fd16",
+     "title": "T1-11 Siding",
+     "url": "https://wiki.opensourceecology.org/wiki/T1-11_Siding"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki T1-11 Siding page holds only a YouTube link."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-42210cad79",
+   "sources": [
+    {
+     "quote": "T1-11 is 36.5”, but OSB on outside is 38”",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A T1-11 sheet is 36.5 inches at the railing, while the OSB outside is 38 inches."
+  },
+  {
+   "field": "joints",
+   "id": "s-1ffc3ae873",
+   "sources": [
+    {
+     "quote": "T1-11 does not go to trim, it ends under 2x8 top plate",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "T1-11 does not go all the way to the trim; it ends under the 2x8 top plate."
+  },
+  {
+   "field": "sequence",
+   "id": "s-b0ffdb0e1b",
+   "sources": [
+    {
+     "quote": "Install side T1-11. Notch it out for top plate. Slip EPDM under it.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Side T1-11 goes in before the side railing, notched for the top plate with EPDM slipped under it."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1377c23502",
+   "sources": [
+    {
+     "quote": "Bring T1-11 slice - 6.5”x40”",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A T1-11 slice of 6.5 by 40 inches is used at the railing."
+  },
+  {
+   "field": "sequence",
+   "id": "s-df55644304",
+   "sources": [
+    {
+     "quote": "Nail only the top, so you can mask the bottom and spray T1-11 with HVLP sprayer and stain.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "T1-11 is nailed at the top only, so the bottom can be masked and stained with an HVLP sprayer."
+  }
+ ],
+ "title": "T1-11 Siding",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

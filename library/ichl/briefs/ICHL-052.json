@@ -1,0 +1,135 @@
+{
+ "family": "family:trenching-sitework",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-052",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-ee9995d6ed",
+    "s-2eb7e0e9ea"
+   ],
+   "field": "dimensions",
+   "id": "q-4ad1246a03",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The slides give a 14 foot deeper section for 48 inches max depth, and also a 32 foot one for a 34 inch pass. Which technique do we teach as the standard?",
+   "state": "open",
+   "why": "A crew needs one number for the length of the deeper section."
+  },
+  {
+   "about": [],
+   "field": "tools",
+   "id": "q-047aa2c690",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Does this technique assume a trencher or a backhoe, and what is the engaged digger length for each?",
+   "state": "open",
+   "why": "The formula depends on the digger length, which the slides take as 6 feet."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d09144a364",
+   "sources": [
+    {
+     "quote": "Construction technique. Scope: Defines an efficient method for excavating a trench when both endpoints or working clearances are constrained. Boundary: excludes the utility design itself and general open-site trenching without the constraint.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Construction technique. Scope: Defines an efficient method for excavating a trench when both endpoints or working clearances are constrained. Boundary: excludes the utility design itself and general open-site trenching without the constraint."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-bbb17a2f44",
+   "sources": [
+    {
+     "quote": "If you just dig to a common point, then the second dig buries the first so that you have to finish by hand, effectively doubling build time.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "When two dig directions meet at a common point, the second dig buries the first and the crew finishes by hand, which doubles the time."
+  },
+  {
+   "field": "sequence",
+   "id": "s-26413b38a0",
+   "sources": [
+    {
+     "quote": "If trench needs to be 2 feet, we can dig 4 feet at the intersection",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Digging deeper at the meeting point lets the unintended backfill fall below trench depth, for example 4 feet deep at the intersection for a 2 foot trench."
+  },
+  {
+   "field": "parameters",
+   "id": "s-59b4b09bac",
+   "sources": [
+    {
+     "quote": "Swell factor = S =  of clay is 40%",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The swell factor used for clay is 40%."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-885dd7be54",
+   "sources": [
+    {
+     "quote": "Deeper Dig Formula: L=(1+S)L’*D/D’",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The length of the deeper section is L=(1+S)L'*D/D', with L' the engaged digger length, D the trench depth and D' the additional depth."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ee9995d6ed",
+   "sources": [
+    {
+     "quote": "L=(1.4)*6’*30/18=14’",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For a 6 foot engaged digger, a 30 inch trench and 18 inches of extra depth, the deeper section is 14 feet."
+  },
+  {
+   "field": "checks",
+   "id": "s-2eb7e0e9ea",
+   "sources": [
+    {
+     "quote": "Botom line: D=34” first pass from pole to house.  is a good depth to have 3” margin of depth",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bottom line is a 34 inch first pass from pole to house, which gives a 3 inch depth margin."
+  }
+ ],
+ "title": "Efficient Trenching Between Confined End Points",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

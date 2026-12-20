@@ -1,0 +1,134 @@
+{
+ "family": "family:stairs",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-199",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-363b0a8e91"
+   ],
+   "field": "dimensions",
+   "id": "q-58c3775b5c",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One slide line says rail height is 32-34 inches from the tread nose, the next says 34 to 38 and then 36 to 38. Which height do we build?",
+   "state": "open",
+   "why": "The bracket screw height is calculated from it."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-7aae24cd7a",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many brackets are used and at what spacing?",
+   "state": "open",
+   "why": "The slide notes no hardware spacing; 3 to 4 feet is hearsay."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-635d1ccd86",
+   "sources": [
+    {
+     "quote": "Guard/handrail assembly. Scope: Defines graspable rail, posts/brackets, height/continuity, and attachment to stair/wall. Boundary: excludes stair structural stringers/treads and unrelated guards.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Guard/handrail assembly. Scope: Defines graspable rail, posts/brackets, height/continuity, and attachment to stair/wall. Boundary: excludes stair structural stringers/treads and unrelated guards."
+  },
+  {
+   "field": "best_source",
+   "id": "s-015667e5d2",
+   "sources": [
+    {
+     "quote": "Installation",
+     "sha256": "fb7fd3edd49ea46cf52bdfd2b07f744c679e6de1bf6b10bd1c7f63b04bd1d1a2",
+     "title": "Stair Handrail",
+     "url": "https://wiki.opensourceecology.org/wiki/Stair_Handrail"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Stair Handrail wiki page points to an 'Installation' slide in the Build 8 deck."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ef841b12d5",
+   "sources": [
+    {
+     "quote": "1.5” space between the wall and railing. Return required to prevent snatching of clothes..",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Handrail leaves 1.5 inches between wall and rail, and a return is required."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-363b0a8e91",
+   "sources": [
+    {
+     "quote": "32-34” high from nose of tread. This one says 34 to 38. 36 to 38.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Rail height from the tread nose is given as 32-34 inches, then 34 to 38, then 36 to 38."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7f695f34ab",
+   "sources": [
+    {
+     "quote": "Measure distance to 5” longer than the first/last step.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The rail must be cut 5 inches longer than the first and last step."
+  },
+  {
+   "field": "joints",
+   "id": "s-d86cd7be98",
+   "sources": [
+    {
+     "quote": "Cut off a return by cutting at 45 degrees. Attach return with nails or screws and glue.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The return is cut at 45 degrees and attached with nails or screws and glue; brackets mount the rail to the hardware."
+  },
+  {
+   "field": "checks",
+   "id": "s-6f99da0931",
+   "sources": [
+    {
+     "quote": "QC: 3 points: length, height, and distance from wall.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "QC checks three points: length, height and distance from wall."
+  }
+ ],
+ "title": "Stair Handrail",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

@@ -1,0 +1,69 @@
+{
+ "family": "family:reference-registries",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-048",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-880e6bb808",
+    "s-61e0780b0c"
+   ],
+   "field": "boundary",
+   "id": "q-10050bdfab",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Hinges are listed under both cabinet hardware and door hardware. Do cabinet hinges get their own entry, or share one hinge entry with door hinges?",
+   "state": "open",
+   "why": "It decides whether the hinge registry splits by use."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-acdcf4960c",
+   "sources": [
+    {
+     "quote": "Hardware / part family. Scope: Defines cabinet hinge hardware and the mounting/adjustment interface between cabinet box and door. Boundary: excludes cabinet-box geometry beyond hinge mounting and non-cabinet door hardware.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hardware / part family. Scope: Defines cabinet hinge hardware and the mounting/adjustment interface between cabinet box and door. Boundary: excludes cabinet-box geometry beyond hinge mounting and non-cabinet door hardware."
+  },
+  {
+   "field": "boundary",
+   "id": "s-880e6bb808",
+   "sources": [
+    {
+     "quote": "'''Cabinet hardware:''' knobs, pulls, hinges, slides, catches, shelf pins.",
+     "sha256": "97760c83472f11f4b8682785e76dd5c2f357b1695b9fc733da41728878f60eca",
+     "title": "Master Part List",
+     "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the part list, hinges are named as part of kitchen cabinet hardware, with knobs, pulls, slides, catches and shelf pins."
+  },
+  {
+   "field": "boundary",
+   "id": "s-61e0780b0c",
+   "sources": [
+    {
+     "quote": "'''Door hardware:''' hinges, knobs, levers, deadbolts, handlesets, closers, kick plates, viewers, knockers.",
+     "sha256": "97760c83472f11f4b8682785e76dd5c2f357b1695b9fc733da41728878f60eca",
+     "title": "Master Part List",
+     "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+    }
+   ],
+   "status": "sourced",
+   "text": "Door hardware is a separate category that also lists hinges."
+  }
+ ],
+ "title": "Cabinet Hinges",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

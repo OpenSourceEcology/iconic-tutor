@@ -1,0 +1,221 @@
+{
+ "family": "family:tools-and-jigs",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-051",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-2b42de3580",
+    "s-724a01009b"
+   ],
+   "field": "tools",
+   "id": "q-5712ffd1c4",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The waterjet page gives the cost for a 30 hp machine as $20 an hour in one place and $12 an hour total operating cost in another. Which do we use?",
+   "state": "open",
+   "why": "Both are from the same calculator source and cannot both be the cost of 30 hp."
+  },
+  {
+   "about": [
+    "s-7889dfeafd"
+   ],
+   "field": "tools",
+   "id": "q-7dc52ff722",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The cutting pages are written around the GVCS shop and say plasma is not needed. Does that still hold for cutting on the housing build, and is waterjet part of it?",
+   "state": "open",
+   "why": "The sources predate the housing modules."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-7592125b27",
+   "sources": [
+    {
+     "quote": "Fabrication process. Scope: Defines methods and execution boundaries for cutting building materials to documented dimensions. Boundary: excludes measurement/design definition and downstream assembly/fastening.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fabrication process. Scope: Defines methods and execution boundaries for cutting building materials to documented dimensions. Boundary: excludes measurement/design definition and downstream assembly/fastening."
+  },
+  {
+   "field": "what",
+   "id": "s-90420310fe",
+   "sources": [
+    {
+     "quote": "This page explores what tools are useful for various cuts - based on material, speed (IPM, CPM), precision, blade cost, blade duration, and practicality.",
+     "sha256": "1c3f5a914afc28dec8de90932950280a16de97bf41517e1883d2c1f996ec89b8",
+     "title": "Cutting",
+     "url": "https://wiki.opensourceecology.org/wiki/Cutting"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Cutting page compares cutting tools by material, speed, precision, blade cost, blade duration and practicality."
+  },
+  {
+   "field": "tools",
+   "id": "s-73de74e079",
+   "sources": [
+    {
+     "quote": "Carving knife for insulation",
+     "sha256": "1c3f5a914afc28dec8de90932950280a16de97bf41517e1883d2c1f996ec89b8",
+     "title": "Cutting",
+     "url": "https://wiki.opensourceecology.org/wiki/Cutting"
+    }
+   ],
+   "status": "sourced",
+   "text": "Insulation is cut with a carving knife."
+  },
+  {
+   "field": "tools",
+   "id": "s-6fbde26b79",
+   "sources": [
+    {
+     "quote": "Regular for wood",
+     "sha256": "1c3f5a914afc28dec8de90932950280a16de97bf41517e1883d2c1f996ec89b8",
+     "title": "Cutting",
+     "url": "https://wiki.opensourceecology.org/wiki/Cutting"
+    }
+   ],
+   "status": "sourced",
+   "text": "A regular hole saw is used for wood."
+  },
+  {
+   "field": "tools",
+   "id": "s-c967f77c63",
+   "sources": [
+    {
+     "quote": "HF - for wood, tile, block, etc.",
+     "sha256": "21d3df4b979ef49e1198aaf9c073ccaaec8167dfc02b7c38bec339c702286061",
+     "title": "Carbide Grit Hole Saw",
+     "url": "https://wiki.opensourceecology.org/wiki/Carbide_Grit_Hole_Saw"
+    }
+   ],
+   "status": "sourced",
+   "text": "A carbide grit hole saw cuts wood, tile and block."
+  },
+  {
+   "field": "tools",
+   "id": "s-2e7712214b",
+   "sources": [
+    {
+     "quote": "There are blades for concrete and brick",
+     "sha256": "1c3f5a914afc28dec8de90932950280a16de97bf41517e1883d2c1f996ec89b8",
+     "title": "Cutting",
+     "url": "https://wiki.opensourceecology.org/wiki/Cutting"
+    }
+   ],
+   "status": "sourced",
+   "text": "Reciprocating saw blades exist for concrete and brick."
+  },
+  {
+   "field": "tools",
+   "id": "s-a7242d832b",
+   "sources": [
+    {
+     "quote": "demonstrated by hacking a pressure washer to 3300 PSI. This example demonstrates 1/8\" aluminum cutting at 1 IPM, and 3/8\" hardwood cutting.",
+     "sha256": "1c3f5a914afc28dec8de90932950280a16de97bf41517e1883d2c1f996ec89b8",
+     "title": "Cutting",
+     "url": "https://wiki.opensourceecology.org/wiki/Cutting"
+    }
+   ],
+   "status": "sourced",
+   "text": "A hacked 3300 PSI pressure washer waterjet cut 1/8 inch aluminum at 1 IPM and 3/8 inch hardwood."
+  },
+  {
+   "field": "tools",
+   "id": "s-0913616d1e",
+   "sources": [
+    {
+     "quote": "Torch can do thicker cuts than plasma - up to 24\" compared to 2\" or so",
+     "sha256": "b966e3b6e496c5d7e4dcaca354064e753fd1a0c1c713b087dcebdeb8807e2365",
+     "title": "Plasma vs Oxy-fuel Cutting",
+     "url": "https://wiki.opensourceecology.org/wiki/Plasma_vs_Oxy-fuel_Cutting"
+    }
+   ],
+   "status": "sourced",
+   "text": "Oxy-fuel torch cuts much thicker material than plasma, up to 24 inches against about 2 inches."
+  },
+  {
+   "field": "why",
+   "id": "s-7889dfeafd",
+   "sources": [
+    {
+     "quote": "then oxyfuel is a clear winner and then the plasma cutter does not belong in the GVCS",
+     "sha256": "b966e3b6e496c5d7e4dcaca354064e753fd1a0c1c713b087dcebdeb8807e2365",
+     "title": "Plasma vs Oxy-fuel Cutting",
+     "url": "https://wiki.opensourceecology.org/wiki/Plasma_vs_Oxy-fuel_Cutting"
+    }
+   ],
+   "status": "sourced",
+   "text": "OSE concludes that oxy-fuel cutting rather than plasma belongs in the GVCS minimum set."
+  },
+  {
+   "field": "tools",
+   "id": "s-2b42de3580",
+   "sources": [
+    {
+     "quote": "As low as $20/hr for 30 hp 0.01 orifice",
+     "sha256": "f365983ef522afa419ae8395af29240144b6a55dae89ad33d0d088e9ca47fcaf",
+     "title": "Open Source Waterjet Cutter",
+     "url": "https://wiki.opensourceecology.org/wiki/Open_Source_Waterjet_Cutter"
+    }
+   ],
+   "status": "sourced",
+   "text": "Waterjet cost is as low as $20/hr for 30 hp with a 0.01 orifice."
+  },
+  {
+   "field": "tools",
+   "id": "s-724a01009b",
+   "sources": [
+    {
+     "quote": "Cut rate - 7 ipm for 1/2\" mild steel with 30 hp, total operating cost $12/hr.",
+     "sha256": "f365983ef522afa419ae8395af29240144b6a55dae89ad33d0d088e9ca47fcaf",
+     "title": "Open Source Waterjet Cutter",
+     "url": "https://wiki.opensourceecology.org/wiki/Open_Source_Waterjet_Cutter"
+    }
+   ],
+   "status": "sourced",
+   "text": "At 30 hp a waterjet cuts 1/2 inch mild steel at 7 ipm with a total operating cost of $12/hr."
+  },
+  {
+   "field": "tools",
+   "id": "s-c4b129f93a",
+   "sources": [
+    {
+     "quote": "If you want to enlarge a hole saw hole - double mount a hole saw on the same holder!",
+     "sha256": "8e3ab88463c607ceb6743f1e94dd664d0b4bd80ec7691947325bf436eb9a6c67",
+     "title": "Workshop Tips and Tricks",
+     "url": "https://wiki.opensourceecology.org/wiki/Workshop_Tips_and_Tricks"
+    }
+   ],
+   "status": "sourced",
+   "text": "To enlarge a hole saw hole, double mount a larger hole saw on the same holder with a smaller saw as the guide."
+  },
+  {
+   "field": "tools",
+   "id": "s-dc6eb9e39f",
+   "sources": [
+    {
+     "quote": "Rasps are faster than files",
+     "sha256": "8e3ab88463c607ceb6743f1e94dd664d0b4bd80ec7691947325bf436eb9a6c67",
+     "title": "Workshop Tips and Tricks",
+     "url": "https://wiki.opensourceecology.org/wiki/Workshop_Tips_and_Tricks"
+    }
+   ],
+   "status": "sourced",
+   "text": "Rasps are faster than files for enlarging holes."
+  }
+ ],
+ "title": "Cutting",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

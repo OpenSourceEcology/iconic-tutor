@@ -1,0 +1,150 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-055",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-b4fcf2d34d"
+   ],
+   "field": "field_sheet",
+   "id": "q-1b52c81364",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which three or four of these planning points do you drill into a new builder first, and how do you check that they did the thinking before starting?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-abc4bbb4b8"
+   ],
+   "field": "why",
+   "id": "q-68eb61befd",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is up to 10 times faster a measured figure from our builds or a rule of thumb?",
+   "state": "open",
+   "why": "The number is stated without a source."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-a0b08c21f4",
+   "sources": [
+    {
+     "quote": "Human-factors / training concept. Scope: Defines mental models, attention practices, and cognitive strategies for effective building. Boundary: excludes physical construction geometry and formal safety procedures except where directly referenced.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Human-factors / training concept. Scope: Defines mental models, attention practices, and cognitive strategies for effective building. Boundary: excludes physical construction geometry and formal safety procedures except where directly referenced."
+  },
+  {
+   "field": "what",
+   "id": "s-8c3435faa5",
+   "sources": [
+    {
+     "quote": "Building is a mental game, not a physical game. Even for heavy work such as building and hoisting modules: each can be designed out, tooled, jigged, mechanized, and automated.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Building is treated as a mental game: even heavy work such as hoisting modules can be designed out, tooled, jigged, mechanized or automated."
+  },
+  {
+   "field": "what",
+   "id": "s-b4fcf2d34d",
+   "sources": [
+    {
+     "quote": "make sure that you master each of these points - thinking about them and taking notes on them before starting any work.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For every build step, think through the checklist points and take notes before starting any work."
+  },
+  {
+   "field": "why",
+   "id": "s-abc4bbb4b8",
+   "sources": [
+    {
+     "quote": "This efficiency can easily be up to about 10x faster for the proper way",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Speed can differ by up to about 10 times between amateur work and the proper way."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-20532cfe83",
+   "sources": [
+    {
+     "quote": "Tolerancing - this is perhaps the most important and overlooked aspect of building.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tolerancing is called the most important and most overlooked aspect of building, because it drives the speed of a task."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-5e6187ba17",
+   "sources": [
+    {
+     "quote": "the sequence of steps to be followed must be attended to carefully. This could be a huge difference in difficulty, depending on order of build.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Step order can make a huge difference in how hard a job is."
+  },
+  {
+   "field": "tools",
+   "id": "s-103c427efb",
+   "sources": [
+    {
+     "quote": "can parts of the work be batched together, or is there too much overhead in keeping track of/moving batched parts?",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Batching parts of the work is worth it only if the overhead of tracking and moving batched parts is small."
+  },
+  {
+   "field": "why",
+   "id": "s-583d784523",
+   "sources": [
+    {
+     "quote": "Ideally, no problem-solving has to be done on site, as all considerations are made in the design/documentation phase of subassemblies",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ideally no problem-solving is left for the site, because the considerations are made during design and documentation of subassemblies."
+  }
+ ],
+ "title": "Building As A Mental Game",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

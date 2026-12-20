@@ -1,0 +1,135 @@
+{
+ "family": "family:envelope-insulation-wrap",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-080",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-ac2dacb68f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which house wrap and which tape do we buy, and what lap and tape pattern do you use at seams, corners and openings?",
+   "state": "open",
+   "why": "The sources name no product, lap width or tape pattern."
+  },
+  {
+   "about": [
+    "s-8aba355243",
+    "s-950936bf76"
+   ],
+   "field": "joints",
+   "id": "q-7aef05ba8d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the window flashing and house wrap detail from Seed Eco-Home 4 the one we build now?",
+   "state": "open",
+   "why": "It comes from the SEH 4 build deck."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-02300a7269",
+   "sources": [
+    {
+     "quote": "Weather/air-control layer. Scope: Defines housewrap field coverage and tape/seal continuity at laps, corners, and openings. Boundary: excludes siding/trim, structural sheathing, and roof waterproofing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Weather/air-control layer. Scope: Defines housewrap field coverage and tape/seal continuity at laps, corners, and openings. Boundary: excludes siding/trim, structural sheathing, and roof waterproofing."
+  },
+  {
+   "field": "best_source",
+   "id": "s-df16f8f1b2",
+   "sources": [
+    {
+     "quote": "*House wrap [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg/edit?slide=id.g200ba3a1157_0_31#slide=id.g200ba3a1157_0_31]",
+     "sha256": "3573c7cd42a67bbe6d6a9eb1ff7198fe8cb959f07795a37503d10b993c00c033",
+     "title": "7 Housewrap + Envelope Tape",
+     "url": "https://wiki.opensourceecology.org/wiki/7_Housewrap_+_Envelope_Tape"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki 7 Housewrap + Envelope Tape page points to the House wrap slide in SEH 4 Build Doc Part 1."
+  },
+  {
+   "field": "sequence",
+   "id": "s-2c2eb0ca88",
+   "sources": [
+    {
+     "quote": "Start at corner and go left",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "House wrap is started at a corner and hung going left."
+  },
+  {
+   "field": "joints",
+   "id": "s-86431d7c60",
+   "sources": [
+    {
+     "quote": "Post-OSB - tape seams. Always a good idea.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "OSB seams are taped before the house wrap goes on."
+  },
+  {
+   "field": "joints",
+   "id": "s-b12969fc8f",
+   "sources": [
+    {
+     "quote": "Seam tape everything.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Everything is seam taped before the roof insulation and EPDM go on."
+  },
+  {
+   "field": "joints",
+   "id": "s-8aba355243",
+   "sources": [
+    {
+     "quote": "Cut out housewrap, butyl tape over screw holes on window fins  at tops and sides.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "At window fins, house wrap is cut out and butyl tape covers the screw holes at the tops and sides."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-950936bf76",
+   "sources": [
+    {
+     "quote": "Bottom housewrap sends away water from the j-chan",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A bottom house wrap flap sends water away from the j-channel."
+  }
+ ],
+ "title": "Housewrap Envelope Tape",
+ "updated": "2026-12-20T21:02:08+00:00"
+}

@@ -1,0 +1,134 @@
+{
+ "family": "family:interior-trim-and-millwork",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-173",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-d5df1ccb7a",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How far is the door trim set back from the jamb edge, and how wide is the casing on a standard interior door?",
+   "state": "open",
+   "why": "The slides give stock sizes but no reveal or width."
+  },
+  {
+   "about": [
+    "s-df7c66c67b"
+   ],
+   "field": "variants",
+   "id": "q-fdc08930cf",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the interior door trim 1x2 primed pine on edge everywhere, or does the 1x4 MDF version apply to some doors?",
+   "state": "open",
+   "why": "The second-floor door slide shows both."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b3ffd75f90",
+   "sources": [
+    {
+     "quote": "Interior opening trim. Scope: Defines casing/trim around interior doors and its joints/returns to wall finish and frame. Boundary: excludes door leaf/frame, hardware, and general wall finish.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior opening trim. Scope: Defines casing/trim around interior doors and its joints/returns to wall finish and frame. Boundary: excludes door leaf/frame, hardware, and general wall finish."
+  },
+  {
+   "field": "best_source",
+   "id": "s-c1f7443885",
+   "sources": [
+    {
+     "quote": "1x2 around innterior doors",
+     "sha256": "95e08d6c88d5751fe14787d3132ff45ef439d1ade2a63280529f1fb61c3e8025",
+     "title": "Interior Door Trim",
+     "url": "https://wiki.opensourceecology.org/wiki/Interior_Door_Trim"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the Build 6 slides on the interior door and the 1x2 around interior doors."
+  },
+  {
+   "field": "parts",
+   "id": "s-610e68ac81",
+   "sources": [
+    {
+     "quote": "Trim is ON EDGE.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Door trim is installed on edge."
+  },
+  {
+   "field": "joints",
+   "id": "s-b7e897fe60",
+   "sources": [
+    {
+     "quote": "Side trim all way to top - hides end grain of top trim",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The side trim runs all the way to the top so it hides the end grain of the top trim."
+  },
+  {
+   "field": "parts",
+   "id": "s-df7c66c67b",
+   "sources": [
+    {
+     "quote": "Outer band + inner band on edge = 1x2 primed",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the second-floor door the outer band and inner band are 1x2 primed pine on edge."
+  },
+  {
+   "field": "parts",
+   "id": "s-eab8c55217",
+   "sources": [
+    {
+     "quote": "Rip to 4.25”",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The jamb extension on that door is ripped to 4.25 inches."
+  },
+  {
+   "field": "parts",
+   "id": "s-6d40420053",
+   "sources": [
+    {
+     "quote": "1x3 caps top door frame trim.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 1x3 caps the top of the closet door frame trim."
+  }
+ ],
+ "title": "Interior Door Trim",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

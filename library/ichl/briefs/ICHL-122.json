@@ -1,0 +1,204 @@
+{
+ "family": "family:sewer-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-122",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-d0ace40268",
+    "s-568b781fec"
+   ],
+   "field": "dimensions",
+   "id": "q-6d36b8b66f",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide has the trench 4 feet deep at the house ending 3 feet deep, another marks 64 inches at the house, 28 at the dip and 45 at the sewer. Which is the current plan?",
+   "state": "open",
+   "why": "The two depth plans give different drops for the same lateral."
+  },
+  {
+   "about": [
+    "s-05f01ff12b",
+    "s-0e0dc73360"
+   ],
+   "field": "best_source",
+   "id": "q-1f3ade693d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the Build 5 deck from September 2023 still the one to follow, or has the hookup procedure been revised since?",
+   "state": "open",
+   "why": "The slides are dated Sep 23, 2023."
+  },
+  {
+   "about": [],
+   "field": "mistakes",
+   "id": "q-f0b9683821",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many feet of rock backfill and how many passes of compaction are needed at the horizontal-to-vertical turn?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-901d4a6361",
+   "sources": [
+    {
+     "quote": "Sewer service interface. Scope: Defines the house-to-external sewer connection, including lateral pipe, slope, transition, and accessible connection point. Boundary: excludes interior branch drains and municipal sewer beyond the property/connection boundary.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sewer service interface. Scope: Defines the house-to-external sewer connection, including lateral pipe, slope, transition, and accessible connection point. Boundary: excludes interior branch drains and municipal sewer beyond the property/connection boundary."
+  },
+  {
+   "field": "best_source",
+   "id": "s-05f01ff12b",
+   "sources": [
+    {
+     "quote": "*Sewer depth calculations - critical for slope. Note that over 100 feet - at 1/4\" per foot drop - the overall drop is 24 inches.",
+     "sha256": "e4e2f3104d6e4ab87d1e44a32ae6929d1b197c0aa2bd4d8aa12cc409c02f4f72",
+     "title": "21 Sewer Hookup",
+     "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the sewer grading and depth calculation slides in the Build 5 deck."
+  },
+  {
+   "field": "best_source",
+   "id": "s-0e0dc73360",
+   "sources": [
+    {
+     "quote": "*Build procedure for water and sewer",
+     "sha256": "e4e2f3104d6e4ab87d1e44a32ae6929d1b197c0aa2bd4d8aa12cc409c02f4f72",
+     "title": "21 Sewer Hookup",
+     "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page also lists a build procedure for water and sewer, a vBOM for the hookup parts and planning considerations in the same deck."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-d82e7d2c7e",
+   "sources": [
+    {
+     "quote": "If they are deep, you need to dig a large pit and you need to step down to the bottom so that it doesn't cave in on you, or use trench boxes or shoring .",
+     "sha256": "e4e2f3104d6e4ab87d1e44a32ae6929d1b197c0aa2bd4d8aa12cc409c02f4f72",
+     "title": "21 Sewer Hookup",
+     "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sewer lines are typically deep, so the pit needs steps, trench boxes or shoring, and the fill must be rock, compacted well."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-7dc006e398",
+   "sources": [
+    {
+     "quote": "So make sure that you use rock and compact it properly so that the sewer connection does not break off at the point where it transitions from horizontal to the vertical of the sewer.",
+     "sha256": "e4e2f3104d6e4ab87d1e44a32ae6929d1b197c0aa2bd4d8aa12cc409c02f4f72",
+     "title": "21 Sewer Hookup",
+     "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+    }
+   ],
+   "status": "sourced",
+   "text": "Poor compaction can break the sewer connection where it turns from horizontal to vertical."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0dcc0440ac",
+   "sources": [
+    {
+     "quote": "4” sewer line drops 5’ into the 8” sewer main.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 4 inch sewer line drops 5 feet into the 8 inch sewer main."
+  },
+  {
+   "field": "sequence",
+   "id": "s-eba27b0686",
+   "sources": [
+    {
+     "quote": "Prepare cleanout prior to backhoe work - cut drain to size, glue the riser, add the 45 degree bend, 90 degree drop",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before the backhoe arrives, the cleanout is prepared: cut the drain to size, glue the riser, add the 45 degree bend and 90 degree drop."
+  },
+  {
+   "field": "sequence",
+   "id": "s-990617e46f",
+   "sources": [
+    {
+     "quote": "Plan to dig water trench and install water pipe prior to sewer, as it likely needs to go deeper and both are next to each other (can’t dig under cleanout once installed)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Dig the water trench and install the water pipe before the sewer, because both sit side by side and one cannot dig under the cleanout once it is installed."
+  },
+  {
+   "field": "sequence",
+   "id": "s-d0ace40268",
+   "sources": [
+    {
+     "quote": "Dig 4’ deep starting at house, straight line, so that you end up 3’ deep at the lower spot",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sewer trench starts 4 feet deep at the house and ends 3 feet deep at the lower spot, with gravel added in the bottom."
+  },
+  {
+   "field": "checks",
+   "id": "s-a6820795dd",
+   "sources": [
+    {
+     "quote": "Once gravel is tamped for final gravel level - install pipe and glue",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Grade is checked with a string line and laser level marked at the trench bottom, then gravel tamped to that mark before the pipe is glued."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-568b781fec",
+   "sources": [
+    {
+     "quote": "Mark depths - 64, 28, 45” - at house, dip, and sewer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The prep list marks sewer depths of 64, 28 and 45 inches at the house, the dip and the sewer."
+  }
+ ],
+ "title": "Sewer Hookup",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

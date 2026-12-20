@@ -1,0 +1,66 @@
+{
+ "family": "family:roof-membrane-and-edge",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-278",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-29a00f3141",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is a cant strip used on the main roof of Seed Eco-Home 4, or only at the garage deck? If used, what size and material?",
+   "state": "open",
+   "why": "The roof-edge details in the decks show no cant strip."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-81c97d2c37",
+   "sources": [
+    {
+     "quote": "Roofing transition component. Scope: Defines triangular/angled strip easing roof membrane transition at vertical upstands/edges. Boundary: excludes the membrane field and structural curb/wall.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roofing transition component. Scope: Defines triangular/angled strip easing roof membrane transition at vertical upstands/edges. Boundary: excludes the membrane field and structural curb/wall."
+  },
+  {
+   "field": "variants",
+   "id": "s-0a6cffd185",
+   "sources": [
+    {
+     "quote": "Garage Deck Detail - With Cant Strip",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The only cant strip in the decks is on the garage deck detail, with EPDM over it."
+  },
+  {
+   "field": "why",
+   "id": "s-179546a640",
+   "sources": [
+    {
+     "quote": "Leave gap so edge can dry. Use EPDM coverage for UV protection.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the garage deck a gap is left so the edge can dry, and EPDM covers for UV protection."
+  }
+ ],
+ "title": "Cant Strip",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

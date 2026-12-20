@@ -1,0 +1,440 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-033",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-025baaa070"
+   ],
+   "field": "boundary",
+   "id": "q-359d65bf96",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The page says Bamboo is only the name for the Seed Eco-Home 6 and 7 one-floor houses. Is this module those two houses, or is bamboo also a material we build with?",
+   "state": "open",
+   "why": "The module could otherwise be documented as the wrong thing."
+  },
+  {
+   "about": [
+    "s-965d8c01e0",
+    "s-c426b96909"
+   ],
+   "field": "dimensions",
+   "id": "q-39e701f866",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The moisture barrier is shown reaching 4 ft past the house in one slide and 5 ft past the footprint in another. How far does it go?",
+   "state": "open",
+   "why": "The barrier width sets the material order and the grading."
+  },
+  {
+   "about": [
+    "s-bf826fe431",
+    "s-c426b96909"
+   ],
+   "field": "dimensions",
+   "id": "q-b09295d964",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The insulation strip is 2 ft wide in one slide and 2.5 ft of EPS in another. Which width do we build?",
+   "state": "open",
+   "why": "It sets the EPS cut and the barrier fold."
+  },
+  {
+   "about": [
+    "s-4ffc170f85",
+    "s-9f53d489a9"
+   ],
+   "field": "dimensions",
+   "id": "q-5d48e704f0",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Base correction gravel is about 1 inch deep in one slide and 1 to 2 inches in another. What depth do we specify?",
+   "state": "open",
+   "why": "It sets the gravel quantity."
+  },
+  {
+   "about": [
+    "s-8957f65a7b",
+    "s-6aff3777ec"
+   ],
+   "field": "sequence",
+   "id": "q-d74039be9f",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "SH6 used the stabilized subgrade foundation, but the SH7 working doc forms a concrete slab with a shallow insulated footer. Which foundation does SH7 use?",
+   "state": "open",
+   "why": "The foundation steps differ completely."
+  },
+  {
+   "about": [
+    "s-f57cbe829e"
+   ],
+   "field": "parts",
+   "id": "q-c8973afb25",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The anchor line for the stabilized subgrade ends with the word Sourcing. Which anchor do we buy and where?",
+   "state": "open",
+   "why": "No product is named."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5b21ad0ead",
+   "sources": [
+    {
+     "quote": "Material / structural-system concept — needs confirmation. Scope: Represents the bamboo-related structural or building application intended by the ICHL icon set. Boundary: excludes generic bamboo knowledge outside the documented OSE construction application; exact boundary should be confirmed from the linked page.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Material / structural-system concept — needs confirmation. Scope: Represents the bamboo-related structural or building application intended by the ICHL icon set. Boundary: excludes generic bamboo knowledge outside the documented OSE construction application; exact boundary should be confirmed from the linked page."
+  },
+  {
+   "field": "what",
+   "id": "s-025baaa070",
+   "sources": [
+    {
+     "quote": "Bamboo is the name for [[Seed Eco-Home 6]] and [[Seed Eco-Home 7]] variants of the Seed Eco-Home.",
+     "sha256": "c520d6bebd7d795cd774ac7a3c94262658682827c51293d885656f8d8d424078",
+     "title": "Iconic Bamboo",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bamboo is the name of the Seed Eco-Home 6 and Seed Eco-Home 7 variants of the Seed Eco-Home."
+  },
+  {
+   "field": "variants",
+   "id": "s-33abb70604",
+   "sources": [
+    {
+     "quote": "These are 1 floor versions with 10' ceilings.",
+     "sha256": "c520d6bebd7d795cd774ac7a3c94262658682827c51293d885656f8d8d424078",
+     "title": "Iconic Bamboo",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Bamboo houses have 1 floor and 10 foot ceilings."
+  },
+  {
+   "field": "best_source",
+   "id": "s-186d823a76",
+   "sources": [
+    {
+     "quote": "SH7 plumbing design guide",
+     "sha256": "c520d6bebd7d795cd774ac7a3c94262658682827c51293d885656f8d8d424078",
+     "title": "Iconic Bamboo",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Iconic Bamboo page links SH7 build docs such as the SH7 plumbing design guide and the modular electrical panel."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-8957f65a7b",
+   "sources": [
+    {
+     "quote": "*Uses [[Stabilized Subgrade Foundation]]",
+     "sha256": "c520d6bebd7d795cd774ac7a3c94262658682827c51293d885656f8d8d424078",
+     "title": "Iconic Bamboo",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH6 uses the Stabilized Subgrade Foundation."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-2907776b20",
+   "sources": [
+    {
+     "quote": "*Uses [[Septic Fertigation]]",
+     "sha256": "c520d6bebd7d795cd774ac7a3c94262658682827c51293d885656f8d8d424078",
+     "title": "Iconic Bamboo",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH6 uses Septic Fertigation."
+  },
+  {
+   "field": "parts",
+   "id": "s-377e8c0575",
+   "sources": [
+    {
+     "quote": "USE 2X8X20’ PRESSURE TREATED FOR FIRST AND LAST JOISTS (LONG MEMBERS) OF EACH MODULE",
+     "sha256": "f6e482c13140a567bb1619e9e3e0c6768f1b6643c1d1e513fd1b6998d52f9342",
+     "title": "SH7 - Building Book - Table of Contents",
+     "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 floor modules use 2x8x20 ft pressure treated for the first and last joists."
+  },
+  {
+   "field": "parts",
+   "id": "s-efb1dcf9ed",
+   "sources": [
+    {
+     "quote": "USE 2X8X12’ PRESSURE TREATED FOR FRONT AND BACK RIM JOISTS (SHORTER MEMBERS)",
+     "sha256": "f6e482c13140a567bb1619e9e3e0c6768f1b6643c1d1e513fd1b6998d52f9342",
+     "title": "SH7 - Building Book - Table of Contents",
+     "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 floor modules have 2x8x12 ft pressure treated front and back rim joists."
+  },
+  {
+   "field": "parts",
+   "id": "s-03c7c5dae6",
+   "sources": [
+    {
+     "quote": "USE 2x6X10’ FOR STUDS AND FLAT HEADERS",
+     "sha256": "f6e482c13140a567bb1619e9e3e0c6768f1b6643c1d1e513fd1b6998d52f9342",
+     "title": "SH7 - Building Book - Table of Contents",
+     "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 exterior wall modules use 2x6 studs and flat headers."
+  },
+  {
+   "field": "parts",
+   "id": "s-0ec23ba0c9",
+   "sources": [
+    {
+     "quote": "USE 2x4X12’ FOR ALL FRAMING MEMBERS",
+     "sha256": "f6e482c13140a567bb1619e9e3e0c6768f1b6643c1d1e513fd1b6998d52f9342",
+     "title": "SH7 - Building Book - Table of Contents",
+     "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 interior wall modules use 2x4x12 ft framing with no OSB sheathing."
+  },
+  {
+   "field": "parts",
+   "id": "s-34e79b5532",
+   "sources": [
+    {
+     "quote": "USE 2x4x20’ FOR CORDS (LONG MEMBERS) ONLY",
+     "sha256": "f6e482c13140a567bb1619e9e3e0c6768f1b6643c1d1e513fd1b6998d52f9342",
+     "title": "SH7 - Building Book - Table of Contents",
+     "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 trusses use 2x4x20 ft for the long chords."
+  },
+  {
+   "field": "joints",
+   "id": "s-d309259568",
+   "sources": [
+    {
+     "quote": "ATTACH PANELS TO FRAMES WITH SCREWS (NOT NAILS) AS SOME WILL NEED TO BE REMOVED LATER.",
+     "sha256": "f6e482c13140a567bb1619e9e3e0c6768f1b6643c1d1e513fd1b6998d52f9342",
+     "title": "SH7 - Building Book - Table of Contents",
+     "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 floor panels are screwed, not nailed, because some will be removed later."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-1e43eb0844",
+   "sources": [
+    {
+     "quote": "BEFORE INSTALLING THE OSB, MARK ON THE OUTSIDE OF THE FRAME THE SIDE WHERE THERE ARE DOUBLE JOISTS.",
+     "sha256": "f6e482c13140a567bb1619e9e3e0c6768f1b6643c1d1e513fd1b6998d52f9342",
+     "title": "SH7 - Building Book - Table of Contents",
+     "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before OSB goes on a floor module, mark the outside of the frame on the side with the double joists."
+  },
+  {
+   "field": "variants",
+   "id": "s-a8591f1c9b",
+   "sources": [
+    {
+     "quote": "SH6 was built with 16” trusses - and tapers on top of them to provide roof drainage.",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH6 was built with 16 inch trusses carrying tapers on top for roof drainage, and a tapered truss is proposed for the next version."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c87f0d362e",
+   "sources": [
+    {
+     "quote": "Use 20’ 2x4 for main chords, 16’ reinforcement on bottom",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The proposed tapered truss uses 20 ft 2x4 main chords with a 16 ft reinforcement on the bottom."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6aff3777ec",
+   "sources": [
+    {
+     "quote": "Shallow insulated footer",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH7 foundation is a slab with a shallow insulated footer."
+  },
+  {
+   "field": "sequence",
+   "id": "s-76bd0bb678",
+   "sources": [
+    {
+     "quote": "Form up 13’ using 2x4 lumber - at 18’ from the back wall of hangar",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 slab forms are 2x4 lumber, 13 ft wide and 18 ft from the back wall of the hangar."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-4ffc170f85",
+   "sources": [
+    {
+     "quote": "Base correction consists of ¾” clean gravel about one inch deep punched into the compacted soil up to 2’ beyond house structure.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stabilized subgrade base correction is 3/4 inch clean gravel about one inch deep, punched into compacted soil up to 2 ft beyond the house."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-965d8c01e0",
+   "sources": [
+    {
+     "quote": "Moisture barrier reaches 4’ beyond base of house so that house is dry at least 4’ away from load-bearing structure as a buffer for stable soil",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The moisture barrier reaches 4 ft beyond the base of the house."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c426b96909",
+   "sources": [
+    {
+     "quote": "Lay down moisture barrier only to 5’ beyond house footprint (2.5’ width of EPS), and",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another slide lays the moisture barrier only 5 ft beyond the house footprint, with a 2.5 ft width of EPS."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-bf826fe431",
+   "sources": [
+    {
+     "quote": "Horizontal insulation 2’ wide  with 1” fall over 2’.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The horizontal insulation is 2 ft wide with 1 inch of fall over 2 ft."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9f53d489a9",
+   "sources": [
+    {
+     "quote": "Correct the base - 1-2” of gravel.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Correcting the base is given as 1-2 inches of gravel in the paver steps."
+  },
+  {
+   "field": "parts",
+   "id": "s-f57cbe829e",
+   "sources": [
+    {
+     "quote": "6-8 anchors are needed - one at each corner, and one in middle of long for a 20x36 structure.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 20 by 36 ft structure needs 6-8 anchors, one at each corner and one in the middle of the long side."
+  },
+  {
+   "field": "function",
+   "id": "s-d3a22118e8",
+   "sources": [
+    {
+     "quote": "Intent is for area under floor to dry completely over time",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The area under the floor is meant to dry completely over time."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-6b629f2770",
+   "sources": [
+    {
+     "quote": "Sand and stone dust will hold on to water and make your pavers heave.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sand and stone dust hold water and make pavers heave, so screed gravel should be clean and angular."
+  }
+ ],
+ "title": "Bamboo",
+ "updated": "2026-12-20T21:02:05+00:00"
+}

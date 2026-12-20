@@ -1,0 +1,158 @@
+{
+ "family": "family:foundation-concrete",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-004",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-e8266f53f2",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Walk us through the pour day: truck or on-site mixing, who is on the crew, and the order of screed, float, trowel and polish.",
+   "state": "open",
+   "why": "The sources describe forms and polish goals but not the pour itself."
+  },
+  {
+   "about": [],
+   "field": "checks",
+   "id": "q-b00e5d48ae",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Where do the relief cuts go, how deep, and when after the pour?",
+   "state": "open",
+   "why": "Relief cuts are named in the scope but no source gives locations or depth."
+  },
+  {
+   "about": [
+    "s-337a5c8420"
+   ],
+   "field": "materials",
+   "id": "q-0de6f5e010",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the 10 yard, 40k lb slab figure still right for the current 1300 sf slab with thickened footer?",
+   "state": "open",
+   "why": "It comes from the Design Guide for the earlier 16x32 house."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-89ed5ddcec",
+   "sources": [
+    {
+     "quote": "Concrete foundation pour / finishing process. Scope: Defines how the slab foundation concrete pour is carried out, including an attached garage slab where present. Includes concrete-truck access and placement arrangements, or accommodations for mixing concrete on site; concrete placement, screeding, floating, and troweling; and post-processing such as polishing, relief cuts, concrete sealer, or other coatings. Boundary: begins with the foundation forms completely finished and covers pour logistics, execution, finishing, and post-processing. Excludes construction or installation of the forms, underlying materials, insulation, reinforcement, foundation plumbing, Ufer ground, and embedded fasteners; preparation of those components is covered separately.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Concrete foundation pour / finishing process. Scope: Defines how the slab foundation concrete pour is carried out, including an attached garage slab where present. Includes concrete-truck access and placement arrangements, or accommodations for mixing concrete on site; concrete placement, screeding, floating, and troweling; and post-processing such as polishing, relief cuts, concrete sealer, or other coatings. Boundary: begins with the foundation forms completely finished and covers pour logistics, execution, finishing, and post-processing. Excludes construction or installation of the forms, underlying materials, insulation, reinforcement, foundation plumbing, Ufer ground, and embedded fasteners; preparation of those components is covered separately."
+  },
+  {
+   "field": "best_source",
+   "id": "s-ee55227bee",
+   "sources": [
+    {
+     "quote": "2 slab types, slab and stabilized subgrade",
+     "sha256": "f2e7230a693f0f0be6b58844b3810353f658d5b413626b689200ca1938dd62b0",
+     "title": "3 Foundation (Slab or Portable)",
+     "url": "https://wiki.opensourceecology.org/wiki/3_Foundation_(Slab_or_Portable)"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Foundation page points to a build-doc slide deck that covers both slab and stabilized subgrade foundations."
+  },
+  {
+   "field": "variants",
+   "id": "s-0607aedb94",
+   "sources": [
+    {
+     "quote": "The 1300 sf version has full garage, and is the as-built for the Mayville 1005 Sycamore Dr, Missouri.",
+     "sha256": "f2e7230a693f0f0be6b58844b3810353f658d5b413626b689200ca1938dd62b0",
+     "title": "3 Foundation (Slab or Portable)",
+     "url": "https://wiki.opensourceecology.org/wiki/3_Foundation_(Slab_or_Portable)"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 1300 sf house with a full garage is the as-built Mayville house."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-d23dbfcea3",
+   "sources": [
+    {
+     "quote": "the foundation goes out exactly 4’ in front of the house for an attached garage.",
+     "sha256": "bfb22bc265254f8f1839129bfc66c185a8146a7834d45a109dcc6f2e1ff4f224",
+     "title": "SH4 Interface Design",
+     "url": "https://docs.google.com/presentation/d/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08"
+    }
+   ],
+   "status": "sourced",
+   "text": "With an attached garage on the slab, the foundation extends exactly 4 feet in front of the house so the garage wall is a regular 4 foot module."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-34a312e6ff",
+   "sources": [
+    {
+     "quote": "Garage side - can be on the East or West side of house.",
+     "sha256": "bfb22bc265254f8f1839129bfc66c185a8146a7834d45a109dcc6f2e1ff4f224",
+     "title": "SH4 Interface Design",
+     "url": "https://docs.google.com/presentation/d/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage can be on the east or west side, and the default is a south-facing front."
+  },
+  {
+   "field": "checks",
+   "id": "s-6e0a8bf55c",
+   "sources": [
+    {
+     "quote": "½” accuracy over 10’ (p28, American Concrete Institute). OSE standards preferred:  ½ of this for polished floors, or +/- ⅜” over entire foundation from mid point.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "Standard concrete flatness is 1/2 inch over 10 feet; OSE prefers half that for polished floors, or plus or minus 3/8 inch over the whole foundation measured from the mid point."
+  },
+  {
+   "field": "function",
+   "id": "s-c899527e11",
+   "sources": [
+    {
+     "quote": "Use polished concrete - the shine comes from smoothness, not sealer.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The floor is finished by polishing, and shine comes from smoothness rather than sealer."
+  },
+  {
+   "field": "materials",
+   "id": "s-337a5c8420",
+   "sources": [
+    {
+     "quote": "Foundation itself is about 40k lb of concrete, 10 yd at 4klb/yd.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The slab foundation is estimated at about 10 cubic yards, roughly 40k lb of concrete."
+  }
+ ],
+ "title": "Foundation",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

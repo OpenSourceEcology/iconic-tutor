@@ -1,0 +1,124 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-169",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-ddc6537a27",
+    "s-30a5c91a08",
+    "s-f038c8ad16"
+   ],
+   "field": "variants",
+   "id": "q-b0e13951e9",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The living wall notes are a 2014 email about a sedum wall for an earlier house. Is a sedum panel on the Iconic house still the plan?",
+   "state": "open",
+   "why": "The only detail is from that email."
+  },
+  {
+   "about": [
+    "s-ddc6537a27"
+   ],
+   "field": "function",
+   "id": "q-7e0b78fd17",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How do we handle irrigation, drainage and insulation behind the planted panels? The email asked whether holes top and bottom of each box would do, with no answer recorded.",
+   "state": "open",
+   "why": "No answer is recorded in the sources."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-4d15af29d9",
+   "sources": [
+    {
+     "quote": "Vegetated building-envelope feature. Scope: Defines planted wall/vertical-greenery assemblies attached to or integrated with the building. Boundary: excludes ordinary wall cladding and ground landscaping.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vegetated building-envelope feature. Scope: Defines planted wall/vertical-greenery assemblies attached to or integrated with the building. Boundary: excludes ordinary wall cladding and ground landscaping."
+  },
+  {
+   "field": "best_source",
+   "id": "s-801a7c155b",
+   "sources": [
+    {
+     "quote": "Examples - https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+     "sha256": "acee6fa6086e1153bdc8eaf38ef0765d9cc3d7592e5394c9c65ff595319c8812",
+     "title": "Iconic Living Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Living_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Iconic Living Walls wiki page links to Build 4 slides of living wall examples."
+  },
+  {
+   "field": "variants",
+   "id": "s-ddc6537a27",
+   "sources": [
+    {
+     "quote": "use the 'living picture' technique and tile a few of them to cover a bigger area",
+     "sha256": "17421778d33324e4d353e72f2d96574fe044f039fb9b5cbb2d6b3de576ee819d",
+     "title": "Living Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/Living_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "OSE considered the 'living picture' technique, tiling several boxes to cover a larger wall."
+  },
+  {
+   "field": "variants",
+   "id": "s-30a5c91a08",
+   "sources": [
+    {
+     "quote": "I would suggest that you use an external living wall panel system such as that manufactured by GLTi.",
+     "sha256": "17421778d33324e4d353e72f2d96574fe044f039fb9b5cbb2d6b3de576ee819d",
+     "title": "Living Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/Living_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "A vertical landscape designer suggested an external living wall panel system such as the one made by GLTi."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-f038c8ad16",
+   "sources": [
+    {
+     "quote": "our walls are made of CEB bricks and either stuccoed with an earth + sand mix with covered with wood siding",
+     "sha256": "17421778d33324e4d353e72f2d96574fe044f039fb9b5cbb2d6b3de576ee819d",
+     "title": "Living Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/Living_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "The house walls in the email are CEB bricks, stuccoed with an earth and sand mix or covered with wood siding."
+  },
+  {
+   "field": "boundary",
+   "id": "s-acdc07fc4d",
+   "sources": [
+    {
+     "quote": "Other bodies: living walls and living roofs",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 4 treats living walls and living roofs as separate bodies of work, outside the driveway and retaining wall slides."
+  }
+ ],
+ "title": "Living Walls",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

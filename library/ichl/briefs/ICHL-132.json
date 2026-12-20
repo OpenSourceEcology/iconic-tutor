@@ -1,0 +1,190 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-132",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-7b2da38460",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Build 4 shows two versions of the sink rough-in: a 2 inch stub with the vertical about 4 inches from the wall, and a 5 inch stub with the vertical about 6 inches from the wall. Which do we build for the kitchen?",
+   "state": "open",
+   "why": "It fixes where the stub sits in the utility wall."
+  },
+  {
+   "about": [
+    "s-39e5407475"
+   ],
+   "field": "parts",
+   "id": "q-81ae572f51",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Build 4 says kitchen drains are 1.5 inch and bath drains 1.25 inch, but most drains in the rough-in are 2 inch. Is 1.5 and 1.25 the trap and tailpiece, with 2 inch for the branch behind the wall?",
+   "state": "open",
+   "why": "The part list needs the size at each step."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-023277c6a2",
+   "sources": [
+    {
+     "quote": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the kitchen sink. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the kitchen sink. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection."
+  },
+  {
+   "field": "best_source",
+   "id": "s-04b1bf41e6",
+   "sources": [
+    {
+     "quote": "See also [[Bathroom Sink Drain Assembly]]",
+     "sha256": "d42e1bbc55cbfcdd829dc678a709bf9bf6bf768edf56cc1af4bf2d3dd3d69b44",
+     "title": "Kitchen Sink Drain Assembly",
+     "url": "https://wiki.opensourceecology.org/wiki/Kitchen_Sink_Drain_Assembly"
+    }
+   ],
+   "status": "sourced",
+   "text": "The kitchen sink drain page only points to the Bathroom Sink Drain Assembly page, whose work docs include the Build 3 slides on kitchen and bath drains."
+  },
+  {
+   "field": "best_source",
+   "id": "s-2a68b2bdbf",
+   "sources": [
+    {
+     "quote": "Kitchen and bath on Floor 1 of SH4 -",
+     "sha256": "dfdfb1b89d3058726fba2fd27622d1c4d3a28478f5e77082ec4cd091e0f35c67",
+     "title": "Bathroom Sink Drain Assembly",
+     "url": "https://wiki.opensourceecology.org/wiki/Bathroom_Sink_Drain_Assembly"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bathroom sink page lists Build 4 slides for the kitchen and bath on floor 1 of SH4 and for the finish trim."
+  },
+  {
+   "field": "parts",
+   "id": "s-39e5407475",
+   "sources": [
+    {
+     "quote": "Kitchen drains are 1.5”, bath are 1.25”",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Kitchen drains are 1.5 inch and bath drains are 1.25 inch."
+  },
+  {
+   "field": "parts",
+   "id": "s-a09ab2d362",
+   "sources": [
+    {
+     "quote": "3 main sections of sink drain are tailpiece, tailpiece extension, and p-trap.",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The three main sections of a sink drain are the tailpiece, the tailpiece extension and the p-trap, and a dishwasher adds a dishwasher tee."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-89b66a1d83",
+   "sources": [
+    {
+     "quote": "Standard cabinets are 24”, countertops are 25”, and sinks are 22” deep",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Standard cabinets are 24 inches, countertops 25 inches and sinks 22 inches deep."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-68e8974b74",
+   "sources": [
+    {
+     "quote": "Design for 8” minimum under sink outlet for tailpiece + extension - ie, the drop to the horizontal",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sink plumbing is designed for a minimum of 8 inches under the sink outlet for the tailpiece and extension."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-fe51422df9",
+   "sources": [
+    {
+     "quote": "Stub as short as possible to keep space free under sink, keeping as  close to the center of sink as possible while allowing for up to 6” sideways tolerance.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The kitchen drain stub should be as short as possible to keep the space under the sink free, close to the center of the sink, allowing up to 6 inches of sideways tolerance."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-74c7777834",
+   "sources": [
+    {
+     "quote": "Currently the trap goes below the bottom board of cabinet in Sink 1 & 2\nNeed to raise it.\nUse an elbow up here\nTo raise the pipe\nNeeds 4” rise",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "In SH4 the trap hung below the bottom board of the sink cabinet, and the pipe needed a 4 inch rise using an elbow."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c2ebe6b5c4",
+   "sources": [
+    {
+     "quote": "Notch drain in sink cabinet.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drain is notched into the sink cabinet."
+  },
+  {
+   "field": "joints",
+   "id": "s-a29b64b50a",
+   "sources": [
+    {
+     "quote": "Vertical expansion requirement for flexible tailpiece - 4”. Easy extension. Thus, Tee should be right above elbow, no higher.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The flexible tailpiece needs 4 inches of vertical expansion, so the tee sits right above the elbow and no higher."
+  }
+ ],
+ "title": "Kitchen Sink Drain Assembly",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

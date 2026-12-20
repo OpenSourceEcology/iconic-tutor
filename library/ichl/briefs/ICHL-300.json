@@ -1,0 +1,94 @@
+{
+ "family": "family:siding-and-exterior-trim",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-300",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-b348198605",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the top trim band on the roof perimeter the decorative band, or is that a different band?",
+   "state": "open",
+   "why": "The sources only describe this top band, which also touches the PV roof."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c2fa74bca2",
+   "sources": [
+    {
+     "quote": "Exterior architectural trim component. Scope: Defines a non-primary structural decorative horizontal/vertical band, including profile, location, joints, and attachment. Boundary: excludes structural mid-band/top plate and general siding field.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior architectural trim component. Scope: Defines a non-primary structural decorative horizontal/vertical band, including profile, location, joints, and attachment. Boundary: excludes structural mid-band/top plate and general siding field."
+  },
+  {
+   "field": "what",
+   "id": "s-515bb05bb3",
+   "sources": [
+    {
+     "quote": "Hoist the 1x12 trim band and 2x6 roof edge near their mounting positions around perimeter.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top trim band is a 1x12 band hoisted with the 2x6 roof edge around the roof perimeter."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1a5f68dfec",
+   "sources": [
+    {
+     "quote": "Top edge on back should be even with runners, bottom edge should be right above termination bar which is on top of the  drip cap.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The band's top edge on the back is even with the runners and its bottom edge is just above the termination bar on the drip cap."
+  },
+  {
+   "field": "joints",
+   "id": "s-2db4436461",
+   "sources": [
+    {
+     "quote": "Caulk 2. EPDM caulk the band-EPDM junction on sides and back.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The band is nailed off, then the band-EPDM junction is caulked on sides and back."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c094e27996",
+   "sources": [
+    {
+     "quote": "Top Band Finish. When last PV panel is installed  - install last trim band and 2nd coat of paint.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The last band piece stays off until the last PV panel is installed."
+  }
+ ],
+ "title": "Decorative Band",
+ "updated": "2026-12-20T21:02:21+00:00"
+}

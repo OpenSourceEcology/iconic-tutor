@@ -1,0 +1,177 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-139",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-03e08a43f1",
+    "s-213f1c8ea7"
+   ],
+   "field": "sequence",
+   "id": "q-59a956a73f",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The Build 3 first floor tub steps are labeled concept only and simplified by two parts. Do the steps match what you build today?",
+   "state": "open",
+   "why": "The slide is marked concept only."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-0adaa73b46",
+   "kind": "gap",
+   "options": [],
+   "prompt": "At what height above the slab or floor is the 1.5 inch vertical pipe cut to meet the main drain?",
+   "state": "open",
+   "why": "The slide says to cut it at the correct height but gives no number."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-a6bef805dd",
+   "sources": [
+    {
+     "quote": "Fixture DWV rough-in. Scope: Defines the floor-specific drain branch, fitting/closet-flange or tub connection location, slope, and connection for first floor bath tub drain. Boundary: excludes fixture water supply, fixture trim, and main DWV beyond the branch connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture DWV rough-in. Scope: Defines the floor-specific drain branch, fitting/closet-flange or tub connection location, slope, and connection for first floor bath tub drain. Boundary: excludes fixture water supply, fixture trim, and main DWV beyond the branch connection."
+  },
+  {
+   "field": "best_source",
+   "id": "s-2a4ebe748c",
+   "sources": [
+    {
+     "quote": "First floor tub drain",
+     "sha256": "c6753e806835708a04a4040fdff42083b2fa7599bf8867adf21113581947e28a",
+     "title": "First Floor Bath Tub Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/First_Floor_Bath_Tub_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 3 and Build 4 decks both carry the first floor tub drain slide."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-92394a78d8",
+   "sources": [
+    {
+     "quote": "Goes into concrete, unless floor is framed.",
+     "sha256": "c6753e806835708a04a4040fdff42083b2fa7599bf8867adf21113581947e28a",
+     "title": "First Floor Bath Tub Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/First_Floor_Bath_Tub_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first floor tub drain goes into concrete unless the floor is framed."
+  },
+  {
+   "field": "sequence",
+   "id": "s-42ac386bd3",
+   "sources": [
+    {
+     "quote": "In concrete, a framed cutout must be made.",
+     "sha256": "c6753e806835708a04a4040fdff42083b2fa7599bf8867adf21113581947e28a",
+     "title": "First Floor Bath Tub Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/First_Floor_Bath_Tub_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "When the drain goes into concrete, a framed cutout must be made."
+  },
+  {
+   "field": "sequence",
+   "id": "s-03e08a43f1",
+   "sources": [
+    {
+     "quote": "Clean out drain pit, and expose toilet flange",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Clean out the drain pit and expose the toilet flange before starting."
+  },
+  {
+   "field": "sequence",
+   "id": "s-213f1c8ea7",
+   "sources": [
+    {
+     "quote": "Dry  fit 4 components. Cut the 1.5” vertical pipe to main drain at the correct height.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Dry fit four components, then cut the 1.5 inch vertical pipe to the main drain at the correct height."
+  },
+  {
+   "field": "joints",
+   "id": "s-e311edbc87",
+   "sources": [
+    {
+     "quote": "Secure drain, with gasket on top of tub, screwing in with pliers from top of tub",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drain is secured with a gasket on top of the tub, screwed in with pliers from the top of the tub."
+  },
+  {
+   "field": "joints",
+   "id": "s-281863e08a",
+   "sources": [
+    {
+     "quote": "Secure overflow and its cap, with the 2 screws",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The overflow and its cap are secured with 2 screws."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9d9b2f6bcd",
+   "sources": [
+    {
+     "quote": "Break out the toilet frange first. 23” right + 19” back from main drain.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The toilet flange is broken out first, 23 inches right and 19 inches back from the main drain."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-82d20a3c2a",
+   "sources": [
+    {
+     "quote": "Most drains are 2” except for 1.5” tub drains",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tub drains are 1.5 inch."
+  }
+ ],
+ "title": "First Floor Bath Tub Drain",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

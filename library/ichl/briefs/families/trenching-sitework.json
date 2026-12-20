@@ -1,0 +1,227 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:trenching-sitework",
+ "members": [
+  "ICHL-001",
+  "ICHL-002",
+  "ICHL-009",
+  "ICHL-010",
+  "ICHL-013",
+  "ICHL-052",
+  "ICHL-091",
+  "ICHL-124"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parameters",
+   "id": "q-6636203aeb",
+   "kind": "gap",
+   "options": [],
+   "prompt": "When sewer, water and power run close together or cross, what separation must we keep between them?",
+   "state": "open",
+   "why": "The decks show a 36 inch separation on one diagram but give no rule."
+  },
+  {
+   "about": [
+    "s-da5e333d0e"
+   ],
+   "field": "mistakes",
+   "id": "q-1228243f9a",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How do we find unmapped crossing water or other lines before the backhoe arrives?",
+   "state": "open",
+   "why": "Hidden crossing pipes broke the dig plan, and the probing steps are only one build's workaround."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-fba2fb0eb5",
+   "sources": [],
+   "status": "draft",
+   "text": "Earthwork laid out from the site plan: grading and utility trenches dug to depth and grade with bedding and backfill, whatever pipe or conduit goes in them."
+  },
+  {
+   "field": "boundary",
+   "id": "s-fa7c9ade12",
+   "sources": [],
+   "status": "draft",
+   "text": "These 8 modules are built the same way and share their answers: Site Plan, Site Grading, Electrical Trenching, Water Trenching, Sewer Trenching, Efficient Trenching Between Confined End Points, Trenching And Conduit, Trenching And Pipe."
+  },
+  {
+   "field": "tools",
+   "id": "s-9288ca471c",
+   "sources": [
+    {
+     "quote": "Use plane or rotary laser, not transit as here. Transit requires 2 people.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A laser level on a solid reference block works for trench depth, and a transit is avoided because it needs two people."
+  },
+  {
+   "field": "tools",
+   "id": "s-d0d3389e6f",
+   "sources": [
+    {
+     "quote": "Spec: 12’ is good for 9’ sewer - so we have good vertical capacity to go under pipe.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A backhoe with 12 feet of dig depth gives room to go under a 9 foot deep sewer."
+  },
+  {
+   "field": "tools",
+   "id": "s-2aef5adc12",
+   "sources": [
+    {
+     "quote": "Prepare a depth stick of 8’ for sewer depth",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The crew uses an 8 foot depth stick to check sewer depth."
+  },
+  {
+   "field": "tools",
+   "id": "s-55ecda14ac",
+   "sources": [
+    {
+     "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The predicted dig time for the one-day sewer, power and water job was 8 hours, if no pipes were in the way."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-745fd1bd12",
+   "sources": [
+    {
+     "quote": "Derailed by unmapped crossing pipes.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Unmapped crossing pipes derailed the planned dig time on the one-day utility job."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a588426f93",
+   "sources": [
+    {
+     "quote": "Mark exact locations of dig with flags, spray lines for pits, etc.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before the equipment arrives, dig locations are marked with flags and spray lines."
+  },
+  {
+   "field": "sequence",
+   "id": "s-5bdbb8bc58",
+   "sources": [
+    {
+     "quote": "Lay out sewer pipe, next to trench, and preglue full sections (leave ends)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sewer pipe is laid out next to the trench with full sections pre-glued, leaving the ends."
+  },
+  {
+   "field": "sequence",
+   "id": "s-22f990cd5b",
+   "sources": [
+    {
+     "quote": "Lay out electrical conduit, next to trench, and preglue full sections (leave ends)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical conduit is laid out next to the trench and pre-glued the same way."
+  },
+  {
+   "field": "sequence",
+   "id": "s-da5e333d0e",
+   "sources": [
+    {
+     "quote": "Dig 3’ or clearly above known water lines.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Where water lines are uncertain, the dig steps down in stages and probes ahead at each stage."
+  },
+  {
+   "field": "checks",
+   "id": "s-ff6d330844",
+   "sources": [
+    {
+     "quote": "Scope final grade - verify no water pools anywhere.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the pipe is laid, the final grade is checked for any place water would pool."
+  },
+  {
+   "field": "joints",
+   "id": "s-ca89d9314b",
+   "sources": [
+    {
+     "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "On glued PVC, the bell end slips over the spigot, and a spigot never goes inside a pipe."
+  },
+  {
+   "field": "why",
+   "id": "s-ba04719c42",
+   "sources": [
+    {
+     "quote": "We need to bury right after trenching, otherwise we need to make another equipment rental trip.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip."
+  }
+ ],
+ "title": "Site plan, grading and trenching",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

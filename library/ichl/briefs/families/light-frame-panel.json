@@ -1,0 +1,557 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:light-frame-panel",
+ "members": [
+  "ICHL-015",
+  "ICHL-016",
+  "ICHL-017",
+  "ICHL-018",
+  "ICHL-019",
+  "ICHL-020",
+  "ICHL-021",
+  "ICHL-023",
+  "ICHL-024",
+  "ICHL-025",
+  "ICHL-026",
+  "ICHL-027",
+  "ICHL-028",
+  "ICHL-068",
+  "ICHL-069",
+  "ICHL-070",
+  "ICHL-237",
+  "ICHL-239",
+  "ICHL-240",
+  "ICHL-245",
+  "ICHL-267",
+  "ICHL-268",
+  "ICHL-269",
+  "ICHL-272",
+  "ICHL-276",
+  "ICHL-279",
+  "ICHL-285",
+  "ICHL-291",
+  "ICHL-302"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-090d792cfe",
+    "s-7779e99646"
+   ],
+   "field": "cuts",
+   "id": "q-0aa18bc809",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The older Iconic CAD protocol says to sheathe 9 and 10 foot walls with slices of 8 foot OSB plus a scab, because taller sheets cost disproportionately more. The new wall compiler spec uses a single 9 foot sheet up to 108 inches. Which one do we build?",
+   "state": "open",
+   "why": "It changes the OSB cut list, the joint detail and whether a stapled scab appears in every tall panel."
+  },
+  {
+   "about": [
+    "s-776def3b5e"
+   ],
+   "field": "joints",
+   "id": "q-9879785fba",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the stapled OSB doubling at sheet joints, with 1 inch crown staples instead of 2x blocking, now the standard for walls, floors and roof panels alike? If so, what staple spacing or count goes on the drawing?",
+   "state": "open",
+   "why": "It removes blocking from every panel's cut list and adds a staple schedule to the connections."
+  },
+  {
+   "about": [
+    "s-606c077ee4",
+    "s-633a67bdf8"
+   ],
+   "field": "why",
+   "id": "q-eef1306b3a",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Your December deck says OSE trusses cost 3 times less than joists and 6 times less than off-the-shelf I-joists; the Truss Design page says 8 times better than industry standard. Which figure should the rationale carry?",
+   "state": "open",
+   "why": "The design rationale for every platform and roof quotes this number."
+  },
+  {
+   "about": [
+    "s-5a0175188a",
+    "s-f8a8b8db6d"
+   ],
+   "field": "parts",
+   "id": "q-f6d310c9c5",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The Truss Design page uses a half-inch OSB web; the truss schema says 7/16 inch. Which web thickness is current?",
+   "state": "open",
+   "why": "Web thickness sets the stock, the scab material and the shear figures the trusses were checked against."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-c9e579f3fe",
+   "sources": [],
+   "status": "draft",
+   "text": "Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters."
+  },
+  {
+   "field": "boundary",
+   "id": "s-fde6678aeb",
+   "sources": [],
+   "status": "draft",
+   "text": "These 29 modules are built the same way and share their answers: Wall Framing, Window Framing, Roof Framing, Terrace Framing, Deck Framing, Canopy Framing, Enclosed Porch Framing, Interior Walls, Second Floor Platform, Deck, Garage Framing, Enclosed Back Porch Framing, Quad Modules, Truss, 52 Truss Assembly, Tapered Truss, Utility Wall, Roof Sheathing, Floor Joists, First Floor Platform, Subfloor, Roof Joists, Roof Tapers, Exterior Sheathing / OSB Band, Garage Door Header, Deck Railing Posts, Trellis, Floating Deck, Door Framing."
+  },
+  {
+   "field": "why",
+   "id": "s-6a407fa018",
+   "sources": [
+    {
+     "quote": "for light frame construction, structure in our system is simply 2x lumber and structural sheathing (OSB, plywood). The entire structure can be understood as components made of framing and trusses.",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses."
+  },
+  {
+   "field": "why",
+   "id": "s-d4b236a85d",
+   "sources": [
+    {
+     "quote": "Organization is by structural design (roof and deck are the same), not by part of the house - which facilitates integrated design across house systems.",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The structure library is organized by structural design, so a roof and a deck count as the same module, not by part of the house."
+  },
+  {
+   "field": "what",
+   "id": "s-03d2483c04",
+   "sources": [
+    {
+     "quote": "Floors, ceilings, decks, balconies, terraces, flat roofs  - these are simple framed structures - ’large and wide flat wall modules’. These use OSE trusses for longer spans.",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Floors, ceilings, decks, balconies, terraces and flat roofs are large, wide flat wall modules, using OSE trusses for longer spans."
+  },
+  {
+   "field": "what",
+   "id": "s-65c123cd64",
+   "sources": [
+    {
+     "quote": "Canopies - such as in SH4 - this is another simple framed module, with either straight or angled joists",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Canopies are another simple framed module, with straight or angled joists."
+  },
+  {
+   "field": "what",
+   "id": "s-cbd8a7b259",
+   "sources": [
+    {
+     "quote": "Trellis - framed support for trellis is a ‘long flat wall module’",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The framed support for a trellis is a long flat wall module."
+  },
+  {
+   "field": "parameters",
+   "id": "s-fefafbee8f",
+   "sources": [
+    {
+     "quote": "Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Making the 4 ft wall taller and moving studs to 16 in on center turns it into a 14 ft hangar wall, still 4 ft wide."
+  },
+  {
+   "field": "parameters",
+   "id": "s-7ec9baf3c4",
+   "sources": [
+    {
+     "quote": "Horizontal 24 OC and with 2x12 instead of 2x6 and it becomes the second  floor spanning 16’",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Laid horizontal at 24 in on center with 2x12 instead of 2x6, the wall module becomes the second floor spanning 16 ft."
+  },
+  {
+   "field": "parameters",
+   "id": "s-2a2da0eeef",
+   "sources": [
+    {
+     "quote": "Replace studs with trusses and you have a 52’wide roof for hangar",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Replacing the studs with trusses turns the module into the 52 ft wide hangar roof."
+  },
+  {
+   "field": "parameters",
+   "id": "s-0f7ad07021",
+   "sources": [
+    {
+     "quote": "Type of lumber: 2x2, 2x3, 2x4, 2x6, 2x8, 2x10, 2x12\nOn Center Spacing - 16”, 24”",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wall icon allows lumber from 2x2 to 2x12 and on-center spacing of 16 or 24 in."
+  },
+  {
+   "field": "joints",
+   "id": "s-919a6b61f1",
+   "sources": [
+    {
+     "quote": "Schedules - 6/12 for sheathing (floor, exterior, roof);",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sheathing on floors, exterior walls and roofs is nailed on a 6/12 schedule."
+  },
+  {
+   "field": "joints",
+   "id": "s-5d18c07d57",
+   "sources": [
+    {
+     "quote": "OSB to module frames: 8d common (2.5\" x 0.131\") 6\" oc along the edges and 12\" oc on the field (middle studs and other framing elements).",
+     "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
+     "title": "Wall Module Templates",
+     "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    }
+   ],
+   "status": "sourced",
+   "text": "OSB is nailed to module frames with 8d common nails (2.5 in x 0.131 in), 6 in apart on the edges and 12 in apart in the field."
+  },
+  {
+   "field": "joints",
+   "id": "s-a1518b84e8",
+   "sources": [
+    {
+     "quote": "¾” floor or roof OSB is attached to the top chord. Nailing schedule is every 12” in the field of the OSB, and 6” on the edges of the OSB.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Floor or roof OSB, 3/4 in, on a truss top chord is nailed every 12 in in the field and every 6 in on the edges."
+  },
+  {
+   "field": "joints",
+   "id": "s-776def3b5e",
+   "sources": [
+    {
+     "quote": "a 1” crown 16 gauge crown stapler is the magical solution - allowing you, for example, to double up unsupported 7/16” OSB by using 1” long 1” crown staples - effectively removing need for blocking at OSB joints.",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 16 gauge stapler with 1 in crown staples lets unsupported 7/16 in OSB be doubled up at joints, removing the need for 2x blocking there."
+  },
+  {
+   "field": "why",
+   "id": "s-606c077ee4",
+   "sources": [
+    {
+     "quote": "Key is that we are able to use 24OC with 16” tall trusses to span 32’ by using multiple bottom chords, and using the concept of hanging a truss from another supported truss to achieve wider spans. This reduces cost 3x over using joists or 6x off-the-shelf i-joists.",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "OSE trusses 16 in tall at 24 in on center span 32 ft by using multiple bottom chords and hanging one truss from another; the deck puts the saving at 3x over joists and 6x over off-the-shelf I-joists."
+  },
+  {
+   "field": "why",
+   "id": "s-633a67bdf8",
+   "sources": [
+    {
+     "quote": "which have geometry unsuitable for end to end overlap. '''This results in 8x cost improvement compared to industry standards.'''",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Truss Design page puts the saving at 8x compared with industry standards."
+  },
+  {
+   "field": "parts",
+   "id": "s-5a0175188a",
+   "sources": [
+    {
+     "quote": "We are ending up with 24' long, 1/2\"x16\" tall OSB web trusses with 2x4s as the upper and lower chord.",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Truss Design page describes 24 ft trusses with a 1/2 in by 16 in OSB web and 2x4 chords."
+  },
+  {
+   "field": "parts",
+   "id": "s-f8a8b8db6d",
+   "sources": [
+    {
+     "quote": "Truss consists of 7/16” OSB web, and two 2x4 pieces of lumber on top and bottom of the OSB to one side attached to the OSB",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The truss schema specifies a 7/16 in OSB web with a 2x4 on top and bottom, both on one side of the OSB."
+  },
+  {
+   "field": "parts",
+   "id": "s-efecba22ba",
+   "sources": [
+    {
+     "quote": "6x6 posts can be made from 3 or 4 layers of 2x6 material and ring shank nails.",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Posts are built up from layers of 2x; a 6x6 post is 3 or 4 layers of 2x6 joined with ring shank nails."
+  },
+  {
+   "field": "cuts",
+   "id": "s-090d792cfe",
+   "sources": [
+    {
+     "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The older protocol makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 ft and taller wall modules, because price rises nonlinearly above 8 ft."
+  },
+  {
+   "field": "cuts",
+   "id": "s-7779e99646",
+   "sources": [
+    {
+     "quote": "If module.height_in <= 108\": use a single 9' sheet (cut to height)",
+     "sha256": "53779b0bd0ebd88df27e2d7ee237313bd8d4564414d6b0e0db6d35d79dbce5b3",
+     "title": "Wall Module Specification",
+     "url": "https://wiki.opensourceecology.org/wiki/Wall_Module_Specification"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wall compiler spec sheathes a wall up to 108 in tall with a single 9 ft sheet cut to height."
+  },
+  {
+   "field": "cuts",
+   "id": "s-0df370ce45",
+   "sources": [
+    {
+     "quote": "16” height is convenient for getting 3 strips,  8’ long  from a standard sheet of OSB",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 16 in truss height yields 3 strips, 8 ft long, from one standard OSB sheet."
+  },
+  {
+   "field": "cuts",
+   "id": "s-ae3975a3b7",
+   "sources": [
+    {
+     "quote": "Homes must account for thickness of the wall to keep dimensions to stock materials (multiples of 4 and 8 feet)",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "House layouts must allow for wall thickness so dimensions stay on stock multiples of 4 and 8 feet."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b1d20efc5d",
+   "sources": [
+    {
+     "quote": "This way, the roof size is exactly a multiple of 2' so that standard plywood can be attached to the top, where plywood is in multiples of 2'.",
+     "sha256": "a9bec5c3d228e547037dfcbde1a5ecaad1494c6d265276d87f1a158be5deaf77",
+     "title": "Truss Schema",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Schema"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trusses are laid out so the overall roof length is an exact multiple of 2 ft, matching standard sheet sizes."
+  },
+  {
+   "field": "tools",
+   "id": "s-84605102fe",
+   "sources": [
+    {
+     "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "For panel and truss production, one air hose with a triple divider feeds three guns at once: 2-3/8 in nails, 3 in nails and staples."
+  },
+  {
+   "field": "tools",
+   "id": "s-7a11e60e4e",
+   "sources": [
+    {
+     "quote": "No slowdown on rapid fire at 2 [[nps]] for nails and 4 [[sps]] on staples - key is using bump mode on guns. Otherwise you are adding 4x the time on single shot mode.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "Nail and staple guns run in bump mode; single-shot mode takes about 4x the time."
+  },
+  {
+   "field": "tools",
+   "id": "s-ebde3ec512",
+   "sources": [
+    {
+     "quote": "Use jig to hold bottom & left members + get on center spacing",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A jig holds the bottom and left members and sets the on-center spacing."
+  },
+  {
+   "field": "tools",
+   "id": "s-aee7da3d3f",
+   "sources": [
+    {
+     "quote": "Measuring is eliminated, cutting only is required. 8 cuts take 2 minutes.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "With the module jig, measuring is eliminated and only cutting remains."
+  },
+  {
+   "field": "icon",
+   "id": "s-8b2cc10e69",
+   "sources": [
+    {
+     "quote": "A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.",
+     "sha256": "83be334118a97d60201997a4be987d45a255a3fffd0e686f861f14bf3e539a4a",
+     "title": "Iconic CAD Module Specification",
+     "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each parametric icon represents a family of parts, and its labels say which variant to use."
+  },
+  {
+   "field": "icon",
+   "id": "s-3753faeb55",
+   "sources": [
+    {
+     "quote": "Darken whichever side the wall corresponds to E, W, N, S.",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wall icon darkens the side that faces E, W, N or S."
+  },
+  {
+   "field": "icon",
+   "id": "s-a7ca6ecf9c",
+   "sources": [
+    {
+     "quote": "Darken right side for right-facing truss, and left side for left-facing",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The truss icon darkens the right side for a right-facing truss and the left side for a left-facing one."
+  },
+  {
+   "field": "icon",
+   "id": "s-a62d4c3539",
+   "sources": [
+    {
+     "quote": "Icon is 64 pixels large. Thick border around icon, 4 point wide border - but border is an outline only.",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wall icon is 64 pixels with a 4 point outline border."
+  },
+  {
+   "field": "drawing",
+   "id": "s-82dc376577",
+   "sources": [
+    {
+     "quote": "Include the front, side, and top view\nInclude a break line to make drawing fit on one page",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The truss drawing shows front, side and top views, with a break line so it fits on one page."
+  }
+ ],
+ "title": "Light-frame panels, platforms and trusses",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

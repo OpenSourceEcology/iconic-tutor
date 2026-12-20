@@ -1,0 +1,231 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-042",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-bec95bad87",
+    "s-b0428e5b7e"
+   ],
+   "field": "tools",
+   "id": "q-7e9644fe55",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The tool page promises 101 tools in 1 hour but lists only 20 operations, all with the cordless circular saw. Which other tools and operations belong in the first hour?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-bfe625aaab"
+   ],
+   "field": "what",
+   "id": "q-ac7ec08ff6",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Alignment Leverage names one case, nailing a 2x3 to a 2x6 on a corner module. How do you actually apply leverage to bring those two into line?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-399c46ee17"
+   ],
+   "field": "mistakes",
+   "id": "q-4e08649fe5",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is a 2 inch 15 ga DA finish nail the right one for ceiling beadboard, since the 2.5 inch nails did not seat?",
+   "state": "open",
+   "why": "The note comes from a single build."
+  },
+  {
+   "about": [
+    "s-2431b6193b"
+   ],
+   "field": "why",
+   "id": "q-e9dc6e94f4",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the order redesign, better tool, jig, mechanize, automate still how you teach it?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b7535e8391",
+   "sources": [
+    {
+     "quote": "Technique / design-for-build knowledge. Scope: Defines reusable OSE construction techniques and execution principles intended to make the house fast, teachable, and modular. Boundary: excludes individual module geometry unless needed to explain the technique.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Technique / design-for-build knowledge. Scope: Defines reusable OSE construction techniques and execution principles intended to make the house fast, teachable, and modular. Boundary: excludes individual module geometry unless needed to explain the technique."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a4160738b7",
+   "sources": [
+    {
+     "quote": "[[Tool Literacy 101]]",
+     "sha256": "34b4c6d31af08a778e6ad0e194961726af8b13ecd77c40ddaecedc7cbf2b0372",
+     "title": "Iconic Build Technique",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Build_Technique"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Iconic Build Technique page is only a list of three links: Tool Literacy 101, Integrated Tool Pedagogy and Alignment Leverage."
+  },
+  {
+   "field": "what",
+   "id": "s-e1dfee9b43",
+   "sources": [
+    {
+     "quote": "teaches tool use within the complete context of a build.",
+     "sha256": "112a1c341585acbcb697b6bb4b2bdeb6ea0fff924b88386e6842a6e48f8810c9",
+     "title": "Integrated Tool Pedagogy",
+     "url": "https://wiki.opensourceecology.org/wiki/Integrated_Tool_Pedagogy"
+    }
+   ],
+   "status": "sourced",
+   "text": "Integrated tool pedagogy teaches tool use within the complete context of a build."
+  },
+  {
+   "field": "what",
+   "id": "s-bfe625aaab",
+   "sources": [
+    {
+     "quote": "Wood is never straight, and things never align perfectly.",
+     "sha256": "420f9079d2ad6b493d4851d27fd0f68443ebf415ee1f98fb54145880749ca89f",
+     "title": "Alignment Leverage",
+     "url": "https://wiki.opensourceecology.org/wiki/Alignment_Leverage"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wood is never straight, so the Alignment Leverage technique is about aligning things that do not want to move, by applying leverage strategically."
+  },
+  {
+   "field": "why",
+   "id": "s-6677b2a7e1",
+   "sources": [
+    {
+     "quote": "If a build design makes it difficult to build using known tools, one can consider a redesign which is easier to build.",
+     "sha256": "27ad38e5567e9b8a0fb26c442e64362c9eead54d94e8020c227e877422f7564d",
+     "title": "Tool Literacy 101",
+     "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
+    }
+   ],
+   "status": "sourced",
+   "text": "If a design is hard to build with known tools, the design can be changed to make it easier to build."
+  },
+  {
+   "field": "why",
+   "id": "s-2431b6193b",
+   "sources": [
+    {
+     "quote": "redesign something or design something out, get a better tool, create a jig, mechanize it, or automate it.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before work, ask in this order whether you can redesign it out, get a better tool, make a jig, mechanize it, or automate it."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-2378707326",
+   "sources": [
+    {
+     "quote": "Even the most simple tasks can be done much more efficiently - or even avoided - by careful consideration of Procedure.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Simple looking tasks can usually be done much more efficiently or avoided by planning the procedure."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-399c46ee17",
+   "sources": [
+    {
+     "quote": "2.5” 15 ga DA finishing nails don’t go in 100%, needed to punch down 30-50% of them with a hammer.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A fastener that is only slightly too long can double install time: 2.5 inch 15 ga DA finishing nails did not seat and had to be punched down."
+  },
+  {
+   "field": "tools",
+   "id": "s-270ca07cb7",
+   "sources": [
+    {
+     "quote": "if one is doing several workflows in one day, it may be more effective to bring a general function tool as opposed to too many of the specific tools simply because of tool logistics.",
+     "sha256": "27ad38e5567e9b8a0fb26c442e64362c9eead54d94e8020c227e877422f7564d",
+     "title": "Tool Literacy 101",
+     "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
+    }
+   ],
+   "status": "sourced",
+   "text": "When several workflows run in one day, bring a general tool rather than many specific ones, because of tool logistics."
+  },
+  {
+   "field": "tools",
+   "id": "s-bec95bad87",
+   "sources": [
+    {
+     "quote": "Measure and mark the cut line with a speed square. Set blade depth about 1/4 in. below the workpiece.",
+     "sha256": "27ad38e5567e9b8a0fb26c442e64362c9eead54d94e8020c227e877422f7564d",
+     "title": "Tool Literacy 101",
+     "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
+    }
+   ],
+   "status": "sourced",
+   "text": "A crosscut with the cordless circular saw starts by marking the line with a speed square and setting blade depth about 1/4 in. below the workpiece."
+  },
+  {
+   "field": "cuts",
+   "id": "s-b0428e5b7e",
+   "sources": [
+    {
+     "quote": "Clamp a stop block at the required measurement. Measure only once, then cut each workpiece against the stop for consistent lengths.",
+     "sha256": "27ad38e5567e9b8a0fb26c442e64362c9eead54d94e8020c227e877422f7564d",
+     "title": "Tool Literacy 101",
+     "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
+    }
+   ],
+   "status": "sourced",
+   "text": "For repeated identical cuts, clamp a stop block and measure only once."
+  },
+  {
+   "field": "why",
+   "id": "s-c67afd139d",
+   "sources": [
+    {
+     "quote": "A precise cut can take up to an order of magnitude longer than a rough cut.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A precise cut can take up to ten times longer than a rough cut, so tolerance should be set deliberately."
+  }
+ ],
+ "title": "Iconic Build Technique",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

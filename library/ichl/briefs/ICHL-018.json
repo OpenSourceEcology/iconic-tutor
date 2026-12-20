@@ -1,0 +1,289 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-018",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-4281e36a89",
+    "s-18e26e8916"
+   ],
+   "field": "parts",
+   "id": "q-87c3c1a44e",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says the railing top plate is a 2x8 on the right side and 2x6 on front and back. Another says the top plate is 2x8 and goes over the front and back walls. Which is right?",
+   "state": "open",
+   "why": "The top plate size sets the cut list and the sheathing width it connects to."
+  },
+  {
+   "about": [
+    "s-caa3b1c8a4"
+   ],
+   "field": "what",
+   "id": "q-5162fa3a55",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The terrace framing page links only the railing slides. Is terrace framing the railing and posts on the garage roof deck, or does it also include the floor framing under it?",
+   "state": "open",
+   "why": "The sources describe only the railing, so the module boundary is unclear."
+  },
+  {
+   "about": [
+    "s-2eb08222b6"
+   ],
+   "field": "joints",
+   "id": "q-9015b13f80",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The railing parts list shows 13 hurricane ties, but the nailing slides say to attach them to modules only. How many hurricane ties go on a terrace, and what do they connect?",
+   "state": "open",
+   "why": "The count and pattern are needed for the bill of materials."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0a077988e8",
+   "sources": [
+    {
+     "quote": "Structural framing assembly. Scope: Defines the load-bearing framing for the terrace, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the terrace, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing."
+  },
+  {
+   "field": "best_source",
+   "id": "s-caa3b1c8a4",
+   "sources": [
+    {
+     "quote": "*Railing Tech Drawing [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg/edit?slide=id.g1c4d1fcf8a6_0_198",
+     "sha256": "59d3b8477a0747dcb43575a5ed30d943fce2841a1bfbae75ea30f1c9c8cb242c",
+     "title": "Terrace Framing",
+     "url": "https://wiki.opensourceecology.org/wiki/Terrace_Framing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Terrace Framing page links the Railing Tech Drawing slide in the SEH 4 Build Doc Part 1 deck."
+  },
+  {
+   "field": "parts",
+   "id": "s-cada9417e8",
+   "sources": [
+    {
+     "quote": "Sheathing is T1-11 on the inside\nSheathing is ½” OSB on the outside",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The railing is sheathed with ½ inch OSB on the outside and T1-11 on the inside."
+  },
+  {
+   "field": "parts",
+   "id": "s-05a33a7c05",
+   "sources": [
+    {
+     "quote": "Sheathing is ½” OSB on the outside",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Outside sheathing is 1/2 inch OSB."
+  },
+  {
+   "field": "parts",
+   "id": "s-cb6da8c4cb",
+   "sources": [
+    {
+     "quote": "[3] 4x4 posts, 40” long [10’ total]",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The railing has three 4x4 posts, 40 inches long."
+  },
+  {
+   "field": "parts",
+   "id": "s-a1c794fad9",
+   "sources": [
+    {
+     "quote": "[16] 2x4x13” (inner + outer  blocking for sheathing)",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sheathing is supported by 2x4 blocks, 13 inches long, inside and outside."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0edef67df3",
+   "sources": [
+    {
+     "quote": "Railing Assembly with Sides is 228” (19’)",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The railing assembly including sides is 228 inches (19 feet)."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-fa533249ea",
+   "sources": [
+    {
+     "quote": "Sheathing is 38” wide, allowing connection to top plate (2x8)",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The railing sheathing is 38 inches wide, which lets it connect to the top plate."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-96546d79ba",
+   "sources": [
+    {
+     "quote": "3.5” water drainage gap",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The railing has a 3.5 inch water drainage gap."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e8be8e2ed1",
+   "sources": [
+    {
+     "quote": "OSB extends 1.5” above the railing - to the top plate of railing (38” total)",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The OSB extends 1.5 inches above the railing to the railing top plate, 38 inches total."
+  },
+  {
+   "field": "parts",
+   "id": "s-4281e36a89",
+   "sources": [
+    {
+     "quote": "2x8 top plate on right side\n2x6 top plate on front and back",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Top plate is a 2x8 on the right side and 2x6 on front and back."
+  },
+  {
+   "field": "parts",
+   "id": "s-18e26e8916",
+   "sources": [
+    {
+     "quote": "Top plate is 2x8. It goes over the front and back walls",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top plate is a 2x8 that goes over the front and back walls."
+  },
+  {
+   "field": "sequence",
+   "id": "s-aba2209826",
+   "sources": [
+    {
+     "quote": "Build 3 posts first, then fit in blocking for OSB",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build the 3 posts first, then fit in blocking for the OSB."
+  },
+  {
+   "field": "sequence",
+   "id": "s-f63aea2e5d",
+   "sources": [
+    {
+     "quote": "EPDM goes under the post bases",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "EPDM goes under the post bases."
+  },
+  {
+   "field": "joints",
+   "id": "s-2eb08222b6",
+   "sources": [
+    {
+     "quote": "Attach hurricane tie - to modules only.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hurricane ties are attached to the wall modules only."
+  },
+  {
+   "field": "tools",
+   "id": "s-fe9cc732ae",
+   "sources": [
+    {
+     "quote": "Prep + Mount 3 railing posts. 1.25” hole saw.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mounting the three railing posts takes a 1.25 inch hole saw."
+  },
+  {
+   "field": "tools",
+   "id": "s-4d4e658e0c",
+   "sources": [
+    {
+     "quote": "Actual: 3:45 to do front OSB, railing OSB, and railing T1-11. Does not include small band below gutter. 15 sheets. 15 minutes per sheet.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the first build, front OSB, railing OSB and railing T1-11 took 3 hours 45 minutes for 15 sheets, about 15 minutes per sheet."
+  }
+ ],
+ "title": "Terrace Framing",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

@@ -1,0 +1,121 @@
+{
+ "family": "family:water-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-113",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-52abd44231",
+    "s-0021c8876a"
+   ],
+   "field": "function",
+   "id": "q-318eb8fdf7",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says the expansion tank is not needed, and the next says the Bosch minitank requires a half gallon on the cold side. Do we always install one?",
+   "state": "open",
+   "why": "Decides whether it is a standard part of the water rough-in."
+  },
+  {
+   "about": [],
+   "field": "neighbors",
+   "id": "q-05bf615b6f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "One slide puts the expansion tank in the cabinet, another puts it 24 inches from the wall at 8 inches high. Where does it end up?",
+   "state": "open",
+   "why": "The mating position depends on it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-209de735e9",
+   "sources": [
+    {
+     "quote": "Domestic-water equipment assembly. Scope: Defines thermal expansion tank, support, connection point, orientation, and clearance. Boundary: excludes water-heater internals and general distribution piping.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Domestic-water equipment assembly. Scope: Defines thermal expansion tank, support, connection point, orientation, and clearance. Boundary: excludes water-heater internals and general distribution piping."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-52ed2742d5",
+   "sources": [
+    {
+     "quote": "Connect Expansion tank, 24” +/- 4” f wall, 8” high",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The expansion tank connection is 24 inches plus or minus 4 inches from the wall, 8 inches high."
+  },
+  {
+   "field": "function",
+   "id": "s-52abd44231",
+   "sources": [
+    {
+     "quote": "Bosch 3000T minitank actually requires expansion tank. Use ½ gal on cold side.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Bosch 3000T minitank needs an expansion tank, a 1/2 gallon on the cold side."
+  },
+  {
+   "field": "function",
+   "id": "s-0021c8876a",
+   "sources": [
+    {
+     "quote": "Expansion tank not needed, but it is recommended for the minitank.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "An expansion tank is not needed on the heater but is recommended for the minitank."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-dd6008f4ea",
+   "sources": [
+    {
+     "quote": "Expansion Tank life is 5-10 years.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "An expansion tank lasts 5 to 10 years."
+  },
+  {
+   "field": "sequence",
+   "id": "s-8adb89f6d1",
+   "sources": [
+    {
+     "quote": "Connect tank adapter to tank in vise with thread tape",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tank adapter is connected to the tank in a vise with thread tape."
+  }
+ ],
+ "title": "Expansion Tank Assembly",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

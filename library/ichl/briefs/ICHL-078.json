@@ -1,0 +1,122 @@
+{
+ "family": "family:envelope-insulation-wrap",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-078",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-94ea198088",
+    "s-268538dd9c",
+    "s-2feb95e357"
+   ],
+   "field": "sequence",
+   "id": "q-6565d22f84",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The envelope order (nail off, tape OSB seams, house wrap, roof insulation, foundation base, trim, siding) comes from Seed Eco-Home 4. Is that still the order?",
+   "state": "open",
+   "why": "Becomes the build order for the whole envelope."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-04bb83340e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Where do windows and doors go in the envelope order, relative to house wrap and siding?",
+   "state": "open",
+   "why": "The build process list does not place them."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c55f5c6346",
+   "sources": [
+    {
+     "quote": "Envelope process / integration. Scope: Defines the coordinated sequence and continuity principles for insulation, air/water control layers, openings, siding, and trim. Boundary: excludes individual component schemas where they can be referenced separately.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Envelope process / integration. Scope: Defines the coordinated sequence and continuity principles for insulation, air/water control layers, openings, siding, and trim. Boundary: excludes individual component schemas where they can be referenced separately."
+  },
+  {
+   "field": "best_source",
+   "id": "s-4d8dfbf255",
+   "sources": [
+    {
+     "quote": "From roof to siding",
+     "sha256": "dddcdad1ef31d94d21ae67001f91654f81743c06847ade47902cc8044134b84d",
+     "title": "Envelope Process",
+     "url": "https://wiki.opensourceecology.org/wiki/Envelope_Process"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Envelope Process page points to a roof-to-siding slide in SEH 4 Build Doc Part 1."
+  },
+  {
+   "field": "sequence",
+   "id": "s-94ea198088",
+   "sources": [
+    {
+     "quote": "Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation base work (insulation, vinyl flashing, starter strip) comes before vinyl siding."
+  },
+  {
+   "field": "sequence",
+   "id": "s-268538dd9c",
+   "sources": [
+    {
+     "quote": "Siding -big job. Requires scaffolding.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Siding is a large job that needs scaffolding."
+  },
+  {
+   "field": "sequence",
+   "id": "s-2feb95e357",
+   "sources": [
+    {
+     "quote": "But - house wrap must be on by then at the top.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "House wrap has to be on at the top before the roof insulation and EPDM go on."
+  },
+  {
+   "field": "why",
+   "id": "s-c7bb8f327d",
+   "sources": [
+    {
+     "quote": "If we do the roof, we protect from rain. That is important.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The roof is done before the sides to keep rain out."
+  }
+ ],
+ "title": "Envelope Process",
+ "updated": "2026-12-20T21:02:08+00:00"
+}

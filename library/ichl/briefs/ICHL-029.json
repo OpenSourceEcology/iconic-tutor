@@ -1,0 +1,274 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-029",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-2a308435c0",
+    "s-995720b9b8"
+   ],
+   "field": "dimensions",
+   "id": "q-c8968571a2",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The stack vent hole is given as 4 inches, as a 3.625 inch hole in a 2x6 square, and as 3.5 inches or more for the pipe. Which hole sizes do we cut for the vent, the square and the siding?",
+   "state": "open",
+   "why": "The drill bit list and the cut drawing need one number per layer."
+  },
+  {
+   "about": [
+    "s-4a8445814d",
+    "s-1fdac2a13c"
+   ],
+   "field": "sequence",
+   "id": "q-efc62b19cc",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One deck says cut siding penetrations at the framing stage, but for metal siding install first and then cut. Is metal siding now the standard, so the cut comes after siding?",
+   "state": "open",
+   "why": "It changes whether the wall module drawing shows the hole."
+  },
+  {
+   "about": [],
+   "field": "mistakes",
+   "id": "q-db647c0b88",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Cooktop vent and bath vent positions are fixed by the interior layout, so they cannot be lined up with siding ribs. What do we do to keep those holes watertight?",
+   "state": "open",
+   "why": "The sources say they cannot be planned around the ribs and give no remedy."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d9028ff4d7",
+   "sources": [
+    {
+     "quote": "Cross-system opening / interface feature. Scope: Defines intentionally created openings through structure or envelope for utilities, vents, ducts, or other services. Boundary: excludes the service equipment itself and accidental field holes not represented as designed penetrations.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cross-system opening / interface feature. Scope: Defines intentionally created openings through structure or envelope for utilities, vents, ducts, or other services. Boundary: excludes the service equipment itself and accidental field holes not represented as designed penetrations."
+  },
+  {
+   "field": "what",
+   "id": "s-079ae7e3d1",
+   "sources": [
+    {
+     "quote": "Penetrations are a crucial aspect of house building, and if planned and not an afterthought - saves thousands of dollars on the cost of a house.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Penetrations are planned as part of interface design rather than left as an afterthought, because planning them saves thousands of dollars on a house."
+  },
+  {
+   "field": "best_source",
+   "id": "s-dc5135c230",
+   "sources": [
+    {
+     "quote": "Bulk penetrations list",
+     "sha256": "f24d3aa6c9a481199dddef0026c2523c47c362ea0effe9be89f220e812d6b7cc",
+     "title": "Penetrations",
+     "url": "https://wiki.opensourceecology.org/wiki/Penetrations"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Penetrations wiki page is a list of slide links; its 'Bulk penetrations list' entry points into the Build 6 deck."
+  },
+  {
+   "field": "variants",
+   "id": "s-d83d5a0884",
+   "sources": [
+    {
+     "quote": "(3) Interior device mounting penetrations - through interior sheathing  - electrical boxes, appliances, heat pump MEP hole, washer, water supply, water shutoff compartment.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Penetrations fall into three classes: exterior MEP, interior MEP through studs and floors, and interior device mounting through interior sheathing."
+  },
+  {
+   "field": "sequence",
+   "id": "s-8d4db75344",
+   "sources": [
+    {
+     "quote": "All exterior MEP should be built in at the Exterior Module Build Phase.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "All exterior MEP penetrations are built in at the Exterior Module Build Phase."
+  },
+  {
+   "field": "joints",
+   "id": "s-fe55761496",
+   "sources": [
+    {
+     "quote": "In cases where we cannot avoid penetrations - we notch studs instead of drilling to avoid threading wire through holes, and then use protector plates.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior wire is notched into studs rather than drilled, and protector plates cover the notches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2a308435c0",
+   "sources": [
+    {
+     "quote": "Main stack vent - includes stack vent termination. 68.25” from back - at top. 4” hole.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main stack vent is a 4 inch hole, 68.25 inches from the back, at the top."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6fdcd33566",
+   "sources": [
+    {
+     "quote": "Stove Hood vent - Module 15. 4.25” hole",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stove hood vent in Module 15 is a 4.25 inch hole."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1fc9b8d0a1",
+   "sources": [
+    {
+     "quote": "Bath vent 2 - 3” hole, 8” down from stack.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bath vent 2 is a 3 inch hole, 8 inches down from the stack."
+  },
+  {
+   "field": "parts",
+   "id": "s-995720b9b8",
+   "sources": [
+    {
+     "quote": "2x6 lumber square with 3.625” hole is used to hold the vent pipe.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stack vent hole is held and made watertight by a 2x6 lumber square drilled with a 3.625 inch hole."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-71a0303ef7",
+   "sources": [
+    {
+     "quote": "There is a complication in terms of alignment of some exterior devices so that penetrations do not go through the ribs of vinyl siding to minimize water intrusion.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior devices must be placed so their holes do not go through the ribs of the vinyl siding, to limit water intrusion."
+  },
+  {
+   "field": "joints",
+   "id": "s-e3a28c2473",
+   "sources": [
+    {
+     "quote": "Use bushings with hole size that fits tightly into the blocking and exterior sheathing.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior holes use bushings sized to fit tightly into the blocking and sheathing so they can be caulked watertight under the siding."
+  },
+  {
+   "field": "sequence",
+   "id": "s-4a8445814d",
+   "sources": [
+    {
+     "quote": "There is a number of siding penetrations, and these should be done at the framing stage to simplify downstream finishing",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Siding penetrations are meant to be done at the framing stage to simplify downstream finishing."
+  },
+  {
+   "field": "tools",
+   "id": "s-4ab2d43e32",
+   "sources": [
+    {
+     "quote": "Pre-fit beadboard, use a finish nail to hold it in place. Locate the penetrations with a magnet - mark the beadboard with a marker.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard penetrations are located by pre-fitting the beadboard, holding it with a finish nail, finding the hidden magnet and marking with a marker."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-1d9198f025",
+   "sources": [
+    {
+     "quote": "HVAC Penetrations - Heat Pump is a distinct case with water, electrical, and gas going through a penetration.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The heat pump is a distinct penetration carrying water, electrical and gas through one hole."
+  },
+  {
+   "field": "sequence",
+   "id": "s-1fdac2a13c",
+   "sources": [
+    {
+     "quote": "If metal siding - install siding and then cut",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "With metal siding, the siding is installed first and then cut for each penetration."
+  }
+ ],
+ "title": "Penetrations",
+ "updated": "2026-12-20T21:02:05+00:00"
+}

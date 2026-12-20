@@ -1,0 +1,148 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-226",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-8ddb5408b6",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What washer do we plan for, and what are its width, depth and height with hoses?",
+   "state": "open",
+   "why": "No deck gives the washer envelope, only the closet and shelf details."
+  },
+  {
+   "about": [
+    "s-b224592089"
+   ],
+   "field": "neighbors",
+   "id": "q-b40a1af109",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the washer on the same 12/2/2 run as the dishwasher, or on its own circuit?",
+   "state": "open",
+   "why": "Build 7 says they share one run, which the circuit list in other decks may not show."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d6dcece388",
+   "sources": [
+    {
+     "quote": "Appliance. Scope: Defines clothes-washer envelope, placement, leveling, water/drain/power interfaces, service clearances, and restraint if needed. Boundary: excludes rough utility-system design and appliance internal mechanisms.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Appliance. Scope: Defines clothes-washer envelope, placement, leveling, water/drain/power interfaces, service clearances, and restraint if needed. Boundary: excludes rough utility-system design and appliance internal mechanisms."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b6ab633d54",
+   "sources": [
+    {
+     "quote": "SH4 Washer pictures",
+     "sha256": "b7b5b518d19d697efd8036c841ce0c7e35f08d2687e707456474cb560722428e",
+     "title": "Washer",
+     "url": "https://wiki.opensourceecology.org/wiki/Washer"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to SH4 washer pictures and a work doc, which is the Build 7 - Utility Wall deck."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-646d70762b",
+   "sources": [
+    {
+     "quote": "Standpipe assembly from trap to washer box i sin the washer closet framing. Washer box has sharkbites ready for interconnection.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The standpipe runs from the trap to a washer box in the washer closet framing, and the washer box has Sharkbites ready for interconnection."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-11e67feebb",
+   "sources": [
+    {
+     "quote": "Trailing edge 1.25” inset from module edge",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The washer box trailing edge is inset 1.25 inches from the module edge."
+  },
+  {
+   "field": "checks",
+   "id": "s-cc400eb1be",
+   "sources": [
+    {
+     "quote": "GFCI is used if outlet is used to service washer area, not just washer.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The washer outlet is a GFCI even though code does not require one, so that it also serves the washer area."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-023c594d42",
+   "sources": [
+    {
+     "quote": "Bottom shelf clears the washer water supply and power outlet.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bottom closet shelf must clear the washer water supply and power outlet."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-88a2d6a859",
+   "sources": [
+    {
+     "quote": "Move washer forward enough so that its dials are not hidden by first shelf.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Move the washer forward far enough that the first shelf does not hide its dials."
+  },
+  {
+   "field": "parts",
+   "id": "s-b224592089",
+   "sources": [
+    {
+     "quote": "Dishwasher + washer is on 12/2/2",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dishwasher and washer are on one 12/2/2 run."
+  }
+ ],
+ "title": "Washer",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

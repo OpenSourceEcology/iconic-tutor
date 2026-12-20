@@ -1,0 +1,207 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-104",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-2fd680f572",
+    "s-d3c8ab80b1",
+    "s-45d829dba7"
+   ],
+   "field": "dimensions",
+   "id": "q-699be98927",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The through-wall hole in the vinyl is given as 2.75 inches, 2 inches, and 2.5 inches in three Build 5 slides. Which do we drill?",
+   "state": "open",
+   "why": "The hole saw and the template depend on it."
+  },
+  {
+   "about": [
+    "s-e0a01d2a19",
+    "s-237adc4869"
+   ],
+   "field": "sequence",
+   "id": "q-972da1c647",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Do we fit the through-tube under the vinyl or outside it? The steps say under, a note says the actual build went outside.",
+   "state": "open",
+   "why": "The order and siding cut depend on it."
+  },
+  {
+   "about": [
+    "s-c168a953a8"
+   ],
+   "field": "dimensions",
+   "id": "q-4f8d284d2e",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One slide says the blocking is 14 inches, SH4 used 15, and the current blueprint says go down to about 13. Which height is final?",
+   "state": "open",
+   "why": "The blocking and hole location come from it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0ca24f9301",
+   "sources": [
+    {
+     "quote": "Electrical routing / penetration detail. Scope: Defines the protected routing path through the main-panel support/tube geometry and its cable/conduit interfaces. Boundary: excludes panel internals and unrelated wall penetrations.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical routing / penetration detail. Scope: Defines the protected routing path through the main-panel support/tube geometry and its cable/conduit interfaces. Boundary: excludes panel internals and unrelated wall penetrations."
+  },
+  {
+   "field": "best_source",
+   "id": "s-fea32cac3f",
+   "sources": [
+    {
+     "quote": "Critical conduit for entry around which transfer switch and main breaker panel are hung",
+     "sha256": "1a95a528603edc00f90dfcd08ebdbae8ed4e71a57003762d592a71224832e5c7",
+     "title": "Main Panel Through-Tube",
+     "url": "https://wiki.opensourceecology.org/wiki/Main_Panel_Through-Tube"
+    }
+   ],
+   "status": "sourced",
+   "text": "The page calls the through-tube critical conduit that the transfer switch and main breaker panel hang from."
+  },
+  {
+   "field": "parts",
+   "id": "s-15e72d322e",
+   "sources": [
+    {
+     "quote": "Requires main through-tube - for 5.5” lumber, add ½” for OSB and 0.75” for siding - so that total tube is 6.75” long",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tube is 6.75 inches: 5.5 inch lumber plus 1/2 inch OSB and 0.75 inch siding."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2fd680f572",
+   "sources": [
+    {
+     "quote": "Drill out 2.75” hole through vinyl siding, work from the outside.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One step drills a 2.75 inch hole through the vinyl siding from the outside."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-d3c8ab80b1",
+   "sources": [
+    {
+     "quote": "Drill 2” through vinyl. Drill 2.75” exterior sheathing hole from inside.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cheat sheet drills 2 inches through the vinyl and a 2.75 inch hole through the sheathing."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-45d829dba7",
+   "sources": [
+    {
+     "quote": "Hole through vinyl is 2.5”",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A preview slide gives the hole through the vinyl as 2.5 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c168a953a8",
+   "sources": [
+    {
+     "quote": "Go down more like 13” according to current blueprint.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The slide says to go down more like 13 inches per the current blueprint for the blocking location."
+  },
+  {
+   "field": "parameters",
+   "id": "s-535bf914eb",
+   "sources": [
+    {
+     "quote": "Oversize this hole by 1” over fitting flange to allow for easy tolerancing for the interior beadboard.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The interior hole is oversized 1 inch past the fitting flange to allow tolerance for the beadboard."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e0a01d2a19",
+   "sources": [
+    {
+     "quote": "Mount the pre-assembly with screws to the framing so that the PVC tube is flush with vinyl siding, centered.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The preassembly is screwed to the framing so the PVC tube is flush with the siding, centered."
+  },
+  {
+   "field": "sequence",
+   "id": "s-237adc4869",
+   "sources": [
+    {
+     "quote": "Note: actual procedure was fitting outside vinyl, not inside:",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A slide notes the actual procedure fitted the outside of the vinyl, not the inside."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-3ead1b5e63",
+   "sources": [
+    {
+     "quote": "Caulk inside for water seal. Vinyl can leak, caulk prevents intrusion inside house",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Caulk inside, because vinyl can leak."
+  }
+ ],
+ "title": "Main Panel Through Tube",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

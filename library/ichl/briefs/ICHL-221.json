@@ -1,0 +1,94 @@
+{
+ "family": "family:bath-fixtures-and-accessories",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-221",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-5a1626a383",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Should the rough and the final tub-shower install be one object with two process references, as the registry asks?",
+   "state": "open",
+   "why": "Both IDs name the same target."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-9b3528d35e",
+   "sources": [
+    {
+     "quote": "Bathroom fixture assembly / installation context. Scope: Defines final tub/shower fixture/enclosure installation and connections in the bathroom-finish phase. Boundary: excludes rough plumbing system beyond the fixture connections; same canonical target as ICHL-128. Registry flag: Same canonical target also appears at ICHL-128. Confirm whether rough-plumbing and fixture-installation contexts need separate objects or only separate process references.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bathroom fixture assembly / installation context. Scope: Defines final tub/shower fixture/enclosure installation and connections in the bathroom-finish phase. Boundary: excludes rough plumbing system beyond the fixture connections; same canonical target as ICHL-128. Registry flag: Same canonical target also appears at ICHL-128. Confirm whether rough-plumbing and fixture-installation contexts need separate objects or only separate process references."
+  },
+  {
+   "field": "best_source",
+   "id": "s-ae5d21af6e",
+   "sources": [
+    {
+     "quote": "*Install trim and water supply - [",
+     "sha256": "d20cc65a7e164a6be44955e3da181ea7102bda1c91b445feaca5c7835ab425eb",
+     "title": "29 Tub/Shower",
+     "url": "https://wiki.opensourceecology.org/wiki/29_Tub/Shower"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Tub/Shower wiki page links the build section Install trim and water supply."
+  },
+  {
+   "field": "sequence",
+   "id": "s-59daabe6e5",
+   "sources": [
+    {
+     "quote": "Remove faucet, send eccentrics through tub,\n\nMount escutcheons.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Install the tub by removing the faucet and sending the eccentrics through the tub, then mounting escutcheons."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b227762783",
+   "sources": [
+    {
+     "quote": "Frame for tub flange.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tub framing includes a frame for the tub flange."
+  },
+  {
+   "field": "checks",
+   "id": "s-36adf42df7",
+   "sources": [
+    {
+     "quote": "Verify by leaving tub full overnight.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tub outlet is checked by leaving the tub full overnight to see if it leaks."
+  }
+ ],
+ "title": "Tub-Shower",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

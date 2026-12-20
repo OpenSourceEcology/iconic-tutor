@@ -1,0 +1,151 @@
+{
+ "family": "family:water-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-114",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-b402ed2eb1",
+    "s-f4409efb87"
+   ],
+   "field": "variants",
+   "id": "q-0902282e2d",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The tub page says use Sharkbites for the supply, but Build 4 lists shower trim with drop ears. Which do we build now?",
+   "state": "open",
+   "why": "It sets the fittings and the blocking."
+  },
+  {
+   "about": [
+    "s-2e5de0d737"
+   ],
+   "field": "variants",
+   "id": "q-cc699facb0",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The tub page asks whether the Sharkbite route should be preferred. Is it?",
+   "state": "open",
+   "why": "The note is phrased as an open question."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5ca2931ee2",
+   "sources": [
+    {
+     "quote": "Fixture water-supply rough-in. Scope: Defines hot/cold supply branch(es), stub-outs, valves/supports, and endpoint geometry serving the tub shower. Boundary: excludes the fixture body/trim, drain system, and upstream distribution trunk.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture water-supply rough-in. Scope: Defines hot/cold supply branch(es), stub-outs, valves/supports, and endpoint geometry serving the tub shower. Boundary: excludes the fixture body/trim, drain system, and upstream distribution trunk."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b402ed2eb1",
+   "sources": [
+    {
+     "quote": "SH4 supply - use sharkbites",
+     "sha256": "c14d2d9d33abd9b280281a3082043a8adae25c0aa3f0b3222032bc178308dd27",
+     "title": "Tub Shower Water Supply",
+     "url": "https://wiki.opensourceecology.org/wiki/Tub_Shower_Water_Supply"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH4 tub supply build doc says to use Sharkbites."
+  },
+  {
+   "field": "variants",
+   "id": "s-2e5de0d737",
+   "sources": [
+    {
+     "quote": "Note that first floor used drop ears, but second floor used sharkbites - with more tolerance.",
+     "sha256": "c14d2d9d33abd9b280281a3082043a8adae25c0aa3f0b3222032bc178308dd27",
+     "title": "Tub Shower Water Supply",
+     "url": "https://wiki.opensourceecology.org/wiki/Tub_Shower_Water_Supply"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first floor tub used drop ears and the second floor used Sharkbites, which gave more tolerance."
+  },
+  {
+   "field": "parts",
+   "id": "s-f4409efb87",
+   "sources": [
+    {
+     "quote": "Shower trim 1 (2 dropears)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Shower trim 1 uses 2 drop ears."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-56df5537cb",
+   "sources": [
+    {
+     "quote": "80” from tub bottom to shower head locates dropears",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Drop ears are located 80 inches from the tub bottom to the shower head."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-5d5b12f2f0",
+   "sources": [
+    {
+     "quote": "3” of flex exposed for tolerancing shower handles",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "About 3 inches of flex is left exposed to tolerance the shower handles."
+  },
+  {
+   "field": "joints",
+   "id": "s-34ef171854",
+   "sources": [
+    {
+     "quote": "Wood block attached to tub framing",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A wood block is attached to the tub framing to hold the supply."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-6771a891cc",
+   "sources": [
+    {
+     "quote": "Escutcheons work with push-fit fittings",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Escutcheons work with push-fit fittings."
+  }
+ ],
+ "title": "Tub Shower Water Supply",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

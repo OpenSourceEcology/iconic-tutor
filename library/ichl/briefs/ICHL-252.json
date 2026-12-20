@@ -1,0 +1,66 @@
+{
+ "family": "family:sill-plates-and-connectors",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-252",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-3696263be8",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What Ramset pin or nail length and how many per sill plate length do we use on a first floor interior sill plate?",
+   "state": "open",
+   "why": "The slides give 1 inch Ramset nails only for flashing, not for sill plates."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-6e281b482b",
+   "sources": [
+    {
+     "quote": "Structural fastening process. Scope: Defines Ramset-based fastening of sill plate to approved substrate, including locations, fastener selection, and installation. Boundary: excludes alternate anchoring methods and sill layout.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural fastening process. Scope: Defines Ramset-based fastening of sill plate to approved substrate, including locations, fastener selection, and installation. Boundary: excludes alternate anchoring methods and sill layout."
+  },
+  {
+   "field": "joints",
+   "id": "s-5c3e371bf3",
+   "sources": [
+    {
+     "quote": "Ramset on first floor, screw into joists on second floor",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior sill plates are Ramset on the first floor and screwed into joists on the second floor."
+  },
+  {
+   "field": "tools",
+   "id": "s-df299c9207",
+   "sources": [
+    {
+     "quote": "5 minutes per module goal - whole interior both floors done in 2.5 hours! With a team of 3 (2 carriers + 1 installer)",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior modules install at a goal of 5 minutes per module with a team of 3, two carriers and one installer."
+  }
+ ],
+ "title": "Sill Plate Anchoring - Ramset",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

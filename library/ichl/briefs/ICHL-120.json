@@ -1,0 +1,162 @@
+{
+ "family": "family:bath-fixtures-and-accessories",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-120",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-2e843872ad"
+   ],
+   "field": "variants",
+   "id": "q-ae352d9792",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One slide calls the 1x3 oak around the tub a placeholder. Is oak 1x3 the final tub trim?",
+   "state": "open",
+   "why": "The trim detail slide marks it as a placeholder."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-875a0b0800",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is the tub trim nailed or screwed to the tub framing, and with what fastener?",
+   "state": "open",
+   "why": "The stain steps are given but the fastening is not."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-73f6c915e9",
+   "sources": [
+    {
+     "quote": "Plumbing finish fixture / trim assembly. Scope: Defines visible bath tub trim components, mounting, valve/spout interface, and final sealing. Boundary: excludes concealed rough water lines and drain assemblies.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plumbing finish fixture / trim assembly. Scope: Defines visible bath tub trim components, mounting, valve/spout interface, and final sealing. Boundary: excludes concealed rough water lines and drain assemblies."
+  },
+  {
+   "field": "what",
+   "id": "s-951ea0a19f",
+   "sources": [
+    {
+     "quote": "Tub trim is oak, edge grain hidden.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tub trim is oak with the edge grain hidden."
+  },
+  {
+   "field": "why",
+   "id": "s-ff8c23fe9c",
+   "sources": [
+    {
+     "quote": "Oak is used on tub because vanity is oak. Match. Stain is walnut, same as all interior stain.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Oak is used on the tub trim to match the oak vanity, stained walnut like all interior stain."
+  },
+  {
+   "field": "parts",
+   "id": "s-598637fd1c",
+   "sources": [
+    {
+     "quote": "(4) red oak 1x3x8\n(4) red oak 1x3x6",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tub trim for one tub is four red oak 1x3x8 verticals and four red oak 1x3x6 tops."
+  },
+  {
+   "field": "cuts",
+   "id": "s-0c09881853",
+   "sources": [
+    {
+     "quote": "Cut to size. 8’ are the verticals, 6’ are tops (1 back, 1 split for sides)",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 8 foot boards are the verticals; the 6 foot boards are the tops, one for the back and one split for the sides."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0601dfbd52",
+   "sources": [
+    {
+     "quote": "Apply a second coat with a brush. Allow it to dry overnight. \nOnce the second coat is dry, apply a third coat.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tub trim stain goes on with a brush; the second coat dries overnight and the next coat is applied once it is dry."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a55f28bdb0",
+   "sources": [
+    {
+     "quote": "Trim ends up 1x3 away from edge of tub including on top",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trim ends up 1x3 away from the edge of the tub, including on top."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-aae63dcffa",
+   "sources": [
+    {
+     "quote": "Casing runs into tub trim",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The casing runs into the tub trim."
+  },
+  {
+   "field": "variants",
+   "id": "s-2e843872ad",
+   "sources": [
+    {
+     "quote": "1x3 oak around tub as placeholder cut pieces to size",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "1x3 oak around the tub was a placeholder with pieces cut to size."
+  }
+ ],
+ "title": "Bath Tub Trim",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

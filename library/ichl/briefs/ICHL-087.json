@@ -1,0 +1,80 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-087",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-71f6f66175",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the finish layers on the terrace surface, and how does the edge finish at the railing?",
+   "state": "open",
+   "why": "The sources list edge trim only."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-8150fbfb1d",
+   "sources": [
+    {
+     "quote": "Exterior finish assembly. Scope: Defines finish layers and terminations that complete the terrace after structural framing. Boundary: excludes terrace primary structure and unrelated railings/furnishings.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior finish assembly. Scope: Defines finish layers and terminations that complete the terrace after structural framing. Boundary: excludes terrace primary structure and unrelated railings/furnishings."
+  },
+  {
+   "field": "best_source",
+   "id": "s-4f9cd69917",
+   "sources": [
+    {
+     "quote": "Terrace edge detail",
+     "sha256": "c94256fe7565ec85139d357f67bc0f8e9679dc459d60ed558b286a101bf4dd42",
+     "title": "Terrace Finishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Terrace_Finishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The terrace finishing page links the terrace edge detail in SEH 4 Part 2."
+  },
+  {
+   "field": "parts",
+   "id": "s-67f80c22ac",
+   "sources": [
+    {
+     "quote": "ledge top - 1x10 treated- 48¾” + 144 + 105.5” + 144 + 100 + 96.75 + 144 = 65’3”",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Terrace ledge top is treated 1x10, totaling 65'3\"."
+  },
+  {
+   "field": "parts",
+   "id": "s-c7fba59762",
+   "sources": [
+    {
+     "quote": "Base 1x4 treated- 40.75+144+89.5+144+90.25=508.5”= 42’4-½”",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Terrace base is treated 1x4, totaling 42'4-1/2\"."
+  }
+ ],
+ "title": "Terrace Finishing",
+ "updated": "2026-12-20T21:02:09+00:00"
+}

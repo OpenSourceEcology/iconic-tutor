@@ -1,0 +1,121 @@
+{
+ "family": "family:trenching-sitework",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-002",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-09647eb27b",
+    "s-72c399f11f"
+   ],
+   "field": "dimensions",
+   "id": "q-3fdca56541",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One note says the grade drops 9 inches over 10 feet out from the house, and the next says 9 to 15 inches out. Which is the finished-grade rule?",
+   "state": "open",
+   "why": "The pad and drainage slope depend on it."
+  },
+  {
+   "about": [],
+   "field": "function",
+   "id": "q-1cf962baec",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How far must finished grade slope away from the foundation, and over what distance?",
+   "state": "open",
+   "why": "The page gives only picture and slide links, no slope rule."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-8cbf0533f6",
+   "sources": [
+    {
+     "quote": "Site-work process / geometry. Scope: Defines the earthwork needed to establish building pad, drainage intent, slopes, and finished-grade relationships around the house. Boundary: excludes foundation construction, utility installation, hardscape finish, and broader site-development grading.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Site-work process / geometry. Scope: Defines the earthwork needed to establish building pad, drainage intent, slopes, and finished-grade relationships around the house. Boundary: excludes foundation construction, utility installation, hardscape finish, and broader site-development grading."
+  },
+  {
+   "field": "best_source",
+   "id": "s-e355d90954",
+   "sources": [
+    {
+     "quote": "Sh4 Grading - typical.",
+     "sha256": "9655863ae40f5cbd293e4cefd0cf5538bfb7ccd3322f3dddc0bfe25cce752416",
+     "title": "1 Grading + Site Prep",
+     "url": "https://wiki.opensourceecology.org/wiki/1_Grading_+_Site_Prep"
+    }
+   ],
+   "status": "sourced",
+   "text": "The pictures folder for typical grading is labelled as the Seed Eco-Home 4 grading."
+  },
+  {
+   "field": "tools",
+   "id": "s-078be92821",
+   "sources": [
+    {
+     "quote": "All grading - day with bobcat",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "On Seed Eco-Home, all grading was planned as one day with a bobcat."
+  },
+  {
+   "field": "sequence",
+   "id": "s-20f9a3ed9d",
+   "sources": [
+    {
+     "quote": "Bulk grading + cleanup\n6 hr",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bulk grading and cleanup was planned at 6 hours."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-09647eb27b",
+   "sources": [
+    {
+     "quote": "9” down to 10’ out everywhere",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One grading note on the skirt reads 9 inches down to 10 feet out everywhere."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-72c399f11f",
+   "sources": [
+    {
+     "quote": "9” to 15” out everywhere",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another grading note reads 9 inches to 15 inches out everywhere."
+  }
+ ],
+ "title": "Site Grading",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

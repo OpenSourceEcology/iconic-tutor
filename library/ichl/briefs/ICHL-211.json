@@ -1,0 +1,163 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-211",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-71ffdae6a8",
+    "s-1b6fab368c"
+   ],
+   "field": "parts",
+   "id": "q-4641f35d57",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says 2 stairway or hallway lights, doubled on both sides for 4 lights, while the wiring slides count 2 stair lights and 2 upstairs hallway lights. How many lights are on the stairs and hallway in total?",
+   "state": "open",
+   "why": "Build 8 and Build 4 count them differently."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-079137ad70",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What fixture do we buy for each type: hallway, bedroom, kitchen and living room channel?",
+   "state": "open",
+   "why": "The slides list locations but not the fixture models."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0a8f902c9f",
+   "sources": [
+    {
+     "quote": "Lighting fixture assembly. Scope: Defines interior lights fixture geometry, mounting, electrical connection, clearance, and intended location. Boundary: excludes branch-circuit routing and unrelated lighting-control logic.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Lighting fixture assembly. Scope: Defines interior lights fixture geometry, mounting, electrical connection, clearance, and intended location. Boundary: excludes branch-circuit routing and unrelated lighting-control logic."
+  },
+  {
+   "field": "best_source",
+   "id": "s-c66ccd2f6a",
+   "sources": [
+    {
+     "quote": "*List of lights [",
+     "sha256": "b270869ada157fe2fea471b0b05f9845476873992b87c9e003a7cc3962ec27f8",
+     "title": "Interior Lights",
+     "url": "https://wiki.opensourceecology.org/wiki/Interior_Lights"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Interior Lights wiki page links a list of lights in Build 8 and examples for the hallway, bedroom and second floor bath in Build 4."
+  },
+  {
+   "field": "parts",
+   "id": "s-71ffdae6a8",
+   "sources": [
+    {
+     "quote": "4 vanity lights. Cheatsheet\nBathroom 1 light channel lights\nBathroom 2 ceiling light\n2 stairway/hallway lights. Double on both sides, 4 lights total.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 8 list has 4 vanity lights, a bathroom 1 light channel light, a bathroom 2 ceiling light, and 4 stairway and hallway lights."
+  },
+  {
+   "field": "parts",
+   "id": "s-713b304e3f",
+   "sources": [
+    {
+     "quote": "Round box in 2nd floor bath ceiling needs 12 ci, use 18 ci box",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The round ceiling box in the second floor bath needs 12 ci, and an 18 ci box is used."
+  },
+  {
+   "field": "parts",
+   "id": "s-578a2892b4",
+   "sources": [
+    {
+     "quote": "Round box - has receiver for light switch. 16 ci, with clamps. Heavy fixture box (on Kitchen Lights circuit). Light in center of kitchen accounting for cabinets.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The kitchen light is a round 16 ci box with clamps and a heavy fixture box, placed in the center of the kitchen accounting for cabinets."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-333b0508e5",
+   "sources": [
+    {
+     "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "High boxes put lights 12 inches from the top."
+  },
+  {
+   "field": "sequence",
+   "id": "s-199a299a74",
+   "sources": [
+    {
+     "quote": "Turn off power and Install ceiling light\nTest light",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A ceiling light is installed by turning off power, installing the light, and testing it."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-66f352d353",
+   "sources": [
+    {
+     "quote": "Hallway light was not set up for light switch. Had to fix, sucked up  lot of time to trace wiring",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hallway light was not set up for a light switch, which took a lot of time to trace and fix."
+  },
+  {
+   "field": "parts",
+   "id": "s-1b6fab368c",
+   "sources": [
+    {
+     "quote": "[2] upstairs hallway light\n[2] stair lights",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiring slides count 2 upstairs hallway lights and 2 stair lights."
+  }
+ ],
+ "title": "Interior Lights",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

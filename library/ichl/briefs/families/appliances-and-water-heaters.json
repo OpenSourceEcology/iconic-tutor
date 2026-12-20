@@ -1,0 +1,91 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:appliances-and-water-heaters",
+ "members": [
+  "ICHL-226",
+  "ICHL-227",
+  "ICHL-228",
+  "ICHL-229",
+  "ICHL-230",
+  "ICHL-231",
+  "ICHL-232",
+  "ICHL-233",
+  "ICHL-234",
+  "ICHL-235"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parameters",
+   "id": "q-642e243b28",
+   "kind": "gap",
+   "options": [],
+   "prompt": "For every purchased appliance, do we build to one named model, or must the opening and connections work for any model of that size?",
+   "state": "open",
+   "why": "The cutouts, box positions and shelf heights are all set from specific machines."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-1882923fca",
+   "sources": [],
+   "status": "draft",
+   "text": "Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
+  },
+  {
+   "field": "boundary",
+   "id": "s-33c6ccd6a6",
+   "sources": [],
+   "status": "draft",
+   "text": "These 10 modules are built the same way and share their answers: Washer, On-Demand Water Heater, Water Heater, Minitank Water Heater, Induction Cooktop, Oven, Dishwasher, Refrigerator, Range Hood, Appliance Connections."
+  },
+  {
+   "field": "joints",
+   "id": "s-147835ee57",
+   "sources": [
+    {
+     "quote": "Hardwiring can be done with plastic boxes if NM cable is used. This is rare, as hardwiring is often in metallic cable, which needs metal box for ground.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hardwired appliance connections can use plastic boxes only when NM cable is used; metallic cable needs a metal box for the ground."
+  },
+  {
+   "field": "why",
+   "id": "s-be65266c6e",
+   "sources": [
+    {
+     "quote": "Because of coordination issues. Metal is extra work",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plastic boxes are not used for hardwired devices because of coordination issues: metal is extra work, and plastic covers with knockouts are not made."
+  },
+  {
+   "field": "joints",
+   "id": "s-437d204800",
+   "sources": [
+    {
+     "quote": "However, in practice blocking for water heater 2 makes it difficult to insert boxes there - surface mount is thus preferred for 2 heaters.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "For the two water heaters, surface-mount boxes are preferred over recessed boxes because the heater 2 blocking makes recessed boxes hard to insert."
+  }
+ ],
+ "title": "Appliances and water heaters",
+ "updated": "2026-12-20T21:02:01+00:00"
+}

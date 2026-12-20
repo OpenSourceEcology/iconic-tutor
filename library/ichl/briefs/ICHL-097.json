@@ -1,0 +1,152 @@
+{
+ "family": "family:electrical-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-097",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-911c6a72bc"
+   ],
+   "field": "why",
+   "id": "q-7bfc6cd04d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The design guide is for Seed Eco-Home 2 and the circuit list for Seed Eco-Home 4. Which is the design we document?",
+   "state": "open",
+   "why": "The two differ on circuit sizes, for example the water heater."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-744b037e1d",
+   "sources": [
+    {
+     "quote": "Electrical system design / coordination artifact. Scope: Defines the overall electrical architecture, load organization, service/panel relationships, and major routing principles. Boundary: excludes detailed device placement and wire-by-wire installation unless referenced.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical system design / coordination artifact. Scope: Defines the overall electrical architecture, load organization, service/panel relationships, and major routing principles. Boundary: excludes detailed device placement and wire-by-wire installation unless referenced."
+  },
+  {
+   "field": "best_source",
+   "id": "s-fa6fbb6b59",
+   "sources": [
+    {
+     "quote": "Largely based on SH2",
+     "sha256": "ecd7a6ae0d4695709a386c1542040210bf30ff76c6bce322e0c9a7e29e3b624f",
+     "title": "Overall Electrical Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Overall_Electrical_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page says the overall design is largely based on SH2."
+  },
+  {
+   "field": "function",
+   "id": "s-911c6a72bc",
+   "sources": [
+    {
+     "quote": "This is a basic design guide that describes how the Seed Eco-Home 2 electrical system was designed.",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The design guide describes how the Seed Eco-Home 2 electrical system was designed."
+  },
+  {
+   "field": "why",
+   "id": "s-7660cc6779",
+   "sources": [
+    {
+     "quote": "reduce costs of an equivalent system to about 25% of industry standards using our methods of construction",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical is designed into the modular wall panels so the owner-builder can do it, with a claimed cost near 25 percent of industry."
+  },
+  {
+   "field": "parameters",
+   "id": "s-ad57d38d83",
+   "sources": [
+    {
+     "quote": "Use 15A wire for all loads 15A or less, including 240V",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Use 15A wire for all loads 15A or less, including 240V."
+  },
+  {
+   "field": "why",
+   "id": "s-a247e30e01",
+   "sources": [
+    {
+     "quote": "Mount wiring in panels, not during the wiring stage.",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wiring is mounted in the panels, not during a separate wiring stage."
+  },
+  {
+   "field": "parameters",
+   "id": "s-1f56b85038",
+   "sources": [
+    {
+     "quote": "Fridge, Ind, SA, Washer, Living, Heat Pump, Water Heater, Bed, Bath",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Circuit groups are fridge, induction, small appliance, washer, living, heat pump, water heater, bedroom and bath."
+  },
+  {
+   "field": "joints",
+   "id": "s-3223c27961",
+   "sources": [
+    {
+     "quote": "In our case, we use 2-pole breakers, as Leviton PON breakers do not appear to come in the handle-tie version.",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Two-pole breakers are used for multiwire circuits because Leviton breakers do not come in a handle-tie version."
+  },
+  {
+   "field": "why",
+   "id": "s-0d97dc7e21",
+   "sources": [
+    {
+     "quote": "We use multiwire circuits to simplify wire runs.",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Multiwire circuits are used to simplify wire runs."
+  }
+ ],
+ "title": "Overall Electrical Design",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

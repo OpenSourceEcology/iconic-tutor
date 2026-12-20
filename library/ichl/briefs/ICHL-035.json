@@ -1,0 +1,137 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-035",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-79c3467ab5",
+    "s-6629faa4f6"
+   ],
+   "field": "variants",
+   "id": "q-08c2d6bf5d",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which CEB wall do we document first: the OSB-face insulated panel, the lath panel, or a massive Passive House wall?",
+   "state": "open",
+   "why": "The page lists all three and picks none."
+  },
+  {
+   "about": [
+    "s-bf982cc0f5"
+   ],
+   "field": "undecided",
+   "id": "q-7a0b7b99ad",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What wall thickness and insulation does the CEB wall need, and how does it tie to the roof and floor?",
+   "state": "open",
+   "why": "The page gives no dimensions or connection details."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-859654575b",
+   "sources": [
+    {
+     "quote": "Wall system. Scope: Defines compressed-earth-block wall assemblies and their structural/envelope connection requirements. Boundary: excludes wood-framed wall modules except at explicit interfaces, and CEB manufacturing itself.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wall system. Scope: Defines compressed-earth-block wall assemblies and their structural/envelope connection requirements. Boundary: excludes wood-framed wall modules except at explicit interfaces, and CEB manufacturing itself."
+  },
+  {
+   "field": "what",
+   "id": "s-beef0ce2a6",
+   "sources": [
+    {
+     "quote": "A clear revenue model must arise from CEB walls, but is much harder to execute than stick frame.",
+     "sha256": "58d86e5ff52605e6fadb506cb7eb2b0b41ff3b481fbed14c70d85136c9d8fea3",
+     "title": "CEB Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/CEB_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "CEB walls need a clear revenue model, but are much harder to execute than stick frame."
+  },
+  {
+   "field": "variants",
+   "id": "s-79c3467ab5",
+   "sources": [
+    {
+     "quote": "An immediate solution can be OSB-face superinsulated panels - CEB outside, drywall inside, and metal or PV cladding.",
+     "sha256": "58d86e5ff52605e6fadb506cb7eb2b0b41ff3b481fbed14c70d85136c9d8fea3",
+     "title": "CEB Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/CEB_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "An immediate option is OSB-face superinsulated panels with CEB outside, drywall inside, and metal or PV cladding."
+  },
+  {
+   "field": "variants",
+   "id": "s-6629faa4f6",
+   "sources": [
+    {
+     "quote": "Technical readiness for rapid build can come from lath panels with CEB exterior and metal cladding for completely modern look that hides the brick.",
+     "sha256": "58d86e5ff52605e6fadb506cb7eb2b0b41ff3b481fbed14c70d85136c9d8fea3",
+     "title": "CEB Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/CEB_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another option is lath panels with a CEB exterior and metal cladding that hides the brick."
+  },
+  {
+   "field": "undecided",
+   "id": "s-bf982cc0f5",
+   "sources": [
+    {
+     "quote": "Details need to be generated for double walls and straw panels.",
+     "sha256": "58d86e5ff52605e6fadb506cb7eb2b0b41ff3b481fbed14c70d85136c9d8fea3",
+     "title": "CEB Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/CEB_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "Details are still needed for double walls and straw panels."
+  },
+  {
+   "field": "parameters",
+   "id": "s-9bec65ac44",
+   "sources": [
+    {
+     "quote": "Lath and house wrap may suffice for lightweight panels.",
+     "sha256": "58d86e5ff52605e6fadb506cb7eb2b0b41ff3b481fbed14c70d85136c9d8fea3",
+     "title": "CEB Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/CEB_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "Lath and house wrap may suffice for lightweight panels."
+  },
+  {
+   "field": "function",
+   "id": "s-54725284be",
+   "sources": [
+    {
+     "quote": "PV cladding can be an interesting option, which protects the CEB.",
+     "sha256": "58d86e5ff52605e6fadb506cb7eb2b0b41ff3b481fbed14c70d85136c9d8fea3",
+     "title": "CEB Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/CEB_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV cladding would protect the CEB."
+  }
+ ],
+ "title": "CEB Walls",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

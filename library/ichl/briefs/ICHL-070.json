@@ -1,0 +1,76 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-070",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-6225824937",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How much does a tapered truss change in depth from end to end, and which end is the low one?",
+   "state": "open",
+   "why": "The sources say tapered trusses exist but give no profile."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-fec42ee2dd",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How is a tapered truss built differently from the flat 16 inch truss (web, chords, scabs)?",
+   "state": "open",
+   "why": "No source describes the tapered truss members."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0ea7a28963",
+   "sources": [
+    {
+     "quote": "Structural assembly variant. Scope: Defines a truss whose depth or profile changes along its length to create slope or geometry. Boundary: excludes constant-depth trusses, roof finish layers, and nonstructural taper pieces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural assembly variant. Scope: Defines a truss whose depth or profile changes along its length to create slope or geometry. Boundary: excludes constant-depth trusses, roof finish layers, and nonstructural taper pieces."
+  },
+  {
+   "field": "variants",
+   "id": "s-4174903427",
+   "sources": [
+    {
+     "quote": "SH7 for tapered truss roof",
+     "sha256": "9a45289b74767786d90f3e7677ca4e0054e3968a07a78f0240a4a24b9fdbcff5",
+     "title": "11 Roof",
+     "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tapered trusses came in with Seed Eco-Home 7, and the SH7 documents cover the tapered truss roof."
+  },
+  {
+   "field": "variants",
+   "id": "s-a75fc45d87",
+   "sources": [
+    {
+     "quote": "SH2-4 for 2x12 joist roof with tapers",
+     "sha256": "9a45289b74767786d90f3e7677ca4e0054e3968a07a78f0240a4a24b9fdbcff5",
+     "title": "11 Roof",
+     "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roofs in Seed Eco-Home 2 to 4 use 2x12 joists with tapers rather than tapered trusses."
+  }
+ ],
+ "title": "Tapered Truss",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

@@ -1,0 +1,232 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-141",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a73c2ec057"
+   ],
+   "field": "checks",
+   "id": "q-cc59da2e5d",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many inches of mercury of vacuum do you pull, and how long must it hold without dropping, for the drain test to pass?",
+   "state": "open",
+   "why": "The slides give the conversions but no target or hold time for the vacuum test."
+  },
+  {
+   "about": [
+    "s-740ade2209"
+   ],
+   "field": "parts",
+   "id": "q-d15c8f5b54",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The cheatsheet lists 17 PSI for the test cap and 30 PSI for the 4 inch balloon. Are those the cap ratings, and which cap do you actually use at the cleanout?",
+   "state": "open",
+   "why": "The slide gives the numbers with no label."
+  },
+  {
+   "about": [
+    "s-f649661b43"
+   ],
+   "field": "checks",
+   "id": "q-bf44d0edbe",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Does the local inspector accept the vacuum test, or do you still need the 10 foot water column? How have you handled that so far?",
+   "state": "open",
+   "why": "The slide says the water column over the stack vent is unresolved."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-4b6b0ba8f3",
+   "sources": [
+    {
+     "quote": "Validation process / record. Scope: Defines inspection/testing of drain-waste-vent and associated plumbing for leakage, flow, venting, and correct connections. Boundary: excludes domestic-water pressure testing and physical construction except corrective work.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Validation process / record. Scope: Defines inspection/testing of drain-waste-vent and associated plumbing for leakage, flow, venting, and correct connections. Boundary: excludes domestic-water pressure testing and physical construction except corrective work."
+  },
+  {
+   "field": "best_source",
+   "id": "s-8628eda700",
+   "sources": [
+    {
+     "quote": "Vacuum test cheatsheet",
+     "sha256": "df6a9c707882ae7ce333f6a9cd964437e423d361486fa7eef879944bcd4f063f",
+     "title": "Plumbing System Test",
+     "url": "https://wiki.opensourceecology.org/wiki/Plumbing_System_Test"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 7 deck has a vacuum test cheatsheet and a caps and test slide."
+  },
+  {
+   "field": "why",
+   "id": "s-576c96e534",
+   "sources": [
+    {
+     "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent)",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vacuum test lets a common shop vac be used and avoids water, which can be a problem when water is not connected yet, in winter, or with inspectors who want a 10 foot extension above the stack vent."
+  },
+  {
+   "field": "tools",
+   "id": "s-fce0edf706",
+   "sources": [
+    {
+     "quote": "The only big extra is a $10 pressure gauge.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The only big extra tool for the vacuum test is a $10 pressure gauge."
+  },
+  {
+   "field": "sequence",
+   "id": "s-740ade2209",
+   "sources": [
+    {
+     "quote": "Disconnect overflows  from 2 tubs, cap it using assembly at right\n2\nClose cleanout with 4” balloon.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Disconnect the overflows from the 2 tubs and cap them, then close the cleanout with a 4 inch balloon."
+  },
+  {
+   "field": "sequence",
+   "id": "s-f2969f0874",
+   "sources": [
+    {
+     "quote": "Cap 2 sinks with 2” cap, third sink is vacuum suction",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cap 2 sinks with a 2 inch cap; the third sink is the vacuum suction."
+  },
+  {
+   "field": "sequence",
+   "id": "s-5497105263",
+   "sources": [
+    {
+     "quote": "Cap stack vent with 3” cap",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stack vent is capped with a 3 inch cap."
+  },
+  {
+   "field": "sequence",
+   "id": "s-42bc725138",
+   "sources": [
+    {
+     "quote": "Use 4” cap assembly for toilet 2, caulking temporarily to PVC",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Toilet 2 is capped with a 4 inch cap assembly caulked temporarily to the PVC."
+  },
+  {
+   "field": "parts",
+   "id": "s-aee09fb754",
+   "sources": [
+    {
+     "quote": "Complete list: cleanout, tub 1 overflow, tub 1 drain, kitchen sink, bath 1 sink, washer, heater pan. Floor 2: Tub 2 drain, tub 2 overflow, toilet 2, sink 2, stack vent.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The complete cap list is cleanout, tub 1 overflow, tub 1 drain, kitchen sink, bath 1 sink, washer, heater pan, and on floor 2 tub 2 drain, tub 2 overflow, toilet 2, sink 2 and stack vent."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-56bb5810f4",
+   "sources": [
+    {
+     "quote": "Notes: must suck out 2 tub traps and washer traps by closing off everything outside of upstream of traps.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 2 tub traps and the washer traps must be sucked out by closing off everything outside, upstream of the traps."
+  },
+  {
+   "field": "checks",
+   "id": "s-a73c2ec057",
+   "sources": [
+    {
+     "quote": "10 inch mercury =  250 mm hg = 5 psi\n~30 in hg = 14.7 psi - for complete vacuum if negative",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A full vacuum is about 30 inches of mercury, which is 14.7 psi; 10 inches of mercury is about 5 psi."
+  },
+  {
+   "field": "checks",
+   "id": "s-f1b28335b3",
+   "sources": [
+    {
+     "quote": "Fill 2nd floor tub to bath-tub overflow, letting it fill all of 2nd floor plumbing.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "As a water alternative, fill the second floor tub to its overflow, fill all the second floor plumbing, and look for leaks."
+  },
+  {
+   "field": "checks",
+   "id": "s-f649661b43",
+   "sources": [
+    {
+     "quote": "10’ test: some inspectors will have you add 10’ above stack vent",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Some inspectors will have you add 10 feet above the stack vent for the water column test."
+  }
+ ],
+ "title": "Plumbing System Test",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

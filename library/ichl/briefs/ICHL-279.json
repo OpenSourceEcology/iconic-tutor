@@ -1,0 +1,80 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-279",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-efc34c62ce",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How are the railing posts fastened to the deck blocking and what is the anchor pattern?",
+   "state": "open",
+   "why": "The sources list posts and blocking but no fasteners."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-f143558948",
+   "sources": [
+    {
+     "quote": "Guard structural component. Scope: Defines railing-post geometry, spacing, anchorage, and load-transfer connection to deck. Boundary: excludes rail infill/sheathing and deck platform structure except at attachment.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Guard structural component. Scope: Defines railing-post geometry, spacing, anchorage, and load-transfer connection to deck. Boundary: excludes rail infill/sheathing and deck platform structure except at attachment."
+  },
+  {
+   "field": "parts",
+   "id": "s-2931416ce4",
+   "sources": [
+    {
+     "quote": "[3] 4x4 posts, 40” long [10’ total]",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage railing uses three 4x4 posts, 40 inches long."
+  },
+  {
+   "field": "parts",
+   "id": "s-61df0aff19",
+   "sources": [
+    {
+     "quote": "[6] 2x8x14.5” (blocking under deck) [7.25’]",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Six 2x8 pieces, 14.5 inches long, are blocking under the deck for the railing."
+  },
+  {
+   "field": "tools",
+   "id": "s-2a2130c4fd",
+   "sources": [
+    {
+     "quote": "Prep + Mount 3 railing posts. 1.25” hole saw.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The railing post holes are made with a 1.25 inch hole saw."
+  }
+ ],
+ "title": "Deck Railing Posts",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

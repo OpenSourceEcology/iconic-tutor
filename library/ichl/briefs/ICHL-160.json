@@ -1,0 +1,174 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-160",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-d171271424",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What spacing and plant list does the standard landscape plan use around the house?",
+   "state": "open",
+   "why": "The plan counts 15 and 28 holes but gives no spacing."
+  },
+  {
+   "about": [],
+   "field": "boundary",
+   "id": "q-69e7f640e5",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is the Build 7 planting plan the standard plan, or specific to one house?",
+   "state": "open",
+   "why": "The page links one plan without saying."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-a333a1126f",
+   "sources": [
+    {
+     "quote": "Landscape system / collection. Scope: Defines planted/softscape areas immediately associated with the house and their layout relationships. Boundary: excludes hardscape, site-wide agriculture, and off-site landscape systems.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Landscape system / collection. Scope: Defines planted/softscape areas immediately associated with the house and their layout relationships. Boundary: excludes hardscape, site-wide agriculture, and off-site landscape systems."
+  },
+  {
+   "field": "best_source",
+   "id": "s-5e7a08000b",
+   "sources": [
+    {
+     "quote": "Landscape plan",
+     "sha256": "caf28298b19e297fd20a7a9d91c37edfda5ef193e1fcf343e30b36677cae64de",
+     "title": "26 Landscape",
+     "url": "https://wiki.opensourceecology.org/wiki/26_Landscape"
+    }
+   ],
+   "status": "sourced",
+   "text": "The landscape page links the landscape plan in Build 7."
+  },
+  {
+   "field": "best_source",
+   "id": "s-72235c6ceb",
+   "sources": [
+    {
+     "quote": "Seeding grass",
+     "sha256": "caf28298b19e297fd20a7a9d91c37edfda5ef193e1fcf343e30b36677cae64de",
+     "title": "26 Landscape",
+     "url": "https://wiki.opensourceecology.org/wiki/26_Landscape"
+    }
+   ],
+   "status": "sourced",
+   "text": "The landscape page links the grass seeding slide in Build 7."
+  },
+  {
+   "field": "sequence",
+   "id": "s-10f4b6a387",
+   "sources": [
+    {
+     "quote": "Lay out plants in location",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Planting starts by laying out the plants in location."
+  },
+  {
+   "field": "sequence",
+   "id": "s-4530607c27",
+   "sources": [
+    {
+     "quote": "Cover plants with landscape fabric",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plants are covered with landscape fabric after planting."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6a65014528",
+   "sources": [
+    {
+     "quote": "3 feet deep with 6” auger is 0.6 cu ft",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 3 foot deep hole with a 6 inch auger is 0.6 cu ft."
+  },
+  {
+   "field": "materials",
+   "id": "s-02cd3786c2",
+   "sources": [
+    {
+     "quote": "Landscape fabric Topsoil bags Wood chips Grass erosion blanket Wood chip mulch",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Supplies: landscape fabric, topsoil bags, wood chips, grass erosion blanket, wood chip mulch."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-5f5cda7466",
+   "sources": [
+    {
+     "quote": "Steep slope - washout - needs seed erosion control blanket.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Steep slopes wash out and need a seed erosion control blanket."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-d8bb190160",
+   "sources": [
+    {
+     "quote": "Large hole: 7 holes. Dig outer holes, scoop outwards so it doesn’t cave it",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "When digging a large hole, scoop outwards so it does not cave in."
+  },
+  {
+   "field": "tools",
+   "id": "s-7c587317b4",
+   "sources": [
+    {
+     "quote": "Pro installation - disk, knocker on Ditch Witch, and rapid fire stapler.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Professional seeding uses a disk, a knocker on a Ditch Witch and a rapid fire stapler."
+  }
+ ],
+ "title": "Landscape",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

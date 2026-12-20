@@ -1,0 +1,148 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-242",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-7112de62c7"
+   ],
+   "field": "what",
+   "id": "q-2316ea4571",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "This page is mostly about mixing slab concrete, with one line about a bagged self-leveling underlayment at $1/sf. Is self-leveling concrete in our houses the bagged underlayment, or the poured mix?",
+   "state": "open",
+   "why": "The cost, thickness and tools depend on which one it is."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-9f5e9aeeb9",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What thickness and area does the self-leveling layer cover, and what flatness must it reach before the floor goes on?",
+   "state": "open",
+   "why": "No slide gives them."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d81025a47c",
+   "sources": [
+    {
+     "quote": "Floor finish / leveling material. Scope: Defines self-leveling underlayment/concrete used to produce a flat finished substrate within designated floor areas. Boundary: excludes structural slab design and final finish flooring unless the material itself is the finish.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Floor finish / leveling material. Scope: Defines self-leveling underlayment/concrete used to produce a flat finished substrate within designated floor areas. Boundary: excludes structural slab design and final finish flooring unless the material itself is the finish."
+  },
+  {
+   "field": "materials",
+   "id": "s-7112de62c7",
+   "sources": [
+    {
+     "quote": "*$1/sf [https://www.homedepot.com/p/Rapid-Set-50-lb-CTS-Indoor-Outdoor-Self-Leveling-Concrete-Underlayment",
+     "sha256": "94a26e1885b154c87294d250230ad4e86941c009d14d4ac1af5ce5f03c139c1f",
+     "title": "Self-Leveling Concrete",
+     "url": "https://wiki.opensourceecology.org/wiki/Self-Leveling_Concrete"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Rapid Set 50 lb CTS indoor/outdoor self-leveling concrete underlayment is listed at about $1/sf, on pavers."
+  },
+  {
+   "field": "materials",
+   "id": "s-a71541d2e6",
+   "sources": [
+    {
+     "quote": "Concrete 10 yard was enough for SH2 - 500 sf - or 50 sf/yard. This comes out to $3/sf.",
+     "sha256": "94a26e1885b154c87294d250230ad4e86941c009d14d4ac1af5ce5f03c139c1f",
+     "title": "Self-Leveling Concrete",
+     "url": "https://wiki.opensourceecology.org/wiki/Self-Leveling_Concrete"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ten yards of concrete was enough for SH2 at 500 sf, about 50 sf per yard, or $3/sf."
+  },
+  {
+   "field": "materials",
+   "id": "s-82210a86e9",
+   "sources": [
+    {
+     "quote": "5 bags Portland per yard of concrete.",
+     "sha256": "94a26e1885b154c87294d250230ad4e86941c009d14d4ac1af5ce5f03c139c1f",
+     "title": "Self-Leveling Concrete",
+     "url": "https://wiki.opensourceecology.org/wiki/Self-Leveling_Concrete"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mixing your own takes 5 bags of Portland cement per yard of concrete."
+  },
+  {
+   "field": "tools",
+   "id": "s-75ef7fefaa",
+   "sources": [
+    {
+     "quote": "Throughput is the same - Mudmixer mixes a yard an hour",
+     "sha256": "ef18b1dd1a81fbadbf8961d6ccf535cc14cdbe49bbaa8c30edc41cf9bf1fb4f6",
+     "title": "Mudmixer",
+     "url": "https://wiki.opensourceecology.org/wiki/Mudmixer"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Mudmixer mixes a yard an hour, the same throughput as the Steele mixer."
+  },
+  {
+   "field": "tools",
+   "id": "s-556c464ea6",
+   "sources": [
+    {
+     "quote": "Steele mixer takes 45 second to mix a bag. For real.",
+     "sha256": "ef18b1dd1a81fbadbf8961d6ccf535cc14cdbe49bbaa8c30edc41cf9bf1fb4f6",
+     "title": "Mudmixer",
+     "url": "https://wiki.opensourceecology.org/wiki/Mudmixer"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Steele mixer takes 45 seconds to mix a bag."
+  },
+  {
+   "field": "tools",
+   "id": "s-4b7628c9cb",
+   "sources": [
+    {
+     "quote": "Does a yard an hour, about 40 bags of 80 lb.",
+     "sha256": "ef18b1dd1a81fbadbf8961d6ccf535cc14cdbe49bbaa8c30edc41cf9bf1fb4f6",
+     "title": "Mudmixer",
+     "url": "https://wiki.opensourceecology.org/wiki/Mudmixer"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SpecMix does a yard an hour, about 40 bags of 80 lb."
+  },
+  {
+   "field": "parameters",
+   "id": "s-142883208c",
+   "sources": [
+    {
+     "quote": "Probably not. Official word is M20+.",
+     "sha256": "94a26e1885b154c87294d250230ad4e86941c009d14d4ac1af5ce5f03c139c1f",
+     "title": "Self-Leveling Concrete",
+     "url": "https://wiki.opensourceecology.org/wiki/Self-Leveling_Concrete"
+    }
+   ],
+   "status": "sourced",
+   "text": "The page says official guidance for a house slab is M20 or better."
+  }
+ ],
+ "title": "Self-Leveling Concrete",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

@@ -1,0 +1,179 @@
+{
+ "family": "family:sill-plates-and-connectors",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-241",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-4b1cb482ed",
+    "s-8e147eb5fb"
+   ],
+   "field": "joints",
+   "id": "q-de8669c4ea",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says Ramset the sill plate on the first floor and screw into joists on the second. Another says the sill plate is nailed into the edge joist only, 12 at a splice. Which applies to the first floor?",
+   "state": "open",
+   "why": "The fastener and count depend on it."
+  },
+  {
+   "about": [
+    "s-4d060bf164"
+   ],
+   "field": "variants",
+   "id": "q-fed9b6e1ad",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "For the second floor, the slide marks the sill plate only and asks whether a 3/8 inch gap exists at the top. Is that right?",
+   "state": "open",
+   "why": "The slide carries a question mark."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-000ae56215",
+   "sources": [
+    {
+     "quote": "Structural connector/member. Scope: Defines sill/mudsill plate geometry at the foundation-to-wall transition, including datum and anchor interfaces. Boundary: excludes foundation concrete, wall studs/modules, gasket, and anchoring operations when separately modeled.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural connector/member. Scope: Defines sill/mudsill plate geometry at the foundation-to-wall transition, including datum and anchor interfaces. Boundary: excludes foundation concrete, wall studs/modules, gasket, and anchoring operations when separately modeled."
+  },
+  {
+   "field": "parts",
+   "id": "s-f1437d2b20",
+   "sources": [
+    {
+     "quote": "Made from 12’ members or minimum that spans whole length",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The interior sill plate is made from 12 foot members, or the minimum length that spans the whole run."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-69484044db",
+   "sources": [
+    {
+     "quote": "Standard RO needs to be 82.5 for interior doors. Cusomizable. Note this means 81.0 on first floor since there is a sill plate.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first floor sits on a sill plate, which lowers the standard interior rough opening from 82.5 to 81.0."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-cd19bc874d",
+   "sources": [
+    {
+     "quote": "=extdoorheight - 1.5in * firstfloortoggle",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The exterior door header sits 1.5 inches lower on the first floor because of the sill plate."
+  },
+  {
+   "field": "variants",
+   "id": "s-a9a688b9cc",
+   "sources": [
+    {
+     "quote": "Floor 1 vs 2. Slight difference in doors on floor 2 as there is no sill plate on floor 2",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The second floor has no sill plate under its doors."
+  },
+  {
+   "field": "variants",
+   "id": "s-4d060bf164",
+   "sources": [
+    {
+     "quote": "Second floor - sill plate is marked only, top plate is a 1x, and ⅜” gap exists on top?",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the second floor the sill plate is only marked, and the top plate is a 1x with a gap that the slide marks with a question."
+  },
+  {
+   "field": "joints",
+   "id": "s-4b1cb482ed",
+   "sources": [
+    {
+     "quote": "Sill plate - into edge joist only. 12 at splice.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sill plate is nailed into the edge joist only, with 12 nails at a splice."
+  },
+  {
+   "field": "joints",
+   "id": "s-8e147eb5fb",
+   "sources": [
+    {
+     "quote": "On floor 1 - 12 nails at sill plate joints (equivalent to top plate joints)",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "On floor 1, sill plate joints get 12 nails, the same as top plate joints."
+  },
+  {
+   "field": "checks",
+   "id": "s-e717f68610",
+   "sources": [
+    {
+     "quote": "Requires +/- ⅛” on the foundation level. Obtainable via sill plate grinding to get it exactly to +/1 1/8” and flow is perfect",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The foundation level must be within plus or minus 1/8 inch, reached by grinding the sill plate."
+  },
+  {
+   "field": "tools",
+   "id": "s-0de2930a26",
+   "sources": [
+    {
+     "quote": "Install sill plate. 1 hr from marked location.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Installing the sill plate takes about 1 hour from the marked locations."
+  }
+ ],
+ "title": "Sill Plate",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

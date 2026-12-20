@@ -1,0 +1,180 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-206",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-edcb682e96",
+    "s-3472600137"
+   ],
+   "field": "parts",
+   "id": "q-649432db32",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One detail has the termination bar cover only the EPDM, another covers the carpet and EPDM and makes replacement hard. Which one do we build?",
+   "state": "open",
+   "why": "It sets the edge detail, bar length and whether the carpet can be replaced."
+  },
+  {
+   "about": [
+    "s-0eabc3682a",
+    "s-8fb1a7974a"
+   ],
+   "field": "joints",
+   "id": "q-20957410f9",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The terrace carpet is shown with double-sided tape and also with glue down. Which do we use, and is padding used?",
+   "state": "open",
+   "why": "The attachment sets the materials and whether the carpet can be replaced."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-cd200fa8bf",
+   "sources": [
+    {
+     "quote": "Exterior/interior-adjacent finish flooring. Scope: Defines carpet finish on the terrace, including coverage, attachment, seams, and edge transitions. Boundary: excludes terrace structure and unrelated interior flooring.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior/interior-adjacent finish flooring. Scope: Defines carpet finish on the terrace, including coverage, attachment, seams, and edge transitions. Boundary: excludes terrace structure and unrelated interior flooring."
+  },
+  {
+   "field": "best_source",
+   "id": "s-29135250fe",
+   "sources": [
+    {
+     "quote": "*Terrace carpet",
+     "sha256": "b54bcb002d0e3758ae4363d881c1bb5fbb4e6af2b78572b03abb418574c2a30a",
+     "title": "Terrace Carpet",
+     "url": "https://wiki.opensourceecology.org/wiki/Terrace_Carpet"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists the Terrace carpet slide as a work document."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a9f5ac68a6",
+   "sources": [
+    {
+     "quote": "Unroll, let it smooth itself for 1 hour",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Unroll outdoor carpet and let it smooth itself for 1 hour."
+  },
+  {
+   "field": "joints",
+   "id": "s-0eabc3682a",
+   "sources": [
+    {
+     "quote": "For double sided tape installation - do edge and then a tape X mark every 2 feet",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For double-sided tape installation, tape the edge and then place a tape X mark every 2 feet."
+  },
+  {
+   "field": "joints",
+   "id": "s-b73a695c13",
+   "sources": [
+    {
+     "quote": "Do a double cut seam - use 2 layers on each other and cut through the 2 layers at the same time.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Make seams with a double cut: overlap two layers and cut through both at once."
+  },
+  {
+   "field": "function",
+   "id": "s-58d6438f78",
+   "sources": [
+    {
+     "quote": "Leave gap so edge can dry. Use EPDM coverage for UV protection.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Leave a gap so the carpet edge can dry, and cover the EPDM against UV."
+  },
+  {
+   "field": "parts",
+   "id": "s-edcb682e96",
+   "sources": [
+    {
+     "quote": "Termination Bar - covers EPDM so that EPDM has minimum PV exposure.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One detail has the termination bar cover only the EPDM so it has minimum UV exposure."
+  },
+  {
+   "field": "parts",
+   "id": "s-3472600137",
+   "sources": [
+    {
+     "quote": "Termination Bar - covers carpet and EPDM so that EPDM is not exposed. Issue - carpet replacement is hard",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another detail has the termination bar cover both the carpet and the EPDM, which makes carpet replacement hard."
+  },
+  {
+   "field": "sequence",
+   "id": "s-8fb1a7974a",
+   "sources": [
+    {
+     "quote": "Glue down porch",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 8 outdoor carpet slide has glue-down porch instructions with lined-up seams."
+  },
+  {
+   "field": "materials",
+   "id": "s-51c8617eb1",
+   "sources": [
+    {
+     "quote": "⅜” pad at menards 40c/sq ft",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Carpet padding is a 3/8 inch pad at 40 cents per square foot at Menards."
+  }
+ ],
+ "title": "Terrace Carpet",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

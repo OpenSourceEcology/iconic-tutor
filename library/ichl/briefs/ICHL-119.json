@@ -1,0 +1,150 @@
+{
+ "family": "family:bath-fixtures-and-accessories",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-119",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-2a1a65d806",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The deck says the shower head mount was an old style and a new one should be faster. What is the current head mount and install order?",
+   "state": "open",
+   "why": "The slide only records a 1:02 time with the old mount."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d4de82b5ba",
+   "sources": [
+    {
+     "quote": "Plumbing finish fixture / trim assembly. Scope: Defines visible shower trim components, mounting, valve/spout interface, and final sealing. Boundary: excludes concealed rough water lines and drain assemblies.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plumbing finish fixture / trim assembly. Scope: Defines visible shower trim components, mounting, valve/spout interface, and final sealing. Boundary: excludes concealed rough water lines and drain assemblies."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7567de09d5",
+   "sources": [
+    {
+     "quote": "*Install trim and water supply - [",
+     "sha256": "d20cc65a7e164a6be44955e3da181ea7102bda1c91b445feaca5c7835ab425eb",
+     "title": "29 Tub/Shower",
+     "url": "https://wiki.opensourceecology.org/wiki/29_Tub/Shower"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Tub/Shower wiki page points to a build slide section called Install trim and water supply."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c35ca75500",
+   "sources": [
+    {
+     "quote": "Hang stem + faucet from mount.\nAttach faucet to eccentrics",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "For the shower stem, you hang the stem and faucet from the mount, then attach the faucet to the eccentrics."
+  },
+  {
+   "field": "sequence",
+   "id": "s-edb453ab79",
+   "sources": [
+    {
+     "quote": "Fit from tub side, fix from back side with 3  screws that suck in to make escutcheons tight",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Escutcheons are fitted from the tub side and fixed from the back side with 3 screws that pull them tight."
+  },
+  {
+   "field": "parts",
+   "id": "s-74f76126b4",
+   "sources": [
+    {
+     "quote": "(Mount is a 1x4 with a shorter 1x4 inset)",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The shower head mount is a 1x4 with a shorter 1x4 inset."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-3286fd5ca5",
+   "sources": [
+    {
+     "quote": "Drill 1-3/4 inch",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The shower stem hole is drilled 1-3/4 inch."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-160637b92f",
+   "sources": [
+    {
+     "quote": "3” of flex exposed for tolerancing shower handles\n7/8” hole\nEscutcheon\n1/2” PEX",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tub supply stub-out has a 7/8 inch hole, a 1/2 inch PEX line, and 3 inches of flex exposed so the handles can be adjusted."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-6771a891cc",
+   "sources": [
+    {
+     "quote": "Escutcheons work with push-fit fittings",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Escutcheons work with push-fit fittings."
+  },
+  {
+   "field": "checks",
+   "id": "s-6bb731a288",
+   "sources": [
+    {
+     "quote": "80 PSI water (or 50 PSI air) must hold for 15 minutes.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The shower water supply is checked by pressure test: 80 PSI water or 50 PSI air must hold for 15 minutes."
+  }
+ ],
+ "title": "Shower Trim",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

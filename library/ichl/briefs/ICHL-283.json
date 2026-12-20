@@ -1,0 +1,163 @@
+{
+ "family": "family:roof-membrane-and-edge",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-283",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-42883c9b25",
+    "s-6551352c0d"
+   ],
+   "field": "dimensions",
+   "id": "q-a984cb1b74",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the front EPDM overhang 5 inches or 6 inches before trimming?",
+   "state": "open",
+   "why": "Part 1 gives 5 in the drip cap procedure and 6 in the drip edge procedure."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-7ff054e696",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What seam tape and adhesive do we use on the EPDM field seams, and how wide is the lap?",
+   "state": "open",
+   "why": "The decks list 20 ft of seam tape but no lap or product."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-33123c5947",
+   "sources": [
+    {
+     "quote": "Roof waterproofing membrane. Scope: Defines EPDM field membrane coverage, seams, laps, adhesion/attachment, penetrations, and edge interfaces. Boundary: excludes roof structure/insulation below and ballast/finish above.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof waterproofing membrane. Scope: Defines EPDM field membrane coverage, seams, laps, adhesion/attachment, penetrations, and edge interfaces. Boundary: excludes roof structure/insulation below and ballast/finish above."
+  },
+  {
+   "field": "parts",
+   "id": "s-464145afd4",
+   "sources": [
+    {
+     "quote": "U-Snap Gutter\n45 mil EPDM\ncarpet",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage gutter detail specifies 45 mil EPDM."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-42883c9b25",
+   "sources": [
+    {
+     "quote": "Roll out EPDM, with at least 5” overhang on the front, to be trimmed later. It must be 10.5” on the sides and back.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Front EPDM overhang is at least 5 inches in one procedure."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6551352c0d",
+   "sources": [
+    {
+     "quote": "Roll out EPDM, with at least 6” overhang on the front, to be trimmed later.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A later procedure calls for at least 6 inches of front overhang."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-93862d553d",
+   "sources": [
+    {
+     "quote": "5”+5.5” on the sides and back= 10.5”  - due to 5.5” slope of roof",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Side and back overhang is 10.5 inches because of the 5.5 inch roof slope."
+  },
+  {
+   "field": "joints",
+   "id": "s-f2fe59db58",
+   "sources": [
+    {
+     "quote": "Mount the mounts ½” above the EPDM for moisture mitigation and not to puncture EPDM",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV mounts sit 1/2 inch above the EPDM so it is not punctured and moisture is kept out."
+  },
+  {
+   "field": "joints",
+   "id": "s-4a42a5ea5a",
+   "sources": [
+    {
+     "quote": "Use EPDM washer",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "EPDM washers are used on PV screws."
+  },
+  {
+   "field": "joints",
+   "id": "s-593f6afe5c",
+   "sources": [
+    {
+     "quote": "EPDM goes in 1” into gutter",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "EPDM goes 1 inch into the gutter."
+  },
+  {
+   "field": "sequence",
+   "id": "s-9858ce7477",
+   "sources": [
+    {
+     "quote": "Seam tape everything.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Workflow: nail off everything and seam tape everything before insulation and EPDM."
+  }
+ ],
+ "title": "EPDM Roof Membrane",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

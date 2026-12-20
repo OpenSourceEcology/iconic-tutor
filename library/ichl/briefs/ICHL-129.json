@@ -1,0 +1,229 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-129",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-2b4c2cd344",
+    "s-922fb3be35"
+   ],
+   "field": "dimensions",
+   "id": "q-95635afdee",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "How high does the stack vent stick out above the roof? The SH4 plumbing review says 6 inches and the Build 6 main vent build says 8 inches with 2 inches of collar tolerance.",
+   "state": "open",
+   "why": "The vent pipe length and the collar location depend on it."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-8fbf013443",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The inside stack hole is 4 inches in one slide and the vinyl hole is 3.5 inches in another. Which hole sizes go on the cheat sheet for the wall and for the vinyl?",
+   "state": "open",
+   "why": "A drill crew needs one size for each layer."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-4e3fae2348",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The vent pipe is held by a galvanized threaded rod into a 6 inch treated block. What is the rod size and how many screws or bolts hold the block?",
+   "state": "open",
+   "why": "The slide shows the parts but gives no size."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-42911298a9",
+   "sources": [
+    {
+     "quote": "DWV vent assembly. Scope: Defines main soil/waste stack and vent path through the building/roof, including branches and penetration interface. Boundary: excludes fixture-level branches except where they connect to the stack.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "DWV vent assembly. Scope: Defines main soil/waste stack and vent path through the building/roof, including branches and penetration interface. Boundary: excludes fixture-level branches except where they connect to the stack."
+  },
+  {
+   "field": "best_source",
+   "id": "s-940ddf7fa2",
+   "sources": [
+    {
+     "quote": "Final designed - screwed in including blocking into decorative band",
+     "sha256": "b754b55da0b347c4d429f6fd3f9e235958b55aa02a98a3ee0af1841bff5c721e",
+     "title": "Main Stack Vent",
+     "url": "https://wiki.opensourceecology.org/wiki/Main_Stack_Vent"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page says the final design is screwed in, including blocking into the decorative band."
+  },
+  {
+   "field": "boundary",
+   "id": "s-4babb83783",
+   "sources": [
+    {
+     "quote": "Here is where it starts - between floor 1 and 2 - where it is vented only above the double fixture fitting.",
+     "sha256": "b754b55da0b347c4d429f6fd3f9e235958b55aa02a98a3ee0af1841bff5c721e",
+     "title": "Main Stack Vent",
+     "url": "https://wiki.opensourceecology.org/wiki/Main_Stack_Vent"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stack starts between the first and second floors, where it is vented only above the double fixture fitting."
+  },
+  {
+   "field": "parts",
+   "id": "s-2b4c2cd344",
+   "sources": [
+    {
+     "quote": "3” Single Stack Vent \nEnds up 6” above roof",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH4 review calls for a 3 inch single stack vent."
+  },
+  {
+   "field": "parts",
+   "id": "s-23e087ec30",
+   "sources": [
+    {
+     "quote": "PVC collar is a slice of a 3” coupler",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The roof collar is a slice of a 3 inch coupler."
+  },
+  {
+   "field": "parts",
+   "id": "s-5f0504b43b",
+   "sources": [
+    {
+     "quote": "2x6 lumber square with 3.625” hole is used to hold the vent pipe. 26.5” PVC stub is installed.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stack vent exterior assembly uses a 2x6 lumber square with a 3.625 inch hole to hold the vent pipe and a 26.5 inch PVC stub."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c29ebc1616",
+   "sources": [
+    {
+     "quote": "Hole is 68.25” from North wall framing",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stack vent hole is 68.25 inches from the back (north) wall framing, in the middle of the double wall cavity against the top stud."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-922fb3be35",
+   "sources": [
+    {
+     "quote": "Make vent stick out 8”above roof, allowing 2” vertical locating tolerance for the collar",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vent sticks out 8 inches above the roof, which leaves 2 inches of vertical locating tolerance for the collar."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f6ef095351",
+   "sources": [
+    {
+     "quote": "Double cavity hole is 5” wide, and pipe is 3.5”, leaving +- 0.75” tolerance for drilling the hole",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The double cavity hole is 5 inches wide and the pipe is 3.5 inches, which gives plus or minus 0.75 inch to drill the hole."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c03b921fee",
+   "sources": [
+    {
+     "quote": "Vertical height of stack on inside wall: we can locate the vertical height of vent hole easily to +-0.5”, making vertical fit easy to 1st floor modules",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vertical location of the stack vent hole on the inside wall can be set to plus or minus 0.5 inch, which makes the fit to the first floor modules easy."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e6ccbc0e85",
+   "sources": [
+    {
+     "quote": "Done. Then, take off the stub and mount the actual vent after interior walls are installed",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The exterior vent is mounted first with a temporary stub and strap to the trellis, and the actual vent is mounted after the interior walls are installed."
+  },
+  {
+   "field": "joints",
+   "id": "s-c0c1355762",
+   "sources": [
+    {
+     "quote": "Water penetration - caulk on inside, while everything is accessible easily (prior to interior wall)",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The penetration is sealed by caulking on the inside while it is accessible before the interior wall, and caulking outside the vinyl."
+  },
+  {
+   "field": "why",
+   "id": "s-d6be7a6c3b",
+   "sources": [
+    {
+     "quote": "Drip ring would prevent outside water penetration from arrow, but not water that flows behind trellis",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A drip ring would stop outside water running down the pipe but not water that flows behind the trellis, so its value is questioned."
+  }
+ ],
+ "title": "Main Stack Vent",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

@@ -1,0 +1,149 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-134",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-ff74a119c3",
+    "s-0d26188816"
+   ],
+   "field": "boundary",
+   "id": "q-28fc1af5d0",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The in-floor plumbing slides are from SH6 and SH7 with a framed floor over a pump vault. Is the Framed Floor Plumbing Unit this openable-floor method, or a prefabricated floor frame that arrives with the plumbing locations built in?",
+   "state": "open",
+   "why": "The registry describes a prefabricated unit and the slides describe cutting access panels in an existing floor."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-395075817d",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many support blocks and access panels does one unit get? The slide shows 72 blocks for the whole SH6 floor.",
+   "state": "open",
+   "why": "The count is needed for the cut list and the bill of materials."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0d1a7dbd5b",
+   "sources": [
+    {
+     "quote": "Prefabricated plumbing/structure subassembly. Scope: Defines a framed-floor unit that pre-integrates plumbing locations and support geometry for rapid assembly. Boundary: excludes the full floor platform and downstream fixture finish.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Prefabricated plumbing/structure subassembly. Scope: Defines a framed-floor unit that pre-integrates plumbing locations and support geometry for rapid assembly. Boundary: excludes the full floor platform and downstream fixture finish."
+  },
+  {
+   "field": "best_source",
+   "id": "s-42753cb5df",
+   "sources": [
+    {
+     "quote": "SH7 in-floor plumbing for framed floor - concept with parts -",
+     "sha256": "545fef2baadc0058dc77bbc8733369a7187b8864ddcec10b450155d0f5aa4d10",
+     "title": "27 Rough Plumbing",
+     "url": "https://wiki.opensourceecology.org/wiki/27_Rough_Plumbing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page for rough plumbing points to the SH7 slide on in-floor plumbing for a framed floor, with parts, as the concept."
+  },
+  {
+   "field": "what",
+   "id": "s-ff74a119c3",
+   "sources": [
+    {
+     "quote": "Plumbing Build 1 - Make Floor Openable\nCut OSB at",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The framed floor is made openable by cutting the floor OSB right next to or under walls so panels can be removed."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6f68062887",
+   "sources": [
+    {
+     "quote": "Cut out required square access panel area in floor 4” larger than device in question",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each square access panel opening in the floor is cut 4 inches larger than the device it serves."
+  },
+  {
+   "field": "parts",
+   "id": "s-f2b0cdb43b",
+   "sources": [
+    {
+     "quote": "Cut support blocks, about 6” long, from 2x6 lumber",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Support blocks about 6 inches long are cut from 2x6 lumber to support unsupported OSB edges around the openings."
+  },
+  {
+   "field": "joints",
+   "id": "s-eba40f3817",
+   "sources": [
+    {
+     "quote": "Mark every block with spray paint, so other side can be screwed down after plumbing is completed",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each support block is marked with spray paint so the other side of the OSB can be screwed down after the plumbing is completed."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0d26188816",
+   "sources": [
+    {
+     "quote": "Mark exact location first\nCut out required square access panel area in floor 4” larger than device in question\nGlue together plumbing section\nLay in place\nAssemble and glue full assembly",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plumbing is done by marking the exact location, cutting the access panel area, gluing a plumbing section together, laying it in place, and then assembling and gluing the full assembly."
+  },
+  {
+   "field": "tools",
+   "id": "s-58b289e246",
+   "sources": [
+    {
+     "quote": "Drill through floor joists using hole saws",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Holes through the floor joists are drilled with hole saws."
+  }
+ ],
+ "title": "Framed Floor Plumbing Unit",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

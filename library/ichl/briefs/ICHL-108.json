@@ -1,0 +1,80 @@
+{
+ "family": "family:water-service-entry",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-108",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-72b3624986",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The tap slides show a 4 inch service saddle on a 6 inch main. What saddle and tap size do we use for the service line, and who is allowed to make the tap?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b62fa831e7",
+   "sources": [
+    {
+     "quote": "Utility connection interface. Scope: Defines the physical tap/connection point between municipal water supply and the house service line. Boundary: excludes municipal main design and downstream house distribution.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Utility connection interface. Scope: Defines the physical tap/connection point between municipal water supply and the house service line. Boundary: excludes municipal main design and downstream house distribution."
+  },
+  {
+   "field": "best_source",
+   "id": "s-3d55a80d9a",
+   "sources": [
+    {
+     "quote": "*Water tap to main pipe",
+     "sha256": "341b9620a6bff950d4ac3b247e625ef2466368d6d1fe4abd9f3083a22e56d749",
+     "title": "20 Water Hookup",
+     "url": "https://wiki.opensourceecology.org/wiki/20_Water_Hookup"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Water Hookup page links a Build 5 slide section titled Water tap to main pipe."
+  },
+  {
+   "field": "joints",
+   "id": "s-1568aa368e",
+   "sources": [
+    {
+     "quote": "How a water tap works for PVC pipe: 4” service saddle",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For PVC pipe the tap is made with a 4 inch service saddle."
+  },
+  {
+   "field": "tools",
+   "id": "s-f0b41a9c8b",
+   "sources": [
+    {
+     "quote": "Dig water tap - 1 hour",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Digging the water tap was estimated at 1 hour."
+  }
+ ],
+ "title": "City Water Tap",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

@@ -1,0 +1,193 @@
+{
+ "family": "family:module-installation",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-049",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-adbfe2eb8a",
+    "s-6a91797c02"
+   ],
+   "field": "joints",
+   "id": "q-555d616338",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says the ridge plates go on with 1.5 inch nails, another with 2-3/8 inch nails or a siding nailer as temporary attachment. Which do we use, and are they temporary or final?",
+   "state": "open",
+   "why": "The two Build 4 slides for the crane differ on the nail and on whether it is temporary."
+  },
+  {
+   "about": [
+    "s-c0f80a1a4f"
+   ],
+   "field": "joints",
+   "id": "q-9ae4adc6f9",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the Simpson HD screw pattern really 5 inches on 16 inch centers, or is that 5 inch screws on 16 inch centers?",
+   "state": "open",
+   "why": "The slide wording is ambiguous."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d9a7c7c197",
+   "sources": [
+    {
+     "quote": "Construction tool / equipment. Scope: Defines use and relevant configuration of the overhead crane for ICHL construction. Boundary: excludes the building component being acted on and unrelated equipment capabilities.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Construction tool / equipment. Scope: Defines use and relevant configuration of the overhead crane for ICHL construction. Boundary: excludes the building component being acted on and unrelated equipment capabilities."
+  },
+  {
+   "field": "what",
+   "id": "s-21dfe04303",
+   "sources": [
+    {
+     "quote": "Hang from existing ridge using OSB bonding plates",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The overhead crane in the workshop is a carriage on a rail hung from the existing roof ridge."
+  },
+  {
+   "field": "parts",
+   "id": "s-6419d47f71",
+   "sources": [
+    {
+     "quote": "Core is a strongback made from 2x4 connected to a 2x6, hung with OSB and reinforced on the bottom with ¾” OSB or plywood",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The rail core is a strongback of 2x4 connected to a 2x6, hung with OSB and reinforced underneath with 3/4 inch OSB or plywood."
+  },
+  {
+   "field": "parts",
+   "id": "s-8feabc4da3",
+   "sources": [
+    {
+     "quote": "Carriage is ¼” steel plate",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The carriage is 1/4 inch steel plate."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-dac70635e2",
+   "sources": [
+    {
+     "quote": "Gap is 0.25” between carriage and rail bottom\nGap is 1/8” between rail and carriage side",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Clearances: 0.25 inch between carriage and rail bottom, and 1/8 inch between rail and carriage side."
+  },
+  {
+   "field": "joints",
+   "id": "s-c0f80a1a4f",
+   "sources": [
+    {
+     "quote": "2x6 to 2x4 connection is Simpson HD wood screws, 5” on 16” center",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 2x6 to 2x4 connection uses Simpson HD wood screws at 5 inches on 16 inch centers."
+  },
+  {
+   "field": "function",
+   "id": "s-09a14bf7c3",
+   "sources": [
+    {
+     "quote": "600 lb design strength",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The crane is designed for 600 lb."
+  },
+  {
+   "field": "sequence",
+   "id": "s-36a552d671",
+   "sources": [
+    {
+     "quote": "Attach a 2x6 under existing ridge with ply plates (use 1.5” nails):\nAttach 2x6 strongback to these, and reinforce with plywood on on the underside of strongback assy\nMake the carriage assembly and slip it on the strongback rail\nPut stops on both ends of carriage",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build: attach a 2x6 under the existing ridge with ply plates, attach the 2x6 strongback, reinforce with plywood, make the carriage and slip it on the rail, then put stops on both ends."
+  },
+  {
+   "field": "cuts",
+   "id": "s-cc279e64a7",
+   "sources": [
+    {
+     "quote": "Use 16’ long members if possible, but stagger the breaks and span each workshop bay junction",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Use 16 foot rail members where possible, staggering the breaks and spanning each workshop bay junction."
+  },
+  {
+   "field": "joints",
+   "id": "s-adbfe2eb8a",
+   "sources": [
+    {
+     "quote": "Attach a 2x6 under existing ridge with ply plates (use 1.5” nails):",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "One slide attaches the first 2x6 under the ridge with ply plates and 1.5 inch nails."
+  },
+  {
+   "field": "joints",
+   "id": "s-6a91797c02",
+   "sources": [
+    {
+     "quote": "Add 12x12 plates to existing ridge with2-⅜” nails or 1.5” nails with siding nailer as temp attachment",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another slide adds 12x12 plates to the ridge with 2-3/8 inch nails, or 1.5 inch nails with a siding nailer, as temporary attachment."
+  }
+ ],
+ "title": "Overhead Crane",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

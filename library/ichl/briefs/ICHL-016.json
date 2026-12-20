@@ -1,0 +1,217 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-016",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-2ad2fc576a",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The slide shows a 36 by 48 inch window but never gives the rough opening size. How much bigger than the window is the rough opening, in width and height?",
+   "state": "open",
+   "why": "The framing layout cannot be drawn without the rough opening."
+  },
+  {
+   "about": [
+    "s-c9c6656cf6"
+   ],
+   "field": "parts",
+   "id": "q-36abd5b236",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The header example is for a 24 foot wide, single-story building. Does the same 2x6 single header rule hold for two-story modules, or is the header sized differently there?",
+   "state": "open",
+   "why": "The span table the slide relies on depends on the load above."
+  },
+  {
+   "about": [
+    "s-a8e94111e7",
+    "s-9fc2105af2"
+   ],
+   "field": "parts",
+   "id": "q-ac1c7171a8",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The slide says to read header size and jack stud count from a header span table but does not give the table. Which table do we use, and what are the header sizes for our standard window widths?",
+   "state": "open",
+   "why": "The cut list needs a definite header size for each window width."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d359918f58",
+   "sources": [
+    {
+     "quote": "Structural framing assembly. Scope: Defines the load-bearing framing for the window, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the window, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing."
+  },
+  {
+   "field": "best_source",
+   "id": "s-c1c6e468d5",
+   "sources": [
+    {
+     "quote": "Windows - [https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8/edit?slide=id.g3da6a598bf7_0_0",
+     "sha256": "f85e594ae4e1ae63bce4fa4fae3c8f4d38c10f70e73225492c28aed5b0f3ac27",
+     "title": "4 Framing",
+     "url": "https://wiki.opensourceecology.org/wiki/4_Framing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Window Framing page only points to the Seed Eco-Home 4 Framing page, whose Windows link goes to the Iconic CAD Protocol deck."
+  },
+  {
+   "field": "variants",
+   "id": "s-ed9f4ddd21",
+   "sources": [
+    {
+     "quote": "Use 4’ wide modules, with height of 8, 9, 10’",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Window wall modules are 4 feet wide and 8, 9 or 10 feet high."
+  },
+  {
+   "field": "parts",
+   "id": "s-58f1cb6c5f",
+   "sources": [
+    {
+     "quote": "Window has a header directly above rough opening",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The window opening has a header directly above the rough opening, with cripples above the header."
+  },
+  {
+   "field": "parts",
+   "id": "s-a8e94111e7",
+   "sources": [
+    {
+     "quote": "Use Header Span Table for the header size (single or double)",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The header is a single or double member, sized from a header span table."
+  },
+  {
+   "field": "parts",
+   "id": "s-4e76529ddd",
+   "sources": [
+    {
+     "quote": "Use a horizontal header nailer - as it provides a required surface for fastening, and functions as a ‘2x7’",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "A horizontal header nailer is used because it gives a required fastening surface and acts as a '2x7'."
+  },
+  {
+   "field": "parts",
+   "id": "s-9fc2105af2",
+   "sources": [
+    {
+     "quote": "You may need one or 2 jack studs (NJ in Header Span Table)",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "One or two jack studs may be needed, read from the header span table."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1e3a67ffd9",
+   "sources": [
+    {
+     "quote": "Minimum height of window sill is 2’ (so babies don’t fall out)",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Minimum window sill height is 2 feet, so small children cannot fall out."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c9c6656cf6",
+   "sources": [
+    {
+     "quote": "For example, a single 2x6 header in a 24’ wide single story building can span 2’7” (good for a 30” window)",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "A single 2x6 header in a 24 foot wide single story building can span 2 feet 7 inches, enough for a 30 inch window."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-36a446ad0b",
+   "sources": [
+    {
+     "quote": "Use precut studs, but, actual height is ⅜” lower",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Precut studs make the module actual height 3/8 inch lower than nominal; full length studs give full height."
+  },
+  {
+   "field": "joints",
+   "id": "s-c7cd05af5a",
+   "sources": [
+    {
+     "quote": "ignore advanced framing because this requires more explaining to code officials.",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wall uses a double top plate and does not use advanced framing, because advanced framing needs more explaining to code officials."
+  },
+  {
+   "field": "joints",
+   "id": "s-23cac8131e",
+   "sources": [
+    {
+     "quote": "Blocking every 2’ starting from subheader",
+     "sha256": "0bbf7461a4f49d702a6f87b0ec77b3585b25053109acef1921e81fa8cfc783a4",
+     "title": "Iconic CAD Protocol",
+     "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Blocking goes in every 2 feet starting from the subheader."
+  }
+ ],
+ "title": "Window Framing",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

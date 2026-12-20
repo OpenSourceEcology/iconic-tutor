@@ -1,0 +1,111 @@
+{
+ "family": "family:siding-and-exterior-trim",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-280",
+ "members": [],
+ "parking_lot": [],
+ "questions": [],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-f97faa30a2",
+   "sources": [
+    {
+     "quote": "Guard infill / finish layer. Scope: Defines sheathing/infill attached to deck-railing framing, including coverage and fastening. Boundary: excludes railing posts/structural frame and deck surface.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Guard infill / finish layer. Scope: Defines sheathing/infill attached to deck-railing framing, including coverage and fastening. Boundary: excludes railing posts/structural frame and deck surface."
+  },
+  {
+   "field": "parts",
+   "id": "s-0824be29cc",
+   "sources": [
+    {
+     "quote": "Sheathing is ½” OSB on the outside",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage deck railing is sheathed with 1/2 inch OSB on the outside."
+  },
+  {
+   "field": "parts",
+   "id": "s-5f1915b44c",
+   "sources": [
+    {
+     "quote": "Sheathing is T1-11 on the inside",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Inside railing sheathing is T1-11."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1418b1aa65",
+   "sources": [
+    {
+     "quote": "Sheathing is 38” wide, allowing connection to top plate (2x8)",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Railing sheathing is 38 inches wide so it connects to the 2x8 top plate."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3da6532036",
+   "sources": [
+    {
+     "quote": "Do OSB sheathing on outside (horizontal, with blocking accordingly) Do T1-11 sheathing on inside (vertical so seams line up, with blocking accordingly)",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "OSB goes horizontal on the outside and T1-11 vertical on the inside, with blocking placed accordingly."
+  },
+  {
+   "field": "joints",
+   "id": "s-48434edeeb",
+   "sources": [
+    {
+     "quote": "[16] 2x4x13” (inner + outer  blocking for sheathing)",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "16 blocks, 2x4x13 inches, back the inner and outer sheathing edges."
+  },
+  {
+   "field": "tools",
+   "id": "s-0fb318d7f7",
+   "sources": [
+    {
+     "quote": "Actual: 3:45 to do front OSB, railing OSB, and railing T1-11. Does not include small band below gutter. 15 sheets. 15 minutes per sheet.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first build took 3:45 for the front OSB, railing OSB and railing T1-11, 15 sheets at 15 minutes per sheet."
+  }
+ ],
+ "title": "Deck Railing Sheathing",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

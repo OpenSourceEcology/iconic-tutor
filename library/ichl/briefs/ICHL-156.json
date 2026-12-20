@@ -1,0 +1,247 @@
+{
+ "family": "family:hvac-ventilation",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-156",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-179d4bb7ce",
+    "s-0a71c961c7"
+   ],
+   "field": "dimensions",
+   "id": "q-1d58c27a0a",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is Bath vent 1 or Bath vent 2 the one at 68.25 inches from the back wall, directly above or below the stack?",
+   "state": "open",
+   "why": "The penetration list and the procedure give 68.25 inches to different vents."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-a5c4e9e247",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which bath fan model and duct do we buy, and what airflow does it need?",
+   "state": "open",
+   "why": "The slides name only the 3 inch vent hole."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b57f796746",
+   "sources": [
+    {
+     "quote": "Ventilation equipment assembly. Scope: Defines bathroom exhaust fan, duct/termination interface, power, mounting, and airflow path. Boundary: excludes whole-house HVAC equipment and bathroom finish beyond mounting/sealing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ventilation equipment assembly. Scope: Defines bathroom exhaust fan, duct/termination interface, power, mounting, and airflow path. Boundary: excludes whole-house HVAC equipment and bathroom finish beyond mounting/sealing."
+  },
+  {
+   "field": "best_source",
+   "id": "s-394bb10e8f",
+   "sources": [
+    {
+     "quote": "Locating in wall",
+     "sha256": "33a6fa4aa49f11ec6a6f9b434d87893b1f7eb6c00005cb0ab4d49b1567b16e59",
+     "title": "Bathroom Vent Fans",
+     "url": "https://wiki.opensourceecology.org/wiki/Bathroom_Vent_Fans"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki lists a wiring slide and a locating-in-wall slide."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-179d4bb7ce",
+   "sources": [
+    {
+     "quote": "Bath vent 1 - 3” hole 68.25” from back wall, in middle of a 2x6 lumber square.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bath vent 1 is a 3 inch hole 68.25 inches from the back wall, centered in a 2x6 lumber square."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e07d3659d8",
+   "sources": [
+    {
+     "quote": "Bath vent 2 - 3” hole, 8” down from stack.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bath vent 2 is a 3 inch hole 8 inches down from the stack."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0a71c961c7",
+   "sources": [
+    {
+     "quote": "Drill hole for assembly from inside the house at 68.25” from North wall framing, topped out against the top plate of the exterior wall.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The second bath vent procedure drills at 68.25 inches from the North wall framing, against the top plate."
+  },
+  {
+   "field": "parts",
+   "id": "s-1e3211ddba",
+   "sources": [
+    {
+     "quote": "2x6 square block with 3” hole in center.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each fan uses a 2x6 square block with a 3 inch hole in the center."
+  },
+  {
+   "field": "parts",
+   "id": "s-b2653163c3",
+   "sources": [
+    {
+     "quote": "Grate - they say 0.25” larger than size, but it fit in 3”",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The exterior grate is rated 0.25 inch larger than size, but it fit in the 3 inch hole."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-e841e5dc2c",
+   "sources": [
+    {
+     "quote": "Interconnection: 4’5” of 14/2 wire feeds from B33 upstairs",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first bath vent box takes 4’5” of 14/2 wire from the box upstairs."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-8921271e2c",
+   "sources": [
+    {
+     "quote": "Feed: 9’ of 14/2 wire from B33",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A bath fan box feeds from 9’ of 14/2 wire."
+  },
+  {
+   "field": "parameters",
+   "id": "s-1140a27665",
+   "sources": [
+    {
+     "quote": "Drill module hole at module stage. Oversize hole by 1” for ½” tolerance",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The module hole is oversized 1 inch for a half-inch tolerance."
+  },
+  {
+   "field": "parameters",
+   "id": "s-59fb70685f",
+   "sources": [
+    {
+     "quote": "Module is exact with vent finished, tolerancing done via flex pipe",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The module is exact with the vent finished, and tolerancing is taken up by flex pipe."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3a6c9981f3",
+   "sources": [
+    {
+     "quote": "Install vent at aperture stage Install flexible vent coupler around the vent.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vent is installed at the aperture stage, then a flexible vent coupler is put around it."
+  },
+  {
+   "field": "sequence",
+   "id": "s-533c825517",
+   "sources": [
+    {
+     "quote": "When installing module, slip duct from vent over the fan vent",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "When the module goes up, the duct from the vent is slipped over the fan vent."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-2ef2b7142d",
+   "sources": [
+    {
+     "quote": "Avoid main vent. Last time main vent went under trellis Avoid blocking. Avoid trellis. Have 4” space for vent",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bath vents avoid the main vent and blocking, leave 4 inches for the vent, and mount high towards the ceiling."
+  },
+  {
+   "field": "joints",
+   "id": "s-0d678a22cd",
+   "sources": [
+    {
+     "quote": "Attach bath vent from outside with 3” deck screws",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vent is attached from outside with 3 inch deck screws."
+  }
+ ],
+ "title": "Bathroom Vent Fans",
+ "updated": "2026-12-20T21:02:14+00:00"
+}

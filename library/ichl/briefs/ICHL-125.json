@@ -1,0 +1,120 @@
+{
+ "family": "family:sewer-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-125",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-43c6b68326",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How high does the cleanout riser stand above finished grade, and what covers it?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-bb89b5b25f"
+   ],
+   "field": "parts",
+   "id": "q-3563464d00",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is a double cleanout always used, or only when a second house is planned?",
+   "state": "open",
+   "why": "The sources show a double cleanout on a lot with a future stub."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-a4b1213196",
+   "sources": [
+    {
+     "quote": "DWV service component. Scope: Defines cleanout fitting, access orientation, location, and connection into sanitary piping. Boundary: excludes general drain routing and unrelated access panels.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "DWV service component. Scope: Defines cleanout fitting, access orientation, location, and connection into sanitary piping. Boundary: excludes general drain routing and unrelated access panels."
+  },
+  {
+   "field": "parts",
+   "id": "s-bb89b5b25f",
+   "sources": [
+    {
+     "quote": "Double Cleanout at house end",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cleanout at the house end is a double (two-way) cleanout."
+  },
+  {
+   "field": "sequence",
+   "id": "s-7f1b6cb780",
+   "sources": [
+    {
+     "quote": "Prepare cleanout prior to backhoe work - cut drain to size, glue the riser, add the 45 degree bend, 90 degree drop",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cleanout is built before digging: cut the drain to size, glue the riser, add the 45 degree bend and the 90 degree drop."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-aa0e569caa",
+   "sources": [
+    {
+     "quote": "Drop the 30” after the cleanout, add 6” for gravel",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the cleanout the line drops 30 inches, with 6 inches added for gravel."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-d916739468",
+   "sources": [
+    {
+     "quote": "Tracer  wire runs from 2-way  cleanout at house end, terminates at future sewer stub cap",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tracer wire starts at the two-way cleanout at the house end and ends at the future sewer stub cap."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-fc3ac4aae3",
+   "sources": [
+    {
+     "quote": "(can’t dig under cleanout once installed)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Once the cleanout is installed the trench cannot be dug under it, so the water line goes in first."
+  }
+ ],
+ "title": "Cleanout",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

@@ -1,0 +1,120 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-054",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-40a4731cd0",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The page covers only steel. How do you turn a module's geometry into counts of studs, sheets and fasteners, and what waste allowance do you add?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-2735a9f49f"
+   ],
+   "field": "what",
+   "id": "q-9af4dbb98d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is zero waste literal, or do you still order extra lumber and sheet goods for cuts and mistakes?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-3217199569",
+   "sources": [
+    {
+     "quote": "Calculation / engineering process. Scope: Defines methods for deriving material quantities from geometry, BOM assumptions, waste factors, and build scope. Boundary: excludes procurement policy and the physical material itself.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Calculation / engineering process. Scope: Defines methods for deriving material quantities from geometry, BOM assumptions, waste factors, and build scope. Boundary: excludes procurement policy and the physical material itself."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7331dbad52",
+   "sources": [
+    {
+     "quote": "Types of steel and weights:",
+     "sha256": "ce6c2b718e2698d164e5992aa72a5067c6c82a83599fa339d549058548a7078d",
+     "title": "Material calculations",
+     "url": "https://wiki.opensourceecology.org/wiki/Material_calculations"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Material calculations wiki page holds only links to steel types, steel weights and material strengths."
+  },
+  {
+   "field": "what",
+   "id": "s-2735a9f49f",
+   "sources": [
+    {
+     "quote": "In our model, there is zero waste and every piece of material is accounted for.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The design aim is no waste: every piece of material is accounted for from the full CAD model."
+  },
+  {
+   "field": "what",
+   "id": "s-85e036a937",
+   "sources": [
+    {
+     "quote": "Total cost and weight compilers",
+     "sha256": "2bc7ccc959a8c386aba149bb45ba75e0effdd003963124fe6d9218de189faa4e",
+     "title": "Iconic CAD House",
+     "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The library plans total cost and weight compilers."
+  },
+  {
+   "field": "materials",
+   "id": "s-7f0410e5db",
+   "sources": [
+    {
+     "quote": "One 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One 60 lb bag of concrete mix makes 0.45 cu ft and 10 feet of edge."
+  },
+  {
+   "field": "materials",
+   "id": "s-2350564a09",
+   "sources": [
+    {
+     "quote": "60x 60 lb bags per yard, or $240 in materials per yard.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A cubic yard of concrete takes 60 bags of 60 lb, about $240 in materials."
+  }
+ ],
+ "title": "Material Calculations",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

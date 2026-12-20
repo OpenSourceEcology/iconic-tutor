@@ -1,0 +1,186 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:hvac-ventilation",
+ "members": [
+  "ICHL-151",
+  "ICHL-152",
+  "ICHL-153",
+  "ICHL-154",
+  "ICHL-155",
+  "ICHL-156",
+  "ICHL-157"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-18ce809528"
+   ],
+   "field": "joints",
+   "id": "q-17080d9c86",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The torque slide reads 18.4-19.2 in lb and 33.2-34.7 lb. Are those inch-pounds for the small line and foot-pounds for the large one, and which is which?",
+   "state": "open",
+   "why": "The unit on the second number is missing, and a wrong torque cracks a flare."
+  },
+  {
+   "about": [
+    "s-e92c18df2d"
+   ],
+   "field": "cuts",
+   "id": "q-92fc60f477",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The cut-length slide says the line set length comes from CAD as 33 inches plus the run to the indoor joint. Did that formula hold on the last build, or did you still trim on site?",
+   "state": "open",
+   "why": "It decides whether lines can be precut in the shop."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-659804fefc",
+   "sources": [],
+   "status": "draft",
+   "text": "Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances."
+  },
+  {
+   "field": "boundary",
+   "id": "s-3952e4b8b1",
+   "sources": [],
+   "status": "draft",
+   "text": "These 7 modules are built the same way and share their answers: Heat Pump Module, Floor Vents, Heat Pump Mounts, Heat Pump Interior Unit, Heat Pump Exterior Unit, Bathroom Vent Fans, Heat Pump Exterior Disconnect."
+  },
+  {
+   "field": "why",
+   "id": "s-35aaf2c9bd",
+   "sources": [
+    {
+     "quote": "the OSE case does the penetration first. Meassure penetration location and module build phase, then penetration is installed.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Heat-pump penetrations are made before the interior sheathing goes on, and the indoor unit is hung afterwards on an interface plate, so no measuring is needed at install."
+  },
+  {
+   "field": "why",
+   "id": "s-04ea4ca5a6",
+   "sources": [
+    {
+     "quote": "prepare the functional units (HVAC + MEP) as much as possible prior to installing them into modules at the wall module build step or wall module installation setp - by digital design.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "HVAC and electrical units are prepared on the bench (lengths cut, fittings fitted) before they go into wall modules, because the small measuring steps take most of install time."
+  },
+  {
+   "field": "joints",
+   "id": "s-af7e500163",
+   "sources": [
+    {
+     "quote": "Nylog when connecting tubes, just on flare, not threads.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flare joints get Nylog on the flare only, not the threads."
+  },
+  {
+   "field": "joints",
+   "id": "s-18ce809528",
+   "sources": [
+    {
+     "quote": "Flare + Torque - 18.4-19.2 in lb, and 33.2-34.7 lb",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flare nuts are tightened to a stated torque; the slide gives 18.4-19.2 in lb and 33.2-34.7 lb for the two line sizes."
+  },
+  {
+   "field": "tools",
+   "id": "s-270f105dfe",
+   "sources": [
+    {
+     "quote": "Use Nylog, 11/16, 15/16 crowfeet at 90+ deg so pivot point distance is same",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flare connections use Nylog and 11/16 and 15/16 crowfoot wrenches."
+  },
+  {
+   "field": "tools",
+   "id": "s-7d4c77df9f",
+   "sources": [
+    {
+     "quote": "Lift into place with lift table",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The outdoor unit assembly is lifted into place with a lift table."
+  },
+  {
+   "field": "cuts",
+   "id": "s-e92c18df2d",
+   "sources": [
+    {
+     "quote": "Is it possible to precut length from the CAD, or is tolerance too tight? Try it, formula is 33” + length to indoor unit joint.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The line set is cut to length from the CAD, using 33 inches plus the run to the indoor unit joint, if tolerance allows."
+  },
+  {
+   "field": "cuts",
+   "id": "s-4af7d2ab88",
+   "sources": [
+    {
+     "quote": "Proper install means you cut the line set to the correct length, otherwise you would coil them up (oil sump issues)",
+     "sha256": "e2db4e6b8baebf4ff18329138c7876773f4b60500dc02303ec59c9b23719fe0a",
+     "title": "Heat Pump Installation",
+     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
+    }
+   ],
+   "status": "sourced",
+   "text": "Lines are cut to the correct length rather than coiled, because coiled lines cause oil sump issues."
+  },
+  {
+   "field": "parameters",
+   "id": "s-036b5aa5b7",
+   "sources": [
+    {
+     "quote": "Outdoor unit may be higher or lower than indoor unit",
+     "sha256": "e2db4e6b8baebf4ff18329138c7876773f4b60500dc02303ec59c9b23719fe0a",
+     "title": "Heat Pump Installation",
+     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
+    }
+   ],
+   "status": "sourced",
+   "text": "The outdoor unit may sit higher or lower than the indoor unit."
+  }
+ ],
+ "title": "Heat pump and ventilation",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

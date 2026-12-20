@@ -1,0 +1,150 @@
+{
+ "family": "family:doors-and-glazing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-179",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-bcebcce465",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What width and rough opening do the bifold doors need, and what jamb bracket height?",
+   "state": "open",
+   "why": "No door width or opening size is given."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-26b1239b82",
+   "sources": [
+    {
+     "quote": "Door / opening assembly. Scope: Defines folding door panels, track/hardware, swing/fold envelope, rough opening, and mounting. Boundary: excludes surrounding wall/trim and unrelated door hardware.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Door / opening assembly. Scope: Defines folding door panels, track/hardware, swing/fold envelope, rough opening, and mounting. Boundary: excludes surrounding wall/trim and unrelated door hardware."
+  },
+  {
+   "field": "best_source",
+   "id": "s-247e5dab83",
+   "sources": [
+    {
+     "quote": "*Procedure and pictures",
+     "sha256": "ae698e5303855d37d92523d7b771204931dd7094b0dfc84f0099cf31d95f61bf",
+     "title": "Bi-Fold Folding Doors",
+     "url": "https://wiki.opensourceecology.org/wiki/Bi-Fold_Folding_Doors"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links 'Procedure and pictures' in Build 8 and a trim detail in Build 3."
+  },
+  {
+   "field": "variants",
+   "id": "s-0ff45a5536",
+   "sources": [
+    {
+     "quote": "Pivot on right for laundry based on flow considerations of carrying a basket to the laundry",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The laundry bifold pivots on the right so a person carrying a basket can reach the laundry."
+  },
+  {
+   "field": "parts",
+   "id": "s-09337a6310",
+   "sources": [
+    {
+     "quote": "Insert 3 pivots",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each door uses 3 pivots."
+  },
+  {
+   "field": "joints",
+   "id": "s-e728c14f6c",
+   "sources": [
+    {
+     "quote": "Fasten track to header with 1+” screws",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The track is fastened to the header with 1+ inch screws."
+  },
+  {
+   "field": "sequence",
+   "id": "s-743af21095",
+   "sources": [
+    {
+     "quote": "Mount door: insert  in top track, then sit bottom pivot in jamb bracket",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mount the door by inserting it into the top track, then seating the bottom pivot in the jamb bracket."
+  },
+  {
+   "field": "checks",
+   "id": "s-af1fe7d3b1",
+   "sources": [
+    {
+     "quote": "Adjust door height by turning threaded part",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Adjust door height by turning the threaded part and adjust horizontally by moving the pivot in the jamb bracket."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e757786e47",
+   "sources": [
+    {
+     "quote": "Mount door knob in center of guide door about 36” off floor.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The door knob goes in the center of the guide door about 36 inches off the floor."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-45816ea0ce",
+   "sources": [
+    {
+     "quote": "81” is the height of door, with the shelf capping door.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The folding door is 81 inches high, with the laundry shelf capping the door."
+  }
+ ],
+ "title": "Bi-Fold Folding Doors",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

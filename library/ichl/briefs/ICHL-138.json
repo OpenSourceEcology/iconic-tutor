@@ -1,0 +1,163 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-138",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-6c377d0170",
+    "s-4e37a5325b"
+   ],
+   "field": "joints",
+   "id": "q-b581ae6647",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The Build 3 slide for the second floor tub drain is marked reference only, and the wiki says the design was modified to use solid fittings. Is the Build 4 version the one we build now?",
+   "state": "open",
+   "why": "The Build 3 assembly may not match the current fittings."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-49ebc3cc5e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Build 3 slides list a 3.56 inch and a 5.8 inch square size marked not for future builds. What is the current tub drain kit and what size is its cutout?",
+   "state": "open",
+   "why": "No current kit or cutout is named."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-010f6a7900",
+   "sources": [
+    {
+     "quote": "Fixture DWV rough-in. Scope: Defines the floor-specific drain branch, fitting/closet-flange or tub connection location, slope, and connection for second floor bath tub drain. Boundary: excludes fixture water supply, fixture trim, and main DWV beyond the branch connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture DWV rough-in. Scope: Defines the floor-specific drain branch, fitting/closet-flange or tub connection location, slope, and connection for second floor bath tub drain. Boundary: excludes fixture water supply, fixture trim, and main DWV beyond the branch connection."
+  },
+  {
+   "field": "best_source",
+   "id": "s-9122ddafd0",
+   "sources": [
+    {
+     "quote": "Design was modified slightly from this.",
+     "sha256": "ad71a5b911fd7d29cbcc6f71efaf0e449709b0cf9f6b604fa710ad78af7f9c7e",
+     "title": "Second Floor Bath Tub Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page says the second floor tub drain design in the Build 4 deck was modified slightly from the Build 3 design."
+  },
+  {
+   "field": "why",
+   "id": "s-6c377d0170",
+   "sources": [
+    {
+     "quote": "Goal is to use solid fittings as code requires solid pvc when drain is concealed",
+     "sha256": "ad71a5b911fd7d29cbcc6f71efaf0e449709b0cf9f6b604fa710ad78af7f9c7e",
+     "title": "Second Floor Bath Tub Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "The redesign uses solid fittings because code requires solid PVC when the drain is concealed."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f56a5acfe5",
+   "sources": [
+    {
+     "quote": "Most drains are 2” except for 1.5” tub drains",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Most drains are 2 inch, but tub drains are 1.5 inch."
+  },
+  {
+   "field": "sequence",
+   "id": "s-2a5b67b55a",
+   "sources": [
+    {
+     "quote": "Drill 4” hole thru floor for PVC elbow",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 4 inch hole is drilled through the floor for the PVC elbow."
+  },
+  {
+   "field": "joints",
+   "id": "s-c2cdfe49e3",
+   "sources": [
+    {
+     "quote": "PVC glue all, with elbow going straight down",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "All of the PVC is glued, with the elbow going straight down."
+  },
+  {
+   "field": "parts",
+   "id": "s-443e035133",
+   "sources": [
+    {
+     "quote": "Insert 2 slip joints",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Two slip joints are inserted in the second floor tub drain assembly."
+  },
+  {
+   "field": "parts",
+   "id": "s-df876d7a1e",
+   "sources": [
+    {
+     "quote": "Drain Washer goes on top of tub",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drain washer goes on top of the tub and the overflow gasket goes outside the tub."
+  },
+  {
+   "field": "checks",
+   "id": "s-4e37a5325b",
+   "sources": [
+    {
+     "quote": "Reference only, not as built.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drain slide is marked as reference only, not as built."
+  }
+ ],
+ "title": "Second Floor Bath Tub Drain",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

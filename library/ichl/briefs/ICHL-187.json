@@ -1,0 +1,108 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-187",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-4179bbbe36",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Where do the kitchen sink hot and cold supply stubs and shutoff valves sit relative to the cabinet back and the sink drain?",
+   "state": "open",
+   "why": "The Build 8 slides list valves and escutcheons but no positions."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-e3b1223d51",
+   "sources": [
+    {
+     "quote": "Fixture plumbing integration assembly. Scope: Defines water and drain connections immediately serving the kitchen sink within cabinet/counter geometry. Boundary: excludes upstream rough-water/DWV systems and the sink/cabinet geometry except interfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture plumbing integration assembly. Scope: Defines water and drain connections immediately serving the kitchen sink within cabinet/counter geometry. Boundary: excludes upstream rough-water/DWV systems and the sink/cabinet geometry except interfaces."
+  },
+  {
+   "field": "best_source",
+   "id": "s-25546f9f8a",
+   "sources": [
+    {
+     "quote": "Kitchen sink, water heater",
+     "sha256": "eaa53ae2791c6bf4e6f0e3c14d4334c87986623d09a97dabb607e7d65edcab35",
+     "title": "Kitchen Sink Plumbing",
+     "url": "https://wiki.opensourceecology.org/wiki/Kitchen_Sink_Plumbing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the Build 8 slides on the kitchen sink and water heater."
+  },
+  {
+   "field": "sequence",
+   "id": "s-8245a57a19",
+   "sources": [
+    {
+     "quote": "Mount sink from underside, use caulk",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sink is mounted from the underside with caulk."
+  },
+  {
+   "field": "parts",
+   "id": "s-34de94263a",
+   "sources": [
+    {
+     "quote": "Silicone for sink (any) or kitchen sink (clear). Undermount nozzle.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Kitchen sink silicone is clear, applied with an undermount nozzle."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6859ccee0b",
+   "sources": [
+    {
+     "quote": "Connect dishwasher power cord, water source, drain",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dishwasher power cord, water source and drain are connected."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-a5df020631",
+   "sources": [
+    {
+     "quote": "Do high loop behind sink",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dishwasher drain hose gets a high loop behind the sink."
+  }
+ ],
+ "title": "Kitchen Sink Plumbing",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

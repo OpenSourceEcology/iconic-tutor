@@ -1,0 +1,246 @@
+{
+ "family": "family:pv-system",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-148",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-3cf4c304aa",
+    "s-e0aef632f2",
+    "s-12ea3a13b8"
+   ],
+   "field": "parts",
+   "id": "q-7abc9deced",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The Build 4 deck says run LFMC with 10 ga THHN and also that THWN-2 is preferred after the combiner. Build 5 says roof wire can be UF, and another slide says 12 ga PV wire. What wire goes in the roof conduit?",
+   "state": "open",
+   "why": "Wire type and gauge decide the bill of materials."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-8a67fa8024",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Build 5 penetration steps leave the hole size and the LFMC length blank. What hole size and conduit length do we put on the drawing?",
+   "state": "open",
+   "why": "The slide leaves blanks to fill after the first build."
+  },
+  {
+   "about": [
+    "s-6a68b261d1"
+   ],
+   "field": "parts",
+   "id": "q-66ac51378a",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The 23 foot and 20 foot lengths come from the SEH4 house. Do they apply to other buildings, or is the run length set by the layout?",
+   "state": "open",
+   "why": "Lengths vary with roof height and combiner position."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b362b3319e",
+   "sources": [
+    {
+     "quote": "PV cable/raceway routing assembly. Scope: Defines DC conductor/raceway path from roof array to downstream PV equipment, including penetrations and support. Boundary: excludes array layout and inverter/combiner internals.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV cable/raceway routing assembly. Scope: Defines DC conductor/raceway path from roof array to downstream PV equipment, including penetrations and support. Boundary: excludes array layout and inverter/combiner internals."
+  },
+  {
+   "field": "best_source",
+   "id": "s-5ab86be948",
+   "sources": [
+    {
+     "quote": "Interior terminus of PV run - 30A 10 ga line at 300V",
+     "sha256": "630e960f9bb1a4a8e8f4c486fcfea93b1b3b90159af4aa45381e9e0c2abd71a4",
+     "title": "PV Run from Roof",
+     "url": "https://wiki.opensourceecology.org/wiki/PV_Run_from_Roof"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links wire and conduit details and build instructions in the Build 6 and Build 5 decks."
+  },
+  {
+   "field": "parts",
+   "id": "s-6a68b261d1",
+   "sources": [
+    {
+     "quote": "Cut 23’ feet of LFMC so it reaches the pull junction, terminate LFMC with the screw-in metal insert on each end Cut 20’ feet of LFMC from pull junction to DC disconnect",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "On SEH4 the run is 23 feet of LFMC from combiner to the pull junction and 20 feet from the pull junction to the DC disconnect."
+  },
+  {
+   "field": "joints",
+   "id": "s-63f4a56dec",
+   "sources": [
+    {
+     "quote": "Drill ⅞” in blocking, match drill through wall, send conduit through wall hole (using drip loop)",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wall penetration is drilled 7/8 inch in blocking, matched through the wall, with a drip loop."
+  },
+  {
+   "field": "sequence",
+   "id": "s-570a5da5a8",
+   "sources": [
+    {
+     "quote": "Run conduit to back right edge of house Screw down conduit with 4 clamps",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The conduit is run to the back right edge of the house, clamped with 4 clamps, then through the top band and into the house to the DC disconnect."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-9fa2bc8762",
+   "sources": [
+    {
+     "quote": "Make sure you are not on a vinyl joint outside,  which is bad for leakage.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Do not penetrate on a vinyl siding joint, which leaks; move up or down if too near a seam."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-178f598c2e",
+   "sources": [
+    {
+     "quote": "Warning: leak point",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The conduit penetration is a leak point; the fix is to caulk it from inside."
+  },
+  {
+   "field": "why",
+   "id": "s-fd56d3fd38",
+   "sources": [
+    {
+     "quote": "LFNC should not be used on roof.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "LFNC should not be used on the roof."
+  },
+  {
+   "field": "why",
+   "id": "s-d27f935079",
+   "sources": [
+    {
+     "quote": "Note - final design was a Drip Loop see pictures of LFMC from roof",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The final design used a drip loop in the LFMC from the roof."
+  },
+  {
+   "field": "parts",
+   "id": "s-1f87af0d0a",
+   "sources": [
+    {
+     "quote": "Thread 10 ga wire through it (3 strands)",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 6 deck calls for 10 ga wire threaded through the roof conduit."
+  },
+  {
+   "field": "parts",
+   "id": "s-4b85dbed12",
+   "sources": [
+    {
+     "quote": "Cut wire - 3 sections - and mark red, black, green",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wire is cut in three sections and marked red, black and green."
+  },
+  {
+   "field": "parts",
+   "id": "s-3cf4c304aa",
+   "sources": [
+    {
+     "quote": "Run 1/2”  LFMC with connectors to inverter feed with 10 ga THHN wire",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 4 says to run LFMC with 10 ga THHN wire."
+  },
+  {
+   "field": "parts",
+   "id": "s-e0aef632f2",
+   "sources": [
+    {
+     "quote": "THWN-2 is preferred after combiner.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 4 also says THWN-2 is preferred after the combiner."
+  },
+  {
+   "field": "parts",
+   "id": "s-12ea3a13b8",
+   "sources": [
+    {
+     "quote": "Roof wire can be UF.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 5 says roof wire can be UF."
+  }
+ ],
+ "title": "PV Run From Roof",
+ "updated": "2026-12-20T21:02:13+00:00"
+}

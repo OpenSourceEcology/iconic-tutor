@@ -1,0 +1,220 @@
+{
+ "family": "family:siding-and-exterior-trim",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-084",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-3025a30c87",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The 7.25 inch trim stack at the garage door is noted as 1/8 inch off because OSB is 0.44 inch, not 0.5. What dimension do we draw?",
+   "state": "open",
+   "why": "The drawing needs one number for this stack."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c58dc80ddb",
+   "sources": [
+    {
+     "quote": "Exterior finish / trim system. Scope: Defines visible exterior trim at corners, openings, bands, and terminations. Boundary: excludes primary siding field, structural framing, and weather barrier except at trim interfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior finish / trim system. Scope: Defines visible exterior trim at corners, openings, bands, and terminations. Boundary: excludes primary siding field, structural framing, and weather barrier except at trim interfaces."
+  },
+  {
+   "field": "best_source",
+   "id": "s-1f5758d49e",
+   "sources": [
+    {
+     "quote": "Visual diagram of all trim",
+     "sha256": "940add09b16b3a051a668752f32eaef13013c60c68f26b10da02e340e62a7c65",
+     "title": "13 Exterior Trim",
+     "url": "https://wiki.opensourceecology.org/wiki/13_Exterior_Trim"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Exterior Trim page links a visual diagram of all trim in Build Doc Part 2."
+  },
+  {
+   "field": "best_source",
+   "id": "s-4d43c33cef",
+   "sources": [
+    {
+     "quote": "Front door trim correction",
+     "sha256": "940add09b16b3a051a668752f32eaef13013c60c68f26b10da02e340e62a7c65",
+     "title": "13 Exterior Trim",
+     "url": "https://wiki.opensourceecology.org/wiki/13_Exterior_Trim"
+    }
+   ],
+   "status": "sourced",
+   "text": "The same page links door trim slides: front door trim correction, garage door trim, and a triangular trim for plumb correction."
+  },
+  {
+   "field": "parts",
+   "id": "s-e198f7c094",
+   "sources": [
+    {
+     "quote": "1x8 outer trim 1x2 inner trim 1x4 baseboard trim 1x10 top trim",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage deck trim set: 1x8 outer, 1x2 inner, 1x4 baseboard and 1x10 top trim."
+  },
+  {
+   "field": "parts",
+   "id": "s-44104080df",
+   "sources": [
+    {
+     "quote": "Top: 1x10 Out: 1x8 In: 1x2 Bottom: 1x4 Back: 1x8",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stained garage trim uses 1x10 on top, 1x8 outside, 1x2 inside, 1x4 bottom and 1x8 back."
+  },
+  {
+   "field": "parts",
+   "id": "s-5376d60a85",
+   "sources": [
+    {
+     "quote": "[6] Corner Trims, [3] back verticals, [2] door trims (front and garage)",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The trim count for the garage deck is 6 corner trims, 3 back verticals and 2 door trims."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-65dbe3d64f",
+   "sources": [
+    {
+     "quote": "Drain side trim inserted ½” into corner",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trim goes in 1/2 inch at the corner on the drain side."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1313a06d64",
+   "sources": [
+    {
+     "quote": "leave 1/16” gap under trim at corners so corner trim flange can be insterter under stained trim",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 1/16 inch gap is left under stained trim at corners so the corner trim flange can slide under it."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7e439ff4ff",
+   "sources": [
+    {
+     "quote": "Front flange extends 6.25” to each side.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage door trim front flange extends 6.25 inches to each side."
+  },
+  {
+   "field": "sequence",
+   "id": "s-d87b5052c9",
+   "sources": [
+    {
+     "quote": "Measure on door to verify dimensions below",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Front door trim correction: measure the door, cut boards, paint, build the two side assemblies, mount them, then build and mount the top."
+  },
+  {
+   "field": "joints",
+   "id": "s-0e8ff4e3aa",
+   "sources": [
+    {
+     "quote": "Use some deck screws with hole predrill for durability",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Door trim side assemblies are finish nailed from the back and add predrilled deck screws for durability."
+  },
+  {
+   "field": "joints",
+   "id": "s-f0b82dbc7f",
+   "sources": [
+    {
+     "quote": "Mount top assembly - framing nails into house, deck screw + predrill on top",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Door trim assemblies mount to the house with siding or framing nails; the top assembly uses framing nails plus a predrilled deck screw on top."
+  },
+  {
+   "field": "materials",
+   "id": "s-0a8faeb946",
+   "sources": [
+    {
+     "quote": "LP 1x4 - 80’8”+103’+37’2-½” ~221’ - 13.8 sticks of 16’",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Window and door trim in LP 1x4 totals about 221 feet, or 13.8 sticks of 16 feet."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-6adc35703f",
+   "sources": [
+    {
+     "quote": "Green door trim is temporary - fixed after door aperture flashing and door installation",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Green door trim is temporary and is fixed after door aperture flashing and door installation."
+  }
+ ],
+ "title": "Exterior Trim",
+ "updated": "2026-12-20T21:02:09+00:00"
+}

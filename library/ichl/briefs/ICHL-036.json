@@ -1,0 +1,276 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-036",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-0f4826bd36",
+    "s-884600fc32",
+    "s-aa357158ea"
+   ],
+   "field": "dimensions",
+   "id": "q-c84fc0a728",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Water holes are described as 1 inch with a 1.5 inch hole through beadboard, as a 2 inch hole with half an inch of tolerance each way, and as the PVC hole drilled a quarter inch larger. Which hole sizes do we use?",
+   "state": "open",
+   "why": "The jig and drill list need one size."
+  },
+  {
+   "about": [
+    "s-7390fa1ad2"
+   ],
+   "field": "sequence",
+   "id": "q-6eb5452ff3",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The deck says the quad module route is simpler but needs a frozen design, while the non-quad route is a bottleneck. Which route do we document?",
+   "state": "open",
+   "why": "The build order is different for each."
+  },
+  {
+   "about": [
+    "s-b07312f8cd"
+   ],
+   "field": "parts",
+   "id": "q-9a6a50ead2",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The utility wall closure lists five boxes and heater blocking heights. What is the complete list of boxes and their heights above the floor?",
+   "state": "open",
+   "why": "Only some heights are given."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-622ae9165b",
+   "sources": [
+    {
+     "quote": "Integration system / coordination object. Scope: Defines how the utility wall combines framing, plumbing, electrical, fixtures, cabinetry, and service access into one coordinated zone. Boundary: excludes the full detailed schema of each constituent subsystem when it can be referenced independently.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Integration system / coordination object. Scope: Defines how the utility wall combines framing, plumbing, electrical, fixtures, cabinetry, and service access into one coordinated zone. Boundary: excludes the full detailed schema of each constituent subsystem when it can be referenced independently."
+  },
+  {
+   "field": "best_source",
+   "id": "s-e91c90a1a1",
+   "sources": [
+    {
+     "quote": "Main build order steps",
+     "sha256": "2eed2d1298f2d5a29636214bf8441fb41752751e1bcb71276b5e0c88b57190eb",
+     "title": "Utility Wall Integration",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Wall_Integration"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Utility Wall Integration page links the main build order steps and the utility wall interface design slides."
+  },
+  {
+   "field": "best_source",
+   "id": "s-40270de900",
+   "sources": [
+    {
+     "quote": "Install logic - water and plumbing - with design-for-tolerancing",
+     "sha256": "2eed2d1298f2d5a29636214bf8441fb41752751e1bcb71276b5e0c88b57190eb",
+     "title": "Utility Wall Integration",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Wall_Integration"
+    }
+   ],
+   "status": "sourced",
+   "text": "The page also links an install logic slide for water and plumbing with design-for-tolerancing."
+  },
+  {
+   "field": "parts",
+   "id": "s-b07312f8cd",
+   "sources": [
+    {
+     "quote": "Add components. 5 boxes:\nAccess panel - between 39” and 53”",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The utility wall closure has five boxes, among them an access panel between 39 and 53 inches."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e5a462e0f9",
+   "sources": [
+    {
+     "quote": "Frame Front Wall + blocking\nTransfer magnet locators to front wall\nAdd Beadboard\nRoute boxes",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The utility wall is framed on the double wall's north wall first, then the magnet locators transfer to the front wall before beadboard."
+  },
+  {
+   "field": "sequence",
+   "id": "s-744b16855f",
+   "sources": [
+    {
+     "quote": "Install one horizontal connecting member to bond 2 walls together",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The utility wall closure begins with one horizontal connecting member bonding the two walls together."
+  },
+  {
+   "field": "checks",
+   "id": "s-3a8077debf",
+   "sources": [
+    {
+     "quote": "Validate - no wires or water <1.5” from framing surface",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The final QC checks that no wires or water lines are within 1.5 inches of the framing surface."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a5c2abee5a",
+   "sources": [
+    {
+     "quote": "Center of heater 49” from wall",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The heater center is 49 inches from the wall."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-5840b8d034",
+   "sources": [
+    {
+     "quote": "Water lines are the only complication for blocking - pipe goes though blocking, but only one wall is installed at a time, and precise holes have to be drilled",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water lines are the only complication for blocking because only one wall is installed at a time and precise holes must be drilled."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-36d8cf4e21",
+   "sources": [
+    {
+     "quote": "Make sure there are no nails sticking out anywhere close to the tubing.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Check there are no nails sticking out near the tubing so it can be pulled without binding."
+  },
+  {
+   "field": "tools",
+   "id": "s-35f8931d8a",
+   "sources": [
+    {
+     "quote": "Time savings - There may be 30 boxes. Each takes 2 minutes to route.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "About 30 boxes at 2 minutes each to route makes about 2 hours of routing after locating."
+  },
+  {
+   "field": "why",
+   "id": "s-7390fa1ad2",
+   "sources": [
+    {
+     "quote": "Challenge: only a fully tested and frozen design can be digitized to the point of quad module build.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Only a fully tested and frozen design can be digitized to the point of a quad module build."
+  },
+  {
+   "field": "tools",
+   "id": "s-f559a78b37",
+   "sources": [
+    {
+     "quote": "Tape magnet to card stock or ⅛” material",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Magnetic location uses a magnet taped to card stock or 1/8 inch material at the box position."
+  },
+  {
+   "field": "parts",
+   "id": "s-0f4826bd36",
+   "sources": [
+    {
+     "quote": "1.5” hole through beadboard centered right above magnet.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water penetrations through beadboard use a 1.5 inch hole centered above the magnet."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-884600fc32",
+   "sources": [
+    {
+     "quote": "Drill 2” hole for water - giving us about ½” tolerance each way.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another slide drills a 2 inch hole for water, giving about half an inch of tolerance each way."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-aa357158ea",
+   "sources": [
+    {
+     "quote": "1” hole at ~14 degree angle - angle helps with the feed",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A third slide drills the water hole at about 14 degrees with a 1 inch hole."
+  }
+ ],
+ "title": "Utility Wall Integration",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

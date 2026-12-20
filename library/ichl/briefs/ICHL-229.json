@@ -1,0 +1,192 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-229",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-27f876e147",
+    "s-e7feb23554"
+   ],
+   "field": "parts",
+   "id": "q-171273b6a9",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Does the minitank need an expansion tank, and what size?",
+   "state": "open",
+   "why": "One slide says it is only recommended; another says the Bosch 3000T requires a half-gallon on the cold side."
+  },
+  {
+   "about": [
+    "s-03d3ee0975",
+    "s-41748ec1d4"
+   ],
+   "field": "joints",
+   "id": "q-51f7f0f36e",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the minitank hard wired or plugged into the GFCI outlet?",
+   "state": "open",
+   "why": "The ES8 manual requires hardwiring, but another slide shows a GFCI outlet for heater 1."
+  },
+  {
+   "about": [
+    "s-036e910934"
+   ],
+   "field": "variants",
+   "id": "q-1f557eccf0",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the minitank the 7 gallon Bosch ES8, or the 8 gallon unit named in the eco strategy slide?",
+   "state": "open",
+   "why": "The Bosch ES8 is listed at 7 gallons, while the eco strategy slide says 8 gallon."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-6be19121e8",
+   "sources": [
+    {
+     "quote": "Water-heating equipment. Scope: Defines minitank water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water-heating equipment. Scope: Defines minitank water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration."
+  },
+  {
+   "field": "best_source",
+   "id": "s-f14c08006b",
+   "sources": [
+    {
+     "quote": "*Draining [https://docs.google.com/presentation",
+     "sha256": "57b5cb8c43329b1b5baadfa1e3df058ed48fad9d09e4a26e88a84ce38080e71c",
+     "title": "Iconic Minitank Water Heater",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Minitank_Water_Heater"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links only a Draining slide in Build 8."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-6c83eebe77",
+   "sources": [
+    {
+     "quote": "draining minitank heater results in 1.5 quarts remaining at bottom bung level. Freeze hazard. Tilting down solves this.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Draining the minitank leaves about 1.5 quarts at the bottom bung, which is a freeze hazard."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-6f0b54b39c",
+   "sources": [
+    {
+     "quote": "Leave bottom bung of heater pointing down, so that it can drain more fully",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Leave the bottom bung pointing down so the tank drains more fully."
+  },
+  {
+   "field": "sequence",
+   "id": "s-2fd7b6ee8f",
+   "sources": [
+    {
+     "quote": "Blow in the reverse direction because that works with gravity: blow in through the hot side",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "To drain, blow air in through the hot side and open a cold faucet."
+  },
+  {
+   "field": "parts",
+   "id": "s-27f876e147",
+   "sources": [
+    {
+     "quote": "Expansion tank not needed, but it is recommended for the minitank.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Expansion tank is recommended for the minitank but not required for tankless."
+  },
+  {
+   "field": "parts",
+   "id": "s-e7feb23554",
+   "sources": [
+    {
+     "quote": "Bosch 3000T minitank actually requires expansion tank. Use ½ gal on cold side.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Bosch 3000T minitank requires a 1/2 gallon expansion tank on the cold side."
+  },
+  {
+   "field": "joints",
+   "id": "s-03d3ee0975",
+   "sources": [
+    {
+     "quote": "ES8 Manual - req. hardwire",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Bosch ES8 manual requires the unit to be hard wired."
+  },
+  {
+   "field": "joints",
+   "id": "s-41748ec1d4",
+   "sources": [
+    {
+     "quote": "H1 -12/2 wire. GFCI outlet. LED Strip plugged in to second outlet",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Heater 1 is on a 12/2 GFCI outlet with an LED strip plugged into the second outlet."
+  },
+  {
+   "field": "variants",
+   "id": "s-036e910934",
+   "sources": [
+    {
+     "quote": "Bosch 7 gal - $209",
+     "sha256": "c9d835638cbee7612a371685a52b8902af9053b3d6d3fa448d74c29765438e9c",
+     "title": "Tankless Electric Water Heater",
+     "url": "https://wiki.opensourceecology.org/wiki/Tankless_Electric_Water_Heater"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Bosch 7 gallon minitank is listed at $209."
+  }
+ ],
+ "title": "Minitank Water Heater",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

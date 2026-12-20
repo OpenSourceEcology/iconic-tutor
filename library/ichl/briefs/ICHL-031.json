@@ -1,0 +1,304 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-031",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a1cbac5e14",
+    "s-5c7155c2e8"
+   ],
+   "field": "parts",
+   "id": "q-b59565be20",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide prices 51 spanning trusses of 32 ft, and another lists 85 trusses of 24 ft with 53 still needed. Which truss length and count does the 48 by 160 hangar use?",
+   "state": "open",
+   "why": "The cut list and truss module depend on it."
+  },
+  {
+   "about": [
+    "s-80e1e1b32a"
+   ],
+   "field": "checks",
+   "id": "q-520cd31233",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The tie-down check says at least 1200 lb per truss along an entire 60 ft truss, but the hangar trusses are 24 or 32 ft. Is that 60 ft figure from an older building?",
+   "state": "open",
+   "why": "The check would otherwise be written against the wrong span."
+  },
+  {
+   "about": [
+    "s-6fcd829109",
+    "s-a44cd2317a"
+   ],
+   "field": "dimensions",
+   "id": "q-a88e16fa88",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The cheatsheet says to add 10 ft walls on the shop-built bases, but the wall module jig builds 14 ft modules. What height is each wall in the hangar, and where does each go?",
+   "state": "open",
+   "why": "Both heights appear and neither slide says where it is used."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-f4e2be9249",
+   "sources": [
+    {
+     "quote": "Building-scale structure / reference assembly. Scope: Represents the Iconic Hangar as a larger structural assembly built from reusable framing principles. Boundary: excludes production-house-only details that are not shared with or applicable to the hangar.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Building-scale structure / reference assembly. Scope: Represents the Iconic Hangar as a larger structural assembly built from reusable framing principles. Boundary: excludes production-house-only details that are not shared with or applicable to the hangar."
+  },
+  {
+   "field": "what",
+   "id": "s-335a74a861",
+   "sources": [
+    {
+     "quote": "Building layout retained from the native side-bays plan: 48×160ft, center32×160ft, twenty8×16ft side bays.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hangar is a 48 by 160 ft building made of a 32 by 160 ft center with twenty 8 by 16 ft side bays."
+  },
+  {
+   "field": "best_source",
+   "id": "s-aabac0cf25",
+   "sources": [
+    {
+     "quote": "Hangar tilt-up construction",
+     "sha256": "77ef176bac5a545ffa4a022b90e83d2afcde56228be08d888dc8a6f23fc3a2b3",
+     "title": "Iconic Hangar",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Hangar"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Iconic Hangar wiki page is a list of slide links in the Build Cheatsheets deck, including hangar tilt-up construction."
+  },
+  {
+   "field": "variants",
+   "id": "s-876dad0a39",
+   "sources": [
+    {
+     "quote": "Hangar scalability - can be exended lengthwise. Parallel modules can exist.",
+     "sha256": "77ef176bac5a545ffa4a022b90e83d2afcde56228be08d888dc8a6f23fc3a2b3",
+     "title": "Iconic Hangar",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Hangar"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hangar can be extended lengthwise and parallel modules can exist."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-7c3ebe650c",
+   "sources": [
+    {
+     "quote": "Foundation is of a [[Stabilized Subgrade]] type",
+     "sha256": "77ef176bac5a545ffa4a022b90e83d2afcde56228be08d888dc8a6f23fc3a2b3",
+     "title": "Iconic Hangar",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Hangar"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hangar foundation is a Stabilized Subgrade type."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6fcd829109",
+   "sources": [
+    {
+     "quote": "Build 8x16 bases, trusses, walls 10’ in shop\nInstall bases on ground, fix with augers all way down to ground\nAdd 10’walls\nSpan 32’ Trusses",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The build cheatsheet starts with 8x16 bases, trusses and walls built in the shop, then bases are augered to the ground and the 32 ft trusses are spanned."
+  },
+  {
+   "field": "tools",
+   "id": "s-5e861e856d",
+   "sources": [
+    {
+     "quote": "Basic advantage: telehandler with 42’ boom - tilts up to 6600 lb into place. 6600 lb is 39 wall modules of 170 lb",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A telehandler with a 42 ft boom tilts up to 6600 lb of wall into place, which is 39 wall modules of 170 lb."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a63129befb",
+   "sources": [
+    {
+     "quote": "Attach cross modules at a Tee orientation. [3] 3” screws + nail off",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tilt-up sections are assembled with cross modules attached in a tee orientation using three 3 inch screws and nails."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-9ca1ec61aa",
+   "sources": [
+    {
+     "quote": "Pokayoke blocking must be used to facilitate location",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Poka-yoke location blocking is used so tilt-up sections land in the right place."
+  },
+  {
+   "field": "tools",
+   "id": "s-ca4dbd0103",
+   "sources": [
+    {
+     "quote": "Lay 6 members - 5 minutes.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the hangar wall module jig, laying out the 6 members takes a single person 5 minutes."
+  },
+  {
+   "field": "joints",
+   "id": "s-a44cd2317a",
+   "sources": [
+    {
+     "quote": "Nail all ends rapid fire with [3] 3” nails each",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the hangar wall module jig, ends are nailed with three 3 inch nails each."
+  },
+  {
+   "field": "joints",
+   "id": "s-e7aa213392",
+   "sources": [
+    {
+     "quote": "Nail off with 2-⅜” nails with 6” schedule on edges and 12” in the field",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "OSB on the hangar wall module is nailed with 2-3/8 inch nails at a 6 inch schedule on edges and 12 inch in the field."
+  },
+  {
+   "field": "function",
+   "id": "s-a5d36a314e",
+   "sources": [
+    {
+     "quote": "Conclusion: no gaps more than 5 feet long under wall.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wall bottoms must have ground contact with no gap longer than 5 feet under a wall."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-bf5ca2d163",
+   "sources": [
+    {
+     "quote": "Shims can be inserted any time prior to roof loading (50 psf)",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Gaps under walls are filled with treated ply shims, which can go in any time before roof loading."
+  },
+  {
+   "field": "parameters",
+   "id": "s-7e906863b1",
+   "sources": [
+    {
+     "quote": "Concept: hangar has 2 rows. Each row is level. Both don’t have to be on the same plane.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hangar is built as two rows that are each level but need not be on the same plane."
+  },
+  {
+   "field": "checks",
+   "id": "s-80e1e1b32a",
+   "sources": [
+    {
+     "quote": "Check # screws  on top plate per truss. Minimum for is 1200 lb per truss along entire 60’ truss - 12 screws, 24  nails.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each truss needs at least 1200 lb of tie-down on the top plate, given as 12 screws and 24 nails."
+  },
+  {
+   "field": "materials",
+   "id": "s-a1cbac5e14",
+   "sources": [
+    {
+     "quote": "Spanning Truss (32’ long, 2’ OC) - $410 x51= $20910",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Spanning trusses are 32 ft long at 2 ft on center, priced at $410 each for 51 trusses."
+  },
+  {
+   "field": "parts",
+   "id": "s-5c7155c2e8",
+   "sources": [
+    {
+     "quote": "[85] Trusses - 24' - NEED 53",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another slide lists 85 trusses of 24 ft and says 53 are needed."
+  }
+ ],
+ "title": "Hangar",
+ "updated": "2026-12-20T21:02:05+00:00"
+}

@@ -1,0 +1,176 @@
+{
+ "family": "family:electrical-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-103",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-171aed1759",
+    "s-4d95c83fc4"
+   ],
+   "field": "parts",
+   "id": "q-824e348f1f",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the minitank circuit 15A on 14/2, or 20A on 12/3?",
+   "state": "open",
+   "why": "SEH4 deck says 15A, Build 7 says 20A 12/3."
+  },
+  {
+   "about": [
+    "s-d32047d447",
+    "s-91f66a10e6"
+   ],
+   "field": "parts",
+   "id": "q-fb4c3d7259",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the on-demand water heater feed 60A or 70A?",
+   "state": "open",
+   "why": "Build 3 shows 60A and Build 5 shows 70A."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-79c3af7995",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many inches of heater wire stay sticking out of the wall?",
+   "state": "open",
+   "why": "The slide leaves the length blank."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-8c4d4fa3a6",
+   "sources": [
+    {
+     "quote": "Electrical branch-circuit set. Scope: Defines dedicated circuit requirements and routing/termination for water-heating equipment. Boundary: excludes plumbing connections and water-heater internals.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical branch-circuit set. Scope: Defines dedicated circuit requirements and routing/termination for water-heating equipment. Boundary: excludes plumbing connections and water-heater internals."
+  },
+  {
+   "field": "parts",
+   "id": "s-53a21dde9b",
+   "sources": [
+    {
+     "quote": "On-Demand Heater, 6/2 feeds from source.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The on-demand heater is fed by a 6/2 from the source."
+  },
+  {
+   "field": "parts",
+   "id": "s-e8d9598316",
+   "sources": [
+    {
+     "quote": "Minitank - there is no 20A power cords and appliance wire is expensive. Hardwiring is easier.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The minitank heater is hardwired because there are no 20A power cords."
+  },
+  {
+   "field": "parts",
+   "id": "s-171aed1759",
+   "sources": [
+    {
+     "quote": "Minitank Heater - 120V 20A",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The utility wall deck lists the minitank heater as 120V 20A."
+  },
+  {
+   "field": "parts",
+   "id": "s-4d95c83fc4",
+   "sources": [
+    {
+     "quote": "15A. Bosch Minitank Heater. Dedicated. GFCI at outlet",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH 4 deck lists the Bosch Minitank heater as a dedicated 15A circuit."
+  },
+  {
+   "field": "parts",
+   "id": "s-d32047d447",
+   "sources": [
+    {
+     "quote": "70A breaker - fed later after Transfer Switch (TS) mounting; pass-through TS",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The water heater breaker is 70A, fed after the transfer switch is mounted."
+  },
+  {
+   "field": "parts",
+   "id": "s-91f66a10e6",
+   "sources": [
+    {
+     "quote": "60A feed to water heater",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 3 deck lists a 60A feed to the water heater."
+  },
+  {
+   "field": "joints",
+   "id": "s-b75d80728c",
+   "sources": [
+    {
+     "quote": "Wire hole through wall allows simple wiring using built-in junction box of the heater",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wire passes through a hole in the wall and into the heater junction clamp."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-4b45d0087b",
+   "sources": [
+    {
+     "quote": "Water Heater 2: 27” to 42” from ceiling",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water Heater 2 sits 27 to 42 inches from the ceiling."
+  }
+ ],
+ "title": "Water Heater Circuits",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

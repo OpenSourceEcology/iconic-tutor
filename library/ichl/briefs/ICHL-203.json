@@ -1,0 +1,92 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-203",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-ad18de0c9b",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What profile and color is the strip at an exterior door, and is it the same part as the interior end cap?",
+   "state": "open",
+   "why": "The sources name an end cap and a door termination but no product."
+  },
+  {
+   "about": [
+    "s-d2b55903c7"
+   ],
+   "field": "joints",
+   "id": "q-2e44c2caae",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Do we still fasten the strip to the slab with deck screws into concrete, or with tapcons or glue?",
+   "state": "open",
+   "why": "Only one slide mentions it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b9f9370289",
+   "sources": [
+    {
+     "quote": "Flooring transition component. Scope: Defines exterior door termination strip profile, location, anchorage, and joint between adjacent floor/door/stair finish conditions. Boundary: excludes the finish-floor fields and underlying structural floor.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flooring transition component. Scope: Defines exterior door termination strip profile, location, anchorage, and joint between adjacent floor/door/stair finish conditions. Boundary: excludes the finish-floor fields and underlying structural floor."
+  },
+  {
+   "field": "parts",
+   "id": "s-a678786526",
+   "sources": [
+    {
+     "quote": "Install endcaps to outside doors. Vinyl flooring end cap.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Outside doors get a vinyl flooring end cap."
+  },
+  {
+   "field": "joints",
+   "id": "s-d2b55903c7",
+   "sources": [
+    {
+     "quote": "Transition strip into concrete - deck screws into concrete",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A transition strip into concrete is fixed with deck screws into the concrete."
+  },
+  {
+   "field": "parts",
+   "id": "s-dc9be13428",
+   "sources": [
+    {
+     "quote": "Stair transition, door termination",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The accessory list pairs the stair transition with the door termination."
+  }
+ ],
+ "title": "Exterior Door Termination Strip",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

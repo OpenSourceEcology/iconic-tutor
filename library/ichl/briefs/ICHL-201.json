@@ -1,0 +1,134 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-201",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-ff2c62805e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The slides name a Schlage deadbolt but not how it is powered or whether it talks to anything. What does the lock run on, and does it connect to a network or hub?",
+   "state": "open",
+   "why": "The module scope includes power and communication but the slides do not say."
+  },
+  {
+   "about": [
+    "s-9f0b15e016"
+   ],
+   "field": "parts",
+   "id": "q-5598967f11",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the Schlage FE595 still the lock we install on the front door?",
+   "state": "open",
+   "why": "It is named in the Build 6 slide only."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-fc730b3b20",
+   "sources": [
+    {
+     "quote": "Access-control hardware/system. Scope: Defines electronic/keyless lock equipment, mounting, power/communication as applicable, and door interface. Boundary: excludes the door assembly and broader security/network system beyond required connections.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Access-control hardware/system. Scope: Defines electronic/keyless lock equipment, mounting, power/communication as applicable, and door interface. Boundary: excludes the door assembly and broader security/network system beyond required connections."
+  },
+  {
+   "field": "best_source",
+   "id": "s-dc8c8ac3e5",
+   "sources": [
+    {
+     "quote": "*Keyless entry part selection [",
+     "sha256": "b91132745ae2d37f3864baed0776e158e0adc27cdbe50ad12df76d22a58fdc3a",
+     "title": "Keyless Entry",
+     "url": "https://wiki.opensourceecology.org/wiki/Keyless_Entry"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Keyless Entry wiki page points to a slide titled keyless entry part selection in the Build 6 deck."
+  },
+  {
+   "field": "best_source",
+   "id": "s-9f0b15e016",
+   "sources": [
+    {
+     "quote": "Schlage Installation manual. \nModel FE595 installation video.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The front door keyless entry slides in Build 6 use the Schlage installation manual and the Model FE595 installation video."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e6fd7ebf63",
+   "sources": [
+    {
+     "quote": "Feed wire thru designated hole in base plate",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The electronic deadbolt is installed after the door knob is taken off, and its wire goes through a designated hole in the base plate."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-99d5b833d9",
+   "sources": [
+    {
+     "quote": "Predrill to not split jamb",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Predrill so the door jamb does not split."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-48bc268367",
+   "sources": [
+    {
+     "quote": "Cutting head off a screw will lessen wood splitting",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cutting the head off a screw lessens wood splitting."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-42835c13ad",
+   "sources": [
+    {
+     "quote": "Bend out tab to prevent door rattling",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bend out the tab to stop the door rattling."
+  }
+ ],
+ "title": "Keyless Entry",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

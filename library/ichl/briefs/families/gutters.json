@@ -1,0 +1,72 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:gutters",
+ "members": [
+  "ICHL-071",
+  "ICHL-072",
+  "ICHL-073"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-96a4c62cba"
+   ],
+   "field": "parameters",
+   "id": "q-cd710ebc62",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the rule of 160 square feet of roof per square inch of downspout the one we size every gutter by, wood or vinyl?",
+   "state": "open",
+   "why": "It sets the downspout size for every gutter in the family."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-04b7c280f2",
+   "sources": [],
+   "status": "draft",
+   "text": "Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building."
+  },
+  {
+   "field": "boundary",
+   "id": "s-785ce924c6",
+   "sources": [],
+   "status": "draft",
+   "text": "These 3 modules are built the same way and share their answers: Large Gutter, Gutter, Gutter Downspout."
+  },
+  {
+   "field": "parameters",
+   "id": "s-96a4c62cba",
+   "sources": [
+    {
+     "quote": "Downspout Table: 160 sq ft of roof /sq in of downspout. 2.5” square downspout handles 1000 sf of roof",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A downspout is sized at 160 sq ft of roof per square inch of downspout; a 2.5 inch square downspout handles 1000 sf of roof."
+  },
+  {
+   "field": "drawing",
+   "id": "s-18ab27a674",
+   "sources": [
+    {
+     "quote": "Marcin will draw the Hangar roof edge, showing how the TPO fits into it and how the gutter attaches, before the crew starts that work.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A drawing of the Hangar roof edge, showing how the TPO fits into it and how the gutter attaches, is to be made before the crew starts the roof edge."
+  }
+ ],
+ "title": "Gutters and downspouts",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

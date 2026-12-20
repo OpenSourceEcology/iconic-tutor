@@ -1,0 +1,160 @@
+{
+ "family": "family:foundation-concrete",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-008",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-610a6f6756",
+    "s-4e34bcef98",
+    "s-fb83a02074"
+   ],
+   "field": "what",
+   "id": "q-3c3c12f3c3",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The design intent is the same cladding on the foundation base as the wall, especially metal siding, but SH4 used vinyl flashing under vinyl siding. Is the vinyl detail still current?",
+   "state": "open",
+   "why": "The sources document the SH4 vinyl detail only."
+  },
+  {
+   "about": [],
+   "field": "mistakes",
+   "id": "q-9eb9f243f8",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What was the SH4 base cover approach the wiki calls 'super lame', and what should be done instead?",
+   "state": "open",
+   "why": "The page gives no description of what went wrong."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-c579e97f39",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the slab-foundation version of this cover: how far above grade, and how is splash kept off the base?",
+   "state": "open",
+   "why": "Only the subgrade-style flashing is detailed."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0bef2cb0b4",
+   "sources": [
+    {
+     "quote": "Foundation-envelope component. Scope: Defines protection of the exposed foundation base and moisture management at the transition to the bottom of the exterior wall. Includes details for both stabilized subgrade and slab foundations; these differ by foundation type but are grouped here because they serve similar functions. The intended design uses the same cladding for foundation-base protection as for the exterior wall, greatly simplifying this detail, particularly with metal siding. Accommodates siding extending flush with the foundation base and includes measures to manage moisture and keep the base area clean from splash. Boundary: excludes the structural foundation and below-grade waterproofing not part of this cover.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation-envelope component. Scope: Defines protection of the exposed foundation base and moisture management at the transition to the bottom of the exterior wall. Includes details for both stabilized subgrade and slab foundations; these differ by foundation type but are grouped here because they serve similar functions. The intended design uses the same cladding for foundation-base protection as for the exterior wall, greatly simplifying this detail, particularly with metal siding. Accommodates siding extending flush with the foundation base and includes measures to manage moisture and keep the base area clean from splash. Boundary: excludes the structural foundation and below-grade waterproofing not part of this cover."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b124fca98f",
+   "sources": [
+    {
+     "quote": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Instructions",
+     "sha256": "1e2bc74f70029efef631fb4d9e876726f29ad4652962cdb11069df1c3ea4262a",
+     "title": "3.5 Foundation Base Cover",
+     "url": "https://wiki.opensourceecology.org/wiki/3.5_Foundation_Base_Cover"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Foundation Base Cover page points to the Seed Eco-Home 4 Build Instructions as its build doc."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-0fef5df0d2",
+   "sources": [
+    {
+     "quote": "This is super lame - do not do this as in SH4 again",
+     "sha256": "1e2bc74f70029efef631fb4d9e876726f29ad4652962cdb11069df1c3ea4262a",
+     "title": "3.5 Foundation Base Cover",
+     "url": "https://wiki.opensourceecology.org/wiki/3.5_Foundation_Base_Cover"
+    }
+   ],
+   "status": "sourced",
+   "text": "The base cover page warns not to repeat a pictured SH4 approach."
+  },
+  {
+   "field": "parts",
+   "id": "s-610a6f6756",
+   "sources": [
+    {
+     "quote": "16 foot lengths for convenience\n6” overlap",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation flashing is 16 foot lengths with 6 inch overlaps, riveted at corners."
+  },
+  {
+   "field": "parts",
+   "id": "s-4e34bcef98",
+   "sources": [
+    {
+     "quote": "Totals: need [10] 16’ pieces. Last one is 10’ long.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH4 flashing totals 10 pieces of 16 feet, with the last one 10 feet long."
+  },
+  {
+   "field": "joints",
+   "id": "s-fb83a02074",
+   "sources": [
+    {
+     "quote": "Ramset every 4 feet into foundation into a 3”x3” washer? 146 feet means 37 nails\nRamset 1” up from the bottom edge of vinyl.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flashing is Ramset every 4 feet into the foundation through a 3x3 inch washer, 1 inch up from the bottom edge of the vinyl."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0f342555a8",
+   "sources": [
+    {
+     "quote": "Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation base insulation, vinyl flashing and starter strip come before vinyl siding."
+  },
+  {
+   "field": "checks",
+   "id": "s-0786d10205",
+   "sources": [
+    {
+     "quote": "Requires +/- ⅛” on the foundation level.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The starter strip needs the foundation level to within plus or minus 1/8 inch, reached by grinding the sill plate."
+  }
+ ],
+ "title": "Foundation Base Cover",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

@@ -1,0 +1,106 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-028",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-92a681c18b"
+   ],
+   "field": "what",
+   "id": "q-b5dff4c9c3",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The wiki page calls quad modules wall modules with plumbing, electrical and penetrations included. Do we also mean four wall modules combined into one structural unit?",
+   "state": "open",
+   "why": "The Build 4 deck uses 'quad' only for a quad electrical box (60 cubic inch, 1 outlet), so it is unclear which meaning applies."
+  },
+  {
+   "about": [],
+   "field": "boundary",
+   "id": "q-ce06ab78f6",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which four modules make up a quad, and how are they joined?",
+   "state": "open",
+   "why": "Neither the page nor the decks name the four modules or the joint between them."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c83df2f3f1",
+   "sources": [
+    {
+     "quote": "Structural module family / assembly. Scope: Defines the four-module structural arrangement called a quad and the geometry needed to combine its constituent framing modules. Boundary: excludes the detailed design of each constituent wall/floor/roof module and nonstructural finishes.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural module family / assembly. Scope: Defines the four-module structural arrangement called a quad and the geometry needed to combine its constituent framing modules. Boundary: excludes the detailed design of each constituent wall/floor/roof module and nonstructural finishes."
+  },
+  {
+   "field": "what",
+   "id": "s-92a681c18b",
+   "sources": [
+    {
+     "quote": "House modules with mechanical, electrical, and plumbing included in addition to structural elements.",
+     "sha256": "201da7515ae864acc88a20e8f81cc6c8ed46c702a4a4641915937545e2ac6dd8",
+     "title": "Quad Modules",
+     "url": "https://wiki.opensourceecology.org/wiki/Quad_Modules"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page describes quad modules as house modules that include mechanical, electrical and plumbing as well as structure, and also penetrations."
+  },
+  {
+   "field": "best_source",
+   "id": "s-607f6f37ae",
+   "sources": [
+    {
+     "quote": "How to generate electrical box blueprints for quad modules",
+     "sha256": "201da7515ae864acc88a20e8f81cc6c8ed46c702a4a4641915937545e2ac6dd8",
+     "title": "Quad Modules",
+     "url": "https://wiki.opensourceecology.org/wiki/Quad_Modules"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Quad Modules page links to a slide on how to generate electrical box blueprints for quad modules in the Build 4 deck."
+  },
+  {
+   "field": "why",
+   "id": "s-5c896768f2",
+   "sources": [
+    {
+     "quote": "Interior Electrical wire through studs - never done unless can’t avoid it. We use the Utility Channel instead.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire is not routed through studs unless unavoidable; the utility channel is used instead."
+  },
+  {
+   "field": "why",
+   "id": "s-7f25cc532f",
+   "sources": [
+    {
+     "quote": "Strategy: eliminate penetrations whenever possible, prioritize notches over holes whenever possible.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Where wire must cross framing, the studs are notched rather than drilled, with protector plates."
+  }
+ ],
+ "title": "Quad Modules",
+ "updated": "2026-12-20T21:02:05+00:00"
+}

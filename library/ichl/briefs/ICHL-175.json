@@ -1,0 +1,460 @@
+{
+ "family": "family:drywall-and-interior-sheathing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-175",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e9368c9690",
+    "s-2fdd781e60"
+   ],
+   "field": "joints",
+   "id": "q-9e9cbba4a4",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The garage procedure uses a 2 inch 15 gauge nail for beadboard and a 2.5 inch for trim into drywall, and says the 2.5 inch nails did not seat fully. Which nail do we specify for beadboard and which for trim?",
+   "state": "open",
+   "why": "The fastener size drives the bill of materials and install time."
+  },
+  {
+   "about": [
+    "s-a66c742da4",
+    "s-74f30a0195"
+   ],
+   "field": "joints",
+   "id": "q-07fb0d1709",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The wiki says screws are typically not mentioned for beadboard, but the ceiling slides screw the trim at its midpoint. Do we nail beadboard and screw only the trim?",
+   "state": "open",
+   "why": "It sets the fastener list for panels versus trim."
+  },
+  {
+   "about": [
+    "s-80f9f176e5"
+   ],
+   "field": "parts",
+   "id": "q-1fc0290f72",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the interior beadboard 3/8 inch plywood on every wall and ceiling, or does the garage use something else?",
+   "state": "open",
+   "why": "The source is a trim-attachment slide, not a parts list."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-186e5a4f5d",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The wiki asks how to handle 4x8 sheets against drywall backing and mentions premium quarter-round every 4 feet. What sheet size and seam treatment do we actually use on walls and ceilings?",
+   "state": "open",
+   "why": "The wiki leaves sheets versus planks open."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-49d2b979ff",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The garage deck gives both about 60 nails per panel and 15 to 17 nails on the left edge with 9 in the field. What is the real nail pattern per panel?",
+   "state": "open",
+   "why": "Nail count feeds the bill of materials and the field sheet."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-5fab1a070c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The ceiling trim covers gaps with no backing. What is the largest seam gap the trim may hide?",
+   "state": "open",
+   "why": "Only a 1/2 inch layout error and a 1.5 inch cut tolerance are stated."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-6fd59dd2e2",
+   "sources": [
+    {
+     "quote": "Interior finish cladding. Scope: Defines beadboard paneling, layout, attachment, edges, and transitions. Boundary: excludes underlying wall structure and other wall finishes.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior finish cladding. Scope: Defines beadboard paneling, layout, attachment, edges, and transitions. Boundary: excludes underlying wall structure and other wall finishes."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b645091a31",
+   "sources": [
+    {
+     "quote": "Garage wall beadboard - must also have drywall due to fire code",
+     "sha256": "b8c85891f88258e2f69a320824930dd3e647a269cf387088c987b3f10c481937",
+     "title": "Beadboard",
+     "url": "https://wiki.opensourceecology.org/wiki/Beadboard"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists a build-deck slide on garage wall beadboard that must also have drywall for fire code."
+  },
+  {
+   "field": "best_source",
+   "id": "s-044715615f",
+   "sources": [
+    {
+     "quote": "Ceiling beadboard and trim - [",
+     "sha256": "b8c85891f88258e2f69a320824930dd3e647a269cf387088c987b3f10c481937",
+     "title": "Beadboard",
+     "url": "https://wiki.opensourceecology.org/wiki/Beadboard"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to a slide on ceiling beadboard and trim in the Build 5 deck."
+  },
+  {
+   "field": "joints",
+   "id": "s-a66c742da4",
+   "sources": [
+    {
+     "quote": "Narrow crown staples hold well, or finish nails.",
+     "sha256": "b8c85891f88258e2f69a320824930dd3e647a269cf387088c987b3f10c481937",
+     "title": "Beadboard",
+     "url": "https://wiki.opensourceecology.org/wiki/Beadboard"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki recommends narrow crown staples or finish nails for fastening beadboard, and notes screws are typically not mentioned."
+  },
+  {
+   "field": "joints",
+   "id": "s-e9368c9690",
+   "sources": [
+    {
+     "quote": "2.5” 15 ga DA - for trim and beadboard into drywall\n2” 15 ga DA - for beadboard",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage beadboard into drywall is nailed with 2.5 inch 15 gauge DA nails for trim and beadboard, and 2 inch 15 gauge DA nails for beadboard."
+  },
+  {
+   "field": "joints",
+   "id": "s-e4335a0659",
+   "sources": [
+    {
+     "quote": "60 nails for BB\n8 nails for trim",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage wall beadboard takes 60 nails per panel and 8 nails for trim."
+  },
+  {
+   "field": "joints",
+   "id": "s-74f30a0195",
+   "sources": [
+    {
+     "quote": "Trim. Screws at midpoint to suck trim into beadboard",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the ceiling, trim is screwed at its midpoint to pull the trim tight to the beadboard."
+  },
+  {
+   "field": "joints",
+   "id": "s-85044b2952",
+   "sources": [
+    {
+     "quote": "predrill trim, and regular 1.25” deck screws or interior star drive will work to suck in the beadboard. Need to spackle screw heads prior to painting.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For trim on beadboard, the trim is predrilled and fastened with regular 1.25 inch deck screws or interior star drive screws, and screw heads are spackled before painting."
+  },
+  {
+   "field": "parts",
+   "id": "s-0c51423a40",
+   "sources": [
+    {
+     "quote": "Beadboard Ceiling Main House: No Blocking - just trim\n\n\n\n\n\nLong trim\n19 pieces of small trim",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main house ceiling beadboard has no blocking and uses only trim, with 19 pieces of small trim."
+  },
+  {
+   "field": "parts",
+   "id": "s-80f9f176e5",
+   "sources": [
+    {
+     "quote": "Interior Plywood (⅜” Beadboard)",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior beadboard is 3/8 inch plywood."
+  },
+  {
+   "field": "parts",
+   "id": "s-83d6dd3cf5",
+   "sources": [
+    {
+     "quote": "Mid Wall Trim 1x3 white\nTop Wall Trim 1x2 white",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage beadboard trim set is 1x2 white top wall trim, 1x3 white mid wall trim, 1x2 white ceiling seam trim and 1x2 white corner trim."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-5bef74c552",
+   "sources": [
+    {
+     "quote": "For walls with channel, beadboard rests on top of the utility channel 0.5x1.5” trim",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "On walls with a utility channel, the beadboard rests on top of the 0.5x1.5 inch utility channel trim."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-46c1bdbead",
+   "sources": [
+    {
+     "quote": "Start BB even with Drywall at top",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard starts even with the drywall at the top on the interior stair wall."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b00f2b1729",
+   "sources": [
+    {
+     "quote": "2 studs: edge of Beadboard always ends up on double stud (except at corners)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "In garage walls the beadboard edge always lands on a double stud except at corners."
+  },
+  {
+   "field": "checks",
+   "id": "s-0cf3f800a9",
+   "sources": [
+    {
+     "quote": "If beadboard lines are off, they can’t be off too bad, such as ½”",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard lines can be off by about 1/2 inch at most."
+  },
+  {
+   "field": "checks",
+   "id": "s-a9de8cb435",
+   "sources": [
+    {
+     "quote": "Measure and cut top piece for house and back wall only. Tolerance is 1.5”, so this can be quick.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage top triangle pieces have a 1.5 inch height tolerance, so cutting them is quick."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-87fe09326e",
+   "sources": [
+    {
+     "quote": "All corner panels are cut down. Do not start a full sheet at corner - you’ll miss the stud.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Starting a full sheet at a garage corner misses the stud, so all corner panels are cut down."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-2fdd781e60",
+   "sources": [
+    {
+     "quote": "2.5” 15 ga DA finishing nails don’t go in 100%, needed to punch down 30-50% of them with a hammer. This effectively doubled the ceiling beadboard ins",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "2.5 inch 15 gauge DA finish nails did not go in fully, and 30-50% needed punching down, which roughly doubled ceiling beadboard install time compared with 2 inch nails."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-d7e94495ec",
+   "sources": [
+    {
+     "quote": "Re-marking takes longer because starting point must be measured",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Re-marking stud locations after drywall covers them takes longer and can compound errors, so panel edges are marked on the floor with tape at the framing stage."
+  },
+  {
+   "field": "sequence",
+   "id": "s-7aef85a8a3",
+   "sources": [
+    {
+     "quote": "Install UC part of beadboard later - after all wires are routed",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Install the beadboard on the main wall before the utility channel part, which goes on later after all wires are routed."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0dd6bd01b1",
+   "sources": [
+    {
+     "quote": "Move on to trim. Do top wall trim first - all 4 sides",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage ceiling and wall beadboard order: right wall first, then the top piece, then top wall trim, corner trim, mid wall trim and finally ceiling seam trim."
+  },
+  {
+   "field": "tools",
+   "id": "s-2f79d15f3e",
+   "sources": [
+    {
+     "quote": "Lay down ¾” spacer board. 4’ board. Not too long, move every time so it is easy to take out if pinched.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage beadboard panels are held off the floor with a 3/4 inch spacer board, 4 feet long, with a handle attached by finish nail."
+  },
+  {
+   "field": "tools",
+   "id": "s-a71062fa21",
+   "sources": [
+    {
+     "quote": "Plunge with router into the marked location",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard apertures for boxes are routed in place by plunging a router into the framing-guided mark, which saves carrying the sheet to a work table."
+  },
+  {
+   "field": "function",
+   "id": "s-97345da99a",
+   "sources": [
+    {
+     "quote": "No crack in drywall, crack in beadboard. Works for fire.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage wall beadboard sits over drywall for fire resistance, and a crack at the beadboard is covered by the drywall beneath."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-11d5e8b722",
+   "sources": [
+    {
+     "quote": "penetrations are done only after garage beadboard is installed (as we penetrate beadboard-drywall-OSB all at the same time)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Penetrations in the garage are made through beadboard, drywall and OSB at the same time, after the garage beadboard is installed."
+  },
+  {
+   "field": "why",
+   "id": "s-ebeba943ae",
+   "sources": [
+    {
+     "quote": "Drywall is the industry standard in the USA, but labor adds up",
+     "sha256": "b8c85891f88258e2f69a320824930dd3e647a269cf387088c987b3f10c481937",
+     "title": "Beadboard",
+     "url": "https://wiki.opensourceecology.org/wiki/Beadboard"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard can cost far less than drywall because drywall labor adds up."
+  },
+  {
+   "field": "why",
+   "id": "s-8695eeeea5",
+   "sources": [
+    {
+     "quote": "A much easier way to do this is to avoid cutting beadboard into strips, hang up the beadboard, then put strips on at the end",
+     "sha256": "b8c85891f88258e2f69a320824930dd3e647a269cf387088c987b3f10c481937",
+     "title": "Beadboard",
+     "url": "https://wiki.opensourceecology.org/wiki/Beadboard"
+    }
+   ],
+   "status": "sourced",
+   "text": "Between joists, it is easier to hang the beadboard whole and add strips at the end to simulate the joist look than to cut beadboard into strips."
+  }
+ ],
+ "title": "Beadboard",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

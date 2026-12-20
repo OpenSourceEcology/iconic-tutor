@@ -1,0 +1,160 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-064",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-431b25f176",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What expansion gap do we leave at walls and fixed objects for the vinyl plank?",
+   "state": "open",
+   "why": "The sources say to leave expansion room but never give a number."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-06e3a2e461",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What product is the plank: brand, thickness and plank width?",
+   "state": "open",
+   "why": "The bill of materials and cut layout need it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0e3583e685",
+   "sources": [
+    {
+     "quote": "Flooring installation process. Scope: Defines preparation, layout, cutting, joining, and placement of vinyl finish flooring. Boundary: excludes subfloor structure, other flooring materials, and transition details except at interfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flooring installation process. Scope: Defines preparation, layout, cutting, joining, and placement of vinyl finish flooring. Boundary: excludes subfloor structure, other flooring materials, and transition details except at interfaces."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6d3cbe8cbd",
+   "sources": [
+    {
+     "quote": "Number one priority is to establish the starting row and fix it securely (predrill + screwdown at hidden edge) so it doesn’t move.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fix the starting row first, predrilled and screwed at the hidden edge, so it does not move."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6306ea3b49",
+   "sources": [
+    {
+     "quote": "Row 2: Work full row at a time.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the first row, lay each following row as a full row at a time."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-71f8bdb6d7",
+   "sources": [
+    {
+     "quote": "Verify that las strip of hallway does not involve a sliver. It so happens the fit is exact for 6 strips.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the hallway, the last strip must not be a sliver; the fit comes out exact at 6 strips."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-bdcd3ea74c",
+   "sources": [
+    {
+     "quote": "Do not attempt to mark flooring for both doors (Bedroom 1 + 2) at the same, as this is too complicated and prone to rework.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Do not mark flooring for two bedroom doors at once; do one door at a time to avoid rework."
+  },
+  {
+   "field": "tools",
+   "id": "s-0754299ada",
+   "sources": [
+    {
+     "quote": "Use Clear Gorilla Glue, not original gorilla glue. Wood glue does not work on LVP.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Use Clear Gorilla Glue on vinyl plank; wood glue does not work."
+  },
+  {
+   "field": "checks",
+   "id": "s-73f2d3e4a3",
+   "sources": [
+    {
+     "quote": "Flatness of floor - ⅛” for 6’",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Floor flatness for vinyl plank is 1/8 inch over 6 feet."
+  },
+  {
+   "field": "cuts",
+   "id": "s-10e527ed32",
+   "sources": [
+    {
+     "quote": "Cut multiple pieces at a time. Do a ½, ⅓, ⅔.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cut several pieces at a time, using halves, thirds and two-thirds."
+  },
+  {
+   "field": "joints",
+   "id": "s-65c4ed3c1d",
+   "sources": [
+    {
+     "quote": "Take off tub edge from vinyl to give more expansion room - use shear.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Remove the vinyl edge at the tub with shears to give more expansion room."
+  }
+ ],
+ "title": "Vinyl Flooring Installation",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

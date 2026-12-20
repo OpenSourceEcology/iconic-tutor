@@ -1,0 +1,108 @@
+{
+ "family": "family:roof-membrane-and-edge",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-284",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-d53beeb1a2",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What termination bar do we buy and what fastener and spacing hold it?",
+   "state": "open",
+   "why": "The decks show the bar but not its size, fastener or spacing."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-1c8e3d2613",
+   "sources": [
+    {
+     "quote": "Roof waterproofing termination component. Scope: Defines mechanical termination bar fixing roof membrane at vertical/edge terminations, including fasteners and sealant interface. Boundary: excludes membrane field and supporting wall/curb structure.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof waterproofing termination component. Scope: Defines mechanical termination bar fixing roof membrane at vertical/edge terminations, including fasteners and sealant interface. Boundary: excludes membrane field and supporting wall/curb structure."
+  },
+  {
+   "field": "joints",
+   "id": "s-28b6732837",
+   "sources": [
+    {
+     "quote": "Use temporary termination bar or cap staples to hold EPDM on the sides, in its stretched position.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Front bar pinches the EPDM; side bar can be temporary (or cap staples) holding the stretched EPDM."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-f2e3c77376",
+   "sources": [
+    {
+     "quote": "Do not use water stop until final installation of trim.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water stop must not go over the temporary bar until the final trim is on."
+  },
+  {
+   "field": "joints",
+   "id": "s-73b5772954",
+   "sources": [
+    {
+     "quote": "Otherwise, keep termination bar as close to top as possible so no EPDM is exposed.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bar is kept as close to the top as possible so no EPDM is exposed."
+  },
+  {
+   "field": "materials",
+   "id": "s-a6d39cb9e0",
+   "sources": [
+    {
+     "quote": "20 ft total of termination bar",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "About 20 ft of termination bar was estimated for the garage gutter."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7b3910014a",
+   "sources": [
+    {
+     "quote": "termination bar starts at 5” below EPDM",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Termination bar starts 5 inches below the EPDM."
+  }
+ ],
+ "title": "Roof Membrane Termination Bar",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

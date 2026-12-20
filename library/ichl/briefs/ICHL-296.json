@@ -1,0 +1,204 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-296",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-d94539e61d",
+    "s-beb3350320"
+   ],
+   "field": "function",
+   "id": "q-df12bcaab5",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is half-inch drywall plus a steel garage door the adopted fire standard for the garage wall, or is it still marked as a code check?",
+   "state": "open",
+   "why": "The design guide note ends with the word Code and a question."
+  },
+  {
+   "about": [
+    "s-beb3350320",
+    "s-64573b2f64"
+   ],
+   "field": "parts",
+   "id": "q-a66c1c9ec6",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One slide says a 20 minute fire rated door and the guide says 16 gauge steel. Which garage door do we specify?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [],
+   "field": "function",
+   "id": "q-39f1b7ccd3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Apart from the garage wall and the stair routing, which other fire measures does the house have, such as firestops at penetrations or detector layout?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-ca03c81759",
+   "sources": [
+    {
+     "quote": "Code / safety system — needs OSE-specific confirmation. Scope: Defines building fire-resistance, separation, detection, or protection provisions represented in the housing library. Boundary: excludes generic fire-safety practice not documented or adopted for the specific OSE design.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Code / safety system — needs OSE-specific confirmation. Scope: Defines building fire-resistance, separation, detection, or protection provisions represented in the housing library. Boundary: excludes generic fire-safety practice not documented or adopted for the specific OSE design."
+  },
+  {
+   "field": "function",
+   "id": "s-d94539e61d",
+   "sources": [
+    {
+     "quote": "Wall must have ½” drywall or some fire proofing.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The design guide says the garage wall must have half-inch drywall or some fire proofing."
+  },
+  {
+   "field": "function",
+   "id": "s-5e2de203bf",
+   "sources": [
+    {
+     "quote": "Steel door or some form of fire-protective door must be used for garages, and walls should be flame resistant as a good practice.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garages need a steel or other fire-protective door, and walls should be flame resistant as good practice."
+  },
+  {
+   "field": "parts",
+   "id": "s-beb3350320",
+   "sources": [
+    {
+     "quote": "Fire proof doors are 16 ga steel. Fire resistant is 24 ga.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fire proof doors are 16 gauge steel and fire resistant doors are 24 gauge."
+  },
+  {
+   "field": "parts",
+   "id": "s-64573b2f64",
+   "sources": [
+    {
+     "quote": "20 minute fire rated door. Wire routed on top.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "A build slide lists a 20 minute fire rated door with the wire routed on top."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-8f3ac9976f",
+   "sources": [
+    {
+     "quote": "Needs drywall as firewall",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage house-side wall needs drywall as a firewall where the garage meets the house."
+  },
+  {
+   "field": "joints",
+   "id": "s-1a2ac45f64",
+   "sources": [
+    {
+     "quote": "½” drywall for fire rating",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Service cable passing through studs above the door relies on half-inch drywall for fire rating."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6147eec73c",
+   "sources": [
+    {
+     "quote": "Sheathing - firestop included",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sheathing is installed after penetrations, wiring and blocking, and the sheathing includes the firestop."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-219deacb2d",
+   "sources": [
+    {
+     "quote": "We route ¾” through beadboard to close fire pathway by inserting drywall into routed gap",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Under the stairs, the beadboard is routed so drywall can be inserted into the gap to close a fire pathway; this is hard to route and the drywall will not fit unless side beadboard is removed."
+  },
+  {
+   "field": "materials",
+   "id": "s-25252b7840",
+   "sources": [
+    {
+     "quote": "Sealants - caulking, mastic, fire sealant, mouseproofing",
+     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
+     "title": "Iconic CAD Housing Library",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fire sealant is among the sealants used on exterior and interior joints."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-621b2020ce",
+   "sources": [
+    {
+     "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Smoke alarm boxes are set 8 inches from the top and lights 12 inches from the top."
+  }
+ ],
+ "title": "Fire Protection",
+ "updated": "2026-12-20T21:02:21+00:00"
+}

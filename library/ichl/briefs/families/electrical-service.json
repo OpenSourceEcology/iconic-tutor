@@ -1,0 +1,220 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:electrical-service",
+ "members": [
+  "ICHL-012",
+  "ICHL-089",
+  "ICHL-090",
+  "ICHL-092",
+  "ICHL-093",
+  "ICHL-094",
+  "ICHL-100",
+  "ICHL-101",
+  "ICHL-102",
+  "ICHL-104",
+  "ICHL-293"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-41dc16697b"
+   ],
+   "field": "parameters",
+   "id": "q-28ae7315cd",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The separate meter-base ground rod comes from Ameren's rules. Is that required wherever we build, or does it change with the utility?",
+   "state": "open",
+   "why": "If it changes, the rod belongs under a utility option."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-5b854616bc",
+   "sources": [],
+   "status": "draft",
+   "text": "Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+  },
+  {
+   "field": "boundary",
+   "id": "s-27ec814ef7",
+   "sources": [],
+   "status": "draft",
+   "text": "These 11 modules are built the same way and share their answers: Ufer Ground, Electrical Service Entrance, Power Center Module, Power Meter Submodule, Main Breaker Panel Submodule, Power Center, Subpanel, Automatic Transfer Switch, Transfer Switch To Subpanel, Main Panel Through Tube, Ground Rod."
+  },
+  {
+   "field": "joints",
+   "id": "s-0f9f55fab2",
+   "sources": [
+    {
+     "quote": "Use antioxidant conductive paste. NEC does not require it, but it makes better contact.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Antioxidant conductive paste is used on the main connections, though code does not require it."
+  },
+  {
+   "field": "joints",
+   "id": "s-62362aaf0b",
+   "sources": [
+    {
+     "quote": "Torques correct: 375 in lb torque on neutrals in Meter Base + Panel",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Neutrals in the meter base and panel are torqued to 375 in lb."
+  },
+  {
+   "field": "joints",
+   "id": "s-cadfd90a4f",
+   "sources": [
+    {
+     "quote": "Hold neutral with channel locks or grips when tightening (375 in lb is a lot)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The neutral is held with channel locks while tightening."
+  },
+  {
+   "field": "joints",
+   "id": "s-60e0fc3220",
+   "sources": [
+    {
+     "quote": "Terminate stranded wire with ferrules",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stranded wire is terminated with ferrules."
+  },
+  {
+   "field": "why",
+   "id": "s-91f3e84048",
+   "sources": [
+    {
+     "quote": "Do not bond ground and neutral except for main panel.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ground and neutral are bonded only at the main panel."
+  },
+  {
+   "field": "why",
+   "id": "s-280c47ba6d",
+   "sources": [
+    {
+     "quote": "Bonding occurs at this panel to allow all faults to run through the neutral wire.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bonding at the main breaker panel lets all faults run through the neutral wire."
+  },
+  {
+   "field": "why",
+   "id": "s-b160c0b22a",
+   "sources": [
+    {
+     "quote": "Challenge: pre-wiring and fitting, such that box is mounted in minutes to a predesigned, pre-blocked, pre-apertured location",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Equipment is prewired so a box can mount in minutes at a pre-blocked, pre-apertured location."
+  },
+  {
+   "field": "why",
+   "id": "s-8a45cc287f",
+   "sources": [
+    {
+     "quote": "Anything subject to ‘rampant lawnmowers’ needs protection. Thus higher and underground connections are Sch. 40.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Above-ground and underground connections are Sch 40 because anything exposed to lawnmowers needs protection."
+  },
+  {
+   "field": "tools",
+   "id": "s-274542c89b",
+   "sources": [
+    {
+     "quote": "Mount main panel + meter box - 15 min",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mounting the main panel and meter box takes about 15 minutes."
+  },
+  {
+   "field": "tools",
+   "id": "s-24f0bbe339",
+   "sources": [
+    {
+     "quote": "Fish tape is used to run pull string through conduit",
+     "sha256": "d702a3b30d8738b9ad30801ed26a2ed2ce29c89745735c02bfb3693b34dcb8c8",
+     "title": "18 Power Center",
+     "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fish tape is used to run pull string through conduit."
+  },
+  {
+   "field": "parameters",
+   "id": "s-41dc16697b",
+   "sources": [
+    {
+     "quote": "Conclusion: some utilities run a ground wire from meter base to main power center. Ameren does not allow this below. They require a ground at the meter base.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Utilities differ on meter base grounding; Ameren requires a ground at the meter base and disallows a wire to the main power center."
+  },
+  {
+   "field": "cuts",
+   "id": "s-c057d908d9",
+   "sources": [
+    {
+     "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "PVC bell ends go over spigots, and spigots never go inside pipe."
+  }
+ ],
+ "title": "Electrical service, power center and grounding",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

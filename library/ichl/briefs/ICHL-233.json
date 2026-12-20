@@ -1,0 +1,111 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-233",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-64c6fae287",
+    "s-a29da9a17b"
+   ],
+   "field": "dimensions",
+   "id": "q-d50e761f84",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the refrigerator width, depth and height, and how much clearance on each side?",
+   "state": "open",
+   "why": "Shelves are set for fridges up to 6 feet but the chosen model's size is not given."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c32826fde5",
+   "sources": [
+    {
+     "quote": "Kitchen appliance. Scope: Defines refrigerator envelope, alcove clearances, door swing, power, optional water connection, ventilation, and service access. Boundary: excludes cabinetry beyond surrounding clearances and upstream utilities.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Kitchen appliance. Scope: Defines refrigerator envelope, alcove clearances, door swing, power, optional water connection, ventilation, and service access. Boundary: excludes cabinetry beyond surrounding clearances and upstream utilities."
+  },
+  {
+   "field": "materials",
+   "id": "s-9237a44207",
+   "sources": [
+    {
+     "quote": "criterion-reg-18-3-cu-ft-top-freezer-refrigerator",
+     "sha256": "6e7b1674ce0009da3eacc7a938bb6a4629db8f9ebe801a86dc2126b89f9887d3",
+     "title": "Refrigerator",
+     "url": "https://wiki.opensourceecology.org/wiki/Refrigerator"
+    }
+   ],
+   "status": "sourced",
+   "text": "The preferred refrigerator is an 18.3 cu ft top-freezer from Menards, with two Lowes options."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-64c6fae287",
+   "sources": [
+    {
+     "quote": "Measure height so first shelf is 72.25” - to fit 6’ fridges.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first shelf above the refrigerator is set at 72.25 inches to fit 6 foot fridges."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a29da9a17b",
+   "sources": [
+    {
+     "quote": "Full size fridge is 66”- 72” high",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A full-size fridge is 66 to 72 inches high."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-204a2abfd4",
+   "sources": [
+    {
+     "quote": "Tight fit of counter to refrigerator wall is obtained by making the wall movable with a Mount Flange that can be attached to back wall as needed",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The refrigerator wall is movable on a mount flange to get a tight fit against the counter."
+  },
+  {
+   "field": "parts",
+   "id": "s-0b7274e1ed",
+   "sources": [
+    {
+     "quote": "Refrigerator 15A",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The refrigerator is on its own 15A circuit."
+  }
+ ],
+ "title": "Refrigerator",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

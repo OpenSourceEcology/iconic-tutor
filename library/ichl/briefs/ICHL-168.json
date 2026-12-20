@@ -1,0 +1,246 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-168",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-15fef2b0ec",
+    "s-0da570ee06"
+   ],
+   "field": "variants",
+   "id": "q-4142fcf844",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The wiki says gravel is not durable and spreads, but a Build 4 slide quotes that gravel driveways can last a lifetime with maintenance. Which do we believe for the geogrid gravel surface?",
+   "state": "open",
+   "why": "It decides whether plain stabilized gravel is a valid variant."
+  },
+  {
+   "about": [],
+   "field": "variants",
+   "id": "q-06210128d0",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which surface do we build on the house: geogrid-filled gravel, pavers, or poured pervious concrete? The slides label several as 'DIY Pervious concrete'.",
+   "state": "open",
+   "why": "The geometry has to be generated for one or a few of these."
+  },
+  {
+   "about": [
+    "s-d4e944d037",
+    "s-d6566d7cb7"
+   ],
+   "field": "materials",
+   "id": "q-933b9c604f",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the TrueGrid price of $10/sf still current, and what does '60000 PDF strength' mean on the $5/SF grid?",
+   "state": "open",
+   "why": "The prices come from old sourcing notes and the strength unit is unclear."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-e0975c9c8c",
+   "sources": [
+    {
+     "quote": "Permeable hardscape assembly. Scope: Defines pervious walking/driving surface and supporting base that allows infiltration. Boundary: excludes impervious pavement, subsurface stormwater systems, and unrelated landscaping.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Permeable hardscape assembly. Scope: Defines pervious walking/driving surface and supporting base that allows infiltration. Boundary: excludes impervious pavement, subsurface stormwater systems, and unrelated landscaping."
+  },
+  {
+   "field": "what",
+   "id": "s-9949d50cac",
+   "sources": [
+    {
+     "quote": "Methods of paving ground that allow for water to pass through thus reducing and/or eliminating the need for rainwater runoff management",
+     "sha256": "f2df713ce7a8e061552adb8723d7109f172861931fa5115d1ec60bb732ef641d",
+     "title": "Permeable Paving",
+     "url": "https://wiki.opensourceecology.org/wiki/Permeable_Paving"
+    }
+   ],
+   "status": "sourced",
+   "text": "Permeable paving is ground paving that lets water pass through, reducing or removing the need for rainwater runoff management."
+  },
+  {
+   "field": "variants",
+   "id": "s-15fef2b0ec",
+   "sources": [
+    {
+     "quote": "The simplest yet also not durable, and tends to spread over time",
+     "sha256": "f2df713ce7a8e061552adb8723d7109f172861931fa5115d1ec60bb732ef641d",
+     "title": "Permeable Paving",
+     "url": "https://wiki.opensourceecology.org/wiki/Permeable_Paving"
+    }
+   ],
+   "status": "sourced",
+   "text": "Loose gravel is the simplest permeable surface but is not durable and tends to spread over time."
+  },
+  {
+   "field": "variants",
+   "id": "s-eb67a519e1",
+   "sources": [
+    {
+     "quote": "Essentially little to no fine aggregate, thus lots of gaps, thus lots of permeability",
+     "sha256": "f2df713ce7a8e061552adb8723d7109f172861931fa5115d1ec60bb732ef641d",
+     "title": "Permeable Paving",
+     "url": "https://wiki.opensourceecology.org/wiki/Permeable_Paving"
+    }
+   ],
+   "status": "sourced",
+   "text": "Pervious concrete has little to no fine aggregate, which leaves gaps that give it permeability."
+  },
+  {
+   "field": "best_source",
+   "id": "s-3da6a03a06",
+   "sources": [
+    {
+     "quote": "Types of products available",
+     "sha256": "11b6818286d79290beed1f8072376ef46a5bde87d4edf3a005827d79c8190c82",
+     "title": "Pervious Pavement",
+     "url": "https://wiki.opensourceecology.org/wiki/Pervious_Pavement"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Pervious Pavement wiki page links to Build 4 slides on types of products available."
+  },
+  {
+   "field": "variants",
+   "id": "s-93efa45d4c",
+   "sources": [
+    {
+     "quote": "Any paver can be used to make pervious? Yes - ¼” gap Gator Spacer.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Any paver can be made pervious with a 1/4 inch gap spacer."
+  },
+  {
+   "field": "parts",
+   "id": "s-eb7121ac51",
+   "sources": [
+    {
+     "quote": "Geogrid 2” height\n                                  Screed layer 1.5” on top of 1” steel pipe\nBase correction (1.5”)\nDrain (open grade) base 4”)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The driveway-to-road section stacks geogrid 2 inches high, a 1.5 inch screed layer on 1 inch steel pipe, a 1.5 inch base correction and a 4 inch open-grade drain base."
+  },
+  {
+   "field": "sequence",
+   "id": "s-fea601d228",
+   "sources": [
+    {
+     "quote": "Excavate 10”  -with wide bucket or Bobcat\nAdd  7” road base A\nAdd sand for easy scree\nPavers are 3”\nCompact it",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "For the paver driveway: excavate 10 inches, add 7 inches of road base, add sand for easy screeding, set 3 inch pavers, compact."
+  },
+  {
+   "field": "materials",
+   "id": "s-0ef9179c57",
+   "sources": [
+    {
+     "quote": "Permeable base is advised for nonpermeable pavers",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A permeable base is advised under nonpermeable pavers."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-7893dad436",
+   "sources": [
+    {
+     "quote": "Compact and Smooth: once again the hard part.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Compacting and smoothing is called the hard part."
+  },
+  {
+   "field": "materials",
+   "id": "s-d4e944d037",
+   "sources": [
+    {
+     "quote": "Truegrid quote $10/sf",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A TrueGrid quote was $10/sf."
+  },
+  {
+   "field": "materials",
+   "id": "s-d6566d7cb7",
+   "sources": [
+    {
+     "quote": "$5/SF with 60000 PDF strength when empty",
+     "sha256": "11b6818286d79290beed1f8072376ef46a5bde87d4edf3a005827d79c8190c82",
+     "title": "Pervious Pavement",
+     "url": "https://wiki.opensourceecology.org/wiki/Pervious_Pavement"
+    }
+   ],
+   "status": "sourced",
+   "text": "A honeycomb plastic grid was found at $5/SF with a stated strength when empty."
+  },
+  {
+   "field": "variants",
+   "id": "s-06c4406d14",
+   "sources": [
+    {
+     "quote": "$1.25/SF for concrete block",
+     "sha256": "11b6818286d79290beed1f8072376ef46a5bde87d4edf3a005827d79c8190c82",
+     "title": "Pervious Pavement",
+     "url": "https://wiki.opensourceecology.org/wiki/Pervious_Pavement"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki sets aside concrete block turf pavers at $1.25/SF with the note NOT."
+  },
+  {
+   "field": "function",
+   "id": "s-0da570ee06",
+   "sources": [
+    {
+     "quote": "Design rationale: make curves, not straight\nUse Geogrid + sound edge strategy",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The driveway design rationale is curves rather than straight lines, with a geogrid and sound edge strategy."
+  }
+ ],
+ "title": "Pervious Pavement",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

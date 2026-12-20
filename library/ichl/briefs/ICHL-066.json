@@ -1,0 +1,124 @@
+{
+ "family": "family:foundation-concrete",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-066",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a6a57d402b"
+   ],
+   "field": "checks",
+   "id": "q-a5ba20f444",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What diagonal tolerance do we accept on the SH4 foundation before forms are built?",
+   "state": "open",
+   "why": "The sources give diagonal checks to verify but a tolerance only for the 16x32 walls."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b9e5d3b18c",
+   "sources": [
+    {
+     "quote": "Layout / validation process. Scope: Defines measurement and adjustment used to establish square foundation geometry from datums/diagonals. Boundary: excludes foundation excavation/pour and above-grade framing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Layout / validation process. Scope: Defines measurement and adjustment used to establish square foundation geometry from datums/diagonals. Boundary: excludes foundation excavation/pour and above-grade framing."
+  },
+  {
+   "field": "sequence",
+   "id": "s-83189a4d44",
+   "sources": [
+    {
+     "quote": "To get accurate corners, use diagonals.",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation corners are found with diagonals: draw an arc from a line between two points, and the right-angle length intersects in one point, which is the corner."
+  },
+  {
+   "field": "checks",
+   "id": "s-a6a57d402b",
+   "sources": [
+    {
+     "quote": "Once we are at [15], verify garage and main house diagonals.",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Verify the long diagonal at step 11, then the garage and main house diagonals at step 15, and redo from step 3 to correct mistakes."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-d7390cae6b",
+   "sources": [
+    {
+     "quote": "Corner stake at 64’4”\nMeasure 20’4” sweep hung at [4]",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The marking uses a 20 foot 4 inch sweep from one corner stake and a 64 foot 4 inch corner stake."
+  },
+  {
+   "field": "tools",
+   "id": "s-1f69bb3d87",
+   "sources": [
+    {
+     "quote": "Superstring = “string 12 inches  outside foundation” on rebar stake.",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A superstring is a string 12 inches outside the foundation on a rebar stake, and the corner stake sits at the outside of the insulation."
+  },
+  {
+   "field": "sequence",
+   "id": "s-08c6ed0dff",
+   "sources": [
+    {
+     "quote": "Pythagorean theorem for 3 - 41.18’ = 41’ 2.2”",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "For a floor on blocks, the third corner is set by the Pythagorean theorem and the intersection of arcs, with 41 feet 2.2 inches as the diagonal."
+  },
+  {
+   "field": "checks",
+   "id": "s-124c89dbaf",
+   "sources": [
+    {
+     "quote": "measure that corners are within ½” of 16’ and 32’ and cross is within ½” of 35’9.3”and foundation height is within ½” of 9’.",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the 16x32 house, corners must be within 1/2 inch of 16 and 32 feet, the cross within 1/2 inch of 35 feet 9.3 inches, and foundation height within 1/2 inch of 9 feet."
+  }
+ ],
+ "title": "Foundation Squaring",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

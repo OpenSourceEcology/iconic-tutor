@@ -1,0 +1,218 @@
+{
+ "family": "family:drywall-and-interior-sheathing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-196",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-623f40124c",
+    "s-f7faaf81d7"
+   ],
+   "field": "parts",
+   "id": "q-6593539bb4",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One page says the channel is made of 1x2 material. The drywall slides say 1x2 and 1x6 lumber. What is the channel actually made from?",
+   "state": "open",
+   "why": "It sets the stock in the cut list."
+  },
+  {
+   "about": [
+    "s-8911f984cc",
+    "s-73aaa73b98"
+   ],
+   "field": "parts",
+   "id": "q-06e39edfd6",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The channel's top piece is called a half-inch by 1.5 inch trim in one deck and a 3/4 inch thick 1x2 in another. Which do we use?",
+   "state": "open",
+   "why": "It changes the top edge height of the channel."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-e0499a32db",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The channel bottom is at 9-1/8 inches and the beadboard bottom at 11-5/8 inches on one floor, while another slide says 13-1/8 inches. What is the finished height of the channel on each floor?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5f531ced0b",
+   "sources": [
+    {
+     "quote": "Interior service-access finish component. Scope: Defines removable/permanent cover that closes the utility channel while preserving required access. Boundary: excludes utilities inside the channel and the surrounding drywall system.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior service-access finish component. Scope: Defines removable/permanent cover that closes the utility channel while preserving required access. Boundary: excludes utilities inside the channel and the surrounding drywall system."
+  },
+  {
+   "field": "what",
+   "id": "s-e5ea3a973c",
+   "sources": [
+    {
+     "quote": "Ideally, the utility channel closure functions like an access panel for modifying electrical runs throughout the lifecycle of a house.",
+     "sha256": "f58625050bce5ca2491c496faeaa35c6b2799435b602348fc713ef30c48571f3",
+     "title": "Utility Channel Closure",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel_Closure"
+    }
+   ],
+   "status": "sourced",
+   "text": "The closure works like an access panel so electrical runs can be changed throughout the life of a house."
+  },
+  {
+   "field": "parts",
+   "id": "s-623f40124c",
+   "sources": [
+    {
+     "quote": "Monolithic shape of channel alows simple removal - the channel is made of 1x2 material.",
+     "sha256": "8fb78339fa93bffb78e7327915b9f22c43805de3dd8e4acfca5b767bc3a07f12",
+     "title": "Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "The channel is a single monolithic shape made of 1x2 material, which allows simple removal."
+  },
+  {
+   "field": "parts",
+   "id": "s-f7faaf81d7",
+   "sources": [
+    {
+     "quote": "Utility channel consists of 1x2 lumber and 1x6 lumber",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drywall slides list the channel as 1x2 and 1x6 lumber."
+  },
+  {
+   "field": "parts",
+   "id": "s-8911f984cc",
+   "sources": [
+    {
+     "quote": "For walls with channel, beadboard rests on top of the utility channel 0.5x1.5” trim",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the beadboard build the beadboard rests on top of the utility channel's 0.5x1.5 inch trim."
+  },
+  {
+   "field": "parts",
+   "id": "s-73aaa73b98",
+   "sources": [
+    {
+     "quote": "Utility Channel Upper Lath (¾” thick 1x2)",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The electrical deck lists the channel's upper lath as 3/4 inch thick 1x2."
+  },
+  {
+   "field": "joints",
+   "id": "s-0511a80444",
+   "sources": [
+    {
+     "quote": "a U-shaped utility channel that simply goes on as a last step, and is removable with trim screws. Joints may be caulked.",
+     "sha256": "8fb78339fa93bffb78e7327915b9f22c43805de3dd8e4acfca5b767bc3a07f12",
+     "title": "Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "The channel goes on last, is removable with trim screws, and its joints may be caulked."
+  },
+  {
+   "field": "boundary",
+   "id": "s-d5463da919",
+   "sources": [
+    {
+     "quote": "Trim at top and bottom doesn't exist - the utility channel is the final trim. It can be painted white.",
+     "sha256": "8fb78339fa93bffb78e7327915b9f22c43805de3dd8e4acfca5b767bc3a07f12",
+     "title": "Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "There is no separate trim at the top and bottom: the channel is the final trim, and it can be painted white."
+  },
+  {
+   "field": "variants",
+   "id": "s-69399dbf0e",
+   "sources": [
+    {
+     "quote": "Carport door utility channel is 3.5” wide and 3.5” deep",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The carport door channel is 3.5 inches wide and 3.5 inches deep."
+  },
+  {
+   "field": "variants",
+   "id": "s-39e66c55b7",
+   "sources": [
+    {
+     "quote": "Double door utility channel is wider and shallower than carport door: 5.5” wide, 2.5” deep.",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The double door channel is wider and shallower, 5.5 inches wide and 2.5 inches deep."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ece2c47205",
+   "sources": [
+    {
+     "quote": "9-⅛” magic number for bottom of channel - always\n11-⅝” for bottom of beadboard",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The channel's bottom is always at 9-1/8 inches, and the bottom of the beadboard is at 11-5/8 inches."
+  },
+  {
+   "field": "why",
+   "id": "s-bfb3eae513",
+   "sources": [
+    {
+     "quote": "Original notes - in a wall, a bottom chase, trimmed up.",
+     "sha256": "8fb78339fa93bffb78e7327915b9f22c43805de3dd8e4acfca5b767bc3a07f12",
+     "title": "Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "The original design was a chase at the bottom of the wall, trimmed up."
+  }
+ ],
+ "title": "Utility Channel Closure",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

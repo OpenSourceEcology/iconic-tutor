@@ -1,0 +1,90 @@
+{
+ "family": "family:finishing-processes",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-063",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "boundary",
+   "id": "q-f75898a9cd",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The only cleanup source we found is the pre-paint touchup slide, which is about dirt and sanding. Is there a debris and tool-reset routine between tasks that is not written down?",
+   "state": "open",
+   "why": "The module is about debris and work-area condition and the slides barely cover it."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-c3d3d224e4",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What does the work area have to look like before painting starts and after it ends?",
+   "state": "open",
+   "why": "No source gives the condition required between tasks."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-347f5a2ae8",
+   "sources": [
+    {
+     "quote": "Construction housekeeping process. Scope: Defines removal/sorting of debris, tool/material reset, and work-area condition required between or after tasks. Boundary: excludes demolition, final commissioning, and off-site waste-system design.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Construction housekeeping process. Scope: Defines removal/sorting of debris, tool/material reset, and work-area condition required between or after tasks. Boundary: excludes demolition, final commissioning, and off-site waste-system design."
+  },
+  {
+   "field": "best_source",
+   "id": "s-4fe4332067",
+   "sources": [
+    {
+     "quote": "Touchup - sanding, scraches, dirt, etc",
+     "sha256": "384147bd16559fda41a2c88ef7950a507063b78e317f4629510e5d987a71d44f",
+     "title": "Cleanup",
+     "url": "https://wiki.opensourceecology.org/wiki/Cleanup"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to a Build 7 slide on touchup: sanding, scratches and dirt."
+  },
+  {
+   "field": "sequence",
+   "id": "s-54d1dba3e2",
+   "sources": [
+    {
+     "quote": "=== Cleaning ===\n* [[Remove Construction Debris]]",
+     "sha256": "7ecd7ec3267e8588b45e65b411359bea6f79d4fb9a18d978e23e206672f34e15",
+     "title": "Final Touchup List",
+     "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
+    }
+   ],
+   "status": "sourced",
+   "text": "The final punch list has a Cleaning group that starts with removing construction debris."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e9dfdfc686",
+   "sources": [
+    {
+     "quote": "* [[Remove Protective Film]]\n* [[Remove Window Stickers]]",
+     "sha256": "7ecd7ec3267e8588b45e65b411359bea6f79d4fb9a18d978e23e206672f34e15",
+     "title": "Final Touchup List",
+     "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
+    }
+   ],
+   "status": "sourced",
+   "text": "The punch list also calls for removing protective film and window stickers."
+  }
+ ],
+ "title": "Cleanup",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

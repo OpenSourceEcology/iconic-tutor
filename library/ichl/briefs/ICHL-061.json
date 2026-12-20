@@ -1,0 +1,134 @@
+{
+ "family": "family:finishing-processes",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-061",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-78db441352"
+   ],
+   "field": "sequence",
+   "id": "q-3c4dd28d85",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One slide says to sand after priming, not before, but the cleanup slide lists sanding walls and ceilings before paint. Do we sand before the primer, after it, or both?",
+   "state": "open",
+   "why": "The build order for the prep sequence depends on it."
+  },
+  {
+   "about": [],
+   "field": "tools",
+   "id": "q-d1385c87c0",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What grit do we use with the pole sander on walls, and on what surface (drywall, beadboard, primed wood)?",
+   "state": "open",
+   "why": "Only the 200 grit cleanup and trim grits are stated."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-78bb4e2de8",
+   "sources": [
+    {
+     "quote": "Surface-preparation process. Scope: Defines abrasion/smoothing of designated surfaces to the condition required for finish. Boundary: excludes material removal that changes design geometry and the coating/finish application itself.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Surface-preparation process. Scope: Defines abrasion/smoothing of designated surfaces to the condition required for finish. Boundary: excludes material removal that changes design geometry and the coating/finish application itself."
+  },
+  {
+   "field": "best_source",
+   "id": "s-c4a1144388",
+   "sources": [
+    {
+     "quote": "*2 handed can be done",
+     "sha256": "a07b3d9a39b233dcf24046f9c466b7b9997ba35f14b5a6c50ad1437b385a87b0",
+     "title": "Sanding",
+     "url": "https://wiki.opensourceecology.org/wiki/Sanding"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to a two-handed sanding slide in the Build 7 deck."
+  },
+  {
+   "field": "tools",
+   "id": "s-e2c55e6c81",
+   "sources": [
+    {
+     "quote": "Pole sander works best for sanding.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A pole sander works best for sanding walls."
+  },
+  {
+   "field": "sequence",
+   "id": "s-78db441352",
+   "sources": [
+    {
+     "quote": "Sand after priming, not before.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sand after priming, not before."
+  },
+  {
+   "field": "tools",
+   "id": "s-c22942d563",
+   "sources": [
+    {
+     "quote": "100’ of wall at hand level (4’ or so tall, about half of top floor - bed 1, 2, bath, hall - still need stairs, big bedroom) in 40 minutes",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Two-handed sanding covered 100 feet of wall at hand level in 40 minutes."
+  },
+  {
+   "field": "materials",
+   "id": "s-a208a9e13c",
+   "sources": [
+    {
+     "quote": "Fine grit (200) sand paper",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Pre-paint cleanup uses fine grit (200) sandpaper."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0a1ada912b",
+   "sources": [
+    {
+     "quote": "Scrape, Sand paper, by hand. 220+ grit, manual - followed by white paint",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Primer overspray on trim is removed by hand with 220 grit or finer paper, then painted white."
+  }
+ ],
+ "title": "Sanding",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

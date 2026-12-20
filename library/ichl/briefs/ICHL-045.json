@@ -1,0 +1,178 @@
+{
+ "family": "family:electrical-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-045",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-973e1c1cf2"
+   ],
+   "field": "tools",
+   "id": "q-1968ea0d10",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The deck says 27 steps become 3 in one place and 25 steps with 2 left in another. Which count do we teach?",
+   "state": "open",
+   "why": "The two counts appear in the same slide, so a learner would see both."
+  },
+  {
+   "about": [
+    "s-57353dedad"
+   ],
+   "field": "tools",
+   "id": "q-97e6ce1757",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The wire pulling jig has to be set up for clockwise or counterclockwise pull-off. Which do we use?",
+   "state": "open",
+   "why": "The slide says it must be set up for one but does not say which."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-59d119dbe4",
+   "sources": [
+    {
+     "quote": "Work-method / human-factors process. Scope: Defines body positioning, routing strategy, tool placement, and sequence choices that make electrical wiring faster and safer. Boundary: excludes electrical-code requirements and circuit design except where they constrain the work method.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Work-method / human-factors process. Scope: Defines body positioning, routing strategy, tool placement, and sequence choices that make electrical wiring faster and safer. Boundary: excludes electrical-code requirements and circuit design except where they constrain the work method."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7d6b608654",
+   "sources": [
+    {
+     "quote": "Concept for reducing '''27 steps into 3'''",
+     "sha256": "383ccd023909eb08dfce23cc259d8a907172f5e61e637fcc459b51d56643b6dd",
+     "title": "Electrical Wiring Ergonomics",
+     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page names the idea of cutting wiring from 27 steps to 3."
+  },
+  {
+   "field": "tools",
+   "id": "s-b8053db95f",
+   "sources": [
+    {
+     "quote": "Fast wiring - wago lever nuts + Leviton quick-wire receptacles",
+     "sha256": "383ccd023909eb08dfce23cc259d8a907172f5e61e637fcc459b51d56643b6dd",
+     "title": "Electrical Wiring Ergonomics",
+     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fast wiring uses Wago lever nuts and Leviton quick-wire receptacles."
+  },
+  {
+   "field": "tools",
+   "id": "s-718e37fd48",
+   "sources": [
+    {
+     "quote": "Cutouts are done using multitool in drywall with reciprocating tool and magnetic location",
+     "sha256": "383ccd023909eb08dfce23cc259d8a907172f5e61e637fcc459b51d56643b6dd",
+     "title": "Electrical Wiring Ergonomics",
+     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cutouts in drywall are made with a multitool and a reciprocating tool, located magnetically."
+  },
+  {
+   "field": "sequence",
+   "id": "s-973e1c1cf2",
+   "sources": [
+    {
+     "quote": "Dispense, measure, Cut, strip, label, locate, drill holes, route wire, staple, partially terminate, circuit test, fix mounting blocking - at the module build stege",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "At module build the steps are: dispense, measure, cut, strip, label, locate, drill holes, route, staple, partly terminate, circuit test, and fix mounting blocking."
+  },
+  {
+   "field": "parts",
+   "id": "s-8d2bf98068",
+   "sources": [
+    {
+     "quote": "Key to this is a box+pigtail combo stapled and coiled into module. Wire attached to box, but not through built-in circuit clamps",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A box plus pigtail is stapled and coiled into the module, with the wire attached to the box but not through the built-in circuit clamps."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-021aa3f35b",
+   "sources": [
+    {
+     "quote": "The spooling strategy should be documented prior to build, can save 2-5x the wire pulling time",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A written spooling strategy before the build can save 2 to 5 times the wire pulling time."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-b549946255",
+   "sources": [
+    {
+     "quote": "Understand useless round boxes where protrusions prevent ability to lock round box in",
+     "sha256": "383ccd023909eb08dfce23cc259d8a907172f5e61e637fcc459b51d56643b6dd",
+     "title": "Electrical Wiring Ergonomics",
+     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
+    }
+   ],
+   "status": "sourced",
+   "text": "Round boxes with protrusions can not be locked in, so they are useless in a wall."
+  },
+  {
+   "field": "tools",
+   "id": "s-03678edb72",
+   "sources": [
+    {
+     "quote": "Should be able to pull right through a stud-mounted dispenser and through a 1” hole.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wire pulling jig has a stud-mounting bracket and pulls through a stud-mounted dispenser and a 1 inch hole."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-57353dedad",
+   "sources": [
+    {
+     "quote": "For bidirectional pulling - use 2 measurements - one to each end. Place spool near wall hole.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "For bidirectional pulling, measure to each end and place the spool near the wall hole."
+  }
+ ],
+ "title": "Electrical Wiring Ergonomics",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

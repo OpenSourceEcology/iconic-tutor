@@ -1,0 +1,218 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:siding-and-exterior-trim",
+ "members": [
+  "ICHL-082",
+  "ICHL-083",
+  "ICHL-084",
+  "ICHL-086",
+  "ICHL-088",
+  "ICHL-273",
+  "ICHL-274",
+  "ICHL-280",
+  "ICHL-281",
+  "ICHL-286",
+  "ICHL-299",
+  "ICHL-300"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-547f4bdc4b",
+    "s-e5c55906d7"
+   ],
+   "field": "joints",
+   "id": "q-74b27dc167",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "For vinyl siding nails, one slide says 1.75 inch siding nails and another source says 2 inch galvanized roofing nails. Which do we use, and what spacing?",
+   "state": "open",
+   "why": "The nail length and type go straight into the bill of materials and the nailing pattern."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-7418cca9a8",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The siding and trim slides only say 'See Fastener Doc' for trim nailing schedules. What is the nail or screw spacing for siding, trim and J-channel?",
+   "state": "open",
+   "why": "No nailing pattern is written in the build decks, so the connection details have no numbers."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-4224c5edc4",
+   "sources": [],
+   "status": "draft",
+   "text": "Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules."
+  },
+  {
+   "field": "boundary",
+   "id": "s-9c4d3b028a",
+   "sources": [],
+   "status": "draft",
+   "text": "These 12 modules are built the same way and share their answers: Siding, Siding Penetrations, Exterior Trim, Window Trim Assemblies, Canopy Finish, Siding Starter Strip, J-Channel, Deck Railing Sheathing, T1-11 Siding, Trellis Corner Finish, Battens, Decorative Band."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3574462180",
+   "sources": [
+    {
+     "quote": "Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior base work comes first: foundation insulation, vinyl flashing and starter strip get the house ready for vinyl."
+  },
+  {
+   "field": "sequence",
+   "id": "s-8cbbdd3abd",
+   "sources": [
+    {
+     "quote": "Siding -big job. Requires scaffolding.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Siding is a big job that needs scaffolding."
+  },
+  {
+   "field": "cuts",
+   "id": "s-ed8a943a77",
+   "sources": [
+    {
+     "quote": "Collect data on actual lengths required. Cut all at once. Seal edges on the ground with paint.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trim lengths are measured on the actual house, all cut at once, and the edges are sealed with paint on the ground."
+  },
+  {
+   "field": "joints",
+   "id": "s-0349bfad1d",
+   "sources": [
+    {
+     "quote": "Cut all lengths, paint edges, and install with framing nailer.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cut trim is painted on the edges and installed with a framing nailer."
+  },
+  {
+   "field": "joints",
+   "id": "s-547f4bdc4b",
+   "sources": [
+    {
+     "quote": "30 degree angle for 1.75” siding nails",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vinyl siding is nailed with 1.75 inch siding nails at a 30 degree angle."
+  },
+  {
+   "field": "joints",
+   "id": "s-e5c55906d7",
+   "sources": [
+    {
+     "quote": "Galvanized roofing nails Menards. This article says 2” roofing nails.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A separate source calls for 2 inch galvanized roofing nails for the vinyl."
+  },
+  {
+   "field": "joints",
+   "id": "s-f4f67f1243",
+   "sources": [
+    {
+     "quote": "Attach with 2” stainless steel 15 ga finish nails",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stained window outside trim is nailed with 2 inch stainless steel 15 gauge finish nails."
+  },
+  {
+   "field": "tools",
+   "id": "s-c681a9042c",
+   "sources": [
+    {
+     "quote": "Paint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trim is painted standing up with a 3/4 inch nap roller on an extender handle, using a tray and tray liner."
+  },
+  {
+   "field": "why",
+   "id": "s-8a6c277a81",
+   "sources": [
+    {
+     "quote": "Stain all trim in place prior to installing white trim so there is no need for separate staining step.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stained trim is stained in place before the white trim goes on, so no separate staining step is needed."
+  },
+  {
+   "field": "why",
+   "id": "s-5b43d23666",
+   "sources": [
+    {
+     "quote": "Tip - send water running down J-channel to the outside - hint 7",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water running down a J-channel should be sent to the outside of the siding."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-218e56e0a7",
+   "sources": [
+    {
+     "quote": "Overlap at least an inch, and add ⅜” if installing on a hot day (hint 9)",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vinyl overlap should be at least an inch, plus 3/8 inch more when installing on a hot day."
+  }
+ ],
+ "title": "Siding and exterior trim",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

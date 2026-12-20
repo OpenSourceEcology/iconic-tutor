@@ -1,0 +1,177 @@
+{
+ "family": "family:interior-trim-and-millwork",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-183",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-5a3c1b493e",
+    "s-08a8d3bc46"
+   ],
+   "field": "sequence",
+   "id": "q-090644a965",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The tub trim gets three brushed coats over about two days. Do the pine stained pieces elsewhere get the same schedule?",
+   "state": "open",
+   "why": "The three-coat recipe is written only for the oak tub trim."
+  },
+  {
+   "about": [],
+   "field": "boundary",
+   "id": "q-29d6b1a2a7",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which stained pieces count as this module: only the tub oak, or also stair, landing, hallway and window jamb trim?",
+   "state": "open",
+   "why": "The staining plan lists many pieces; the wiki lists four docs."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-123dffd422",
+   "sources": [
+    {
+     "quote": "Wood/trim finish system. Scope: Defines staining/sealing of designated trim pieces and the visual/coverage boundary. Boundary: excludes painted trim, trim geometry/fabrication, and unrelated wood surfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wood/trim finish system. Scope: Defines staining/sealing of designated trim pieces and the visual/coverage boundary. Boundary: excludes painted trim, trim geometry/fabrication, and unrelated wood surfaces."
+  },
+  {
+   "field": "best_source",
+   "id": "s-948679ec8f",
+   "sources": [
+    {
+     "quote": "Oak trim - staining for tub",
+     "sha256": "0bd0a5e4b7ce2f89e598b30a56af1caf2b4ea938d4ff9025fd047165d2054253",
+     "title": "Stained Trim",
+     "url": "https://wiki.opensourceecology.org/wiki/Stained_Trim"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists the garage door, terrace, back of house and oak trim for the tub as the stained trim build docs."
+  },
+  {
+   "field": "materials",
+   "id": "s-ca169c8e4a",
+   "sources": [
+    {
+     "quote": "(4) red oak 1x3x8\n(4) red oak 1x3x6\nMinwax stain special walnut",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tub trim is four red oak 1x3x8 and four red oak 1x3x6 boards, stained with Minwax special walnut."
+  },
+  {
+   "field": "cuts",
+   "id": "s-6829553c42",
+   "sources": [
+    {
+     "quote": "Cut to size. 8’ are the verticals, 6’ are tops (1 back, 1 split for sides)",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 8 foot boards are the verticals and the 6 foot boards are the tops, one for the back and one split for the sides."
+  },
+  {
+   "field": "sequence",
+   "id": "s-ac61ce65a9",
+   "sources": [
+    {
+     "quote": "Sand 1 face and 2 edges of each board with 120 grit disk on palm sander so surface is smooth and even.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sand one face and two edges of each board with a 120 grit disk on a palm sander before staining."
+  },
+  {
+   "field": "sequence",
+   "id": "s-5a3c1b493e",
+   "sources": [
+    {
+     "quote": "Apply 1 coat of stain with brush to all sanded sides of the boards.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "First coat is brushed on wet, not dripping, and dries about an hour."
+  },
+  {
+   "field": "sequence",
+   "id": "s-08a8d3bc46",
+   "sources": [
+    {
+     "quote": "Apply a second coat with a brush. Allow it to dry overnight.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The second coat is brushed on and dries overnight."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-c6108a0eca",
+   "sources": [
+    {
+     "quote": "Once the 3rd coat is dry, there will be dark spots on the boards - this is stain that didn't get absorbed. Apply a bit of Wax and Feed on a rag and spread it well on all stained sides of the boards. Then, with the wax still wet, gently run very fine sandpaper (1000 grit or so) over the stain",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the third coat, dark spots of unabsorbed stain are rubbed out with Wax and Feed and very fine sandpaper (about 1000 grit)."
+  },
+  {
+   "field": "why",
+   "id": "s-b815fa7991",
+   "sources": [
+    {
+     "quote": "Paint summary: stain all in place, paint white separate, mount white after structure has been stained.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stain is applied after the structure is built and the white trim is painted separately and mounted afterwards."
+  },
+  {
+   "field": "variants",
+   "id": "s-f7c673efc6",
+   "sources": [
+    {
+     "quote": "Australian Timber Oil - Jarrah Brown",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior trim is stained with Australian Timber Oil in Jarrah Brown rather than Minwax walnut."
+  }
+ ],
+ "title": "Stained Trim",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

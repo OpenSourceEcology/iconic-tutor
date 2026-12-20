@@ -1,0 +1,436 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:dwv-drains",
+ "members": [
+  "ICHL-003",
+  "ICHL-127",
+  "ICHL-129",
+  "ICHL-130",
+  "ICHL-131",
+  "ICHL-132",
+  "ICHL-133",
+  "ICHL-134",
+  "ICHL-135",
+  "ICHL-137",
+  "ICHL-138",
+  "ICHL-139",
+  "ICHL-140",
+  "ICHL-141",
+  "ICHL-187",
+  "ICHL-190",
+  "ICHL-191"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-1dfca5ccc1",
+    "s-cbd148140f"
+   ],
+   "field": "parts",
+   "id": "q-d497c6012b",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Build 3 says most drains are 2 inch except 1.5 inch tub drains, while the SH4 plumbing review shows a 2 inch tub-shower drain. What size is the tub drain we build?",
+   "state": "open",
+   "why": "It sets the fittings, the bushings and the parts list for every tub."
+  },
+  {
+   "about": [
+    "s-f8435dd8d2",
+    "s-edef42d694"
+   ],
+   "field": "checks",
+   "id": "q-f4c70d152c",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Code in the SH4 deck calls for a water test with a 10 foot head for 15 minutes and no air on plastic, but Build 7 uses a vacuum test with a shop vac. Do we do vacuum only, or water as well, and what vacuum reading for how long counts as a pass?",
+   "state": "open",
+   "why": "The field sheet needs one test, with a number to pass."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-7b59b39d12",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What slope per foot do horizontal drain runs get, and how do you set it when the pipe is glued up in a prebuilt module?",
+   "state": "open",
+   "why": "No source states a slope for the interior runs."
+  },
+  {
+   "about": [
+    "s-628d6fd33b",
+    "s-9ab66d8c1c"
+   ],
+   "field": "tools",
+   "id": "q-d18a43bac7",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says the 14 rough PVC subassemblies take 2 to 4 hours and the Build 3 process list says 1 hour 30 minutes. Which is the time for a practiced crew, and how long for a first-timer?",
+   "state": "open",
+   "why": "It sets the time target a learner works toward."
+  },
+  {
+   "about": [
+    "s-00a57966a1"
+   ],
+   "field": "why",
+   "id": "q-a051d57ce3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Do we keep the air admittance valves on the tub and sinks, or rely on the single stack method if the inspector accepts it? The SH4 review asked this and left it open.",
+   "state": "open",
+   "why": "It changes the parts list and the vent layout."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-29ec01eabe",
+   "sources": [],
+   "status": "draft",
+   "text": "PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test."
+  },
+  {
+   "field": "boundary",
+   "id": "s-11e9e7429c",
+   "sources": [],
+   "status": "draft",
+   "text": "These 17 modules are built the same way and share their answers: Foundation Plumbing, Interior Rough Plumbing, Main Stack Vent, Washer Drain, Minitank Heater Overflow, Kitchen Sink Drain Assembly, Bathroom Sink Drain Assembly, Framed Floor Plumbing Unit, Framed Floor Shower Drain Assembly, First Floor Slab Foundation Rough In, Second Floor Bath Tub Drain, First Floor Bath Tub Drain, Second Floor Toilet Drain, Plumbing System Test, Kitchen Sink Plumbing, Kitchen Sink Drain Finish, Bathroom Sink Drain Finish."
+  },
+  {
+   "field": "parts",
+   "id": "s-aa8d5b01e1",
+   "sources": [
+    {
+     "quote": "Main stack is 3” pipe\nFinal pipe is 4”",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main stack is 3 inch pipe and the final pipe to the sewer is 4 inch."
+  },
+  {
+   "field": "parts",
+   "id": "s-1dfca5ccc1",
+   "sources": [
+    {
+     "quote": "Most drains are 2” except for 1.5” tub drains",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Most drains are 2 inch pipe, except the tub drains, which are 1.5 inch."
+  },
+  {
+   "field": "parts",
+   "id": "s-cbd148140f",
+   "sources": [
+    {
+     "quote": "2” Tub-Shower Drain",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tub drain is 2 inch in the SH4 plumbing review."
+  },
+  {
+   "field": "parts",
+   "id": "s-9b3d80c299",
+   "sources": [
+    {
+     "quote": "4” house drain with double wye cleanout",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH4 review shows a 4 inch house drain with a double wye cleanout."
+  },
+  {
+   "field": "joints",
+   "id": "s-c7b2b7f364",
+   "sources": [
+    {
+     "quote": "Use pipe strap and blocks to support pipes - no pipe is unsupported. Runs must be supported every 3 feet.",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Every pipe is supported, with runs supported at least every 3 feet using pipe strap and blocks."
+  },
+  {
+   "field": "joints",
+   "id": "s-d73a38089b",
+   "sources": [
+    {
+     "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "A bell end goes over a spigot; a spigot never goes inside a pipe."
+  },
+  {
+   "field": "joints",
+   "id": "s-203c97f32b",
+   "sources": [
+    {
+     "quote": "Horizontals need sweeps as in IRC Table 706.3",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "Horizontal runs need sweep fittings, following IRC Table 706.3."
+  },
+  {
+   "field": "joints",
+   "id": "s-d0984fccad",
+   "sources": [
+    {
+     "quote": "Sure you can do PVC connections under  a double sink, but it takes much longer.",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "Under a sink, flexible (bellows) traps are preferred over rigid glued PVC because they need far fewer joints and adjustments."
+  },
+  {
+   "field": "why",
+   "id": "s-d55a13e982",
+   "sources": [
+    {
+     "quote": "Goal is to use solid fittings as code requires solid pvc when drain is concealed",
+     "sha256": "ad71a5b911fd7d29cbcc6f71efaf0e449709b0cf9f6b604fa710ad78af7f9c7e",
+     "title": "Second Floor Bath Tub Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "Concealed drains use solid PVC fittings because code requires solid PVC when the drain is concealed."
+  },
+  {
+   "field": "why",
+   "id": "s-c13f7c93e0",
+   "sources": [
+    {
+     "quote": "Easy adjustment with flexible traps allows for complete pre-build from street elbow on: about 2” tolerance in each direction.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flexible traps allow the whole sink assembly to be pre-built from the street elbow on, with about 2 inches of tolerance each way."
+  },
+  {
+   "field": "why",
+   "id": "s-00a57966a1",
+   "sources": [
+    {
+     "quote": "To be safe, make accommodation for AAV in tub + 3 sinks, as we have risers at each bc our utility channel is low",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Air admittance valves are provisioned on the tub and three sinks because the utility channel is low, and sinks are oversized so an AAV can be skipped if the inspector allows."
+  },
+  {
+   "field": "tools",
+   "id": "s-628d6fd33b",
+   "sources": [
+    {
+     "quote": "Entire Rough Plumbings Consists of 14 PVC Subassemblies, Prepared in 2-4 Hours from Detail Blueprints",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints."
+  },
+  {
+   "field": "tools",
+   "id": "s-9ab66d8c1c",
+   "sources": [
+    {
+     "quote": "Build plumbing assemblies. 1:30 from cheatsheets + parts.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 3 process list gives 1 hour 30 minutes to build the plumbing assemblies from cheatsheets and parts."
+  },
+  {
+   "field": "tools",
+   "id": "s-d1c0ab151b",
+   "sources": [
+    {
+     "quote": "Plumbing:\nPVC pipe\nPVC fittings",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The consumables are PVC pipe, PVC fittings, pipe strap, and glue plus primer."
+  },
+  {
+   "field": "checks",
+   "id": "s-edef42d694",
+   "sources": [
+    {
+     "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drain system is tested by vacuum with a shop vac and a pressure gauge, instead of a water test, because water may not yet be connected, it may be winter, or the inspector may be tough."
+  },
+  {
+   "field": "checks",
+   "id": "s-c0d41131c7",
+   "sources": [
+    {
+     "quote": "Notes: must suck out 2 tub traps and washer traps by closing off everything outside of upstream of traps.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "To test the system by vacuum, everything upstream of the tub traps and washer trap must be closed off so those traps are sucked out too."
+  },
+  {
+   "field": "checks",
+   "id": "s-5a21dc9b51",
+   "sources": [
+    {
+     "quote": "Complete list: cleanout, tub 1 overflow, tub 1 drain, kitchen sink, bath 1 sink, washer, heater pan. Floor 2: Tub 2 drain, tub 2 overflow, toilet 2, sink 2, stack vent.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vacuum test caps are: cleanout, tub 1 overflow, tub 1 drain, kitchen sink, bath 1 sink, washer, heater pan, and on floor 2 tub 2 drain, tub 2 overflow, toilet 2, sink 2 and stack vent."
+  },
+  {
+   "field": "checks",
+   "id": "s-f8435dd8d2",
+   "sources": [
+    {
+     "quote": "Drains, waste, and vents (DWV) are water-tested with a 10-foot head for 15 minutes. Plastic pipe not allowed to be tested with air.",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "Code says DWV is water-tested with a 10 foot head for 15 minutes, and plastic pipe is not allowed to be tested with air."
+  },
+  {
+   "field": "checks",
+   "id": "s-42a46be6b8",
+   "sources": [
+    {
+     "quote": "IPC 708 for cleanouts. Approved cap must be used. Cleanout brought up to finish ground level.",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cleanouts follow IPC 708, must use an approved cap, and are brought up to finish ground level."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-b3566b248b",
+   "sources": [
+    {
+     "quote": "Beware about sealant with drain shoe gasket. Sealant will make gasket slide and slip out instead of compressing.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sealant on the tub drain shoe gasket makes the gasket slide and slip out instead of compressing, so the seal is a gasket between shoe and tub only."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-0ab7105edc",
+   "sources": [
+    {
+     "quote": "Access panel required if fittings are not glued. UPC 2704.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fittings that are not glued need an access panel under UPC 2704."
+  },
+  {
+   "field": "drawing",
+   "id": "s-5cc95f5d3c",
+   "sources": [
+    {
+     "quote": "Define their boundaries clearly: scope and location",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each plumbing assembly drawing should define its boundaries (scope and location) and call out pipe length and type."
+  },
+  {
+   "field": "cuts",
+   "id": "s-6efc1a7eb7",
+   "sources": [
+    {
+     "quote": "Use a stick of 10’ and connect to double fixture wye",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main assembly starts from a 10 foot stick of pipe connected to the double fixture wye."
+  },
+  {
+   "field": "sequence",
+   "id": "s-fecb89de0e",
+   "sources": [],
+   "status": "draft",
+   "text": "Dry fit every assembly first, then glue only once the fit is verified (the toilet assembly is the written example)."
+  }
+ ],
+ "title": "Drain, waste and vent (PVC)",
+ "updated": "2026-12-20T21:02:01+00:00"
+}

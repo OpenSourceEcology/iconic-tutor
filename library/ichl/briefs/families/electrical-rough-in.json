@@ -1,0 +1,289 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:electrical-rough-in",
+ "members": [
+  "ICHL-045",
+  "ICHL-095",
+  "ICHL-096",
+  "ICHL-097",
+  "ICHL-098",
+  "ICHL-099",
+  "ICHL-103",
+  "ICHL-105",
+  "ICHL-275"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-9663458cdb",
+    "s-0a1d19c179",
+    "s-6003d8dfc6"
+   ],
+   "field": "dimensions",
+   "id": "q-e71fc16902",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "How far should wire stick out at a box: 8 inches from the clamp, 6 inches from the clamp and 3 inches past the box front, or 12 inches from the back of the box?",
+   "state": "open",
+   "why": "Each source gives a different stub length, and that decides the length of every cut wire."
+  },
+  {
+   "about": [
+    "s-0f6dfbea59",
+    "s-8199ced0b7"
+   ],
+   "field": "joints",
+   "id": "q-e7517f6a17",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "What is the stapling rule: every 4 to 6 inches, or every 4.5 feet and within 12 inches of a box?",
+   "state": "open",
+   "why": "The staple count and the cable support callouts depend on it."
+  },
+  {
+   "about": [
+    "s-2b71a4aca9",
+    "s-4d1a17961f",
+    "s-22872ba369"
+   ],
+   "field": "cuts",
+   "id": "q-c7247e9856",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Are the plus 5, 7 and 9 foot wire formulas the ones we still use for the current house?",
+   "state": "open",
+   "why": "They come from the earlier electrical design, and a nearby note says the house grew 12 feet longer."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-395906d76d",
+   "sources": [],
+   "status": "draft",
+   "text": "Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules."
+  },
+  {
+   "field": "boundary",
+   "id": "s-f1c049798f",
+   "sources": [],
+   "status": "draft",
+   "text": "These 9 modules are built the same way and share their answers: Electrical Wiring Ergonomics, Rough Electrical, Wire Runs, Overall Electrical Design, Electrical Boxes, Electrical Box Layout, Water Heater Circuits, Electrical Integration, Exterior Light Mounting Box."
+  },
+  {
+   "field": "joints",
+   "id": "s-0f6dfbea59",
+   "sources": [
+    {
+     "quote": "Stapling horizontal runs is every 4.5 feet, and 12” within boxes",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Horizontal cable runs are stapled every 4.5 feet, and within 12 inches of a box."
+  },
+  {
+   "field": "joints",
+   "id": "s-8199ced0b7",
+   "sources": [
+    {
+     "quote": "Must be stapled every 4-6 inches",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Design Guide says the cable must be stapled every 4-6 inches."
+  },
+  {
+   "field": "joints",
+   "id": "s-41b2f3194e",
+   "sources": [
+    {
+     "quote": "after the 2nd of the double wall is added - stapling will be harder",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wires are stapled to the first wall before the second wall of the double wall goes up, because stapling gets harder afterward."
+  },
+  {
+   "field": "joints",
+   "id": "s-a69f0cbfc6",
+   "sources": [
+    {
+     "quote": "Label all wires - label for which circuit. Label details such as switch1, lights, etc.",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Every wire is labeled with its circuit, plus details such as switch1 or lights."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9663458cdb",
+   "sources": [
+    {
+     "quote": "Leave 8” of wire hanging  from clamp location",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Leave 8 inches of wire hanging from the clamp location."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0a1d19c179",
+   "sources": [
+    {
+     "quote": "Wire sticks out 6” minimum from clamp, and 3” minimum from front of box",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire sticks out 6 inches minimum from the clamp and 3 inches minimum from the front of the box."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6003d8dfc6",
+   "sources": [
+    {
+     "quote": "This makes wire stick out 12” from back of box",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire is cut so it sticks out 12 inches from the back of the box."
+  },
+  {
+   "field": "why",
+   "id": "s-1b2ec823a5",
+   "sources": [
+    {
+     "quote": "Integrated design-build calls for reducing the 27 steps to 3: module step + interconnect + finish wire",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical rough-in is built into the wall modules so wire running is done once at module build, not in place."
+  },
+  {
+   "field": "why",
+   "id": "s-04e7b158c3",
+   "sources": [
+    {
+     "quote": "Drilling through studs is unnecessary, time intensive, and it weakens the structure.",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A utility channel is used so wire does not have to be threaded through drilled studs."
+  },
+  {
+   "field": "tools",
+   "id": "s-01aaea8f89",
+   "sources": [
+    {
+     "quote": "1.5” sufficient to take out wire, small enough to cover with blank plate.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Surface-box and wire openings are drilled with a 1.5 inch hole, which is fast, sits over a magnet, and is small enough for a blank plate to cover."
+  },
+  {
+   "field": "tools",
+   "id": "s-8232acc24b",
+   "sources": [
+    {
+     "quote": "There may be 30 boxes. Each takes 2 minutes to route.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Routing about 30 boxes at 2 minutes each takes about 2 hours after the boxes are located."
+  },
+  {
+   "field": "cuts",
+   "id": "s-2b71a4aca9",
+   "sources": [
+    {
+     "quote": "Thus the formula (including rise at 2 sides) for bottom boxes is horizontal distance + 5’",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire length for bottom boxes is the horizontal distance plus 5 feet, including the rise at both sides."
+  },
+  {
+   "field": "cuts",
+   "id": "s-4d1a17961f",
+   "sources": [
+    {
+     "quote": "For regular light switch - Use horizontal distance + 7’",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire to a regular light switch is the horizontal distance plus 7 feet."
+  },
+  {
+   "field": "cuts",
+   "id": "s-22872ba369",
+   "sources": [
+    {
+     "quote": "For subpanel termination (including rise at 2 sides) - use horizontal distance + 9’",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire to the subpanel termination is the horizontal distance plus 9 feet."
+  },
+  {
+   "field": "parameters",
+   "id": "s-c80e689a5e",
+   "sources": [
+    {
+     "quote": "Use protector plates when wire is 1.25” or less from edge of framing member.",
+     "sha256": "4f7ca971cb6af000cbf5c7a825d4b4bda04d0cc80328cc9c72ef0820e3b8c388",
+     "title": "Electrical Design Guide",
+     "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member."
+  }
+ ],
+ "title": "Electrical rough-in",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

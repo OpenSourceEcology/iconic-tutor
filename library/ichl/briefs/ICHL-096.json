@@ -1,0 +1,178 @@
+{
+ "family": "family:electrical-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-096",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-64a824a8de"
+   ],
+   "field": "dimensions",
+   "id": "q-fc126ec2dd",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is 13.5 feet per door crossing, from two 80 inch rises, still right for the current doors?",
+   "state": "open",
+   "why": "It is derived from door height and may not match the current door module."
+  },
+  {
+   "about": [
+    "s-ad68ed3eab"
+   ],
+   "field": "checks",
+   "id": "q-14f956b5d3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What does the continuity check use, and how is a pass recorded for each circuit?",
+   "state": "open",
+   "why": "The wiki only says to validate continuity at the end of each circuit."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b018d52cc8",
+   "sources": [
+    {
+     "quote": "Electrical routing object. Scope: Defines conductor/cable paths between named endpoints, including routing constraints and support/penetration requirements. Boundary: excludes device internals, panel architecture, and generalized circuit requirements.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical routing object. Scope: Defines conductor/cable paths between named endpoints, including routing constraints and support/penetration requirements. Boundary: excludes device internals, panel architecture, and generalized circuit requirements."
+  },
+  {
+   "field": "best_source",
+   "id": "s-21303fe656",
+   "sources": [
+    {
+     "quote": "Interior runs around front door",
+     "sha256": "b0a04dcea10688d7681d574d6fc0cde47c3c2b50292145a1166906056f162df1",
+     "title": "Wire Runs",
+     "url": "https://wiki.opensourceecology.org/wiki/Wire_Runs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists interior runs around the front door and the garage wire runs as build slides."
+  },
+  {
+   "field": "checks",
+   "id": "s-ad68ed3eab",
+   "sources": [
+    {
+     "quote": "Validate continuity at end of each circuit",
+     "sha256": "b0a04dcea10688d7681d574d6fc0cde47c3c2b50292145a1166906056f162df1",
+     "title": "Wire Runs",
+     "url": "https://wiki.opensourceecology.org/wiki/Wire_Runs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Continuity is validated at the end of each circuit."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9544d62a74",
+   "sources": [
+    {
+     "quote": "so all wires should be within a 2x4’s width from frame, and 1” away from frame",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire near the front door stays within a 2x4 width of the frame and 1 inch away from it."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-64a824a8de",
+   "sources": [
+    {
+     "quote": "13.5’ is 2 rises of 80” each.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each door crossing adds 13.5 feet of wire."
+  },
+  {
+   "field": "joints",
+   "id": "s-645a29dcfc",
+   "sources": [
+    {
+     "quote": "Run 1 circuit, and a second circuit - and staple 2 together to minimize the amount of stapling",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Two circuits are run as a pair and stapled together to cut stapling."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-010c0aef0b",
+   "sources": [
+    {
+     "quote": "Hold wire 1.5” behind beadboard so that router cannot cut it by mistake",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire is held 1.5 inches behind the beadboard so the router cannot cut it."
+  },
+  {
+   "field": "sequence",
+   "id": "s-317da360a0",
+   "sources": [
+    {
+     "quote": "Keep staple order consistent at door, start at top and work down as 4 pairs, with induction being the sole single line.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Staples at the door run top to bottom as 4 pairs, with induction the only single line."
+  },
+  {
+   "field": "sequence",
+   "id": "s-87021734fa",
+   "sources": [
+    {
+     "quote": "5-6: Run Bathrooms 12/2 and Heater/Lights Multiwire 12/3 circuits together",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire is run in pairs of circuits, for example the bathrooms 12/2 together with the heater and lights 12/3."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-d9ea7a1d35",
+   "sources": [
+    {
+     "quote": "Last staple point within 12” of hole center.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The last staple is within 12 inches of the hole center."
+  }
+ ],
+ "title": "Wire Runs",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

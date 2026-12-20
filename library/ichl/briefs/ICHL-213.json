@@ -1,0 +1,93 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-213",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-1d48babaf1",
+    "s-9ba3b071b5"
+   ],
+   "field": "neighbors",
+   "id": "q-f3e04c7623",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many smoke alarms does the house have, where do they go, and are they interconnected?",
+   "state": "open",
+   "why": "The slides show two fed from B12 and one marked with a question mark but give no total."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-b0f0505266",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which smoke alarm model do we use and is it hardwired with battery backup?",
+   "state": "open",
+   "why": "No model is named in the sources."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c69bfce5b9",
+   "sources": [
+    {
+     "quote": "Life-safety device assembly. Scope: Defines smoke-alarm device location, mounting, power/interconnect interfaces, and clearance. Boundary: excludes general fire protection beyond the alarm function and upstream branch-circuit design.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Life-safety device assembly. Scope: Defines smoke-alarm device location, mounting, power/interconnect interfaces, and clearance. Boundary: excludes general fire protection beyond the alarm function and upstream branch-circuit design."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a84fef8258",
+   "sources": [
+    {
+     "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Smoke alarms are mounted 8 inches from the top on high boxes."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-1d48babaf1",
+   "sources": [
+    {
+     "quote": "2 smoke alarms fed by 12/2 to B12",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Two smoke alarms are fed by 12/2 from B12."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-9ba3b071b5",
+   "sources": [
+    {
+     "quote": "Smoke alarm (L9?)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A smoke alarm is listed among the exterior and garage wall boxes."
+  }
+ ],
+ "title": "Smoke Alarms",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

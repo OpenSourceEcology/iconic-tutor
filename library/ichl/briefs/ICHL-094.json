@@ -1,0 +1,246 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-094",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-3e704f437b",
+    "s-6ea8090688"
+   ],
+   "field": "boundary",
+   "id": "q-4e7989f73b",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The wiki calls the power center the indoor part after the service entrance, yet the decks put the main breaker panel and transfer switch hub on the exterior wall. Which pieces are in the power center?",
+   "state": "open",
+   "why": "The registry scope includes metering and the main disconnect, so the boundary with the service entrance is unclear."
+  },
+  {
+   "about": [
+    "s-05a4346eb8",
+    "s-e74127c364"
+   ],
+   "field": "parts",
+   "id": "q-c5200b91cb",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Build 3 shows a Sungold 6kW inverter and Build 4 shows a TP6048. Which inverter does the power center use?",
+   "state": "open",
+   "why": "Inverter size sets the 30A feed and disconnects."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-fb99fe6131",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many inches of 6/2 heater wire stay sticking out of the rear knockout when the transfer switch is hung?",
+   "state": "open",
+   "why": "The Build 5 slide leaves that length blank."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-4765bea10a",
+   "sources": [
+    {
+     "quote": "Electrical power-center system. Scope: Defines the integrated metering, main-disconnect/breaker, transfer, subpanel/inverter-related power-center architecture as applicable. Boundary: excludes individual downstream loads and branch-device installation.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical power-center system. Scope: Defines the integrated metering, main-disconnect/breaker, transfer, subpanel/inverter-related power-center architecture as applicable. Boundary: excludes individual downstream loads and branch-device installation."
+  },
+  {
+   "field": "boundary",
+   "id": "s-3e704f437b",
+   "sources": [
+    {
+     "quote": "Defined as the indoor part of the electrical service after the service entrance.",
+     "sha256": "d702a3b30d8738b9ad30801ed26a2ed2ce29c89745735c02bfb3693b34dcb8c8",
+     "title": "18 Power Center",
+     "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki defines the power center as the indoor part of the service after the service entrance."
+  },
+  {
+   "field": "boundary",
+   "id": "s-6ea8090688",
+   "sources": [
+    {
+     "quote": "Exterior Main breaker panel/disconnect (next to meter base)",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 3 shows the main breaker panel and disconnect outside, next to the meter base."
+  },
+  {
+   "field": "parts",
+   "id": "s-d87633e1d7",
+   "sources": [
+    {
+     "quote": "Submodules for Exterior Penetrations: Power Meter Power Center Transfer Switch",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 5 lists the power meter, power center, transfer switch and others as exterior-penetration submodules."
+  },
+  {
+   "field": "function",
+   "id": "s-8f2e4e9e83",
+   "sources": [
+    {
+     "quote": "Main panel disconnects service to house, while PV can still provide solar power even if main panel is switched off or grid goes down in the daytime",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main panel cuts grid service to the house while PV can still supply power."
+  },
+  {
+   "field": "function",
+   "id": "s-7a33470485",
+   "sources": [
+    {
+     "quote": "Transfer switch is used to select between grid and solar",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The transfer switch selects between grid and solar."
+  },
+  {
+   "field": "function",
+   "id": "s-7c30d0d98c",
+   "sources": [
+    {
+     "quote": "Note that transfer switch does not have anything to do with AC disconnect for the inverter. The transfer switch controls only the output of the inverter.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The transfer switch controls only the inverter output, not the inverter's AC disconnect."
+  },
+  {
+   "field": "sequence",
+   "id": "s-80f2f21f5c",
+   "sources": [
+    {
+     "quote": "Box mounted after beadboard - so build order is blocking/apertures/preassembly/beadboard/box mounting.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Boxes mount after beadboard: blocking, apertures, preassembly, beadboard, then box mounting."
+  },
+  {
+   "field": "checks",
+   "id": "s-70fbf1fd19",
+   "sources": [
+    {
+     "quote": "QC: measure standby load, verify if it is zero when loads are less than available solar power",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Standby grid draw should read zero when loads are below available solar power."
+  },
+  {
+   "field": "why",
+   "id": "s-e4588841d2",
+   "sources": [
+    {
+     "quote": "Everything downstream of Transfer switch is protected, but any shorts between transfer switch or inverter and mains is not protected.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wiring downstream of the transfer switch is breaker-protected, but shorts between the transfer switch or inverter and the mains are not."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-3c31b59eaa",
+   "sources": [
+    {
+     "quote": "Main breaker has a 100A breaker to subpanel in SH4",
+     "sha256": "d702a3b30d8738b9ad30801ed26a2ed2ce29c89745735c02bfb3693b34dcb8c8",
+     "title": "18 Power Center",
+     "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main breaker feeds a 100A breaker to the subpanel in SH4."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-84db30947a",
+   "sources": [
+    {
+     "quote": "On-demand water heater is connected directly to exterior main breaker panel",
+     "sha256": "d702a3b30d8738b9ad30801ed26a2ed2ce29c89745735c02bfb3693b34dcb8c8",
+     "title": "18 Power Center",
+     "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+    }
+   ],
+   "status": "sourced",
+   "text": "The on-demand water heater connects directly to the exterior main breaker panel."
+  },
+  {
+   "field": "parts",
+   "id": "s-05a4346eb8",
+   "sources": [
+    {
+     "quote": "Sungold 6kW Inverter + Manual. Has islanding protection.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "An early PV design used a Sungold 6kW inverter."
+  },
+  {
+   "field": "parts",
+   "id": "s-e74127c364",
+   "sources": [
+    {
+     "quote": "Inverter - TP6048",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 4 shows a TP6048 inverter."
+  }
+ ],
+ "title": "Power Center",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

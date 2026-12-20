@@ -1,0 +1,83 @@
+{
+ "family": "family:water-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-117",
+ "members": [],
+ "parking_lot": [],
+ "questions": [],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-61c1cd87fc",
+   "sources": [
+    {
+     "quote": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing."
+  },
+  {
+   "field": "best_source",
+   "id": "s-f9733fd771",
+   "sources": [
+    {
+     "quote": "Washer and heater drain pan - water + plumbing",
+     "sha256": "fe5bd671959046a598f629d69d60f55bb87eed848207843a1c6e6fed7b3ad1f3",
+     "title": "Washer Rough Water Supply",
+     "url": "https://wiki.opensourceecology.org/wiki/Washer_Rough_Water_Supply"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki points to the washer and heater drain pan slide in Build 7 for washer water and plumbing."
+  },
+  {
+   "field": "parts",
+   "id": "s-35d3403107",
+   "sources": [
+    {
+     "quote": "Washer box assembly (2 cap + 2 pipe)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The washer box assembly is 2 caps and 2 pipes."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-cdcc471df0",
+   "sources": [
+    {
+     "quote": "Washer is 27” wide, we have 31.5 space",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The washer is 27 inches wide in a 31.5 inch space."
+  },
+  {
+   "field": "joints",
+   "id": "s-eb57e097ce",
+   "sources": [
+    {
+     "quote": "Washer box has sharkbites ready for interconnection.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The washer box has Sharkbites ready to connect to the supply."
+  }
+ ],
+ "title": "Washer Rough Water Supply",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

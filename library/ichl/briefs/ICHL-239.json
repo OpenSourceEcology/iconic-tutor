@@ -1,0 +1,66 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-239",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-e5475eabbe",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What OSB thickness and panel layout do we use on the roof, and where do the joints fall?",
+   "state": "open",
+   "why": "The sources give nailing but not the roof panel layout."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-af53ffe2c4",
+   "sources": [
+    {
+     "quote": "Structural roof-deck layer. Scope: Defines sheathing panels over roof framing, panel layout, edges, fastening, and opening boundaries. Boundary: excludes roof joists below and membrane/roofing above.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural roof-deck layer. Scope: Defines sheathing panels over roof framing, panel layout, edges, fastening, and opening boundaries. Boundary: excludes roof joists below and membrane/roofing above."
+  },
+  {
+   "field": "joints",
+   "id": "s-d316cbacf1",
+   "sources": [
+    {
+     "quote": "Post-Framing - nail off everything. Schedules - 6/12 for sheathing (floor, exterior, roof);",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof sheathing follows the 6/12 schedule for sheathing."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-22e6dc566c",
+   "sources": [
+    {
+     "quote": "¾” floor or roof OSB is attached to the top chord. Nailing schedule is every 12” in the field of the OSB, and 6” on the edges of the OSB.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "On trusses, 3/4 inch floor or roof OSB is nailed every 12 inches in the field and 6 inches on the edges."
+  }
+ ],
+ "title": "Roof Sheathing",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

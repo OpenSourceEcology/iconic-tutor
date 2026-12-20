@@ -1,0 +1,135 @@
+{
+ "family": "family:water-service-entry",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-011",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-08d411940e",
+    "s-8deb72b55f"
+   ],
+   "field": "dimensions",
+   "id": "q-d31e742cb0",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The meter pit sketch shows 3/4 inch type K copper, but the line to the pit is labeled 1 inch. What size is the pipe from tap to meter, and what size from meter to house?",
+   "state": "open",
+   "why": "Pipe sizes set the fittings and the bill of materials."
+  },
+  {
+   "about": [],
+   "field": "neighbors",
+   "id": "q-cbb34108f7",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What orientation and clearance does the meter need, and does the city supply the meter and setter?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-36d17fd24a",
+   "sources": [
+    {
+     "quote": "Domestic-water service connection / metering assembly. Scope: Includes the connection starting at the municipal water-service tap, piping from that tap to the water meter, the water meter with its required connection orientation and access, and piping from the meter to the house supply line at the house entrance. Boundary: extends from the connection at the municipal water-service tap to the connection with the house supply line at the house entrance. Excludes the municipal supply network upstream of the tap and the house's downstream water distribution.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Domestic-water service connection / metering assembly. Scope: Includes the connection starting at the municipal water-service tap, piping from that tap to the water meter, the water meter with its required connection orientation and access, and piping from the meter to the house supply line at the house entrance. Boundary: extends from the connection at the municipal water-service tap to the connection with the house supply line at the house entrance. Excludes the municipal supply network upstream of the tap and the house's downstream water distribution."
+  },
+  {
+   "field": "best_source",
+   "id": "s-384d703728",
+   "sources": [
+    {
+     "quote": "Water Tap to Meter - Copper",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 5 has a slide titled Water Tap to Meter - Copper covering the copper line and meter setter."
+  },
+  {
+   "field": "materials",
+   "id": "s-08d411940e",
+   "sources": [
+    {
+     "quote": "Meter Pit ¾” type k copper",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The meter pit diagram specifies 3/4 inch type K copper."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-76c5b11897",
+   "sources": [
+    {
+     "quote": "Can I use ⅞” copper? It is ¾”! ⅞” is OD.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Nominal 3/4 inch copper tube measures 7/8 inch outside diameter."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-88484288c5",
+   "sources": [
+    {
+     "quote": "Dig 4’x4’ water pit, offset to the side",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The water pit is dug 4 feet by 4 feet and offset to the side."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-8deb72b55f",
+   "sources": [
+    {
+     "quote": "1” Water Line To meter pit",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 1 inch water line runs to the meter pit."
+  },
+  {
+   "field": "tools",
+   "id": "s-1f55e8d809",
+   "sources": [
+    {
+     "quote": "Dig water pit - 30 min",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Digging the water pit was estimated at 30 minutes."
+  }
+ ],
+ "title": "Water Meter",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

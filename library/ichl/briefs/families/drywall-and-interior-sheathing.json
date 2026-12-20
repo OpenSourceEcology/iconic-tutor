@@ -1,0 +1,187 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:drywall-and-interior-sheathing",
+ "members": [
+  "ICHL-170",
+  "ICHL-174",
+  "ICHL-175",
+  "ICHL-196",
+  "ICHL-243",
+  "ICHL-294",
+  "ICHL-303"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-21c514f0a2",
+    "s-6a9264e9a1"
+   ],
+   "field": "cuts",
+   "id": "q-5e08ac5aa6",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The wiki says 10 foot sheets avoid blocking on 9 and 10 foot walls. Is that still the rule for the current drywall design?",
+   "state": "open",
+   "why": "It decides where blocking is drawn."
+  },
+  {
+   "about": [
+    "s-c21589e8d4"
+   ],
+   "field": "parameters",
+   "id": "q-441ffdb7b1",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is this the current list of wall heights we build drywall for: 8, 9, 10 and 14 feet?",
+   "state": "open",
+   "why": "It sets which wall heights the drywall layout must handle."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-b0d30629c0",
+   "sources": [],
+   "status": "draft",
+   "text": "Sheet goods hung on interior framing (drywall, beadboard, firewall board) with the screwed utility-channel closure and drywall trim."
+  },
+  {
+   "field": "boundary",
+   "id": "s-08b4ea0b69",
+   "sources": [],
+   "status": "draft",
+   "text": "These 7 modules are built the same way and share their answers: Drywall + Utility Channel, Drywall Trim, Beadboard, Utility Channel Closure, Interior Sheathing, Garage Drywall Firewall, Drywall."
+  },
+  {
+   "field": "why",
+   "id": "s-5505f6b1fd",
+   "sources": [
+    {
+     "quote": "the method evolves to standard finish of interior sheathing, and a U-shaped utility channel that simply goes on as a last step, and is removable with trim screws.",
+     "sha256": "8fb78339fa93bffb78e7327915b9f22c43805de3dd8e4acfca5b767bc3a07f12",
+     "title": "Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "Over drywall and other interior sheathing, the utility channel became a U-shaped cover that goes on as the last step and is removable with trim screws."
+  },
+  {
+   "field": "why",
+   "id": "s-5766745b13",
+   "sources": [
+    {
+     "quote": "the OSE way is to keep wires always accessible behind a cover - the utility chennel U-shaped closure.",
+     "sha256": "f58625050bce5ca2491c496faeaa35c6b2799435b602348fc713ef30c48571f3",
+     "title": "Utility Channel Closure",
+     "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel_Closure"
+    }
+   ],
+   "status": "sourced",
+   "text": "The OSE way is to keep wires always accessible behind a cover, the U-shaped utility channel closure."
+  },
+  {
+   "field": "why",
+   "id": "s-4746cd647f",
+   "sources": [
+    {
+     "quote": "Drywall designer can follow some principles of beadboard - but drywall is easier because it does not have the tongue and groove on the side edges.",
+     "sha256": "2cdf8432007111b59af4103c2c61762f6269dbf456bc18de355fc32306c96b72",
+     "title": "31 Drywall + Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "A drywall designer can follow some beadboard principles, and drywall is easier because it has no tongue and groove on the side edges."
+  },
+  {
+   "field": "cuts",
+   "id": "s-21c514f0a2",
+   "sources": [
+    {
+     "quote": "Using 10' sheets, blocking can be avoided in 9 and 10 foot walls.",
+     "sha256": "2cdf8432007111b59af4103c2c61762f6269dbf456bc18de355fc32306c96b72",
+     "title": "31 Drywall + Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "With 10' sheets, blocking can be avoided in 9 and 10 foot walls."
+  },
+  {
+   "field": "cuts",
+   "id": "s-6a9264e9a1",
+   "sources": [
+    {
+     "quote": "For 10' walls - unblocked edge behind utility channel is acceptable because the edge is protected from damage.",
+     "sha256": "2cdf8432007111b59af4103c2c61762f6269dbf456bc18de355fc32306c96b72",
+     "title": "31 Drywall + Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "On 10 foot walls an unblocked edge behind the utility channel is acceptable because the channel protects it."
+  },
+  {
+   "field": "parameters",
+   "id": "s-c21589e8d4",
+   "sources": [
+    {
+     "quote": "8’ standard - for SEHCS (Seed Eco-Home Construction Set) 9’ - SH4, Rapid Learning Facility 10’ - SH6 14’ - Hangar",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wall heights used: 8 ft for the Seed Eco-Home Construction Set, 9 ft for SH4 and the Rapid Learning Facility, 10 ft for SH6, 14 ft for the Hangar."
+  },
+  {
+   "field": "joints",
+   "id": "s-2b7918544d",
+   "sources": [
+    {
+     "quote": "Nailing occurs only on trim, never on ends of beadboard or corners where wires run behind beadboard",
+     "sha256": "024eccb08911df8904aecd93ce7cd5d66e5478f1107646b9cc42ac553f8e5fa0",
+     "title": "SEH 4 Electrical Build",
+     "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard is nailed only on trim, never on beadboard ends or at corners where wires run behind it."
+  },
+  {
+   "field": "joints",
+   "id": "s-a5da77a170",
+   "sources": [
+    {
+     "quote": "2.5” 15 ga DA - for trim and beadboard into drywall",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage trim and beadboard over drywall use 2.5 inch 15 ga DA nails."
+  },
+  {
+   "field": "tools",
+   "id": "s-1ba361dfdb",
+   "sources": [
+    {
+     "quote": "Rapid fire: cordless 2” finish nailer in bump mode",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard is nailed rapid-fire with a cordless 2 inch finish nailer in bump mode."
+  }
+ ],
+ "title": "Drywall, beadboard and utility channel",
+ "updated": "2026-12-20T21:02:01+00:00"
+}

@@ -1,0 +1,230 @@
+{
+ "family": "family:doors-and-glazing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-208",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-74fa41e9d4"
+   ],
+   "field": "neighbors",
+   "id": "q-ede19f73a6",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Two notes give 112 inches: the powerhead strap is 112 inches behind the front wall, and the door opener prewire is 112 inches. Is that the same dimension or two?",
+   "state": "open",
+   "why": "One quote is the mount position and the other is wire length."
+  },
+  {
+   "about": [
+    "s-229cd8c772"
+   ],
+   "field": "variants",
+   "id": "q-4aeece52c3",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the Genie 7055-TPV the only opener we use, and does the wired door control stay in the design?",
+   "state": "open",
+   "why": "The programming notes cover only this model."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-9f92f7f37c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The force-setting step lists a chart but no values. What force setting do we use?",
+   "state": "open",
+   "why": "The notes defer to the manual chart."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-fc38bf9ddc",
+   "sources": [
+    {
+     "quote": "Powered door equipment. Scope: Defines opener motor/rail/control equipment, mounting, travel, power, and connection to garage door. Boundary: excludes garage-door structural opening and door panels/track except interfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Powered door equipment. Scope: Defines opener motor/rail/control equipment, mounting, travel, power, and connection to garage door. Boundary: excludes garage-door structural opening and door panels/track except interfaces."
+  },
+  {
+   "field": "best_source",
+   "id": "s-c6a6d5da1f",
+   "sources": [
+    {
+     "quote": "*Installation",
+     "sha256": "eee8862a06caaa39ed3d07d4825265c4415ada6d405619acad18c94d101c0e33",
+     "title": "37 Garage Door Opener",
+     "url": "https://wiki.opensourceecology.org/wiki/37_Garage_Door_Opener"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links installation and programming slides in Build 8."
+  },
+  {
+   "field": "materials",
+   "id": "s-229cd8c772",
+   "sources": [
+    {
+     "quote": "Official instructions for Genie 1 hp Belt Garage Opener model 7055-TPV at Menards",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The opener is a Genie 1 hp belt opener, model 7055-TPV, from Menards."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-603f6624e2",
+   "sources": [
+    {
+     "quote": "Attach header bracket 2.5” above highest point of door travel.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The header bracket goes 2.5 inches above the highest point of door travel."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-74fa41e9d4",
+   "sources": [
+    {
+     "quote": "Center and mount powerhead with strap 112” behind the front wall.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The powerhead is centered and strapped 112 inches behind the front wall."
+  },
+  {
+   "field": "joints",
+   "id": "s-b8ce8c9e4a",
+   "sources": [
+    {
+     "quote": "Attach door bracket to reinforcement bracket with pin at level of top door roller.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The door bracket attaches to the reinforcement bracket with a pin at the level of the top door roller, using self-tapping screws and not bolts."
+  },
+  {
+   "field": "joints",
+   "id": "s-f1a9b4ac5c",
+   "sources": [
+    {
+     "quote": "Screw with 2 #14x5/8” sheet metal screws",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The reinforcement bracket is fixed with 2 #14x5/8 sheet metal screws."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a651fb82b3",
+   "sources": [
+    {
+     "quote": "Mount photocells 5-6” up from floor, facing each other",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The photocells are mounted 5 to 6 inches above the floor, facing each other."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-841ca7a0f3",
+   "sources": [
+    {
+     "quote": "Attach arm to door bracket like a check mark. Angle about 20-30 degrees.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The opener arm is attached like a check mark at about 20 to 30 degrees."
+  },
+  {
+   "field": "sequence",
+   "id": "s-1fdfaa3c86",
+   "sources": [
+    {
+     "quote": "Once tensioned so it’s ¼” from bottom, lock the turnbuckle.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Belt is tensioned until it is 1/4 inch from the bottom, then the turnbuckle is locked."
+  },
+  {
+   "field": "checks",
+   "id": "s-02529ee1ad",
+   "sources": [
+    {
+     "quote": "Put a 2x4 on the floor at the bottom.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Reversal test: put a 2x4 on the floor, close the door, and it should reverse on hitting the board."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-c17614570c",
+   "sources": [
+    {
+     "quote": "⅜” hole for 24’ of 14/2 signal wire to opener 2” away from box",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 14/2 signal wire runs to the opener through a 3/8 inch hole."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-5b8b172fe9",
+   "sources": [
+    {
+     "quote": "Garage door opener\nNeeds GFCI outlet",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The opener's power is on a GFCI outlet."
+  }
+ ],
+ "title": "Garage Door Opener",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

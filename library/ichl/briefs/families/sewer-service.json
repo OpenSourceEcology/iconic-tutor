@@ -1,0 +1,169 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:sewer-service",
+ "members": [
+  "ICHL-014",
+  "ICHL-122",
+  "ICHL-123",
+  "ICHL-125",
+  "ICHL-126"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-f87b235bf8",
+    "s-996c632efe"
+   ],
+   "field": "parameters",
+   "id": "q-20797ee2bf",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The slope is given as 1/4 to 1/2 inch per foot in one place and as a 1/4 inch per foot maximum in another. What range do we allow, and what is the minimum?",
+   "state": "open",
+   "why": "The validator needs a single allowed range for the fall."
+  },
+  {
+   "about": [],
+   "field": "why",
+   "id": "q-f4bce61a3e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is the tracer wire required on every sewer service, and is the buried warning tape also standard?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-59555ac7e2",
+   "sources": [],
+   "status": "draft",
+   "text": "The building sewer from the house exit to the city main: pipe, cleanout, pump vault and the tap, built with the same PVC solvent-weld and slope rules."
+  },
+  {
+   "field": "boundary",
+   "id": "s-f640964122",
+   "sources": [],
+   "status": "draft",
+   "text": "These 5 modules are built the same way and share their answers: Sewer Pipe And Connection, Sewer Hookup, Connection To City Sewer, Cleanout, Pump Vault."
+  },
+  {
+   "field": "parameters",
+   "id": "s-f87b235bf8",
+   "sources": [
+    {
+     "quote": "Gravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Slope for 4 inch sewer pipe is 1/4 to 1/2 inch per foot, and gravel is used to get the pipe level."
+  },
+  {
+   "field": "parameters",
+   "id": "s-996c632efe",
+   "sources": [
+    {
+     "quote": "Do a drop of ¼” per foot max - 10” for 40’",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The fall is capped at 1/4 inch per foot in the leveling plan, which is 10 inches over 40 feet."
+  },
+  {
+   "field": "joints",
+   "id": "s-0ca4540cf4",
+   "sources": [
+    {
+     "quote": "Glue long pipe runs - Bell uphill for sewer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Long sewer pipe runs are glued up beside the trench, with the bell end uphill."
+  },
+  {
+   "field": "joints",
+   "id": "s-7630cb43ea",
+   "sources": [
+    {
+     "quote": "Lay out sewer pipe, next to trench, and preglue full sections (leave ends)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Full pipe sections are laid out next to the trench and pre-glued, leaving the ends unglued."
+  },
+  {
+   "field": "why",
+   "id": "s-f1904da851",
+   "sources": [
+    {
+     "quote": "Tracer wire for sewer line - Yes, should be used.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tracer wire is run with the sewer line."
+  },
+  {
+   "field": "tools",
+   "id": "s-fb9384ff2f",
+   "sources": [
+    {
+     "quote": "Use plane or rotary laser, not transit as here. Transit requires 2 people.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A plane or rotary laser is used for grade rather than a transit, which needs two people."
+  },
+  {
+   "field": "tools",
+   "id": "s-2607eeebcb",
+   "sources": [
+    {
+     "quote": "Use depth stick as gauge,  and when close (starting 7’ deep), use 3’ probing rod",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A depth stick is used as a gauge for sewer depth, and a 3 foot probing rod is used once the dig is near 7 feet deep."
+  },
+  {
+   "field": "tools",
+   "id": "s-9453e7a6a1",
+   "sources": [
+    {
+     "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dig plan allowed 8 hours of backhoe digging for sewer, power and water together, derailed by unmapped crossing pipes."
+  }
+ ],
+ "title": "Sewer service",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

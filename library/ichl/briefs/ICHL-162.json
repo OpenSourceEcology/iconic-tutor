@@ -1,0 +1,355 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-162",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-89b68c5ff9",
+    "s-377991dd58"
+   ],
+   "field": "dimensions",
+   "id": "q-0b92a4073d",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide recommends a 10 to 12 foot driveway, another sketches 20 to 24 feet wide. What width do we build for a single-lane drive to a two-car garage?",
+   "state": "open",
+   "why": "Width sets the area, gravel volume and edge length."
+  },
+  {
+   "about": [
+    "s-b2b1d41643",
+    "s-b78af8259c"
+   ],
+   "field": "parts",
+   "id": "q-f75823f0d0",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Geogrid is filled with 1.5 inch clean stone in one cross-section and 3/8 inch in another. Which do we use?",
+   "state": "open",
+   "why": "It sets the stone order and how well the grid holds."
+  },
+  {
+   "about": [
+    "s-68ac474c72",
+    "s-98b3305170"
+   ],
+   "field": "sequence",
+   "id": "q-3cff9cacdd",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Build 4 adds sand for easy screeding under pavers, while Build 5 says sand and stone dust make pavers heave. Do we screed on sand or on clean stone?",
+   "state": "open",
+   "why": "The two slides give opposite bedding rules."
+  },
+  {
+   "about": [
+    "s-d58791c902"
+   ],
+   "field": "dimensions",
+   "id": "q-90c1c9e0d4",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the 24x24 plus 50x14 layout (1276 sf) an earlier plan, with 16x16 plus 50x12 (856 sf) the current one?",
+   "state": "open",
+   "why": "Both layouts appear in Build 5."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-034dba676c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What slope or crown does the finished driveway get for drainage, in inches per foot?",
+   "state": "open",
+   "why": "The slides say finish grade slope and curve but give no number."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-cd2905e784",
+   "sources": [
+    {
+     "quote": "Hardscape circulation element. Scope: Defines driveway footprint, grades, surface build-up, edges, and connection to house/site access. Boundary: excludes public roadway and unrelated walkways/landscape.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hardscape circulation element. Scope: Defines driveway footprint, grades, surface build-up, edges, and connection to house/site access. Boundary: excludes public roadway and unrelated walkways/landscape."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7967cf3fac",
+   "sources": [
+    {
+     "quote": "Gravel driveways examples",
+     "sha256": "0d74bdf54ae0b0ba86efc48806e17760a01a438376750c70e9eb0e45e6623391",
+     "title": "SH4 Driveway",
+     "url": "https://wiki.opensourceecology.org/wiki/SH4_Driveway"
+    }
+   ],
+   "status": "sourced",
+   "text": "The driveway page links gravel driveway examples in Build 4."
+  },
+  {
+   "field": "best_source",
+   "id": "s-9ca813140d",
+   "sources": [
+    {
+     "quote": "Driveway leveling and sloping using metal leveling tubes",
+     "sha256": "0d74bdf54ae0b0ba86efc48806e17760a01a438376750c70e9eb0e45e6623391",
+     "title": "SH4 Driveway",
+     "url": "https://wiki.opensourceecology.org/wiki/SH4_Driveway"
+    }
+   ],
+   "status": "sourced",
+   "text": "The driveway page links a slide on leveling and sloping with metal leveling tubes in Build 5."
+  },
+  {
+   "field": "variants",
+   "id": "s-b16992f675",
+   "sources": [
+    {
+     "quote": "Also, pavers can be used, in which case a pervious pavement driveway can function as city roads",
+     "sha256": "0d74bdf54ae0b0ba86efc48806e17760a01a438376750c70e9eb0e45e6623391",
+     "title": "SH4 Driveway",
+     "url": "https://wiki.opensourceecology.org/wiki/SH4_Driveway"
+    }
+   ],
+   "status": "sourced",
+   "text": "Pavers can be used instead of gravel, and a pervious pavement driveway can function as city roads."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-89b68c5ff9",
+   "sources": [
+    {
+     "quote": "10-12’ driveway width recommended.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 5 recommends a driveway width of 10-12 feet."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-377991dd58",
+   "sources": [
+    {
+     "quote": "Driveway 20-24’ wide 20x20+ 30*10 = 700 sf",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 4 gives a paver driveway 20-24 feet wide, 20x20 + 30*10 = 700 sf."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c08d419dba",
+   "sources": [
+    {
+     "quote": "Driveway - 16x16 +50*12=856 sf",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One layout is 16x16 plus 50*12, 856 sf."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-d58791c902",
+   "sources": [
+    {
+     "quote": "Driveway - 24*24+50*14=576+700=1276 sf",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another layout is 24*24 + 50*14, 1276 sf."
+  },
+  {
+   "field": "parts",
+   "id": "s-0d520953b5",
+   "sources": [
+    {
+     "quote": "4” base - ¾” clean sharp ASTM 57 (open grade)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The base under a gravel driveway is 4 inches of 3/4 inch clean sharp ASTM 57 open-grade stone."
+  },
+  {
+   "field": "parts",
+   "id": "s-b2b1d41643",
+   "sources": [
+    {
+     "quote": "2” of Geogrid - 1.5” clean. Color topping.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Geogrid is filled with 1.5 inch clean stone and a color topping in one cross-section."
+  },
+  {
+   "field": "parts",
+   "id": "s-b78af8259c",
+   "sources": [
+    {
+     "quote": "2” of Geogrid - ⅜” clean. Color topping.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Geogrid is filled with 3/8 inch clean stone and a color topping in another cross-section."
+  },
+  {
+   "field": "parts",
+   "id": "s-4c0a1035b5",
+   "sources": [
+    {
+     "quote": "Pavers - 8-12” under driveway 6-8” for gravel driveway with geotextile base",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Excavation is 8-12 inches under pavers and 6-8 inches for a gravel driveway with geotextile base."
+  },
+  {
+   "field": "sequence",
+   "id": "s-68ac474c72",
+   "sources": [
+    {
+     "quote": "Excavate 10” -with wide bucket or Bobcat Add 7” road base A Add sand for easy scree",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A paver driveway is excavated 10 inches, then 7 inches of road base, then sand for easy screeding."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-98b3305170",
+   "sources": [
+    {
+     "quote": "Sand and stone dust will hold on to water and make your pavers heave.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sand and stone dust hold water and make pavers heave, so the screed layer is clean angular stone."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c77d7b735f",
+   "sources": [
+    {
+     "quote": "Finish grade slope and curve Base correction Geotextile Base Leveling course Edger install",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Driveway and walkway order: finish grade, base correction, geotextile, base, leveling course, edger."
+  },
+  {
+   "field": "joints",
+   "id": "s-c88096fb63",
+   "sources": [
+    {
+     "quote": "Concrete 1” below paver surface at a steep angle so grass can establish. Dig a little trench 2-3” below paver. 2x 80 lb bags get 20-25’ of edge (10-12’ per bag).",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The concrete edge sits 1 inch below the paver surface at a steep angle so grass can establish; two 80 lb bags give 20-25 feet of edge."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-059031398d",
+   "sources": [
+    {
+     "quote": "See SH4 pictures for driveway going to blacktop, where interface was made of bricks.",
+     "sha256": "0d74bdf54ae0b0ba86efc48806e17760a01a438376750c70e9eb0e45e6623391",
+     "title": "SH4 Driveway",
+     "url": "https://wiki.opensourceecology.org/wiki/SH4_Driveway"
+    }
+   ],
+   "status": "sourced",
+   "text": "At SH4 the driveway-to-blacktop interface was made of bricks."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-cdf030aa0e",
+   "sources": [
+    {
+     "quote": "Apron min 3 courses",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The apron at a paver driveway is at least 3 courses."
+  },
+  {
+   "field": "function",
+   "id": "s-4cf205913a",
+   "sources": [
+    {
+     "quote": "Driveway allows for 4’ in-turn from door at 16’",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The driveway allows a 4 foot in-turn from the door at 16 feet."
+  },
+  {
+   "field": "tools",
+   "id": "s-3be9310111",
+   "sources": [
+    {
+     "quote": "Fill gravel into geogrid - bobcat",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Geogrid is filled with gravel using the Bobcat."
+  }
+ ],
+ "title": "Driveway",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

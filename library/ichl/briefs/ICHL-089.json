@@ -1,0 +1,250 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-089",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a05626ff51",
+    "s-e765960a1e"
+   ],
+   "field": "parts",
+   "id": "q-b32ca89c82",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The Build 4 utility-pole review proposed 2.5 inch conduit with no bends, but the later build glues an elbow at the pole. Does the current service entrance have elbows?",
+   "state": "open",
+   "why": "It changes the conduit parts list and the pull."
+  },
+  {
+   "about": [
+    "s-741ccc0eb4",
+    "s-6a384465e2"
+   ],
+   "field": "dimensions",
+   "id": "q-eea44f56e9",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is 34 inches at the house end still the working trench depth, given the 24 inch minimum to the top of the conduit?",
+   "state": "open",
+   "why": "Build 5 sets 34 inches and a 27 inch check to leave margin over 24."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-464a30d055",
+   "sources": [
+    {
+     "quote": "Electrical service assembly. Scope: Defines the house-side electrical service entry from utility/service boundary into metering and service equipment. Boundary: excludes upstream utility distribution and downstream branch wiring.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical service assembly. Scope: Defines the house-side electrical service entry from utility/service boundary into metering and service equipment. Boundary: excludes upstream utility distribution and downstream branch wiring."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a4141bc95e",
+   "sources": [
+    {
+     "quote": "Cheatsheet for build, after meter base and main breaker submodules are complete",
+     "sha256": "6e4bc37f06990493cf981f2c4496f677f28c1fe54c541029bc55fb100bbbfbd4",
+     "title": "Service Entrance",
+     "url": "https://wiki.opensourceecology.org/wiki/Service_Entrance"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Service Entrance page points to a build cheatsheet in Build 5, used after the meter base and main breaker submodules are done."
+  },
+  {
+   "field": "boundary",
+   "id": "s-199916b83b",
+   "sources": [
+    {
+     "quote": "Defined as the indoor part of the electrical service after the service entrance. Electrical service entrance is the exterior part.",
+     "sha256": "d702a3b30d8738b9ad30801ed26a2ed2ce29c89745735c02bfb3693b34dcb8c8",
+     "title": "18 Power Center",
+     "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+    }
+   ],
+   "status": "sourced",
+   "text": "The service entrance is the exterior part of the electrical service; the power center is the indoor part after it."
+  },
+  {
+   "field": "parts",
+   "id": "s-c6d5345672",
+   "sources": [
+    {
+     "quote": "MILB U9551-RXL-QG-AMS 200A 5T HD BY",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The proposed meter base is a 200A MILB U9551-RXL-QG-AMS."
+  },
+  {
+   "field": "materials",
+   "id": "s-6689521c7d",
+   "sources": [
+    {
+     "quote": "See p.45 of Ameren Approved Equipment List",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The meter base is on the Ameren Approved Equipment List."
+  },
+  {
+   "field": "parts",
+   "id": "s-a05626ff51",
+   "sources": [
+    {
+     "quote": "2.5” conduit, no bends",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The proposed hookup in the Utility Pole Connection Review used 2.5 inch conduit with no bends."
+  },
+  {
+   "field": "parts",
+   "id": "s-e765960a1e",
+   "sources": [
+    {
+     "quote": "Glue 6” stub to last elbow at pole",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The later conduit run has an elbow at the pole."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-741ccc0eb4",
+   "sources": [
+    {
+     "quote": "Natural ground line to the top of the conduit must be 24\" min",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The ground line to the top of the conduit must be at least 24 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6a384465e2",
+   "sources": [
+    {
+     "quote": "From Pole to House - 34” Deep",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The trench from pole to house is 34 inches deep."
+  },
+  {
+   "field": "checks",
+   "id": "s-8a6c799206",
+   "sources": [
+    {
+     "quote": "QC - After trenching, verify 27” min everywhere",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "After trenching, depth is verified at 27 inches minimum everywhere."
+  },
+  {
+   "field": "sequence",
+   "id": "s-b1807ff245",
+   "sources": [
+    {
+     "quote": "Bury trench and bury warning tape 12” min up from line",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Warning tape is buried at least 12 inches above the conduit."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e5f902fdc9",
+   "sources": [
+    {
+     "quote": "Glue Pipe. Easy to do it on straight ground prior to trenching",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Pipe is glued on straight ground before trenching."
+  },
+  {
+   "field": "sequence",
+   "id": "s-26515ff5e4",
+   "sources": [
+    {
+     "quote": "Call power company for inspection.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The power company is called for inspection after the conduit is buried."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-7c85b6a779",
+   "sources": [
+    {
+     "quote": "Bury everything. Note in case of rain, conduit will float up.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Conduit floats up in rain if buried carelessly."
+  },
+  {
+   "field": "why",
+   "id": "s-fb866f3274",
+   "sources": [
+    {
+     "quote": "Point of going to 3”: not easy to find sch 80 2.5” conduit, which is required for meter riser.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The run goes to 3 inch because Sch 80 2.5 inch conduit is hard to find."
+  }
+ ],
+ "title": "Electrical Service Entrance",
+ "updated": "2026-12-20T21:02:09+00:00"
+}

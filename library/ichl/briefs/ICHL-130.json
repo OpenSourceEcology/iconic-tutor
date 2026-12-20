@@ -1,0 +1,163 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-130",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e96e4f22a9",
+    "s-4e5eae04ab"
+   ],
+   "field": "dimensions",
+   "id": "q-5b5d83af36",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the washer drain 2 inch or 3 inch? The SH4 review shows a 2 inch, 30 inch tall standpipe, but an SH4 note asks whether the pipe should be 3 inch because it must empty into the 3 inch drain.",
+   "state": "open",
+   "why": "It sets the pipe, the trap and the test cap."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-181a38b6af",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the maximum run from the washer trap before the drain meets the vent or the 3 inch stack?",
+   "state": "open",
+   "why": "The SH4 note asks it and no source answers it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-2743fbd1e2",
+   "sources": [
+    {
+     "quote": "Fixture DWV branch. Scope: Defines standpipe/trap/drain route and connection serving the clothes washer. Boundary: excludes washer supply hoses, appliance internals, and main stack beyond the branch connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture DWV branch. Scope: Defines standpipe/trap/drain route and connection serving the clothes washer. Boundary: excludes washer supply hoses, appliance internals, and main stack beyond the branch connection."
+  },
+  {
+   "field": "best_source",
+   "id": "s-fb291ba786",
+   "sources": [
+    {
+     "quote": "vBOM + pictures -",
+     "sha256": "d63535fdba34f92fbdfd8dcf3e4397593e603286a5a2969ceeda6fe0a4a5ea67",
+     "title": "Washer Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/Washer_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to a Build 4 slide with the washer drain vBOM and pictures."
+  },
+  {
+   "field": "parts",
+   "id": "s-e96e4f22a9",
+   "sources": [
+    {
+     "quote": "2” Washer Standpipe\n30” tall",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH4 review shows a 2 inch washer standpipe, 30 inches tall."
+  },
+  {
+   "field": "parts",
+   "id": "s-c98138ba05",
+   "sources": [
+    {
+     "quote": "Standpipe assembly from trap to washer box i sin the washer closet framing.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The standpipe runs from the trap to the washer box in the washer closet framing, and the washer box has Sharkbites ready to connect."
+  },
+  {
+   "field": "joints",
+   "id": "s-facc83769a",
+   "sources": [
+    {
+     "quote": "Laundry utility module - put protector plate over trap area; stub out of the trap slips into Utility Wall upon install.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the laundry utility module a protector plate goes over the trap area, and the stub out of the trap slips into the utility wall on install."
+  },
+  {
+   "field": "function",
+   "id": "s-a179bc10df",
+   "sources": [
+    {
+     "quote": "Condensing washer/dryer is used (ventless)",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The washer is a condensing, ventless washer/dryer, so no dryer vent duct is run."
+  },
+  {
+   "field": "checks",
+   "id": "s-81e21e9481",
+   "sources": [
+    {
+     "quote": "Use 2” balloon for washer 40 PSI for 2”",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "For the vacuum test the washer drain is closed with a 2 inch balloon, rated 40 PSI."
+  },
+  {
+   "field": "why",
+   "id": "s-2bc9441a53",
+   "sources": [
+    {
+     "quote": "Get rid of this air admittance valve (AAV) - washer can share AAV with bathroom sink",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The washer can share an air admittance valve with the bathroom sink."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-4e5eae04ab",
+   "sources": [
+    {
+     "quote": "Washer drain needs to ‘empty’ into 3” drain. But what is maximum ‘run’ allowed before it empties? Is that determined by location of vent? If so, this pipe should be 3”.",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "An SH4 note asks whether the washer drain should be 3 inch pipe, since it has to empty into the 3 inch drain and the allowed run depends on the vent location."
+  }
+ ],
+ "title": "Washer Drain",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

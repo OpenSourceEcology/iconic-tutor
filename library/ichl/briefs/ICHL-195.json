@@ -1,0 +1,108 @@
+{
+ "family": "family:doors-and-glazing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-195",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-f23db93ef3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the bore diameters, backset and the height of the knob or lever from the floor for the standard interior and exterior doors?",
+   "state": "open",
+   "why": "The knob notes only cover the keyless Schlage lock and a bifold knob height."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-49c215b259",
+   "sources": [
+    {
+     "quote": "Door hardware component. Scope: Defines knob/lever/latch hardware, bore locations, strike alignment, and door/frame interface. Boundary: excludes door leaf/frame geometry and access-control electronics.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Door hardware component. Scope: Defines knob/lever/latch hardware, bore locations, strike alignment, and door/frame interface. Boundary: excludes door leaf/frame geometry and access-control electronics."
+  },
+  {
+   "field": "best_source",
+   "id": "s-1cc6f847f7",
+   "sources": [
+    {
+     "quote": "Hardware install",
+     "sha256": "0e57fd83621aa1ac0b011cefd07cbd9392791749419db4c8016578ac13f4a678",
+     "title": "Door Knobs",
+     "url": "https://wiki.opensourceecology.org/wiki/Door_Knobs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links a hardware install slide in Build 6 and a video and garage door knob slide in Build 8."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-68fa0f12c1",
+   "sources": [
+    {
+     "quote": "Predrill to not split jamb",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Predrill the jamb to avoid splitting it when installing the keyless front door lock."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-48bc268367",
+   "sources": [
+    {
+     "quote": "Cutting head off a screw will lessen wood splitting",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cutting the head off a screw lessens wood splitting."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-dd39686b3c",
+   "sources": [
+    {
+     "quote": "Bend out tab to prevent door rattling",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bend out the tab to prevent the door rattling."
+  },
+  {
+   "field": "tools",
+   "id": "s-dbda5faca9",
+   "sources": [
+    {
+     "quote": "Take off door knob in 24 seconds",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Taking off a door knob takes 24 seconds."
+  }
+ ],
+ "title": "Door Knobs",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

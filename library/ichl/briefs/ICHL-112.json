@@ -1,0 +1,80 @@
+{
+ "family": "family:water-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-112",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-a73ce3c350",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What hose bib and freeze-proof shutoff do we buy, and what length is the stem through the wall?",
+   "state": "open",
+   "why": "The decks show the layout but no part or stem length."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-98fa2f7179",
+   "sources": [
+    {
+     "quote": "Plumbing fixture assembly. Scope: Defines exterior hose-bib valve, supply connection, mounting, penetration, and freeze/weather interface. Boundary: excludes general water distribution and exterior landscaping irrigation.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plumbing fixture assembly. Scope: Defines exterior hose-bib valve, supply connection, mounting, penetration, and freeze/weather interface. Boundary: excludes general water distribution and exterior landscaping irrigation."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e799eaf008",
+   "sources": [
+    {
+     "quote": "36” high through mid of utility wall. Probe first + winter shutoff accessible through Wallo. Mount block for hose bib.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hose bib sits 36 inches high through the middle of the utility wall, on a mounting block, with winter shutoff reachable through the Wallo panel."
+  },
+  {
+   "field": "parts",
+   "id": "s-b4efb0db70",
+   "sources": [
+    {
+     "quote": "Freeze-proof shutoff to hose bib",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A freeze-proof shutoff feeds the hose bib in the Sharkbite water distribution layout."
+  },
+  {
+   "field": "function",
+   "id": "s-ca17337813",
+   "sources": [
+    {
+     "quote": "Allows for gravity drain of water from outside garden hose",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The supply is meant to let water drain by gravity out of the outside garden hose."
+  }
+ ],
+ "title": "Hose Bib Assembly",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

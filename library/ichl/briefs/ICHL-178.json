@@ -1,0 +1,178 @@
+{
+ "family": "family:doors-and-glazing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-178",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-3ce34779bf",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The registry lists Exterior Doors twice, here and at ICHL-081. Is this one module referenced from two steps, or two separate modules?",
+   "state": "open",
+   "why": "The two entries share the same wiki page and slides."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-93e2daaf83",
+   "sources": [
+    {
+     "quote": "Opening assembly. Scope: Defines exterior door unit geometry, frame, rough-opening relationship, anchorage, operation clearance, and weather-sealing interfaces. Boundary: excludes wall framing, surrounding trim/siding, and access-control hardware unless explicitly bundled. Registry flag: Same canonical target also appears at ICHL-081. Confirm whether these are intentionally separate workflow/context occurrences or one object referenced from multiple steps.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Opening assembly. Scope: Defines exterior door unit geometry, frame, rough-opening relationship, anchorage, operation clearance, and weather-sealing interfaces. Boundary: excludes wall framing, surrounding trim/siding, and access-control hardware unless explicitly bundled. Registry flag: Same canonical target also appears at ICHL-081. Confirm whether these are intentionally separate workflow/context occurrences or one object referenced from multiple steps."
+  },
+  {
+   "field": "best_source",
+   "id": "s-49f2729fc1",
+   "sources": [
+    {
+     "quote": "*French door cheatsheet",
+     "sha256": "3a7f7be70355c11aebfeb933eeb417f3cb805fe70a2061c6ee7dde166e048b00",
+     "title": "8 Exterior Doors",
+     "url": "https://wiki.opensourceecology.org/wiki/8_Exterior_Doors"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links a French door cheatsheet and a French door troubleshooting slide in Build 7."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6c25ec27cc",
+   "sources": [
+    {
+     "quote": "Prepare aperture. Prepare bottom ledge so door sits level on the ground.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "French door set-up: prepare the aperture and the bottom ledge so the door sits level."
+  },
+  {
+   "field": "sequence",
+   "id": "s-7a9898b192",
+   "sources": [
+    {
+     "quote": "Make one jamb vertical using a level",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Make one jamb vertical with a level, then fix the frame to the house framing and make the door plane with a string."
+  },
+  {
+   "field": "checks",
+   "id": "s-97ec813f47",
+   "sources": [
+    {
+     "quote": "Plumb - via leveling with laser level and bubble level. On each side.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plumb is checked with a laser level and bubble level on each side, level with a bubble level on the horizontal ledge."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-ffaf8cb16b",
+   "sources": [
+    {
+     "quote": "The door structure is heavy and flexible, it can warp easily out of plane.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The door structure is heavy and flexible and can warp out of plane."
+  },
+  {
+   "field": "checks",
+   "id": "s-39fa20690b",
+   "sources": [
+    {
+     "quote": "If cross lines are identical in length, this verifies for square door frame - which should validate plumbness of door frame",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "If the cross-line lengths are identical, the door frame is square."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-964ca88ae7",
+   "sources": [
+    {
+     "quote": "Door reveal - if not lined up but door is in plane, then the hinges need shims",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "If the reveal between the two doors does not line up while the door is in plane, the hinges need shims."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-5eaef0fbdd",
+   "sources": [
+    {
+     "quote": "Reveal will not line up if hinges are not at the same height from the floor and door frame verticals are not parallel",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "On a slanted floor the reveal will not line up because the hinges are at different heights and the jambs are not parallel."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-0194cf113c",
+   "sources": [
+    {
+     "quote": "Both sides must move, otherwise mid door gap will become uneven.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The fix was to move both sides by adjusting hinge shims, because moving one side makes the mid door gap uneven."
+  },
+  {
+   "field": "parts",
+   "id": "s-b125007c6d",
+   "sources": [
+    {
+     "quote": "Threshold is screwed down to aluminum underneath",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The threshold is screwed to aluminum underneath, with a weather strip that slips onto it, and the bolt receiver goes into the threshold."
+  }
+ ],
+ "title": "Exterior Doors",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

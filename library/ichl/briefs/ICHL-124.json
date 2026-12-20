@@ -1,0 +1,202 @@
+{
+ "family": "family:trenching-sitework",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-124",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-4783792387",
+    "s-1bce9ac5df",
+    "s-9100c9b4c9"
+   ],
+   "field": "dimensions",
+   "id": "q-6aebd4618a",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The decks give three slopes for the 4 inch sewer: 1/4 inch per foot, 1/4 to 1/2 inch per foot, and 1/6 inch per foot. Which one do we build and what is the allowed range?",
+   "state": "open",
+   "why": "The slope sets the trench bottom and the checks."
+  },
+  {
+   "about": [],
+   "field": "checks",
+   "id": "q-a3a99ed765",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What tolerance on slope and depth do we accept at the ends and along the run?",
+   "state": "open",
+   "why": "The correction slides give plus or minus 4 inches at the ends and plus or minus 2 inches in process, but not for a standard job."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-5cbdaf437c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which pipe do we specify, SDR35 ASTM D3034 sewer pipe or ASTM D2729 septic pipe?",
+   "state": "open",
+   "why": "Both are priced on the materials slide."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-6e22e0f5ee",
+   "sources": [
+    {
+     "quote": "Sewer site assembly / process. Scope: Defines trench geometry plus sanitary pipe placement, slope, bedding, and backfill between house and sewer connection. Boundary: excludes interior DWV and the municipal sewer beyond the connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sewer site assembly / process. Scope: Defines trench geometry plus sanitary pipe placement, slope, bedding, and backfill between house and sewer connection. Boundary: excludes interior DWV and the municipal sewer beyond the connection."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-4783792387",
+   "sources": [
+    {
+     "quote": "¼” per foot drop for 4” pipe is good",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A drop of 1/4 inch per foot is good for 4 inch sewer pipe."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1bce9ac5df",
+   "sources": [
+    {
+     "quote": "Slope for 4” pipe is ¼”-½” per foot",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The materials slide gives the slope for 4 inch pipe as 1/4 to 1/2 inch per foot."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9100c9b4c9",
+   "sources": [
+    {
+     "quote": "1/6” drop per foot",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sewer diagram on the Sycamore hookup shows a 1/6 inch drop per foot."
+  },
+  {
+   "field": "parts",
+   "id": "s-d159c404dc",
+   "sources": [
+    {
+     "quote": "Dump in 6” gravel, so we are 4” below mark now, with correct grade.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The pipe is set on 6 inches of gravel, tamped to leave the bed 4 inches below the mark."
+  },
+  {
+   "field": "parts",
+   "id": "s-ca58f45b92",
+   "sources": [
+    {
+     "quote": "Use small rock fines for setting final grade. Use clean gravel that flows easily",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Small rock fines set the final grade, using clean gravel that flows easily."
+  },
+  {
+   "field": "materials",
+   "id": "s-ac1a5c026a",
+   "sources": [
+    {
+     "quote": "30’/ton - For 2’ trench, each ton covers  about 30’ of trench at 4” rock depth",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each ton of gravel covers about 30 feet of a 2 foot trench at 4 inch rock depth."
+  },
+  {
+   "field": "sequence",
+   "id": "s-29ce2bd393",
+   "sources": [
+    {
+     "quote": "Then install pipe onto leveled trench. Check initial level. Make fine adjustments. Make bell holes, and glue.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The pipe is installed on the leveled bed, bell holes are made, then it is glued and the final slope checked."
+  },
+  {
+   "field": "sequence",
+   "id": "s-f9b2f6848b",
+   "sources": [
+    {
+     "quote": "Final bury in 2' lifts.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The glued pipe is buried in 2 foot lifts."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-272f768b29",
+   "sources": [
+    {
+     "quote": "Note 6’ is pretty deep - issue becomes straddling without cave-in. Work in 2 pieces of 40’.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "At 6 feet deep the trench is hard to straddle without caving in, so it is worked in two 40 foot pieces."
+  },
+  {
+   "field": "materials",
+   "id": "s-4c9f3c609d",
+   "sources": [
+    {
+     "quote": "$133 pipe/100 ft. Belled - same price. SDR35 - $180",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Belled sewer pipe cost $133 per 100 feet, and SDR35 cost $180."
+  }
+ ],
+ "title": "Trenching And Pipe",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

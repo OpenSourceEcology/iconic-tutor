@@ -1,0 +1,177 @@
+{
+ "family": "family:trenching-sitework",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-009",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-b6d5e219a5",
+    "s-8b22e6822d"
+   ],
+   "field": "dimensions",
+   "id": "q-95fc29c7a1",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The deck says 34 inches deep from pole to house, but another slide says a straight run only needs 24 inches of cover. Is 34 inches our standard, and does 24 inches come from the Ameren rule?",
+   "state": "open",
+   "why": "The depth sets the trencher setting and the elbows."
+  },
+  {
+   "about": [],
+   "field": "parameters",
+   "id": "q-b3b6b99be3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What changes if the utility is not Ameren, and who sets the minimum cover for another utility?",
+   "state": "open",
+   "why": "Cover and conduit specs are tied to one utility in the sources."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-2baec809b9",
+   "sources": [
+    {
+     "quote": "Site utility trench / conduit assembly. Scope: Defines the route, excavation, depth/grade, bedding/backfill, house-entry relationship, and all conduit necessary for the electrical service between the utility service and the power meter at the house. Boundary: extends from the utility pole or ground-mounted transformer at the utility end all the way to the power meter at the house end, including the complete conduit run between these endpoints. Excludes the utility equipment itself, interior distribution, and unrelated earthwork.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Site utility trench / conduit assembly. Scope: Defines the route, excavation, depth/grade, bedding/backfill, house-entry relationship, and all conduit necessary for the electrical service between the utility service and the power meter at the house. Boundary: extends from the utility pole or ground-mounted transformer at the utility end all the way to the power meter at the house end, including the complete conduit run between these endpoints. Excludes the utility equipment itself, interior distribution, and unrelated earthwork."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-4598993e10",
+   "sources": [
+    {
+     "quote": "Trencher. Min 24” requirement to top of PVC.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The trencher must leave at least 24 inches to the top of the PVC."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b6d5e219a5",
+   "sources": [
+    {
+     "quote": "From Pole to House - 34” Deep: as far as possible towards expansion coupling of meter base - or Delta=4”. Start 4-6” from pole",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "From pole to house the trench is 34 inches deep, as far as possible toward the meter base, starting 4-6 inches from the pole."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ff4b7f02b2",
+   "sources": [
+    {
+     "quote": "From House to Pole - 30”Deep: Start under expansion coupling. Go as far as needed towards pole  so that depth ends up at is a minimum of 27” so we have 24” to top of PVC.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "From house to pole the trench starts at 30 inches deep and must end at least 27 inches deep."
+  },
+  {
+   "field": "checks",
+   "id": "s-c24ce8962e",
+   "sources": [
+    {
+     "quote": "QC - After trenching, verify 27” min everywhere",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "After trenching, verify the trench is at least 27 inches deep everywhere."
+  },
+  {
+   "field": "checks",
+   "id": "s-1eb3da5b97",
+   "sources": [
+    {
+     "quote": "QC - after drop, verify 24” everywhere minimum.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the pipe is dropped in, verify 24 inches of cover minimum everywhere."
+  },
+  {
+   "field": "function",
+   "id": "s-8b22e6822d",
+   "sources": [
+    {
+     "quote": "Straight line using 2.5” conduit (no bends) is buried minimum 24” below natural ground",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 2.5 inch conduit run is straight with no bends and buried at least 24 inches below natural ground."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-2513a10170",
+   "sources": [
+    {
+     "quote": "Bury everything. Note in case of rain, conduit will float up.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the conduit is buried, rain can make it float up."
+  },
+  {
+   "field": "sequence",
+   "id": "s-223acf80f6",
+   "sources": [
+    {
+     "quote": "Bury a small section of conduit towards the pole - so that pipe is immobilized from moving to/away from pole when finishing the house side of conduit.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A short section of conduit toward the pole is buried first so the pipe cannot move while the house side is finished."
+  },
+  {
+   "field": "checks",
+   "id": "s-d3edbd2ad8",
+   "sources": [
+    {
+     "quote": "Call power company for inspection.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The power company is called for inspection before the final QC of the buried conduit."
+  }
+ ],
+ "title": "Electrical Trenching",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

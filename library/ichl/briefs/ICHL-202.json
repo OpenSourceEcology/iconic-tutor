@@ -1,0 +1,189 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-202",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-815f442f42",
+    "s-108ead10f3"
+   ],
+   "field": "parts",
+   "id": "q-c421308218",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide asks for a 0.2 mm (8 mil) poly barrier, another has a 0.8 mm underlayment with a note that it may already be a vapor barrier. What layers go under the floor on the concrete slab?",
+   "state": "open",
+   "why": "The substrate layers set the parts list and the floor height at doors."
+  },
+  {
+   "about": [
+    "s-757b378aae"
+   ],
+   "field": "what",
+   "id": "q-de7a104393",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The older slides cite laminate and EZ Plank instructions, while the later ones say vinyl plank. Is the floor laminate or vinyl plank now?",
+   "state": "open",
+   "why": "The underlayment, cutting tools and gap rules differ between the two."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-5df0b12555",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is a separate moisture barrier needed in addition to the underlayment, or does the all-in-one underlayment do both?",
+   "state": "open",
+   "why": "The slide asks the question and never answers it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-9fe571b9a2",
+   "sources": [
+    {
+     "quote": "Finish-floor system. Scope: Defines finished floor material field, layout, substrate requirements, joints, and room boundaries. Boundary: excludes structural subfloor/slab and special transitions treated separately.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Finish-floor system. Scope: Defines finished floor material field, layout, substrate requirements, joints, and room boundaries. Boundary: excludes structural subfloor/slab and special transitions treated separately."
+  },
+  {
+   "field": "best_source",
+   "id": "s-2cf580aebd",
+   "sources": [
+    {
+     "quote": "Hallway flooring procedure",
+     "sha256": "62bd20e96859557762e51988181b005c9495c02021e50a67b447af68875f63f7",
+     "title": "36.5 Flooring",
+     "url": "https://wiki.opensourceecology.org/wiki/36.5_Flooring"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists the hallway flooring procedure slides as a build document."
+  },
+  {
+   "field": "best_source",
+   "id": "s-1a317705f5",
+   "sources": [
+    {
+     "quote": "Installation hints and cheatsheet",
+     "sha256": "62bd20e96859557762e51988181b005c9495c02021e50a67b447af68875f63f7",
+     "title": "36.5 Flooring",
+     "url": "https://wiki.opensourceecology.org/wiki/36.5_Flooring"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists an installation hints and cheatsheet slide."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-81b192dc48",
+   "sources": [
+    {
+     "quote": "Direction: perp to front door",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plank direction is perpendicular to the front door."
+  },
+  {
+   "field": "function",
+   "id": "s-757b378aae",
+   "sources": [
+    {
+     "quote": "Concrete n Concrete subfloors shall be cured for at least 90 days before beginning the installation (Moisture Test: Moisture vapor transmission shall not exceed 3 lbs./1000 sq.ft./24 hours per ASTM F 1869 Calcium Chloride Test).",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Concrete subfloor must cure at least 90 days before flooring installation, with moisture vapor transmission not above 3 lbs per 1000 sq ft per 24 hours."
+  },
+  {
+   "field": "parts",
+   "id": "s-108ead10f3",
+   "sources": [
+    {
+     "quote": "Underlayment is 0.8 mm",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The underlayment is 0.8 mm thick."
+  },
+  {
+   "field": "parts",
+   "id": "s-815f442f42",
+   "sources": [
+    {
+     "quote": "Needs .2 mm poly barrier (8 mil). 6 mil even if it has vapor barrier.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "One slide calls for a .2 mm (8 mil) poly barrier, and 6 mil even when the underlayment has a vapor barrier."
+  },
+  {
+   "field": "parts",
+   "id": "s-db63bb672d",
+   "sources": [
+    {
+     "quote": "Use moisture barrier on concrete.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Use a moisture barrier on concrete."
+  },
+  {
+   "field": "parameters",
+   "id": "s-872ab6083a",
+   "sources": [
+    {
+     "quote": "T-molding if 30’ L or W",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A T-molding is needed if the floor is 30 feet in length or width."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-134925bd1c",
+   "sources": [
+    {
+     "quote": "No wedges! Point is - walls will not be straight. Therefore, use a laser to see where the wall bows, and space the plank accordingly",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Do not use wedges; walls are not straight, so use a laser to see where the wall bows and space the planks accordingly."
+  }
+ ],
+ "title": "Flooring",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

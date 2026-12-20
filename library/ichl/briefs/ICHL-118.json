@@ -1,0 +1,41 @@
+{
+ "family": "family:water-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-118",
+ "members": [],
+ "parking_lot": [],
+ "questions": [],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-61c1cd87fc",
+   "sources": [
+    {
+     "quote": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing."
+  },
+  {
+   "field": "sequence",
+   "id": "s-9ed11ecfb4",
+   "sources": [
+    {
+     "quote": "Drill hole for power cord/drain at top, and drill hole for water supply at bottom",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dishwasher is connected by drilling a hole for the power cord and drain at the top and a hole for water supply at the bottom."
+  }
+ ],
+ "title": "Dishwasher Rough Water Supply",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

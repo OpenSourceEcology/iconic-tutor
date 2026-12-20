@@ -1,0 +1,130 @@
+{
+ "family": "family:interior-trim-and-millwork",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-172",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-7a6b72b36f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The window slides show 1x4 MDF pieces and a ripped 1x6 select jamb. Which piece is which: head, sill, side casing, jamb?",
+   "state": "open",
+   "why": "The slides label stock sizes without naming the pieces."
+  },
+  {
+   "about": [],
+   "field": "variants",
+   "id": "q-abe941f706",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Casing is narrow side out on floor two but narrow side up or down in places on floor one. When does each apply?",
+   "state": "open",
+   "why": "The two window trim slides differ in casing orientation."
+  },
+  {
+   "about": [
+    "s-e039993c95"
+   ],
+   "field": "best_source",
+   "id": "q-2767329cea",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Several trim slides in the Build 6 deck say 'Interior trim incorrect'. Is the window trim assembly slide still right?",
+   "state": "open",
+   "why": "The wiki points to this deck as the build doc."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-9861965002",
+   "sources": [
+    {
+     "quote": "Interior opening trim. Scope: Defines visible interior trim around windows and its joints/returns to wall finish and frame. Boundary: excludes window unit, exterior trim, and general wall finish.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior opening trim. Scope: Defines visible interior trim around windows and its joints/returns to wall finish and frame. Boundary: excludes window unit, exterior trim, and general wall finish."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b86e73f961",
+   "sources": [
+    {
+     "quote": "Interior window trim assembly",
+     "sha256": "c878554a678e8738d1a13c37bd24836832314c34ed9b1e61ebd1fbab0e058d1f",
+     "title": "Interior Window Trim",
+     "url": "https://wiki.opensourceecology.org/wiki/Interior_Window_Trim"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the Build 6 deck slide for the interior window trim assembly."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-dffaa436fb",
+   "sources": [
+    {
+     "quote": "Rip Jamb flush with beadboard.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The window jamb is ripped flush with the beadboard."
+  },
+  {
+   "field": "parts",
+   "id": "s-9a4579f573",
+   "sources": [
+    {
+     "quote": "Casing (narrow side out)",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Window casing is placed with its narrow side out on the second-floor windows."
+  },
+  {
+   "field": "parts",
+   "id": "s-f7bf72df84",
+   "sources": [
+    {
+     "quote": "1 x 6 x 8' Select Pine Board Window and door side jambs + garage door",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Window and door side jambs are stained 1 x 6 x 8' select pine boards."
+  },
+  {
+   "field": "best_source",
+   "id": "s-e039993c95",
+   "sources": [
+    {
+     "quote": "Interior trim incorrect",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Some slides in the window trim section of Build 6 are marked as incorrect."
+  }
+ ],
+ "title": "Interior Window Trim",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

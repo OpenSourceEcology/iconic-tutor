@@ -1,0 +1,295 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-159",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-907d9d621f",
+    "s-cbeb20dc21"
+   ],
+   "field": "dimensions",
+   "id": "q-351bb250d7",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide gives the initial skirt depth as 7.5 inches, another as 7. Which is right?",
+   "state": "open",
+   "why": "The excavation and bucket pass depend on it."
+  },
+  {
+   "about": [
+    "s-5c5d0822f0"
+   ],
+   "field": "dimensions",
+   "id": "q-83833fe678",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Skirt detail v1 shows an 8.5 inch excavation, v2 and v3 show 9. Is 9 inches current?",
+   "state": "open",
+   "why": "Three versions are in Build 5."
+  },
+  {
+   "about": [
+    "s-b36119bad7"
+   ],
+   "field": "variants",
+   "id": "q-265abdf4fd",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Do we still build the 12 inch stained gravel box, or has the paver edger skirt replaced it?",
+   "state": "open",
+   "why": "The box concept is in Build 4, the pavers in Build 5."
+  },
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-03214d568f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which edger layout is standard: long way Holland, short way, square or long dog? The slide lists prices and traits but not which trait goes with which.",
+   "state": "open",
+   "why": "Edge cost and labor differ by layout."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-d5a7a9d11d",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the standard way to protect buried horizontal insulation from rodents?",
+   "state": "open",
+   "why": "Build SEH 4 asks this and leaves it unanswered."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-3b5ad169cc",
+   "sources": [
+    {
+     "quote": "Foundation exterior finish / landscape-edge assembly. Scope: Defines foundation skirt protection/finish together with bordering edger relationship at grade. Boundary: excludes structural foundation, general siding field, and broader landscape layout.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation exterior finish / landscape-edge assembly. Scope: Defines foundation skirt protection/finish together with bordering edger relationship at grade. Boundary: excludes structural foundation, general siding field, and broader landscape layout."
+  },
+  {
+   "field": "best_source",
+   "id": "s-69aa9adf1f",
+   "sources": [
+    {
+     "quote": "Transition from front door",
+     "sha256": "a9b305f96e2efe7bd5ff543b39688ef29bde232ebb826b0018b48bbc86ecc05b",
+     "title": "24 Skirt",
+     "url": "https://wiki.opensourceecology.org/wiki/24_Skirt"
+    }
+   ],
+   "status": "sourced",
+   "text": "The skirt page links a Build 5 slide on the transition from the front door."
+  },
+  {
+   "field": "best_source",
+   "id": "s-6cc68cfdf6",
+   "sources": [
+    {
+     "quote": "Edger example patterns and blocks",
+     "sha256": "024652f839c8673e9030811961d00b0fd274535722690842751bde2127a5537a",
+     "title": "Edgers",
+     "url": "https://wiki.opensourceecology.org/wiki/Edgers"
+    }
+   ],
+   "status": "sourced",
+   "text": "The edgers page links Build 5 example patterns and blocks."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-87518d4abe",
+   "sources": [
+    {
+     "quote": "9” excavation for skirt",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Skirt details v2 and v3 show a 9 inch excavation for the skirt."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-5c5d0822f0",
+   "sources": [
+    {
+     "quote": "8.5” excavation for skirt",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Skirt detail v1 shows an 8.5 inch excavation."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-907d9d621f",
+   "sources": [
+    {
+     "quote": "7.5” initial for skirt",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Initial skirt depth is 7.5 inches on the v2 detail."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-cbeb20dc21",
+   "sources": [
+    {
+     "quote": "Skirt next to house - side to side with bucket gets it exactly to 7”",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Initial skirt depth is 7 inches on the slope detail, reached by running the bucket side to side next to the house."
+  },
+  {
+   "field": "parts",
+   "id": "s-bceb1c046b",
+   "sources": [
+    {
+     "quote": "4x8x2-⅜” tall 54 c 5.8 lb",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The edger block listed is 4x8x2-3/8 inches tall, 54 cents, 5.8 lb."
+  },
+  {
+   "field": "materials",
+   "id": "s-c8323c0a52",
+   "sources": [
+    {
+     "quote": "TOTAL EDGE: 420’ Long Way Holland - $320 Short Way Holland - $640 Square - $370 Long Dog - $410",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Edge totals 420 feet; listed prices: long way Holland $320, short way $640, square $370, long dog $410."
+  },
+  {
+   "field": "materials",
+   "id": "s-de0a3173e2",
+   "sources": [
+    {
+     "quote": "Cost for 400 pavers needed is only $200!",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 4 estimates 400 Holland pavers as the gravel skirt for $200."
+  },
+  {
+   "field": "variants",
+   "id": "s-b36119bad7",
+   "sources": [
+    {
+     "quote": "Stained 2x6 next to the vinyl foundation insulation skirt - part of a long box that is 12\" wide - all around house.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "An earlier concept was a stained 2x6 box 12 inches wide around the house, filled with dirt and 2 inches of pea gravel."
+  },
+  {
+   "field": "variants",
+   "id": "s-33d51ef8df",
+   "sources": [
+    {
+     "quote": "why not use the holland stone edging as the gravel skirt?",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 4 asks why not use the Holland stone edging as the gravel skirt."
+  },
+  {
+   "field": "sequence",
+   "id": "s-93baf14428",
+   "sources": [
+    {
+     "quote": "Concept: uncover all, then cover back after skirt is done",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Concept: uncover all the soil, then cover back after the skirt is done."
+  },
+  {
+   "field": "sequence",
+   "id": "s-b84a89bcb0",
+   "sources": [
+    {
+     "quote": "Skirt Finish Deck correction Lay brick Backfill Edge stabilization",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Skirt finish order: deck correction, lay brick, backfill, edge stabilization."
+  },
+  {
+   "field": "joints",
+   "id": "s-4213e7c4d7",
+   "sources": [
+    {
+     "quote": "3” treated wood washer ramset into foundation holds insulation in place",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation insulation is held in place with a 3 inch treated wood washer ramset into the foundation."
+  },
+  {
+   "field": "tools",
+   "id": "s-6bcf6aaea5",
+   "sources": [
+    {
+     "quote": "Lay edger block 4 hr",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Laying edger block is budgeted at 4 hours."
+  }
+ ],
+ "title": "Foundation Skirt With Edgers",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

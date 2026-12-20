@@ -1,0 +1,121 @@
+{
+ "family": "family:roof-membrane-and-edge",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-288",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-cd0497969d",
+    "s-aaa10f07c3"
+   ],
+   "field": "parts",
+   "id": "q-93b884ab20",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is hardware cloth with fender washers the current mesh, replacing the earlier window screen?",
+   "state": "open",
+   "why": "Slides show both."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-ccc74b9397",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the hardware cloth opening size, and how high does it stand above the roof?",
+   "state": "open",
+   "why": "Neither is given in the decks."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-9fdb1b17dc",
+   "sources": [
+    {
+     "quote": "Roof ballast-retention component. Scope: Defines mesh/screen geometry that retains roof gravel while allowing drainage at edges/outlets. Boundary: excludes the gravel layer itself, gutter, and waterproofing membrane.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof ballast-retention component. Scope: Defines mesh/screen geometry that retains roof gravel while allowing drainage at edges/outlets. Boundary: excludes the gravel layer itself, gutter, and waterproofing membrane."
+  },
+  {
+   "field": "parts",
+   "id": "s-aaa10f07c3",
+   "sources": [
+    {
+     "quote": "Gravel holder hardware cloth with 1” fender washer",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Gravel holder is hardware cloth with a 1 inch fender washer."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-abbe346569",
+   "sources": [
+    {
+     "quote": "Spacer screw with ferrule so unsupported gutter mesh distance is 10” inches",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A spacer screw with ferrule keeps the unsupported mesh span to 10 inches."
+  },
+  {
+   "field": "parts",
+   "id": "s-d5be1b07ff",
+   "sources": [
+    {
+     "quote": "2x4 vertical supports\nGutter mesh. Or hardware cloth bent at 90” for right angle reinforcement",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mesh is gutter mesh or hardware cloth bent at 90 degrees for reinforcement, with 2x4 vertical supports."
+  },
+  {
+   "field": "parts",
+   "id": "s-cd0497969d",
+   "sources": [
+    {
+     "quote": "Window screen gravel block  underneath 2x6 board, stapled under white band",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Earlier version: window screen gravel block stapled under the white band, beneath the 2x6."
+  },
+  {
+   "field": "sequence",
+   "id": "s-15616cd00c",
+   "sources": [
+    {
+     "quote": "Install Top Band mount + Gravel Mesh",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mesh is installed with the top band mount before gravel is spread."
+  }
+ ],
+ "title": "Gravel Retention Mesh",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

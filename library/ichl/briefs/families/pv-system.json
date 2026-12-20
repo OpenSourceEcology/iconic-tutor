@@ -1,0 +1,192 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:pv-system",
+ "members": [
+  "ICHL-074",
+  "ICHL-075",
+  "ICHL-142",
+  "ICHL-143",
+  "ICHL-144",
+  "ICHL-145",
+  "ICHL-146",
+  "ICHL-147",
+  "ICHL-148",
+  "ICHL-149",
+  "ICHL-150"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-50c281c803"
+   ],
+   "field": "parameters",
+   "id": "q-f5d7a1f6c7",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The Build 5 deck says the PV design must be approved by a qualified engineer for a hybrid inverter system. Is that still required, and who signs off?",
+   "state": "open",
+   "why": "It decides whether the PV path can be released as an open design as is."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-e7b7e4dbb5",
+   "sources": [],
+   "status": "draft",
+   "text": "Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit."
+  },
+  {
+   "field": "boundary",
+   "id": "s-7b8f993d1d",
+   "sources": [],
+   "status": "draft",
+   "text": "These 11 modules are built the same way and share their answers: PV Array Modules, PV Runners, Inverter, Inverter Ac Disconnect, PV Dc Disconnect, Inverter Battery, PV String Design, PV Combiner, PV Run From Roof, PV Panels, PV Mounting."
+  },
+  {
+   "field": "parameters",
+   "id": "s-7c0fef2f31",
+   "sources": [
+    {
+     "quote": "Run panels E-W lenghtwise to minimize  the runner lengths",
+     "sha256": "594f5f094438663356543dcdec228bc8cdae8f60d829914140bb5c05e6938010",
+     "title": "PV Array Design Guide",
+     "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+    }
+   ],
+   "status": "sourced",
+   "text": "Panels are run east-west lengthwise to keep the runners short."
+  },
+  {
+   "field": "parameters",
+   "id": "s-e490682ed6",
+   "sources": [
+    {
+     "quote": "Number of panels per string is determined by voltage of inverter=500VDC.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The number of panels per string is set by the inverter's voltage limit, designed on Voc."
+  },
+  {
+   "field": "parameters",
+   "id": "s-e62b23161b",
+   "sources": [
+    {
+     "quote": "Locate inverters on opposite sides of workshop (N and S) to minimize wire lengths.",
+     "sha256": "594f5f094438663356543dcdec228bc8cdae8f60d829914140bb5c05e6938010",
+     "title": "PV Array Design Guide",
+     "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+    }
+   ],
+   "status": "sourced",
+   "text": "Inverters are placed on opposite sides of the workshop to shorten wire runs."
+  },
+  {
+   "field": "why",
+   "id": "s-ab124e36cc",
+   "sources": [
+    {
+     "quote": "Metallic conduit is required for PV on rooftop and inside walls",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls."
+  },
+  {
+   "field": "why",
+   "id": "s-b07f3981c9",
+   "sources": [
+    {
+     "quote": "Note that bypass diodes protect the PV panel ‘lengthwise’ and thus the preferred orientation of panels for snow/debris shading is horizontal",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Panels are laid out horizontally because bypass diodes protect each panel lengthwise, so snow at the bottom knocks out only one of three substrings."
+  },
+  {
+   "field": "parameters",
+   "id": "s-54befde369",
+   "sources": [
+    {
+     "quote": "Design +/- 12” tolerance for LFMC length",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Conduit with wire inside is hard to adjust, so lengths are designed with plus or minus 12 inches of tolerance."
+  },
+  {
+   "field": "tools",
+   "id": "s-72dc5b4615",
+   "sources": [
+    {
+     "quote": "Crimper for PV wire",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A crimper for PV wire is on the tool list for the PV power system."
+  },
+  {
+   "field": "sequence",
+   "id": "s-846ea33f61",
+   "sources": [
+    {
+     "quote": "Install transfer switch - cheatsheet Install subpanel - cheatsheet Install DC disconnect  with Ground Fault Protection - cheatsheet Install AC disconnect - extra wire length if needed - cheatsheet Install inverter - cheatsheet",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the roof array and conduit are done, the power-center equipment goes in as transfer switch, subpanel, DC disconnect, AC disconnect, then inverter."
+  },
+  {
+   "field": "checks",
+   "id": "s-927e3d86eb",
+   "sources": [
+    {
+     "quote": "check polarity on wire pairs, and check that wires do not cross by checking continuity at both ends of all feed wires",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Commissioning checks polarity on every wire pair and continuity at both ends of all feed wires to catch crossed wires."
+  },
+  {
+   "field": "undecided",
+   "id": "s-50c281c803",
+   "sources": [
+    {
+     "quote": "Get PV approved by a qualified engineer for a hybrid inverter system.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 5 deck lists getting the PV design approved by a qualified engineer as a to-do."
+  }
+ ],
+ "title": "PV array and power conversion",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

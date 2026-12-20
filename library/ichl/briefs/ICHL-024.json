@@ -1,0 +1,150 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-024",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-55d34f40c8"
+   ],
+   "field": "dimensions",
+   "id": "q-135fd8f0a2",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What size and spacing are the second floor joists? The slot marks start every 24 inches, but wall studs are at 16.",
+   "state": "open",
+   "why": "The framing sources do not give the joist stock size or on-center spacing."
+  },
+  {
+   "about": [
+    "s-8e5bf696ec"
+   ],
+   "field": "joints",
+   "id": "q-e8caef746f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the nailing schedule for subfloor to joists, and for joist hangers to rim joists? The template lines are blank.",
+   "state": "open",
+   "why": "The fastener counts and spacing are left empty in the nailing schedule."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-2e4c831298",
+   "sources": [
+    {
+     "quote": "Floor structural platform assembly. Scope: Defines the second-floor load-bearing platform, datum, perimeter, and connection geometry. Boundary: excludes finished flooring, ceiling finish below, and unrelated wall/roof framing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Floor structural platform assembly. Scope: Defines the second-floor load-bearing platform, datum, perimeter, and connection geometry. Boundary: excludes finished flooring, ceiling finish below, and unrelated wall/roof framing."
+  },
+  {
+   "field": "parts",
+   "id": "s-62e0419564",
+   "sources": [
+    {
+     "quote": "Stubs are 4” long - 2x12 for ‘slot’, 2x4 for midway",
+     "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
+     "title": "Wall Module Templates",
+     "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first floor ceiling joists use 2x12 blocking stubs 4 inches long to form slots at the rim joist."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0944866321",
+   "sources": [
+    {
+     "quote": "Prep joists - staple + sill gasket + cut to length",
+     "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
+     "title": "Wall Module Templates",
+     "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    }
+   ],
+   "status": "sourced",
+   "text": "Joist prep on site is stapling, sill gasket, and cutting to length."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-55d34f40c8",
+   "sources": [
+    {
+     "quote": "Mark every 24” first as mid of every joist\nMark Slot location - 0.75” to each side",
+     "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
+     "title": "Wall Module Templates",
+     "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mark every 24 inches first as the middle of each joist, then mark each slot 0.75 inch to each side."
+  },
+  {
+   "field": "joints",
+   "id": "s-7b032438b6",
+   "sources": [
+    {
+     "quote": "Attach a hurricane strap (7) to to joist and top plate prior to cavity closure.",
+     "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
+     "title": "Wall Module Templates",
+     "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    }
+   ],
+   "status": "sourced",
+   "text": "A hurricane strap is attached to the joist and the top plate before the cavity is closed."
+  },
+  {
+   "field": "parts",
+   "id": "s-360bb65bb2",
+   "sources": [
+    {
+     "quote": "Spacers for Rim Joists - 4”",
+     "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
+     "title": "Wall Module Templates",
+     "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    }
+   ],
+   "status": "sourced",
+   "text": "Spacers for the rim joists are 4 inches."
+  },
+  {
+   "field": "parts",
+   "id": "s-8e5bf696ec",
+   "sources": [
+    {
+     "quote": "SUBFLOOR (¾” OSB) TO JOISTS",
+     "sha256": "42cf0d19a410e47f461dc2806d29a3ee9c3e9cc732ea7c028c55ce2c05779386",
+     "title": "Wall Module Templates",
+     "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    }
+   ],
+   "status": "sourced",
+   "text": "The subfloor is 3/4 inch OSB fastened to the joists."
+  },
+  {
+   "field": "boundary",
+   "id": "s-72c8562756",
+   "sources": [
+    {
+     "quote": "Rim Joist\n2nd Story Platform\nSubfloor",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The CAD module list names the rim joist, the 2nd story platform and the subfloor as separate items."
+  }
+ ],
+ "title": "Second Floor Platform",
+ "updated": "2026-12-20T21:02:05+00:00"
+}

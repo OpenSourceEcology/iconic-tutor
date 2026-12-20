@@ -1,0 +1,176 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-302",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a7cbdc46bf",
+    "s-9c87d7421e"
+   ],
+   "field": "dimensions",
+   "id": "q-cb92bfc038",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Header height: 11.25 inches in the wall module spec and 14 inches in the nailing notes. Which is built?",
+   "state": "open",
+   "why": "The header sets the stud lengths above the opening."
+  },
+  {
+   "about": [
+    "s-8a3d960a3b",
+    "s-641179559b"
+   ],
+   "field": "dimensions",
+   "id": "q-4230efd5b9",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Interior door rough opening: 82.5 inches in one slide and 84 inches in the CAD. Which is right?",
+   "state": "open",
+   "why": "It sets the header height."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-cac12b94f7",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the nailing pattern for the king, jack and cripple studs and the header at an exterior door?",
+   "state": "open",
+   "why": "The slides give blocking but not the fastener schedule for the door framing."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-28177d2499",
+   "sources": [
+    {
+     "quote": "Structural framing assembly. Scope: Defines framing around interior and exterior door rough openings, including headers where required, king studs, jack studs, cripple studs, blocking, and connections to adjacent wall framing. Includes fastener schedule and exterior sheathing. Boundary: excludes the door unit, jambs, threshold, hardware, trim, flashing, and weather sealing; garage-door-specific framing components are covered separately.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural framing assembly. Scope: Defines framing around interior and exterior door rough openings, including headers where required, king studs, jack studs, cripple studs, blocking, and connections to adjacent wall framing. Includes fastener schedule and exterior sheathing. Boundary: excludes the door unit, jambs, threshold, hardware, trim, flashing, and weather sealing; garage-door-specific framing components are covered separately."
+  },
+  {
+   "field": "parts",
+   "id": "s-b530526bca",
+   "sources": [
+    {
+     "quote": "Jack stud always has a 39” opening",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The jack stud always has a 39 inch opening."
+  },
+  {
+   "field": "parts",
+   "id": "s-e2e5db09af",
+   "sources": [
+    {
+     "quote": "Cripples are studs with door cutout",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cripples are studs with the door cutout."
+  },
+  {
+   "field": "joints",
+   "id": "s-4c5a98c996",
+   "sources": [
+    {
+     "quote": "1.5” blocking at 2-4-6 feet between jack stud and frame",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "1.5 inch blocking goes at 2, 4 and 6 feet between the jack stud and the frame."
+  },
+  {
+   "field": "sequence",
+   "id": "s-43f9ae1195",
+   "sources": [
+    {
+     "quote": "Notch on bottom to cut out bottom post-installation - this is our standard for construction and expansion.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The door module has a notch on the bottom to cut out the bottom plate after installation; this is the standard for construction and expansion."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a7cbdc46bf",
+   "sources": [
+    {
+     "quote": "Header assy if window and door. 11.25” standard header.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The standard header assembly for a window and door is 11.25 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9c87d7421e",
+   "sources": [
+    {
+     "quote": "Note there are 14” headers above all apertures, they can be nailed safely.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The nailing notes mention 14 inch headers above all apertures."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-8a3d960a3b",
+   "sources": [
+    {
+     "quote": "Standard RO needs to be 82.5 for interior doors. Cusomizable. Note this means 81.0 on first floor since there is a sill plate.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The standard rough opening is 82.5 inches for interior doors, 81.0 on the first floor because of the sill plate."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-641179559b",
+   "sources": [
+    {
+     "quote": "Interior doors have 84” rough opening in CAD.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior doors have an 84 inch rough opening in CAD."
+  }
+ ],
+ "title": "Door Framing",
+ "updated": "2026-12-20T21:02:21+00:00"
+}

@@ -1,0 +1,120 @@
+{
+ "family": "family:foundation-concrete",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-006",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-9ef9da255e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "For the slab, how wide is the horizontal insulation skirt, how thick, and how deep is it buried?",
+   "state": "open",
+   "why": "The slab pages name the skirt but give no numbers; the 12 inch and 2 foot figures belong to other details."
+  },
+  {
+   "about": [
+    "s-49018894e7"
+   ],
+   "field": "mistakes",
+   "id": "q-18de9d27b6",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What do we use to protect buried horizontal insulation from rodents?",
+   "state": "open",
+   "why": "The SH4 deck leaves this open."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-8f9930af91",
+   "sources": [
+    {
+     "quote": "Frost-protected footer completion assembly. Scope: Defines the portions of the frost-protected footer not included in Slab Foundation Forms (ICHL-005), including horizontal insulation sections, protective barriers, and any other components required to complete the frost-protected footer up to the point of being ready for burial. Boundary: excludes the vertical insulation already included in ICHL-005 and ends with the remaining footer components installed and ready for burial; burial and backfilling are excluded.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Frost-protected footer completion assembly. Scope: Defines the portions of the frost-protected footer not included in Slab Foundation Forms (ICHL-005), including horizontal insulation sections, protective barriers, and any other components required to complete the frost-protected footer up to the point of being ready for burial. Boundary: excludes the vertical insulation already included in ICHL-005 and ends with the remaining footer components installed and ready for burial; burial and backfilling are excluded."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7d20651513",
+   "sources": [
+    {
+     "quote": "P2 - Horizontal Insulation Skirt",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The slab build procedure refers to pages for the frost protected shallow foundation and a horizontal insulation skirt."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0a8505f930",
+   "sources": [
+    {
+     "quote": "Dig rim for 18“ Frost Protected Shallow Foundation - 14” down for 4” gravel.",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The frost protected rim for the slab is dug 18 inches, which is 14 inches down plus 4 inches of gravel."
+  },
+  {
+   "field": "parts",
+   "id": "s-8de6ebcbc8",
+   "sources": [
+    {
+     "quote": "Stained 2x6 next to the vinyl foundation insulation skirt - part of a long box that is 12\" wide - all around house.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A gravel skirt box 12 inches wide runs all around the house over horizontal insulation, next to the vinyl foundation insulation skirt."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e9cd729ffd",
+   "sources": [
+    {
+     "quote": "2\" of vinyl skirt exposed above, so top of box is 2\" below start of vinyl siding",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "About 2 inches of vinyl skirt is left exposed so the top of the box sits 2 inches below the start of the vinyl siding."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-49018894e7",
+   "sources": [
+    {
+     "quote": "What is industry standard for protecting buried horizontal insulation from rodents?",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The crew asked what the industry standard is for protecting buried horizontal insulation from rodents."
+  }
+ ],
+ "title": "Slab Foundation Frost Protected Footer",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

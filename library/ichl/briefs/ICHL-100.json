@@ -1,0 +1,206 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-100",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-440d0d9079",
+    "s-c676dc4abe",
+    "s-0a0dc6233f"
+   ],
+   "field": "joints",
+   "id": "q-1c70c9e4fc",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Build 3 says one 2x6 blocking at 6.6 ft, Build 5 says no blocking, and Build 6 says four blocking pieces at mid and top. What backs the subpanel?",
+   "state": "open",
+   "why": "Blocking is a cut-list item and a framing step before sheathing."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-cb81aeb3a3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is the garage circuit a plain 20A breaker or a GFCI breaker? The Build 6 list marks it 'reg?'.",
+   "state": "open",
+   "why": "The breaker list does not settle it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-2e5089638d",
+   "sources": [
+    {
+     "quote": "Electrical distribution equipment. Scope: Defines downstream distribution panel enclosure, bus/breaker capacity, mounting, feeds, and branch-circuit interface. Boundary: excludes main service equipment and the detailed branch loads themselves.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical distribution equipment. Scope: Defines downstream distribution panel enclosure, bus/breaker capacity, mounting, feeds, and branch-circuit interface. Boundary: excludes main service equipment and the detailed branch loads themselves."
+  },
+  {
+   "field": "best_source",
+   "id": "s-f2a81feab3",
+   "sources": [
+    {
+     "quote": "Build cheatsheet",
+     "sha256": "ab59f1cfa0a531cd825c3f79cb7e83ed332a861c010cad33a984f02b0433f8f8",
+     "title": "Subpanel",
+     "url": "https://wiki.opensourceecology.org/wiki/Subpanel"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Subpanel page links a Build 6 build cheatsheet."
+  },
+  {
+   "field": "parts",
+   "id": "s-05b642037b",
+   "sources": [
+    {
+     "quote": "Prepare the subpanel module - 2 knockouts, 2 adapters, blocking, screws, install breakers in order below.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The subpanel module is prepared with 2 knockouts, 2 adapters, blocking and screws, and breakers installed in order."
+  },
+  {
+   "field": "joints",
+   "id": "s-440d0d9079",
+   "sources": [
+    {
+     "quote": "no blocking needed as we are going into 1-⅜” total of material (beadboard, drywall, OSB)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 5 says no blocking is needed because the wall is only 1-3/8 inch of material."
+  },
+  {
+   "field": "joints",
+   "id": "s-c676dc4abe",
+   "sources": [
+    {
+     "quote": "Conclusion: one 2x6 blocking, 6.6’ to bottom of blocking, which means circuit breakers will be lower than this by design.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 3 concludes with one 2x6 blocking at 6.6 ft to its bottom."
+  },
+  {
+   "field": "joints",
+   "id": "s-0a0dc6233f",
+   "sources": [
+    {
+     "quote": "Add [4] blocking at mid + top",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 6 adds four blocking pieces at mid and top."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-751b74c8db",
+   "sources": [
+    {
+     "quote": "Mount box on the 2 mid studs of corner panel",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The box mounts on the 2 mid studs of the corner panel."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-28f666be80",
+   "sources": [
+    {
+     "quote": "2.5” hole for adapter, 4” from left in mid bay",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The adapter hole is 2.5 inches, 4 inches from the left in the mid bay."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2236922f4b",
+   "sources": [
+    {
+     "quote": "Subpanel: template block for main wire bundle aperture. +/- 1”",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main wire bundle aperture is tolerance +/- 1 inch, set by a template block."
+  },
+  {
+   "field": "parts",
+   "id": "s-7963099a40",
+   "sources": [
+    {
+     "quote": "100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The subpanel is fed by 100A SER cable, 1.06 inch diameter, through 1.5 inch holes in the studs."
+  },
+  {
+   "field": "why",
+   "id": "s-e1ceb3f278",
+   "sources": [
+    {
+     "quote": "Subpanel requires separation of neutral and ground",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The subpanel needs neutral and ground separated."
+  },
+  {
+   "field": "checks",
+   "id": "s-241e34bd82",
+   "sources": [
+    {
+     "quote": "Test circuits at last box in series by turning breaker on and measuring voltage at.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Circuits are tested at the last box in each series with the breaker on and voltage measured."
+  }
+ ],
+ "title": "Subpanel",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

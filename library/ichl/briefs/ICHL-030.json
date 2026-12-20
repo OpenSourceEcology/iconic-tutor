@@ -1,0 +1,134 @@
+{
+ "family": "family:envelope-insulation-wrap",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-030",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-15d32ddef1",
+    "s-3de6558229"
+   ],
+   "field": "dimensions",
+   "id": "q-7d41695783",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The roof drawing says 4 inches of insulation, but the Seed Eco-Home 4 roof was built with 5 inches (1.5, 1.5 and 2). Which thickness is the standard?",
+   "state": "open",
+   "why": "Thickness sets the screw length and the top band height."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-ab7a0913b3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How are the three roof layers staggered, and where do the 6 inch screws go (spacing, count per sheet)?",
+   "state": "open",
+   "why": "The staggering pattern is on a slide but gives no numbers in text."
+  },
+  {
+   "about": [
+    "s-af4edbb401",
+    "s-cce6372960"
+   ],
+   "field": "function",
+   "id": "q-9bc944b601",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The sources call this EPS foam in one place and rigid insulation in another. Is it EPS, and what R-value per inch?",
+   "state": "open",
+   "why": "Needed for the bill of materials and the thermal requirement."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-f294f7afc7",
+   "sources": [
+    {
+     "quote": "Thermal insulation assembly. Scope: Defines insulation located at the roof structure and its continuity, thickness, and fit around framing. Boundary: excludes roof membrane, roof decking structure, and wall/foundation insulation.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Thermal insulation assembly. Scope: Defines insulation located at the roof structure and its continuity, thickness, and fit around framing. Boundary: excludes roof membrane, roof decking structure, and wall/foundation insulation."
+  },
+  {
+   "field": "best_source",
+   "id": "s-af4edbb401",
+   "sources": [
+    {
+     "quote": "Staggered insulation pattern for EPS solid foam insulation",
+     "sha256": "3c84df1dace2f65065723fee20248f654b857a075ffed74e2539e076eb610ba0",
+     "title": "Roof Insulation",
+     "url": "https://wiki.opensourceecology.org/wiki/Roof_Insulation"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Roof Insulation page links the staggered insulation pattern for EPS solid foam in the SEH 4 Build Doc Part 1."
+  },
+  {
+   "field": "parts",
+   "id": "s-cce6372960",
+   "sources": [
+    {
+     "quote": "Rigid Insulation - 1.5+1.5+2 = 5”",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The roof insulation is rigid foam in three layers of 1.5 in, 1.5 in and 2 in, 5 in total."
+  },
+  {
+   "field": "joints",
+   "id": "s-15d32ddef1",
+   "sources": [
+    {
+     "quote": "Install 3 layers of insulation. Tape the top. If layers are 5” tall - need 6” screws + washers",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Three layers are installed and the top is taped; 5 inch stacks need 6 inch screws with washers."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-3de6558229",
+   "sources": [
+    {
+     "quote": "Note insulation is 4”. We have 5”. We can lower the top band to keep same proportionality.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The CAD showed 4 in of roof insulation but the build has 5 in, so the top band was lowered to keep the same proportions."
+  },
+  {
+   "field": "sequence",
+   "id": "s-67b403647f",
+   "sources": [
+    {
+     "quote": "Nail off  top 2 feet from roof. Put on House Wrap",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the roof, the top 2 feet are nailed off and house wrap goes on, then insulation and EPDM."
+  }
+ ],
+ "title": "Roof Insulation",
+ "updated": "2026-12-20T21:02:05+00:00"
+}

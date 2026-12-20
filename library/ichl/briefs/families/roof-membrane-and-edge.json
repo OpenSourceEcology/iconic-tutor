@@ -1,0 +1,189 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:roof-membrane-and-edge",
+ "members": [
+  "ICHL-067",
+  "ICHL-076",
+  "ICHL-077",
+  "ICHL-278",
+  "ICHL-282",
+  "ICHL-283",
+  "ICHL-284",
+  "ICHL-287",
+  "ICHL-288",
+  "ICHL-289"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-181901d304",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which adhesive or sealant goes where on the roof edge: mastic, EPDM glue, EPDM caulk, rubber caulk, water stop? Please say which one for each joint.",
+   "state": "open",
+   "why": "The decks name five products without a table of which goes with which."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-61b792f58b",
+   "sources": [],
+   "status": "draft",
+   "text": "Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details."
+  },
+  {
+   "field": "boundary",
+   "id": "s-de076e3b76",
+   "sources": [],
+   "status": "draft",
+   "text": "These 10 modules are built the same way and share their answers: Roof Membrane Detail, Roof Gravel, Living Roof, Cant Strip, Roof Drip Cap - Drip Edge, EPDM Roof Membrane, Roof Membrane Termination Bar, Roof Edge Top Band, Gravel Retention Mesh, Roof Membrane Repair."
+  },
+  {
+   "field": "why",
+   "id": "s-123e341843",
+   "sources": [
+    {
+     "quote": "No direct UV falls onto EPDM (roof trim shades it)",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof trim is built to shade the EPDM so no direct UV reaches it."
+  },
+  {
+   "field": "why",
+   "id": "s-bf3e298384",
+   "sources": [
+    {
+     "quote": "EPDM caulk covers EPDM from UV exposure completely",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exposed EPDM is also covered with EPDM glue or caulk against UV."
+  },
+  {
+   "field": "joints",
+   "id": "s-ff3a6d88d5",
+   "sources": [
+    {
+     "quote": "Use water stop at the front. Install the termination bar on the front, pinching the EPDM under it. Trim the excess EPDM off.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The front termination bar pinches the EPDM and sits over a water stop; excess EPDM is trimmed off."
+  },
+  {
+   "field": "joints",
+   "id": "s-16c86adf80",
+   "sources": [
+    {
+     "quote": "EPDM should end above drip edge. Termination bar is over EPDM is over drip edge",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Layer order at the edge is drip edge, then EPDM, then termination bar, with EPDM ending above the drip edge."
+  },
+  {
+   "field": "tools",
+   "id": "s-659ab2c7e5",
+   "sources": [
+    {
+     "quote": "Install top band on all 4 sides, nail with framing nailer",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top band is nailed with a framing nailer."
+  },
+  {
+   "field": "tools",
+   "id": "s-e44fc0b352",
+   "sources": [
+    {
+     "quote": "Carrying materials - power ladder for all roof-related work. PV, gravel, 2x6x16s , even EPDM roll",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A power ladder is used to carry all roof materials, including the EPDM roll."
+  },
+  {
+   "field": "cuts",
+   "id": "s-ed9e3f7e15",
+   "sources": [
+    {
+     "quote": "Thus, if we are using a strip of EPDM cutoff of about 5’ wide from 20x50’ stock (44’ long roof) - we can cut the T1-11 at the 6.5” mark.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "EPDM comes as 20x50 ft stock; a 5 ft cutoff strip is also reused to size the T1-11 siding."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-e1e1589923",
+   "sources": [
+    {
+     "quote": "Top trim can’t be installed prior to moving all the PV materials to the roof - otherwise the trim is in the way.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Top trim installed too early blocks moving PV materials onto the roof."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e6dddc891e",
+   "sources": [
+    {
+     "quote": "EPDM - with termination bar and water stop behind",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof is done before the sides: insulation, then EPDM with termination bar and water stop behind."
+  },
+  {
+   "field": "parameters",
+   "id": "s-b0c2b349b3",
+   "sources": [
+    {
+     "quote": "Drip Cap. Specs. Note that there are 2 SKUs - 2 different products. The generic one is ½ the price, and not special order.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Drip cap comes in two SKUs; the generic one is half the price and not special order."
+  }
+ ],
+ "title": "Roof membrane, edge and ballast",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

@@ -1,0 +1,180 @@
+{
+ "family": "family:tools-and-jigs",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-046",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-239b397e80",
+    "s-306882bdc7"
+   ],
+   "field": "materials",
+   "id": "q-6c752d36c0",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Jig v2 slide lists the 2x4 stock as 9 feet, or maybe 8 feet. Which length do the interior wall modules actually use?",
+   "state": "open",
+   "why": "The jig stops and the cut list depend on it."
+  },
+  {
+   "about": [
+    "s-6180a50488",
+    "s-f87781589c"
+   ],
+   "field": "variants",
+   "id": "q-b8ee34e3d4",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many module heights and widths does the wall jig have to handle besides the standard and door modules?",
+   "state": "open",
+   "why": "It sets how many markers and stops the jig needs."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-037a803f3f",
+   "sources": [
+    {
+     "quote": "Tooling / fabrication aid. Scope: Defines the reusable wall building jig used to locate, guide, hold, or repeat construction operations. Boundary: excludes the finished building part and general-purpose tools not specific to the jig.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tooling / fabrication aid. Scope: Defines the reusable wall building jig used to locate, guide, hold, or repeat construction operations. Boundary: excludes the finished building part and general-purpose tools not specific to the jig."
+  },
+  {
+   "field": "best_source",
+   "id": "s-8c5e890f8d",
+   "sources": [
+    {
+     "quote": "CAD. Prior work - Jig v1",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The deck section 'Interior Modules - Jig v2' shows the wall jig CAD and refers to a prior Jig v1."
+  },
+  {
+   "field": "parts",
+   "id": "s-65d25c35b4",
+   "sources": [
+    {
+     "quote": "Number of parts: 12 per module, 16 for door module.with 4 verticals.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each interior module has 12 parts, or 16 for a door module with 4 verticals."
+  },
+  {
+   "field": "variants",
+   "id": "s-6180a50488",
+   "sources": [
+    {
+     "quote": "Door and Regular are 2 main modules but what about height + width variation",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Door and regular are the two main interior module types; height and width variation is not yet settled."
+  },
+  {
+   "field": "tools",
+   "id": "s-8373dbe1a7",
+   "sources": [
+    {
+     "quote": "Cutting only is required. 8 cuts take 2 minutes.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The jig design is measureless, so only cutting is required; 8 cuts take 2 minutes."
+  },
+  {
+   "field": "joints",
+   "id": "s-e3589b226d",
+   "sources": [
+    {
+     "quote": "All locators hold from both sides, and frame a nailing location",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "All locators hold the parts from both sides and frame a nailing location."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f87781589c",
+   "sources": [
+    {
+     "quote": "Use additional markers for other widths",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Other module widths are handled with additional markers on the jig."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-bd021c4b6a",
+   "sources": [
+    {
+     "quote": "Additional stops for all sizes of blocking",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Blocking of every size gets its own additional stops."
+  },
+  {
+   "field": "sequence",
+   "id": "s-239b397e80",
+   "sources": [
+    {
+     "quote": "Move pallet of 2x4x9 precut into the workshop next to work table",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Work starts with moving a pallet of precut 2x4x9 next to the work table."
+  },
+  {
+   "field": "materials",
+   "id": "s-306882bdc7",
+   "sources": [
+    {
+     "quote": "2x4, 9’ (or 8’)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior module framing stock is 2x4, 9 ft or possibly 8 ft."
+  }
+ ],
+ "title": "Wall Building Jig",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

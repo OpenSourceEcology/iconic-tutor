@@ -1,0 +1,54 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-090",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-3ce5102fd3"
+   ],
+   "field": "boundary",
+   "id": "q-894c45e470",
+   "kind": "gap",
+   "options": [],
+   "prompt": "At SH7 the power center was modularized. Which pieces ride in that module and which are still installed separately on site?",
+   "state": "open",
+   "why": "The Power Center Module is a different item from the power-center system, and no source says where the line is."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-174dcdc4b4",
+   "sources": [
+    {
+     "quote": "Electrical equipment module. Scope: Defines the coordinated physical module that carries major service/power-center equipment and required support geometry. Boundary: excludes downstream branch circuits and PV array hardware except at explicit connections.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical equipment module. Scope: Defines the coordinated physical module that carries major service/power-center equipment and required support geometry. Boundary: excludes downstream branch circuits and PV array hardware except at explicit connections."
+  },
+  {
+   "field": "best_source",
+   "id": "s-3ce5102fd3",
+   "sources": [
+    {
+     "quote": "Sh7 - power center was modularized",
+     "sha256": "d702a3b30d8738b9ad30801ed26a2ed2ce29c89745735c02bfb3693b34dcb8c8",
+     "title": "18 Power Center",
+     "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Power Center page lists a slide noting the power center was modularized in SH7."
+  }
+ ],
+ "title": "Power Center Module",
+ "updated": "2026-12-20T21:02:09+00:00"
+}

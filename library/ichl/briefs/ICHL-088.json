@@ -1,0 +1,152 @@
+{
+ "family": "family:siding-and-exterior-trim",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-088",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a9221ffff0"
+   ],
+   "field": "joints",
+   "id": "q-c069ca8a7d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The slide first says the J-channel leaks water onto the drip cap, then says to perforate the bottom of the J-channel so water drains out. Is perforating the bottom the rule?",
+   "state": "open",
+   "why": "The water path decides whether the canopy leaks into the house."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0802899a18",
+   "sources": [
+    {
+     "quote": "Exterior finish assembly. Scope: Defines exposed finish/closure layers of the canopy after framing. Boundary: excludes canopy primary framing and unrelated roof systems.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior finish assembly. Scope: Defines exposed finish/closure layers of the canopy after framing. Boundary: excludes canopy primary framing and unrelated roof systems."
+  },
+  {
+   "field": "best_source",
+   "id": "s-594c2957ef",
+   "sources": [
+    {
+     "quote": "Canopy finish with drip cap and metal top",
+     "sha256": "16b1ccd045033fcd81c3e3d3991cee5a145a24cfcad487429ea3bb49647ff6e9",
+     "title": "Canopy Finish",
+     "url": "https://wiki.opensourceecology.org/wiki/Canopy_Finish"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Canopy Finish page links the Build 3 slide: canopy finish with drip cap and metal top."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a9221ffff0",
+   "sources": [
+    {
+     "quote": "Need to add drip cap because canopy is above existing drip cap in order to keep canopy level with siding as opposed to keeping canopy level with j-channel",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The canopy sits above the existing drip cap, so a drip cap is added to keep the canopy level with the siding."
+  },
+  {
+   "field": "sequence",
+   "id": "s-633c892ac4",
+   "sources": [
+    {
+     "quote": "Slit vinyl siding above metal roofing all the way to the end of the canopy. Cut does not need to be aesthetic, as it is covered by j-channel.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vinyl is slit above the metal roofing to the end of the canopy; the cut is hidden by the J-channel."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-8571987afe",
+   "sources": [
+    {
+     "quote": "Drip cap is same length as slit",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drip cap and J-channel are the same length as the slit."
+  },
+  {
+   "field": "sequence",
+   "id": "s-668b99579a",
+   "sources": [
+    {
+     "quote": "Install drip cap, pulling vinyl up to expose nailing surface. Install j-channel, pulling up vinyl to expose nailing surface",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Drip cap and J-channel are installed with the vinyl pulled up to expose the nailing surface."
+  },
+  {
+   "field": "parts",
+   "id": "s-b12663db6d",
+   "sources": [
+    {
+     "quote": "Steel Roofing- 21” long, 3 pcs",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The canopy roof is steel roofing, three pieces 21 inches long."
+  },
+  {
+   "field": "sequence",
+   "id": "s-462cb7e402",
+   "sources": [
+    {
+     "quote": "Add microtrim (15 min)",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the roof metal is cut and screwed down, microtrim is glued on (about 15 minutes)."
+  },
+  {
+   "field": "parts",
+   "id": "s-e1092cfef6",
+   "sources": [
+    {
+     "quote": "1x4 PVC trim",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Canopy front trim is 1x4 PVC."
+  }
+ ],
+ "title": "Canopy Finish",
+ "updated": "2026-12-20T21:02:09+00:00"
+}

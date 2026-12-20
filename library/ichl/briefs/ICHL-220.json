@@ -1,0 +1,191 @@
+{
+ "family": "family:bath-fixtures-and-accessories",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-220",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-5de11884c4",
+    "s-a755dc7eb1"
+   ],
+   "field": "materials",
+   "id": "q-ddda953c4e",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says just use the wax seal that comes with the toilet. Another uses a Fernco seal on a flange that sits above the floor. Which do we build with?",
+   "state": "open",
+   "why": "The seal type changes the flange height and install order."
+  },
+  {
+   "about": [],
+   "field": "neighbors",
+   "id": "q-9c39dba668",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Floor 2 uses a 4 inch closet bend and needs a 3.5 inch slab flange, per the slide. What flange and seal do we use upstairs?",
+   "state": "open",
+   "why": "The slide says the second floor design seems to need a different flange."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-7333fde83f",
+   "sources": [
+    {
+     "quote": "Plumbing fixture installation. Scope: Defines toilet fixture placement, flange seal/bolting, water connection, clearances, and functional check. Boundary: excludes rough DWV/water routing and bathroom accessories.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plumbing fixture installation. Scope: Defines toilet fixture placement, flange seal/bolting, water connection, clearances, and functional check. Boundary: excludes rough DWV/water routing and bathroom accessories."
+  },
+  {
+   "field": "best_source",
+   "id": "s-6270a64972",
+   "sources": [
+    {
+     "quote": "*Toilet installation starts with wax ring",
+     "sha256": "cec28814ce2c12fd72dc7421b7381ae626b458c410a21091edeb01c35c021e5b",
+     "title": "X Toilet",
+     "url": "https://wiki.opensourceecology.org/wiki/X_Toilet"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Toilet wiki page points to the build slide section Toilet installation starts with wax ring."
+  },
+  {
+   "field": "sequence",
+   "id": "s-8a37522700",
+   "sources": [
+    {
+     "quote": "Once location is set - install toilet ring Oriented such that the location of the 2 side bolt heads is on the left and right side.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Toilet location is set first, then the toilet ring goes in with the two side bolt heads at left and right."
+  },
+  {
+   "field": "parts",
+   "id": "s-9d9cd72b51",
+   "sources": [
+    {
+     "quote": "3x4 Flange on Floor 1 - \n3.5” ID fits over 3” pipe, 4” OD fits inside 4” pipe",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Floor 1 flange is a 3x4 slab flange: 3.5 inch ID fits over 3 inch pipe and 4 inch OD fits inside 4 inch pipe."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1c091c820d",
+   "sources": [
+    {
+     "quote": "Toilet itself should have a 0.5-0.75” recess on the bottom ceramic.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The toilet bottom ceramic should have a 0.5-0.75 inch recess."
+  },
+  {
+   "field": "joints",
+   "id": "s-913114d267",
+   "sources": [
+    {
+     "quote": "Use ¼” tapcons into concrete.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "With a Fernco seal on the floor flange, it is fastened to concrete with 1/4 inch tapcons."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c21d006286",
+   "sources": [
+    {
+     "quote": "Best to fit and drill, remove, then install after floor is installed. Or, just cut out around the whole flange.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Drill the flange first, then install after the vinyl floor is in; or cut out vinyl around the whole flange, which is preferred."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-033123dfa5",
+   "sources": [
+    {
+     "quote": "Toilet must pinch vinyl floor. There is no other way to do it. Vinyl is cut around flange.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The toilet pinches the vinyl floor, which is cut around the flange and not screwed down at the flange."
+  },
+  {
+   "field": "materials",
+   "id": "s-5de11884c4",
+   "sources": [
+    {
+     "quote": "Toilets come with wax seals. Just use that. But it’s a pain for maintenance - they make rubber (waxless) toilet seals.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Toilets come with wax seals, but a waxless rubber seal is easier to maintain."
+  },
+  {
+   "field": "parts",
+   "id": "s-6f37eb0f71",
+   "sources": [
+    {
+     "quote": "Sink ⅜” M-F Compression",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sink water connection to the toilet area uses a 3/8 inch M-F compression fitting."
+  },
+  {
+   "field": "materials",
+   "id": "s-a755dc7eb1",
+   "sources": [
+    {
+     "quote": "this Fernco seal makes seal if floor is above flange.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Fernco seal makes the seal when the floor is above the flange."
+  }
+ ],
+ "title": "Toilet Installation",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

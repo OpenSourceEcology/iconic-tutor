@@ -1,0 +1,66 @@
+{
+ "family": "family:drywall-and-interior-sheathing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-243",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-7b76144382",
+   "kind": "gap",
+   "options": [],
+   "prompt": "One slide asks 'Needs OSB?' on a wall. Is there an interior OSB sheathing layer under the beadboard or drywall, and where?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-10e40441bb",
+   "sources": [
+    {
+     "quote": "Interior structural/finish substrate layer. Scope: Defines interior sheathing panel coverage, joints, fastening, and opening boundaries where used. Boundary: excludes stud framing, drywall/beadboard finish layers, and exterior sheathing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior structural/finish substrate layer. Scope: Defines interior sheathing panel coverage, joints, fastening, and opening boundaries where used. Boundary: excludes stud framing, drywall/beadboard finish layers, and exterior sheathing."
+  },
+  {
+   "field": "sequence",
+   "id": "s-b978ffc2ef",
+   "sources": [
+    {
+     "quote": "Wiring and other conduits - need to install prior to sheathing, but after penetrations.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wiring and other conduits are installed before sheathing, but after penetrations."
+  },
+  {
+   "field": "sequence",
+   "id": "s-1ff23a1a91",
+   "sources": [
+    {
+     "quote": "Blocking - need specific locations of mounts, prior to sheathing",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Blocking mount locations must be known before sheathing."
+  }
+ ],
+ "title": "Interior Sheathing",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

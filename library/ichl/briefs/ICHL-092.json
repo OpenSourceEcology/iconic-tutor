@@ -1,0 +1,238 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-092",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-186c579991",
+    "s-2a4ec55d77",
+    "s-b83b629cb2"
+   ],
+   "field": "joints",
+   "id": "q-06ec5f627d",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The Build 5 instructions assemble an expansion coupling at the meter base, a later slide says do not use one and use a slip meter riser, and a wiki note credits the coupling with preventing frost-heave breakage. Which do we build?",
+   "state": "open",
+   "why": "The coupling decides the fittings, the fixed clamp point and the frost protection."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b5c4cc6421",
+   "sources": [
+    {
+     "quote": "Electrical metering submodule. Scope: Defines meter socket/meter-related hardware, mounting, service conductor interfaces, and access clearances. Boundary: excludes utility-side distribution and downstream breaker/panel functions.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical metering submodule. Scope: Defines meter socket/meter-related hardware, mounting, service conductor interfaces, and access clearances. Boundary: excludes utility-side distribution and downstream breaker/panel functions."
+  },
+  {
+   "field": "best_source",
+   "id": "s-4c8655334f",
+   "sources": [
+    {
+     "quote": "Main vBOM + build instruction",
+     "sha256": "13e69def371c90a746849c6dbb100ff840c834aa25427390c05b7dd9cc0289ac",
+     "title": "Iconic Power Meter Submodule",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Power_Meter_Submodule"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Meter Submodule page points to a Build 5 slide with the main vBOM and build instruction."
+  },
+  {
+   "field": "best_source",
+   "id": "s-062d5804a7",
+   "sources": [
+    {
+     "quote": "Conduit and trenching to meter base",
+     "sha256": "13e69def371c90a746849c6dbb100ff840c834aa25427390c05b7dd9cc0289ac",
+     "title": "Iconic Power Meter Submodule",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Power_Meter_Submodule"
+    }
+   ],
+   "status": "sourced",
+   "text": "The page also links the conduit and trenching slides for the meter base."
+  },
+  {
+   "field": "parts",
+   "id": "s-bfd79c6dbf",
+   "sources": [
+    {
+     "quote": "Take out bottom left (wire enters left side, not center) 3” knockout for feed",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 3 inch feed enters through the bottom-left knockout, on the left side not the center."
+  },
+  {
+   "field": "parts",
+   "id": "s-9fa60b0b2b",
+   "sources": [
+    {
+     "quote": "Take out right side 2” knockout for feed to main breaker panel",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The right-side 2 inch knockout feeds the main breaker panel."
+  },
+  {
+   "field": "parts",
+   "id": "s-5cf3f64398",
+   "sources": [
+    {
+     "quote": "Take out ½” bottom knockout for ground wire - drill it out to 3/4” for the ¾” sch 80 conduit adapter.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bottom 1/2 inch knockout is drilled out to 3/4 inch for the ground conduit adapter."
+  },
+  {
+   "field": "parts",
+   "id": "s-e45bcebaab",
+   "sources": [
+    {
+     "quote": "For ground, attach 5’ of ground wire, coil up after it leaves the box through the ½” fitting",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 5 ft ground wire is attached and coiled after it leaves through the 1/2 inch fitting."
+  },
+  {
+   "field": "joints",
+   "id": "s-186c579991",
+   "sources": [
+    {
+     "quote": "For power feed, assemble expansion coupling + locknut + insulating bushing",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The build instruction assembles an expansion coupling with locknut and bushing for the power feed."
+  },
+  {
+   "field": "joints",
+   "id": "s-2a4ec55d77",
+   "sources": [
+    {
+     "quote": "Do not use expansion coupling. Use a slip meter riser. The latter is threaded, requires fewer parts.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A later note says not to use an expansion coupling but a threaded slip meter riser."
+  },
+  {
+   "field": "why",
+   "id": "s-b83b629cb2",
+   "sources": [
+    {
+     "quote": "Expansion coupling prevents pipe breakage from frost heave",
+     "sha256": "d7f901c07799a235aac94e1a876c065dff8d9a72a279f7f2e323391fb197646b",
+     "title": "Main Breaker Panel Submodule",
+     "url": "https://wiki.opensourceecology.org/wiki/Main_Breaker_Panel_Submodule"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Main Breaker Panel page says the expansion coupling prevents pipe breakage from frost heave."
+  },
+  {
+   "field": "sequence",
+   "id": "s-06aa10fdce",
+   "sources": [
+    {
+     "quote": "Main panel is mounted first.  Meter base is put into place afterwards.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main panel is mounted first and the meter base after it."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-052d6a7c4a",
+   "sources": [
+    {
+     "quote": "Clamp. Add the 3” conduit clamp 14” below meter base, same height as other clamps.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 3 inch conduit clamp goes 14 inches below the meter base, level with the other clamps."
+  },
+  {
+   "field": "checks",
+   "id": "s-f0938abb54",
+   "sources": [
+    {
+     "quote": "QC - meter base ready for mounting through 4 punched out hanging holes, with ground wire dangling and slip meter riser attached.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The submodule is ready when it can hang from 4 punched holes, ground wire dangling, slip meter riser attached."
+  },
+  {
+   "field": "function",
+   "id": "s-1c84572c5a",
+   "sources": [
+    {
+     "quote": "Once installed, meter base is always powered",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Once installed the meter base is always powered."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-39cbf2a4bc",
+   "sources": [
+    {
+     "quote": "Meter base is 3 wire + equipment grounding conductor just for the meter base (Ameren requirement)",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ameren requires a 3-wire meter base plus an equipment ground just for the meter base."
+  }
+ ],
+ "title": "Power Meter Submodule",
+ "updated": "2026-12-20T21:02:09+00:00"
+}

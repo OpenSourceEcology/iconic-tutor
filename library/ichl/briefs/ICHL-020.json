@@ -1,0 +1,231 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-020",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-3315353421",
+    "s-e0a466a3ee"
+   ],
+   "field": "neighbors",
+   "id": "q-bdd4959d02",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says the j-channel diverts water to the sides and into the drip cap. The next says to perforate the j-channel at the bottom so water drains onto the drip cap. Which detail do we build?",
+   "state": "open",
+   "why": "The two details give different water paths at the canopy and siding."
+  },
+  {
+   "about": [
+    "s-1cd6c49039"
+   ],
+   "field": "variants",
+   "id": "q-eb606ddc83",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The front door microcanopy drawing is marked as an older design, while the terrace microcanopy has different lengths. Which microcanopy design is current, and do we build both sizes?",
+   "state": "open",
+   "why": "The cut lists differ and one is labelled older."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-68c69b4ff2",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The microcanopy cut list gives only trim and Smartside pieces. What are the canopy frame members and their stock sizes, and how is the canopy fastened to the wall?",
+   "state": "open",
+   "why": "The slides show the trim and the drawing but not the framing pieces."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5d08ad4cfb",
+   "sources": [
+    {
+     "quote": "Structural framing assembly. Scope: Defines the load-bearing framing for the canopy, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the canopy, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing."
+  },
+  {
+   "field": "best_source",
+   "id": "s-8d28a9288c",
+   "sources": [
+    {
+     "quote": "*Canopy framing - [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g1e3bc2de53e_2_41",
+     "sha256": "8928d085841fa746df05cd5594dc285b3945ecafbcff63ff473984438b5cb264",
+     "title": "Canopy Framing",
+     "url": "https://wiki.opensourceecology.org/wiki/Canopy_Framing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Canopy Framing page links the Canopy framing slide in the Build 3 deck."
+  },
+  {
+   "field": "sequence",
+   "id": "s-ce31f0cb6e",
+   "sources": [
+    {
+     "quote": "Cut all trim (6 pcs) Cut the 2 tapers (full to 2”)",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Microcanopy assembly: cut all trim (6 pieces), then cut the 2 tapers from full width to 2 inches."
+  },
+  {
+   "field": "joints",
+   "id": "s-c312497f98",
+   "sources": [
+    {
+     "quote": "Use truss plates to assemble the LP smartside. Dry fit to verify.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The microcanopy LP Smartside pieces are joined with truss plates and dry fit to verify."
+  },
+  {
+   "field": "joints",
+   "id": "s-006a32ba7b",
+   "sources": [
+    {
+     "quote": "Screw in the white trim, predrilling from back. Use 2” deck screws. Reinforce from the top",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "White trim is screwed on with 2 inch deck screws, predrilled from the back, and reinforced from the top."
+  },
+  {
+   "field": "parts",
+   "id": "s-2ef4780198",
+   "sources": [
+    {
+     "quote": "[2] 1x6 white trim 87.5” long",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The terrace microcanopy cut list has two 1x6 white trim pieces 87.5 inches long."
+  },
+  {
+   "field": "parts",
+   "id": "s-1cd6c49039",
+   "sources": [
+    {
+     "quote": "[2] 1x6 white trim 80.75” long",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The front door microcanopy cut list has two 1x6 white trim pieces 80.75 inches long."
+  },
+  {
+   "field": "parts",
+   "id": "s-80e9c2819b",
+   "sources": [
+    {
+     "quote": "Front Trim 1x4 PVC trim 1x2 trim",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The canopy front trim is 1x4 PVC trim and 1x2 trim."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-26ce56eb58",
+   "sources": [
+    {
+     "quote": "Need to add drip cap because canopy is above existing drip cap in order to keep canopy level with siding as opposed to keeping canopy level with j-channel",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "A canopy mounted above the existing drip cap needs its own drip cap, so the canopy stays level with the siding instead of the j-channel."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-8fbbaf5ce5",
+   "sources": [
+    {
+     "quote": "Slit vinyl siding above metal roofing all the way to the end of the canopy. Cut does not need to be aesthetic, as it is covered by j-channel.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vinyl siding above the metal roofing is slit all the way to the end of the canopy; the cut is hidden by the j-channel."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-3315353421",
+   "sources": [
+    {
+     "quote": "J-channel diverts water to sides and into drip cap.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "One slide says j-channel diverts water to the sides and into the drip cap."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-e0a466a3ee",
+   "sources": [
+    {
+     "quote": "Just perforate j-chan at bottom so water could leak out to drip cap, otherwise water goes to end of j-chan where it can infiltrate into house.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "A following slide says to perforate the j-channel at the bottom so water leaks out to the drip cap, otherwise it can reach the end of the j-channel and get into the house."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-9ff493a789",
+   "sources": [
+    {
+     "quote": "Beehive inside canopy? Plug it up",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Check for a beehive inside the canopy and plug it up."
+  }
+ ],
+ "title": "Canopy Framing",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

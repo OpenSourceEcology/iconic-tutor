@@ -1,0 +1,263 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-032",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-7143641561",
+    "s-021f7519d6",
+    "s-20bcf0e5ee"
+   ],
+   "field": "dimensions",
+   "id": "q-d7af8f40fe",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The cabin is given as a 12 by 12 foot unit on the Cabins page and in the Seed Eco-Home deck, as 13 by 13 feet on the Village Construction Set page, and as 8 ft 8 in by 18 ft for Grove. Which one is the cabin module now?",
+   "state": "open",
+   "why": "Every cabin drawing is built from this footprint."
+  },
+  {
+   "about": [
+    "s-7efa7fccb5",
+    "s-61b46e8ca4"
+   ],
+   "field": "mistakes",
+   "id": "q-6153e1bbcd",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The Seed Eco-Home deck says the roof needs holes for telehandler forks, but the cabin lifting study says forks do not lift the current shells. How do we lift a cabin, by forks or by chains?",
+   "state": "open",
+   "why": "It decides whether the roof module gets fork pockets or lifting points."
+  },
+  {
+   "about": [
+    "s-20bcf0e5ee"
+   ],
+   "field": "variants",
+   "id": "q-54dfb5c48f",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The Grove design and the 8 ft wide module idea are described as one possible Student Residence. Is the rectangular 8 ft module now the cabin we document, or the 12 by 12?",
+   "state": "open",
+   "why": "The page calls the rectangular module a conceptual direction, not a decision."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5247a5d755",
+   "sources": [
+    {
+     "quote": "Building-scale structure / reference family. Scope: Represents cabin assemblies and their reusable house-module relationships. Boundary: excludes site infrastructure and details unique to larger production houses unless explicitly reused.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Building-scale structure / reference family. Scope: Represents cabin assemblies and their reusable house-module relationships. Boundary: excludes site infrastructure and details unique to larger production houses unless explicitly reused."
+  },
+  {
+   "field": "what",
+   "id": "s-7143641561",
+   "sources": [
+    {
+     "quote": "This is the basic 12x12 foot modular unit as basis for [[Extreme Modularity]] in construction.",
+     "sha256": "51c31f0587ed409a31cb93af7802387e7a2fe117a19c09071f597aa1cdb465c9",
+     "title": "Cabins",
+     "url": "https://wiki.opensourceecology.org/wiki/Cabins"
+    }
+   ],
+   "status": "sourced",
+   "text": "A cabin is the basic 12x12 foot modular unit that Extreme Modularity builds on."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-78d44afc0c",
+   "sources": [
+    {
+     "quote": "The 12x12 is a nominal module specified for stackability using a 6000 lb telehandler.",
+     "sha256": "f5b5d4b5cfa7f6e52c72e6f05c60832a4670a4d5047ea3e96838ff6b33ab288f",
+     "title": "Village Construction Set",
+     "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 12 by 12 foot size is nominal and was chosen so units can be stacked with a 6000 lb telehandler."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-021f7519d6",
+   "sources": [
+    {
+     "quote": "a 13 × 8 ft section and a 13 × 5 ft section, assembled on site into a 13 × 13 ft cabin.",
+     "sha256": "f5b5d4b5cfa7f6e52c72e6f05c60832a4670a4d5047ea3e96838ff6b33ab288f",
+     "title": "Village Construction Set",
+     "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another page describes 13 by 13 ft cabins, each split into a 13 by 8 ft and a 13 by 5 ft section assembled on site."
+  },
+  {
+   "field": "variants",
+   "id": "s-20bcf0e5ee",
+   "sources": [
+    {
+     "quote": "The current Grove Student Residence design uses '''8 ft 8 in × 18 ft modules measured outside the framing''', with a target of 8 ft clear interior width.",
+     "sha256": "f5b5d4b5cfa7f6e52c72e6f05c60832a4670a4d5047ea3e96838ff6b33ab288f",
+     "title": "Village Construction Set",
+     "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+    }
+   ],
+   "status": "sourced",
+   "text": "The current Grove Student Residence uses 8 ft 8 in by 18 ft modules measured outside the framing, with a target of 8 ft clear interior width."
+  },
+  {
+   "field": "variants",
+   "id": "s-adcf98f87b",
+   "sources": [
+    {
+     "quote": "Each floor contains six 8 ft 8 in × 18 ft modules: four dorm rooms and two modules forming the central corridor, staircase, bathroom and coffee-bar area.",
+     "sha256": "f5b5d4b5cfa7f6e52c72e6f05c60832a4670a4d5047ea3e96838ff6b33ab288f",
+     "title": "Village Construction Set",
+     "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each Grove floor has six 8 ft 8 in by 18 ft modules: four dorm rooms and two modules forming the corridor, staircase, bathroom and coffee bar."
+  },
+  {
+   "field": "variants",
+   "id": "s-35eb441ba7",
+   "sources": [
+    {
+     "quote": "Two 8 × 12 ft units form a 16 × 12 ft cabin, useful for standalone cabins with their own bathroom.",
+     "sha256": "f5b5d4b5cfa7f6e52c72e6f05c60832a4670a4d5047ea3e96838ff6b33ab288f",
+     "title": "Village Construction Set",
+     "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+    }
+   ],
+   "status": "sourced",
+   "text": "The narrower module can combine into 16 by 16 ft home cabins from four 8 by 8 units, or 16 by 12 ft standalone cabins from two 8 by 12 units."
+  },
+  {
+   "field": "joints",
+   "id": "s-505a7796d3",
+   "sources": [
+    {
+     "quote": "[4] ¾” bolts attach one module to another, to decks,stairs, balconies to roof or roofless roof modules",
+     "sha256": "04bcac9b0aa4b6b75debe9b3f72a61d4ce06e4003f38e839bace48e31910029a",
+     "title": "Seed Eco-Home Construction Set",
+     "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw"
+    }
+   ],
+   "status": "sourced",
+   "text": "Four 3/4 inch bolts attach one module to another, to decks, stairs, balconies and roofs."
+  },
+  {
+   "field": "function",
+   "id": "s-df217ac592",
+   "sources": [
+    {
+     "quote": "we must create interfaces that allow 12x12 foot units to be stacked up to 4 floors, and expanded horizontally in 2 dimensions to allow any geometry.",
+     "sha256": "04bcac9b0aa4b6b75debe9b3f72a61d4ce06e4003f38e839bace48e31910029a",
+     "title": "Seed Eco-Home Construction Set",
+     "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Seed Eco-Home construction set must let 12x12 foot units stack up to 4 floors and expand horizontally in two dimensions."
+  },
+  {
+   "field": "tools",
+   "id": "s-08dd10c91a",
+   "sources": [
+    {
+     "quote": "Overall shell - 15.25 man hr - 2 people, 1 day.",
+     "sha256": "04bcac9b0aa4b6b75debe9b3f72a61d4ce06e4003f38e839bace48e31910029a",
+     "title": "Seed Eco-Home Construction Set",
+     "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Seed Eco-Home construction set estimates the overall shell at 15.25 man hours, with two people in one day."
+  },
+  {
+   "field": "tools",
+   "id": "s-3f59e81f71",
+   "sources": [
+    {
+     "quote": "Walls - 9 * 15 = 135 minutes",
+     "sha256": "04bcac9b0aa4b6b75debe9b3f72a61d4ce06e4003f38e839bace48e31910029a",
+     "title": "Seed Eco-Home Construction Set",
+     "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw"
+    }
+   ],
+   "status": "sourced",
+   "text": "A wall module takes about 15 minutes to build and nine of them take 135 minutes."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-7efa7fccb5",
+   "sources": [
+    {
+     "quote": "Roof must have holes for telehandler forks",
+     "sha256": "04bcac9b0aa4b6b75debe9b3f72a61d4ce06e4003f38e839bace48e31910029a",
+     "title": "Seed Eco-Home Construction Set",
+     "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw"
+    }
+   ],
+   "status": "sourced",
+   "text": "The roof module needs holes in it for telehandler forks."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-61b46e8ca4",
+   "sources": [
+    {
+     "quote": "Our preliminary cabin-lifting study did not support lifting the current cabin shells with forks.",
+     "sha256": "f5b5d4b5cfa7f6e52c72e6f05c60832a4670a4d5047ea3e96838ff6b33ab288f",
+     "title": "Village Construction Set",
+     "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cabin lifting study says forks do not lift the current cabin shells and suggests suspending them from chains."
+  },
+  {
+   "field": "best_source",
+   "id": "s-6e3a966dbd",
+   "sources": [
+    {
+     "quote": "Campus location",
+     "sha256": "51c31f0587ed409a31cb93af7802387e7a2fe117a19c09071f597aa1cdb465c9",
+     "title": "Cabins",
+     "url": "https://wiki.opensourceecology.org/wiki/Cabins"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Cabins wiki page links only to a campus location slide in the Hangar and RLF cheatsheet deck."
+  },
+  {
+   "field": "why",
+   "id": "s-afd6a80ac4",
+   "sources": [
+    {
+     "quote": "Proper design allows new modules to be installed, thus resulting in appreciation.",
+     "sha256": "bbff7b3175766676c3b3ca5b57e108c488251bf4693637a8eb0cb974b639fb6c",
+     "title": "Extreme Modularity",
+     "url": "https://wiki.opensourceecology.org/wiki/Extreme_Modularity"
+    }
+   ],
+   "status": "sourced",
+   "text": "Extreme Modularity means modules can be replaced or added so the building appreciates instead of depreciating."
+  }
+ ],
+ "title": "Cabins",
+ "updated": "2026-12-20T21:02:05+00:00"
+}

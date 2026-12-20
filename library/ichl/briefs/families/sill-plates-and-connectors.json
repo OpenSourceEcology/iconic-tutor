@@ -1,0 +1,237 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:sill-plates-and-connectors",
+ "members": [
+  "ICHL-241",
+  "ICHL-246",
+  "ICHL-250",
+  "ICHL-251",
+  "ICHL-252",
+  "ICHL-258",
+  "ICHL-259",
+  "ICHL-261",
+  "ICHL-262",
+  "ICHL-263",
+  "ICHL-264",
+  "ICHL-265",
+  "ICHL-266",
+  "ICHL-277",
+  "ICHL-292",
+  "ICHL-295"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-3ab980cf08",
+    "s-aae4a30007"
+   ],
+   "field": "parts",
+   "id": "q-20677f600c",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The hurricane tie page lists a 6.5 inch tie, but the build slides also mention 4.5 inch and a 6 inch Simpson equivalent. Which tie length do we actually buy?",
+   "state": "open",
+   "why": "The bill of materials and the screw pattern depend on the tie size."
+  },
+  {
+   "about": [
+    "s-3f782fd09d",
+    "s-a495caf6a4"
+   ],
+   "field": "joints",
+   "id": "q-818821fe1c",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The panel mounting calls for 4 hurricane ties per panel, but another slide says a cut 2x4 block removes the need for the front tie. Which mounting do we build?",
+   "state": "open",
+   "why": "It changes tie counts and the build steps."
+  },
+  {
+   "about": [
+    "s-d29019f399"
+   ],
+   "field": "joints",
+   "id": "q-b50510a9ef",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The slide asks whether Ramset every 4 feet through a 3 inch washer is right for the foundation flashing. Is that the pattern we use?",
+   "state": "open",
+   "why": "The count of 37 nails is derived from it."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-fe68da3684",
+   "sources": [],
+   "status": "draft",
+   "text": "Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors."
+  },
+  {
+   "field": "boundary",
+   "id": "s-5c7b3def84",
+   "sources": [],
+   "status": "draft",
+   "text": "These 16 modules are built the same way and share their answers: Sill Plate, Foundation Anchors, Sill Plate Layout, Sill Plate Gasket, Sill Plate Anchoring - Ramset, OSB-to-Sill Fastening, Blocking, Mid Band, Top Plate, Rim Joist, Plywood Clips, Joist Squeak Gasket, Hurricane Ties, Garage Roof Ledger, Exterior Door Sill Support, Garage Door Mounting Blocking."
+  },
+  {
+   "field": "joints",
+   "id": "s-350bd2ce25",
+   "sources": [
+    {
+     "quote": "Back mount can be any side of runner, but universal hurricane ties must be on one side only (not left- or right-hand sided)",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Universal hurricane ties go on one side of the runner only, not left- or right-handed."
+  },
+  {
+   "field": "parts",
+   "id": "s-3ab980cf08",
+   "sources": [
+    {
+     "quote": "Hurricane tie 6.5” - and 4.5”",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hurricane ties considered come in 6.5 inch and 4.5 inch lengths, and the Simpson equivalent is 6 inches long."
+  },
+  {
+   "field": "best_source",
+   "id": "s-aae4a30007",
+   "sources": [
+    {
+     "quote": "6.5\" long version",
+     "sha256": "07a7d54d8f2cbab94787ba8351018a695a60a6726748c44b7cea1bc1c12cc5ff",
+     "title": "Hurricane Tie",
+     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Tie"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Hurricane Tie page sources the 6.5 inch version from the SEH 4 build slides."
+  },
+  {
+   "field": "materials",
+   "id": "s-d6f614373d",
+   "sources": [
+    {
+     "quote": "H3 size - 48 cents",
+     "sha256": "7df369fa80435669d0784dda004f4e152818286ff5c55a024433170e42c79feb",
+     "title": "Hurricane Ties",
+     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Ties"
+    }
+   ],
+   "status": "sourced",
+   "text": "H3 hurricane ties were priced at 48 cents each."
+  },
+  {
+   "field": "materials",
+   "id": "s-5c4720b645",
+   "sources": [
+    {
+     "quote": "[108] hurricane ties @45cents and $50 usage on Amazon",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "108 hurricane ties were budgeted at 45 cents each, bought on Amazon."
+  },
+  {
+   "field": "joints",
+   "id": "s-3f782fd09d",
+   "sources": [
+    {
+     "quote": "4 hurricane ties  per panel",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The PV panel mounting uses 4 hurricane ties per panel."
+  },
+  {
+   "field": "joints",
+   "id": "s-cd49686cce",
+   "sources": [
+    {
+     "quote": "Attach hurricane tie - to modules only.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the garage railing, hurricane ties attach to the wall modules only."
+  },
+  {
+   "field": "joints",
+   "id": "s-48a335ccf1",
+   "sources": [
+    {
+     "quote": "Double Straps have 6 nails at 100 lb min for 2400 lb hold-down per 2 runners for solar panels.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof PV straps are double straps with 6 nails each, giving a stated 2400 lb hold-down per 2 runners."
+  },
+  {
+   "field": "tools",
+   "id": "s-d10442cabe",
+   "sources": [
+    {
+     "quote": "Nail off  triple hurricane straps on garage with palm nailer.",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Triple hurricane straps on the garage are nailed off with a palm nailer."
+  },
+  {
+   "field": "joints",
+   "id": "s-d29019f399",
+   "sources": [
+    {
+     "quote": "Ramset every 4 feet into foundation into a 3”x3” washer? 146 feet means 37 nails",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation flashing is Ramset into the foundation about every 4 feet, through a 3 inch by 3 inch washer (written as a question in the deck)."
+  },
+  {
+   "field": "joints",
+   "id": "s-a495caf6a4",
+   "sources": [
+    {
+     "quote": "Slit 2x4 board, then cut into 5.5” long segments\nNeed 54 of these - or 3 sticks of 8’ if use 10-⅝” per pair. (5.25” pieces)\nEliminates need for hurricane tie at front of panel!\nAnd hurricane tie at back of panel - just screw through the 2x4 on the back",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A trial design replaces the front hurricane tie with a cut 2x4 block, and the back tie by screwing through the 2x4 on the back."
+  }
+ ],
+ "title": "Sill plates, plates, blocking and connectors",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

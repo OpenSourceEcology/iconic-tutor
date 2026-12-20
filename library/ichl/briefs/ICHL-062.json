@@ -1,0 +1,132 @@
+{
+ "family": "family:finishing-processes",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-062",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-04996061b5",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The slide asks whether gaps of 1/32 inch or smaller can just be painted over. What is the largest gap you paint over without caulk?",
+   "state": "open",
+   "why": "The check for caulk-or-not needs a number."
+  },
+  {
+   "about": [],
+   "field": "checks",
+   "id": "q-7200e9b7ee",
+   "kind": "gap",
+   "options": [],
+   "prompt": "One slide says the protrusion up should be no more than 1/2 inch to meet spec. What is that measuring, and what is the target?",
+   "state": "open",
+   "why": "The slide gives a limit without naming the piece it applies to."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-4981f6fced",
+   "sources": [
+    {
+     "quote": "Sealant / finishing process. Scope: Defines application of flexible sealant at designated joints and gaps for air/water/finish closure. Boundary: excludes structural joints, primary flashing systems, and unrelated adhesives.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sealant / finishing process. Scope: Defines application of flexible sealant at designated joints and gaps for air/water/finish closure. Boundary: excludes structural joints, primary flashing systems, and unrelated adhesives."
+  },
+  {
+   "field": "best_source",
+   "id": "s-875e0de1ff",
+   "sources": [
+    {
+     "quote": "Examples where to do it in case of beadboard and trim",
+     "sha256": "aead8db259e25e3dd83c32deb12b4bbb3d5885f9cc2522151aa9436897487733",
+     "title": "Caulking",
+     "url": "https://wiki.opensourceecology.org/wiki/Caulking"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to Build 7 slides showing where to caulk on beadboard and trim."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a440461cb8",
+   "sources": [
+    {
+     "quote": "Corners between trim, gaps between beadboard and trim\nBreaks in trim\nTrim to beadboard lengthwise",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Caulk goes in corners between trim, gaps between beadboard and trim, breaks in trim, and trim to beadboard lengthwise."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9c74b7d11a",
+   "sources": [
+    {
+     "quote": "¼” gap needs 2 passes",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A quarter-inch gap needs two passes of caulk."
+  },
+  {
+   "field": "checks",
+   "id": "s-2ee6f8f8d4",
+   "sources": [
+    {
+     "quote": "No dark gaps.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The caulk spec is no dark gaps."
+  },
+  {
+   "field": "tools",
+   "id": "s-015b1a32df",
+   "sources": [
+    {
+     "quote": "Caulk gun has a cutting blade. Caulk baseboards. Sand down trim edges. Use wet tile sponge + finger for caulk.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A caulk gun with a built-in cutting blade is used, with a wet tile sponge and a finger to tool the bead."
+  },
+  {
+   "field": "sequence",
+   "id": "s-736bc23588",
+   "sources": [
+    {
+     "quote": "Damage - fix with brads + fill with caulk.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trim damage is fixed with brads and filled with caulk."
+  }
+ ],
+ "title": "Caulking",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

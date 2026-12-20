@@ -1,0 +1,275 @@
+{
+ "family": "family:pv-system",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-075",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-85f48c5217",
+    "s-9d2164db34",
+    "s-8215621b68"
+   ],
+   "field": "joints",
+   "id": "q-edfff3c8df",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The SEH4 deck says 10 10D nails per strap in one place, 8D nails for straps in another, and 6 nails per double strap in a third. How many nails of what size per strap do we use?",
+   "state": "open",
+   "why": "The fastener count goes straight into the bill of materials and the hold-down rating."
+  },
+  {
+   "about": [
+    "s-85f48c5217",
+    "s-beb9473930"
+   ],
+   "field": "joints",
+   "id": "q-e65103227f",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Runners are held by 12 inch straps and nails on the SEH house but by 6 inch screws into trusses on the hangar. Is that a deliberate difference by roof type?",
+   "state": "open",
+   "why": "It decides whether this is one design with two variants."
+  },
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-41a6224865",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The hangar deck names an under-runner gasket design but gives no part or size. What goes under the runners on each roof type?",
+   "state": "open",
+   "why": "The wiki mentions a gasket design that is not written down."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-009ede7798",
+   "sources": [
+    {
+     "quote": "PV mounting component. Scope: Defines longitudinal support rails/runners carrying PV modules and their attachment geometry. Boundary: excludes PV electrical wiring and the roof structure except at mounting interfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV mounting component. Scope: Defines longitudinal support rails/runners carrying PV modules and their attachment geometry. Boundary: excludes PV electrical wiring and the roof structure except at mounting interfaces."
+  },
+  {
+   "field": "best_source",
+   "id": "s-0e4a5a561b",
+   "sources": [
+    {
+     "quote": "*PV runner schema for hangar and other structures",
+     "sha256": "1386169f620a310073b8ed0182a516c88ca0a59016af8459dea1292fdfd5a8c1",
+     "title": "PV Runners",
+     "url": "https://wiki.opensourceecology.org/wiki/PV_Runners"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the hangar runner schema and to the SEH4 'Runners, mounts, grounds' deck section."
+  },
+  {
+   "field": "parts",
+   "id": "s-f65776c02b",
+   "sources": [
+    {
+     "quote": "Runners are 2x6 treated lumber",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Runners on the hangar and roof are 2x6 treated lumber."
+  },
+  {
+   "field": "parts",
+   "id": "s-a570f30626",
+   "sources": [
+    {
+     "quote": "Each run: five 16′ boards + one nominal 8′ piece",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each hangar runner run is five 16 foot boards plus one nominal 8 foot piece."
+  },
+  {
+   "field": "parts",
+   "id": "s-9d8f1b3937",
+   "sources": [
+    {
+     "quote": "Five 4′ laps: 88′ lumber − 20′ overlap = 68′",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Five 4 foot laps bring 88 feet of lumber down to a 68 foot runner."
+  },
+  {
+   "field": "parts",
+   "id": "s-69db5005fb",
+   "sources": [
+    {
+     "quote": "4 runners are 16’ 2x6, on edge",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the hangar, the runners are set on edge."
+  },
+  {
+   "field": "joints",
+   "id": "s-5df151fcda",
+   "sources": [
+    {
+     "quote": "Mount runners with the 12” straps 2 straps per end, next to each other",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "On SEH4, runners are mounted with 12 inch straps, two straps per end next to each other."
+  },
+  {
+   "field": "joints",
+   "id": "s-24a7f11f13",
+   "sources": [
+    {
+     "quote": "Use butyl tape underneath - 2.5” Use roof mastic underneath",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "On SEH4, butyl tape and roof mastic go under the runner straps."
+  },
+  {
+   "field": "joints",
+   "id": "s-85f48c5217",
+   "sources": [
+    {
+     "quote": "Use 10 10D nails per strap",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH4 build procedure calls for 10 10D nails per strap."
+  },
+  {
+   "field": "joints",
+   "id": "s-9d2164db34",
+   "sources": [
+    {
+     "quote": "Use 8D nails for straps",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A later SEH4 slide says to use 8D nails for straps."
+  },
+  {
+   "field": "joints",
+   "id": "s-8215621b68",
+   "sources": [
+    {
+     "quote": "Double Straps have 6 nails at 100 lb min for 2400 lb hold-down per 2 runners",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A third SEH4 slide says a double strap has 6 nails at 100 lb minimum, for 2400 lb hold-down per 2 runners."
+  },
+  {
+   "field": "joints",
+   "id": "s-2e4ffdc03c",
+   "sources": [
+    {
+     "quote": "If runners are long such as on the hangar, screw them down into joist - so align runners with roof joists.",
+     "sha256": "ee9f5ed5da354fe2541407809e9eacd514dc41df29410c9d4065e1ec515af082",
+     "title": "PV Mounting",
+     "url": "https://wiki.opensourceecology.org/wiki/PV_Mounting"
+    }
+   ],
+   "status": "sourced",
+   "text": "On long runners such as the hangar, runners are aligned with roof joists and screwed down into the joist."
+  },
+  {
+   "field": "joints",
+   "id": "s-beb9473930",
+   "sources": [
+    {
+     "quote": "Screw schedule: 6” heavy screw on top into truss - every 2 feet",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hangar runners: a 6 inch heavy screw on top into the truss every 2 feet."
+  },
+  {
+   "field": "checks",
+   "id": "s-a23cf6c0d3",
+   "sources": [
+    {
+     "quote": "Tops even - with string line, not roof",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hangar runner check: tops are set even to a string line, not to the roof."
+  },
+  {
+   "field": "materials",
+   "id": "s-2fb32516fa",
+   "sources": [
+    {
+     "quote": "$200 in ½” XPS for puncture-proofing under runners",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hangar runners get half-inch XPS underneath for puncture-proofing, about $200."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-849bd04bd8",
+   "sources": [
+    {
+     "quote": "PV runners extend 3.75” beyond the end of the roof box.",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "On SEH7, PV runners extend 3.75 inches past the end of the roof box."
+  }
+ ],
+ "title": "PV Runners",
+ "updated": "2026-12-20T21:02:08+00:00"
+}

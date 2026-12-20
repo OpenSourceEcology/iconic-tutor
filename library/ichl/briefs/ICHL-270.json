@@ -1,0 +1,66 @@
+{
+ "family": "family:envelope-insulation-wrap",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-270",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-fc7cbbfc67",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the Insulation Box: a frame that holds the rigid roof insulation, or part of the tapered rafter box? What are its members and sizes?",
+   "state": "open",
+   "why": "The sources only name it with the 5 inch label."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-58a13f5752",
+   "sources": [
+    {
+     "quote": "Thermal-envelope subassembly. Scope: Defines boxed enclosure/retainer geometry used to contain or preserve insulation thickness/clearance at a local condition. Boundary: excludes general insulation field and unrelated framing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Thermal-envelope subassembly. Scope: Defines boxed enclosure/retainer geometry used to contain or preserve insulation thickness/clearance at a local condition. Boundary: excludes general insulation field and unrelated framing."
+  },
+  {
+   "field": "what",
+   "id": "s-213b49df1b",
+   "sources": [
+    {
+     "quote": "Insulation Box - 5”",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH 4 roof cross-section labels a 5 in Insulation Box above the OSB and rafters."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-7e3fbf5781",
+   "sources": [
+    {
+     "quote": "Top OSB binds Roof Joists to tapered Roof Box",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top OSB binds the roof joists to the tapered roof box."
+  }
+ ],
+ "title": "Insulation Box",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

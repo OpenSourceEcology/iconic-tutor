@@ -1,0 +1,76 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-269",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-96bf7c3022",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the taper pieces: stock, thickness at each end, slope and length?",
+   "state": "open",
+   "why": "The sources mention tapers but give no numbers."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-8afc21ed75",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Where does the roof taper go in the build order relative to the joists and the sheathing?",
+   "state": "open",
+   "why": "No source gives the order."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-f3dd6094be",
+   "sources": [
+    {
+     "quote": "Roof-slope component. Scope: Defines tapered framing/furring pieces used to create drainage slope above/between roof structural members. Boundary: excludes primary roof joists/trusses and roof membrane.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof-slope component. Scope: Defines tapered framing/furring pieces used to create drainage slope above/between roof structural members. Boundary: excludes primary roof joists/trusses and roof membrane."
+  },
+  {
+   "field": "variants",
+   "id": "s-046243a611",
+   "sources": [
+    {
+     "quote": "SH2-4 for 2x12 joist roof with tapers",
+     "sha256": "9a45289b74767786d90f3e7677ca4e0054e3968a07a78f0240a4a24b9fdbcff5",
+     "title": "11 Roof",
+     "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
+    }
+   ],
+   "status": "sourced",
+   "text": "Seed Eco-Home 2 to 4 use a 2x12 joist roof with tapers, and the Seed Eco-Home 4 build instructions are the build doc folder."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-7e3fbf5781",
+   "sources": [
+    {
+     "quote": "Top OSB binds Roof Joists to tapered Roof Box",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top OSB binds the roof joists to the tapered roof box."
+  }
+ ],
+ "title": "Roof Tapers",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

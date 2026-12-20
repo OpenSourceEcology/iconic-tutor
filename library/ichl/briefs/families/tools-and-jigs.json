@@ -1,0 +1,118 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:tools-and-jigs",
+ "members": [
+  "ICHL-046",
+  "ICHL-047",
+  "ICHL-050",
+  "ICHL-051",
+  "ICHL-057",
+  "ICHL-060"
+ ],
+ "parking_lot": [],
+ "questions": [],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-f8796fe86f",
+   "sources": [],
+   "status": "draft",
+   "text": "Shop aids and methods reused across modules: jigs, saw guides, sprayer, tool holders, marking and cutting."
+  },
+  {
+   "field": "boundary",
+   "id": "s-7d9200c249",
+   "sources": [],
+   "status": "draft",
+   "text": "These 6 modules are built the same way and share their answers: Wall Building Jig, Saw Guide Jig, Marking, Cutting, Airless Sprayer, Tool Holders."
+  },
+  {
+   "field": "tools",
+   "id": "s-4ba3ac9cae",
+   "sources": [
+    {
+     "quote": "Same jig for measuring as cutting saves 2x the time.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "One jig used for both measuring and cutting saves twice the time."
+  },
+  {
+   "field": "tools",
+   "id": "s-1bb762547d",
+   "sources": [
+    {
+     "quote": "Jig is immediately (3 seconds) removable with 2 toggle clamps",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Shop jigs are held to the work with toggle clamps so they come off in seconds."
+  },
+  {
+   "field": "parameters",
+   "id": "s-76065b51c4",
+   "sources": [
+    {
+     "quote": "Templates are modular/interchangeable. Located with 2 pins",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Jig templates are interchangeable and located with 2 pins."
+  },
+  {
+   "field": "why",
+   "id": "s-02f4d004c4",
+   "sources": [
+    {
+     "quote": "Uses non-measurement (landmarks) as much as possible.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Jigs aim to avoid measuring by using landmarks on the building as references."
+  },
+  {
+   "field": "why",
+   "id": "s-48f0e33e3f",
+   "sources": [
+    {
+     "quote": "For effective workflow, eliminate them or design them out via design-for-tolerancing.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Irregular edge cases take most of the build time, so they are designed out through design-for-tolerancing."
+  },
+  {
+   "field": "cuts",
+   "id": "s-30d1566976",
+   "sources": [
+    {
+     "quote": "Mark length. Then stagger at an angle to cut at once. Use clamp + cordless saw.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Several trim pieces are marked, staggered at an angle and cut at once with a clamp and cordless saw."
+  }
+ ],
+ "title": "Construction tools, jigs and shop methods",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

@@ -1,0 +1,165 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:module-installation",
+ "members": [
+  "ICHL-043",
+  "ICHL-044",
+  "ICHL-049",
+  "ICHL-253",
+  "ICHL-254",
+  "ICHL-255",
+  "ICHL-256",
+  "ICHL-257"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-edfb265d79",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How are two adjoining wall modules clamped and then fastened to each other and to the sill plate: what fastener, how many, and at what spacing?",
+   "state": "open",
+   "why": "The decks cover module building and beadboard nailing but never state the module-to-module or base fastening schedule."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-0320611d84",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Walk us through setting one wall module: how is it lifted, where does it land, and what holds it before it is nailed off?",
+   "state": "open",
+   "why": "The decks list 'Install wall modules' as one line with no steps."
+  },
+  {
+   "about": [],
+   "field": "checks",
+   "id": "q-555ae739b0",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How do you check a placed module is plumb and square, with what tool, and how far off is acceptable?",
+   "state": "open",
+   "why": "Only a plumb-bob method for the top plate is documented, not a check for a placed module."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-bf1fa5116e",
+   "sources": [],
+   "status": "draft",
+   "text": "Lifting prefabricated panels into place, clamping, plumbing and squaring them, then nailing them off, using the same lift equipment and fastening schedule each time."
+  },
+  {
+   "field": "boundary",
+   "id": "s-b5b3c75029",
+   "sources": [],
+   "status": "draft",
+   "text": "These 8 modules are built the same way and share their answers: Materials Handling, Panel Lift, Overhead Crane, Module Placement, Module Clamping, Module Base Fastening, Plumb And Square Module, Module Nail-Off."
+  },
+  {
+   "field": "sequence",
+   "id": "s-642779b1d5",
+   "sources": [
+    {
+     "quote": "Install sill plate. 1 hr from marked location.\nInstall top plate. 1 hr from marked location.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "On SH4, wall modules are installed after the sill plate and top plate, and plumbing and electrical are interconnected as the modules go in."
+  },
+  {
+   "field": "why",
+   "id": "s-290acbe5dd",
+   "sources": [
+    {
+     "quote": "Design for tolerancing - addressed by starting from critical dimensions, spilling over to extra space\nUses non-measurement (landmarks) as much as possible.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Modules are sized by starting from critical dimensions and spilling extra space over, and landmarks are used instead of measuring wherever possible."
+  },
+  {
+   "field": "parameters",
+   "id": "s-96de0b07d3",
+   "sources": [
+    {
+     "quote": "After sill plates are done via measurement and survey, we take data on as-build space and modify any module sizes as needed.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the sill plates are set by measurement and survey, the as-built space is measured and module sizes are modified as needed."
+  },
+  {
+   "field": "tools",
+   "id": "s-635ed3b9e6",
+   "sources": [
+    {
+     "quote": "Hoist + Forks = Zero lifting of modules during build and loading -> effort can be sustained for 8 hour days with minimal fatigue",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "An overhead hoist with forks means modules are not lifted by hand during the build or when loading the trailer."
+  },
+  {
+   "field": "why",
+   "id": "s-417be9ba5f",
+   "sources": [
+    {
+     "quote": "We account for ergonomics. For example, landing to be built right after sill plates, as it is harder to install it after the walls are in place (requires lifting)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Landing is built right after the sill plates because installing it after the walls are up requires lifting."
+  },
+  {
+   "field": "tools",
+   "id": "s-1439d6210e",
+   "sources": [
+    {
+     "quote": "Tools:\nCordless framing nailer",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cordless framing nailer is on the SH4 interior-modules tool list."
+  },
+  {
+   "field": "tools",
+   "id": "s-ae8c48e9f2",
+   "sources": [
+    {
+     "quote": "Stack 4 high on trailer. Order matters",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Modules are stacked 4 high on the trailer and the stacking order matters."
+  }
+ ],
+ "title": "Setting and fastening modules",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

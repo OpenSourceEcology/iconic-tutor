@@ -1,0 +1,163 @@
+{
+ "family": "family:tools-and-jigs",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-047",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-f025adf5df",
+    "s-80e1f2b3da"
+   ],
+   "field": "variants",
+   "id": "q-412080e286",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The slides show both a straddling base and a fork, and one slide says the fork is not needed and only the mid guide works. Is the mid guide alone the design we build?",
+   "state": "open",
+   "why": "It decides which parts the saw guide has."
+  },
+  {
+   "about": [],
+   "field": "tools",
+   "id": "q-b47706093c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The slides leave open how to adjust the guide, comparing it to a simple MDF step jig. How is the guide set for different cut lengths?",
+   "state": "open",
+   "why": "The build instructions need the adjustment method."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-ce9b38fac8",
+   "sources": [
+    {
+     "quote": "Tooling / fabrication aid. Scope: Defines the reusable saw guide jig used to locate, guide, hold, or repeat construction operations. Boundary: excludes the finished building part and general-purpose tools not specific to the jig.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tooling / fabrication aid. Scope: Defines the reusable saw guide jig used to locate, guide, hold, or repeat construction operations. Boundary: excludes the finished building part and general-purpose tools not specific to the jig."
+  },
+  {
+   "field": "what",
+   "id": "s-b3af5a4c0d",
+   "sources": [
+    {
+     "quote": "Innovate: simplest base for cutting by using edge of workpiece as the guide.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The saw guide is a simple base that uses the edge of the workpiece or of a guiding material to guide a circular saw as an edge-guided cutoff saw."
+  },
+  {
+   "field": "function",
+   "id": "s-d8e656aa17",
+   "sources": [
+    {
+     "quote": "Solution: Modified base is a raised rail, and it rides along the edge of the guiding material..",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The modified saw base is a raised rail that rides along the edge of the guiding material."
+  },
+  {
+   "field": "function",
+   "id": "s-ecd65924a7",
+   "sources": [
+    {
+     "quote": "Wherever you ride this rail you cut. So you can cut on 2 sides of the stud",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Because the rail rides on either side of a stud edge, the cut can be made on two sides of the stud."
+  },
+  {
+   "field": "variants",
+   "id": "s-f025adf5df",
+   "sources": [
+    {
+     "quote": "Note the modified base either straddles the material you want to cut, or the base is elongated:",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The modified base either straddles the material being cut or is elongated."
+  },
+  {
+   "field": "parameters",
+   "id": "s-80e1f2b3da",
+   "sources": [
+    {
+     "quote": "Fork not necessary - only mid guide works well. Can straddle 2x8 lumber",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "On one version only the mid guide works well and it can straddle 2x8 lumber."
+  },
+  {
+   "field": "tools",
+   "id": "s-4cd67ef886",
+   "sources": [
+    {
+     "quote": "Quick release from base with 4 toggle clamps",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The jig releases quickly from the saw base with 4 toggle clamps."
+  },
+  {
+   "field": "parts",
+   "id": "s-d11537d56a",
+   "sources": [
+    {
+     "quote": "Back of guide: is raised",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The back of the guide is raised."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7936a43e18",
+   "sources": [
+    {
+     "quote": "Saw Guide Problem Statement",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The deck slides titled 'Saw Guide Problem Statement' and 'Saw Jig CAD' document the design."
+  }
+ ],
+ "title": "Saw Guide Jig",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

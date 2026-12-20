@@ -1,0 +1,164 @@
+{
+ "family": "family:doors-and-glazing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-207",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "tools",
+   "id": "q-30754dec5b",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Does the rail squaring really need only one person, and how long does it take to square both rails?",
+   "state": "open",
+   "why": "The notes say one person with a flag bracket attachment point but give no time."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-9d0b4d5569",
+   "sources": [
+    {
+     "quote": "Garage-door track/support component. Scope: Defines upper rail/track geometry, suspension/support, alignment, and door/opener interfaces. Boundary: excludes garage-door panels and opener motor internals.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage-door track/support component. Scope: Defines upper rail/track geometry, suspension/support, alignment, and door/opener interfaces. Boundary: excludes garage-door panels and opener motor internals."
+  },
+  {
+   "field": "best_source",
+   "id": "s-166b804efe",
+   "sources": [
+    {
+     "quote": "After doors and painting, ceiling rails are installed",
+     "sha256": "7bffcf1c69d6b150e1ad8b7635821af8e527e547f81253f090719d98af4a5936",
+     "title": "Garage Door Upper Rail",
+     "url": "https://wiki.opensourceecology.org/wiki/Garage_Door_Upper_Rail"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page says the ceiling rails are installed after doors and painting."
+  },
+  {
+   "field": "sequence",
+   "id": "s-7ef35c1f3b",
+   "sources": [
+    {
+     "quote": "Fasten horizontal angle to horizontal track. Use 4 screws in mid holes (6), with heads inside track.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fasten the horizontal angle to the horizontal track with 4 screws in the mid holes, heads inside the track."
+  },
+  {
+   "field": "joints",
+   "id": "s-4d15de2c81",
+   "sources": [
+    {
+     "quote": "Attach curved track to vertical track (7) with [2] ¼”x ½” track bolts, head inside track.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Attach the curved track to the vertical track with 2 track bolts, 1/4 x 1/2, heads inside the track."
+  },
+  {
+   "field": "joints",
+   "id": "s-1b8e7bc9eb",
+   "sources": [
+    {
+     "quote": "Attach track hanger, one ⅜” bolt at each joint, 4 total.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The track hanger takes one 3/8 inch bolt at each joint, 4 in total."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6a0d558d86",
+   "sources": [
+    {
+     "quote": "Calculate the square root of a2+b2 to obtain ccalc.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Square the rails by measuring a and b, computing c as the square root of a squared plus b squared, then setting the end so the diagonal equals c."
+  },
+  {
+   "field": "checks",
+   "id": "s-a15cb5e55d",
+   "sources": [
+    {
+     "quote": "Re-measure both diagonals to verify that they are within ½” of each other. A and a’ must also be within ½” of each other.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Both diagonals must agree within 1/2 inch, and a and a' within 1/2 inch."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-febd888e1d",
+   "sources": [
+    {
+     "quote": "QC: PARALLEL IS CRITICAL. IF THE rails diverge, the door can fall out of the rails and crash to the floor. If the rails converge, the door will jam.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "If the rails diverge the door can fall out of the rails; if they converge the door jams."
+  },
+  {
+   "field": "checks",
+   "id": "s-60b2e27e50",
+   "sources": [
+    {
+     "quote": "QC: The rail hanger mount must be perpendicular to the rail for the rails not do wobble sideways.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The rail hanger mount must be perpendicular to the rail so the rails do not wobble sideways."
+  },
+  {
+   "field": "checks",
+   "id": "s-887c07dfec",
+   "sources": [
+    {
+     "quote": "QC: Take a picture of tape measure at both diagonals.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Take a picture of the tape measure at both diagonals as the record."
+  }
+ ],
+ "title": "Garage Door Upper Rail",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

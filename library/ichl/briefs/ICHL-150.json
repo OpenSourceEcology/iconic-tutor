@@ -1,0 +1,348 @@
+{
+ "family": "family:pv-system",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-150",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-850a689caa",
+    "s-d19ef130eb",
+    "s-93b63007ce"
+   ],
+   "field": "joints",
+   "id": "q-4807235fe2",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "SH6 puts one 2 inch screw through the frame at each of the front and back mounts. The SEH4 deck specifies 8 screws through each panel, and another slide says 12 screws per panel. How many screws go through each panel?",
+   "state": "open",
+   "why": "The count goes into the bill of materials and the uplift rating."
+  },
+  {
+   "about": [
+    "s-8a8b819a18",
+    "s-cac9139f98"
+   ],
+   "field": "function",
+   "id": "q-44cd8054a3",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "SEH4 is designed for 800 lb uplift per panel, while the hangar deck designs for up to 1000 lb uplift per panel. Which requirement applies to the housing module?",
+   "state": "open",
+   "why": "It sets the screw count and the mount stock."
+  },
+  {
+   "about": [
+    "s-63ca132867",
+    "s-66bc641b67",
+    "s-c5a768aa1e"
+   ],
+   "field": "variants",
+   "id": "q-6c63d47d7a",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The SEH4 mount is cut LP Smartside blocks with hurricane ties; Build 3 uses slit 2x4 and says no tie is needed at the front; SH6 uses slotted treated 2x6 and 2x4 pieces. Which mount do we build now?",
+   "state": "open",
+   "why": "These are three different mount designs."
+  },
+  {
+   "about": [
+    "s-c90bf040a3",
+    "s-3dac4e561b"
+   ],
+   "field": "dimensions",
+   "id": "q-f4482051e6",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The SEH4 decks cut the mounts at a 10 degree angle but state the panel angle is 12 degrees. Which angle do the cuts use?",
+   "state": "open",
+   "why": "The mount cut angle sets the panel tilt."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-1aaad980b1",
+   "sources": [
+    {
+     "quote": "PV mechanical mounting system. Scope: Defines brackets/rails/fasteners and attachment geometry securing PV modules to the supporting roof/structure. Boundary: excludes PV electrical wiring and module internals.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV mechanical mounting system. Scope: Defines brackets/rails/fasteners and attachment geometry securing PV modules to the supporting roof/structure. Boundary: excludes PV electrical wiring and module internals."
+  },
+  {
+   "field": "best_source",
+   "id": "s-f5cebd49c0",
+   "sources": [
+    {
+     "quote": "Procedure used on SH6",
+     "sha256": "ee9f5ed5da354fe2541407809e9eacd514dc41df29410c9d4065e1ec515af082",
+     "title": "PV Mounting",
+     "url": "https://wiki.opensourceecology.org/wiki/PV_Mounting"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page's procedure is the SH6 PV layout and procedure slides in the Crash Course deck."
+  },
+  {
+   "field": "parts",
+   "id": "s-c5a768aa1e",
+   "sources": [
+    {
+     "quote": "Take 25’ of 2x6 treated, cut slot for Front PV Mounts Cut into [54] 5.5” segments",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH6 mounts: 25 feet of treated 2x6 cut into 54 segments of 5.5 inches, with a slot cut for the front mount."
+  },
+  {
+   "field": "parts",
+   "id": "s-a9959d01bd",
+   "sources": [
+    {
+     "quote": "Take 54’ of 2x4 treated, cut into 12” sections",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH6 back mounts: 54 feet of treated 2x4 cut into 12 inch sections, with a slot cut in each."
+  },
+  {
+   "field": "joints",
+   "id": "s-05721c0c81",
+   "sources": [
+    {
+     "quote": "Install Front PV Mounts with 2.5” deck screws, 2 screws per mount Install back PV Mounts with 3” deck screws, 1 per mount",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Front mounts take 2.5 inch deck screws, 2 per mount; back mounts take 3 inch deck screws, 1 per mount."
+  },
+  {
+   "field": "joints",
+   "id": "s-39f6733ab1",
+   "sources": [
+    {
+     "quote": "Screw in a single 2” deck screw through panel frame into front mount",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The panel is fixed to each mount with a single 2 inch deck screw through the frame."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c7d8f997cf",
+   "sources": [
+    {
+     "quote": "39.5” outer distance between mounts (verify exactly with test and single screw mount)",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The outer distance between mounts is 39.5 inches, verified with a test and single screw mount."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-015c0f9f92",
+   "sources": [
+    {
+     "quote": "Mount the mounts ½” above the EPDM for moisture mitigation and not to puncture EPDM",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mounts are set half an inch above the EPDM to avoid moisture and punctures."
+  },
+  {
+   "field": "function",
+   "id": "s-8a8b819a18",
+   "sources": [
+    {
+     "quote": "PV Screw Schedule - 800 lb uplift, 400 lb shear",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH4 screw schedule is designed for 800 lb uplift and 400 lb shear per panel."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e377e13ec5",
+   "sources": [
+    {
+     "quote": "Run a string line to locate the PV panel back for the whole row",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A string line locates the back of the panel row; the support block comes out and the other rear support is mounted to the line."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-6232ea8c28",
+   "sources": [
+    {
+     "quote": "In real life, panels were screwed directly to mounts",
+     "sha256": "ee9f5ed5da354fe2541407809e9eacd514dc41df29410c9d4065e1ec515af082",
+     "title": "PV Mounting",
+     "url": "https://wiki.opensourceecology.org/wiki/PV_Mounting"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first SH6 note says 'In real life, panels were screwed directly to mounts' instead of the block and hangers designed."
+  },
+  {
+   "field": "function",
+   "id": "s-cac9139f98",
+   "sources": [
+    {
+     "quote": "Design for 3000 lb lift loads per string and up to 1000 lb uplift per panel for fastener considerations.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hangar deck designs for up to 1000 lb uplift per panel and 3000 lb lift loads per string."
+  },
+  {
+   "field": "joints",
+   "id": "s-d19ef130eb",
+   "sources": [
+    {
+     "quote": "8 screws total through panel - min 800 lb uplift",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH4 schedule calls for 8 screws through each panel for minimum 800 lb uplift."
+  },
+  {
+   "field": "joints",
+   "id": "s-93b63007ce",
+   "sources": [
+    {
+     "quote": "Simple interface to mounting rails - 12 screws per panel",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A SEH4 prior-art slide targets a simple interface to the rails with 12 screws per panel."
+  },
+  {
+   "field": "joints",
+   "id": "s-850a689caa",
+   "sources": [
+    {
+     "quote": "Fit PV panel into front mount Screw in a single 2” deck screw through panel frame into front mount",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "On SH6 a single 2 inch deck screw goes through the frame at each mount."
+  },
+  {
+   "field": "parts",
+   "id": "s-63ca132867",
+   "sources": [
+    {
+     "quote": "54 pieces of 10” and 54 of 4”",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SEH4 mounts are LP Smartside blocks: 54 pieces of 10 inch and 54 of 4 inch."
+  },
+  {
+   "field": "parts",
+   "id": "s-516546e14b",
+   "sources": [
+    {
+     "quote": "4 hurricane ties  per panel",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SEH4 uses 4 hurricane ties per panel."
+  },
+  {
+   "field": "parts",
+   "id": "s-66bc641b67",
+   "sources": [
+    {
+     "quote": "Eliminates need for hurricane tie at front of panel!",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 3 uses slit lumber pieces that eliminate the front hurricane tie."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c90bf040a3",
+   "sources": [
+    {
+     "quote": "[54] 10” LP with 10°  angle",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SEH4 mount blocks are cut with a 10 degree angle."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-3dac4e561b",
+   "sources": [
+    {
+     "quote": "Our solar panel angle is 12 deg - or 5 deg off the optimal summer angle.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH4 panel angle is stated as 12 degrees."
+  }
+ ],
+ "title": "PV Mounting",
+ "updated": "2026-12-20T21:02:13+00:00"
+}

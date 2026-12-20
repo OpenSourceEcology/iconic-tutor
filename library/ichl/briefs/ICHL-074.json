@@ -1,0 +1,176 @@
+{
+ "family": "family:pv-system",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-074",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-cc4ea8c7e9",
+    "s-925140fd6b"
+   ],
+   "field": "dimensions",
+   "id": "q-430113067b",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Panel spacing is 4 inches in the SEH4 deck and 6 left-right, 9 north-south in the SH6 deck. Which spacing do we build, and is the 17 inch service walkway still required?",
+   "state": "open",
+   "why": "Spacing sets the roof layout and the runner positions."
+  },
+  {
+   "about": [
+    "s-925140fd6b",
+    "s-ce6d240982"
+   ],
+   "field": "dimensions",
+   "id": "q-c9180fa5d3",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The hangar deck spaces panels 10 inches between columns and 5 inches between rows, unlike the house decks. Is the hangar layout its own variant?",
+   "state": "open",
+   "why": "It decides whether spacing is one family rule or per-building."
+  },
+  {
+   "about": [],
+   "field": "variants",
+   "id": "q-43c3716db7",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The SEH4 layout leaves one panel position empty near the middle as working room for the combiner. Is the missing panel standard, and where does it go?",
+   "state": "open",
+   "why": "Two options were drawn and neither was marked final."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-21c9d2b2ae",
+   "sources": [
+    {
+     "quote": "PV system / module collection. Scope: Defines the photovoltaic array as an organized set of PV modules and their array-level arrangement. Boundary: excludes individual module internals, inverter/battery equipment, and non-PV roof construction.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV system / module collection. Scope: Defines the photovoltaic array as an organized set of PV modules and their array-level arrangement. Boundary: excludes individual module internals, inverter/battery equipment, and non-PV roof construction."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a4a415c320",
+   "sources": [
+    {
+     "quote": "*PV grounds [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+     "sha256": "0d944d815c570dcfdfc047b758b0e02916b8a0b545768b8ce8007b7442f76b71",
+     "title": "15 PV",
+     "url": "https://wiki.opensourceecology.org/wiki/15_PV"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the PV grounds section of the Build 8 deck as its build doc."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-26c486c84a",
+   "sources": [
+    {
+     "quote": "17” Walkway through middle for servicing",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SEH4 array layout: a 17 inch walkway through the middle for servicing."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-cc4ea8c7e9",
+   "sources": [
+    {
+     "quote": "4” spacing between panels",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "SEH4 array layout: 4 inch spacing between panels."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-925140fd6b",
+   "sources": [
+    {
+     "quote": "6” spacing everywhere left to right 9” spacing N-S, no space at N+S roof edge",
+     "sha256": "2661257bce152037881e5de68c216e2d52aaefdf1a5738fbf7d9ba0d2e35d856",
+     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+     "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH6 array layout: 6 inch spacing left to right and 9 inch spacing north-south, with no space at the north and south roof edge."
+  },
+  {
+   "field": "parts",
+   "id": "s-519ffa6ebf",
+   "sources": [
+    {
+     "quote": "3 strings - 27 panels - are 24A SC and 335V - 6210W",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH4 array is 27 panels in 3 strings (24A short circuit, 335V, 6210W)."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-7ac9da266f",
+   "sources": [
+    {
+     "quote": "Verify 24” distance of panels to roof trim",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Panels must sit 24 inches from the roof trim."
+  },
+  {
+   "field": "function",
+   "id": "s-8d1e4c20aa",
+   "sources": [
+    {
+     "quote": "12 degree angle stands - 8.2 MWhr expected per year.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH4 array at a 12 degree angle was expected to produce 8.2 MWhr per year."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ce6d240982",
+   "sources": [
+    {
+     "quote": "10″ between columns, 5″ between rows",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hangar array: 10 inches between columns and 5 inches between rows."
+  }
+ ],
+ "title": "PV Array Modules",
+ "updated": "2026-12-20T21:02:08+00:00"
+}

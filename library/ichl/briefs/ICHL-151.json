@@ -1,0 +1,544 @@
+{
+ "family": "family:hvac-ventilation",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-151",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-c8aa77321a",
+    "s-d9440d25c1",
+    "s-ea18c56d9e"
+   ],
+   "field": "checks",
+   "id": "q-03afe14774",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "What is the vacuum target before releasing refrigerant: under 500 microns after 10 minutes, 300 microns, or 15 minutes to -30 mm hg?",
+   "state": "open",
+   "why": "Three slides give three pumpdown end points."
+  },
+  {
+   "about": [
+    "s-4ae632afdf",
+    "s-ed96fe070a",
+    "s-58f9436f54"
+   ],
+   "field": "dimensions",
+   "id": "q-7acc6f86a7",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "What size is the through-wall pipe for the plumbing bundle: 3 inch PVC, 2.5 inch PVC, or 3 inch PVC in a 3.5 inch hole?",
+   "state": "open",
+   "why": "The cheatsheets disagree and the blocking aperture depends on it."
+  },
+  {
+   "about": [
+    "s-3795060b5d",
+    "s-a3da91ad12"
+   ],
+   "field": "dimensions",
+   "id": "q-f2906fdf18",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the line set 16 feet as bought, 6 feet as the Senville notes say, or cut to about 33 to 36 inches?",
+   "state": "open",
+   "why": "The sources give different line set lengths."
+  },
+  {
+   "about": [
+    "s-54191fa684",
+    "s-2f50d6abbc",
+    "s-d84fbc8341"
+   ],
+   "field": "variants",
+   "id": "q-e9ea5383e5",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the 24k BTU Senville Aura on a 30A 10/2 circuit the standard for every build, while SH2 had a 12k unit with a 15A fuse?",
+   "state": "open",
+   "why": "The circuit and breaker size differ by unit."
+  },
+  {
+   "about": [
+    "s-3cc0b21609",
+    "s-dcebb8ce8c"
+   ],
+   "field": "dimensions",
+   "id": "q-72a217a129",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The SH7 module is 3 feet 2 inches wide in one place and 3 feet wide in the wiki. Which number do we use?",
+   "state": "open",
+   "why": "The wiki says 3 feet is the metal siding width."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-857039ad1f",
+   "sources": [
+    {
+     "quote": "HVAC system module. Scope: Defines the coordinated heat-pump heating/cooling system as a module, including indoor/outdoor equipment and required interfaces. Boundary: excludes building-wide envelope design and unrelated ventilation equipment.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "HVAC system module. Scope: Defines the coordinated heat-pump heating/cooling system as a module, including indoor/outdoor equipment and required interfaces. Boundary: excludes building-wide envelope design and unrelated ventilation equipment."
+  },
+  {
+   "field": "what",
+   "id": "s-3cc0b21609",
+   "sources": [
+    {
+     "quote": "heat pump has been modularized to a single 3x5 foot module",
+     "sha256": "176f5203b0cbdf50a4a01c29e98a40a1ce45bca6acef0dd71ddcdf6ff92b9ed2",
+     "title": "17 Heat Pump",
+     "url": "https://wiki.opensourceecology.org/wiki/17_Heat_Pump"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 reduced the heat pump to one module about 3 by 5 feet, where 3 feet is the width of a metal siding panel."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-dcebb8ce8c",
+   "sources": [
+    {
+     "quote": "Module is 3’2” wide, 5 feet high",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH7 heat pump module is 3 feet 2 inches wide and 5 feet high."
+  },
+  {
+   "field": "best_source",
+   "id": "s-413c24c2c7",
+   "sources": [
+    {
+     "quote": "SH7 - '''heat pump module'''.",
+     "sha256": "176f5203b0cbdf50a4a01c29e98a40a1ce45bca6acef0dd71ddcdf6ff92b9ed2",
+     "title": "17 Heat Pump",
+     "url": "https://wiki.opensourceecology.org/wiki/17_Heat_Pump"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki marks the SH7 heat pump module slides as the current build and flags them for checking."
+  },
+  {
+   "field": "best_source",
+   "id": "s-0fc4c65c08",
+   "sources": [
+    {
+     "quote": "Overall procedure cheatsheet",
+     "sha256": "176f5203b0cbdf50a4a01c29e98a40a1ce45bca6acef0dd71ddcdf6ff92b9ed2",
+     "title": "17 Heat Pump",
+     "url": "https://wiki.opensourceecology.org/wiki/17_Heat_Pump"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki points to a slide section called the overall procedure cheatsheet in the Build 5 deck."
+  },
+  {
+   "field": "best_source",
+   "id": "s-0e91975d93",
+   "sources": [
+    {
+     "quote": "SH7 Heat Pump Build Instructions 1 hr complete video",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A one-hour complete video of the SH7 heat pump build is referenced."
+  },
+  {
+   "field": "parts",
+   "id": "s-b1e57e5cef",
+   "sources": [
+    {
+     "quote": "Exterior Mount Blocking 8 Interior Mount Blocking 9 Interior Unit Mount 10 Drain Assembly 11 AC Disconnect",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH7 module parts list includes interior and exterior mount blocking, interior unit mount, drain assembly and AC disconnect."
+  },
+  {
+   "field": "variants",
+   "id": "s-d84fbc8341",
+   "sources": [
+    {
+     "quote": "Senville 12k BTU- 15A fuse",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH2 used a Senville 12k BTU unit with a 15A fuse."
+  },
+  {
+   "field": "variants",
+   "id": "s-719cc7b819",
+   "sources": [
+    {
+     "quote": "91.7 oz for Senville Aura 24000",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH4 used a Senville Aura 24000 BTU unit, which takes 91.7 oz of refrigerant."
+  },
+  {
+   "field": "variants",
+   "id": "s-f5feb00c74",
+   "sources": [
+    {
+     "quote": "SH6 - $1400 24k btu -4F",
+     "sha256": "d47bb3b326397a9501ecd2c8f7b194e9d1594a08560f4e498596e41058806eb7",
+     "title": "Heat Pump Sourcing",
+     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Sourcing"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH6 and the Hangar sourcing lists name 24k BTU units rated to -4F."
+  },
+  {
+   "field": "materials",
+   "id": "s-282eb63d0b",
+   "sources": [
+    {
+     "quote": "Hangar x5 - $1100 -4F",
+     "sha256": "d47bb3b326397a9501ecd2c8f7b194e9d1594a08560f4e498596e41058806eb7",
+     "title": "Heat Pump Sourcing",
+     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Sourcing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Hangar order lists five units at $1100, rated to -4F."
+  },
+  {
+   "field": "materials",
+   "id": "s-119232970f",
+   "sources": [
+    {
+     "quote": "$535 -13F [https://www.amazon.com/ROVSUN-Conditioner",
+     "sha256": "d47bb3b326397a9501ecd2c8f7b194e9d1594a08560f4e498596e41058806eb7",
+     "title": "Heat Pump Sourcing",
+     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Sourcing"
+    }
+   ],
+   "status": "sourced",
+   "text": "A low-temp unit rated to -13F is listed at $535."
+  },
+  {
+   "field": "function",
+   "id": "s-19e41f907c",
+   "sources": [
+    {
+     "quote": "Don’t overcharge, or you can have liquid going back into the compressor, which will break the compressor. Undercharged - means you can freeze the outdoor heat exchanger.",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Overcharge sends liquid back to the compressor and breaks it; undercharge freezes the outdoor heat exchanger."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0c477ed25e",
+   "sources": [
+    {
+     "quote": "Heat pump done first when in winter.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "When building in winter, the heat pump is done first."
+  },
+  {
+   "field": "sequence",
+   "id": "s-0df6e9b195",
+   "sources": [
+    {
+     "quote": "Assemble exterior heat pump mount assembly with heat pump. Use lift table. Build Heat pump disconnect assembly Prepare interior unit connection bundle, sticking out straight from the back once ready for mounting",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "SH7 sequence: assemble the outdoor mount with the heat pump on a lift table, then build the disconnect assembly, then prepare the indoor unit bundle."
+  },
+  {
+   "field": "sequence",
+   "id": "s-dd14d5843c",
+   "sources": [
+    {
+     "quote": "Make all connections and pump out Install finished assembly",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The last SH7 steps are: make all connections and pump out, then install the finished assembly."
+  },
+  {
+   "field": "checks",
+   "id": "s-c8aa77321a",
+   "sources": [
+    {
+     "quote": "After pump is off 10 minutes - condition of satisfaction is <500 microns on the gauge.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the pump is off 10 minutes, the system must read under 500 microns."
+  },
+  {
+   "field": "checks",
+   "id": "s-d9440d25c1",
+   "sources": [
+    {
+     "quote": "Pumpdown to 300 micron shown",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another slide shows pumpdown to 300 micron."
+  },
+  {
+   "field": "checks",
+   "id": "s-ea18c56d9e",
+   "sources": [
+    {
+     "quote": "Pump it for 15 minutes to -30 mm hg.",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Senville instruction pumps for 15 minutes to -30 mm hg."
+  },
+  {
+   "field": "checks",
+   "id": "s-ca14382c26",
+   "sources": [
+    {
+     "quote": "Remove the air filter and pour a small amount of water into the drain pan to make sure that water flows from the unit smoothly.",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Quality control: pour a little water in the indoor drain pan to see it flow out smoothly."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-affb97c34e",
+   "sources": [
+    {
+     "quote": "Tubes kink easily. If you leave a tight space between exterior and interior unit, tube routing is difficult.",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tubes kink easily when the gap between indoor and outdoor unit is tight."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-f3e8cf0b58",
+   "sources": [
+    {
+     "quote": "Opening up the low pressure valve resulted in refrigerant escaping through the valve around allen key",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Opening the low-pressure valve before pumpout lets refrigerant and oil escape; open valves only after pumpout."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-4dc5afa53a",
+   "sources": [
+    {
+     "quote": "in cold weather, vac pump does not work, air entraps in pump oil and top smokes",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "In cold weather the vacuum pump oil traps air and smokes."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-b147066440",
+   "sources": [
+    {
+     "quote": "3rd house module from back corner in order to allow expansion to the back (12’ stagger). This means the heat pump must be within 12’ as well.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The heat pump module sits 3rd from the back corner so the house can expand 12 feet to the back, which means the heat pump must be within 12 feet too."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-4ae632afdf",
+   "sources": [
+    {
+     "quote": "3” PVC, Slight down angle",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Through-wall penetration is a 3 inch PVC at a slight down angle."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ed96fe070a",
+   "sources": [
+    {
+     "quote": "Make penetration, using 2.5” PVC",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The indoor-unit cheatsheet calls for the penetration to use 2.5 inch PVC."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-58f9436f54",
+   "sources": [
+    {
+     "quote": "3.5” hole with 3” PVC angled down to outside",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 4 specifies a 3.5 inch hole with 3 inch PVC angled down to the outside."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-3795060b5d",
+   "sources": [
+    {
+     "quote": "Line set is 16 feet.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The line set on the Build 4 penetration slide is 16 feet."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a3da91ad12",
+   "sources": [
+    {
+     "quote": "Lineset 6’ is ok",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Senville install notes say a 6 foot line set is ok."
+  },
+  {
+   "field": "parts",
+   "id": "s-54191fa684",
+   "sources": [
+    {
+     "quote": "1 30A 240 10/2 heat pump",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The heat pump circuit is a 30A 240V 10/2."
+  },
+  {
+   "field": "parts",
+   "id": "s-2f50d6abbc",
+   "sources": [
+    {
+     "quote": "24k BTU - 20A breaker but 30A won’t hurt.?",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 24k BTU unit is noted as a 20A breaker, with doubt about 30A."
+  },
+  {
+   "field": "undecided",
+   "id": "s-dbe82d2596",
+   "sources": [
+    {
+     "quote": "Question: how will we interface with trim to inside and outside?",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "How the module meets trim inside and outside is an open question on the SH7 slides."
+  },
+  {
+   "field": "best_source",
+   "id": "s-bfd6068341",
+   "sources": [
+    {
+     "quote": "Instructions do not match template. Which is correct?",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "One heat pump build slide says its instructions do not match the template and asks which is correct."
+  }
+ ],
+ "title": "Heat Pump Module",
+ "updated": "2026-12-20T21:02:14+00:00"
+}

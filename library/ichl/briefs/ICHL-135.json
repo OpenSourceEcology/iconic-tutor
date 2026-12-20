@@ -1,0 +1,194 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-135",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-cc3c4f5a7e",
+    "s-e92de6ab89",
+    "s-2f88018d0a"
+   ],
+   "field": "dimensions",
+   "id": "q-8f6a7b08d4",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Where is the tub overflow: 13.5 inches up, about 15.5 inches above the floor, or 19 inches? All three appear in the SH4 deck.",
+   "state": "open",
+   "why": "The overflow height sets where the drain kit and the access cutout sit."
+  },
+  {
+   "about": [
+    "s-b4f67a1f76"
+   ],
+   "field": "parts",
+   "id": "q-8f41b79d7b",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The Build 4 floor 2 shower slide says it is reference only and not for future builds, and points to a Westbrass Tip-Toe bath waste rework. Is that kit the drain we buy now?",
+   "state": "open",
+   "why": "The older slide may be outdated."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-695529e967",
+   "sources": [
+    {
+     "quote": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the framed floor shower. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the framed floor shower. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection."
+  },
+  {
+   "field": "best_source",
+   "id": "s-428ada33c9",
+   "sources": [
+    {
+     "quote": "Goes into concrete, unless floor is framed. In concrete, a framed cutout must be made.",
+     "sha256": "c6753e806835708a04a4040fdff42083b2fa7599bf8867adf21113581947e28a",
+     "title": "First Floor Bath Tub Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/First_Floor_Bath_Tub_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first floor tub drain page says the drain goes into concrete unless the floor is framed, and that in concrete a framed cutout must be made."
+  },
+  {
+   "field": "sequence",
+   "id": "s-35c7c53065",
+   "sources": [
+    {
+     "quote": "Drill 4” hole thru floor for PVC elbow\nPVC glue all, with elbow going straight down\nInsert 2 slip joints\nAttach to tub",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The second floor shower drain is built by drilling a 4 inch hole through the floor for the PVC elbow, gluing all with the elbow going straight down, inserting 2 slip joints and attaching to the tub."
+  },
+  {
+   "field": "joints",
+   "id": "s-c62a2a8b4e",
+   "sources": [
+    {
+     "quote": "Drain Washer goes on top of tub\nOverflow gasket goes outside of tub",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drain washer goes on top of the tub and the overflow gasket goes outside the tub."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-cc3c4f5a7e",
+   "sources": [
+    {
+     "quote": "Overflow is 13.5” up.",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tub overflow is 13.5 inches up in the SH4 review."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e92de6ab89",
+   "sources": [
+    {
+     "quote": "Shower Overflow height: cutout already present in tub-shower, about 15.5” above floor",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cutout already present in the tub-shower puts the shower overflow about 15.5 inches above the floor."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2f88018d0a",
+   "sources": [
+    {
+     "quote": "Height - 19 for overflow",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "A third slide says the height for the overflow is 19 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-dc5fefa056",
+   "sources": [
+    {
+     "quote": "Drain is 4” above floor, about 8” back from envelope of tub",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The shower drain is 4 inches above the floor and about 8 inches back from the envelope of the tub."
+  },
+  {
+   "field": "why",
+   "id": "s-22cfb3a5b6",
+   "sources": [
+    {
+     "quote": "Design was modified slightly from this. Goal is to use solid fittings as code requires solid pvc when drain is concealed",
+     "sha256": "ad71a5b911fd7d29cbcc6f71efaf0e449709b0cf9f6b604fa710ad78af7f9c7e",
+     "title": "Second Floor Bath Tub Drain",
+     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+    }
+   ],
+   "status": "sourced",
+   "text": "The drain assembly shown for floor 2 was modified so that solid fittings are used, since code requires solid PVC when the drain is concealed."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-529c6acaf6",
+   "sources": [
+    {
+     "quote": "Thread tape between shoe and strainer (‘tub basket’)\nThis has the effect of sealing leaks from the top, even if there are leaks at the shoe gasket",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Thread tape between the tub drain shoe and strainer seals leaks from the top even if the shoe gasket leaks."
+  },
+  {
+   "field": "parts",
+   "id": "s-b4f67a1f76",
+   "sources": [
+    {
+     "quote": "Reference only, not as built.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 4 shower drain slide is marked reference only, not as built."
+  }
+ ],
+ "title": "Framed Floor Shower Drain Assembly",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

@@ -1,0 +1,232 @@
+{
+ "family": "family:dwv-drains",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-127",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-1fcb895180",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the toilet-drop height that sets the double fixture tee in Module I1? One slide says to measure the exact stub height so nothing is recut after rough-in.",
+   "state": "open",
+   "why": "The tee location comes from this height and the stub height is still marked as an open question."
+  },
+  {
+   "about": [
+    "s-2c6683d9f7"
+   ],
+   "field": "sequence",
+   "id": "q-c5cb331913",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The plumbing order list (island sink first, exit and vent last) comes from SH6 with a framed floor. Do we use the same order for the current modular build?",
+   "state": "open",
+   "why": "The Build 4 modular version lists the 14 subassemblies in a different order."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-82357dc40e",
+   "sources": [
+    {
+     "quote": "Interior DWV rough-in system. Scope: Defines concealed drain/waste/vent routing, supports, slopes, stacks, and fixture rough locations before finishes. Boundary: excludes domestic-water piping and finish fixtures.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior DWV rough-in system. Scope: Defines concealed drain/waste/vent routing, supports, slopes, stacks, and fixture rough locations before finishes. Boundary: excludes domestic-water piping and finish fixtures."
+  },
+  {
+   "field": "best_source",
+   "id": "s-5cf21ed5e6",
+   "sources": [
+    {
+     "quote": "SH7 in-floor plumbing for framed floor - concept with parts -",
+     "sha256": "545fef2baadc0058dc77bbc8733369a7187b8864ddcec10b450155d0f5aa4d10",
+     "title": "27 Rough Plumbing",
+     "url": "https://wiki.opensourceecology.org/wiki/27_Rough_Plumbing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the SH7 slide on in-floor plumbing for a framed floor, with parts, as the CAD to look at."
+  },
+  {
+   "field": "best_source",
+   "id": "s-342ed9df7d",
+   "sources": [
+    {
+     "quote": "Rough plumbing tolerancing in module 1",
+     "sha256": "545fef2baadc0058dc77bbc8733369a7187b8864ddcec10b450155d0f5aa4d10",
+     "title": "27 Rough Plumbing",
+     "url": "https://wiki.opensourceecology.org/wiki/27_Rough_Plumbing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists a Build 3 slide on rough plumbing tolerancing in module 1."
+  },
+  {
+   "field": "parts",
+   "id": "s-2990b92cfc",
+   "sources": [
+    {
+     "quote": "Floor 1 shower\nModule 1 main bottom\nModule 1 main top\nToilet\nMain Drain (foundation rough)\nFloor 1 Sinks (both)\nVent Assembly\nVent Termination\nWasher drain assembly\nHeater Drain\nFloor 2 shower\nFloor 2 sink final tee\nFloor 2 sink drain\nHeater P Relief + Drain Pan",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The rough plumbing is split into PVC subassemblies, from the floor 1 shower and module 1 main bottom through to the heater relief and drain pan."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ed368d98bd",
+   "sources": [
+    {
+     "quote": "33” drain separation required",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A double sink needs 33 inches between the two drains, and 33 inches is the critical dimension."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1a1a4ddb24",
+   "sources": [
+    {
+     "quote": "End at trap. +/- 1.5”\nEnd with double fixture tee at top of module I1. +/- ¾”",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The assembly ends at the trap within plus or minus 1.5 inches and ends with the double fixture tee at the top of module I1 within plus or minus 3/4 inch."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a6fa2c18eb",
+   "sources": [
+    {
+     "quote": "Keeps max flexibility so it can be built at rough-in and allow 10” of play around a circle.\nPlay total: \n+/- 8” sideways \n+/-6” up and down",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sink plumbing is designed to allow 10 inches of play around a circle, plus or minus 8 inches sideways and plus or minus 6 inches up and down."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f239f0d50e",
+   "sources": [
+    {
+     "quote": "Location of center of toilet is 12.5” from wall framing, or 12” from wall finish (drywall)",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the framed floor, the toilet center is 12.5 inches from wall framing, or 12 inches from the finished wall."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-bc67e71cf2",
+   "sources": [
+    {
+     "quote": "Location of shower drain is determined by overflow vertical, offset from it away from wall by 6”",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the framed floor, the shower drain is located 6 inches from the overflow vertical, away from the wall."
+  },
+  {
+   "field": "sequence",
+   "id": "s-2c6683d9f7",
+   "sources": [
+    {
+     "quote": "Island sink\nShower 1\nToilet 1\nSink 1\nToilet 2\nSink 2\nShower tub 2\nExit and vent",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the framed floor, plumbing goes in this order: island sink, shower 1, toilet 1, sink 1, toilet 2, sink 2, shower-tub 2, exit and vent."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3a6b15bd78",
+   "sources": [
+    {
+     "quote": "Can start from both sides - with highest point at 1 and lowest point at 8",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The framed-floor plumbing can be started from both sides, with the highest point at 1 and the lowest at 8."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-f877a6c801",
+   "sources": [
+    {
+     "quote": "to bottom tee with no stub, pipe  stub cut to fit Module 2 upon install. Bottom connection is s stub from foundation 1.5” above floor.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main stack ends at a bottom tee with no stub, a stub cut to fit Module 2 on install, and a bottom connection that is a stub from the foundation 1.5 inches above floor."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-5c85af2052",
+   "sources": [
+    {
+     "quote": "Make sure this is forward sufficiently so that heel of elbow  does not run into 2nd floor wall",
+     "sha256": "5df4ed6e949c864ee23c3bf78bb68d2a4aa7884269102f075bb09df54d65b281",
+     "title": "SEH 4 Plumbing",
+     "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    }
+   ],
+   "status": "sourced",
+   "text": "The elbow with heel on the second floor drain must sit far enough forward that the heel does not run into the second floor wall."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-774cc33614",
+   "sources": [
+    {
+     "quote": "10’ test: some inspectors will have you add 10’ above stack vent",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Some inspectors will make you add 10 feet above the stack vent for the test."
+  }
+ ],
+ "title": "Interior Rough Plumbing",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

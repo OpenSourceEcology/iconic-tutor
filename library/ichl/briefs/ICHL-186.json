@@ -1,0 +1,231 @@
+{
+ "family": "family:interior-trim-and-millwork",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-186",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a316f27165",
+    "s-f386a4e217"
+   ],
+   "field": "parts",
+   "id": "q-c004f13456",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The sink cleat list gives 2x6 pieces 16 inches long, but a later step attaches a 16 inch 2x8 to the cleats. Is the T back 2x6 or 2x8?",
+   "state": "open",
+   "why": "It sets the stock for the sink mount."
+  },
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-24f4b2d34e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What oil and how many coats are used on the butcher block, and what is the block species and thickness?",
+   "state": "open",
+   "why": "The slides say only 'butcher block oil'."
+  },
+  {
+   "about": [
+    "s-06b8f639cc"
+   ],
+   "field": "joints",
+   "id": "q-af9a8045c0",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The slides use 12 corner brackets for the first cabinets and 8 for block 3. Is 12 right for the first run?",
+   "state": "open",
+   "why": "Two bracket counts appear for the same block."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-14cb00241a",
+   "sources": [
+    {
+     "quote": "Countertop component. Scope: Defines butcher-block countertop geometry, cutouts, joints, support, edge treatment, and cabinet/wall interfaces. Boundary: excludes cabinet boxes, sink fixture, and unrelated woodwork.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Countertop component. Scope: Defines butcher-block countertop geometry, cutouts, joints, support, edge treatment, and cabinet/wall interfaces. Boundary: excludes cabinet boxes, sink fixture, and unrelated woodwork."
+  },
+  {
+   "field": "best_source",
+   "id": "s-0e094e1f49",
+   "sources": [
+    {
+     "quote": "Butcher block cut procedure",
+     "sha256": "8f76d881430863d2096441ebca7b0b15f7898cd7f20dc69941c5bd88c2268955",
+     "title": "Butcher Block",
+     "url": "https://wiki.opensourceecology.org/wiki/Butcher_Block"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists the cut procedure, preparation and joining slides in Build 8."
+  },
+  {
+   "field": "parts",
+   "id": "s-659a747132",
+   "sources": [
+    {
+     "quote": "Block 2 - 4’ long stock",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Block 2 is 4 foot long stock."
+  },
+  {
+   "field": "cuts",
+   "id": "s-6f5fd73c04",
+   "sources": [
+    {
+     "quote": "Cut front beveled side of block. Front will match other piece - needs to be cut flat and not factory bevel.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The factory bevel end is cut off and the front is cut flat to match the other piece."
+  },
+  {
+   "field": "sequence",
+   "id": "s-16505868eb",
+   "sources": [
+    {
+     "quote": "Notch block. Do this before fitting for sink hole, as sink hole must be centered between cabinets.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The block is notched before the sink hole is cut, because the sink hole must be centered between the cabinets."
+  },
+  {
+   "field": "tools",
+   "id": "s-6ce63cec8a",
+   "sources": [
+    {
+     "quote": "Cut sink hole with forstner bit, then circular saw, then jig saw. Jig saw can do only 1” deep.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sink hole is cut with a forstner bit, then a circular saw, then a jig saw, which can only cut 1 inch deep."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f68e96d011",
+   "sources": [
+    {
+     "quote": "Cut out faucet hole (1-⅜”) at 2” behind sink hole edge (edge of faucet hole is 5” from back)",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The faucet hole is 1-3/8 inch, 2 inches behind the sink hole edge and 5 inches from the back."
+  },
+  {
+   "field": "joints",
+   "id": "s-c22e9fa09e",
+   "sources": [
+    {
+     "quote": "Add 1x2 pinch block to connecting side of butcher block 3, with [4] 3” screws inserted into predrilled holes.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 1x2 pinch block is fixed to the joining side with four 3 inch screws in predrilled holes, then the blocks are glued."
+  },
+  {
+   "field": "joints",
+   "id": "s-06b8f639cc",
+   "sources": [
+    {
+     "quote": "Screw block to corner brackers of cabinets (12 brackets total for 3 cabinets)",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The block is screwed to the cabinet corner brackets, 12 brackets for 3 cabinets."
+  },
+  {
+   "field": "parts",
+   "id": "s-d156061c5d",
+   "sources": [
+    {
+     "quote": "Remove the sink - from the bottom. Sink is replaceable from underneath.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sink is carried on cleat assemblies with a T back so it can be replaced from underneath."
+  },
+  {
+   "field": "sequence",
+   "id": "s-751e4a3095",
+   "sources": [
+    {
+     "quote": "Sand, stain, oil the butcher block to finished state - both sections.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Final finishing is sanding, staining and oiling both sections."
+  },
+  {
+   "field": "parts",
+   "id": "s-a316f27165",
+   "sources": [
+    {
+     "quote": "[2] 2x6, 16” long",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sink cleat assembly lists 2x6 pieces 16 inches long."
+  },
+  {
+   "field": "parts",
+   "id": "s-f386a4e217",
+   "sources": [
+    {
+     "quote": "Attach 16” 2x8 to cleats, mirror images.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A later step attaches a 16 inch 2x8 to the cleats."
+  }
+ ],
+ "title": "Butcher Block",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

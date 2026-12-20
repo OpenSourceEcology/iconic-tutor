@@ -1,0 +1,66 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-163",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-027544e6ba",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How wide is a standard walkway, and what grade does it take to the porch?",
+   "state": "open",
+   "why": "Only a 4 by 30 foot area is given."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c147b4d584",
+   "sources": [
+    {
+     "quote": "Hardscape circulation element. Scope: Defines pedestrian path footprint, grade, surface build-up, edges, and connections to entries. Boundary: excludes driveway and general landscape planting.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hardscape circulation element. Scope: Defines pedestrian path footprint, grade, surface build-up, edges, and connections to entries. Boundary: excludes driveway and general landscape planting."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-d1b7fbdc70",
+   "sources": [
+    {
+     "quote": "Walkway - up to 4*30 around 120 sf",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A walkway is up to 4 by 30 feet, about 120 sf."
+  },
+  {
+   "field": "joints",
+   "id": "s-c6ef7d3df5",
+   "sources": [
+    {
+     "quote": "Use geogrid + Holland stone edging identical to the way the driveway is done",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The walkway uses geogrid and Holland stone edging identical to the driveway."
+  }
+ ],
+ "title": "Walkway",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

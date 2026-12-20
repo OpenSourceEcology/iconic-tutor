@@ -1,0 +1,257 @@
+{
+ "family": "family:stairs",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-022",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-b805a2a215"
+   ],
+   "field": "parts",
+   "id": "q-1271bc2bab",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The deck says 14 treads and 15 risers, but the last step has two risers. Is the count 14 and 15 on the current design?",
+   "state": "open",
+   "why": "The cut list needs the count."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-c0fe9c08cb",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the total rise from floor to floor, and what is the rise per step?",
+   "state": "open",
+   "why": "No slide gives the floor-to-floor height."
+  },
+  {
+   "about": [
+    "s-4fceb4d4df",
+    "s-59f54ffc80"
+   ],
+   "field": "dimensions",
+   "id": "q-deb4e9ce4b",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The CAD shows the top stringer tread at 10-3/4 inches and all others at 10, while the deck says the exposed face is always 10 inches. Which do we build?",
+   "state": "open",
+   "why": "It sets the top notch of the stringer."
+  },
+  {
+   "about": [
+    "s-c281bf77ae"
+   ],
+   "field": "dimensions",
+   "id": "q-18d095f3ee",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The riser board is 7.5 inches tall but the CAD shows 7.25 inches. Which is the actual rise per step?",
+   "state": "open",
+   "why": "The stringer notch depends on it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-37e42e1829",
+   "sources": [
+    {
+     "quote": "Stair structural/architectural assembly. Scope: Defines the stair flight geometry and primary support needed to connect floor elevations. Boundary: excludes finish trim, handrails, and transition strips unless integral to the stair schema.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stair structural/architectural assembly. Scope: Defines the stair flight geometry and primary support needed to connect floor elevations. Boundary: excludes finish trim, handrails, and transition strips unless integral to the stair schema."
+  },
+  {
+   "field": "best_source",
+   "id": "s-74c3d89b7e",
+   "sources": [
+    {
+     "quote": "Stair build procedure",
+     "sha256": "d711488c654966e695b589a6c2f22a071872ccf491d07e935b769658f5e2af6c",
+     "title": "5 Stairs",
+     "url": "https://wiki.opensourceecology.org/wiki/5_Stairs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Stairs wiki page points to a 'Stair build procedure' deck as the build document."
+  },
+  {
+   "field": "best_source",
+   "id": "s-cda8d7d109",
+   "sources": [
+    {
+     "quote": "Stringers for stairs",
+     "sha256": "d711488c654966e695b589a6c2f22a071872ccf491d07e935b769658f5e2af6c",
+     "title": "5 Stairs",
+     "url": "https://wiki.opensourceecology.org/wiki/5_Stairs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page names 'Stringers for stairs' and 'Stairway framing' sections in the Build 6 deck."
+  },
+  {
+   "field": "parts",
+   "id": "s-b805a2a215",
+   "sources": [
+    {
+     "quote": "Stringers - 14 Treads\u000b15 Risers",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The staircase has 14 treads and 15 risers."
+  },
+  {
+   "field": "parts",
+   "id": "s-2eeff0d009",
+   "sources": [
+    {
+     "quote": "1” treads, 11.25” wide\n14 needed got 16",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Treads are 1 inch thick and 11.25 inches wide."
+  },
+  {
+   "field": "parts",
+   "id": "s-c281bf77ae",
+   "sources": [
+    {
+     "quote": "15 needed got 16. 7.5” tall. CAD shows 7.25” 1/24",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Risers are bought as 7.5 inch tall boards."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-40ddc0bc3d",
+   "sources": [
+    {
+     "quote": "Stringers - 14 Treads\u000b15 Risers\n177.1",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stringers are 177.1 inches overall length (OAL)."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7cb22d4634",
+   "sources": [
+    {
+     "quote": "Hang stringer 7.75” below top face of joists",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each stringer hangs 7.75 inches below the top face of the joists."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-4fceb4d4df",
+   "sources": [
+    {
+     "quote": "All treads are uncut, at 11-¼”. Thee exposed face (not hidden by nosing) is always 10”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "All treads are uncut at 11-1/4 inches, with 10 inches of tread exposed past the nosing."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c2b456688c",
+   "sources": [
+    {
+     "quote": "Install landing, backing into UC. \n38” should stick out. then stairs",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The landing goes in first, backing into the utility channel with 38 inches sticking out, then the stairs."
+  },
+  {
+   "field": "sequence",
+   "id": "s-9ba3befd74",
+   "sources": [
+    {
+     "quote": "Fix stringers to sides and to landing",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stringers are fixed to the sides and to the landing, then insulation, drywall and beadboard go under the stairs."
+  },
+  {
+   "field": "sequence",
+   "id": "s-762d0d936d",
+   "sources": [
+    {
+     "quote": "Drywall - install underside as soon as stringers are installed",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Drywall under the stairs is installed as soon as the stringers are in."
+  },
+  {
+   "field": "checks",
+   "id": "s-1d1c6e550b",
+   "sources": [
+    {
+     "quote": "Landing QC: crack allows min 43.5” for planks",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The landing check is that the gap leaves at least 43.5 inches for the planks."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-59f54ffc80",
+   "sources": [
+    {
+     "quote": "CAD shows top stringer tread at 10-¾”, and all others at 10”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The CAD shows the top stringer tread at 10-3/4 inches and all others at 10 inches."
+  }
+ ],
+ "title": "Stairs",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

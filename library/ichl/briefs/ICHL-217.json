@@ -1,0 +1,132 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-217",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-6d5f42ee55",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the order for installing a receptacle: the termination steps, how it is oriented, and what is tested before the cover goes on?",
+   "state": "open",
+   "why": "The sources give box sizes and wire notes but no steps."
+  },
+  {
+   "about": [],
+   "field": "checks",
+   "id": "q-087b7351f5",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Build 7 notes record an exterior GFCI test trip showing open neutral. How was it fixed?",
+   "state": "open",
+   "why": "The slide records the symptom only."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-ca8b2b1e44",
+   "sources": [
+    {
+     "quote": "Electrical finish installation. Scope: Defines installation/termination of receptacle devices into prepared boxes and verification of mounting/orientation. Boundary: excludes concealed branch wiring and the electrical box rough-in.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical finish installation. Scope: Defines installation/termination of receptacle devices into prepared boxes and verification of mounting/orientation. Boundary: excludes concealed branch wiring and the electrical box rough-in."
+  },
+  {
+   "field": "parts",
+   "id": "s-418adbc092",
+   "sources": [
+    {
+     "quote": "22.5 CI duplex combo. Use 25ci box.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A duplex combo box needs 22.5 ci, so a 25 ci box is used."
+  },
+  {
+   "field": "parts",
+   "id": "s-b0335ac489",
+   "sources": [
+    {
+     "quote": "Duplex, 2 devices - 28 CI;",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A duplex box with 2 devices is 28 CI."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-25c19870d7",
+   "sources": [
+    {
+     "quote": "Simple-to-insert wires - internal clamps suck, they are hard to feed through. Use NM connectors, drill the old work boxes.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Internal clamps are hard to feed through, so use NM connectors and drill the old work boxes."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-c53a12d13d",
+   "sources": [
+    {
+     "quote": "[2] 12/2 wires fit in ½” plastic adapter.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Two 12/2 wires fit in a half inch plastic adapter."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-08d661b784",
+   "sources": [
+    {
+     "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior GFCI boxes get butyl tape on the vinyl, a loose bottom knockout and weep holes so water drains, and a threaded nipple through the wall must be set at rough-in."
+  },
+  {
+   "field": "function",
+   "id": "s-96f48363ec",
+   "sources": [
+    {
+     "quote": "Long term - outlets with 2 ground levers will save 2 hr and ~$35 for 70 of these",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Outlets with 2 ground levers would save 2 hours and about $35 for 70 of them."
+  }
+ ],
+ "title": "Receptacle Installation",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

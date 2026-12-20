@@ -1,0 +1,55 @@
+{
+ "family": "family:water-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-115",
+ "members": [],
+ "parking_lot": [],
+ "questions": [],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-61c1cd87fc",
+   "sources": [
+    {
+     "quote": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing."
+  },
+  {
+   "field": "parts",
+   "id": "s-e36bb42024",
+   "sources": [
+    {
+     "quote": "Bathroom 2 Vanity Supply (2 cap + 2 pipe)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Bathroom 2 vanity supply is 2 caps and 2 pipes."
+  },
+  {
+   "field": "parts",
+   "id": "s-e8739d734a",
+   "sources": [
+    {
+     "quote": "Toilet 1 + Vanity Supply assembly (2X, 3T, 1 reducer)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first-floor toilet and vanity share one supply assembly, with 2 crosses, 3 tees and 1 reducer."
+  }
+ ],
+ "title": "Bathroom Sink Rough Water Supply",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

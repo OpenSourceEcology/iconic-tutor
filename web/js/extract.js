@@ -295,7 +295,9 @@ $('jump').onchange = () => run(() => open($('jump').value));
 // ---- start ----
 async function start() {
   const data = await api('/api/briefs');
-  catalog = data.briefs; fields = data.fields;
+  fields = data.fields;
+  // Largest families first: one answer there settles the most modules.
+  catalog = [...data.briefs].sort((a, b) => (b.is_family - a.is_family) || (a.is_family ? b.members - a.members : 0));
   $('join').hidden = true;
   $('workspace').hidden = false;
   $('sitting').insertBefore($('status'), $('question'));  // keep messages beside the question being answered

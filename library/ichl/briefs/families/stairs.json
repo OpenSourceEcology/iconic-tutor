@@ -1,0 +1,194 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:stairs",
+ "members": [
+  "ICHL-022",
+  "ICHL-197",
+  "ICHL-198",
+  "ICHL-199",
+  "ICHL-260"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parameters",
+   "id": "q-90f07d4c4c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What rise and run do we hold on every staircase, and what range can a designer change them within?",
+   "state": "open",
+   "why": "The decks show one built stair; the shared rise/run rule is never stated."
+  },
+  {
+   "about": [],
+   "field": "tools",
+   "id": "q-24d7557c08",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many people and how long does it take to build a full flight with the tread gauge, for a first-timer and for a practiced crew?",
+   "state": "open",
+   "why": "No crew size or time is given in any stair slide."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-8a22d6f708",
+   "sources": [],
+   "status": "draft",
+   "text": "Stringers, treads, landings and rails laid out from the same rise/run rules and cut from dimensional lumber."
+  },
+  {
+   "field": "boundary",
+   "id": "s-b52f7cffab",
+   "sources": [],
+   "status": "draft",
+   "text": "These 5 modules are built the same way and share their answers: Stairs, Stair Finish, Stair Landing, Stair Handrail, Stair Stringers."
+  },
+  {
+   "field": "joints",
+   "id": "s-74a11fa8c4",
+   "sources": [
+    {
+     "quote": "Brad nail bottom-mid-top of risers at left, then 2 into mid stringer and 2 into right stringer. While using glue on stringers.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Risers are glued to the stringers and brad nailed, with 2 brads into the mid stringer and 2 into the right stringer."
+  },
+  {
+   "field": "joints",
+   "id": "s-b6b7cf1ce8",
+   "sources": [
+    {
+     "quote": "Predrill risers from back where you can screw in to the back of each riser into tread. Use 4 screws.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each riser is screwed through its back into the tread below, 4 screws, predrilled from the back."
+  },
+  {
+   "field": "joints",
+   "id": "s-475a4956bc",
+   "sources": [
+    {
+     "quote": "Finish nails: 1 left, 1 right, one mid, and 3-4 more into the front of tread into top of riser",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Treads are glued to the stringers and the riser, then finish nailed 1 left, 1 right, 1 mid, plus 3-4 into the riser top."
+  },
+  {
+   "field": "sequence",
+   "id": "s-82452e4012",
+   "sources": [
+    {
+     "quote": "Start at bottom, to screw through back of riser into the back edge of tread. This can be done only by leaving tread above open.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stairs are assembled from the bottom, because the back-of-riser screws can only be driven while the tread above is still off."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a18ab9d4e2",
+   "sources": [
+    {
+     "quote": "Add temporary treads, filling with insulation on way up, to access edge of DW+BB and add Mid blocking.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Temporary treads are installed first so the crew can climb to place insulation, drywall and blocking under the stairs."
+  },
+  {
+   "field": "cuts",
+   "id": "s-5e263ed019",
+   "sources": [
+    {
+     "quote": "Mark top stringer with stair pattern.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The three stringers are cut from one pattern: the top stringer is marked, cut, then used to transfer the pattern to the next."
+  },
+  {
+   "field": "cuts",
+   "id": "s-3b57039078",
+   "sources": [
+    {
+     "quote": "Screw 3 stringer source boards together. Use clamps to hold them together, and pipe clamp bend them into straight  tightly.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The three stringer source boards are screwed together and clamped straight before marking."
+  },
+  {
+   "field": "tools",
+   "id": "s-0c7eac3bde",
+   "sources": [
+    {
+     "quote": "Stair tread gauge is used for measuring tread width",
+     "sha256": "81df54818a8252e0b8f22005e0df62d55dd5f56207ae9eaa3ce94714ddcccbf6",
+     "title": "Stair Finish",
+     "url": "https://wiki.opensourceecology.org/wiki/Stair_Finish"
+    }
+   ],
+   "status": "sourced",
+   "text": "A stair tread gauge is used to measure the width of the stair tread."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-10bbf102b2",
+   "sources": [
+    {
+     "quote": "Nosing overhangs 1.25” on all treads including bottom and top landing.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tread nosing overhangs 1.25 inches on all treads, including the bottom and top landing."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a9360bee20",
+   "sources": [
+    {
+     "quote": "Top nosing: 3.5”. Max nosing overhang is 1.5”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The maximum nosing overhang is 1.5 inches."
+  }
+ ],
+ "title": "Stairs",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

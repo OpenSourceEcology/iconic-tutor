@@ -1,0 +1,54 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-017",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-d8aae6c26b"
+   ],
+   "field": "best_source",
+   "id": "q-487b707419",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Framing page links walls and windows but nothing for roof framing. Which slides or drawings show the roof framing built right, for example the roof joists and tapered roof box on Seed Eco-Home 4?",
+   "state": "open",
+   "why": "There is no roof framing source to build a module from."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-f2ad4073c8",
+   "sources": [
+    {
+     "quote": "Structural framing assembly. Scope: Defines the load-bearing framing for the roof, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the roof, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing."
+  },
+  {
+   "field": "best_source",
+   "id": "s-d8aae6c26b",
+   "sources": [
+    {
+     "quote": "*See Seed Eco-Home 4 [[4 Framing|Framing]] pictures and docs.",
+     "sha256": "965d12da315718137d6b3bde626c847d8c66677a471de3b91d14bcf8b49a6fa2",
+     "title": "Roof Framing",
+     "url": "https://wiki.opensourceecology.org/wiki/Roof_Framing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Roof Framing page only points to the Seed Eco-Home 4 Framing page, which lists Walls, Windows and SH4 build instructions but no roof link."
+  }
+ ],
+ "title": "Roof Framing",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

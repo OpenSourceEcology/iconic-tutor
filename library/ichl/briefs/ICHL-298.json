@@ -1,0 +1,356 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-298",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e1439e4ca2",
+    "s-153aa397e7"
+   ],
+   "field": "materials",
+   "id": "q-5fc8c19e8c",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One note says residential floors get no guard, but the summary and another note use a polish or stain guard before the last step. Do we use a guard?",
+   "state": "open",
+   "why": "It decides the product list and the final sequence step."
+  },
+  {
+   "about": [
+    "s-aebdb02bca",
+    "s-3235a08959"
+   ],
+   "field": "materials",
+   "id": "q-dc7b20cee9",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The page lists a lithium densifier, but also says potassium silicate lasts longest and lithium is shiniest. Which one do we use?",
+   "state": "open",
+   "why": "The densifier sets the purchase and timing."
+  },
+  {
+   "about": [
+    "s-04a70e73d0"
+   ],
+   "field": "parameters",
+   "id": "q-e045bfe5fa",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The page says to start with 5000 PSI concrete for polishing, while the slab page says M20 at about 2900 PSI is the official word. What strength is our slab?",
+   "state": "open",
+   "why": "It decides if the slab can be polished well."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-c0cb2056df",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the exact grit sequence we use from 50 grit up to the final grit, and where does densifier go in it?",
+   "state": "open",
+   "why": "The page says to go up slowly but never lists the steps."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-da3f5bd959",
+   "sources": [
+    {
+     "quote": "Concrete finish system. Scope: Defines grinding/polishing sequence, finish area, surface quality, and protection for exposed concrete floor. Boundary: excludes structural slab design, self-leveling underlayment, and sealers unless explicitly part of the finish spec.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Concrete finish system. Scope: Defines grinding/polishing sequence, finish area, surface quality, and protection for exposed concrete floor. Boundary: excludes structural slab design, self-leveling underlayment, and sealers unless explicitly part of the finish spec."
+  },
+  {
+   "field": "why",
+   "id": "s-6bb79d0ea8",
+   "sources": [
+    {
+     "quote": "Polished concrete is considered a green material by [[LEED]]. Polishing provides beautiful finish to standard concrete. It is primarily labor - not exotic materials.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Polished concrete is primarily labor rather than exotic materials, and is considered a green material by LEED."
+  },
+  {
+   "field": "sequence",
+   "id": "s-4b202bf6f3",
+   "sources": [
+    {
+     "quote": "Dry advantage - no cleanup and shinier.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Dry grinding and polishing has no cleanup and is shinier than wet."
+  },
+  {
+   "field": "sequence",
+   "id": "s-49bf05a7e9",
+   "sources": [
+    {
+     "quote": "Start with 50 grit dry - $10 for one",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Start with 50 grit dry, after bulk grinding of rough spots."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-575d37b9e2",
+   "sources": [
+    {
+     "quote": "Don’t skimp on the grits - go up more slowly, which is actually faster.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Do not skimp on grits; going up more slowly is actually faster."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0d6ac2d753",
+   "sources": [
+    {
+     "quote": "3000 grit is highly polished",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "3000 grit counts as highly polished."
+  },
+  {
+   "field": "tools",
+   "id": "s-da121d2376",
+   "sources": [
+    {
+     "quote": "Use 6 of these at one time mounted to a common bar, if you have open space to work with. Each is under 4 lb, so 24 lb total + mounting bar. 3A each for a total of 18A",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Use 6 orbital sanders mounted to a common bar, each under 4 lb and 3A, for 24 lb and 18A total plus the bar."
+  },
+  {
+   "field": "tools",
+   "id": "s-a227ef1a2d",
+   "sources": [
+    {
+     "quote": "15 seconds per foot travel rate:",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sander travel rate is 15 seconds per foot."
+  },
+  {
+   "field": "tools",
+   "id": "s-d46a37e404",
+   "sources": [
+    {
+     "quote": "meaning 5.2 hours per 500 sf pad. Save 20% by not doing under stairs and cabinets, you have 4.7 hours per pass. 5 sander gang gets that down to 1 hour.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "One pass over a 500 sf pad takes about 5.2 hours, or 4.7 hours per pass without the areas under stairs and cabinets; a 5 sander gang gets that down to 1 hour."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-c57f257fc4",
+   "sources": [
+    {
+     "quote": "collect dust, so you don't get larger abrasive spots from dust clumps",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Collect dust so dust clumps do not create larger abrasive spots."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-0d46c3bfca",
+   "sources": [
+    {
+     "quote": "Store sander with pad on, so you don't flatten velcro hooks.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Store the sander with the pad on so the velcro hooks do not flatten."
+  },
+  {
+   "field": "sequence",
+   "id": "s-6963304a20",
+   "sources": [
+    {
+     "quote": "200-400 grit step most of the time.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Densify at the 200-400 grit step most of the time, or early if the concrete is really soft."
+  },
+  {
+   "field": "checks",
+   "id": "s-cc95224f5b",
+   "sources": [
+    {
+     "quote": "How much to add? Until rejection. No controversy on this. Just read the floor.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Add densifier until the floor rejects it; read the floor."
+  },
+  {
+   "field": "parameters",
+   "id": "s-04a70e73d0",
+   "sources": [
+    {
+     "quote": "Start with 5000 PSI concrete, not 3500 PSI - it will polish better",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Start with 5000 PSI concrete rather than 3500 PSI, because it polishes better."
+  },
+  {
+   "field": "materials",
+   "id": "s-aebdb02bca",
+   "sources": [
+    {
+     "quote": "Densifier - lithium based",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The densifier listed is lithium based."
+  },
+  {
+   "field": "materials",
+   "id": "s-3235a08959",
+   "sources": [
+    {
+     "quote": "For longest lasting floor - use potassium silicate, which penetrates more. [https://www.ecohome.net/guides/2199/finishing-concrete-floors-with-silicate-densifiers/]. For shiniest use lithium.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "For the longest lasting floor use potassium silicate; for the shiniest use lithium."
+  },
+  {
+   "field": "parameters",
+   "id": "s-abc840b960",
+   "sources": [
+    {
+     "quote": "Densifier seals cracks up to 0.7 mm",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Densifier seals cracks up to 0.7 mm; use cementitious filler for larger ones."
+  },
+  {
+   "field": "why",
+   "id": "s-e1439e4ca2",
+   "sources": [
+    {
+     "quote": "For residential - no guard.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "For residential use no guard, because guard wears out while the shine lasts longer."
+  },
+  {
+   "field": "sequence",
+   "id": "s-153aa397e7",
+   "sources": [
+    {
+     "quote": "Stain guard - waterproof, probably not breathable - applied before last polishing step",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stain guard is applied before the last polishing step."
+  },
+  {
+   "field": "materials",
+   "id": "s-c87e2bfd0e",
+   "sources": [
+    {
+     "quote": "$3-12/sf [https://www.concretenetwork.com",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Professional polishing costs $3-12/sf."
+  },
+  {
+   "field": "tools",
+   "id": "s-add71d5852",
+   "sources": [
+    {
+     "quote": "22\", 12 pad sander - 500-1000 sf/hr rate - [https://newgrind.com/products/rhino-rl500-2/]. If there are 8 grind steps - that is a whole day job for 500 sf.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 22 inch, 12 pad machine does 500-1000 sf/hr; with 8 grind steps that is a whole day for 500 sf."
+  }
+ ],
+ "title": "Polished Concrete",
+ "updated": "2026-12-20T21:02:21+00:00"
+}

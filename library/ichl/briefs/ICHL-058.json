@@ -1,0 +1,195 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-058",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-55d6da0664",
+    "s-8332ab011d",
+    "s-a4ae3f145c",
+    "s-31c87050c4"
+   ],
+   "field": "tools",
+   "id": "q-3ad4a19ef2",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Two slides give different module install rates: 1 minute from beside the wall (129 minutes for 43 modules) against 3 minutes (260 minutes), and 5.75 hours against 3 hours to build all interior modules. Which rate do we plan with?",
+   "state": "open",
+   "why": "Every time target is derived from the per-module rate."
+  },
+  {
+   "about": [
+    "s-31c87050c4",
+    "s-76ed7b581d"
+   ],
+   "field": "tools",
+   "id": "q-3b550af0b4",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The plumbing build is 5 minutes extra on one slide and 11 minutes on the other. Which is the measured time?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-91ee4444e2",
+    "s-3eb8e6f255"
+   ],
+   "field": "tools",
+   "id": "q-8a6042e32c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is the 5 day crew-of-24 target for the whole house and at what floor area? The Time to Build page cites about 2 man hours per square foot for ordinary builds.",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-8c2b2f1598",
+   "sources": [
+    {
+     "quote": "Performance requirement / metric set. Scope: Defines target production rates or time-per-task expectations used to plan and validate build workflows. Boundary: excludes quality criteria, geometry, and crew policy except where they affect measured rate.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Performance requirement / metric set. Scope: Defines target production rates or time-per-task expectations used to plan and validate build workflows. Boundary: excludes quality criteria, geometry, and crew policy except where they affect measured rate."
+  },
+  {
+   "field": "tools",
+   "id": "s-55d6da0664",
+   "sources": [
+    {
+     "quote": "1 minute install from next to wall, 2 minutes to carry from trailer",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A first interior-wall plan assumes 1 minute to install a module from next to the wall and 2 minutes to carry it from the trailer."
+  },
+  {
+   "field": "tools",
+   "id": "s-8332ab011d",
+   "sources": [
+    {
+     "quote": "5 minute build for simple module. 5.75 hr build of all interior modules",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The same plan gives a 5 minute build for a simple module and 5.75 hours for all interior modules."
+  },
+  {
+   "field": "tools",
+   "id": "s-a4ae3f145c",
+   "sources": [
+    {
+     "quote": "3 minute install from next to wall,4.5 minutes including carry from trailer",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A later slide, headed Module Build Rate Achievement, assumes 3 minutes to install next to the wall and 4.5 minutes including carry from the trailer."
+  },
+  {
+   "field": "tools",
+   "id": "s-31c87050c4",
+   "sources": [
+    {
+     "quote": "5 minute build for simple module. 3 hr build of all interior modules.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The later slide gives a 5 minute simple module build and 3 hours for all interior modules."
+  },
+  {
+   "field": "tools",
+   "id": "s-76ed7b581d",
+   "sources": [
+    {
+     "quote": "8 minute for build w/ electrical including cutting/stripping=120 min +5 minute for build with plumbing - x9= 90 min 15 minutes for build with water - x4=60 min.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Module build times by type: 8 minutes with electrical, plus 5 minutes with plumbing, 15 minutes with water."
+  },
+  {
+   "field": "tools",
+   "id": "s-8520831179",
+   "sources": [
+    {
+     "quote": "20 seconds per cavity. Maybe call it 20 sec per cavity",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Batt insulation is estimated at 20 seconds per typical cavity."
+  },
+  {
+   "field": "tools",
+   "id": "s-1c791a40e7",
+   "sources": [
+    {
+     "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Predicted dig time for the site utility trenches is 8 hours if no pipes are in the way, and it was derailed by unmapped crossing pipes."
+  },
+  {
+   "field": "tools",
+   "id": "s-91ee4444e2",
+   "sources": [
+    {
+     "quote": "We are developing a 5 day build method for a trained crew of 24.",
+     "sha256": "213ea21024287442bf2d64e2c6cadae9f1557b58f9b6d8458d39cf6c38f4c44c",
+     "title": "Iconic CAD Housing Library",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 5 day build method for a trained crew of 24 is under development."
+  },
+  {
+   "field": "tools",
+   "id": "s-3eb8e6f255",
+   "sources": [
+    {
+     "quote": "- 2 man years per house - 6 men 4 mos. Size is assumed average of 2333 sf",
+     "sha256": "d670435555e4951e203ecccad401428e49e6e04996fa0ff7928e507b58707ec3",
+     "title": "Time to Build a House",
+     "url": "https://wiki.opensourceecology.org/wiki/Time_to_Build_a_House"
+    }
+   ],
+   "status": "sourced",
+   "text": "The reference estimate is about 2 man hours per square foot, or 2 man years per house with 6 men over 4 months."
+  }
+ ],
+ "title": "Build Rate Specifications",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

@@ -1,0 +1,304 @@
+{
+ "family": "family:hvac-ventilation",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-157",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-c49cd4d576",
+    "s-e842513440"
+   ],
+   "field": "function",
+   "id": "q-0a047b76b2",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The disconnect is wired with a pass-through neutral, but the circuit is 10/2 which has no neutral. Does the disconnect take a neutral or not?",
+   "state": "open",
+   "why": "The wiring cheatsheet and the circuit list disagree."
+  },
+  {
+   "about": [
+    "s-16e1e7a968",
+    "s-a86aac89c7"
+   ],
+   "field": "mistakes",
+   "id": "q-c237627101",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Build 4 says the disconnect cannot be sealed against dutch lap siding, while Build 5 gives a sealed fitting method. Is the Build 5 method the current one?",
+   "state": "open",
+   "why": "The earlier slide may be superseded."
+  },
+  {
+   "about": [
+    "s-0fe238b2ad"
+   ],
+   "field": "dimensions",
+   "id": "q-71fa7c76b8",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The disconnect assembly slide shows 50.5 inches and 1 inch. What is the 50.5 measured from and to?",
+   "state": "open",
+   "why": "The slide gives the number without a reference."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d5064005b0",
+   "sources": [
+    {
+     "quote": "HVAC electrical safety component. Scope: Defines exterior disconnect serving heat-pump equipment, including mounting, rating, access, and wiring interfaces. Boundary: excludes heat-pump internals and upstream panel/circuit except at terminals.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "HVAC electrical safety component. Scope: Defines exterior disconnect serving heat-pump equipment, including mounting, rating, access, and wiring interfaces. Boundary: excludes heat-pump internals and upstream panel/circuit except at terminals."
+  },
+  {
+   "field": "best_source",
+   "id": "s-2280645978",
+   "sources": [
+    {
+     "quote": "Water sealing detail",
+     "sha256": "3c87a209d6147fd35ba879c0bdabe207fc7802105fc838feaebc823d2ae30cf0",
+     "title": "Heat Pump Exterior Disconnect",
+     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Exterior_Disconnect"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki lists module preparation, a diagram and procedure, a detail and a water sealing detail."
+  },
+  {
+   "field": "parts",
+   "id": "s-104252a00d",
+   "sources": [
+    {
+     "quote": "Heat pump disconnect, unfusible",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The heat pump disconnect is unfusible."
+  },
+  {
+   "field": "parts",
+   "id": "s-0acc097fd8",
+   "sources": [
+    {
+     "quote": "Cut 20’ of 10/2 home run. Feed through rear knockout with conduit connector",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 20 foot 10/2 home run goes through the rear knockout to the subpanel."
+  },
+  {
+   "field": "parts",
+   "id": "s-b3a2e707cc",
+   "sources": [
+    {
+     "quote": "Cut 56” 10 ga to heat pump - 3 wires, label hots, and ground",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 56” run of 10 ga, 3 wires with hots labeled, goes to the heat pump."
+  },
+  {
+   "field": "parts",
+   "id": "s-b3c2eab2c6",
+   "sources": [
+    {
+     "quote": "Cut 40” of ½” LFNC and terminate with an LFNC connector on one end. Connect to bottom knockout",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 40 inch LFNC tail has a connector on one end and goes on the bottom knockout."
+  },
+  {
+   "field": "parts",
+   "id": "s-bbb9407697",
+   "sources": [
+    {
+     "quote": "Terminate one set of wire ends (3 of them) with ga 10 ferrule (6 mm2)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire ends are terminated with 10 ga ferrules and spade terminals."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0638b74150",
+   "sources": [
+    {
+     "quote": "Hole for ½” conduit ½” from edge of 13.75” blocking",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The conduit blocking is 13.75 inches long with the hole 1/2 inch from its edge."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-8e502438d3",
+   "sources": [
+    {
+     "quote": "1.25” sticks out. Thus, OAL is 3.5” for conduit.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The conduit sticks out 1.25 inches, so overall conduit length is 3.5 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0fe238b2ad",
+   "sources": [
+    {
+     "quote": "2nd module from corner looking from inside, measure from inside of 2x",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The disconnect assembly is placed in the 2nd module from the corner, measured from inside of the 2x."
+  },
+  {
+   "field": "joints",
+   "id": "s-b14f342bfd",
+   "sources": [
+    {
+     "quote": "Use these 3 holes for mounting, use washers inside",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The disconnect is mounted through 3 holes, with washers inside."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-16e1e7a968",
+   "sources": [
+    {
+     "quote": "There is no way to seal a heat pump disconnect from the elements when using ¾” dutch lap siding",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "There is no way to seal the disconnect from weather with 3/4 inch dutch lap siding using caulk alone, because the gap is too big."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-447b6d8122",
+   "sources": [
+    {
+     "quote": "Do not end hole up on a ridge, as drilling through ridge adds complication",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Do not end the hole up on a siding ridge, as drilling through a ridge adds complication."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-7faf96f3a2",
+   "sources": [
+    {
+     "quote": "drill through vinyl in reverse if cold weather (risk of cracking vinyl)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "In cold weather, drill vinyl in reverse to avoid cracking it."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c49cd4d576",
+   "sources": [
+    {
+     "quote": "Wire the disconnect, with pass-through neutral and ground connected to box",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The disconnect is wired with pass-through neutral and ground connected to the box."
+  },
+  {
+   "field": "parts",
+   "id": "s-fba9520015",
+   "sources": [
+    {
+     "quote": "240V 20A double breaker",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Senville notes call for an outdoor safety disconnect on a 240V 20A double breaker."
+  },
+  {
+   "field": "parts",
+   "id": "s-e842513440",
+   "sources": [
+    {
+     "quote": "1 30A 240 10/2 heat pump",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The circuit is a 30A 240V 10/2 to the heat pump."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a86aac89c7",
+   "sources": [
+    {
+     "quote": "Lay a bead outside to shed water, attaching more to vinyl to create a hood.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sealing method uses a siding-hole fitting glued to the conduit with a bead of sealant outside to make a hood."
+  }
+ ],
+ "title": "Heat Pump Exterior Disconnect",
+ "updated": "2026-12-20T21:02:14+00:00"
+}

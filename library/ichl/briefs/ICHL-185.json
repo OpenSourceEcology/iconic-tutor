@@ -1,0 +1,229 @@
+{
+ "family": "family:interior-trim-and-millwork",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-185",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-4f22d21eb4",
+    "s-39dbf4156a"
+   ],
+   "field": "sequence",
+   "id": "q-3b08d7af73",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The wiki says build wall cabinets first to protect the floor cabinets. The Build 8 deck does base cabinets and butcher block first and the cabinets above sink and stove afterwards. Which order do we teach?",
+   "state": "open",
+   "why": "The build order and what protects the floor cabinets depend on it."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-1163178866",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Are the cabinet boxes bought or built, and from what? The slides give a vBOM from Menards but no box stock or thickness.",
+   "state": "open",
+   "why": "The parts list and cut list cannot start without it."
+  },
+  {
+   "about": [],
+   "field": "variants",
+   "id": "q-21a3ffbbe4",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which cabinet runs do we build: the kitchen run of five base cabinets, the water heater cabinet, and the above-cooktop cabinet? Are there other layouts?",
+   "state": "open",
+   "why": "Only one kitchen layout appears in the slides."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5aeffe5c5b",
+   "sources": [
+    {
+     "quote": "Millwork assembly. Scope: Defines kitchen cabinet boxes, doors/drawers, mounting, layout, and immediate countertop/appliance interfaces. Boundary: excludes countertop material fabrication, appliance internals, and plumbing/electrical rough-in except at connection points.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Millwork assembly. Scope: Defines kitchen cabinet boxes, doors/drawers, mounting, layout, and immediate countertop/appliance interfaces. Boundary: excludes countertop material fabrication, appliance internals, and plumbing/electrical rough-in except at connection points."
+  },
+  {
+   "field": "best_source",
+   "id": "s-ee239c672a",
+   "sources": [
+    {
+     "quote": "Cabinet Build Cheatsheet",
+     "sha256": "42bcc734a12e62a5a4946f285c34ec728ded25ef3029ab383d34140a63ae1118",
+     "title": "34 Kitchen Cabinets",
+     "url": "https://wiki.opensourceecology.org/wiki/34_Kitchen_Cabinets"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page names the Cabinet Build Cheatsheet and the base cabinets build procedure as the build docs."
+  },
+  {
+   "field": "sequence",
+   "id": "s-4f22d21eb4",
+   "sources": [
+    {
+     "quote": "Procedure - start with wall cabinets, so you don't damage floor cabinets if you build floor cabinets first,",
+     "sha256": "42bcc734a12e62a5a4946f285c34ec728ded25ef3029ab383d34140a63ae1118",
+     "title": "34 Kitchen Cabinets",
+     "url": "https://wiki.opensourceecology.org/wiki/34_Kitchen_Cabinets"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki says to start with wall cabinets so floor cabinets are not damaged."
+  },
+  {
+   "field": "sequence",
+   "id": "s-39dbf4156a",
+   "sources": [
+    {
+     "quote": "Do cabinet above sink.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 8 procedure installs butcher block and base cabinets first and the cabinets above the sink and stove after."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b4771546d3",
+   "sources": [
+    {
+     "quote": "Measure cabinets, verify 34.5”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Base cabinets must measure 34.5 inches high."
+  },
+  {
+   "field": "checks",
+   "id": "s-78b697988e",
+   "sources": [
+    {
+     "quote": "Place shims at cabinet bottom locations as needed  everywhere so that there is 34.5” above shims everywhere",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A laser is shot around the room at 34.5 inches plus floor unevenness, and shims are set so there is 34.5 inches above them everywhere."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9c74bdef83",
+   "sources": [
+    {
+     "quote": "Leave 24” +/- 1/8” space between spacer 1 and cabinet 2. (verify 24”)",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Leave a 24 inch gap, plus or minus 1/8 inch, between spacer 1 and cabinet 2."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-15a644eed8",
+   "sources": [
+    {
+     "quote": "Install front face, connecting cabinets 4-5. Space is 36.25” - make sure front face is this or more.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The front face joining cabinets 4 and 5 must span at least 36.25 inches."
+  },
+  {
+   "field": "parts",
+   "id": "s-7c42f0928a",
+   "sources": [
+    {
+     "quote": "Add spacer 1 (¾” flat on cabinet 1)  to first cabinet (1x2). Predrill screws and countersink.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Spacer 1 is a 3/4 inch flat 1x2 on cabinet 1, predrilled and countersunk."
+  },
+  {
+   "field": "joints",
+   "id": "s-f56f18fd35",
+   "sources": [
+    {
+     "quote": "Clamb cabinet 4 to 3, predrill 3 from inside, and connect 4 to 3 with 1-⅝” screws",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cabinet 4 is clamped to cabinet 3, predrilled from inside, and joined with 1-5/8 inch screws."
+  },
+  {
+   "field": "joints",
+   "id": "s-2fce4b50ed",
+   "sources": [
+    {
+     "quote": "Attach 8 corner brackets of cabinets to butcher block.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The butcher block is fixed to the cabinets with corner brackets."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-2a7749494c",
+   "sources": [
+    {
+     "quote": "Rip out back of cabinet 2 and 5.\nCut hole for expansion tank line in cabinet 3.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cabinets 2 and 5 have their backs ripped out and cabinet 3 needs a hole for the expansion tank line."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-a2872f913f",
+   "sources": [
+    {
+     "quote": "Dry fit dish-washer",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dishwasher is dry fitted to set the space beside it."
+  }
+ ],
+ "title": "Kitchen Cabinets",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

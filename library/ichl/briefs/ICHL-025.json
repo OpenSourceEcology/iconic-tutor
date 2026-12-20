@@ -1,0 +1,205 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-025",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a8cc3fb5bf",
+    "s-a6d5cfb4da"
+   ],
+   "field": "dimensions",
+   "id": "q-937252dd3a",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "What is the initial depth for the porch: 11 inches in deck detail v1, or 11.5 inches in v2 and v3? The skirt also changes from 7 to 7.5 inches.",
+   "state": "open",
+   "why": "The excavation and gravel layers depend on it."
+  },
+  {
+   "about": [
+    "s-9e66d9d691"
+   ],
+   "field": "neighbors",
+   "id": "q-2cd740b145",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Can the ledger stick out past the door frame? The note ends with a question mark.",
+   "state": "open",
+   "why": "It sets the ledger length at the door."
+  },
+  {
+   "about": [
+    "s-6dc25376db"
+   ],
+   "field": "boundary",
+   "id": "q-755f95f01e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is the garage roof deck with railing part of this Deck module, or does it belong to garage framing?",
+   "state": "open",
+   "why": "Sources list a floating front deck, a yoga deck door and a garage deck separately."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-2c678de30e",
+   "sources": [
+    {
+     "quote": "Exterior platform assembly. Scope: Defines the deck structure/platform as an occupiable exterior assembly. Boundary: excludes landscape/hardscape, independent canopy systems, and finish furnishings.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior platform assembly. Scope: Defines the deck structure/platform as an occupiable exterior assembly. Boundary: excludes landscape/hardscape, independent canopy systems, and finish furnishings."
+  },
+  {
+   "field": "best_source",
+   "id": "s-00b4d95312",
+   "sources": [
+    {
+     "quote": "Deck process detail",
+     "sha256": "79d640013726516c1659e1696f9f278417a6114ea2cfee4c32f486cd3caea32a",
+     "title": "22 Deck",
+     "url": "https://wiki.opensourceecology.org/wiki/22_Deck"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to a deck process detail slide and a tech drawing in the Build 5 deck."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9d17d30615",
+   "sources": [
+    {
+     "quote": "Deck - 11” indent, 51” out",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The deck is set 11 inches in from the excavation edge and extends 51 inches out."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-34af607977",
+   "sources": [
+    {
+     "quote": "Deck is ¾” below house",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The deck surface sits 3/4 inch below the house."
+  },
+  {
+   "field": "joints",
+   "id": "s-b63b4673c8",
+   "sources": [
+    {
+     "quote": "2 ledgers are used, 2x6",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Two 2x6 ledgers are used on the deck."
+  },
+  {
+   "field": "sequence",
+   "id": "s-cba18f6aef",
+   "sources": [
+    {
+     "quote": "Bury deck area\nLeveling gravel 2”\nCompaction\nFinal level + pipe\nDeck frame install",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The deck frame is installed after the area is buried, the gravel leveled and compacted, and the final level and pipe set."
+  },
+  {
+   "field": "materials",
+   "id": "s-47288f2142",
+   "sources": [
+    {
+     "quote": "5/4 x 6 x 10' Above Ground Green Pressure Treated Thick Decking",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The front deck boards are 5/4 x 6 x 10 ft green pressure treated decking, stained Australian Timber Oil Jarrah Brown, bought at Menards."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a8cc3fb5bf",
+   "sources": [
+    {
+     "quote": "11.5” initial for porch",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The deck detail shows an 11.5 inch initial depth for the porch in version 3."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a6d5cfb4da",
+   "sources": [
+    {
+     "quote": "11” initial for porch",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The earlier deck detail shows an 11 inch initial depth for the porch."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-9e66d9d691",
+   "sources": [
+    {
+     "quote": "Ledger can’t stick out beyond door frame?",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The ledger cannot stick out beyond the door frame (stated with a question mark)."
+  },
+  {
+   "field": "variants",
+   "id": "s-6dc25376db",
+   "sources": [
+    {
+     "quote": "Garage Deck (railing, sides, floor)",
+     "sha256": "6401e4b660dc881ec2df3daf37fe4ac8faf8a364b220bc98976e7c71480928ba",
+     "title": "SEH 4 Build Doc",
+     "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH 4 build doc lists the front floating deck and the garage deck as separate installs."
+  }
+ ],
+ "title": "Deck",
+ "updated": "2026-12-20T21:02:05+00:00"
+}

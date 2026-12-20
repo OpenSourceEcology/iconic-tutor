@@ -1,0 +1,118 @@
+{
+ "family": "family:stairs",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-198",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-803eb57b35",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the landing's overall footprint and its height above the floor?",
+   "state": "open",
+   "why": "Only the 38 inch projection is given."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-fdf9230fca",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How is the landing frame fastened to the wall and the utility channel?",
+   "state": "open",
+   "why": "No fastener is named for the frame."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-90e64e4524",
+   "sources": [
+    {
+     "quote": "Stair platform assembly. Scope: Defines landing geometry, support, floor-elevation interfaces, and usable clear area between stair runs/levels. Boundary: excludes stair flight finish and handrail unless integral.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stair platform assembly. Scope: Defines landing geometry, support, floor-elevation interfaces, and usable clear area between stair runs/levels. Boundary: excludes stair flight finish and handrail unless integral."
+  },
+  {
+   "field": "best_source",
+   "id": "s-cd64cd7db9",
+   "sources": [
+    {
+     "quote": "Structure blueprint",
+     "sha256": "830cc7b43ea219e0a37bad1386e284bcbcb437eb8281248a2f0a6dc1946b810e",
+     "title": "Stair Landing",
+     "url": "https://wiki.opensourceecology.org/wiki/Stair_Landing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Stair Landing wiki page points to a 'Structure blueprint' slide in the Build 6 deck."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-3c13cea5d2",
+   "sources": [
+    {
+     "quote": "38” should stick out. then stairs",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The landing backs into the utility channel and 38 inches should stick out."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9f68d3e08b",
+   "sources": [
+    {
+     "quote": "½” crack. Why? BC underneath is Drywall = fireproof, covering crack.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 1/2 inch crack is left where the landing meets the bottom of the utility channel."
+  },
+  {
+   "field": "checks",
+   "id": "s-be67ee150c",
+   "sources": [
+    {
+     "quote": "Landing QC: crack allows min 43.5” for planks, stringer end leaves ~1-2” less than this (planks are slipped under)",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Landing QC: the crack allows a minimum of 43.5 inches for planks."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-14ee116489",
+   "sources": [
+    {
+     "quote": "Next time: just keep landing ½” under the fit width for easy fit, then run planks + trim all the way to the wall.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Next time keep the landing 1/2 inch under the fit width for easy fit."
+  }
+ ],
+ "title": "Stair Landing",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

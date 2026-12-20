@@ -1,0 +1,168 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:envelope-insulation-wrap",
+ "members": [
+  "ICHL-030",
+  "ICHL-078",
+  "ICHL-079",
+  "ICHL-080",
+  "ICHL-270"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "tools",
+   "id": "q-01fe82f41e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which tape do you use on OSB seams, on the rigid roof insulation, and on the house wrap? The decks say only seam tape and red tape.",
+   "state": "open",
+   "why": "A parts list needs the tape product for each use."
+  },
+  {
+   "about": [
+    "s-24d47fe93d"
+   ],
+   "field": "tools",
+   "id": "q-47fac64d82",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The batt time estimate of about 2 minutes per cavity came from a Build 6 slide. Is that still what a first-timer crew gets?",
+   "state": "open",
+   "why": "Sets the time target a learner works toward."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-5c51495c01",
+   "sources": [],
+   "status": "draft",
+   "text": "Insulation fill and boxes plus housewrap and tape that make the thermal and air layer over the framing."
+  },
+  {
+   "field": "boundary",
+   "id": "s-3f8934f0ae",
+   "sources": [],
+   "status": "draft",
+   "text": "These 5 modules are built the same way and share their answers: Roof Insulation, Envelope Process, Insulation, Housewrap Envelope Tape, Insulation Box."
+  },
+  {
+   "field": "tools",
+   "id": "s-86e50edd46",
+   "sources": [
+    {
+     "quote": "Post-OSB - install house wrap using cap nailer. House wrap hung on a hanger.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "House wrap is hung on a hanger and fastened over the OSB with a cap nailer."
+  },
+  {
+   "field": "tools",
+   "id": "s-ba159e23e4",
+   "sources": [
+    {
+     "quote": "Roof Insulation - insulation stapler. See above link.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof insulation is fastened with an insulation stapler."
+  },
+  {
+   "field": "tools",
+   "id": "s-5bbb8e0109",
+   "sources": [
+    {
+     "quote": "Problem Statement - smooth unrolling of 9’ wide insulation, with only 1 person",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A house wrap unroller was designed so one person can unroll a 9 ft wide roll smoothly."
+  },
+  {
+   "field": "tools",
+   "id": "s-e86d85757b",
+   "sources": [
+    {
+     "quote": "For house wrap at 11-12 feet off the ground, put a stake in the hole with friction fit to raise roll 1-2 feet off the ground.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "For house wrap 11 to 12 feet off the ground, a stake friction-fit in the hole raises the roll 1 to 2 feet off the ground."
+  },
+  {
+   "field": "tools",
+   "id": "s-3e0289b454",
+   "sources": [
+    {
+     "quote": "Good cutting knife. Does spray foam insulation knife work? Yes.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A spray foam insulation knife works as a cutting knife for batts."
+  },
+  {
+   "field": "tools",
+   "id": "s-24d47fe93d",
+   "sources": [
+    {
+     "quote": "20 seconds per cavity. Maybe call it 20 sec per cavity, and ½ minute per each cut and feature: 1.5 min above thus makes sense for a typical cavity.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Batt time was estimated at about 20 seconds per cavity plus half a minute per cut or feature, about 2 minutes per cavity on average."
+  },
+  {
+   "field": "tools",
+   "id": "s-f9afd2d697",
+   "sources": [
+    {
+     "quote": "43 walls means 43*3*3/60=6.45 hr",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The batt estimate for 43 walls was 6.45 hours."
+  },
+  {
+   "field": "joints",
+   "id": "s-1028efa08d",
+   "sources": [
+    {
+     "quote": "Insulation - screwed in with 6” screws and taped with red tape.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof insulation layers are held with 6 inch screws and taped with red tape."
+  }
+ ],
+ "title": "Insulation and air/weather barrier",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

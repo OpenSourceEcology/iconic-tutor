@@ -1,0 +1,154 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-069",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-997230e110",
+    "s-0082b640ba"
+   ],
+   "field": "dimensions",
+   "id": "q-9985a49061",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The page says the trusses are 52 feet; the hold-down check in the Hangar deck uses a 60 foot truss. Which length is built?",
+   "state": "open",
+   "why": "The screw count at the walls depends on the length."
+  },
+  {
+   "about": [
+    "s-17d5b93ffe"
+   ],
+   "field": "parts",
+   "id": "q-f65151fa92",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the 52 foot truss made of a 24 foot and two 16 foot sections with 2 foot overlaps, as the Hangar roof slides suggest?",
+   "state": "open",
+   "why": "The pieces are not listed anywhere in text."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-49766a795c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "In what order are the five trusses, the OSB, the rim boards and the soffit put together on the ground before the lift?",
+   "state": "open",
+   "why": "Only the finished module and the lift are described."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-4df18bdad1",
+   "sources": [
+    {
+     "quote": "Structural assembly instance / variant. Scope: Defines the 52-foot truss assembly variant, including its span-specific member and connection geometry. Boundary: excludes generic truss theory and unrelated truss sizes.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural assembly instance / variant. Scope: Defines the 52-foot truss assembly variant, including its span-specific member and connection geometry. Boundary: excludes generic truss theory and unrelated truss sizes."
+  },
+  {
+   "field": "what",
+   "id": "s-997230e110",
+   "sources": [
+    {
+     "quote": "Used on [[Hangar]] as a top cover, lifted as 8'x52' modules using a 6000 lb [[Telehandler]]",
+     "sha256": "2bb49ac40c90e0b6de6d72e0e301dced058527be126ad2678ee26a1658e39b3a",
+     "title": "52' Truss Assembly",
+     "url": "https://wiki.opensourceecology.org/wiki/52'_Truss_Assembly"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 52 foot truss assembly is used on the Hangar as a top cover, lifted as 8 foot by 52 foot modules with a 6000 lb telehandler."
+  },
+  {
+   "field": "joints",
+   "id": "s-74e7a07408",
+   "sources": [
+    {
+     "quote": "5 of the 52' long trusses can be bound together with roof OSB, rim boards, and soffit - and lifted in 52'x8' modules.",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "Five of the 52 foot trusses are bound together with roof OSB, rim boards and soffit into a 52 by 8 foot module."
+  },
+  {
+   "field": "parts",
+   "id": "s-bb33ba1fe0",
+   "sources": [
+    {
+     "quote": "The supporting trusses are 16' long - 2' overhang of roof - 8' over side rooms - and 6' supporting section in the middle.",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "The supporting trusses are 16 feet long: 2 feet of roof overhang, 8 feet over the side rooms and 6 feet of support in the middle."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1490e96043",
+   "sources": [
+    {
+     "quote": "to achieve a 32' clear section in the middle: 20' effective span + 6' support on each side",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Hangar design gives a 32 foot clear section in the middle: 20 foot effective span with 6 foot of support on each side."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a3f9470f98",
+   "sources": [
+    {
+     "quote": "2’ overlap of trusses",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Hangar roof connection assembly shows a 2 foot overlap of trusses."
+  },
+  {
+   "field": "checks",
+   "id": "s-0082b640ba",
+   "sources": [
+    {
+     "quote": "Minimum for is 1200 lb per truss along entire 60’ truss - 12 screws, 24 nails.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hold-down check for the Hangar trusses uses a 60 foot truss length."
+  },
+  {
+   "field": "sequence",
+   "id": "s-17d5b93ffe",
+   "sources": [],
+   "status": "draft",
+   "text": "draft: Each 52 foot truss may be assembled from a 24 foot and two 16 foot sections with 2 foot overlaps (24 + 16 + 16 - 2 - 2 = 52)."
+  }
+ ],
+ "title": "52 Truss Assembly",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

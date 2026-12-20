@@ -1,0 +1,229 @@
+{
+ "family": "family:interior-trim-and-millwork",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-194",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-0e3f0aff41",
+    "s-ddb1d1cd75"
+   ],
+   "field": "dimensions",
+   "id": "q-1d9b6e39f3",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The staining plan has 1x8 select for stairway wall trim. The later trim notes say take the first-floor stair trim back to 1x6 and keep 1x8 only on the second floor. Which do we build?",
+   "state": "open",
+   "why": "The stock list and cut list depend on it."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-17e7d6ea6f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Corner trim is listed at both 96 inches and 95-5/8 inches. What decides which length goes where?",
+   "state": "open",
+   "why": "Both lengths appear on the same slide."
+  },
+  {
+   "about": [],
+   "field": "best_source",
+   "id": "q-0e731d3108",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Several Build 6 trim slides are marked 'Interior trim incorrect'. Which slides are still right?",
+   "state": "open",
+   "why": "The map and details depend on them."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-df410c38d9",
+   "sources": [
+    {
+     "quote": "Interior finish system / collection. Scope: Defines visible interior trim pieces and their placement/termination relationships across walls, doors, windows, floors, and stairs. Boundary: excludes primary wall/floor structure and cabinetry.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior finish system / collection. Scope: Defines visible interior trim pieces and their placement/termination relationships across walls, doors, windows, floors, and stairs. Boundary: excludes primary wall/floor structure and cabinetry."
+  },
+  {
+   "field": "best_source",
+   "id": "s-9650974f02",
+   "sources": [
+    {
+     "quote": "Detail around interior framing (p18-29)",
+     "sha256": "171f1d9383bd02ec20d2785897505c61d28b1b0ec7c3e66fd63904dd247538ff",
+     "title": "36 Interior Trim",
+     "url": "https://wiki.opensourceecology.org/wiki/36_Interior_Trim"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the detail around interior framing slides (p18-29) in Build 7."
+  },
+  {
+   "field": "parts",
+   "id": "s-2cb83d3830",
+   "sources": [
+    {
+     "quote": "1 x 8 x 8' Select Pine Board Stairwell ledges (1st and 2nd story)",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stairwell ledges on both stories are stained 1 x 8 x 8' select pine."
+  },
+  {
+   "field": "parts",
+   "id": "s-73a84f1db5",
+   "sources": [
+    {
+     "quote": "1 x 12 x 8' Quality Pine Board Joist cavity closures",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Joist cavity closures are 1 x 12 x 8' quality pine."
+  },
+  {
+   "field": "parts",
+   "id": "s-8a01d25de5",
+   "sources": [
+    {
+     "quote": "1 x 4 x 8' Select Pine Board Garage baseboard",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Garage baseboard is 1 x 4 x 8' select pine."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-8d6b020896",
+   "sources": [
+    {
+     "quote": "Trim on top is always 1x3",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trim on top is always 1x3."
+  },
+  {
+   "field": "why",
+   "id": "s-61face3376",
+   "sources": [
+    {
+     "quote": "1x3 on long ends but  not on short ends of house. Because the 1x3 is used for sag between centers.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 1x3 is used on the long ends because it handles sag between centers, and is not needed on the short ends where joists carry the beadboard."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-25fd2f95d5",
+   "sources": [
+    {
+     "quote": "Stained trim sticks out 1.75” to hall, 1.25” to stairway",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stained trim sticks out 1.75 inches to the hall and 1.25 inches to the stairway."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-6f85a1dc15",
+   "sources": [
+    {
+     "quote": "Baseboard by landing ends 1.5” before landing framing to accommodate landing trim (2 layers of 1x material)",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Baseboard by the landing ends 1.5 inches before the landing framing to make room for the landing trim."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-75ab75c0d3",
+   "sources": [
+    {
+     "quote": "Stairway overhead 1x2 trim, goes directly on joist so it caps the Beadboard",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stairway overhead 1x2 goes directly on the joist so it caps the beadboard."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b386d8bc6d",
+   "sources": [
+    {
+     "quote": "Beadboard ends 1.5” below ceiling",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard ends 1.5 inches below the ceiling."
+  },
+  {
+   "field": "parts",
+   "id": "s-0e3f0aff41",
+   "sources": [
+    {
+     "quote": "Stairway Wall Trim 1x8 Select",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The staining plan lists stairway wall trim as 1x8 select."
+  },
+  {
+   "field": "parts",
+   "id": "s-ddb1d1cd75",
+   "sources": [
+    {
+     "quote": "Thus, 2nd floor is 1x8 stained trim, but 1st floor we can make it 1x6 as there is no UC.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The later trim notes make the first-floor stair trim 1x6 and keep 1x8 only on the second floor."
+  }
+ ],
+ "title": "Interior Trim",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

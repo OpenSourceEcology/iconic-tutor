@@ -1,0 +1,316 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:landscape-and-hardscape",
+ "members": [
+  "ICHL-085",
+  "ICHL-087",
+  "ICHL-158",
+  "ICHL-159",
+  "ICHL-160",
+  "ICHL-161",
+  "ICHL-162",
+  "ICHL-163",
+  "ICHL-164",
+  "ICHL-165",
+  "ICHL-166",
+  "ICHL-167",
+  "ICHL-168",
+  "ICHL-169",
+  "ICHL-290",
+  "ICHL-301"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-c5fea1475c",
+    "s-4e76b577ab"
+   ],
+   "field": "dimensions",
+   "id": "q-1fcc1392af",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide shows the retaining wall as 30 feet long and 40 inches tall, another as 24 feet and 42 inches tall. Which wall do we build?",
+   "state": "open",
+   "why": "Wall height and length set the block count, the geotextile layers and the backfill."
+  },
+  {
+   "about": [
+    "s-7517227796"
+   ],
+   "field": "variants",
+   "id": "q-2ffb82cfc4",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The only living-wall advice we have is a 2014 email suggesting a manufactured panel system. Do we still build living walls that way, or as DIY sedum boxes?",
+   "state": "open",
+   "why": "The email is over ten years old and the notes never say what was built."
+  },
+  {
+   "about": [
+    "s-e5c4217b23"
+   ],
+   "field": "materials",
+   "id": "q-8ea2f04dbf",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The honeycomb grid is listed at $5/SF with a strength of '60000 PDF'. Is that 60,000 psf, and is this the grid we buy?",
+   "state": "open",
+   "why": "The unit looks like a typo and Build 4 also quotes TruGrid at $10/sf."
+  },
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-d5e9bc17eb",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Several grid products and prices appear: concrete block, TurfStone, honeycomb plastic, TruGrid. Which one do we specify for geogrid driveways?",
+   "state": "open",
+   "why": "The sources list options but never name the standard."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-0465c1825c",
+   "sources": [],
+   "status": "draft",
+   "text": "Site finishes around the house: driveway, walkway, edgers, skirt, retaining walls, planting beds and boxes, and living walls."
+  },
+  {
+   "field": "boundary",
+   "id": "s-c2103924ae",
+   "sources": [],
+   "status": "draft",
+   "text": "These 16 modules are built the same way and share their answers: Window Boxes, Terrace Finishing, Hardscape, Foundation Skirt With Edgers, Landscape, Waterscape, Driveway, Walkway, Edgers, Retaining Walls, Window Box Planting, Landscape Planting, Pervious Pavement, Living Walls, Planter Box, Mailbox With Address."
+  },
+  {
+   "field": "why",
+   "id": "s-437a9f60c9",
+   "sources": [
+    {
+     "quote": "Design rationale: make curves, not straight",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Driveways are designed with curves, not straight lines."
+  },
+  {
+   "field": "why",
+   "id": "s-170bcb9b5a",
+   "sources": [
+    {
+     "quote": "Use Geogrid + sound edge strategy",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hardscape surfaces use geogrid with a sound edge strategy."
+  },
+  {
+   "field": "why",
+   "id": "s-cdb148ca63",
+   "sources": [
+    {
+     "quote": "Gravel - point is to permeate. Water gets to subsoil faster. Clean, with geotextile below - is your drainage.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Gravel is used so that water permeates to the subsoil quickly; clean gravel over geotextile is the drainage."
+  },
+  {
+   "field": "why",
+   "id": "s-e94b578893",
+   "sources": [
+    {
+     "quote": "Engineered systems - whole other body for integration",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Living retaining walls are treated as engineered systems outside this scope."
+  },
+  {
+   "field": "sequence",
+   "id": "s-59a09dc90f",
+   "sources": [
+    {
+     "quote": "Level using pipes as screed rails.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Pipes are used as screed rails to level the base."
+  },
+  {
+   "field": "sequence",
+   "id": "s-8f7ecfb745",
+   "sources": [
+    {
+     "quote": "Technique: leveling the first course is the key. Once you do that, it rolls fast.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "For a block retaining wall, leveling the first course is the key step."
+  },
+  {
+   "field": "parts",
+   "id": "s-6c92e2dd3c",
+   "sources": [
+    {
+     "quote": "5.2 oz woven (stronger)\nLess permeable than nonwoven.  Strength over drainage.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "5.2 oz woven geotextile is the stronger option and is less permeable than nonwoven."
+  },
+  {
+   "field": "parts",
+   "id": "s-b9eaafb641",
+   "sources": [
+    {
+     "quote": "5.2 oz nonwoven (cloth) . Drainage more than strength.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "5.2 oz nonwoven geotextile favors drainage over strength."
+  },
+  {
+   "field": "variants",
+   "id": "s-9beaa419b7",
+   "sources": [
+    {
+     "quote": "Geogrid-type = advanced gravel",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A geogrid-type pervious surface is described as advanced gravel."
+  },
+  {
+   "field": "variants",
+   "id": "s-5ecb19d5f1",
+   "sources": [
+    {
+     "quote": "The simplest yet also not durable, and tends to spread over time",
+     "sha256": "f2df713ce7a8e061552adb8723d7109f172861931fa5115d1ec60bb732ef641d",
+     "title": "Permeable Paving",
+     "url": "https://wiki.opensourceecology.org/wiki/Permeable_Paving"
+    }
+   ],
+   "status": "sourced",
+   "text": "Plain gravel paving is simple to start and maintain but not durable and tends to spread."
+  },
+  {
+   "field": "variants",
+   "id": "s-7517227796",
+   "sources": [
+    {
+     "quote": "I would suggest that you use an external living wall panel system such as that manufactured by GLTi.",
+     "sha256": "17421778d33324e4d353e72f2d96574fe044f039fb9b5cbb2d6b3de576ee819d",
+     "title": "Living Walls",
+     "url": "https://wiki.opensourceecology.org/wiki/Living_Walls"
+    }
+   ],
+   "status": "sourced",
+   "text": "A reply from a living-wall firm suggested an external panel system (GLTi) for a sedum wall."
+  },
+  {
+   "field": "tools",
+   "id": "s-f4deffe4fd",
+   "sources": [
+    {
+     "quote": "Steele Mixer takes 1:30 min per 60 lb bag.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Steele mixer takes 1:30 minutes per 60 lb bag."
+  },
+  {
+   "field": "tools",
+   "id": "s-497d6387f2",
+   "sources": [
+    {
+     "quote": "$959.wk, $284.day. Week costs 3.4 days.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Bobcat rental is $959 per week or $284 per day, so a week costs 3.4 days."
+  },
+  {
+   "field": "materials",
+   "id": "s-e5c4217b23",
+   "sources": [
+    {
+     "quote": "$5/SF with 60000 PDF strength when empty",
+     "sha256": "11b6818286d79290beed1f8072376ef46a5bde87d4edf3a005827d79c8190c82",
+     "title": "Pervious Pavement",
+     "url": "https://wiki.opensourceecology.org/wiki/Pervious_Pavement"
+    }
+   ],
+   "status": "sourced",
+   "text": "A honeycomb plastic driveway grid is listed at $5/SF."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c5fea1475c",
+   "sources": [
+    {
+     "quote": "30’ of wall. 40” tall 12 block high, 32 block long=$510 + 6720 lb",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One retaining wall design: 30' of wall, 40 inches tall, 12 blocks high and 32 blocks long."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-4e76b577ab",
+   "sources": [
+    {
+     "quote": "42” tall = 12 courses 24’ of semicircumference = 25 block",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another retaining wall slide: 42 inches tall is 12 courses, 24' of semicircumference is 25 block."
+  }
+ ],
+ "title": "Landscape, hardscape and planters",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

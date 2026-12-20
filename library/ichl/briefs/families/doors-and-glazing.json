@@ -1,0 +1,119 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:doors-and-glazing",
+ "members": [
+  "ICHL-081",
+  "ICHL-171",
+  "ICHL-176",
+  "ICHL-177",
+  "ICHL-178",
+  "ICHL-179",
+  "ICHL-195",
+  "ICHL-207",
+  "ICHL-208",
+  "ICHL-238"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "tools",
+   "id": "q-74f3bb1577",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How many people does it take to set a French door or a garage door, and how long did a first install take versus the last one?",
+   "state": "open",
+   "why": "The sources give no crew size or time for any door in this family."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-1fec207476",
+   "sources": [],
+   "status": "draft",
+   "text": "Prehung or purchased doors, windows and garage doors set into framed openings, shimmed, fastened and sealed, with their hardware."
+  },
+  {
+   "field": "boundary",
+   "id": "s-391eba411c",
+   "sources": [],
+   "status": "draft",
+   "text": "These 10 modules are built the same way and share their answers: Exterior Doors, Interior Doors, Garage Door, Interior Doors, Exterior Doors, Bi-Fold Folding Doors, Door Knobs, Garage Door Upper Rail, Garage Door Opener, Glazing."
+  },
+  {
+   "field": "joints",
+   "id": "s-2c41ff2cb8",
+   "sources": [
+    {
+     "quote": "With door open, affix top right hinge with one screw. Use shims.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hang a double door by fixing the top hinge on the hinge side with one screw while the door is open, using shims."
+  },
+  {
+   "field": "joints",
+   "id": "s-863e869297",
+   "sources": [
+    {
+     "quote": "Keep adding shims everywhere until all gaps are equal.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Shim every hinge and gap until all gaps around the door are equal, then add the second screw."
+  },
+  {
+   "field": "joints",
+   "id": "s-e5b333081b",
+   "sources": [
+    {
+     "quote": "Always use 2 screws on the top hinge since doors are heavy.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top hinge always gets 2 screws because the doors are heavy."
+  },
+  {
+   "field": "tools",
+   "id": "s-ee52b3da9b",
+   "sources": [
+    {
+     "quote": "Shims\nLevel - 4’\nStapler for string",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 4 foot level, a stapler for string, shims and a caulk gun are on the supplies list for a double door install."
+  },
+  {
+   "field": "why",
+   "id": "s-01648c92a8",
+   "sources": [
+    {
+     "quote": "Install 2 before 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 - and thus you don’t need to shim 1 to the door frame. This is part of the Trim-for-Shim Doctrine.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Door trim is installed before the jamb-side trim piece so that trim, not shims, sets the vertical and attachment points."
+  }
+ ],
+ "title": "Doors, windows and glazing",
+ "updated": "2026-12-20T21:02:01+00:00"
+}

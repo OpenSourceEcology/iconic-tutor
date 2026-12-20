@@ -1,0 +1,108 @@
+{
+ "family": "family:water-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-121",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "checks",
+   "id": "q-8365ba066d",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Water Pressure Test slide never gives a pressure or hold time, and the final test says 80 PSI water for 15 minutes. Is that the number for both tests, and what does an inspector require?",
+   "state": "open",
+   "why": "The pass/fail number is needed for the checklist."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-55b7fb6083",
+   "sources": [
+    {
+     "quote": "Validation process / record. Scope: Defines pressure/leak/functional checks for the domestic-water system and the pass/fail evidence required. Boundary: excludes DWV/sewer testing and the construction of water-system components.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Validation process / record. Scope: Defines pressure/leak/functional checks for the domestic-water system and the pass/fail evidence required. Boundary: excludes DWV/sewer testing and the construction of water-system components."
+  },
+  {
+   "field": "best_source",
+   "id": "s-92e4bf3a5c",
+   "sources": [
+    {
+     "quote": "Pressurizing",
+     "sha256": "7d452413e678e07aa246d5cd886361a11be1c2ee17c6c885eed1e67c1ad93eb3",
+     "title": "Water System Test",
+     "url": "https://wiki.opensourceecology.org/wiki/Water_System_Test"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki points to Pressurizing and Test slides in the Build 7 deck."
+  },
+  {
+   "field": "checks",
+   "id": "s-8760a722b1",
+   "sources": [
+    {
+     "quote": "Turn on main water valve. 80 PSI water (or 50 PSI air) must hold for 15 minutes.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the final test, 80 PSI water or 50 PSI air must hold for 15 minutes."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3cb4c7a520",
+   "sources": [
+    {
+     "quote": "Cap all water outlets. Close washer outlets. Connect pressure gauge at one point - easiest is through a Sharkbite coupler to existing stubs.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cap all water outlets, close the washer outlets, and connect the gauge at one point, easiest through a Sharkbite coupler on an existing stub."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e1d83c0ac8",
+   "sources": [
+    {
+     "quote": "Prior to insulating and closing off utility wall, turn on water again to make sure everything is still tight (punctures, loosened connections).",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before insulating and closing the utility wall, turn the water on again to check for damage from punctures or loosened connections."
+  },
+  {
+   "field": "checks",
+   "id": "s-a372b7c4a5",
+   "sources": [
+    {
+     "quote": "Test both showers by running water. Visual check for leaks at all outlet caps",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The test also runs both showers and visually checks every outlet cap for leaks."
+  }
+ ],
+ "title": "Water System Test",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

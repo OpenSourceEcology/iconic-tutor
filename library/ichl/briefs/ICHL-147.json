@@ -1,0 +1,262 @@
+{
+ "family": "family:pv-system",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-147",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-617ffd85c3",
+    "s-1e4dab9b5e"
+   ],
+   "field": "parts",
+   "id": "q-0d79ec8080",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The combiner mount plate is a treated 1x10 piece in one Build 6 slide and 3/4 inch treated plywood in another, both 9x9. Which do we use?",
+   "state": "open",
+   "why": "It changes the stock on the cut list."
+  },
+  {
+   "about": [
+    "s-9f29d66e70",
+    "s-eb37049b05"
+   ],
+   "field": "parts",
+   "id": "q-ab7a9771a9",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The combiner sits on a 40 inch 2x4 adjustment rail in one slide and a 12 inch treated 2x4 attached to the panel leg in another. Which is current?",
+   "state": "open",
+   "why": "They are two different mounting methods."
+  },
+  {
+   "about": [
+    "s-d2453caaf6"
+   ],
+   "field": "materials",
+   "id": "q-478bfb0d88",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Combiner Box page lists candidate boxes with 125V, 250V, 500V and 600V ratings and no chosen part. Which combiner and breaker do we buy?",
+   "state": "open",
+   "why": "No source says which one was bought."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-61902a02b6",
+   "sources": [
+    {
+     "quote": "PV electrical combining equipment. Scope: Defines combiner enclosure, string inputs, overcurrent/protection components as applicable, output, mounting, and access. Boundary: excludes PV module string geometry and inverter internals.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV electrical combining equipment. Scope: Defines combiner enclosure, string inputs, overcurrent/protection components as applicable, output, mounting, and access. Boundary: excludes PV module string geometry and inverter internals."
+  },
+  {
+   "field": "best_source",
+   "id": "s-4e616fa136",
+   "sources": [
+    {
+     "quote": "Design with mount plate",
+     "sha256": "e58d1a94a98092d314c9fb3571cc0bc7768eea43f37713c50c64c8e45dc85687",
+     "title": "Iconic PV Combiner",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_PV_Combiner"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links the combiner cheatsheet and mount plate design in the Build 6 deck, and its final location in Build 3."
+  },
+  {
+   "field": "parts",
+   "id": "s-617ffd85c3",
+   "sources": [
+    {
+     "quote": "Cut and stain a 9x9 plate, treated 1x10",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The combiner mount is a 9x9 plate cut from treated 1x10 and stained."
+  },
+  {
+   "field": "parts",
+   "id": "s-9f29d66e70",
+   "sources": [
+    {
+     "quote": "Cut 40” of 2x4, stain it Mount the combiner to the 2x4 lightly, with 2.5” screws - adjusted later",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The combiner is mounted lightly to a 40 inch stained 2x4 adjustment rail with 2.5 inch screws."
+  },
+  {
+   "field": "parts",
+   "id": "s-40b15bf190",
+   "sources": [
+    {
+     "quote": "Measure lengths of MC4 extensions and ground required: 3’ and [2] 6’ in the current layout",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "MC4 extensions are 3 feet and two of 6 feet in the current layout, with the combiner under a mid-array panel."
+  },
+  {
+   "field": "joints",
+   "id": "s-d7ca3a191c",
+   "sources": [
+    {
+     "quote": "Run ground wire from panels into Wago 221 connector",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The ground wire from the panels terminates in a Wago 221 inside the combiner."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-50cd73ba2b",
+   "sources": [
+    {
+     "quote": "3’ span between PV runners gives 2’ of adjustment in each direction",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 3 foot span between PV runners gives 2 feet of adjustment in each direction."
+  },
+  {
+   "field": "what",
+   "id": "s-9f30e08e40",
+   "sources": [
+    {
+     "quote": "DoD: combiner with ground terminated with Wago inside, MC4 connectors attached; LFMC attached, mounted to 2x4, ready for attachment to PV runners",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The done state: combiner with ground terminated, MC4 connectors attached, LFMC attached, mounted to the 2x4 and ready to attach to the runners."
+  },
+  {
+   "field": "parameters",
+   "id": "s-d2453caaf6",
+   "sources": [
+    {
+     "quote": "Standard combiners go to 250V or 600V - pay attention to this. This depends on the breaker rating.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Standard combiners are rated 250V or 600V depending on the breaker rating; fuses and lightning protection are not the limit."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-3bd83f9b39",
+   "sources": [
+    {
+     "quote": "On roof means that combiner is not readily accessible, needs accessible disconnect.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "A roof combiner is not readily accessible, so it needs an accessible disconnect."
+  },
+  {
+   "field": "checks",
+   "id": "s-519d814149",
+   "sources": [
+    {
+     "quote": "Plug PV panels into the combiner, with breaker in off position",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "At commissioning the PV panels are plugged into the combiner with its breaker off."
+  },
+  {
+   "field": "materials",
+   "id": "s-1e3663336a",
+   "sources": [
+    {
+     "quote": "250 VDC max input",
+     "sha256": "b33ff1f592b848f23b96f99e002c2792108708782a0d3700bc0c556708630d80",
+     "title": "Combiner Box",
+     "url": "https://wiki.opensourceecology.org/wiki/Combiner_Box"
+    }
+   ],
+   "status": "sourced",
+   "text": "A non-UL combiner box on the Combiner Box page takes 250 VDC max input."
+  },
+  {
+   "field": "materials",
+   "id": "s-1093607fef",
+   "sources": [
+    {
+     "quote": "Only 125 VDC in.",
+     "sha256": "b33ff1f592b848f23b96f99e002c2792108708782a0d3700bc0c556708630d80",
+     "title": "Combiner Box",
+     "url": "https://wiki.opensourceecology.org/wiki/Combiner_Box"
+    }
+   ],
+   "status": "sourced",
+   "text": "The UL Midnite combiner box takes only 125 VDC in."
+  },
+  {
+   "field": "parts",
+   "id": "s-1e4dab9b5e",
+   "sources": [
+    {
+     "quote": "Attach 9”x 9” by 3/4” treated plywood Mount Plate",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A second Build 6 slide has a 9x9 by 3/4 inch treated plywood mount plate for the combiner."
+  },
+  {
+   "field": "parts",
+   "id": "s-eb37049b05",
+   "sources": [
+    {
+     "quote": "to the edge of a 12” treated 2x4, with [2] 3” deck screws half way in for attaching to 2x6 leg of PV panel",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A second Build 6 slide has the plate on a 12 inch treated 2x4 that attaches to the 2x6 leg of the PV panel."
+  }
+ ],
+ "title": "PV Combiner",
+ "updated": "2026-12-20T21:02:13+00:00"
+}

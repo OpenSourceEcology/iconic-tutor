@@ -1,0 +1,246 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-102",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-618d92b450",
+    "s-8371fe72d6"
+   ],
+   "field": "parts",
+   "id": "q-bf80e9a62b",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The feeder ground is 8 ga in the Build 5 instructions and 6 ga in the vBOM. Which one?",
+   "state": "open",
+   "why": "The code size for a 100A feeder ground drives the wire purchase."
+  },
+  {
+   "about": [
+    "s-43574200fc",
+    "s-b7fcdb718b"
+   ],
+   "field": "parts",
+   "id": "q-86326b5eaa",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Build 5 calls the feeder 2/2/4 aluminum and Build 6 calls it 4/4/2. Which is it?",
+   "state": "open",
+   "why": "It is the main conductor size on a 100A feed."
+  },
+  {
+   "about": [
+    "s-bf753efd55"
+   ],
+   "field": "why",
+   "id": "q-d6d94ad532",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is 8 ga ground right for a 100A feeder, or does the code require larger?",
+   "state": "open",
+   "why": "The slide ends in a question mark."
+  },
+  {
+   "about": [
+    "s-f09f6be100"
+   ],
+   "field": "parts",
+   "id": "q-68c4ab1a5e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Does the subpanel match fit the 1.25 inch LFNC at the transfer switch end?",
+   "state": "open",
+   "why": "Build 6 says to determine this."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-095d9c21e3",
+   "sources": [
+    {
+     "quote": "Electrical interconnect / interface assembly. Scope: Defines conductors/raceway and termination logic between transfer switch and subpanel. Boundary: excludes the internal design of either equipment item and unrelated circuits.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical interconnect / interface assembly. Scope: Defines conductors/raceway and termination logic between transfer switch and subpanel. Boundary: excludes the internal design of either equipment item and unrelated circuits."
+  },
+  {
+   "field": "best_source",
+   "id": "s-4d8492160a",
+   "sources": [
+    {
+     "quote": "Final Build Cheatsheet",
+     "sha256": "d5415fbfdb16a8e36bee4fad6d68c88aff9d5c87f8d77c63f03842e433c75ab2",
+     "title": "Transfer Switch to Subpanel",
+     "url": "https://wiki.opensourceecology.org/wiki/Transfer_Switch_to_Subpanel"
+    }
+   ],
+   "status": "sourced",
+   "text": "The page links a Build 6 final build cheatsheet for this connection."
+  },
+  {
+   "field": "what",
+   "id": "s-f911053459",
+   "sources": [
+    {
+     "quote": "Main wiring inside transfer switch involves main feed from exterior main breaker box, and second feed from the inverter.",
+     "sha256": "d5415fbfdb16a8e36bee4fad6d68c88aff9d5c87f8d77c63f03842e433c75ab2",
+     "title": "Transfer Switch to Subpanel",
+     "url": "https://wiki.opensourceecology.org/wiki/Transfer_Switch_to_Subpanel"
+    }
+   ],
+   "status": "sourced",
+   "text": "The transfer switch takes a main feed from the exterior main breaker box and a second feed from the inverter."
+  },
+  {
+   "field": "parts",
+   "id": "s-43574200fc",
+   "sources": [
+    {
+     "quote": "7’ of 2/2/4 Al wire going to subpanel",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The subpanel feeder is 7 ft of 2/2/4 aluminum."
+  },
+  {
+   "field": "parts",
+   "id": "s-b7fcdb718b",
+   "sources": [
+    {
+     "quote": "Strip 3 ends of the 7’ - 4/4/2 cable",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 6 calls the same 7 ft feeder 4/4/2 cable."
+  },
+  {
+   "field": "parts",
+   "id": "s-618d92b450",
+   "sources": [
+    {
+     "quote": "9’ total of 8 ga ground from main panel to subpanel. Connect at transfer switch ground bar.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The ground from main panel to subpanel is 9 ft of 8 ga, connected at the transfer switch ground bar."
+  },
+  {
+   "field": "parts",
+   "id": "s-8371fe72d6",
+   "sources": [
+    {
+     "quote": "2/2/4 100A +6 ground",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vBOM shows the 100A feeder with a 6 ground."
+  },
+  {
+   "field": "parts",
+   "id": "s-f09f6be100",
+   "sources": [
+    {
+     "quote": "Attach 33” of 1.25” LFNC - determine if subpanel can be match fit to LFNC.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The LFNC to the subpanel is 33 inches of 1.25 inch."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-99e04e4911",
+   "sources": [
+    {
+     "quote": "1.75” hole for 1.25” knockout to subpanel",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The transfer switch hole for the subpanel is 1.75 inch for the 1.25 inch knockout."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-55636246db",
+   "sources": [
+    {
+     "quote": "6’11” total - make it 7’",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The feeder is 6 ft 11 in, made 7 ft."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-332a3d62dd",
+   "sources": [
+    {
+     "quote": "Entrance on top and bottom of transfer switch, and middle of framing bay to satisfy bend radius",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wire enters the transfer switch top and bottom, mid framing bay, for bend radius."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-20ce071ae2",
+   "sources": [
+    {
+     "quote": "Exit to Subpanel is out the side",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The feeder exits the transfer switch out the side to the subpanel."
+  },
+  {
+   "field": "why",
+   "id": "s-bf753efd55",
+   "sources": [
+    {
+     "quote": "8 ga ground because we need to protect possible short of 100A feeder?",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 8 ga ground is questioned as being for a possible short of the 100A feeder."
+  }
+ ],
+ "title": "Transfer Switch To Subpanel",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

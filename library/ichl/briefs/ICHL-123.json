@@ -1,0 +1,134 @@
+{
+ "family": "family:sewer-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-123",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-5858f033a9",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Do we connect with a saddle or a shoe coupler on the city main, and who approves the tap type?",
+   "state": "open",
+   "why": "Both appear in the sources and they use different parts."
+  },
+  {
+   "about": [
+    "s-913b924170"
+   ],
+   "field": "neighbors",
+   "id": "q-79de8e8faa",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The deck says 8 to 10 feet from the manhole needs checking, but the as-built is 27 feet away. What distance does the city require?",
+   "state": "open",
+   "why": "The pre-work list leaves this unverified."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-97e5e7661f",
+   "sources": [
+    {
+     "quote": "Sewer utility interface. Scope: Defines the terminal connection of the house lateral to the city sewer/tap. Boundary: excludes interior DWV and municipal network design.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sewer utility interface. Scope: Defines the terminal connection of the house lateral to the city sewer/tap. Boundary: excludes interior DWV and municipal network design."
+  },
+  {
+   "field": "best_source",
+   "id": "s-da3a981a71",
+   "sources": [
+    {
+     "quote": "Actual connection as built, with a second house allowance.",
+     "sha256": "6e7f0c4340c8575550f633ad112c4c646b5d4972ef32bf69a527ea74f3a9c52f",
+     "title": "Connection to City Sewer",
+     "url": "https://wiki.opensourceecology.org/wiki/Connection_to_City_Sewer"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links to a slide showing the actual connection as built, with a second house allowance."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a917d1ed1b",
+   "sources": [
+    {
+     "quote": "*Shoe coupler to main sewer -",
+     "sha256": "e4e2f3104d6e4ab87d1e44a32ae6929d1b197c0aa2bd4d8aa12cc409c02f4f72",
+     "title": "21 Sewer Hookup",
+     "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Sewer Hookup page also links a slide on the shoe coupler to the main sewer."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-59f38aae0d",
+   "sources": [
+    {
+     "quote": "Sewer main depth is 9.5’.\n4” sewer line drops 5’ into the 8” sewer main. \nSewer line is 4.5’ below ground level before it drops.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sewer main is 9.5 feet deep and 8 inches across, and the 4 inch line is 4.5 feet below ground before it drops 5 feet into the main."
+  },
+  {
+   "field": "parts",
+   "id": "s-c57f17e07f",
+   "sources": [
+    {
+     "quote": "Finished sewer,  set in 2 bags concrete each with gravel around sewer main.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The finished tap was set in 2 bags of concrete each, with gravel around the sewer main."
+  },
+  {
+   "field": "materials",
+   "id": "s-b03a98a9ad",
+   "sources": [
+    {
+     "quote": "ASTM D5926 - flexible PVC for sewer saddles",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flexible PVC sewer saddles are specified to ASTM D5926."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-913b924170",
+   "sources": [
+    {
+     "quote": "Distance to finished 1005 Sycamore Sewer from far edge of manhole - 27’5”\n\nDepth to sewer line - 9’6”\n36” separation\nDistance to Future  Sewer stub cap\nfrom far edge of manhole - 29’10”",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tap is located 27 feet 5 inches from the far edge of the manhole, and a future stub cap sits 29 feet 10 inches from it."
+  }
+ ],
+ "title": "Connection To City Sewer",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

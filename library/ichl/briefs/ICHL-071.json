@@ -1,0 +1,273 @@
+{
+ "family": "family:gutters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-071",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-854fbeaa9f",
+    "s-6e5e7bc22d",
+    "s-b2a8136997"
+   ],
+   "field": "parts",
+   "id": "q-1152f6c9d3",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The 2x10 front board with a 2x6 sloped base comes from the schema prompt, but the roof-edge slides show 2x8 on RLF and 2x6 with a 2x10 bottom on the Hangar. Which sizes is the large gutter built with?",
+   "state": "open",
+   "why": "The cut list depends on which lumber is used."
+  },
+  {
+   "about": [
+    "s-ab520cb072",
+    "s-6e87db3201"
+   ],
+   "field": "dimensions",
+   "id": "q-c5c124e736",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The schema slopes the gutter base at 0.2%, but a later slide shows a half pipe at 2%. Is the 0.2% wooden trough still the design?",
+   "state": "open",
+   "why": "The slope sets the drop and the outlet height."
+  },
+  {
+   "about": [
+    "s-cf66ffacac"
+   ],
+   "field": "joints",
+   "id": "q-29e615148d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One slide says the gutter is screwed from the back every 12 inches and also mentions 18 inches. Which spacing do you want, and when is 18 inches allowed?",
+   "state": "open",
+   "why": "The fastener count depends on it."
+  },
+  {
+   "about": [],
+   "field": "drawing",
+   "id": "q-432c484b15",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Hangar roof edge drawing, showing the TPO and the gutter attachment, is not drawn yet in the sources. Where does the large gutter sit against the TPO edge?",
+   "state": "open",
+   "why": "Needed to draw the connection to the roof."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-3c8da0f6f5",
+   "sources": [
+    {
+     "quote": "Rainwater assembly. Scope: Defines the large gutter trough geometry, slope, supports, outlets, and roof-edge connection. Boundary: excludes downstream site drainage and the roof's primary waterproofing layer.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Rainwater assembly. Scope: Defines the large gutter trough geometry, slope, supports, outlets, and roof-edge connection. Boundary: excludes downstream site drainage and the roof's primary waterproofing layer."
+  },
+  {
+   "field": "parts",
+   "id": "s-854fbeaa9f",
+   "sources": [
+    {
+     "quote": "The gutter is a 2x10 board attached to the front face of the trusses",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The large gutter's back piece is a 2x10 board attached to the front face of the trusses."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-607b0cf7d9",
+   "sources": [
+    {
+     "quote": "The top face of the gutter 2x10 is level with the OSB on the top of the roof.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top face of the gutter 2x10 is level with the OSB on the top of the roof."
+  },
+  {
+   "field": "parts",
+   "id": "s-ab520cb072",
+   "sources": [
+    {
+     "quote": "This 2x6 is attached at a right angle, and it slopes at 0.2% down to the exit.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The gutter base is a 2x6 set at a right angle and sloped at 0.2% down to the exit."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f0fa8c08e2",
+   "sources": [
+    {
+     "quote": "This 2x6 starts at 2” below the top part of the 2x10s - for a minimum depth of 2” at the end of the building.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sloped 2x6 starts 2 inches below the top of the 2x10, giving a minimum depth of 2 inches at the end of the building."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f19402f552",
+   "sources": [
+    {
+     "quote": "The exit of the gutter is mid-way in the building to allow for water collection at one point.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The gutter exit is mid-way along the building so water is collected at one point, with each side sloped toward it."
+  },
+  {
+   "field": "cuts",
+   "id": "s-936e09282d",
+   "sources": [
+    {
+     "quote": "The gutter is made of lumber 16’ long. Gutter sections start at either end, and the last gutter section is cut to size where the 2 opposite gutter slopes meet.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The gutter is made of 16 foot lumber; sections start at each end and the last one is cut where the two opposite slopes meet."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a152630fbb",
+   "sources": [
+    {
+     "quote": "Gutter - make it in 32’ sections - 5 sets for 160’ structure. Lifted in 32’ sections with telehandler as norm. Attachment as 3-piece gutter sections.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The gutter is made in 32 foot sections (5 sets for a 160 foot structure), lifted with a telehandler and attached as 3-piece sections."
+  },
+  {
+   "field": "joints",
+   "id": "s-cf66ffacac",
+   "sources": [
+    {
+     "quote": "Gutter screwed in from back, every 12”. 18” done, ok if standing seams are also used for  hold-down",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The gutter is screwed in from the back every 12 inches."
+  },
+  {
+   "field": "parts",
+   "id": "s-6e5e7bc22d",
+   "sources": [
+    {
+     "quote": "Gutter 2x8 (allows slope)",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the RLF roof edge the gutter is a 2x8 with a 2x8 treated gutter bottom."
+  },
+  {
+   "field": "parts",
+   "id": "s-b2a8136997",
+   "sources": [
+    {
+     "quote": "2x10 on 2’ centers as fascia support\n2x10 treated gutter bottom",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The roof edge has 2x10 fascia supports on 2 ft centers and a 2x10 treated gutter bottom."
+  },
+  {
+   "field": "materials",
+   "id": "s-f9495bf5e6",
+   "sources": [
+    {
+     "quote": "Leave the concealed fascia and treated gutter bottom bare. Check the lumber end tag against the roofing maker’s list of compatible preservatives.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Treated wood under the membrane is left bare, and the lumber end tag is checked against the roofing maker's list of compatible preservatives."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-5df8302b02",
+   "sources": [
+    {
+     "quote": "Keep the membrane continuous into the gutter. Use the roof system’s specified flashing and perimeter attachment. Fit the trim after the waterproofing is secure.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The roof membrane stays continuous into the gutter, and trim goes on after the waterproofing is secure."
+  },
+  {
+   "field": "variants",
+   "id": "s-6ad904ea51",
+   "sources": [
+    {
+     "quote": "V1 - drop faced up, front vertical was a 2x6, no slope in gutter, 18 feet instead of 160 feet.",
+     "sha256": "82c786c037738a5039f5ec458c7f5583ceccf18b7ab6181b32c7643a753e5d76",
+     "title": "Large Gutter Schema",
+     "url": "https://wiki.opensourceecology.org/wiki/Large_Gutter_Schema"
+    }
+   ],
+   "status": "sourced",
+   "text": "Version 1 of the schema had the drop facing up, a 2x6 front vertical, no slope, and 18 feet instead of 160 feet."
+  },
+  {
+   "field": "variants",
+   "id": "s-6e87db3201",
+   "sources": [
+    {
+     "quote": "Half pipe at 2% angle",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A later gutter idea is a half pipe at a 2% angle."
+  }
+ ],
+ "title": "Large Gutter",
+ "updated": "2026-12-20T21:02:08+00:00"
+}

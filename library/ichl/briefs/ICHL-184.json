@@ -1,0 +1,90 @@
+{
+ "family": "family:finishing-processes",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-184",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-77a3352f78",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which scratched metal items get this repair (doors, appliances, panels), and what grit sands the Bondo before paint?",
+   "state": "open",
+   "why": "The source says 'fine sand' without a grit or an item."
+  },
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-855c33dca4",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What primer and paint go over the Bondo on metal, and how long does it take to cure?",
+   "state": "open",
+   "why": "Nothing in the sources names them."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-7b95544687",
+   "sources": [
+    {
+     "quote": "Finish repair process. Scope: Defines localized repair/touch-up of scratched factory-finished or coated metal. Boundary: excludes structural metal repair and wholesale repainting of intact surfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Finish repair process. Scope: Defines localized repair/touch-up of scratched factory-finished or coated metal. Boundary: excludes structural metal repair and wholesale repainting of intact surfaces."
+  },
+  {
+   "field": "best_source",
+   "id": "s-530571ab07",
+   "sources": [
+    {
+     "quote": "Use Bondo - apply, fine sand, then paint",
+     "sha256": "a847ede936e40411a09c15e4962bbc98ad7b199665f127eab36745407748d6d8",
+     "title": "Repairing Scratched Metal",
+     "url": "https://wiki.opensourceecology.org/wiki/Repairing_Scratched_Metal"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page says to use Bondo on scratched metal: apply, fine sand, then paint."
+  },
+  {
+   "field": "materials",
+   "id": "s-6ac36f31ed",
+   "sources": [
+    {
+     "quote": "Paste + hardener",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bondo comes as a paste and a hardener."
+  },
+  {
+   "field": "sequence",
+   "id": "s-437eaaa850",
+   "sources": [
+    {
+     "quote": "Thin line of hardener across wad of paste - like this cut\nUse a spreader",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mix Bondo with a thin line of hardener across a wad of paste, using a spreader."
+  }
+ ],
+ "title": "Repairing Scratched Metal",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

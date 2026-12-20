@@ -1,0 +1,146 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-232",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "neighbors",
+   "id": "q-20a6f3c4c7",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Do we require an air gap on the dishwasher drain, or is the high loop enough?",
+   "state": "open",
+   "why": "The slide says it depends on jurisdiction and leaves the choice open."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-c894f6f404",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the dishwasher opening width, height and depth?",
+   "state": "open",
+   "why": "No slide gives the opening size."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-7532ca3587",
+   "sources": [
+    {
+     "quote": "Kitchen appliance. Scope: Defines dishwasher envelope, cabinet opening, leveling/anchorage, water/drain/power interfaces, and service clearance. Boundary: excludes cabinet system and rough utilities beyond connection points.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Kitchen appliance. Scope: Defines dishwasher envelope, cabinet opening, leveling/anchorage, water/drain/power interfaces, and service clearance. Boundary: excludes cabinet system and rough utilities beyond connection points."
+  },
+  {
+   "field": "best_source",
+   "id": "s-5494d6105c",
+   "sources": [
+    {
+     "quote": "*Drain [https://docs.google.com/presentation",
+     "sha256": "9f6094e257e2ba64dd49dba83c70b77354c85490090d7ea2ab6bcfcba3198c9b",
+     "title": "Iconic Dishwasher",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Dishwasher"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links Drain (Build 8), Wiring and Location (Build 7)."
+  },
+  {
+   "field": "joints",
+   "id": "s-ae7243a9dd",
+   "sources": [
+    {
+     "quote": "Do high loop behind sink",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dishwasher drain hose gets a high loop behind the sink."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-ceb8905252",
+   "sources": [
+    {
+     "quote": "About dishwasher air gap - depends on juristiction",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Whether a dishwasher air gap is needed depends on the jurisdiction."
+  },
+  {
+   "field": "joints",
+   "id": "s-1b73f00b19",
+   "sources": [
+    {
+     "quote": "Extension is already included, peek inside dishwasher",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dishwasher drain extension is already included inside the machine."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3e5185894b",
+   "sources": [
+    {
+     "quote": "Drill hole for power cord/drain at top, and drill hole for water supply at bottom",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Drill the power cord and drain hole at the top and the water supply hole at the bottom."
+  },
+  {
+   "field": "joints",
+   "id": "s-97f4176045",
+   "sources": [
+    {
+     "quote": "DW - 12/3 to DW and 12/2 to Washer. 20.25 ci needed. GFCI outlet required.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dishwasher is 12/3 with 12/2 continuing to the washer, on a GFCI outlet at the left side of the mid bay."
+  },
+  {
+   "field": "sequence",
+   "id": "s-9a9a67bf72",
+   "sources": [
+    {
+     "quote": "Prep the Dishwasher. Attach power cord, drain tube, and watter supply hose.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Attach power cord, drain tube and water supply hose, dry fit the cabinet, push the dishwasher in, then fix the cabinet to the studs."
+  }
+ ],
+ "title": "Dishwasher",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

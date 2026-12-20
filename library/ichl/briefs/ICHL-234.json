@@ -1,0 +1,165 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-234",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-7bb1c87f06",
+    "s-c65ed7e646"
+   ],
+   "field": "dimensions",
+   "id": "q-b445e1b8ee",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the hood vent hole 4.25 inch for a 4 inch duct, or 6 inch?",
+   "state": "open",
+   "why": "Build 7 says 4.25 inch, while the Module 15 cheatsheet in Build 6 says a 6 inch hole."
+  },
+  {
+   "about": [
+    "s-36c270b4ff"
+   ],
+   "field": "parts",
+   "id": "q-11a7cad88c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The hood is 450 CFM, over the 400 CFM that a 4 inch duct suits. Do we keep 4 inch?",
+   "state": "open",
+   "why": "The Build 6 note and the Build 8 hood spec point different ways."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-96578e2b02",
+   "sources": [
+    {
+     "quote": "Kitchen ventilation appliance. Scope: Defines range-hood envelope, mounting, duct/discharge or recirculation interface, power, and relationship to cooktop/cabinet. Boundary: excludes general HVAC system and cabinetry beyond mounting/interface requirements.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Kitchen ventilation appliance. Scope: Defines range-hood envelope, mounting, duct/discharge or recirculation interface, power, and relationship to cooktop/cabinet. Boundary: excludes general HVAC system and cabinetry beyond mounting/interface requirements."
+  },
+  {
+   "field": "best_source",
+   "id": "s-75547a2ef7",
+   "sources": [
+    {
+     "quote": "*Cutout dimensions",
+     "sha256": "1f01158c6934f87a9796e419f162d0b0ecd6cafd33080c6365b3720937f93afc",
+     "title": "Range Hood",
+     "url": "https://wiki.opensourceecology.org/wiki/Range_Hood"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links cutout dimensions (Build 4) and vent and wiring (Build 6)."
+  },
+  {
+   "field": "joints",
+   "id": "s-2ee858eb8b",
+   "sources": [
+    {
+     "quote": "Slide vent back over wire using rear knockout, use button connector for ease of connection. 14/2 wire.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hood power wire is 14/2 slid through the rear knockout with a button connector."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-673c20f695",
+   "sources": [
+    {
+     "quote": "Vinyl goes above top of hood to drain water, and bottom flange of hood is above vinyl so there is no infiltration around hood.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vinyl goes above the top of the hood so water drains out and does not leak around the hood."
+  },
+  {
+   "field": "function",
+   "id": "s-9036e37fd0",
+   "sources": [
+    {
+     "quote": "CFM for kitchen - for 15 exchanges per hour. Kitchen is 1000 cf. Each hour - 100 cfm gets us 6000 cf. Thus, need 250 CFM based on air exchange.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "About 250 CFM is needed for 15 air changes per hour in a 1000 cubic foot kitchen."
+  },
+  {
+   "field": "parameters",
+   "id": "s-36c270b4ff",
+   "sources": [
+    {
+     "quote": "The minimum duct size for a range hood is 4”, which is ideal for range hoods 400 CFM and under.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The minimum range hood duct is 4 inches, ideal for hoods up to 400 CFM."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7bb1c87f06",
+   "sources": [
+    {
+     "quote": "Install 4.25” hole for 4”",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The vent hole is 4.25 inches for a 4 inch duct."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c65ed7e646",
+   "sources": [
+    {
+     "quote": "6” hole, just to right of stud @80” high to center",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cheatsheet gives a 6 inch hole at 80 inches to center."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-771fad8317",
+   "sources": [
+    {
+     "quote": "This holds vent hood, so connection must be solid",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hood fan holder frame holds the hood, so its connection must be solid."
+  }
+ ],
+ "title": "Range Hood",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

@@ -1,0 +1,262 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-034",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-22308580c4",
+    "s-2eaeffa08c"
+   ],
+   "field": "function",
+   "id": "q-b34d04b9ab",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The RLF template says 50 kW of PV on the roof, but the runner slides show 98 panels at 33 kW peak. How much PV does the RLF carry?",
+   "state": "open",
+   "why": "It sets the runner count and the electrical design."
+  },
+  {
+   "about": [
+    "s-2eaeffa08c",
+    "s-b71a876140"
+   ],
+   "field": "dimensions",
+   "id": "q-e4a014ce41",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One runner slide has seven columns and 98 panels. Another has six sets at 8 ft centers and 84 panels. Which layout is built?",
+   "state": "open",
+   "why": "The runner cut list differs."
+  },
+  {
+   "about": [
+    "s-089deb2ac5"
+   ],
+   "field": "dimensions",
+   "id": "q-85ffb152e4",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The page gives a 32 ft clear span using a 24 ft truss. Is that the span the truss really covers, or is the truss longer?",
+   "state": "open",
+   "why": "A 24 ft truss cannot reach 32 ft by itself."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d50593990e",
+   "sources": [
+    {
+     "quote": "Building-scale structure / reference assembly. Scope: Represents the Rapid Learning Facility geometry and reusable construction-system relationships. Boundary: excludes production-house details that are not applicable to the RLF.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Building-scale structure / reference assembly. Scope: Represents the Rapid Learning Facility geometry and reusable construction-system relationships. Boundary: excludes production-house details that are not applicable to the RLF."
+  },
+  {
+   "field": "what",
+   "id": "s-ecf8dc8eb1",
+   "sources": [
+    {
+     "quote": "Wall + truss modules, same as [[Hangar]].",
+     "sha256": "bf5a346a3eb942395b7bf015fade8185eb5b269822cad6c76e363abe7cbf7c42",
+     "title": "RLF Development Template",
+     "url": "https://wiki.opensourceecology.org/wiki/RLF_Development_Template"
+    }
+   ],
+   "status": "sourced",
+   "text": "The RLF is built from wall and truss modules, the same as the Hangar."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-089deb2ac5",
+   "sources": [
+    {
+     "quote": "32' clear span using 24' truss",
+     "sha256": "bf5a346a3eb942395b7bf015fade8185eb5b269822cad6c76e363abe7cbf7c42",
+     "title": "RLF Development Template",
+     "url": "https://wiki.opensourceecology.org/wiki/RLF_Development_Template"
+    }
+   ],
+   "status": "sourced",
+   "text": "The RLF key specification is a 32 ft clear span using a 24 ft truss."
+  },
+  {
+   "field": "function",
+   "id": "s-22308580c4",
+   "sources": [
+    {
+     "quote": "Basic structure with flat roof and off-grid with 50kW of PV on roof.",
+     "sha256": "bf5a346a3eb942395b7bf015fade8185eb5b269822cad6c76e363abe7cbf7c42",
+     "title": "RLF Development Template",
+     "url": "https://wiki.opensourceecology.org/wiki/RLF_Development_Template"
+    }
+   ],
+   "status": "sourced",
+   "text": "The basic structure has a flat roof and is off-grid with 50 kW of PV on the roof."
+  },
+  {
+   "field": "sequence",
+   "id": "s-7c64cf7d21",
+   "sources": [
+    {
+     "quote": "Shell built 2025, finishing + PV addition in November 2026.",
+     "sha256": "bf5a346a3eb942395b7bf015fade8185eb5b269822cad6c76e363abe7cbf7c42",
+     "title": "RLF Development Template",
+     "url": "https://wiki.opensourceecology.org/wiki/RLF_Development_Template"
+    }
+   ],
+   "status": "sourced",
+   "text": "The shell was built in 2025, with finishing and the PV addition in November 2026."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-67c1c3caa6",
+   "sources": [
+    {
+     "quote": "PV rails go N-S just like for Hangar",
+     "sha256": "8a10b4c43b5a7865a6d52b90494803a9dc310b48d2afa2b1686cf8b5a06f2b23",
+     "title": "Iconic Rapid Learning Facility",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Rapid_Learning_Facility"
+    }
+   ],
+   "status": "sourced",
+   "text": "The RLF PV rails run north-south just as they do on the Hangar."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a3dd626ebf",
+   "sources": [
+    {
+     "quote": "Roof edge detail",
+     "sha256": "8a10b4c43b5a7865a6d52b90494803a9dc310b48d2afa2b1686cf8b5a06f2b23",
+     "title": "Iconic Rapid Learning Facility",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Rapid_Learning_Facility"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Iconic Rapid Learning Facility page links the PV rails, design considerations and roof edge detail slides."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f7632a97a0",
+   "sources": [
+    {
+     "quote": "RLF Runners · 68′ × 52′ - [66] 2x6x16",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The RLF PV layout covers 68 ft north-south by 52 ft east-west, with runners from [66] 2x6x16 boards."
+  },
+  {
+   "field": "parts",
+   "id": "s-9cbb06d201",
+   "sources": [
+    {
+     "quote": "Each run: five 16′ boards + one nominal 8′ piece",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each RLF runner is five 16 ft boards plus one nominal 8 ft piece."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2eaeffa08c",
+   "sources": [
+    {
+     "quote": "98 panels: 7 sets × 14\n10″ gaps between panel ends\n6.4″ clearance at east / west edges\nRunner lines shown in orange\n33kW Peak",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The seven-column layout has 98 panels, 7 sets of 14, at 33kW peak."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b71a876140",
+   "sources": [
+    {
+     "quote": "84 panels: 6 sets × 14",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The six-set layout has 84 panels, 6 sets of 14."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b414362129",
+   "sources": [
+    {
+     "quote": "Roof perimeter: 2 × (68′ + 52′) = 240 linear ft",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The roof perimeter is 240 linear feet."
+  },
+  {
+   "field": "materials",
+   "id": "s-fefbf5711f",
+   "sources": [
+    {
+     "quote": "$200 in ½” XPS for puncture-proofing under runners",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "About $200 of 1/2 inch XPS goes under the runners for puncture-proofing."
+  },
+  {
+   "field": "checks",
+   "id": "s-8cd29b7521",
+   "sources": [
+    {
+     "quote": "Ceiling is defined as the bottom face of the bottom chords of ceiling trusses",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "For RLF drywall the ceiling is defined as the bottom face of the bottom chords of the ceiling trusses."
+  },
+  {
+   "field": "materials",
+   "id": "s-a2e285f9c7",
+   "sources": [
+    {
+     "quote": "RLF Drywall 24 Sheets Per Side",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "RLF drywall takes 24 sheets per side."
+  }
+ ],
+ "title": "Rapid Learning Facility",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

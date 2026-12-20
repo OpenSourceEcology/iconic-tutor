@@ -1,0 +1,177 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:foundation-concrete",
+ "members": [
+  "ICHL-004",
+  "ICHL-005",
+  "ICHL-006",
+  "ICHL-007",
+  "ICHL-008",
+  "ICHL-053",
+  "ICHL-066",
+  "ICHL-136",
+  "ICHL-247",
+  "ICHL-248",
+  "ICHL-249",
+  "ICHL-271",
+  "ICHL-297"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-77e35e7b11",
+    "s-e0e675c367"
+   ],
+   "field": "dimensions",
+   "id": "q-f9d083679a",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The foundation spec says the slab body is 3.5 inches thick, but the Design Guide cross-section says 4 inch concrete slab. Which do we pour?",
+   "state": "open",
+   "why": "Slab thickness sets concrete volume, form height and gravel depth."
+  },
+  {
+   "about": [],
+   "field": "parameters",
+   "id": "q-12a579abe4",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the rule for choosing rebar spacing between 12 and 24 inches, and what sets it for a given site?",
+   "state": "open",
+   "why": "The spec allows a 12 to 24 inch range with no stated trigger."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-307b165a10",
+   "sources": [],
+   "status": "draft",
+   "text": "Forms, subgrade, frost-protected footer, insulation, pour, finishing, relief cuts and form removal for the slab, sharing concrete mixing, placement and layout methods."
+  },
+  {
+   "field": "boundary",
+   "id": "s-0c012e8353",
+   "sources": [],
+   "status": "draft",
+   "text": "These 13 modules are built the same way and share their answers: Foundation, Slab Foundation Forms, Slab Foundation Frost Protected Footer, Universal Stabilized Subgrade Foundation, Foundation Base Cover, Concrete Mixing, Foundation Squaring, Shower Drain Pit, Foundation Pour, Foundation Form Removal, Concrete Control / Relief Cuts, Foundation Flashing, Foundation Insulation."
+  },
+  {
+   "field": "parameters",
+   "id": "s-dd047e0256",
+   "sources": [
+    {
+     "quote": "3000 PSI concrete",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Slab concrete is specified at 3000 PSI."
+  },
+  {
+   "field": "parameters",
+   "id": "s-0ba7902e04",
+   "sources": [
+    {
+     "quote": "#4 Rebar schedule is 18” for light residential, but can be from 12” to 24”.",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The #4 rebar schedule is 18 inches for light residential and may range from 12 to 24 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-77e35e7b11",
+   "sources": [
+    {
+     "quote": "3.5” thick for body of foundation",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The slab body is 3.5 inches thick in the foundation specification."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-05452f94b6",
+   "sources": [
+    {
+     "quote": "Footer of the slab is a thickened area around the perimeter, and is 18” deep from top of slab",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The slab perimeter footer is a thickened area 18 inches deep measured from the top of the slab."
+  },
+  {
+   "field": "joints",
+   "id": "s-a43cd6e1bc",
+   "sources": [
+    {
+     "quote": "Use ½” masonry bitwith hammer drill for ⅝” screw anchor, and ⅜” bit for ½” screw anchor.",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Screw anchors into the slab use a 1/2 inch masonry bit for 5/8 inch anchors and a 3/8 inch bit for 1/2 inch anchors, with a hammer drill."
+  },
+  {
+   "field": "tools",
+   "id": "s-073aaef0d9",
+   "sources": [
+    {
+     "quote": "Build forms - include insulation -  use adjustable 24” sections like here",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Forms are built with adjustable 24 inch sections and include the insulation."
+  },
+  {
+   "field": "cuts",
+   "id": "s-c18145f854",
+   "sources": [
+    {
+     "quote": "Use 2x4 cutoffs + forming stakes",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Form supports are made from 2x4 cutoffs plus forming stakes."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e0e675c367",
+   "sources": [
+    {
+     "quote": "4” concrete slab",
+     "sha256": "8a7cdd1c7b8f5223098f83716d6843ab088149e63594f1d33ef694f07dae7d21",
+     "title": "Seed Eco-Home Design Guide",
+     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Design Guide cross-section shows a 4 inch concrete slab over 4 inches of gravel."
+  }
+ ],
+ "title": "Slab foundation and concrete work",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

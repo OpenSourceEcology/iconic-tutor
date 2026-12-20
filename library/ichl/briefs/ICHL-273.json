@@ -1,0 +1,108 @@
+{
+ "family": "family:siding-and-exterior-trim",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-273",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-6b2eea0d1f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What starter strip product, length and fastener do we use?",
+   "state": "open",
+   "why": "The slides give positions and tolerances but no part or fastener for the strip."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b3e47d66f1",
+   "sources": [
+    {
+     "quote": "Exterior cladding accessory. Scope: Defines starter strip position, level, attachment, and engagement with first siding course. Boundary: excludes siding field above and foundation flashing below except at interfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior cladding accessory. Scope: Defines starter strip position, level, attachment, and engagement with first siding course. Boundary: excludes siding field above and foundation flashing below except at interfaces."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a72ff3ad5b",
+   "sources": [
+    {
+     "quote": "Starter strip. Assume siding bottom will be ¼” below starter strip.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Siding bottom hangs 1/4 inch below the starter strip."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b2c5eb9ac4",
+   "sources": [
+    {
+     "quote": "That means starter strip bottom is ¼” above corner trim.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The starter strip bottom sits 1/4 inch above the corner trim."
+  },
+  {
+   "field": "checks",
+   "id": "s-a3411bebc4",
+   "sources": [
+    {
+     "quote": "Requires +/- ⅛” on the foundation level. Obtainable via sill plate grinding to get it exactly to +/1 1/8” and flow is perfect",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The starter strip is built into the exterior wall modules and needs the foundation level within plus or minus 1/8 inch, reached by grinding the sill plate."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3769a1520b",
+   "sources": [
+    {
+     "quote": "Use string line for starter strip. Mount first row of vinyl",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The starter strip is set with a string line, and the first row of vinyl is mounted on it."
+  },
+  {
+   "field": "variants",
+   "id": "s-f03bf8b19f",
+   "sources": [
+    {
+     "quote": "Can use as starter strip when you are shifting in height.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A wide lineal J-channel can serve as a starter strip when shifting in height."
+  }
+ ],
+ "title": "Siding Starter Strip",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

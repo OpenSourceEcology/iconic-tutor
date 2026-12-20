@@ -1,0 +1,111 @@
+{
+ "family": "family:roof-membrane-and-edge",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-287",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-77bde4d3bb",
+    "s-e1488b1e04"
+   ],
+   "field": "dimensions",
+   "id": "q-64d214c13f",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the roof top band 1x10 or 1x12?",
+   "state": "open",
+   "why": "Part 1 says 1x10; the Build 3 hoisting step says 1x12."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-ec5c1ee821",
+   "sources": [
+    {
+     "quote": "Roof-edge trim / closure component. Scope: Defines top band finishing/protecting the roof-edge assembly, including joints and attachments. Boundary: excludes primary roof membrane, edge structure, and gutter unless at interfaces.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof-edge trim / closure component. Scope: Defines top band finishing/protecting the roof-edge assembly, including joints and attachments. Boundary: excludes primary roof membrane, edge structure, and gutter unless at interfaces."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-77bde4d3bb",
+   "sources": [
+    {
+     "quote": "Blocking for top band is 8”, band is 1x10",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Top band is 1x10 with 8 inch blocking."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e1488b1e04",
+   "sources": [
+    {
+     "quote": "Hoist the 1x12 trim band and 2x6 roof edge near their mounting positions around perimeter.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Build 3 PV procedure hoists a 1x12 trim band and a 2x6 roof edge."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-68046ae38e",
+   "sources": [
+    {
+     "quote": "Top edge on back should be even with runners, bottom edge should be right above termination bar which is on top of the  drip cap.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Top band bottom edge sits right above the termination bar; top edge on back is even with the runners."
+  },
+  {
+   "field": "sequence",
+   "id": "s-804a8be248",
+   "sources": [
+    {
+     "quote": "Top Band Finish. When last PV panel is installed  - install last trim band and 2nd coat of paint.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Last band piece is left off until the last PV panel is hoisted."
+  },
+  {
+   "field": "joints",
+   "id": "s-235e6f9609",
+   "sources": [
+    {
+     "quote": "Caulk 2. EPDM caulk the band-EPDM junction on sides and back. Because we punctured the EPDM with the trim band.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Band is nailed with a framing nailer and EPDM-caulked where nails puncture the EPDM."
+  }
+ ],
+ "title": "Roof Edge Top Band",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

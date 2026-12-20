@@ -1,0 +1,184 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:interior-trim-and-millwork",
+ "members": [
+  "ICHL-172",
+  "ICHL-173",
+  "ICHL-183",
+  "ICHL-185",
+  "ICHL-186",
+  "ICHL-188",
+  "ICHL-189",
+  "ICHL-194",
+  "ICHL-200"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-4fafbb8d2f",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the standard fastener for interior trim: finish nails or trim screws, what size, and how far apart?",
+   "state": "open",
+   "why": "The sources show screws on cabinet trim but give no spacing or nail size for casing and baseboard."
+  },
+  {
+   "about": [],
+   "field": "parameters",
+   "id": "q-8abac17c63",
+   "kind": "gap",
+   "options": [],
+   "prompt": "When trim is changed between 1x2, 1x3, 1x4, 1x6 and 1x8, what governs the choice, and what must stay fixed?",
+   "state": "open",
+   "why": "Each module names a different stock size without saying what drives it."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-42a32616d5",
+   "sources": [],
+   "status": "draft",
+   "text": "Finish carpentry: cut-to-fit trim and cabinet, countertop and shelf assemblies fastened with finish nails and screws."
+  },
+  {
+   "field": "boundary",
+   "id": "s-a64f29c506",
+   "sources": [],
+   "status": "draft",
+   "text": "These 9 modules are built the same way and share their answers: Interior Window Trim, Interior Door Trim, Stained Trim, Kitchen Cabinets, Butcher Block, Bathroom Cabinets, Shelves Or Closets, Interior Trim, Interior Trim Map."
+  },
+  {
+   "field": "why",
+   "id": "s-3338eea82e",
+   "sources": [
+    {
+     "quote": "Install 2 before 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 - and thus you don’t need to shim 1 to the door frame. This is part of the Trim-for-Shim Doctrine.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trim is installed in an order where the second piece fixes the vertical and attachment points of the first, so the first piece needs no shimming to the door frame (the Trim-for-Shim Doctrine)."
+  },
+  {
+   "field": "why",
+   "id": "s-db45f73b61",
+   "sources": [
+    {
+     "quote": "For walls that wave, make casing or trim linear by spacing it away from wall - using trim puller under the casing when nailing to create space. Nail shank provides offset.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "On walls that wave, trim is held off the wall to keep it straight, using the nail shank as the offset."
+  },
+  {
+   "field": "why",
+   "id": "s-1b3b6641a9",
+   "sources": [
+    {
+     "quote": "Oak is used on tub because vanity is oak. Match. Stain is walnut, same as all interior stain.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Oak trim is used at the tub to match the oak vanity, and all interior stain is walnut."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-09166731ab",
+   "sources": [
+    {
+     "quote": "Casing always buts into square",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Casing always butts into square pieces."
+  },
+  {
+   "field": "joints",
+   "id": "s-4d0897edda",
+   "sources": [
+    {
+     "quote": "Cut oak bottom vertical trim 6. Miter the corners. Attach with trim screws or deck screws, predrilling and countersinking",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Mitered oak trim on cabinets is fastened with trim screws or deck screws, predrilled and countersunk."
+  },
+  {
+   "field": "joints",
+   "id": "s-aa07c83136",
+   "sources": [
+    {
+     "quote": "Install top and shelves: drive 1-¼” trim screws into the sides and 2-½” into the studs in the back",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cabinet tops and shelves are fastened with 1-1/4 inch trim screws into the sides and 2-1/2 inch screws into the studs at the back."
+  },
+  {
+   "field": "tools",
+   "id": "s-21536cdc1c",
+   "sources": [
+    {
+     "quote": "Use vertical alignment, with laser to align top of cabinets",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "A laser is used to align the tops of cabinets."
+  },
+  {
+   "field": "cuts",
+   "id": "s-be486dd9ec",
+   "sources": [
+    {
+     "quote": "Use tape or track saw to not chip edges.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Shelf boards are cut to width with tape on the cut line or a track saw so the edges do not chip."
+  },
+  {
+   "field": "cuts",
+   "id": "s-9d2f7c37cf",
+   "sources": [
+    {
+     "quote": "Cut edge-glued board sides 1” longer from 8’ stock",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Edge-glued cabinet sides are cut 1 inch longer than needed from 8 foot stock."
+  }
+ ],
+ "title": "Interior trim, cabinets and shelving",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

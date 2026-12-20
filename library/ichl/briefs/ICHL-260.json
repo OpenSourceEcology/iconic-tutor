@@ -1,0 +1,104 @@
+{
+ "family": "family:stairs",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-260",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-4c9a44bb15",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What lumber size are the stringer source boards, and what is the minimum uncut throat left under the notches?",
+   "state": "open",
+   "why": "The sources never name the stock."
+  },
+  {
+   "about": [],
+   "field": "neighbors",
+   "id": "q-f40939da73",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How do the stringers bear on the joist hangers at the top and the landing at the bottom?",
+   "state": "open",
+   "why": "Only the hang height is given."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5429253287",
+   "sources": [
+    {
+     "quote": "Stair structural component. Scope: Defines inclined structural members supporting stair treads/risers, including rise/run cuts, bearing, and attachment. Boundary: excludes tread finish, handrail, and landings except at connections.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stair structural component. Scope: Defines inclined structural members supporting stair treads/risers, including rise/run cuts, bearing, and attachment. Boundary: excludes tread finish, handrail, and landings except at connections."
+  },
+  {
+   "field": "parts",
+   "id": "s-bfc4c9f2bc",
+   "sources": [
+    {
+     "quote": "Label Top Left, Mid, Right stringers.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Three stringers are used, labeled top left, mid and right."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e3438abe82",
+   "sources": [
+    {
+     "quote": "Cut to 1-¾” depth to transfer cut the pattern to the next stringer",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The pattern is cut to a depth of 1-3/4 inches to transfer it to the next stringer."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c614956d8c",
+   "sources": [
+    {
+     "quote": "Unscrew top stringer and cut the second, then repeat for the 3rd",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "After marking and cutting the top stringer, it is unscrewed and the second is cut, then the third."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-5bc5b448e3",
+   "sources": [
+    {
+     "quote": "Last step - has 2 risers. That means last stringer horizontal is slightly longer.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The last step has two risers, so the last stringer horizontal is slightly longer."
+  }
+ ],
+ "title": "Stair Stringers",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

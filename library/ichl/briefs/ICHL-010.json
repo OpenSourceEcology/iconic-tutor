@@ -1,0 +1,121 @@
+{
+ "family": "family:trenching-sitework",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-010",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-ffa0edf13a",
+    "s-c4a0a52d71"
+   ],
+   "field": "dimensions",
+   "id": "q-dd9b867c94",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "One build used 40 inches of cover and 3/4 inch copper, and a different layout shows a 1 inch water line. Which depth and size do we build now?",
+   "state": "open",
+   "why": "Sets the trench depth and the pipe order."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-163cfcef0e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How does the water line enter the house, and how is it kept from freezing at the wall?",
+   "state": "open",
+   "why": "No entry detail is in the sources."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d345023180",
+   "sources": [
+    {
+     "quote": "Site utility trench / process. Scope: Defines the route, excavation, depth/grade, bedding/backfill, and house-entry relationship for the domestic water service. Boundary: excludes the utility equipment itself, interior distribution, and unrelated earthwork.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Site utility trench / process. Scope: Defines the route, excavation, depth/grade, bedding/backfill, and house-entry relationship for the domestic water service. Boundary: excludes the utility equipment itself, interior distribution, and unrelated earthwork."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ffa0edf13a",
+   "sources": [
+    {
+     "quote": "Dig Depth: 64” sewer\n40” water",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water is dug to 40 inches and sewer to 64 inches at the house."
+  },
+  {
+   "field": "materials",
+   "id": "s-c4a0a52d71",
+   "sources": [
+    {
+     "quote": "¾” type k copper",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The water service on one build is 3/4 inch type K copper."
+  },
+  {
+   "field": "sequence",
+   "id": "s-fdee5db108",
+   "sources": [
+    {
+     "quote": "Dig water tap - 1 hour",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Digging the water tap was planned at 1 hour."
+  },
+  {
+   "field": "checks",
+   "id": "s-978d373abf",
+   "sources": [
+    {
+     "quote": "Verify water location with Jeff - 40” deep. Reconcile As-Builts",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Before digging, verify the crew can turn the water on at the pit and confirm the water depth with the local contact."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-cf7b4b2298",
+   "sources": [
+    {
+     "quote": "Water Meter Pit + water line 6’ from sewer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The water meter pit is 6 feet from the sewer."
+  }
+ ],
+ "title": "Water Trenching",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

@@ -1,0 +1,152 @@
+{
+ "family": "family:hvac-ventilation",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-153",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-ac922facba"
+   ],
+   "field": "dimensions",
+   "id": "q-1df8d52244",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How far does each mount arm extend to each side, and what is the adjustment range?",
+   "state": "open",
+   "why": "The slide leaves the arm width blank."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-56ab004bbf",
+   "sources": [
+    {
+     "quote": "HVAC support component. Scope: Defines brackets/pads/support geometry carrying heat-pump equipment and transferring loads to the building/site. Boundary: excludes the heat-pump unit internals and electrical/refrigerant connections.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "HVAC support component. Scope: Defines brackets/pads/support geometry carrying heat-pump equipment and transferring loads to the building/site. Boundary: excludes the heat-pump unit internals and electrical/refrigerant connections."
+  },
+  {
+   "field": "parts",
+   "id": "s-56985401cb",
+   "sources": [
+    {
+     "quote": "Hang cross bar Hang arms.",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The outdoor mount is a cross bar with two arms hung on it."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ac922facba",
+   "sources": [
+    {
+     "quote": "Arms are adjustable in width - ________ inches to each side",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The arms adjust in width, but the distance to each side is blank on the slide."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-004e387f2a",
+   "sources": [
+    {
+     "quote": "Premount bar on outside at 0, 9, 18.5, 28.5 points, and remove to be mounted monolithically",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bar is premounted outside at the 0, 9, 18.5 and 28.5 inch points, then removed so the unit can go up as one piece."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b98e689168",
+   "sources": [
+    {
+     "quote": "Bottom of heat pump mount even with bottom of plumbing hole",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bottom of the heat pump mount is even with the bottom of the plumbing hole."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ee453867b8",
+   "sources": [
+    {
+     "quote": "Exterior disconnect is reference point for heat pump mount location",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The exterior disconnect is the reference point for locating the mount."
+  },
+  {
+   "field": "joints",
+   "id": "s-0d7f4eedef",
+   "sources": [
+    {
+     "quote": "2\"x3/8 or 5/16 bolts are the right thing for mount",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH2 mount uses 2 inch long 3/8 or 5/16 bolts."
+  },
+  {
+   "field": "joints",
+   "id": "s-e132c04a12",
+   "sources": [
+    {
+     "quote": "Mount the exterior unit on robber blocks + plumb the drain hole",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The outdoor unit rests on rubber blocks and the drain hole is plumbed."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-ebebecce5b",
+   "sources": [
+    {
+     "quote": "Make sure wall mount can handle 4x the weight",
+     "sha256": "f5635425dbc5efaa5a6990569cd7adc2a31e86e9268fc7ed94deff0d080ff643",
+     "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+     "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wall mount must carry 4 times the unit's weight."
+  }
+ ],
+ "title": "Heat Pump Mounts",
+ "updated": "2026-12-20T21:02:14+00:00"
+}

@@ -1,0 +1,122 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-219",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "boundary",
+   "id": "q-abc3bb7d17",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which concrete surfaces do we seal: the interior slab, the garage, or both? Is this sealer the finish itself or only under another floor?",
+   "state": "open",
+   "why": "The slides show the product but not where it goes."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b800acd8de",
+   "sources": [
+    {
+     "quote": "Concrete finish / protective coating. Scope: Defines sealer applied to exposed concrete surfaces, including coverage boundary and substrate condition. Boundary: excludes structural concrete design, polishing/grinding, and non-concrete coatings.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Concrete finish / protective coating. Scope: Defines sealer applied to exposed concrete surfaces, including coverage boundary and substrate condition. Boundary: excludes structural concrete design, polishing/grinding, and non-concrete coatings."
+  },
+  {
+   "field": "materials",
+   "id": "s-a0de71095b",
+   "sources": [
+    {
+     "quote": "250 sf coverage. Dry 2-4 hr, reapply as little as 2 hr, 2 coats recommended for this one",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "One coat covers about 250 sf; it dries in 2-4 hours, can be reapplied after as little as 2 hours, and 2 coats are recommended."
+  },
+  {
+   "field": "checks",
+   "id": "s-064a2fd7ee",
+   "sources": [
+    {
+     "quote": "Light traffic - 24 hr. Heavy traffic - 3-4 days",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Light traffic is allowed after 24 hours and heavy traffic after 3-4 days."
+  },
+  {
+   "field": "materials",
+   "id": "s-c01f6d6ea8",
+   "sources": [
+    {
+     "quote": "We got water base satin clear",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The sealer used is water base, satin, clear."
+  },
+  {
+   "field": "why",
+   "id": "s-17d66baf07",
+   "sources": [
+    {
+     "quote": "Water-based sealers are often preferred because they allow moisture to escape, unlike some solvent-based sealers that can trap moisture.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water-based sealers are preferred because they let moisture escape, unlike some solvent-based sealers."
+  },
+  {
+   "field": "tools",
+   "id": "s-1527f5a913",
+   "sources": [
+    {
+     "quote": "Use long roller for comfort. Can use low p sprayer.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Apply with a long roller; a low pressure sprayer can also be used."
+  },
+  {
+   "field": "boundary",
+   "id": "s-8d4594dbcb",
+   "sources": [
+    {
+     "quote": "If you just grind, no polish - you can use sealer - but then it won't be the natural shine that is obtained from going to finer grit.",
+     "sha256": "9618ba90eeb655e0ecb8db01dfcc908ffe4cfabf2b564c10b593a5ae6ca8563e",
+     "title": "Concrete Polishing",
+     "url": "https://wiki.opensourceecology.org/wiki/Concrete_Polishing"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ground-only concrete can be sealed, but it will not have the natural shine of polishing."
+  }
+ ],
+ "title": "Concrete Sealer",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

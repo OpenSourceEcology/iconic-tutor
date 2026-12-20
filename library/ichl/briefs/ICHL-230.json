@@ -1,0 +1,201 @@
+{
+ "family": "family:appliances-and-water-heaters",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-230",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-d8ba2b7e51",
+    "s-a90bc37a7a"
+   ],
+   "field": "joints",
+   "id": "q-8e37420fd3",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Is the cooktop wire run 78 feet or 79 feet to the subpanel?",
+   "state": "open",
+   "why": "Build 6 says 78 feet, Build 4 says 60 plus 19 feet, and Build 7 asks 75 or 79."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-49edce506e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Does the cooktop go in with a pigtail, or a surface box with a fitting?",
+   "state": "open",
+   "why": "Build 4 gives both options but no final choice."
+  },
+  {
+   "about": [],
+   "field": "materials",
+   "id": "q-b0927cc512",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which cooktop model do we buy, and what are its measured cutout and clearance?",
+   "state": "open",
+   "why": "The wiki lists several, one marked check."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5bb1e62ef1",
+   "sources": [
+    {
+     "quote": "Kitchen appliance. Scope: Defines induction cooktop cutout/envelope, support, electrical interface, ventilation/clearances, and countertop relationship. Boundary: excludes cabinet/countertop fabrication beyond the cutout and branch-circuit routing upstream.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Kitchen appliance. Scope: Defines induction cooktop cutout/envelope, support, electrical interface, ventilation/clearances, and countertop relationship. Boundary: excludes cabinet/countertop fabrication beyond the cutout and branch-circuit routing upstream."
+  },
+  {
+   "field": "best_source",
+   "id": "s-f229c4e551",
+   "sources": [
+    {
+     "quote": "*Geometry, fan hole, wiring",
+     "sha256": "738dee77271a2f5f2324200f013525e859cb6cbfd9bf2311eb825771d8b4f0aa",
+     "title": "Induction Cooktop",
+     "url": "https://wiki.opensourceecology.org/wiki/Induction_Cooktop"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links wiring detail, SH4 dimensions and parts, and geometry, fan hole and wiring slides."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2eb9d816fa",
+   "sources": [
+    {
+     "quote": "Cutout size (WxD) : 22.05' 'x 19.29''",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cooktop cutout is 22.05 by 19.29 (width by depth)."
+  },
+  {
+   "field": "parts",
+   "id": "s-024a763561",
+   "sources": [
+    {
+     "quote": "Make sure Cooktop specifies Amps and gauge - 10ga 30A.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cooktop must specify amps and gauge, 10 ga at 30A."
+  },
+  {
+   "field": "joints",
+   "id": "s-b7339eeebf",
+   "sources": [
+    {
+     "quote": "1 Induction cooktop, 30A 240 V 10/3",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cooktop is one 30A 240V 10/3 circuit."
+  },
+  {
+   "field": "joints",
+   "id": "s-488a365317",
+   "sources": [
+    {
+     "quote": "Note that cooktops use 240 or 240/120, so you can use same 4 prong plug, no neutral wire in 240 case. Run 10/3 for robustness.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Cooktops use 240 or 240/120, so one 4-prong plug works with 10/3 run for robustness."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6a6a89d695",
+   "sources": [
+    {
+     "quote": "Induction cooktop box -26” from left wall to center",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The induction junction box is 26 inches from the left wall to its center."
+  },
+  {
+   "field": "sequence",
+   "id": "s-01e563321b",
+   "sources": [
+    {
+     "quote": "If we prep the cooktop with wire pigtail, then we plug right in after we install the cabinets.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "With a wire pigtail on the cooktop, it plugs in right after the cabinets are installed."
+  },
+  {
+   "field": "joints",
+   "id": "s-d8ba2b7e51",
+   "sources": [
+    {
+     "quote": "78’ 10/3 to subpanel",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 10/3 run to the subpanel is 78 feet."
+  },
+  {
+   "field": "joints",
+   "id": "s-a90bc37a7a",
+   "sources": [
+    {
+     "quote": "Wire length: to Light Channel Wiring Point - 60’+19’=79’.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wire length to the light channel wiring point is 60 plus 19 feet, 79 feet."
+  },
+  {
+   "field": "materials",
+   "id": "s-bba22be23c",
+   "sources": [
+    {
+     "quote": "Ecotouch 24\" - burner - 240V - 7 kW - 30A at 240",
+     "sha256": "738dee77271a2f5f2324200f013525e859cb6cbfd9bf2311eb825771d8b4f0aa",
+     "title": "Induction Cooktop",
+     "url": "https://wiki.opensourceecology.org/wiki/Induction_Cooktop"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cooktop sources list a 24 inch Ecotouch burner at 240V, 7 kW."
+  }
+ ],
+ "title": "Induction Cooktop",
+ "updated": "2026-12-20T21:02:19+00:00"
+}

@@ -1,0 +1,160 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-215",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-75de7f0da6"
+   ],
+   "field": "sequence",
+   "id": "q-b428bb2e4f",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The sources say we should be able to pair everything on the bench, label it, and then install. Have you done that, and does it work?",
+   "state": "open",
+   "why": "The Build 4 slide says should be able, not that it was done."
+  },
+  {
+   "about": [
+    "s-63431f72d4"
+   ],
+   "field": "function",
+   "id": "q-4dea75d812",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What can be done about all lights coming on after a power outage?",
+   "state": "open",
+   "why": "No fix is recorded."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-343855462c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the Load side of kinetic switch controller reading of 60V AC in the off position, and is it a problem?",
+   "state": "open",
+   "why": "The build notes record the reading with no explanation."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-e2629d5f2f",
+   "sources": [
+    {
+     "quote": "Wireless/kinetic control device. Scope: Defines kinetic switch placement, mounting, user interaction, and pairing/control interface. Boundary: excludes receiver/load equipment and general branch wiring.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wireless/kinetic control device. Scope: Defines kinetic switch placement, mounting, user interaction, and pairing/control interface. Boundary: excludes receiver/load equipment and general branch wiring."
+  },
+  {
+   "field": "best_source",
+   "id": "s-25e2995b7b",
+   "sources": [
+    {
+     "quote": "*How to pair - [",
+     "sha256": "41491161144ffb468b718cc61b26ab70831d832bb944f6a0237fd910ae7673e6",
+     "title": "Kinetic Switches",
+     "url": "https://wiki.opensourceecology.org/wiki/Kinetic_Switches"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Kinetic Switches wiki page links an instructions slide in Build 7 and a how to pair slide in Build 4."
+  },
+  {
+   "field": "sequence",
+   "id": "s-75de7f0da6",
+   "sources": [
+    {
+     "quote": "Connect receiver to power\nPress and hold button on receiver for 3 seconds to pair.\nPress the switch. That’s it.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "To pair, connect the receiver to power, hold its button for 3 seconds, then press the switch."
+  },
+  {
+   "field": "sequence",
+   "id": "s-d0bf82b737",
+   "sources": [
+    {
+     "quote": "To erase programming, hold down receiver until light on the receiver flashes 3 times.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "To erase programming, hold down the receiver until its light flashes 3 times."
+  },
+  {
+   "field": "function",
+   "id": "s-b368b8217a",
+   "sources": [
+    {
+     "quote": "there is no reason why the same switch could not be paired to as many other receivers as we like.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "One switch can be paired to several receivers, and several switches to one receiver."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-63431f72d4",
+   "sources": [
+    {
+     "quote": "The only issue is - when power goes out, all lights will go on when power resets.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "When power goes out, all lights come on when power resets."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-3309fb2fdf",
+   "sources": [
+    {
+     "quote": "2 Way Controller - was not compatible with former purchased single controllers. On a different frequency regime.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 2-way controller was not compatible with the earlier single controllers because it is on a different frequency regime."
+  },
+  {
+   "field": "variants",
+   "id": "s-0bdf199d2b",
+   "sources": [
+    {
+     "quote": "Canopy light\nFront garage lights\nGarage light\nTerrace light",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Kinetic switches are used for the canopy, front garage, garage and terrace lights, among others."
+  }
+ ],
+ "title": "Kinetic Switches",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

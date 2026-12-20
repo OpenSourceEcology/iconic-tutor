@@ -1,0 +1,123 @@
+{
+ "family": "family:roof-membrane-and-edge",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-067",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-ff3cb0cdd0"
+   ],
+   "field": "dimensions",
+   "id": "q-2c0af8866c",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The deck says the CAD drip cap is wrong and should be 1.25 inches. Is 1.25 the number, and has the CAD been fixed?",
+   "state": "open",
+   "why": "Edge geometry is driven by it."
+  },
+  {
+   "about": [
+    "s-0b8e03f61d",
+    "s-49dd29d8c0"
+   ],
+   "field": "dimensions",
+   "id": "q-04e5d77858",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Does the termination bar still start 5 inches below the EPDM when insulation is 4 inches instead of 5?",
+   "state": "open",
+   "why": "The deck notes the drawing used 4 inches and the build used 5."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-0668b4baae",
+   "sources": [
+    {
+     "quote": "Roof-envelope detail. Scope: Defines the local roof-membrane geometry at a specific edge, penetration, transition, or termination condition. Boundary: excludes the entire roof membrane field and supporting roof structure.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof-envelope detail. Scope: Defines the local roof-membrane geometry at a specific edge, penetration, transition, or termination condition. Boundary: excludes the entire roof membrane field and supporting roof structure."
+  },
+  {
+   "field": "best_source",
+   "id": "s-afdea3b8b5",
+   "sources": [
+    {
+     "quote": "*EPDM detail with termination bar",
+     "sha256": "666055f92fccb5c290b9b7de6e0c22a17a096334fc3a05f318e312bd6a36dad9",
+     "title": "Membrane Detail",
+     "url": "https://wiki.opensourceecology.org/wiki/Membrane_Detail"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links three slides in the Part 1 build deck: drip cap detail, roof layers diagram, and EPDM detail with termination bar."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0b8e03f61d",
+   "sources": [
+    {
+     "quote": "Bottom line: Blocking for top band is 8”, band is 1x10, and termination bar starts at 5” below EPDM.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Final summary of the edge: blocking for the top band is 8 inches, band is 1x10, termination bar starts 5 inches below the EPDM."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a1ee2b3526",
+   "sources": [
+    {
+     "quote": "Why is termination bar lower on the front? Because blocking for top band goes above it. Otherwise, keep termination bar as close to top as possible so no EPDM is exposed.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Front termination bar is lower than the side bar because the blocking for the top band goes above it."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-49dd29d8c0",
+   "sources": [
+    {
+     "quote": "Note insulation is 4”. We have 5”. We can lower the top band to keep same proportionality.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Insulation in the detail drawing is 4 inches but the house has 5 inches, so the top band can be lowered."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-ff3cb0cdd0",
+   "sources": [
+    {
+     "quote": "Drip cap is 1.25”. Need to correct the CAD.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Drip cap is 1.25 inches in the real build and the CAD is wrong."
+  }
+ ],
+ "title": "Roof Membrane Detail",
+ "updated": "2026-12-20T21:02:07+00:00"
+}

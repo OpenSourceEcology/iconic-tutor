@@ -1,0 +1,194 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "ICHL-037",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-53166cfe9a",
+    "s-192aa40638",
+    "s-712972c00e"
+   ],
+   "field": "sequence",
+   "id": "q-f878b50de7",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The deck says 5 minutes per module finishes the interior in 2.5 hours, and elsewhere says 40 modules at 5 minutes plus 5 minutes interconnection. Is the module count 33 or 40, and what is the real install time?",
+   "state": "open",
+   "why": "The time target and module list depend on it."
+  },
+  {
+   "about": [
+    "s-d5ebffb1e1"
+   ],
+   "field": "dimensions",
+   "id": "q-0d5b5fbbb3",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The main drain location is given from the foundation cheatsheet and refers to SH2 plumbing. Does it still apply to the current house?",
+   "state": "open",
+   "why": "It may be from an older Seed Eco-Home."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c4eff0bcef",
+   "sources": [
+    {
+     "quote": "Utility-system collection / coordination object. Scope: Defines interior utility subsystems and their spatial/service relationships within the house. Boundary: excludes site utility networks and unrelated architectural finishes.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Utility-system collection / coordination object. Scope: Defines interior utility subsystems and their spatial/service relationships within the house. Boundary: excludes site utility networks and unrelated architectural finishes."
+  },
+  {
+   "field": "best_source",
+   "id": "s-8ef4a374f3",
+   "sources": [
+    {
+     "quote": "Main index for electrical, water, plumbing",
+     "sha256": "649a6225c9bad854645c6298830c2a28c1e7624efeac86bffb52ad93ebcc437b",
+     "title": "Interior Utility Systems",
+     "url": "https://wiki.opensourceecology.org/wiki/Interior_Utility_Systems"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Interior Utility Systems page links one main index for electrical, water and plumbing."
+  },
+  {
+   "field": "sequence",
+   "id": "s-53166cfe9a",
+   "sources": [
+    {
+     "quote": "5 minutes per module goal - whole interior both floors done in 2.5 hours! With a team of 3 (2 carriers + 1 installer)",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The goal is 5 minutes per interior module, with the whole interior of both floors done in 2.5 hours by a team of 3."
+  },
+  {
+   "field": "sequence",
+   "id": "s-192aa40638",
+   "sources": [
+    {
+     "quote": "Data collection - is a 5 minute install time, 5 minute interconnection time achieved? This means 200 minutes + 200 minutes -  under 1 day for installing 40 modules",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another line expects 5 minutes of install plus 5 minutes of interconnection, 200 minutes each for 40 modules."
+  },
+  {
+   "field": "parts",
+   "id": "s-712972c00e",
+   "sources": [
+    {
+     "quote": "About 33. Number of parts: 12 per module, 16 for door module.with 4 verticals.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The interior wall jig makes about 33 modules with 12 parts each, 16 for the door module."
+  },
+  {
+   "field": "tools",
+   "id": "s-3d3f8cc43a",
+   "sources": [
+    {
+     "quote": "Cordless circular saw\nCordless drill, 1.5” deck screws\nCompressor\nFraming gun with 3.5” nails",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The interior module tool list includes a cordless circular saw, cordless drill, compressor and a framing gun with 3.5 inch nails."
+  },
+  {
+   "field": "checks",
+   "id": "s-7ef2a0151a",
+   "sources": [
+    {
+     "quote": "If beadboard lines are off, they can’t be off too bad, such as ½”",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Beadboard lines may be slightly off but not by much, such as half an inch."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-9c0c18b438",
+   "sources": [
+    {
+     "quote": "Misfit - parts not lining up, connection couldn’t be made",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The listed interior build problems are incorrect CAD, missing parts such as blocking, and parts that misfit."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-6f143e4e6b",
+   "sources": [
+    {
+     "quote": "Prevention: verify CAD to LOD 500",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Misfit is prevented by verifying the CAD to LOD 500."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-d5ebffb1e1",
+   "sources": [
+    {
+     "quote": "main drain is 72.5 from foundation or 67” from  wall - and 23” from West wall.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main drain is 72.5 from the foundation or 67 inches from the wall, and 23 inches from the west wall."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e814187477",
+   "sources": [
+    {
+     "quote": "Water blocking in Water file or Plumbing file",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior build files are organized as water, plumbing and electrical, with water blocking in the water or plumbing file."
+  }
+ ],
+ "title": "Interior Utility Systems",
+ "updated": "2026-12-20T21:02:06+00:00"
+}

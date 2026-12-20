@@ -1,0 +1,118 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-268",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "variants",
+   "id": "q-1cbd1a00e3",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which roof joist system do we document for new builds: 2x12 joists with tapers, I-joists or trusses?",
+   "state": "open",
+   "why": "The roof page lists three systems across different Seed Eco-Home builds."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-aad3eac2b0",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the joist span, bearing length and wall interface for the 2x12 roof joists?",
+   "state": "open",
+   "why": "The sources give spacing and the OSB tie but not the joist span or bearing."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-d3a1e6cceb",
+   "sources": [
+    {
+     "quote": "Structural roof component family. Scope: Defines roof-joist size/spacing/orientation, bearing, blocking/openings, and wall interfaces. Boundary: excludes roof sheathing/membrane and finish ceiling.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural roof component family. Scope: Defines roof-joist size/spacing/orientation, bearing, blocking/openings, and wall interfaces. Boundary: excludes roof sheathing/membrane and finish ceiling."
+  },
+  {
+   "field": "variants",
+   "id": "s-2c75d5093c",
+   "sources": [
+    {
+     "quote": "SH2-4 for 2x12 joist roof with tapers",
+     "sha256": "9a45289b74767786d90f3e7677ca4e0054e3968a07a78f0240a4a24b9fdbcff5",
+     "title": "11 Roof",
+     "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
+    }
+   ],
+   "status": "sourced",
+   "text": "Seed Eco-Home 2 to 4 use a 2x12 joist roof with tapers."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-e0a3c13a2f",
+   "sources": [
+    {
+     "quote": "Trellis starts right at header of windows for solid connection. Elsewhere, we have 16” OC joists.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof joists are at 16 inch on center, except at the trellis near the window headers."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-66793321f9",
+   "sources": [
+    {
+     "quote": "Top OSB binds Roof Joists to tapered Roof Box",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top OSB strip binds the roof joists to the tapered roof box."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-296d0e3fa0",
+   "sources": [
+    {
+     "quote": "Top 12” of 2nd floor OSB connects to roof joists.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top 12 inches of the 2nd floor OSB connects to the roof joists."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0d80af04a9",
+   "sources": [
+    {
+     "quote": "Critical dimension to bind all of roof to second story: 2.5” of the bottom of the top OSB strip connects to the joist box.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bottom 2.5 inches of the top OSB strip connects to the joist box; this is the critical dimension tying the roof to the second story."
+  }
+ ],
+ "title": "Roof Joists",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

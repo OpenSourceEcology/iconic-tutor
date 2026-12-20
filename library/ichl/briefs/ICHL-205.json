@@ -1,0 +1,163 @@
+{
+ "family": "family:flooring",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-205",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-251e772d8c",
+    "s-ec9a63b9ab"
+   ],
+   "field": "dimensions",
+   "id": "q-7e0ee1499a",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "CAD shows the top tread at 10-3/4 inch, but another slide says the exposed face is always 10 inch. Which is built?",
+   "state": "open",
+   "why": "The top landing nosing and subfloor cut depend on it."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-8d50e63e50",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the transition strip product at the last step, and how is it fastened to the tread cutout?",
+   "state": "open",
+   "why": "The slide only says a strip is used."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-f92e145fa7",
+   "sources": [
+    {
+     "quote": "Flooring transition component. Scope: Defines stair transition strip profile, location, anchorage, and joint between adjacent floor/door/stair finish conditions. Boundary: excludes the finish-floor fields and underlying structural floor.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flooring transition component. Scope: Defines stair transition strip profile, location, anchorage, and joint between adjacent floor/door/stair finish conditions. Boundary: excludes the finish-floor fields and underlying structural floor."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a0a9a4e986",
+   "sources": [
+    {
+     "quote": "Stairway transition strip",
+     "sha256": "d0b3cc2a5fe267b82811740603b7e78543ebc1bcb52342027bf7886cc797fd32",
+     "title": "Stair Transition Strip",
+     "url": "https://wiki.opensourceecology.org/wiki/Stair_Transition_Strip"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the Build 8 slide titled Stairway transition strip."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7fbf44df19",
+   "sources": [
+    {
+     "quote": "Nosing cantilever is 1-¼”, with 2 riser spacers at 1.5”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Nosing cantilever is 1-1/4 inch, with 2 riser spacers at 1.5 inch."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-a4af187e0c",
+   "sources": [
+    {
+     "quote": "The top nosing must end at mid-joist of top landing, no longer. Otherwise subfloor would not be supported on joist.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top nosing must end at mid-joist of the top landing, no longer, or the subfloor would not be supported on the joist."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-9aa13676ea",
+   "sources": [
+    {
+     "quote": "Subfloor is cut back ¾” from face of joist",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The subfloor is cut back 3/4 inch from the face of the joist."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ac624ff3d1",
+   "sources": [
+    {
+     "quote": "Nosing cut is 3.5” long",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The nosing cut is 3.5 inches long."
+  },
+  {
+   "field": "parts",
+   "id": "s-c92c0dde92",
+   "sources": [
+    {
+     "quote": "Transition strip is used between flooring and and very last step. Last step is a cutoout of the same tread material.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A transition strip joins the flooring to the very last step, which is a cutout of the same tread material."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-251e772d8c",
+   "sources": [
+    {
+     "quote": "CAD shows top stringer tread at 10-¾”, and all others at 10”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "CAD shows the top stringer tread at 10-3/4 inch and all others at 10 inch."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ec9a63b9ab",
+   "sources": [
+    {
+     "quote": "Thee exposed face (not hidden by nosing) is always 10”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The exposed tread face not hidden by the nosing is always 10 inch."
+  }
+ ],
+ "title": "Stair Transition Strip",
+ "updated": "2026-12-20T21:02:17+00:00"
+}

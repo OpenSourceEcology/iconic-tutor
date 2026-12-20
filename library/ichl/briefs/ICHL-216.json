@@ -1,0 +1,121 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-216",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-4584d6e622",
+    "s-2b10eb5ac5"
+   ],
+   "field": "neighbors",
+   "id": "q-a284bf6ebc",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide puts the receiver in each light box, including 16 ci boxes, but a later note puts the remote in the upstream box for heavy fixtures. Where do receivers go now?",
+   "state": "open",
+   "why": "Build 4 and Build 7 disagree on receiver placement."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-5f7eeec8f4",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Which receiver model do we use, and how does it wire and mount in the box?",
+   "state": "open",
+   "why": "The slides give box sizes but not the part."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-bd9f787f44",
+   "sources": [
+    {
+     "quote": "Lighting/control receiver device. Scope: Defines receiver equipment that accepts kinetic-switch commands and controls a load, including mounting and electrical terminals. Boundary: excludes the kinetic switch itself and the controlled fixture beyond its connection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Lighting/control receiver device. Scope: Defines receiver equipment that accepts kinetic-switch commands and controls a load, including mounting and electrical terminals. Boundary: excludes the kinetic switch itself and the controlled fixture beyond its connection."
+  },
+  {
+   "field": "parts",
+   "id": "s-28f9922142",
+   "sources": [
+    {
+     "quote": "Round box - has receiver for light switch. 16 ci, with clamps.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The kitchen light is a round 16 ci box with clamps that holds the receiver for the light switch."
+  },
+  {
+   "field": "parts",
+   "id": "s-55104e7a9f",
+   "sources": [
+    {
+     "quote": "Double box for 32.5 ci ( 2 light receivers + 4 downstream feeds (bath 1+2 vanity + top lights) for 10 wire total). Use 34 ci double box with blank cover plate.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "One box layout is a 34 ci double box with a blank cover plate holding 2 light receivers and 4 downstream feeds."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-4584d6e622",
+   "sources": [
+    {
+     "quote": "place receiver right in light box for transparency. Requires 16 ci.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Put the receiver right in the light box for transparency; this requires 16 ci."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-2b10eb5ac5",
+   "sources": [
+    {
+     "quote": "Heavy light  fixture box would require 16 ci if it had the remote inside. Thus, place remote in upstream box.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A heavy light fixture box would need 16 ci with the remote inside, so place the remote in the upstream box."
+  },
+  {
+   "field": "parts",
+   "id": "s-608722d719",
+   "sources": [
+    {
+     "quote": "Need to use 1.5” flat box for outside lights - receiver doesn’t fit inside",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Outside lights need a 1.5 inch flat box because the receiver does not fit inside."
+  }
+ ],
+ "title": "Kinetic Switch Receivers",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

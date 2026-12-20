@@ -1,0 +1,106 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-276",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-4a04fc0354",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the header lumber size and exact span over the garage door, and what bearing does it have on each side?",
+   "state": "open",
+   "why": "The slides show 19 feet 1 inch but do not give the lumber or bearing."
+  },
+  {
+   "about": [
+    "s-020b9307fa"
+   ],
+   "field": "dimensions",
+   "id": "q-1d9e878843",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "A slide notes the header length 'looks like shorter than 19 feet 1 inch'. Is 19 feet 1 inch right for the garage header?",
+   "state": "open",
+   "why": "The slide itself doubts the number."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-7d92e8dba0",
+   "sources": [
+    {
+     "quote": "Structural opening component. Scope: Defines load-bearing header spanning the garage-door opening, including bearing and framing connections. Boundary: excludes garage door/track and surrounding wall finish.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural opening component. Scope: Defines load-bearing header spanning the garage-door opening, including bearing and framing connections. Boundary: excludes garage door/track and surrounding wall finish."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b98ab91af6",
+   "sources": [
+    {
+     "quote": "Garage Header or wall connected to house from which garage roof hangs",
+     "sha256": "277f1ee7e3c06f751751c71c345f6c36d55b0b6149b45cfe0ebe65fc82595199",
+     "title": "Garage Framing",
+     "url": "https://wiki.opensourceecology.org/wiki/Garage_Framing"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Garage Framing page lists a slide on the garage header, or wall connected to the house from which the garage roof hangs."
+  },
+  {
+   "field": "joints",
+   "id": "s-16be761635",
+   "sources": [
+    {
+     "quote": "Header should be 3” pattern",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage header is nailed in a 3 inch pattern."
+  },
+  {
+   "field": "parts",
+   "id": "s-891069b3b4",
+   "sources": [
+    {
+     "quote": "Triple Stud\nTop is all header",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The garage front has a triple stud with the top all header."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-020b9307fa",
+   "sources": [
+    {
+     "quote": "This dimension is 20’ minus 2x our framing\n19’1”",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "A garage header slide gives 20 feet minus twice the framing, labelled 19 feet 1 inch."
+  }
+ ],
+ "title": "Garage Door Header",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

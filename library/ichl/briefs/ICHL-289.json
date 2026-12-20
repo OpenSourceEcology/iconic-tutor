@@ -1,0 +1,80 @@
+{
+ "family": "family:roof-membrane-and-edge",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-289",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-21df0ed349",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How do you patch a hole in the EPDM: patch size, cleaner, adhesive, and how you test it holds?",
+   "state": "open",
+   "why": "No deck gives a patch procedure or acceptance check."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-287ebd9e3e",
+   "sources": [
+    {
+     "quote": "Roof repair process. Scope: Defines localized EPDM/membrane patch preparation, patch geometry, adhesion/sealing, and acceptance criteria. Boundary: excludes full membrane installation and structural roof repair.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Roof repair process. Scope: Defines localized EPDM/membrane patch preparation, patch geometry, adhesion/sealing, and acceptance criteria. Boundary: excludes full membrane installation and structural roof repair."
+  },
+  {
+   "field": "sequence",
+   "id": "s-2aebef4016",
+   "sources": [
+    {
+     "quote": "Fix any Roofing Membrane punctures",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Punctures in the roof membrane are fixed before gravel is spread."
+  },
+  {
+   "field": "joints",
+   "id": "s-51effd5cb0",
+   "sources": [
+    {
+     "quote": "Caulk 2. EPDM caulk the band-EPDM junction on sides and back. Because we punctured the EPDM with the trim band.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Punctures from the trim band are sealed with EPDM caulk."
+  },
+  {
+   "field": "joints",
+   "id": "s-0bd293b098",
+   "sources": [
+    {
+     "quote": "Water stop will go over area punctured with temporary termination bar.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The water stop goes over the area punctured by the temporary termination bar."
+  }
+ ],
+ "title": "Roof Membrane Repair",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

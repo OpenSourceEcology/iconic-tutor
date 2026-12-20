@@ -1,0 +1,231 @@
+{
+ "family": "family:water-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-111",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e736683518",
+    "s-4d34a328e8"
+   ],
+   "field": "parts",
+   "id": "q-8f8208484c",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The Build 4 deck says 11 PEX assemblies, and the Build 7 utility wall deck says build 8 PEX preassemblies. Which count is right for the current house?",
+   "state": "open",
+   "why": "The parts list and cheat sheet count depend on it."
+  },
+  {
+   "about": [
+    "s-cf71d50233"
+   ],
+   "field": "best_source",
+   "id": "q-aca6f7cb3d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The wiki says the water finish CAD is the SH2 model and was not updated for SH4. Is that still true?",
+   "state": "open",
+   "why": "Tells us whether to trust the CAD for dimensions."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-dfea042659",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Build 3 says water lines are at a specific height from the base plate but never gives it. What is that height for each line?",
+   "state": "open",
+   "why": "The blocking and holes need a number."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-61c1cd87fc",
+   "sources": [
+    {
+     "quote": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing."
+  },
+  {
+   "field": "best_source",
+   "id": "s-202565c623",
+   "sources": [
+    {
+     "quote": "Rough water cheatsheet",
+     "sha256": "3e64c9faf4657da2967a80b9c00e7617942aa71d9bee58eddcf09a1a69f6ba0f",
+     "title": "28 Rough Water",
+     "url": "https://wiki.opensourceecology.org/wiki/28_Rough_Water"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists a Rough water cheatsheet in the Build 7 utility wall deck."
+  },
+  {
+   "field": "best_source",
+   "id": "s-cf71d50233",
+   "sources": [
+    {
+     "quote": "Water Finish - SH4 - [[Seed_Eco-Home_4_3D_CAD#Master_Files]]. Same as SH2, not updated.",
+     "sha256": "3e64c9faf4657da2967a80b9c00e7617942aa71d9bee58eddcf09a1a69f6ba0f",
+     "title": "28 Rough Water",
+     "url": "https://wiki.opensourceecology.org/wiki/28_Rough_Water"
+    }
+   ],
+   "status": "sourced",
+   "text": "The CAD for the water finish is the SH2 model and was not updated for SH4."
+  },
+  {
+   "field": "parts",
+   "id": "s-e736683518",
+   "sources": [
+    {
+     "quote": "There are only 11 PEX Assemblies WIth 34 Pipes in the Entire Water System",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The whole water system is 11 PEX assemblies with 34 pipes."
+  },
+  {
+   "field": "parts",
+   "id": "s-4d34a328e8",
+   "sources": [
+    {
+     "quote": "Build 8 PEX Preassemblies",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The utility wall build calls for 8 PEX preassemblies."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-ebcc4658b5",
+   "sources": [
+    {
+     "quote": "Use template for bottom - with water-plumbing-water at 3-6-9 inches from left stud.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water and drain holes are marked 3-6-9 inches from the left stud, using a template."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f46077c6e5",
+   "sources": [
+    {
+     "quote": "2x6 blocking catches 1.5” of top BB, 4” bottom\nWater hole 1” up on blocking",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water holes are drilled 1 inch up on the 2x6 blocking."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1f37f869b1",
+   "sources": [
+    {
+     "quote": "Run hot water outlet line from on-demand heater - 38” f right wall at 68” high.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The on-demand heater hot outlet line is 38 inches from the right wall at 68 inches high."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1553b9739e",
+   "sources": [
+    {
+     "quote": "Drill 2” hole for water - giving us about ½” tolerance each way.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 2 inch water hole gives about 1/2 inch of tolerance each way."
+  },
+  {
+   "field": "sequence",
+   "id": "s-a6d92c61dd",
+   "sources": [
+    {
+     "quote": "Take off beadboard. Drill beadboard using 1.5” hole. Reinstall the actual piping and use the Suspensulator clamp on the blocking to hold tubing in place.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water lines through blocking are pulled out through the beadboard hole, then the real piping is reinstalled with a Suspensulator clamp on the blocking."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-291792fa5c",
+   "sources": [
+    {
+     "quote": "Water lines take a little more effort - they must be loose at the back so they can be pulled out - but we must make sure not to lose them.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water lines must be loose at the back so they can be pulled out, and must not be lost inside the wall."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-bd6a6f58f1",
+   "sources": [
+    {
+     "quote": "Use cap + 1” hole to prevent losing line",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A cap and a 1 inch hole prevent losing the line."
+  },
+  {
+   "field": "function",
+   "id": "s-19a27f5ccc",
+   "sources": [
+    {
+     "quote": "Lines are at a specific height from base plate",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Water supply runs through wall blocking at a specific height from the base plate."
+  }
+ ],
+ "title": "Rough Water",
+ "updated": "2026-12-20T21:02:11+00:00"
+}

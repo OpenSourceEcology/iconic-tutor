@@ -1,0 +1,107 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-272",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-18c1a1844e",
+    "s-1071581850"
+   ],
+   "field": "joints",
+   "id": "q-6c66a7ee40",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The sheathing schedule is given as double row every 6 inches and also as 6/12. What are the edge and field spacings for the exterior OSB?",
+   "state": "open",
+   "why": "They read differently and affect fastener counts."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-6f6012a40e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the OSB band height and joint locations at the top and bottom of the walls?",
+   "state": "open",
+   "why": "The sources give nailing tie-ins but not band geometry."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-c0a287861a",
+   "sources": [
+    {
+     "quote": "Exterior structural sheathing / band layer. Scope: Defines OSB/sheathing coverage and band geometry on exterior framing, including joints, fastening, and opening boundaries. Boundary: excludes housewrap, siding, and framing members.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior structural sheathing / band layer. Scope: Defines OSB/sheathing coverage and band geometry on exterior framing, including joints, fastening, and opening boundaries. Boundary: excludes housewrap, siding, and framing members."
+  },
+  {
+   "field": "joints",
+   "id": "s-18c1a1844e",
+   "sources": [
+    {
+     "quote": "Exterior OSB - to framing - double row every 6”",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior OSB is nailed to the framing in a double row every 6 inches."
+  },
+  {
+   "field": "joints",
+   "id": "s-1071581850",
+   "sources": [
+    {
+     "quote": "Schedules - 6/12 for sheathing (floor, exterior, roof);",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The general schedule for floor, exterior and roof sheathing is 6/12."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b91044978b",
+   "sources": [
+    {
+     "quote": "Top 12” of 2nd fl OSB connects to roof joists.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The top 12 inches of the 2nd floor OSB connects to the roof joists."
+  },
+  {
+   "field": "sequence",
+   "id": "s-58fa5c4924",
+   "sources": [
+    {
+     "quote": "Post-OSB - tape seams. Always a good idea.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the OSB is on, the seams are taped, then the house wrap goes on with a cap nailer."
+  }
+ ],
+ "title": "Exterior Sheathing / OSB Band",
+ "updated": "2026-12-20T21:02:20+00:00"
+}

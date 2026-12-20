@@ -1,0 +1,247 @@
+{
+ "family": "family:doors-and-glazing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-081",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-21c7e94e67"
+   ],
+   "field": "dimensions",
+   "id": "q-948edb0d77",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the 5-1/4 inch number on the deck door flashing, and what is it measured from?",
+   "state": "open",
+   "why": "The slide gives the number with no reference face."
+  },
+  {
+   "about": [
+    "s-926d478a34"
+   ],
+   "field": "variants",
+   "id": "q-6b75405a4d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The French door slide shows both SH2 and SH4 door dimensions. Which one do we build now, and does the flex pan apply to both?",
+   "state": "open",
+   "why": "The SH2 note leaves out the flex pan."
+  },
+  {
+   "about": [
+    "s-88ab372569",
+    "s-2dce7d6236"
+   ],
+   "field": "sequence",
+   "id": "q-36b68dfae8",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the Vycor then Future Flash pan sequence for the French door still how you do it, or did the deck door sequence replace it?",
+   "state": "open",
+   "why": "Two slide sets describe the flashing differently."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-156c5de1b1",
+   "sources": [
+    {
+     "quote": "Opening assembly. Scope: Defines exterior door unit geometry, frame, rough-opening relationship, anchorage, operation clearance, and weather-sealing interfaces. Boundary: excludes wall framing, surrounding trim/siding, and lock/access-control hardware unless explicitly bundled. Registry flag: Same canonical target also appears at ICHL-178. Confirm whether these are intentionally separate workflow/context occurrences or one object referenced from multiple steps.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Opening assembly. Scope: Defines exterior door unit geometry, frame, rough-opening relationship, anchorage, operation clearance, and weather-sealing interfaces. Boundary: excludes wall framing, surrounding trim/siding, and lock/access-control hardware unless explicitly bundled. Registry flag: Same canonical target also appears at ICHL-178. Confirm whether these are intentionally separate workflow/context occurrences or one object referenced from multiple steps."
+  },
+  {
+   "field": "best_source",
+   "id": "s-e0d563fe02",
+   "sources": [
+    {
+     "quote": "*Terrace door rough-in",
+     "sha256": "3a7f7be70355c11aebfeb933eeb417f3cb805fe70a2061c6ee7dde166e048b00",
+     "title": "8 Exterior Doors",
+     "url": "https://wiki.opensourceecology.org/wiki/8_Exterior_Doors"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to the SEH 4 build doc for the terrace door rough-in, the second floor exterior door detail and the French door install."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7e51b561c1",
+   "sources": [
+    {
+     "quote": "*French door install",
+     "sha256": "3a7f7be70355c11aebfeb933eeb417f3cb805fe70a2061c6ee7dde166e048b00",
+     "title": "8 Exterior Doors",
+     "url": "https://wiki.opensourceecology.org/wiki/8_Exterior_Doors"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists a French door install slide set."
+  },
+  {
+   "field": "sequence",
+   "id": "s-4ec10fafd7",
+   "sources": [
+    {
+     "quote": "Cut off sill plate.\nFlash bottom - vert, fold down. 6” to side\nCaulk + flashing corner",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Deck door order: cut off the sill plate, flash the bottom, fold the flashing down and run it 6 inches to each side, then caulk and set a flashing corner."
+  },
+  {
+   "field": "sequence",
+   "id": "s-ba7bebfa95",
+   "sources": [
+    {
+     "quote": "Caulk and install door\nBottom kick board under sill\nDo drip cap\nCaulk around door\nInstall trim\nInstall J-Chan",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Deck door order after flashing: caulk and install the door, kick board under the sill, drip cap, caulk around the door, trim, then J-channel."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-21c7e94e67",
+   "sources": [
+    {
+     "quote": "Magic number is 4.5+¾”=5-¼”",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The deck door sill flashing uses a 'magic number' of 4.5 + 3/4 = 5-1/4 inches."
+  },
+  {
+   "field": "sequence",
+   "id": "s-88ab372569",
+   "sources": [
+    {
+     "quote": "Do Vycor on sill for the width of door, and go 6” up the sides.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "For the French door, Vycor goes on the sill for the width of the door and 6 inches up the sides."
+  },
+  {
+   "field": "sequence",
+   "id": "s-2dce7d6236",
+   "sources": [
+    {
+     "quote": "Next is flexible flashing pan - Future Flash - ¾” behind door sill.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A flexible flashing pan (Future Flash) sits 3/4 inch behind the door sill."
+  },
+  {
+   "field": "sequence",
+   "id": "s-ceb8b5af4a",
+   "sources": [
+    {
+     "quote": "Use flashing corners on top when installing door.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Flashing corners go on top when the door is installed."
+  },
+  {
+   "field": "why",
+   "id": "s-c2fe471b73",
+   "sources": [
+    {
+     "quote": "Finish with top flashing. But only if you have a nailing fin. We don’t - we have a canopy.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Top flashing is skipped because the door has no nailing fin; the house has a canopy."
+  },
+  {
+   "field": "materials",
+   "id": "s-1017cc47e8",
+   "sources": [
+    {
+     "quote": "Vycor is $1/ft\nFuture Flash is 62 cents/ft for 9”",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vycor is about $1 per foot and Future Flash is 62 cents per foot for 9 inch."
+  },
+  {
+   "field": "materials",
+   "id": "s-2b3f7e66f2",
+   "sources": [
+    {
+     "quote": "Plain door, Menards.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The French door is a plain door from Menards."
+  },
+  {
+   "field": "checks",
+   "id": "s-195baf2de2",
+   "sources": [
+    {
+     "quote": "Plumb (2 dir) and level and not twisted.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The installed door must be plumb in two directions, level and not twisted; a string test checks twist."
+  },
+  {
+   "field": "variants",
+   "id": "s-926d478a34",
+   "sources": [
+    {
+     "quote": "SH2 door dimensions. SH2 install-note flex pan is not shown. SH4 Door Dimensions.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The slide shows door dimensions for both SH2 and SH4, and the SH2 note omits the flex pan."
+  }
+ ],
+ "title": "Exterior Doors",
+ "updated": "2026-12-20T21:02:08+00:00"
+}

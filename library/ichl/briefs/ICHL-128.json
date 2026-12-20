@@ -1,0 +1,162 @@
+{
+ "family": "family:bath-fixtures-and-accessories",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-128",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-ff24bd252b"
+   ],
+   "field": "mistakes",
+   "id": "q-fb15301982",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The slide first says to use a rubber gasket under the tub basket, then concludes only the gasket between shoe and tub is needed. Is the shoe-to-tub gasket alone the rule?",
+   "state": "open",
+   "why": "The drain leak test depends on it."
+  },
+  {
+   "about": [],
+   "field": "what",
+   "id": "q-f9e8d4a81e",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The registry lists this tub-shower and ICHL-221 as one target. Is it one object with two process references?",
+   "state": "open",
+   "why": "Registry flag on both entries."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-2602aabc55",
+   "sources": [
+    {
+     "quote": "Bathroom fixture assembly. Scope: Defines tub/shower unit geometry, mounting, enclosure/drain/water interface locations, and surrounding finish clearances. Boundary: excludes upstream water distribution and downstream DWV beyond connection points. Registry flag: Same canonical target also appears at ICHL-221. Confirm whether rough-plumbing and fixture-installation contexts need separate objects or only separate process references.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bathroom fixture assembly. Scope: Defines tub/shower unit geometry, mounting, enclosure/drain/water interface locations, and surrounding finish clearances. Boundary: excludes upstream water distribution and downstream DWV beyond connection points. Registry flag: Same canonical target also appears at ICHL-221. Confirm whether rough-plumbing and fixture-installation contexts need separate objects or only separate process references."
+  },
+  {
+   "field": "best_source",
+   "id": "s-0ddbc0f470",
+   "sources": [
+    {
+     "quote": "*Leak proofing in outlet of tub [",
+     "sha256": "d20cc65a7e164a6be44955e3da181ea7102bda1c91b445feaca5c7835ab425eb",
+     "title": "29 Tub/Shower",
+     "url": "https://wiki.opensourceecology.org/wiki/29_Tub/Shower"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Tub/Shower wiki page links two build slide sections: install trim and water supply, and leak proofing the tub outlet."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c3934758d1",
+   "sources": [
+    {
+     "quote": "Tub is 75-¾” to flange.\n77-¼” with flange.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tub is 75-3/4 inch to the flange and 77-1/4 inch with the flange."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2c39ad5614",
+   "sources": [
+    {
+     "quote": "Tub 30” to edge, \n31.5” to flange.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The tub is 30 inch to its edge and 31.5 inch to the flange."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-6f864a541b",
+   "sources": [
+    {
+     "quote": "Tub spacer sticks out ½” beyond flange",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A tub spacer sticks out 1/2 inch beyond the flange."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c718f5ebad",
+   "sources": [
+    {
+     "quote": "80” from tub bottom to shower head locates dropears",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The shower head is located 80 inches from the tub bottom, which locates the dropears."
+  },
+  {
+   "field": "joints",
+   "id": "s-ff24bd252b",
+   "sources": [
+    {
+     "quote": "gasket between shoe and tub - only that is required.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The only seal required at the tub drain is a gasket between the drain shoe and the tub."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-130c9b1c55",
+   "sources": [
+    {
+     "quote": "Sealant will make gasket slide and slip out instead of compressing.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sealant used with the drain shoe gasket makes the gasket slide and slip out instead of compressing."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-da648c79e0",
+   "sources": [
+    {
+     "quote": "Thread tape between shoe and strainer (‘tub basket’)",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "If the bottom gasket leaks, thread tape between shoe and strainer seals the leak from the top."
+  }
+ ],
+ "title": "Tub Shower",
+ "updated": "2026-12-20T21:02:12+00:00"
+}

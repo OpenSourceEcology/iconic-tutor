@@ -1,0 +1,208 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-101",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-2599aed8b8",
+    "s-3f3491dbbe"
+   ],
+   "field": "function",
+   "id": "q-dde7ba09e9",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The wiki wants an automatic transfer switch with remote control and manual override, but the build decks use a hand-operated switch. Which do we build?",
+   "state": "open",
+   "why": "It sets the part, its control terminals and the cost."
+  },
+  {
+   "about": [
+    "s-372b82fb0b",
+    "s-fce6d871e4"
+   ],
+   "field": "joints",
+   "id": "q-2c8063e1b3",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide mounts the transfer switch with 2 inch screws and another with four 2.5 inch screws. Which is right?",
+   "state": "open",
+   "why": "The screw length goes on the parts list."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b32606bcea",
+   "sources": [
+    {
+     "quote": "Electrical switching equipment. Scope: Defines automatic source-transfer equipment, ratings, mounting, source/load terminals, and control interfaces. Boundary: excludes the generator/inverter sources and downstream panel beyond connection points.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical switching equipment. Scope: Defines automatic source-transfer equipment, ratings, mounting, source/load terminals, and control interfaces. Boundary: excludes the generator/inverter sources and downstream panel beyond connection points."
+  },
+  {
+   "field": "function",
+   "id": "s-2599aed8b8",
+   "sources": [
+    {
+     "quote": "For campus scale, transfer switching from photovoltaics should allow an automatic 100A transfer switch, switched via remote control with manual override.",
+     "sha256": "14b12c10504f0147d8f38fedcb57c9a7a76b03442fab8e78121ab3f86052d7b9",
+     "title": "Automatic Transfer Switch",
+     "url": "https://wiki.opensourceecology.org/wiki/Automatic_Transfer_Switch"
+    }
+   ],
+   "status": "sourced",
+   "text": "At campus scale the requirement is an automatic 100A transfer switch, remote controlled with manual override."
+  },
+  {
+   "field": "function",
+   "id": "s-b518807ed1",
+   "sources": [
+    {
+     "quote": "Feed with grid and local PV - 2 feeds in, with lockout",
+     "sha256": "14b12c10504f0147d8f38fedcb57c9a7a76b03442fab8e78121ab3f86052d7b9",
+     "title": "Automatic Transfer Switch",
+     "url": "https://wiki.opensourceecology.org/wiki/Automatic_Transfer_Switch"
+    }
+   ],
+   "status": "sourced",
+   "text": "It takes two feeds, grid and local PV, with a lockout."
+  },
+  {
+   "field": "function",
+   "id": "s-3f3491dbbe",
+   "sources": [
+    {
+     "quote": "Switch the transfer switch to the inverter side",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The build decks have the operator switch the transfer switch to the inverter side by hand."
+  },
+  {
+   "field": "function",
+   "id": "s-ff590c979d",
+   "sources": [
+    {
+     "quote": "Transfer Switch (TS): First disconnect for PV. Needs equipment ground. Can use ground rod at main breaker panel.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The transfer switch is the first disconnect for PV and needs an equipment ground, which can come from the main panel ground rod."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0d39dc4e73",
+   "sources": [
+    {
+     "quote": "2.5” hole for 2” knockout",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 2 inch knockout for the main feed gets a 2.5 inch hole."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-41782b9fc5",
+   "sources": [
+    {
+     "quote": "1-1/8” hole for 3/4” knockout - 6/2 to heater",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 3/4 inch knockout for the 6/2 heater wire gets a 1-1/8 inch hole."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b900df9b76",
+   "sources": [
+    {
+     "quote": "7/8” hole for 1/2” knockout to AC disconnect",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 1/2 inch knockout to the AC disconnect gets a 7/8 inch hole."
+  },
+  {
+   "field": "sequence",
+   "id": "s-b81aa8bc5b",
+   "sources": [
+    {
+     "quote": "Transfer switch added after interior painting.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The transfer switch is added after interior painting."
+  },
+  {
+   "field": "joints",
+   "id": "s-372b82fb0b",
+   "sources": [
+    {
+     "quote": "Mount transfer switch using 2” screws",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "One Build 6 slide mounts the transfer switch with 2 inch screws."
+  },
+  {
+   "field": "joints",
+   "id": "s-fce6d871e4",
+   "sources": [
+    {
+     "quote": "Mount the transfer switch on wall with [4] 2.5” screws",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another Build 6 slide mounts it with four 2.5 inch screws."
+  },
+  {
+   "field": "parts",
+   "id": "s-42d4256d06",
+   "sources": [
+    {
+     "quote": "Additional ground bus - grounds the TS",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "An additional ground bus grounds the transfer switch."
+  }
+ ],
+ "title": "Automatic Transfer Switch",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

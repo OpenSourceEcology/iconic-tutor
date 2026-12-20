@@ -1,0 +1,319 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-093",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-047c2b60a8",
+    "s-1cbff099c5",
+    "s-dec7749f1d"
+   ],
+   "field": "parts",
+   "id": "q-faa6bbc48d",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One instruction cuts 56 inches of 4/0 and 28 inches of 2/2/4; another uses 70 inches and 34 inches. Which lengths do we build?",
+   "state": "open",
+   "why": "The wire lengths in the parts list and cut list depend on it."
+  },
+  {
+   "about": [
+    "s-aba4c96efa",
+    "s-851a802129",
+    "s-dec7749f1d"
+   ],
+   "field": "dimensions",
+   "id": "q-f148fb98bd",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The main panel ground wire is 7.5 ft in one instruction, 6 ft 6 in in the cheat sheet, and a 5 ft roll in another. What length do we cut?",
+   "state": "open",
+   "why": "The ground wire needs one length on the bill of materials."
+  },
+  {
+   "about": [
+    "s-77a630aed9",
+    "s-387c9d4e40"
+   ],
+   "field": "parts",
+   "id": "q-cd0dea9552",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The on-demand heater is a 60A feed in Build 3, and a 70A breaker with 6/2 wire per the heater manual in Build 5. Which breaker and wire do we use?",
+   "state": "open",
+   "why": "The breaker is one of the three in the main panel."
+  },
+  {
+   "about": [
+    "s-afc99f81d3"
+   ],
+   "field": "parts",
+   "id": "q-cae2b3af36",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the Square D Homeline 200A outdoor panel the one we install, with a 100A main feeding the transfer switch?",
+   "state": "open",
+   "why": "Build 3 links it throughout, but no slide says it was chosen."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-3a54a1818d",
+   "sources": [
+    {
+     "quote": "Electrical service submodule. Scope: Defines the main service disconnect/breaker equipment, mounting, ratings, and connections within the power-center architecture. Boundary: excludes branch circuit protection downstream and upstream utility equipment.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical service submodule. Scope: Defines the main service disconnect/breaker equipment, mounting, ratings, and connections within the power-center architecture. Boundary: excludes branch circuit protection downstream and upstream utility equipment."
+  },
+  {
+   "field": "best_source",
+   "id": "s-cd446e8516",
+   "sources": [
+    {
+     "quote": "Main build instructions",
+     "sha256": "d7f901c07799a235aac94e1a876c065dff8d9a72a279f7f2e323391fb197646b",
+     "title": "Main Breaker Panel Submodule",
+     "url": "https://wiki.opensourceecology.org/wiki/Main_Breaker_Panel_Submodule"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Main Breaker Panel page links a Build 5 slide of main build instructions."
+  },
+  {
+   "field": "parts",
+   "id": "s-047c2b60a8",
+   "sources": [
+    {
+     "quote": "70” of 4/0-4/0-2/0 wire",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The service feed is 70 inches of 4/0-4/0-2/0 wire."
+  },
+  {
+   "field": "parts",
+   "id": "s-1cbff099c5",
+   "sources": [
+    {
+     "quote": "100A breaker with 34” of 2/2/4 Al going to transfer switch.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 100A breaker carries 34 inches of 2/2/4 aluminum to the transfer switch."
+  },
+  {
+   "field": "parts",
+   "id": "s-dec7749f1d",
+   "sources": [
+    {
+     "quote": "Preassemble main panel with 56” 4/0 , 28” 2/2/4 , and 5’ roll of 6 ga ground",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "An alternate instruction preassembles the panel with 56 inches of 4/0, 28 inches of 2/2/4 and a 5 ft roll of 6 ga ground."
+  },
+  {
+   "field": "parts",
+   "id": "s-afc99f81d3",
+   "sources": [
+    {
+     "quote": "Square-D-Homeline-200-Amp-8-Space-16-Circuit-Outdoor-Main-Breaker-Load-Center-with-Feed-Thru-Lug-HOM816M200PFTRB",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Square D Homeline 200A outdoor main breaker load center with feed-thru lug, HOM816M200PFTRB, is linked repeatedly in Build 3."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-aba4c96efa",
+   "sources": [
+    {
+     "quote": "Use 7.5’ of 6 ga ground, send pigtail out bottom",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One instruction uses 7.5 ft of 6 ga ground for the main panel."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-851a802129",
+   "sources": [
+    {
+     "quote": "Attach the 6’6” of ground wire to ground bus (top left of breaker panel).",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The cheat sheet attaches 6 ft 6 in of ground wire to the ground bus."
+  },
+  {
+   "field": "sequence",
+   "id": "s-1b3abfee36",
+   "sources": [
+    {
+     "quote": "Mount main panel (before base, through hole)",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main panel is mounted before the meter base, through the hole."
+  },
+  {
+   "field": "checks",
+   "id": "s-d45525526c",
+   "sources": [
+    {
+     "quote": "3 breakers present in main panel: 100, 70, 30A",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The main panel must hold three breakers, 100, 70 and 30A."
+  },
+  {
+   "field": "checks",
+   "id": "s-ead05141ab",
+   "sources": [
+    {
+     "quote": "Bonding jumper installed, 20 in lb torque.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bonding jumper is torqued to 20 in lb."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-897228d844",
+   "sources": [
+    {
+     "quote": "Pre-Bend them into general shape, as they are harder to bend once installed and box is in the way",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Feed wires are pre-bent on the bench because they are hard to bend once the box is in the way."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-be4e4c26a2",
+   "sources": [
+    {
+     "quote": "Fit of 2.375 knockout for 2” conduit will be tight",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 2.375 inch knockout is a tight fit for 2 inch conduit and should be test-fitted."
+  },
+  {
+   "field": "materials",
+   "id": "s-4abac461b3",
+   "sources": [
+    {
+     "quote": "100A PoN breaker - 240V - $60",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 100A breaker costs about $60."
+  },
+  {
+   "field": "materials",
+   "id": "s-fad3caff8d",
+   "sources": [
+    {
+     "quote": "70A PoN breaker - 240V - $30",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 70A breaker costs about $30."
+  },
+  {
+   "field": "materials",
+   "id": "s-69efa44bed",
+   "sources": [
+    {
+     "quote": "30A PoN Breaker - 240V - $20",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 30A 240V breaker costs about $20."
+  },
+  {
+   "field": "parts",
+   "id": "s-77a630aed9",
+   "sources": [
+    {
+     "quote": "60A feed to water heater",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 3 shows a 60A feed to the water heater."
+  },
+  {
+   "field": "parts",
+   "id": "s-387c9d4e40",
+   "sources": [
+    {
+     "quote": "Controversy: installation manual says explicitly, 6/2 wire and 70A breaker.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Build 5 notes the heater manual explicitly calls for 6/2 wire and a 70A breaker."
+  }
+ ],
+ "title": "Main Breaker Panel Submodule",
+ "updated": "2026-12-20T21:02:09+00:00"
+}

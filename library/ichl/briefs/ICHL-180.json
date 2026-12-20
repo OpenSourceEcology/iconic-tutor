@@ -1,0 +1,200 @@
+{
+ "family": "family:finishing-processes",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-180",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e6537c8165"
+   ],
+   "field": "sequence",
+   "id": "q-5cac958433",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The house painting order comes from one deck with room names BR1, BR2, BR3, hall, stair and bath. Is that still the order for the current Seed Eco-Home?",
+   "state": "open",
+   "why": "The sequence is tied to one house layout."
+  },
+  {
+   "about": [],
+   "field": "tools",
+   "id": "q-02f6571913",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What is the planned crew size and time for painting a whole house, now that the first run took about double the 42 hour estimate?",
+   "state": "open",
+   "why": "Only the 42 hour prediction and the doubling are given."
+  },
+  {
+   "about": [],
+   "field": "sequence",
+   "id": "q-bd7b55fac8",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Is primer applied everywhere before the first paint coat, and what is the recoat wait? The slide says 'Recoat in 45 min?'",
+   "state": "open",
+   "why": "The sequence slide leaves the recoat time as a question."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-202fad8e88",
+   "sources": [
+    {
+     "quote": "Finishing process. Scope: Defines paint application scope and sequence for designated building surfaces. Boundary: excludes substrate construction, staining systems, and touch-up of unrelated factory-finished materials.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Finishing process. Scope: Defines paint application scope and sequence for designated building surfaces. Boundary: excludes substrate construction, staining systems, and touch-up of unrelated factory-finished materials."
+  },
+  {
+   "field": "best_source",
+   "id": "s-c100ce9d99",
+   "sources": [
+    {
+     "quote": "*Procedure and order",
+     "sha256": "bd720aff4661591ce04ee29b323c80f8f4d89b4516666dbd34f71be8c2efb0c2",
+     "title": "32 Painting",
+     "url": "https://wiki.opensourceecology.org/wiki/32_Painting"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page lists a Build 7 slide called 'Procedure and order'."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e6537c8165",
+   "sources": [
+    {
+     "quote": "Do ceiling, Bedroom (BR) 1\nDo walls. BR1.\nDo BR2: ceiling then walls.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Paint order in a house: ceiling then walls in each room, starting with Bedroom 1."
+  },
+  {
+   "field": "sequence",
+   "id": "s-5f4864de80",
+   "sources": [
+    {
+     "quote": "Spray distance farthest from sprayer first, so hose doesn’t rub",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Start spraying in the rooms farthest from the sprayer so the hose does not rub fresh paint."
+  },
+  {
+   "field": "sequence",
+   "id": "s-c8d345bbc4",
+   "sources": [
+    {
+     "quote": "Start at top, go horizontally. Work downwards, so hoses do not hit already painted walls",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "In a corridor, start at the top and go horizontally, working down so hoses do not hit painted walls."
+  },
+  {
+   "field": "tools",
+   "id": "s-8763d61bb2",
+   "sources": [
+    {
+     "quote": "Note that if you use a 515 tip at 0.24 gpm, then you are using up a 5 gallon bucket in only 20 minutes!",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 515 tip at 0.24 gpm empties a 5 gallon bucket in about 20 minutes."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b6baba26a9",
+   "sources": [
+    {
+     "quote": "1 pint in hoses 50’ - ⅛ gal =  4’ of ceiling (16’ wide)",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 50 foot hose holds about 1/8 gallon of paint, enough for 4 feet of a 16 foot wide ceiling."
+  },
+  {
+   "field": "sequence",
+   "id": "s-dbcc6ce162",
+   "sources": [
+    {
+     "quote": "Back-roll the ceiling cut-in to get same texture on wall, no halo",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ceiling cut-in is back-rolled so the texture matches the wall with no halo."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-b8514d1fa7",
+   "sources": [
+    {
+     "quote": "All together, appears to be around double the predicted 42 hour time due to touchup of imperfections, trim, and rough texture.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The full house took about double the predicted 42 hours because of touchup, trim and rough texture."
+  },
+  {
+   "field": "sequence",
+   "id": "s-22cbc18672",
+   "sources": [
+    {
+     "quote": "Paint standing up with ¾” nap roller and extender handle.",
+     "sha256": "280f59e5fb537ee272d98b0d5af536a6eab9000cb6403c1fa1d3f9471831170e",
+     "title": "SEH 4 Build Doc Part 2",
+     "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trim is painted standing up with a 3/4 inch nap roller on an extender handle, then second side and edges and a second coat."
+  },
+  {
+   "field": "tools",
+   "id": "s-8ada570933",
+   "sources": [
+    {
+     "quote": "Turn off HVAC while spraying.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "HVAC is turned off while spraying."
+  }
+ ],
+ "title": "Painting",
+ "updated": "2026-12-20T21:02:16+00:00"
+}

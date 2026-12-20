@@ -1,0 +1,150 @@
+{
+ "family": "family:pv-system",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-143",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-864abe45bd"
+   ],
+   "field": "parts",
+   "id": "q-d78057f02d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The Build 5 diagram shows both a 30A standard disconnect and a question mark for a 40A one. Is the AC disconnect 30A, and which part number do we buy?",
+   "state": "open",
+   "why": "The breaker rating sets the part and the wire size."
+  },
+  {
+   "about": [
+    "s-73efaca1b8"
+   ],
+   "field": "parts",
+   "id": "q-a95368e738",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The sources give wire lengths to the transfer switch (62 inches in one deck) but the AC disconnect is also listed with 22 inches from the inverter. Which lengths do we put on the drawing?",
+   "state": "open",
+   "why": "Both are 10/3 and builders may mix them up."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-69b7a559b7",
+   "sources": [
+    {
+     "quote": "PV AC safety/disconnect component. Scope: Defines accessible AC disconnect equipment between inverter output and downstream electrical system. Boundary: excludes inverter internals and branch/service equipment beyond terminals.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV AC safety/disconnect component. Scope: Defines accessible AC disconnect equipment between inverter output and downstream electrical system. Boundary: excludes inverter internals and branch/service equipment beyond terminals."
+  },
+  {
+   "field": "best_source",
+   "id": "s-f1d2e274b5",
+   "sources": [
+    {
+     "quote": "*Build cheatsheet",
+     "sha256": "7b147949282c5a0be583f68ebf9225d99483cdabfd71c2c96413fb4ef6f09e6a",
+     "title": "Inverter AC Disconnect",
+     "url": "https://wiki.opensourceecology.org/wiki/Inverter_AC_Disconnect"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page's only build doc is the AC disconnect cheatsheet in the Build 6 deck."
+  },
+  {
+   "field": "sequence",
+   "id": "s-957e0a1423",
+   "sources": [
+    {
+     "quote": "Knock out the input wire knockout on the bottom left, and the output wire knockout at the bottom right side. Add the LFNC fittings.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The input knockout is on the bottom left and the output knockout on the bottom right, each fitted with an LFNC fitting."
+  },
+  {
+   "field": "parts",
+   "id": "s-73efaca1b8",
+   "sources": [
+    {
+     "quote": "Cut 62” of 10/3 wire to the transfer switch.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 62 inch length of 10/3 wire runs from the AC disconnect to the transfer switch."
+  },
+  {
+   "field": "parts",
+   "id": "s-0a6c3bfdfc",
+   "sources": [
+    {
+     "quote": "Cut 13”  LFNC to the transfer switch",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 13 inch length of LFNC covers the wire to the transfer switch."
+  },
+  {
+   "field": "joints",
+   "id": "s-af9f5cfe37",
+   "sources": [
+    {
+     "quote": "Mount AC disconnect to wall with 2” deck screws, bottom lining up with inverter",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The AC disconnect is mounted to the wall with 2 inch deck screws."
+  },
+  {
+   "field": "parts",
+   "id": "s-864abe45bd",
+   "sources": [
+    {
+     "quote": "Square D QO 30AQO2L30SCP30A interior disconnect for usability.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The disconnect considered is a Square D QO 30A interior unit."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-253ed673e7",
+   "sources": [
+    {
+     "quote": "Neutral Feed-Through, but spliced, hots to breaker. Has ground bar.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The neutral feeds through the disconnect but is spliced, with hots going to the breaker and a ground bar present."
+  }
+ ],
+ "title": "Inverter Ac Disconnect",
+ "updated": "2026-12-20T21:02:13+00:00"
+}

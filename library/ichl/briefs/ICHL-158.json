@@ -1,0 +1,193 @@
+{
+ "family": "family:landscape-and-hardscape",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-158",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-b2e86240b3",
+    "s-c206973411",
+    "s-073d27d58b",
+    "s-b2b57cd7b1"
+   ],
+   "field": "dimensions",
+   "id": "q-3ca41efbe9",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Base correction is 1 inch of gravel on one slide, 1 to 2 inches on another, 1.5 inches on a third, and a 0.5 inch key layer on a fourth. Which thickness do we spec?",
+   "state": "open",
+   "why": "The gravel quantity and the final surface height depend on it."
+  },
+  {
+   "about": [],
+   "field": "best_source",
+   "id": "q-494685efda",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The hardscape page has an empty CAD folder. Is there any CAD or drawing for the hardscape, or only the slides?",
+   "state": "open",
+   "why": "The page lists no drawings."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-5063823628",
+   "sources": [
+    {
+     "quote": "Site-finish system / collection. Scope: Defines constructed exterior ground-surface elements immediately serving the house, such as paved/finished circulation areas. Boundary: excludes soft landscaping and off-site/site-wide civil infrastructure.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Site-finish system / collection. Scope: Defines constructed exterior ground-surface elements immediately serving the house, such as paved/finished circulation areas. Boundary: excludes soft landscaping and off-site/site-wide civil infrastructure."
+  },
+  {
+   "field": "best_source",
+   "id": "s-3f3bc23633",
+   "sources": [
+    {
+     "quote": "Block and materials and designs",
+     "sha256": "5cc4852bdf0e027d3242e8b5b4c7af5cd9b4a7aef451bb78b51df603a2c78c29",
+     "title": "23 Hardscape",
+     "url": "https://wiki.opensourceecology.org/wiki/23_Hardscape"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hardscape page points to Build 4 for block, materials and designs."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-52018c55ff",
+   "sources": [
+    {
+     "quote": "Driveway to garage interface\nDriveway to road interface\nDriveway to skirt interface",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Hardscape interfaces listed include driveway to garage, road and skirt."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-96e824813e",
+   "sources": [
+    {
+     "quote": "Walkway to porch interface\nWalkway to driveway interface",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Walkway interfaces listed include porch and driveway."
+  },
+  {
+   "field": "sequence",
+   "id": "s-da54f9545b",
+   "sources": [
+    {
+     "quote": "Do base for everything inc. retaining wall - bulk gravel moving day",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "One day is planned to do the base for everything, including the retaining wall, as a bulk gravel moving day."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-b2e86240b3",
+   "sources": [
+    {
+     "quote": "Correct the base - 1-2” of gravel.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stabilized subgrade step is to correct the base with 1-2 inches of gravel."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c206973411",
+   "sources": [
+    {
+     "quote": "Base Correction - 1.5”",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A slide shows base correction at 1.5 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-073d27d58b",
+   "sources": [
+    {
+     "quote": "0.5” base correction - key layer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A skirt detail calls the base correction a 0.5 inch key layer."
+  },
+  {
+   "field": "materials",
+   "id": "s-b2b57cd7b1",
+   "sources": [
+    {
+     "quote": "1200 sf /12=100 cubic feet - base correction gravel at 1”",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Base correction gravel for 1200 sf at 1 inch is 100 cubic feet."
+  },
+  {
+   "field": "materials",
+   "id": "s-5595b2ba0c",
+   "sources": [
+    {
+     "quote": "11 + 9 tons of 1” clean on trailer",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Gravel actually used in practice included 11 + 9 tons of 1 inch clean."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-2b88aa688c",
+   "sources": [
+    {
+     "quote": "Compact and Smooth: once again the hard part.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Compacting and smoothing is called the hard part of the pavement."
+  }
+ ],
+ "title": "Hardscape",
+ "updated": "2026-12-20T21:02:15+00:00"
+}

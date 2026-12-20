@@ -1,0 +1,248 @@
+{
+ "family": "family:foundation-concrete",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-007",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-7b6c569aa8",
+    "s-0d338f5227"
+   ],
+   "field": "dimensions",
+   "id": "q-b938c4f490",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "How far does the moisture barrier go past the house: 4 feet, or 5 feet beyond the footprint as in the SH6 foundation steps?",
+   "state": "open",
+   "why": "The sources give 4 feet in one place and 5 feet in another."
+  },
+  {
+   "about": [
+    "s-cf656c3db4",
+    "s-35db9de51b"
+   ],
+   "field": "function",
+   "id": "q-85d799347d",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The wiki table says 4,000 to 6,000 psf bearing, but the build deck says 1500 psf soft clay plus 1000 psf. Which number do we design to?",
+   "state": "open",
+   "why": "The load check for the foundation depends on it."
+  },
+  {
+   "about": [
+    "s-20c23f1c62"
+   ],
+   "field": "parts",
+   "id": "q-8042f3f7d2",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is 6 inches of gravel right, or 4 to 6 inches as another SH6 slide says?",
+   "state": "open",
+   "why": "Gravel depth drives tonnage, about 250 tons in the plan."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-acff785a48",
+   "sources": [
+    {
+     "quote": "Foundation / subgrade system. Scope: Defines the stabilized subgrade layers and foundation base that create a buildable, load-spreading base beneath the house, including insulation and earth anchors. Boundary: extends upward to the completed foundation base, ready for installation of the first-floor walls, and downward through all subgrade stabilization layers, including the vapor barrier and grading necessary for this foundation system. Excludes installation of the first-floor walls.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation / subgrade system. Scope: Defines the stabilized subgrade layers and foundation base that create a buildable, load-spreading base beneath the house, including insulation and earth anchors. Boundary: extends upward to the completed foundation base, ready for installation of the first-floor walls, and downward through all subgrade stabilization layers, including the vapor barrier and grading necessary for this foundation system. Excludes installation of the first-floor walls."
+  },
+  {
+   "field": "best_source",
+   "id": "s-ad3cf2ad30",
+   "sources": [
+    {
+     "quote": "Step sequence is in slides 4-6",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The stabilized subgrade build procedure is laid out slide by slide: diagram, layout, general procedure, step sequence and photos."
+  },
+  {
+   "field": "what",
+   "id": "s-78527bea9c",
+   "sources": [
+    {
+     "quote": "Stabilized Subgrade Foundation\nImplemented first in SH6",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Stabilized subgrade is a graded, compacted, geotextile and gravel base that replaces a slab; it was implemented first in SH6."
+  },
+  {
+   "field": "function",
+   "id": "s-cf656c3db4",
+   "sources": [
+    {
+     "quote": "Subgrade stabilization+geotextile+6” gravel adds 1000 psf to soil capacity, starting from 1500psf  baseline  for soft clay.",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Subgrade stabilization with geotextile and 6 inches of gravel adds 1000 psf to the soil capacity, starting from 1500 psf for soft clay."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2148a9d455",
+   "sources": [
+    {
+     "quote": "Grade site to 10’ outside of the building footprint.",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The site is graded to 10 feet outside the building footprint."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7b6c569aa8",
+   "sources": [
+    {
+     "quote": "Moisture barrier reaches 4’ beyond base of house so that house is dry at least 4’ away from load-bearing structure as a buffer for stable soil",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The moisture barrier reaches 4 feet beyond the base of the house so the house stays dry at least 4 feet from the load-bearing structure."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-fe01fb2211",
+   "sources": [
+    {
+     "quote": "Horizontal insulation 2’ wide  with 1” fall over 2’.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Horizontal insulation is 2 feet wide with a 1 inch fall over 2 feet."
+  },
+  {
+   "field": "parts",
+   "id": "s-fc6e0f473a",
+   "sources": [
+    {
+     "quote": "Base correction consists of ¾” clean gravel about one inch deep punched into the compacted soil up to 2’ beyond house structure.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Base correction is 3/4 inch clean gravel about one inch deep punched into the compacted soil up to 2 feet beyond the house structure."
+  },
+  {
+   "field": "parts",
+   "id": "s-f303c9e0b2",
+   "sources": [
+    {
+     "quote": "6-8 anchors are needed - one at each corner, and one in middle of long for a 20x36 structure.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 20x36 structure needs 6 to 8 earth anchors, one at each corner and one mid long side."
+  },
+  {
+   "field": "sequence",
+   "id": "s-01b5563f2c",
+   "sources": [
+    {
+     "quote": "Correct the base - 1” clean gravel + vibratory compactor",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first steps are to compact with a vibratory compactor, correct the base with 1 inch of clean gravel, and lay geotextile."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-f653b21ac4",
+   "sources": [
+    {
+     "quote": "The gravel type: clean, angular for locking, small for screeding (⅜” ideal). Sand and stone dust will hold on to water and make your pavers heave.",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Sand and stone dust hold water and make pavers heave, so screed gravel should be clean, angular and small, 3/8 inch ideal."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-0d338f5227",
+   "sources": [
+    {
+     "quote": "Lay down moisture barrier only to 5’ beyond house footprint (2.5’ width of EPS), and",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH6 foundation steps lay the moisture barrier only 5 feet beyond the house footprint, over 2.5 feet of EPS."
+  },
+  {
+   "field": "function",
+   "id": "s-35db9de51b",
+   "sources": [
+    {
+     "quote": "| 4,000–6,000 psf",
+     "sha256": "6d1fbc8874a97e83d88c307d4aaa37ca83cce194c939037612037a0cf466a04e",
+     "title": "Universal Stabilized Subgrade Foundation",
+     "url": "https://wiki.opensourceecology.org/wiki/Universal_Stabilized_Subgrade_Foundation"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Universal Stabilized Subgrade page gives its bearing strength as 4,000-6,000 psf."
+  },
+  {
+   "field": "parts",
+   "id": "s-20c23f1c62",
+   "sources": [
+    {
+     "quote": "Add 4-6” of clean gravel, 1”",
+     "sha256": "038ec9fb7b803522887c61eda33925d8d5484ca21047371ac62cedf1c41b14bb",
+     "title": "Stabilized Subgrade",
+     "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8"
+    }
+   ],
+   "status": "sourced",
+   "text": "A later SH6 step adds 4-6 inches of clean gravel over the EPS."
+  }
+ ],
+ "title": "Universal Stabilized Subgrade Foundation",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

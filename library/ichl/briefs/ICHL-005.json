@@ -1,0 +1,260 @@
+{
+ "family": "family:foundation-concrete",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-005",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-9bf24c2e22",
+    "s-46594e68cc"
+   ],
+   "field": "parts",
+   "id": "q-4dca68e0f3",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One checklist says 2x10 or 2x8 for the forms, the SH4 plan says 2x8 form with 2x4 support. Which form lumber do we specify?",
+   "state": "open",
+   "why": "The cut list and stake spacing depend on it."
+  },
+  {
+   "about": [
+    "s-88f2d50d54",
+    "s-09570a3b33"
+   ],
+   "field": "parts",
+   "id": "q-7a91a9cb02",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Insulation in the forms is 1.5 inch in the Interface Design, 2 inch by 18 inch in the validation list. Which do we build?",
+   "state": "open",
+   "why": "It changes the form width and the vertical insulation purchase."
+  },
+  {
+   "about": [],
+   "field": "parts",
+   "id": "q-80048ac59c",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What are the rebar chair height and tie pattern, and how is the Ufer ground tied to the rebar?",
+   "state": "open",
+   "why": "The deck titles a rebar and Ufer ground slide but states no dimensions."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-6d4dc1465f",
+   "sources": [
+    {
+     "quote": "Foundation preparation / pre-pour assembly. Scope: Defines everything prepared for the slab foundation up to the concrete pour, including formwork and supports; gravel and other underlying materials; frost-protected footer vertical insulation; rebar and other reinforcement; foundation plumbing and other lines; the Ufer ground; and preparation and positioning of embedded fasteners such as sill plate anchor bolts. Foundation plumbing and the Ufer ground are specified in separate modules and can be transcluded into this module's documentation. Boundary: ends when foundation preparation is complete and ready for concrete placement. Excludes the concrete pour, floating, troweling, and post-processing, which are covered in ICHL-004.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Foundation preparation / pre-pour assembly. Scope: Defines everything prepared for the slab foundation up to the concrete pour, including formwork and supports; gravel and other underlying materials; frost-protected footer vertical insulation; rebar and other reinforcement; foundation plumbing and other lines; the Ufer ground; and preparation and positioning of embedded fasteners such as sill plate anchor bolts. Foundation plumbing and the Ufer ground are specified in separate modules and can be transcluded into this module's documentation. Boundary: ends when foundation preparation is complete and ready for concrete placement. Excludes the concrete pour, floating, troweling, and post-processing, which are covered in ICHL-004."
+  },
+  {
+   "field": "best_source",
+   "id": "s-b4b950a1a7",
+   "sources": [
+    {
+     "quote": "Page 18 - SH2 forms and digging. SH4 - P5.",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Foundation page lists build pages for forms and digging in the SH2 and SH4 decks, with squaring, rough plumbing and the frost protected shallow foundation on separate pages."
+  },
+  {
+   "field": "parts",
+   "id": "s-9bf24c2e22",
+   "sources": [
+    {
+     "quote": "Is 2x10 or 2x8 lumber used for the forms?",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The validation checklist asks for 2x10 or 2x8 lumber for the forms."
+  },
+  {
+   "field": "parts",
+   "id": "s-46594e68cc",
+   "sources": [
+    {
+     "quote": "According to this CAD, we use a 2x8 for the form, and 2x4 for the support.",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SH4 build plan says the CAD uses a 2x8 for the form and a 2x4 for the support."
+  },
+  {
+   "field": "parts",
+   "id": "s-88f2d50d54",
+   "sources": [
+    {
+     "quote": "Is 2”x18” insulation used inside the forms?",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The validation checklist asks for 2 inch by 18 inch insulation inside the forms."
+  },
+  {
+   "field": "parts",
+   "id": "s-09570a3b33",
+   "sources": [
+    {
+     "quote": "When doing the foundation forms, include 1.5” insulation and no overhang with framed floor directly above slab.",
+     "sha256": "bfb22bc265254f8f1839129bfc66c185a8146a7834d45a109dcc6f2e1ff4f224",
+     "title": "SH4 Interface Design",
+     "url": "https://docs.google.com/presentation/d/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Interface Design page says to include 1.5 inch insulation in the forms with no overhang."
+  },
+  {
+   "field": "parts",
+   "id": "s-5fc31d7ac5",
+   "sources": [
+    {
+     "quote": "For interior walls, use12\" wide × 12\" deep thickening, with two #4 rebars continuous near bottom.",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior walls get a 12 inch wide by 12 inch deep thickening with two continuous #4 rebars near the bottom."
+  },
+  {
+   "field": "parts",
+   "id": "s-5c19d93b0d",
+   "sources": [
+    {
+     "quote": "Is rebar stock 20’ long?\nAre there chairs under the rebar?\nIs teh corner rebar an L with legs 24” long?",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Corner rebar is an L with 24 inch legs, and rebar stock is 20 feet long, set on chairs."
+  },
+  {
+   "field": "joints",
+   "id": "s-dd886ee579",
+   "sources": [
+    {
+     "quote": "Are there ⅝” anchor bolts every 6’ and embedded 7” into concrete?",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Anchor bolts are 5/8 inch, every 6 feet, embedded 7 inches in the concrete."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-f3e4a5a61e",
+   "sources": [
+    {
+     "quote": "Is there a minimum of 4” gravel on undisturbed soil?",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "The slab checklist asks for a minimum of 4 inches of gravel on undisturbed soil."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-642991fde8",
+   "sources": [
+    {
+     "quote": "Dig rim for 18“ Frost Protected Shallow Foundation - 14” down for 4” gravel.",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 18 inch frost protected rim is dug 14 inches down to leave room for 4 inches of gravel."
+  },
+  {
+   "field": "sequence",
+   "id": "s-9244f557e3",
+   "sources": [
+    {
+     "quote": "We start with forms, then we dig footer.",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Forms are built first and the footer is dug afterward."
+  },
+  {
+   "field": "sequence",
+   "id": "s-33e95d8d84",
+   "sources": [
+    {
+     "quote": "Level the superstrings to 1/4” above forms. Use eye that can adjust up and down",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Superstrings are leveled to 1/4 inch above the forms using an adjustable-height eye."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-e8fe421379",
+   "sources": [
+    {
+     "quote": "Dig footer with machine from inside. Don’t forget plumbing trench",
+     "sha256": "f02611cb7768addb8dc0f6e86ce6eb2ffea3034d83c271f07bf92acba472fa81",
+     "title": "Maysville SH4 Working Doc",
+     "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Forms are left open at the front of the garage so machines can enter, and the plumbing trench must not be forgotten."
+  },
+  {
+   "field": "checks",
+   "id": "s-57f7dad4f4",
+   "sources": [
+    {
+     "quote": "Do we have supports, long horizontal and to the top, every 3’?",
+     "sha256": "c66430d9ef151fa7ee0ec47375ca07946ef8c53e8c5f0e4664d1a63bd5212703",
+     "title": "Foundation - Incremental Housing Construction Set",
+     "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    }
+   ],
+   "status": "sourced",
+   "text": "Form supports run long horizontal and to the top every 3 feet."
+  }
+ ],
+ "title": "Slab Foundation Forms",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

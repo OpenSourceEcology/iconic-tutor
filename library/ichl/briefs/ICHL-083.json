@@ -1,0 +1,204 @@
+{
+ "family": "family:siding-and-exterior-trim",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-083",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-4a597efbff",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The heat pump disconnect cannot be sealed against 3/4 inch dutch lap siding, and the slides try a nipple, a downward hole through the mounting block and angled flexible conduit without saying which won. Which one do we build?",
+   "state": "open",
+   "why": "The sealing method decides the parts and the steps for this penetration."
+  },
+  {
+   "about": [
+    "s-119536a3d6"
+   ],
+   "field": "sequence",
+   "id": "q-34ac91bf0d",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The slides say penetrations are done at framing, but also that the vinyl mounting-block lights are handled at vinyl installation. Is that still how we split it?",
+   "state": "open",
+   "why": "The order of work depends on it."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-2da99b1632",
+   "sources": [
+    {
+     "quote": "Exterior-cladding interface detail. Scope: Defines how penetrations through siding are cut, flashed/trimmed, supported, and sealed. Boundary: excludes the penetrating device/system and the general siding field.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior-cladding interface detail. Scope: Defines how penetrations through siding are cut, flashed/trimmed, supported, and sealed. Boundary: excludes the penetrating device/system and the general siding field."
+  },
+  {
+   "field": "best_source",
+   "id": "s-09d6fdcc9f",
+   "sources": [
+    {
+     "quote": "[[Seed Eco-Home 4 Build Instructions]]",
+     "sha256": "dba869e9caf80811a9c9536dda1e9ab02562ad0ee6019c9a06369b2f8e6db411",
+     "title": "10 Siding Penetrations",
+     "url": "https://wiki.opensourceecology.org/wiki/10_Siding_Penetrations"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki Siding Penetrations page sends the reader to the Seed Eco-Home 4 Build Instructions; the penetration strategy is in Build 4."
+  },
+  {
+   "field": "sequence",
+   "id": "s-119536a3d6",
+   "sources": [
+    {
+     "quote": "There is a number of siding penetrations, and these should be done at the framing stage to simplify downstream finishing",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Siding penetrations are made at the framing stage to simplify finishing."
+  },
+  {
+   "field": "variants",
+   "id": "s-26ab016f86",
+   "sources": [
+    {
+     "quote": "If metal siding - install siding and then cut",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "With metal siding the siding goes on first and the holes are cut afterward."
+  },
+  {
+   "field": "parts",
+   "id": "s-7a8ccbd8df",
+   "sources": [
+    {
+     "quote": "Use bushings with hole size that fits tightly into the blocking and exterior sheathing. This allows for caulking against the wall for watertight sealing under vinyl siding",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Bushings sized to fit tightly in the blocking and exterior sheathing allow caulking against the wall for a watertight seal under the vinyl."
+  },
+  {
+   "field": "function",
+   "id": "s-b8216add60",
+   "sources": [
+    {
+     "quote": "Vinyl Siding Mounting Blocks: unique case, as they do not require waterproofing caulking like the exterior surface-mounted electrical devices. Simple hole will do, with plastic plug cable clamp.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vinyl mounting blocks need only a simple hole with a plastic plug cable clamp, with no waterproofing caulk."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-839e15a290",
+   "sources": [
+    {
+     "quote": "There is a complication in terms of alignment of some exterior devices so that penetrations do not go through the ribs of vinyl siding to minimize water intrusion.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Exterior devices are placed so penetrations avoid the ribs of the vinyl, to limit water intrusion."
+  },
+  {
+   "field": "parts",
+   "id": "s-3a1f065717",
+   "sources": [
+    {
+     "quote": "Vinyl poke-through: main breaker, Heat Pump MEP hole, PV power, hose bib, ext. outlets, disco, stack vent, bath fan vents, hood vent",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Items poking through the vinyl: main breaker, heat pump MEP hole, PV power, hose bib, exterior outlets, disconnect, stack vent, bath fan vents, hood vent."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-8cc09acd43",
+   "sources": [
+    {
+     "quote": "Do not end hole up on a ridge, as drilling through ridge adds complication",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Do not end a hole up on a dutch lap ridge, because drilling through the ridge adds complication."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-f95567e8b2",
+   "sources": [
+    {
+     "quote": "When drilling - drill through vinyl in reverse if cold weather (risk of cracking vinyl)",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "In cold weather, drill through the vinyl in reverse to avoid cracking it."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-40c33678c8",
+   "sources": [
+    {
+     "quote": "Light base rests on wood block, not on vinyl mounting block",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "A light on a vinyl mounting block rests on a wood block behind, not on the vinyl block."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-8e0fc48a13",
+   "sources": [
+    {
+     "quote": "Vinyl goes above top of hood to drain water, and bottom flange of hood is above vinyl so there is no infiltration around hood.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "At the range hood, vinyl goes above the top of the hood and the hood bottom flange sits above the vinyl."
+  }
+ ],
+ "title": "Siding Penetrations",
+ "updated": "2026-12-20T21:02:09+00:00"
+}

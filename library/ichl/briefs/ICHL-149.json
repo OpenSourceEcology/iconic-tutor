@@ -1,0 +1,264 @@
+{
+ "family": "family:pv-system",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-149",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-00d583abdd",
+    "s-42b2547823",
+    "s-50de66271e"
+   ],
+   "field": "dimensions",
+   "id": "q-2f463c7aef",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The house panel is 1640 x 992 mm, while the hangar deck also lists Adani 39.4 x 78.7 inches and 2000 x 1010 mm panels. Which panel size is the standard, and are there two panel variants?",
+   "state": "open",
+   "why": "Runner spacing and mount width depend on the panel size."
+  },
+  {
+   "about": [
+    "s-f8ff39ce52",
+    "s-92a9a9c8b2"
+   ],
+   "field": "joints",
+   "id": "q-c1ba17c7ec",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The Build 5 deck shows 6 ga exposed on the roof for grounding frames, but also says 10 or 12 ga is fine. What gauge do we use for frame grounds?",
+   "state": "open",
+   "why": "The wire is bought in bulk for every array."
+  },
+  {
+   "about": [
+    "s-0bfc3b7223",
+    "s-345ac9522d"
+   ],
+   "field": "parts",
+   "id": "q-e30aae22db",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The Build 7 notes say the panel connectors are not MC4, but the same slides call for MC4 extension cables. Which connector does the panel have?",
+   "state": "open",
+   "why": "Extension cables must match the panel connector."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-817314735b",
+   "sources": [
+    {
+     "quote": "PV module component family. Scope: Defines photovoltaic panel/module geometry, electrical connectors, ratings, and mounting interfaces. Boundary: excludes array-level electrical stringing and roof attachment hardware.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "PV module component family. Scope: Defines photovoltaic panel/module geometry, electrical connectors, ratings, and mounting interfaces. Boundary: excludes array-level electrical stringing and roof attachment hardware."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a3956340ca",
+   "sources": [
+    {
+     "quote": "Commissioning procedure",
+     "sha256": "698d5b125a5bdcdee305ce521d18a6d0707d8ac697ed0de6beadb84bbec5c5f8",
+     "title": "Iconic PV Panels",
+     "url": "https://wiki.opensourceecology.org/wiki/Iconic_PV_Panels"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page links the PV grounds, commissioning procedure and final connection slides in Build 8, Build 5 and Build 7."
+  },
+  {
+   "field": "parameters",
+   "id": "s-c4b3fcef1d",
+   "sources": [
+    {
+     "quote": "Our case: 8.0A SC, 37.3V OC, Vmpp 31 VDC",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH4 panel is 8.0A short circuit, 37.3V open circuit, Vmpp 31 VDC."
+  },
+  {
+   "field": "parts",
+   "id": "s-206f9a6f59",
+   "sources": [
+    {
+     "quote": "Panels have 3 substrings - 3 sets of 20 cells - each set runs lengthwise",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Panels have 3 substrings of 20 cells each, running lengthwise."
+  },
+  {
+   "field": "joints",
+   "id": "s-92a9a9c8b2",
+   "sources": [
+    {
+     "quote": "Panel frames should be grounded. 10 or 12 ga ok.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Panel frames are grounded with 10 or 12 ga wire."
+  },
+  {
+   "field": "joints",
+   "id": "s-2f1e6aaa21",
+   "sources": [
+    {
+     "quote": "Wire + screw - minimalist version. 2 per panel.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The minimalist frame ground is wire plus screw, 2 per panel, cleaned with a stainless wire brush."
+  },
+  {
+   "field": "joints",
+   "id": "s-1cb4ed2a43",
+   "sources": [
+    {
+     "quote": "Tin-plated copper is industry standard for pv panel ground lugs with SS set screws",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Tin-plated copper with SS set screws is the industry standard for PV panel ground lugs."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-7d14fc1925",
+   "sources": [
+    {
+     "quote": "Treated lumber to aluminum - no good",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "Treated lumber touching aluminum is a problem; butyl tape, plastidip or paint on the treated wood are the listed fixes."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-00d583abdd",
+   "sources": [
+    {
+     "quote": "1640x992x38 mm 65.6x39.7x1.5 in 992 is wrong. It is 39” flat.",
+     "sha256": "ae9cedb57ae351961f1aca8c72c0d4fbdf25e43446787872e67323666b9346fe",
+     "title": "SEH 4 Build Doc Part 1",
+     "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    }
+   ],
+   "status": "sourced",
+   "text": "The SEH panel is listed as 1640x992x38 mm, with a note that 992 is wrong and the width is 39 inches flat."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-42b2547823",
+   "sources": [
+    {
+     "quote": "Adani Panels: 39.4″ × 78.7″",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hangar deck also lists Adani panels at 39.4 by 78.7 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-50de66271e",
+   "sources": [
+    {
+     "quote": "Panels: 2,000 × 1,010 mm",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The hangar deck also lists panels at 2,000 by 1,010 mm."
+  },
+  {
+   "field": "parts",
+   "id": "s-20a49a4b7a",
+   "sources": [
+    {
+     "quote": "Green means 39” cables included with PV going to combiner.",
+     "sha256": "839a0a49cf1608f5ade89e6684390fdb59d46c7fcbdcc2627994d9fa0b4f663a",
+     "title": "Build 3",
+     "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    }
+   ],
+   "status": "sourced",
+   "text": "Panels come with 39 inch cables to the combiner."
+  },
+  {
+   "field": "joints",
+   "id": "s-f8ff39ce52",
+   "sources": [
+    {
+     "quote": "6 ga exposed on roof for grounding frames",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Build 5 note says 6 ga is exposed on the roof for grounding frames."
+  },
+  {
+   "field": "parts",
+   "id": "s-0bfc3b7223",
+   "sources": [
+    {
+     "quote": "PV panel connectors are not MC4",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Build 7 note says the PV panel connectors are not MC4."
+  },
+  {
+   "field": "parts",
+   "id": "s-345ac9522d",
+   "sources": [
+    {
+     "quote": "Make MC4 extension cables, connect to panel side only.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The same Build 7 slides call for MC4 extension cables connected on the panel side only."
+  }
+ ],
+ "title": "PV Panels",
+ "updated": "2026-12-20T21:02:13+00:00"
+}

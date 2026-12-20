@@ -1,0 +1,189 @@
+{
+ "family": "family:electrical-service",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-012",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e9b38fb293",
+    "s-a956c55bcc"
+   ],
+   "field": "neighbors",
+   "id": "q-3af65a8e62",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The Ufer page says the power company may want a separate ground at the meter, and the build decks put a rod at the meter base. Does the Ufer replace only the main panel rod, or do we still drive both rods?",
+   "state": "open",
+   "why": "It decides whether the Ufer saves any rod work on the standard build."
+  },
+  {
+   "about": [
+    "s-d3157d81a0"
+   ],
+   "field": "function",
+   "id": "q-ac43fb5d27",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the three-line minimum (20 feet of rebar in concrete, concrete touching earth, rated clamp) the Ufer we actually build?",
+   "state": "open",
+   "why": "The longer video system is called overkill, so the minimum is the working spec."
+  },
+  {
+   "about": [],
+   "field": "dimensions",
+   "id": "q-cc6effcb34",
+   "kind": "gap",
+   "options": [],
+   "prompt": "How long is the rebar stub, how far does it stick out, and what clamp size fits it, under the sill plate?",
+   "state": "open",
+   "why": "The page gives a location but no length or size for the stub."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-e1e352a06a",
+   "sources": [
+    {
+     "quote": "Electrical grounding component. Scope: Defines the concrete-encased grounding electrode and its connection point to the electrical grounding system. Boundary: excludes the complete grounding electrode system, panel bonding, branch-circuit grounding, and lightning protection.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical grounding component. Scope: Defines the concrete-encased grounding electrode and its connection point to the electrical grounding system. Boundary: excludes the complete grounding electrode system, panel bonding, branch-circuit grounding, and lightning protection."
+  },
+  {
+   "field": "what",
+   "id": "s-202235d5f5",
+   "sources": [
+    {
+     "quote": "Ufer ground is when you clamp the ground wire to foundation-embedded concrete - the simplest way to achieve grounding if you have a foundation with rebar.",
+     "sha256": "c3269497a50be122f01b928cbbcd47384ee3e450590ee42b1f87f14cfa8709d7",
+     "title": "Ufer Ground",
+     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+    }
+   ],
+   "status": "sourced",
+   "text": "A Ufer ground clamps the ground wire to foundation-embedded concrete, and is the simplest grounding if the foundation has rebar."
+  },
+  {
+   "field": "why",
+   "id": "s-e9b38fb293",
+   "sources": [
+    {
+     "quote": "this allows you to avoid using a dedicated ground rod - which is a whole operation in terms of knocking a ground rod into the ground.",
+     "sha256": "c3269497a50be122f01b928cbbcd47384ee3e450590ee42b1f87f14cfa8709d7",
+     "title": "Ufer Ground",
+     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+    }
+   ],
+   "status": "sourced",
+   "text": "With a rebar foundation the Ufer ground avoids driving a dedicated ground rod."
+  },
+  {
+   "field": "sequence",
+   "id": "s-566d75e58c",
+   "sources": [
+    {
+     "quote": "the simple implementation would be to leave a stick of rebar hanging out, stubbed through the concrete during the pour",
+     "sha256": "c3269497a50be122f01b928cbbcd47384ee3e450590ee42b1f87f14cfa8709d7",
+     "title": "Ufer Ground",
+     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+    }
+   ],
+   "status": "sourced",
+   "text": "The simple build is a stick of rebar left hanging out, stubbed through the concrete during the pour."
+  },
+  {
+   "field": "function",
+   "id": "s-d3157d81a0",
+   "sources": [
+    {
+     "quote": "20' rebar in concrete #Concrete in contact with earth #Rated rebar clamp.",
+     "sha256": "6593300d94ac4787d5be3d1499d9fa2544ce220dacd2e85d92898107fd11dd16",
+     "title": "Minimum Ufer Ground Requirements",
+     "url": "https://wiki.opensourceecology.org/wiki/Minimum_Ufer_Ground_Requirements"
+    }
+   ],
+   "status": "sourced",
+   "text": "Minimum requirements are 20 ft of rebar in concrete, concrete in contact with earth, and a rated rebar clamp."
+  },
+  {
+   "field": "materials",
+   "id": "s-fa8b92805b",
+   "sources": [
+    {
+     "quote": "Menards has a rebar clamp",
+     "sha256": "c3269497a50be122f01b928cbbcd47384ee3e450590ee42b1f87f14cfa8709d7",
+     "title": "Ufer Ground",
+     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+    }
+   ],
+   "status": "sourced",
+   "text": "Menards sells a rebar grounding clamp (linked on the page)."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-a956c55bcc",
+   "sources": [
+    {
+     "quote": "Note that power company may require a separate ground for the power meter.",
+     "sha256": "c3269497a50be122f01b928cbbcd47384ee3e450590ee42b1f87f14cfa8709d7",
+     "title": "Ufer Ground",
+     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+    }
+   ],
+   "status": "sourced",
+   "text": "The power company may require a separate ground for the power meter."
+  },
+  {
+   "field": "best_source",
+   "id": "s-7196ef2a98",
+   "sources": [
+    {
+     "quote": "MJ notes - system is overkill and from OSE perspective wasteful in effort.",
+     "sha256": "c3269497a50be122f01b928cbbcd47384ee3e450590ee42b1f87f14cfa8709d7",
+     "title": "Ufer Ground",
+     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+    }
+   ],
+   "status": "sourced",
+   "text": "A note on the page calls the full video system overkill for OSE and points to the minimum-requirements page."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-3e8139b4ac",
+   "sources": [
+    {
+     "quote": "lighting can flash water around rebar into steam and bust your foundation",
+     "sha256": "c3269497a50be122f01b928cbbcd47384ee3e450590ee42b1f87f14cfa8709d7",
+     "title": "Ufer Ground",
+     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+    }
+   ],
+   "status": "sourced",
+   "text": "A listed downside is that lightning can flash water around the rebar to steam and damage the foundation."
+  },
+  {
+   "field": "undecided",
+   "id": "s-87f9311d80",
+   "sources": [
+    {
+     "quote": "Some places require it for stick, others not? Is steel construction different?",
+     "sha256": "c3269497a50be122f01b928cbbcd47384ee3e450590ee42b1f87f14cfa8709d7",
+     "title": "Ufer Ground",
+     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+    }
+   ],
+   "status": "sourced",
+   "text": "It is unclear when a Ufer is required and whether steel construction differs."
+  }
+ ],
+ "title": "Ufer Ground",
+ "updated": "2026-12-20T21:02:04+00:00"
+}

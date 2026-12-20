@@ -1,0 +1,217 @@
+{
+ "family": "family:drywall-and-interior-sheathing",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-303",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-6ff927388e",
+    "s-1c223edbec"
+   ],
+   "field": "dimensions",
+   "id": "q-1ca076e802",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is wall drywall 1/2 inch everywhere, and is the ceiling 5/8 inch only on 24 inch centers?",
+   "state": "open",
+   "why": "Thickness sets the box depth and the cut list."
+  },
+  {
+   "about": [
+    "s-502bdb4313"
+   ],
+   "field": "neighbors",
+   "id": "q-a1420761ad",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The plan is recessed outlets with the boxes cut out after the drywall is up, using magnets to find them. Is that now the standard, or still being tested?",
+   "state": "open",
+   "why": "It decides whether boxes are fixed before or after the drywall."
+  },
+  {
+   "about": [],
+   "field": "cuts",
+   "id": "q-1bb44f037e",
+   "kind": "gap",
+   "options": [],
+   "prompt": "In the 9 to 10 foot case the slides show a 10 foot sheet cut down with 'lots of waste'. How is the sheet laid out and what happens with the offcut?",
+   "state": "open",
+   "why": ""
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-30669461a2",
+   "sources": [
+    {
+     "quote": "Interior sheathing. Scope: defines drywall technique. Intefaces with studs and blocking underneath, surface trim, surface-mounted devices, penetrations (wiring, plumbing, HVAC), and edge/corner trim.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior sheathing. Scope: defines drywall technique. Intefaces with studs and blocking underneath, surface trim, surface-mounted devices, penetrations (wiring, plumbing, HVAC), and edge/corner trim."
+  },
+  {
+   "field": "best_source",
+   "id": "s-dcfc6e2a69",
+   "sources": [
+    {
+     "quote": "Iconic Drywall - 8’ case",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 'Iconic Drywall' slides cover the drywall design for an 8 ft case."
+  },
+  {
+   "field": "best_source",
+   "id": "s-dfeb41749c",
+   "sources": [
+    {
+     "quote": "Beadboard or drywall cases",
+     "sha256": "2cdf8432007111b59af4103c2c61762f6269dbf456bc18de355fc32306c96b72",
+     "title": "31 Drywall + Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki links a slide on 'Beadboard or drywall cases'."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-6ff927388e",
+   "sources": [
+    {
+     "quote": "Wall drywall is ½”, including 24” OC framing",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wall drywall is 1/2 inch, including with 24 inch on-center framing."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1c223edbec",
+   "sources": [
+    {
+     "quote": "Ceiling drywall is ⅝” if 24 OC ceiling",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ceiling drywall is 5/8 inch where the ceiling framing is 24 inches on center."
+  },
+  {
+   "field": "function",
+   "id": "s-671271f1d5",
+   "sources": [
+    {
+     "quote": "⅝” drywall is standard for 24” oc to reduce sag over time between joists.",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "5/8 inch drywall is standard on 24 inch centers to reduce sag over time between joists."
+  },
+  {
+   "field": "cuts",
+   "id": "s-6645ad92c2",
+   "sources": [
+    {
+     "quote": "Ceiling - long sides perpendicular to joists",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "On the ceiling the long sides run perpendicular to the joists and short edges must end on joists."
+  },
+  {
+   "field": "cuts",
+   "id": "s-50e5c814b3",
+   "sources": [
+    {
+     "quote": "Walls - unsupported edge at bottom can exist - if protected by a utility channel.",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "On walls an unsupported bottom edge can exist if a utility channel protects it."
+  },
+  {
+   "field": "parts",
+   "id": "s-896634d27a",
+   "sources": [
+    {
+     "quote": "Backing strips of ½” OSB installed after joists",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "Backing strips of 1/2 inch OSB are installed after the joists."
+  },
+  {
+   "field": "sequence",
+   "id": "s-201ee65b6f",
+   "sources": [
+    {
+     "quote": "Ceiling drywall installed first",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "Ceiling drywall is installed first, with backing strips for it on all walls."
+  },
+  {
+   "field": "materials",
+   "id": "s-cb5935ec70",
+   "sources": [
+    {
+     "quote": "Easy Sand 45 and Plus 3 for drywall",
+     "sha256": "66fe27bca1115528c40ef9f1c631f697c230cb918509dca3b96a3761343e4444",
+     "title": "Iconic Drywall",
+     "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    }
+   ],
+   "status": "sourced",
+   "text": "The build schema names Easy Sand 45 and Plus 3 for drywall."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-502bdb4313",
+   "sources": [
+    {
+     "quote": "For drywall, we are migrating to recessed outlets so that we can cover drywall and then cut out electrical boxes with magnetic location.",
+     "sha256": "2cdf8432007111b59af4103c2c61762f6269dbf456bc18de355fc32306c96b72",
+     "title": "31 Drywall + Utility Channel",
+     "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
+    }
+   ],
+   "status": "sourced",
+   "text": "For drywall the plan is to move to recessed outlets, cover the wall with drywall, then cut out the electrical boxes using magnetic location."
+  }
+ ],
+ "title": "Drywall",
+ "updated": "2026-12-20T21:02:21+00:00"
+}

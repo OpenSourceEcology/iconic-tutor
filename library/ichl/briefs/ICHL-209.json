@@ -1,0 +1,94 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-209",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [],
+   "field": "best_source",
+   "id": "q-286df02418",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The Finish Electrical page has empty CAD and build doc folders. Which deck or slides do you point a newcomer to for the finish electrical steps?",
+   "state": "open",
+   "why": "The wiki page gives only a picture folder and a bill of materials."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-cfbe925f40",
+   "sources": [
+    {
+     "quote": "Electrical finishing process / collection. Scope: Defines completion of accessible electrical devices and fixtures after rough-in, including device termination and covers as applicable. Boundary: excludes service equipment and concealed rough wiring except where terminated.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical finishing process / collection. Scope: Defines completion of accessible electrical devices and fixtures after rough-in, including device termination and covers as applicable. Boundary: excludes service equipment and concealed rough wiring except where terminated."
+  },
+  {
+   "field": "best_source",
+   "id": "s-ec03462435",
+   "sources": [
+    {
+     "quote": "https://docs.google.com/spreadsheets/d/1gdLj8JvYkAdIkUwGFVTFmwaP_HZ9aqMLucWQEEtCTTk/edit?gid=974819817#gid=974819817",
+     "sha256": "bdac935652c992cf7d88b7624606f422b566d788625f9e2bd6cbfbc6cf2259e8",
+     "title": "37.5 Finish Electrical",
+     "url": "https://wiki.opensourceecology.org/wiki/37.5_Finish_Electrical"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Finish Electrical wiki page links a bill of materials spreadsheet; its picture folder link is the only other content."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-20d07a512f",
+   "sources": [
+    {
+     "quote": "Box Straightness - boxes may be slightly slanted, because elongated device mount screw on the device itself allows for such minor adjustment",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Boxes may sit slightly slanted, because the elongated device mounting screw slot on the device allows for minor adjustment."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-d3f0d46a48",
+   "sources": [
+    {
+     "quote": "Old work lever failure - this failed because horizontal blocking was in the way. Good solution is brad nails, but they can break the box if no backing exists.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The old work box lever failed because horizontal blocking was in the way; brad nails fix it but can break the box if there is no backing."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-4564ddca08",
+   "sources": [
+    {
+     "quote": "Heat Loss - insulate around edge if needed. Make a neat cutout to leave insulation intact as much as possible.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Where heat loss matters, insulate around the box edge with a neat cutout that leaves the insulation intact."
+  }
+ ],
+ "title": "Finish Electrical",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

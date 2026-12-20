@@ -1,0 +1,181 @@
+{
+ "family": "family:electrical-rough-in",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-095",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-c8a2bf2cae",
+    "s-fe3f6766e1"
+   ],
+   "field": "variants",
+   "id": "q-486069be99",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the quad module route the standard now, with the non-quad route only a fallback?",
+   "state": "open",
+   "why": "The deck says the quad route needs a fully tested and frozen design, which may not be true yet."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-b535a509a8",
+   "sources": [
+    {
+     "quote": "Electrical installation phase / system. Scope: Defines concealed boxes, raceways/cables, routing, supports, and rough-in before finish devices are installed. Boundary: excludes finish devices/fixtures and service-side equipment when separately modeled.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Electrical installation phase / system. Scope: Defines concealed boxes, raceways/cables, routing, supports, and rough-in before finish devices are installed. Boundary: excludes finish devices/fixtures and service-side equipment when separately modeled."
+  },
+  {
+   "field": "best_source",
+   "id": "s-a6c6ddafae",
+   "sources": [
+    {
+     "quote": "Main map in utility wall",
+     "sha256": "98cf6828d92d05d986f45fe48c4bf7573356686cbfbced6bee9eb1bc477bd941",
+     "title": "30 Rough Electrical",
+     "url": "https://wiki.opensourceecology.org/wiki/30_Rough_Electrical"
+    }
+   ],
+   "status": "sourced",
+   "text": "The wiki page points to a main map and a final check, both in the utility wall deck."
+  },
+  {
+   "field": "sequence",
+   "id": "s-3f2c12728a",
+   "sources": [
+    {
+     "quote": "Add boxes = Locate Boxes - reading location from blueprints, add the card stock + magnet.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Boxes are located first from the blueprints, with card stock and a magnet."
+  },
+  {
+   "field": "sequence",
+   "id": "s-674b2c84bf",
+   "sources": [
+    {
+     "quote": "Run wire + fasten wire in location - out of way of future routing",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Next the wire is run and fastened out of the way of future routing."
+  },
+  {
+   "field": "sequence",
+   "id": "s-d45358ee3a",
+   "sources": [
+    {
+     "quote": "Test terminal points",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Terminal points are tested before the front wall is framed."
+  },
+  {
+   "field": "sequence",
+   "id": "s-dce55de15d",
+   "sources": [
+    {
+     "quote": "Add recessed boxes, wire together and test the termini",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "After the beadboard goes on, the recessed boxes are added, wired together, and the ends tested."
+  },
+  {
+   "field": "checks",
+   "id": "s-f68baa32a2",
+   "sources": [
+    {
+     "quote": "Check electrical circuits at Common Wiring Point  - prior to closing off wiring",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Circuits are checked at the common wiring point before the wiring is closed off."
+  },
+  {
+   "field": "variants",
+   "id": "s-c8a2bf2cae",
+   "sources": [
+    {
+     "quote": "Sometimes non-quad build may be necessary in absence of skill or prep.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "A non-quad build is sometimes needed when skill or prep is missing."
+  },
+  {
+   "field": "variants",
+   "id": "s-fe3f6766e1",
+   "sources": [
+    {
+     "quote": "(1) module build, (2) installation, (3) insulation, (4) beadboard are the steps.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The quad module route is build module, install, insulate, beadboard."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-a308e3525b",
+   "sources": [
+    {
+     "quote": "so only one side can be worked at a time. Bottleneck.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "In the non-quad path only one wall side can be worked at a time, which is a bottleneck."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-91a7f62acd",
+   "sources": [
+    {
+     "quote": "thus need to do all the stapling prior to installation of second wall",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "All stapling is done before the second wall goes on."
+  }
+ ],
+ "title": "Rough Electrical",
+ "updated": "2026-12-20T21:02:10+00:00"
+}

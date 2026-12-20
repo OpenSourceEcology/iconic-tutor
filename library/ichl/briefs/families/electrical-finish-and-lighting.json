@@ -1,0 +1,163 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:electrical-finish-and-lighting",
+ "members": [
+  "ICHL-201",
+  "ICHL-209",
+  "ICHL-210",
+  "ICHL-211",
+  "ICHL-212",
+  "ICHL-213",
+  "ICHL-214",
+  "ICHL-215",
+  "ICHL-216",
+  "ICHL-217",
+  "ICHL-218"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-c34394c73c",
+    "s-73546767ef"
+   ],
+   "field": "joints",
+   "id": "q-8128b46ba1",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Do we still use Decora Edge devices with ferrules and pigtails for every device in the finish electrical, or has that changed?",
+   "state": "open",
+   "why": "The note comes from a build notes slide and may predate later builds."
+  },
+  {
+   "about": [
+    "s-cf3a74ee30"
+   ],
+   "field": "why",
+   "id": "q-3cb9d8d758",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Is the saving of 20 to 40 dollars per box for kinetic switches still right with today's parts prices?",
+   "state": "open",
+   "why": "The figure comes from an earlier cost slide."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-04790df8c4",
+   "sources": [],
+   "status": "draft",
+   "text": "Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps."
+  },
+  {
+   "field": "boundary",
+   "id": "s-e8fe2bf262",
+   "sources": [],
+   "status": "draft",
+   "text": "These 11 modules are built the same way and share their answers: Keyless Entry, Finish Electrical, Light Channels, Interior Lights, Vanity Lights, Smoke Alarms, Exterior Lights, Kinetic Switches, Kinetic Switch Receivers, Receptacle Installation, Outlet Covers."
+  },
+  {
+   "field": "why",
+   "id": "s-cf3a74ee30",
+   "sources": [
+    {
+     "quote": "Cost elimination for kinetic switching is $40-60/box, or $20-40 savings per box.",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Switching with kinetic (wireless) switches instead of wired ones saves about $20-40 per box, net of the extra parts and labor."
+  },
+  {
+   "field": "why",
+   "id": "s-8da9fc27b7",
+   "sources": [
+    {
+     "quote": "Extra wire - about 40’ extra wire  for main living room light, double  if made it 3 way - $20-40 savings",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Wireless switching removes the switch box, switch, cover and about 40 feet of extra wire for the main living room light."
+  },
+  {
+   "field": "joints",
+   "id": "s-c34394c73c",
+   "sources": [
+    {
+     "quote": "the Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots. For this, a ferrule is needed.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Decora Edge devices do not accept 14 and 12 gauge wire in adjacent slots, so a ferrule is needed on one of the wires."
+  },
+  {
+   "field": "joints",
+   "id": "s-73546767ef",
+   "sources": [
+    {
+     "quote": "Prepare pigtails - Leviton Decora Edge and others - prepare pigtails, either 3 or 5-slot for any continuing circuit.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "For any continuing circuit, prepare 3-slot or 5-slot pigtails for the Decora Edge devices."
+  },
+  {
+   "field": "tools",
+   "id": "s-91d8f8321f",
+   "sources": [
+    {
+     "quote": "Premap all kinetic switches. Set up a pairing station. Use a power strip + ga 10 wires. Saves you from walking up and down the ladder to pair",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Premap all kinetic switches and pair them at a pairing station made from a power strip and 10 gauge wires, so nobody walks up and down the ladder to pair."
+  },
+  {
+   "field": "tools",
+   "id": "s-4182926686",
+   "sources": [
+    {
+     "quote": "When in pairing mode - you can click on 2 clickers to pair 2 clickers to one controller in one shot.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "When a receiver is in pairing mode, two clickers can be paired to one controller in one pass."
+  },
+  {
+   "field": "why",
+   "id": "s-635c18c3cb",
+   "sources": [
+    {
+     "quote": "Put devices in light boxes to simplify sourcing.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Devices are put into the light boxes to simplify sourcing."
+  }
+ ],
+ "title": "Electrical finish, lighting and controls",
+ "updated": "2026-12-20T21:02:01+00:00"
+}

@@ -1,0 +1,285 @@
+{
+ "family": "family:electrical-finish-and-lighting",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-210",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-1f6ea3af7b",
+    "s-7c5538d0eb"
+   ],
+   "field": "dimensions",
+   "id": "q-ec40a5606a",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The build notes give a 184 inch frame and also list living at 137, kitchen 115 and bath 64. Which channel is the 184 inch one?",
+   "state": "open",
+   "why": "The notes do not say which channel the 184 inch frame belongs to."
+  },
+  {
+   "about": [],
+   "field": "mistakes",
+   "id": "q-190cdbb9fd",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The notes say the fan blows the wrong way. What was wrong, and what is the fix on the next build?",
+   "state": "open",
+   "why": "No fix is recorded."
+  },
+  {
+   "about": [],
+   "field": "neighbors",
+   "id": "q-d022ed7dd5",
+   "kind": "gap",
+   "options": [],
+   "prompt": "The notes mention 2 adapters for the fan box. Which size and kind, and where do they go?",
+   "state": "open",
+   "why": "The slide names the adapters but not their size."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-2d4b66f02f",
+   "sources": [
+    {
+     "quote": "Lighting fixture/support channel. Scope: Defines linear channel/profile carrying or concealing lighting components and its mounting/power interface. Boundary: excludes branch wiring upstream and general ceiling/wall finish.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Lighting fixture/support channel. Scope: Defines linear channel/profile carrying or concealing lighting components and its mounting/power interface. Boundary: excludes branch wiring upstream and general ceiling/wall finish."
+  },
+  {
+   "field": "best_source",
+   "id": "s-5afc519aab",
+   "sources": [
+    {
+     "quote": "*Build procedure [",
+     "sha256": "770da3ae7ca15e9b0406c69e79041b64b276e16e2fd040172d69975a9924b68b",
+     "title": "37.7 Light Channels",
+     "url": "https://wiki.opensourceecology.org/wiki/37.7_Light_Channels"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Light Channels wiki page links a build procedure slide in Build 7 and two tech drawing slides in Build 4."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-628a71643b",
+   "sources": [
+    {
+     "quote": "Make it 22” to have ¼” space between joists.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Each light channel frame is 22 inches wide, which leaves a quarter inch of space between joists."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-1f6ea3af7b",
+   "sources": [
+    {
+     "quote": "Frame up 16’ long -3” -5”=184”. The 5” gives it 1” leeway to fit lengthwise, and then 1.5” to be held up by ends.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The first channel frame is 16 feet long less 3 inches and 5 inches, so 184 inches; the 5 inches allows 1 inch of leeway and 1.5 inches to be held up by each end."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-7c5538d0eb",
+   "sources": [
+    {
+     "quote": "Living - 137” long Kitchen - 115” long Bath - 64” long",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The other channels are living 137 inches, kitchen 115 inches and bath 64 inches long."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-c76d0ddff6",
+   "sources": [
+    {
+     "quote": "10.875” to bottom of light closure so light closure is flush with joists.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The light closure is mounted 10.875 inches below the subfloor so it sits flush with the joists."
+  },
+  {
+   "field": "parts",
+   "id": "s-50dd390245",
+   "sources": [
+    {
+     "quote": "Cut 1x12 down by ½” to accommodate duct height, and make ‘duct’",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The duct inside the channel is framed from 1x12 lumber cut down by a half inch."
+  },
+  {
+   "field": "parts",
+   "id": "s-265770fe10",
+   "sources": [
+    {
+     "quote": "Slit 2x4s for the edge",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 2x4s for the channel edge are slit."
+  },
+  {
+   "field": "joints",
+   "id": "s-a7211652bb",
+   "sources": [
+    {
+     "quote": "Trim edge with 2.25” casing, fat side to the outside of closure. 18 ga brads",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The light closure edge is trimmed with 2.25 inch casing, fat side outside, using 18 gauge brads."
+  },
+  {
+   "field": "joints",
+   "id": "s-a354026de3",
+   "sources": [
+    {
+     "quote": "Blocking at every BB seam",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Blocking goes at every beadboard seam."
+  },
+  {
+   "field": "sequence",
+   "id": "s-655327fd6b",
+   "sources": [
+    {
+     "quote": "Snap chalk line on floor, keeping one side straight.\nCut and mount beadboard + seams, but don’t attach vent side beadboard.\nMake duct, attach to BB, and route it out.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The frame is built first, then a chalk line is snapped on the floor, then beadboard is cut and mounted except the vent side, then the duct is made and routed out."
+  },
+  {
+   "field": "sequence",
+   "id": "s-357a69b14c",
+   "sources": [
+    {
+     "quote": "Wire. Add box and wire both boxes. Mount using under-supports",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The light box hole is cut after measuring reinforcement height; both boxes are wired and mounted using under-supports."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-ce7f434578",
+   "sources": [
+    {
+     "quote": "Shorten structure to Beadboard-Beadboard distance, otherwise risk not fitting, or squeezing insulation, or hitting the joist hanger.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Shorten the structure to the beadboard to beadboard distance, otherwise it may not fit, squeeze the insulation or hit the joist hanger."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-cdce93d5b7",
+   "sources": [
+    {
+     "quote": "Attach insulation using insulation holders so it doesn’t droop over time",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Attach the insulation with insulation holders so it does not droop over time."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-93ef0a58c1",
+   "sources": [
+    {
+     "quote": "Cut register hole 3” away from wall or utility channel or 4” from wall - or 6” from end of the light channel.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The register hole is cut 3 inches from the wall or utility channel, or 4 inches from the wall, or 6 inches from the end of the light channel."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-93e5254543",
+   "sources": [
+    {
+     "quote": "Penetrations - Module 44 has a ¾” hole feeding to light channel",
+     "sha256": "51b4c3ce70eaf7dc016cb69f48f17f66ebfd12cb676c4b73fcf6d4075bf3a74a",
+     "title": "Build 4",
+     "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    }
+   ],
+   "status": "sourced",
+   "text": "Module 44 has a three quarter inch hole feeding the light channel."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-18c3fee647",
+   "sources": [
+    {
+     "quote": "Light channel trim is casing",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "The light channel trim is casing."
+  }
+ ],
+ "title": "Light Channels",
+ "updated": "2026-12-20T21:02:18+00:00"
+}

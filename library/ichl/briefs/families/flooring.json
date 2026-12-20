@@ -1,0 +1,177 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:flooring",
+ "members": [
+  "ICHL-064",
+  "ICHL-202",
+  "ICHL-203",
+  "ICHL-204",
+  "ICHL-205",
+  "ICHL-206",
+  "ICHL-219",
+  "ICHL-242",
+  "ICHL-244",
+  "ICHL-298"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-f8cf5b9f1a",
+    "s-f56460f1cd"
+   ],
+   "field": "sequence",
+   "id": "q-20848a293e",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One deck says do the floor as the last step, after paint and fixtures. Another lays the floor first, then the bottom and top plates. Which order is standard now?",
+   "state": "open",
+   "why": "The order decides whether the floor needs protection and how many cuts the crew makes."
+  },
+  {
+   "about": [
+    "s-052a16fd5e",
+    "s-0ce2878c7e"
+   ],
+   "field": "cuts",
+   "id": "q-ca7402f3f5",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says minimum vinyl plank stagger is 6 inches, another says joint offsets must be at least 10 inches. Which do we use?",
+   "state": "open",
+   "why": "The cut list and layout rule depend on the number."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-a400835e23",
+   "sources": [],
+   "status": "draft",
+   "text": "Finish floor layers and their transitions, from vinyl and tile to sealed, polished or self-leveled concrete."
+  },
+  {
+   "field": "boundary",
+   "id": "s-ae26b38bd5",
+   "sources": [],
+   "status": "draft",
+   "text": "These 10 modules are built the same way and share their answers: Vinyl Flooring Installation, Flooring, Exterior Door Termination Strip, Transition Strip, Stair Transition Strip, Terrace Carpet, Concrete Sealer, Self-Leveling Concrete, Floor Tile, Polished Concrete."
+  },
+  {
+   "field": "joints",
+   "id": "s-3b3fe04ff5",
+   "sources": [
+    {
+     "quote": "Screw or glue. Screw must be countersunk.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Transition strips are fixed with countersunk screws or with glue."
+  },
+  {
+   "field": "tools",
+   "id": "s-1ebade7518",
+   "sources": [
+    {
+     "quote": "Ergonomics: Shears closeby. Carry hammer, block, puller, pen by ear. Blower on tool belt.",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "On vinyl plank, keep shears close by and carry the hammer, tapping block, puller and pen on you, with a blower on the tool belt."
+  },
+  {
+   "field": "cuts",
+   "id": "s-052a16fd5e",
+   "sources": [
+    {
+     "quote": "Minimum cut end and stagger is 6”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "The minimum cut end and stagger for vinyl plank is 6 inches."
+  },
+  {
+   "field": "cuts",
+   "id": "s-0ce2878c7e",
+   "sources": [
+    {
+     "quote": "Joint offsets at least 10”",
+     "sha256": "24e35ffe51b1df3ddf85e33c417585f791e937b80825f9d2521710ca4ae62845",
+     "title": "Build 8 - Cabinets + Stairs + Floor",
+     "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Vinyl plank joint offsets are to be at least 10 inches."
+  },
+  {
+   "field": "sequence",
+   "id": "s-f8cf5b9f1a",
+   "sources": [
+    {
+     "quote": "Take off base trim on 3 sides to do the floor - do not take off the starting side. Do floor as last step.",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Interior flooring is the last step, after paint, devices and fixtures, with base trim removed on three sides."
+  },
+  {
+   "field": "sequence",
+   "id": "s-f56460f1cd",
+   "sources": [
+    {
+     "quote": "Route out the 3 registers (5) Mark and install bottom-top plate",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "The floor-first procedure lays the floor before the bottom and top plates are marked and installed."
+  },
+  {
+   "field": "why",
+   "id": "s-8a807b6113",
+   "sources": [
+    {
+     "quote": "Conclusion: 90 vs 190 cuts of floor, with each cut ½ min - means 100 minutes or under 2 hours for the extra cutting time. 2 hours saved would have to be significantly more than laying down and taping floor protection. Floor protection would take about this much time, thus, no time is saved, and saves walking on eggshells during rest of finishing.",
+     "sha256": "e34e3133dc505ce12c820ac08dfdc0ad95fd12b88db429fc1a546e21e1c1be36",
+     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    }
+   ],
+   "status": "sourced",
+   "text": "Laying floor last costs about 100 extra minutes of cutting, which the source says is about what floor protection would take, so floor-first saves no time."
+  },
+  {
+   "field": "parameters",
+   "id": "s-67b17dce78",
+   "sources": [
+    {
+     "quote": "Keep ⅜” spacer above floor for future flooring",
+     "sha256": "d4d2fbb283ce33f2f602bed1a9d3f5bcb713f42ba207efe683d5b42b3d9120cb",
+     "title": "Build 7 - Utility Wall",
+     "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    }
+   ],
+   "status": "sourced",
+   "text": "Baseboards are installed lightly before the floor, keeping a 3/8 inch spacer above the floor for future flooring."
+  }
+ ],
+ "title": "Flooring and concrete finishes",
+ "updated": "2026-12-20T21:02:02+00:00"
+}

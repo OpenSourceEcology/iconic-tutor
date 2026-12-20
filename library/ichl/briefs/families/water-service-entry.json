@@ -1,0 +1,167 @@
+{
+ "family": null,
+ "format": "ose-module-brief/1",
+ "key": "family:water-service-entry",
+ "members": [
+  "ICHL-011",
+  "ICHL-106",
+  "ICHL-108",
+  "ICHL-109",
+  "ICHL-110"
+ ],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-a7d578cf91",
+    "s-b8dbc2db84"
+   ],
+   "field": "parameters",
+   "id": "q-0183823291",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "One slide says the water line is 40 inches deep, another says the city line is 4 feet deep. How deep do we dig for the tap and the service line?",
+   "state": "open",
+   "why": "Dig depth sets the pit and trench dimensions and the frost cover."
+  },
+  {
+   "about": [],
+   "field": "joints",
+   "id": "q-7d09917454",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Underground copper joints are listed as compression, flare and packed. Which one do we use at the meter setter and which at the tap?",
+   "state": "open",
+   "why": ""
+  },
+  {
+   "about": [
+    "s-95857add24"
+   ],
+   "field": "joints",
+   "id": "q-e6e7ae46c7",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "The notes say black SIDR pipe does not work with CTS and list a CTS to SIDR transition. Is that still the pipe combination we use?",
+   "state": "open",
+   "why": "It decides the transition fitting on the bill of materials."
+  }
+ ],
+ "registry_revision": null,
+ "statements": [
+  {
+   "field": "what",
+   "id": "s-376c19807b",
+   "sources": [],
+   "status": "draft",
+   "text": "City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements."
+  },
+  {
+   "field": "boundary",
+   "id": "s-23b733e565",
+   "sources": [],
+   "status": "draft",
+   "text": "These 5 modules are built the same way and share their answers: Water Meter, Water Hookup, City Water Tap, Water Meter Assembly, Water Service Entrance."
+  },
+  {
+   "field": "joints",
+   "id": "s-1888cc82bb",
+   "sources": [
+    {
+     "quote": "Connect - insert copper, screw down 1.5 turns, and tighten clamp screw",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "At the meter setter a copper line is connected by inserting the copper, screwing the nut down 1.5 turns, and tightening the clamp screw."
+  },
+  {
+   "field": "joints",
+   "id": "s-07f4cd462d",
+   "sources": [
+    {
+     "quote": "Copper plumbing underground Compression Flare Pack",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Underground copper connections are listed as compression, flare and packed types."
+  },
+  {
+   "field": "parameters",
+   "id": "s-a7d578cf91",
+   "sources": [
+    {
+     "quote": "Verify water location with Jeff - 40” deep. Reconcile As-Builts",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The water line location was noted as 40 inches deep for the Sycamore house build."
+  },
+  {
+   "field": "parameters",
+   "id": "s-b8dbc2db84",
+   "sources": [
+    {
+     "quote": "Dig - 12” bucket  at 4’ deep for water. City line is 4’ deep.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The dig for the water line is made at 4 feet deep because the city line is 4 feet deep."
+  },
+  {
+   "field": "joints",
+   "id": "s-95857add24",
+   "sources": [
+    {
+     "quote": "CTS to SIDR transition SIDR -  black pipe does not work with CTS",
+     "sha256": "532658925b04ab98e7de04c3f68043df3eecabd28ef185a908a871d038e65e81",
+     "title": "SH7 Build Working Doc",
+     "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    }
+   ],
+   "status": "sourced",
+   "text": "Black SIDR pipe does not work with CTS pipe, so a CTS to SIDR transition is listed for the water supply."
+  },
+  {
+   "field": "tools",
+   "id": "s-31f3b8873e",
+   "sources": [
+    {
+     "quote": "Rent Terex TLB840R 16.4’ dig. 16.8klb, 72 hp, 7.5’ wall dig. $420+8% damage waiver",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "The water and sewer dig was planned with a rented Terex TLB840R backhoe."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-8859a05ab2",
+   "sources": [
+    {
+     "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
+     "sha256": "38c0a2483a68a350f84a31383b498792a975111f7e7d4e07a5742a820b3706b3",
+     "title": "Build 5",
+     "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    }
+   ],
+   "status": "sourced",
+   "text": "Unmapped crossing pipes derailed the planned 8 hour dig."
+  }
+ ],
+ "title": "Water service entry",
+ "updated": "2026-12-20T21:02:03+00:00"
+}

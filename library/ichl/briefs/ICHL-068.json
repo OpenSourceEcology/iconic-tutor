@@ -1,0 +1,726 @@
+{
+ "family": "family:light-frame-panel",
+ "format": "ose-module-brief/1",
+ "key": "ICHL-068",
+ "members": [],
+ "parking_lot": [],
+ "questions": [
+  {
+   "about": [
+    "s-e09ef69f58",
+    "s-ff8cf2fa84"
+   ],
+   "field": "parts",
+   "id": "q-4be8f9e7d7",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The truss web OSB is given as 1/2 inch in Truss Design and 7/16 inch in the truss schema deck and the production instructions. Which do we buy and build?",
+   "state": "open",
+   "why": "The web thickness sets the stock, the cut list and the scab thickness."
+  },
+  {
+   "about": [
+    "s-f15ef738d2",
+    "s-f020fbcc21"
+   ],
+   "field": "function",
+   "id": "q-2618cfce40",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "Truss Design uses 425 psi tension for SPF #2 in its header and later concludes that 500 psi seems right. Which value does the design check use?",
+   "state": "open",
+   "why": "The allowable tension decides how long a chord can go without reinforcement."
+  },
+  {
+   "about": [
+    "s-e19185337c",
+    "s-122d3d9d41"
+   ],
+   "field": "parameters",
+   "id": "q-abb82e1547",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "For a 24 foot truss on a 20 foot span, one line says an 8 foot bottom reinforcement is enough and another says 16 feet. Which one is the build rule, and at what roof load?",
+   "state": "open",
+   "why": "The reinforcement length goes straight onto the cut list."
+  },
+  {
+   "about": [
+    "s-be7e8aa085",
+    "s-799a150206"
+   ],
+   "field": "joints",
+   "id": "q-f7c90944a3",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "To splice a 2x4 chord, Truss Design says a 24 inch scab needs 17 nails per side; the production instructions say 8 nails per side for a 2 foot scab. Which do we nail?",
+   "state": "open",
+   "why": "The nail count affects strength at the splice."
+  },
+  {
+   "about": [
+    "s-99b1c29773",
+    "s-c16400e032"
+   ],
+   "field": "joints",
+   "id": "q-ae3ce24568",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The staples on an OSB scab are given as 1 per 4 square inches, as 25 per side of break, and as 13 per side for a 24 inch scab. Which is the rule?",
+   "state": "open",
+   "why": "The staple count goes on the field sheet."
+  },
+  {
+   "about": [
+    "s-528c2dcb97",
+    "s-a30826311f"
+   ],
+   "field": "joints",
+   "id": "q-6c4e97ff26",
+   "kind": "conflict",
+   "options": [],
+   "prompt": "The scab is 6 inches wide when exactly 8 feet from the end in one line and 12 inches in another. Which applies at exactly 8 feet?",
+   "state": "open",
+   "why": "It decides the scab width at a common position."
+  },
+  {
+   "about": [
+    "s-e19185337c"
+   ],
+   "field": "undecided",
+   "id": "q-9cc756a888",
+   "kind": "confirm",
+   "options": [],
+   "prompt": "Truss Design marks key lines as needing a check and says the calculations were redone after a mix-up of inches and feet. Has an engineer verified the 24 foot and 32 foot span results?",
+   "state": "open",
+   "why": "The reinforcement and span rules depend on these calculations."
+  },
+  {
+   "about": [],
+   "field": "undecided",
+   "id": "q-018f559275",
+   "kind": "gap",
+   "options": [],
+   "prompt": "Truss Design lists a '24 foot truss with 23 foot span' line that is unfinished, and a 'Day 5 OSB Scabs' section that is empty. What are the answers?",
+   "state": "open",
+   "why": "These are open parts of the design."
+  },
+  {
+   "about": [],
+   "field": "function",
+   "id": "q-606311c799",
+   "kind": "gap",
+   "options": [],
+   "prompt": "What must the auxiliary trusses meet to reduce the effective span of the main truss?",
+   "state": "open",
+   "why": "Truss Design leaves this as the open question."
+  }
+ ],
+ "registry_revision": 339153,
+ "statements": [
+  {
+   "field": "boundary",
+   "id": "s-95d7ccdb2f",
+   "sources": [
+    {
+     "quote": "Structural assembly. Scope: Defines a generic truss as a load-bearing triangulated roof/long-span framing assembly and its member/connective geometry. Boundary: excludes roof covering, ceiling finish, gutters, and project-specific long-span truss variants.",
+     "revid": 339153,
+     "title": "Iconic CAD Housing Library Registry",
+     "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+    }
+   ],
+   "status": "sourced",
+   "text": "Structural assembly. Scope: Defines a generic truss as a load-bearing triangulated roof/long-span framing assembly and its member/connective geometry. Boundary: excludes roof covering, ceiling finish, gutters, and project-specific long-span truss variants."
+  },
+  {
+   "field": "best_source",
+   "id": "s-793004fb5f",
+   "sources": [
+    {
+     "quote": "[[Truss Design]] - for low cost, engineered trusses.",
+     "sha256": "5d5fca76a7dacbd00582d0bcfa5818a8d8ae9815dc989dfc59ee327b473e6cbe",
+     "title": "Truss",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Truss page recommends Truss Design for low cost, engineered trusses."
+  },
+  {
+   "field": "best_source",
+   "id": "s-d2f3200e4b",
+   "sources": [
+    {
+     "quote": "[[Detailed 24' Truss Production Instructions]]",
+     "sha256": "5d5fca76a7dacbd00582d0bcfa5818a8d8ae9815dc989dfc59ee327b473e6cbe",
+     "title": "Truss",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss"
+    }
+   ],
+   "status": "sourced",
+   "text": "The Truss page points to the detailed 24 foot truss production instructions as the build procedure."
+  },
+  {
+   "field": "what",
+   "id": "s-e09ef69f58",
+   "sources": [
+    {
+     "quote": "Truss consists of 7/16” OSB web, and two 2x4 pieces of lumber on top and bottom of the OSB to one side attached to the OSB",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A truss is a 7/16 inch OSB web with a 2x4 chord on top and bottom, on one side of the web."
+  },
+  {
+   "field": "what",
+   "id": "s-ff8cf2fa84",
+   "sources": [
+    {
+     "quote": "We are ending up with 24' long, 1/2\"x16\" tall OSB web trusses with 2x4s as the upper and lower chord.",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "Truss Design describes 24 foot long trusses with a 1/2 inch by 16 inch tall OSB web and 2x4 upper and lower chords."
+  },
+  {
+   "field": "parts",
+   "id": "s-4d00ac01f9",
+   "sources": [
+    {
+     "quote": "The 2x4 lumber is attached on edge to the OSB, not flat.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 2x4 chords are attached on edge to the OSB, not flat."
+  },
+  {
+   "field": "parts",
+   "id": "s-a95330f34b",
+   "sources": [
+    {
+     "quote": "The ends of the truss are capped with another 2x4 attached on edge to the ends of the truss.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The ends of the truss are capped with another 2x4 on edge."
+  },
+  {
+   "field": "parts",
+   "id": "s-9a93e5bbcc",
+   "sources": [
+    {
+     "quote": "Wherever the truss rests on a top plate, another vertical 2x4 is used between the top and bottom chords, attached on edge to the OSB and to the top and bottom chords.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Where the truss rests on a top plate, a vertical 2x4 goes between the top and bottom chords, on edge against the OSB."
+  },
+  {
+   "field": "parts",
+   "id": "s-9343c117c9",
+   "sources": [
+    {
+     "quote": "Max length of a 2x4 chord member is 20’, otherwise each chord member is made of more than one piece of 2x4.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A chord member is at most 20 feet; longer chords are made of more than one 2x4."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-60d93af69c",
+   "sources": [
+    {
+     "quote": "16” height is convenient for getting 3 strips,  8’ long  from a standard sheet of OSB",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Standard truss height is 16 inches, and 16 inches gives three 8 foot strips from a sheet of OSB."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-2dc674ca56",
+   "sources": [
+    {
+     "quote": "Height can be anywhere from 3” to 48”",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Truss height can range from 3 inches to 48 inches."
+  },
+  {
+   "field": "dimensions",
+   "id": "s-70957350e0",
+   "sources": [
+    {
+     "quote": "Trusses are spaced 24” typical, but a higher schedule can be used as well.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trusses are typically spaced 24 inches, and a tighter or wider schedule can be used."
+  },
+  {
+   "field": "joints",
+   "id": "s-758551d885",
+   "sources": [
+    {
+     "quote": "Nail OSB to the chords at 6” spacing using minimum 2-⅜” long ring shank nails",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The OSB is nailed to the chords at 6 inch spacing with ring shank nails at least 2-3/8 inches long."
+  },
+  {
+   "field": "joints",
+   "id": "s-a51def56b0",
+   "sources": [
+    {
+     "quote": "At every 8’, there is a scab made of 7/16” OSB which is directly in contact with the OSB web.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 7/16 inch OSB scab sits over each 8 foot OSB web joint, on the inside face with the chords."
+  },
+  {
+   "field": "joints",
+   "id": "s-528c2dcb97",
+   "sources": [
+    {
+     "quote": "Scab is 6 inches wide if it is more than 8’ from the end of the truss, and 12” if it is equal to or  less than 8’ from the end of the truss",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The OSB scab is 6 inches wide when more than 8 feet from the truss end, and 12 inches wide when 8 feet or less from the end."
+  },
+  {
+   "field": "joints",
+   "id": "s-a30826311f",
+   "sources": [
+    {
+     "quote": "Scab is 6” if at 8’ from edge or greeted. 12” otherwise.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A second note in the same deck says the scab is 6 inches if at 8 feet from the edge, and 12 inches otherwise."
+  },
+  {
+   "field": "joints",
+   "id": "s-99b1c29773",
+   "sources": [
+    {
+     "quote": "There is a 16 gauge, 1” or 7/16” wide staple - ½” long - for every 4 square inches of the scab connecting the scab to the web",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The scab is stapled to the web with one 16 gauge staple, 1/2 inch long, for every 4 square inches of scab."
+  },
+  {
+   "field": "joints",
+   "id": "s-c16400e032",
+   "sources": [
+    {
+     "quote": "Insert the OSB patches, and staple using 1\" staples. Use 25 staples per side of break.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "The 24 foot production instructions call for 25 staples per side of break for the OSB patch, using 1 inch staples."
+  },
+  {
+   "field": "joints",
+   "id": "s-799a150206",
+   "sources": [
+    {
+     "quote": "nail off with 8 nails per side of break for the 2' 2x4 scabs using 3\" nails, and 16 nails per side of break for the 4' scab.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "The truss production instructions use 8 nails per side of break for a 2 foot 2x4 scab and 16 per side for a 4 foot scab, with 3 inch nails."
+  },
+  {
+   "field": "joints",
+   "id": "s-be7e8aa085",
+   "sources": [
+    {
+     "quote": "Minimum scab for tensile strength  recovery between butt-joined 2x4x is 24\" and requires 17 nails per side",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "Truss Design says a 24 inch scab between butt-joined 2x4s needs 17 nails per side to match the full tensile strength of the wood."
+  },
+  {
+   "field": "joints",
+   "id": "s-64b112c450",
+   "sources": [
+    {
+     "quote": "If chords are made from multiple pieces of lumber, the scab must be 4’ long for the bottom chord, and 2’ long for the top chord.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The scab on a spliced chord is 4 feet long for the bottom chord and 2 feet long for the top chord."
+  },
+  {
+   "field": "sequence",
+   "id": "s-1cac7f47fd",
+   "sources": [
+    {
+     "quote": "Stick out extra material from both sides to allow for a 'lifting handle' on each end.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "Production starts with all materials precut and all tools prepped; the chord lumber then goes in the jig, laid to the mark with extra sticking out each end as a lifting handle."
+  },
+  {
+   "field": "sequence",
+   "id": "s-5c9b8ec1e5",
+   "sources": [
+    {
+     "quote": "Place OSB on top of jig one at a time fixing one at a time at 4 corners.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "The OSB goes on top of the jig one piece at a time, fixed at 4 corners, then nailed off before the assembly is flipped."
+  },
+  {
+   "field": "sequence",
+   "id": "s-e4dcfc01d0",
+   "sources": [
+    {
+     "quote": "Move finished truss upside down to the pallet.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "After flipping, the scabs and OSB patches go in, the excess lumber is cut off at the ends, and the finished truss is moved upside down to the pallet."
+  },
+  {
+   "field": "tools",
+   "id": "s-0856801f18",
+   "sources": [
+    {
+     "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "Production uses one air hose with a triple divider feeding three guns: 2-3/8 inch nails, 3 inch nails and staples, plus a screw gun and a cordless saw."
+  },
+  {
+   "field": "tools",
+   "id": "s-cb645df144",
+   "sources": [
+    {
+     "quote": "Data: 19 min 10 sec achieved on first try on 7/19/25. Key is rapid bump mode with 10 PSF compressor and 60 gal tanks.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "A first try at a 24 foot truss took 19 minutes 10 seconds on 7/19/25, using bump mode on the guns."
+  },
+  {
+   "field": "materials",
+   "id": "s-a2330f9aea",
+   "sources": [
+    {
+     "quote": "2-⅜” ring shank nails, 0.120 gauge, bright, 30 degree",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The truss uses 2-3/8 inch ring shank nails, 0.120 gauge, bright, 30 degree, offset round head."
+  },
+  {
+   "field": "materials",
+   "id": "s-069fdf5fbc",
+   "sources": [
+    {
+     "quote": "Truss - $7.10 * 2.5=$17.75 + OSB at $10.22 is $4.25 = $22 - same deal. But over 20’ - goes exponentially high.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "A 20 foot truss costs about $22 (2.5 times $7.10 for lumber plus $4.25 for OSB), and cost climbs steeply beyond 20 feet."
+  },
+  {
+   "field": "function",
+   "id": "s-3784bb4efc",
+   "sources": [
+    {
+     "quote": "Bottom chord is in tension, top chord in compression.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "The bottom chord is in tension and the top chord is in compression; shear is zero mid-span and highest at the bearing points."
+  },
+  {
+   "field": "function",
+   "id": "s-f15ef738d2",
+   "sources": [
+    {
+     "quote": "Design value of 425 psi tension is used for SPF #2 lumber.",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "Truss Design uses a design tension value of 425 psi for SPF #2 lumber."
+  },
+  {
+   "field": "function",
+   "id": "s-f020fbcc21",
+   "sources": [
+    {
+     "quote": "'''500 seems to be right '''",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "Truss Design's later notes conclude that 500 psi tensile for SPF seems right."
+  },
+  {
+   "field": "why",
+   "id": "s-f2ba3f8a60",
+   "sources": [
+    {
+     "quote": "use auxiliary trusses to effectively reduce span, and address the main challenge - that the bending moment goes as the square of the truss length!",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "Auxiliary trusses reduce the effective span of the main truss, which matters because bending moment grows with the square of the span."
+  },
+  {
+   "field": "parameters",
+   "id": "s-e19185337c",
+   "sources": [
+    {
+     "quote": "Single truss no longer works with 20' span - but works with an 8' reinforcement.",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "A single truss no longer works at a 20 foot span but works with an 8 foot reinforcement."
+  },
+  {
+   "field": "parameters",
+   "id": "s-122d3d9d41",
+   "sources": [
+    {
+     "quote": "24' truss - with 20' span - needs 16' reinforcement",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "Another line says a 24 foot truss with a 20 foot span needs a 16 foot reinforcement, and that this is the Hangar design."
+  },
+  {
+   "field": "materials",
+   "id": "s-513f115cd2",
+   "sources": [
+    {
+     "quote": "'''Point - keep full OSB sheet at ends. Keep full chord in middle.'''",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "Truss Design says to keep the full OSB sheet at the ends and a full chord in the middle."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-38b1f71edb",
+   "sources": [
+    {
+     "quote": "there could be a break in the OSB in the middle, and it would not affect the truss bearing capacity much - but a break near the support points would be catastrophic.",
+     "sha256": "e11d6b5c52bab36687ba22d7395da6c82fe5c7a296b408578dde6731daa7ae57",
+     "title": "Truss Design",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+    }
+   ],
+   "status": "sourced",
+   "text": "A break in the OSB web near the support points would be catastrophic, while a break in the middle would not affect capacity much."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-23791f1b72",
+   "sources": [
+    {
+     "quote": "you can substitute 3\" for 2-3/8\", but you cannot substitute 2-3/8\" nails for 3\" nails.",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "3 inch nails can substitute for 2-3/8 inch nails, but 2-3/8 inch nails cannot substitute for 3 inch nails."
+  },
+  {
+   "field": "mistakes",
+   "id": "s-b21ec1b20b",
+   "sources": [
+    {
+     "quote": "accommodate ⅛” gaps (1” drift every [8] 2’ OC trusses - must be corrected by cutting with cordless saw)",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "On top OSB over 2 foot centers, expect about 1 inch of drift every 8 trusses, corrected by cutting with a cordless saw."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-e683eb5ca9",
+   "sources": [
+    {
+     "quote": "¾” floor or roof OSB is attached to the top chord. Nailing schedule is every 12” in the field of the OSB, and 6” on the edges of the OSB.",
+     "sha256": "8ef94983d9dfb21f10227be965806c3c1ee53d9601bb070dac6cb2cc8d35b193",
+     "title": "Truss Schema",
+     "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Floor or roof OSB of 3/4 inch attaches to the top chord, nailed every 12 inches in the field and 6 inches on the edges."
+  },
+  {
+   "field": "neighbors",
+   "id": "s-4c34f8a682",
+   "sources": [
+    {
+     "quote": "Minimum for is 1200 lb per truss along entire 60’ truss - 12 screws, 24 nails.",
+     "sha256": "e8482a0feaf259b9e6ce7a22a391a0959f1f42b0afc7b8017f407b4f3572900d",
+     "title": "Build Cheatsheets - Hangar + RLF",
+     "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    }
+   ],
+   "status": "sourced",
+   "text": "Truss hold-down to the top plate is checked at a minimum 1200 lb per truss, taken as 12 screws or 24 nails over a 60 foot truss."
+  },
+  {
+   "field": "cuts",
+   "id": "s-c35ab46500",
+   "sources": [
+    {
+     "quote": "All materials are precut: strips of 7/16\" OSB",
+     "sha256": "7e3f128960ad62cf36f9b59509ebfe17eb727a039947d10e473654ea20f0f513",
+     "title": "Detailed 24' Truss Production Instructions",
+     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+    }
+   ],
+   "status": "sourced",
+   "text": "All truss materials are precut before production, starting with strips of 7/16 inch OSB laid under the work table."
+  },
+  {
+   "field": "variants",
+   "id": "s-b6b61f18b3",
+   "sources": [
+    {
+     "quote": "I-joists are used in [[Hangar]], [[Rapid Learning Facility]], [[Seed Eco-Home 6]], and tapered ones came in in [[Seed Eco-Home 7]]",
+     "sha256": "9a45289b74767786d90f3e7677ca4e0054e3968a07a78f0240a4a24b9fdbcff5",
+     "title": "11 Roof",
+     "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
+    }
+   ],
+   "status": "sourced",
+   "text": "Trusses in the Seed Eco-Home 6 roof are I-joist style trusses; Seed Eco-Home 7 has tapered ones."
+  },
+  {
+   "field": "field_sheet",
+   "id": "s-12ba2cda66",
+   "sources": [
+    {
+     "quote": "You provide the length, height, number of trusses, and spacing of trusses.",
+     "sha256": "a9bec5c3d228e547037dfcbde1a5ecaad1494c6d265276d87f1a158be5deaf77",
+     "title": "Truss Schema",
+     "url": "https://wiki.opensourceecology.org/wiki/Truss_Schema"
+    }
+   ],
+   "status": "sourced",
+   "text": "A generator exists: the truss schema is a JSON file, an instance file gives length, height, number of trusses and spacing, and a compiler makes FreeCAD geometry."
+  }
+ ],
+ "title": "Truss",
+ "updated": "2026-12-20T21:02:07+00:00"
+}
