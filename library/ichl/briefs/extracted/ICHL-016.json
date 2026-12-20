@@ -1,0 +1,121 @@
+{
+ "key": "ICHL-016",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The 4 Framing page lists, under Build Docs, a Windows link to the slide deck that documents window framing.",
+   "source": {
+    "page": "4 Framing",
+    "quote": "=Build Docs=\n*Walls - [https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8/edit?slide=id.g3d147f3ed58_0_59#slide=id.g3d147f3ed58_0_59]\n*Windows - [https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8/edit?slide=id.g3da6a598bf7_0_0"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Use 4 foot wide modules, with a height of 8, 9 or 10 feet.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "Use 4’ wide modules, with height of 8, 9, 10’"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The window opening has a header directly above the rough opening, with cripples above the header.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "Window has a header directly above rough opening\nCripples are above header."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The header is a single or double member, sized from a header span table.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "Use Header Span Table for the header size (single or double)"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A horizontal header nailer is used because it gives a required fastening surface and acts as a '2x7'.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "Use a horizontal header nailer - as it provides a required surface for fastening, and functions as a ‘2x7’"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "One or two jack studs may be needed, read from the header span table.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "You may need one or 2 jack studs (NJ in Header Span Table)"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Minimum window sill height is 2 feet, so small children cannot fall out.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "Minimum height of window sill is 2’ (so babies don’t fall out)"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A single 2x6 header in a 24 foot wide single story building can span 2 feet 7 inches, enough for a 30 inch window.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "For example, a single 2x6 header in a 24’ wide single story building can span 2’7” (good for a 30” window)"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Use precut studs, but the actual height is then 3/8 inch lower; with full length studs the height is full.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "Use precut studs, but, actual height is ⅜” lower \nIf full length studs are used, height is full and not ⅜” lower"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Use a double top plate and ignore advanced framing, because advanced framing requires more explaining to code officials.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "Use double top plate - \nignore advanced framing because this requires more explaining to code officials."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Blocking goes in every 2 feet starting from the subheader.",
+   "source": {
+    "deck": "1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "quote": "Blocking every 2’ starting from subheader"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "How much bigger than the window is the rough opening, in width and height?",
+   "why": "The framing layout cannot be drawn without the rough opening.",
+   "about": []
+  },
+  {
+   "field": "parts",
+   "kind": "confirm",
+   "prompt": "The header example is a single 2x6 in a 24 foot wide, single story building. Is the header sized differently for a two-story building?",
+   "why": "The span table the slide relies on depends on the load above.",
+   "about": [
+    7
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "The slide says to read header size and jack studs from a header span table but does not give the table. What header and how many jack studs does each of our window widths get?",
+   "why": "The cut list needs a definite header size for each window width.",
+   "about": [
+    3,
+    5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "key": "ICHL-076",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "quote is only a bare link label",
+   "text": "The Roof Gravel wiki page points to the Seed Eco-Home 4 Build Instructions and to a bulk Pea Gravel page.",
+   "source": {
+    "page": "16 Roof Gravel",
+    "quote": "*Bulk - [[Pea Gravel]]"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Bulk river gravel was priced at $40 per ton in 2022.",
+   "source": {
+    "page": "Pea Gravel Sourcing",
+    "quote": "=Bulk=\nhttps://hollidaysand.com/product/river-gravel/\n\n$40/ton in 2022"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "On pallets, pea gravel comes 64 bags of 50 lb per pallet.",
+   "source": {
+    "page": "Pea Gravel Sourcing",
+    "quote": "=Pallets=\n*64 bags of 50 lb per pallet."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In the task list, pea gravel is hoisted and spread after the top band mount and gravel mesh, top band, rubber caulk and membrane puncture fixes, and before the PV runners and band mount are stained.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Install Top Band mount + Gravel Mesh\nInstall Top Band except 1 piece\nRubber caulk top band (3 sides)\nFix any Roofing Membrane punctures\nHoist and Spread Pea Gravel\nStain PV runners + Band Mount"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Gravel is hoisted and spread roughly to keep half fill at the runners for staining, with gravel against the top band to protect the rubber caulk.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Gravel.  hoist and spread roughly to maintain half fill at the runners for staining. Gravel against the top band to protect the rubber caulk."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "With the gravel in place, the joists and roof edge 2x6 are spray-stained, then the gravel is smoothed to the top of the runners.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Stain. With gravel in place - spray-stain the joists + roof edge 2x6\nSmooth gravel, take it to the top of runners."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "The gravel is smoothed to the top of the runners. How deep does that make the gravel layer?",
+   "about": [
+    5
+   ],
+   "why": "Gravel depth and load are the first things the module has to define."
+  },
+  {
+   "field": "materials",
+   "kind": "gap",
+   "prompt": "The sourcing page lists bulk river gravel and 50 pound bags on pallets. Which goes on the roof, and what size of gravel?",
+   "about": [
+    1,
+    2
+   ],
+   "why": "Both bulk and 50 lb bags are mentioned but not which was used."
+  }
+ ]
+}

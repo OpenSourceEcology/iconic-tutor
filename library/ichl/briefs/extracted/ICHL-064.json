@@ -1,0 +1,83 @@
+{
+ "key": "ICHL-064",
+ "statements": [
+  {
+   "field": "sequence",
+   "text": "Fix the starting row first, predrilled and screwed at the hidden edge, so it does not move.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Number one priority is to establish the starting row and fix it securely (predrill + screwdown at hidden edge) so it doesn’t move."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Row 2 is worked a full row at a time, and the following rows continue as full rows.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Row 2: Work full row at a time. Lay out all of Row 2, using the Unlimited Full Row Laying Technique. Continue with full rows."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Verify that the last strip in the hallway is not a sliver; in this build the fit came out exact at 6 strips.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Verify that las strip of hallway does not involve a sliver. It so happens the fit is exact for 6 strips."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Do not mark flooring for two bedroom doors at once; it is too complicated and prone to rework. Divide and conquer.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Do not attempt to mark flooring for both doors (Bedroom 1 + 2) at the same, as this is too complicated and prone to rework. Divide and conquer here."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "If a lip is cut off, glue it with Clear Gorilla Glue, not original Gorilla Glue; wood glue does not work on LVP.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Cut lip off and glue if needed. Use Clear Gorilla Glue, not original gorilla glue. Wood glue does not work on LVP."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Notes from the manufacturer instructions give floor flatness of 1/8 inch over 6 feet.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "From the manufacturer instructions. Buy.\nGrout lines larger than 1/16” must be filled in\nFlatness of floor - ⅛” for 6’"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Cut several pieces at a time, using halves, thirds and two-thirds.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Cut multiple pieces at a time. Do a ½, ⅓, ⅔."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Remove the vinyl edge at the tub with shears to give more expansion room.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Take off tub edge from vinyl to give more expansion room - use shear."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What expansion gap do we leave at walls and fixed objects for the vinyl plank?",
+   "why": "The sources say to leave expansion room but never give a number."
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What product is the plank: brand, thickness and plank width?",
+   "why": "The bill of materials and cut layout need it."
+  }
+ ]
+}

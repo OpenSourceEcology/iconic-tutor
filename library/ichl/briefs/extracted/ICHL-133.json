@@ -1,0 +1,92 @@
+{
+ "key": "ICHL-133",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "A linked slide notes that on the second floor it goes into the utility wall.",
+   "source": {
+    "page": "Bathroom Sink Drain Assembly",
+    "quote": "Second floor - goes into the utility wall"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The wiki page says to see the double wall in the master CAD.",
+   "source": {
+    "page": "Bathroom Sink Drain Assembly",
+    "quote": "See double wall in the [[Master CAD]]"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "Master CAD is the most complete CAD set, for Seed Eco-Home 4, and the main basis for Iconic CAD, minus later iterations of modular trusses, the modularized power center and the modularized heat pump.",
+   "source": {
+    "page": "Master CAD",
+    "quote": "refers to the most complete CAD set - for Seed Eco-Home 4 - [[Seed Eco-Home 4 3D CAD]]\n\nThis is main basis for Iconic CAD completion, minus later iterations of modular trusses and modularized power center and modularized heat pump."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The double sink in Bathroom 2 requires 33 inches of drain separation.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height\n33” drain separation required"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On floor 2 there is a tee; the drain is 10-3/8 inches from the back wall and 7.5 inches below the vanity surface (not the top of the backsplash), and drains are about 14 inches from the edge.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Floor 2: Tee on floor 2. Drain is 10-⅜” from back wall. Drain is 7.5” below vanity surface (not top of backsplash). Drains are ~14” from edge."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On floor 1 the drain is about 24.5 inches from the edge (half way) and 10-3/8 inches from the back wall.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Floor 1: Drain is about 24.5” from edge (half way), 10-⅜” from back wall"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Sending the pipe to the back wall this way is hell for labor and part count, 12 glue joints and 24 parts; it can be done instead with 2 parts and no glue.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Send pipe to back wall - more space available.\nBut this is hell from the labor + part count perspective.\nWe can avoid this hell  labor persective - 12 glue joints, 24 parts) with 2 parts, no glue."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Oversize the bath sink to allow not using an air admittance valve, if the authority having jurisdiction allows.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Oversize bath sink to allow non-use of AAV if AHJ allows"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "gap",
+   "prompt": "Which bathroom sink drain versions do we build: single sink, double vanity, or both, and on which floors?",
+   "why": "Bathroom 2 has a double sink with 33 inches of drain separation, and drain positions are given for floor 1 and floor 2.",
+   "about": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "Build 8 puts the vanity drain 10-3/8 inches from the back wall and 7.5 inches below the vanity surface. Are those the final rough-in numbers?",
+   "why": "They come from one build's notes.",
+   "about": [
+    4,
+    5
+   ]
+  }
+ ]
+}

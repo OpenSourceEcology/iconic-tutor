@@ -1,0 +1,79 @@
+{
+ "key": "ICHL-212",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Vanity Lights wiki page links a vanity light locations example.",
+   "source": {
+    "page": "Vanity Lights",
+    "quote": "*Vanity light locations example ["
+   }
+  },
+  {
+   "field": "parts",
+   "text": "For the first floor vanity lights (boxes B39-40), 2 square boxes are used; 20 ci is needed for receiver plus light, and the second light has no receiver.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Box B39-40 - Vanity Lights First Floor + Bath GFCI 1 = Box BG1\n\n2 square boxes, 20 ci needed for receiver + light. Second light has no receiver."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Build 4 slide for the first floor vanity light boxes gives 90 inches from the floor, sill plate included.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Box B39-40 - Vanity Lights First Floor + Bath GFCI 1 = Box BG1\n\n2 square boxes, 20 ci needed for receiver + light. Second light has no receiver.\n90” from floor (sill plate included)"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In Build 8 the vanity mirror is marked 42 inches high on the 1st floor and 44 inches on the 2nd, between the lights; the QC height, 5 + 34 + 5 inches above the vanity = 44 inches, is even with the top of the electrical box.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Vanity Mirror\nMark location - 42”/44” (1st/2nd) high and between lights, horizontal orientation\nQC height - 5” + 34” + 5” above vanity = 44” - even with top of electrical box. 42” on first floor."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "First floor vanity wiring is 8 feet 11 inches of 14/2 upstream to B34.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Box B39-40 - Vanity Lights First Floor + Bath GFCI 1 = Box BG1\n\n2 square boxes, 20 ci needed for receiver + light. Second light has no receiver.\n90” from floor (sill plate included)\nInterconnection: 8’11” of 14/2  wire feeds upstream to B34."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "On the second floor vanity, 10 feet 3 inches of 14/2 feeds upstream to B34.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Box B41-42 -  Vanity Lights Second Floor + Box BG2 GFCI - CAD\n2 square boxes, 20 ci needed for receiver + light. Second light has no receiver.\nInterconnection: 10’3” of 14/2  wire feeds upstream to B34."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The vanity wire goes through the same subfloor wire hole as the wire to the Bath 1 ceiling light.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Vanity wire goes thru same subfloor wire hole as wire to Bath 1 ceiling light."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "Build 4 puts the first floor vanity light boxes 90 inches from the floor, and Build 8 sets the mirror top 44 inches above the vanity, even with the top of the box. Which should new builds follow?",
+   "why": "The two builds place the box differently.",
+   "about": [
+    2,
+    3
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "On a double vanity, do the lights keep the same separation and height, or sit centered over each sink?",
+   "why": "The slide leaves it as a question."
+  }
+ ]
+}

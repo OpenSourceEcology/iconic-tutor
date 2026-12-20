@@ -1,0 +1,62 @@
+{
+ "key": "ICHL-281",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "bare link",
+   "text": "The wiki T1-11 Siding page holds only a YouTube link.",
+   "source": {
+    "page": "T1-11 Siding",
+    "quote": "https://www.youtube.com/watch?v=Ed34hSPixX8"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In the railing profile notes, T1-11 is 36.5 inches but the OSB on the outside is 38 inches.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Railing Profile\n\nNotch out this T1-11\nNotes\nT1-11 is 36.5”, but OSB on outside is 38”"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "T1-11 does not go to the trim; it ends under the 2x8 top plate.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "T1-11 does not go to trim, it ends under 2x8 top plate"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In the new railing process, side T1-11 is installed after the posts and before the side posts; it is notched out for the top plate and EPDM is slipped under it.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Install posts\nInstall side T1-11. Notch it out for top plate. Slip EPDM under it.\nInstall side posts."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "After the 3 railing posts are mounted and the railing installed, a T1-11 slice of 6.5 by 40 inches is brought.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Prep + Mount 3 railing posts. 1.25” hole saw.\nInstall Railing\nBring T1-11 slice - 6.5”x40”"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In the deck build procedure, T1-11 is nailed only at the top, so the bottom can be masked and the T1-11 sprayed with an HVLP sprayer and stained.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Deck Build Procedure\nInstall T1-11\nNail only the top, so you can mask the bottom and spray T1-11 with HVLP sprayer and stain."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What thickness and groove spacing is the T1-11 we buy?",
+   "why": "The sources never give the panel spec."
+  }
+ ]
+}

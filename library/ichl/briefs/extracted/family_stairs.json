@@ -1,0 +1,99 @@
+{
+ "key": "family:stairs",
+ "statements": [
+  {
+   "field": "joints",
+   "text": "Risers are brad nailed bottom, mid and top at the left, then 2 into the mid stringer and 2 into the right stringer, while using glue on the stringers.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Brad nail bottom-mid-top of risers at left, then 2 into mid stringer and 2 into right stringer. While using glue on stringers."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Risers are predrilled from the back so 4 screws can go through the back of each riser into the tread.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Predrill risers from back where you can screw in to the back of each riser into tread. Use 4 screws."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Glue goes on the back edge of the tread and on the stringers; finish nails go 1 left, 1 right, one mid, and 3-4 more through the front of the tread into the top of the riser.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Apply glue to back edge of tread and on the stringers to attach tread.\nFinish nails: 1 left, 1 right, one mid, and 3-4 more into the front of tread into top of riser"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Treads and risers start at the bottom, to screw through the back of the riser into the back edge of the tread, which can be done only by leaving the tread above open.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Treads and Risers\nStart at bottom, to screw through back of riser into the back edge of tread. This can be done only by leaving tread above open."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In stair finish, after the first full sheet of drywall and beadboard, temporary treads are added, filling with insulation on the way up, to reach the edge of the drywall and beadboard and add mid blocking.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Stair Finish\n\n1\nInstall drywall amd beadboard, first full sheet. Add block to side walls to hold drywall + BB. \n2\nAdd temporary treads, filling with insulation on way up, to access edge of DW+BB and add Mid blocking."
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The top stringer is marked with the stair pattern and cut to 1-3/4 inch depth to transfer the pattern to the next stringer; then the top stringer is unscrewed, the second cut, and the same repeated for the 3rd.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Mark top stringer with stair pattern.\nCut to 1-¾” depth to transfer cut the pattern to the next stringer\nUnscrew top stringer and cut the second, then repeat for the 3rd"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The 3 stringer source boards are screwed together, held together with clamps, and pipe clamped straight.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Screw 3 stringer source boards together. Use clamps to hold them together, and pipe clamp bend them into straight  tightly."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A stair tread gauge is used to measure the width of the stair tread.",
+   "source": {
+    "page": "Stair Finish",
+    "quote": "Stair tread gauge is used for measuring tread width"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Tread nosing overhangs 1.25 inches on all treads, including the bottom and top landing.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Nosing overhangs 1.25” on all treads including bottom and top landing."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The maximum nosing overhang is 1.5 inches.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Top nosing: 3.5”. Max nosing overhang is 1.5”"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parameters",
+   "kind": "gap",
+   "prompt": "What rise and run should every staircase hold?",
+   "why": "The decks show one built stair; the shared rise/run rule is never stated."
+  },
+  {
+   "field": "tools",
+   "kind": "gap",
+   "prompt": "How many people and how many hours does a practiced crew need to build a full stair flight?",
+   "why": "No crew size or time is given in any stair slide."
+  }
+ ]
+}

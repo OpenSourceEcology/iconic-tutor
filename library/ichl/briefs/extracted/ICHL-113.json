@@ -1,0 +1,65 @@
+{
+ "key": "ICHL-113",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "The expansion tank connection is 24 inches plus or minus 4 inches from the wall, 8 inches high.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Connect Expansion tank, 24” +/- 4” f wall, 8” high"
+   }
+  },
+  {
+   "field": "function",
+   "text": "The Bosch 3000T minitank needs an expansion tank, a 1/2 gallon on the cold side.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Bosch 3000T minitank actually requires expansion tank. Use ½ gal on cold side."
+   }
+  },
+  {
+   "field": "function",
+   "text": "In the on-demand heater install notes: expansion tank not needed, but it is recommended for the minitank.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "On-Demand Heater Install 6/2 wire Ground it - has 2 hots for 240V and 1 ground wire in 6/2 wire Expansion tank not needed, but it is recommended for the minitank."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Expansion tank life is 5 to 10 years.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Expansion Tank life is 5-10 years."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The tank adapter is connected to the tank in a vise with thread tape.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Connect tank adapter to tank in vise with thread tape"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "function",
+   "kind": "conflict",
+   "prompt": "One slide says the expansion tank is not needed, and the next says the Bosch minitank requires a half gallon on the cold side. Do we always install one?",
+   "why": "Decides whether it is a standard part of the water rough-in.",
+   "drop": "statements agree: both want a tank for the minitank",
+   "about": [
+    1,
+    2
+   ]
+  },
+  {
+   "field": "neighbors",
+   "kind": "gap",
+   "prompt": "The expansion tank connects 24 inches, plus or minus 4, from the wall at 8 inches high. Which wall is that measured from, and what holds the tank?",
+   "why": "The mating position depends on it.",
+   "about": [0]
+  }
+ ]
+}

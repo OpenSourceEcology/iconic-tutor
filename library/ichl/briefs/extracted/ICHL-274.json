@@ -1,0 +1,98 @@
+{
+ "key": "ICHL-274",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "A wider lineal J-channel, about 3.5 inches like the trim, was priced at $1 per foot at Menards.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Lineal - is wider J-channel. Such as 3.5” like our trim. $1/ft at Menards."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "J-channel sizing is not settled: a forum says 3/4 inch is good for 1/2 inch siding, or same nominal, but with a definite 1/8 inch gap the ideal may be 5/8 inch for 1/2 inch siding.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "J-channel sizing. Quora sez - ¾” good for ½” siding, or same nominal, but definitely ⅛” gap so ideal is ⅝” for ½” siding?"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In one trim frame build sequence, the J-channel is attached with 1 inch deck screws or pole barn screws and water sealed with caulk.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Add the J-Channel. Attach with 1” deck screws or pole barn screws, water seal with caulk"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "On the integrated trim assembly, J-channel goes on 3 sides, not the bottom, with 1.5 inch screws into the treated lumber, toward the front of the J-channel away from water.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Integrated Trim Assembly\nBuild Sequence:\nCut [1] 36”, [2] 63.5”, [1] 43” from 1x4\nCut [1] 36”, [2] 61.5”, [1] 39” from treated\nConnect 1x1.5 together\nScrew 1x4 to underlying 1x1.5. If needed use trim screws to connect \nCaulk the holes and cover with sealer\nAdd j-channel on 3 sides, not the bottom. Use 1.5” screws into the treated lumber, towards front of J-channel away from water"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "J-channel is not needed under the sill on the second floor.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "J-channel not required under the sill on 2nd floor"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The bottom of the J-channel is cut before hanging.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Do the cut on the bottom of the j-channel before hanging"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "One of the J-channel overlaps shown is a leak point for any water that gets behind the siding and runs down the back of the J-channel.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "If overlap like this:\n\nIf overlap like this:\nThis is a leak point for any water that gets behind the siding and runs down the back of the j -channel."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "At the canopy, rather than relying on the J-channel to divert water to the sides, the J-channel is just perforated at the bottom so water can leak out to the drip cap; otherwise water goes to the end of the J-channel where it can infiltrate the house.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Roof metal on canopy\nJ-channel diverts water to sides and into drip cap.\nJ-chan is used to hold vinyl and leak water from the bottom onto the drip cap!\nDrip Cap\nNot! Just perforate j-chan at bottom so water could leak out to drip cap, otherwise water goes to end of j-chan where it can infiltrate into house."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The slide's author cut only the front of the J-channel, not the back; it works if hidden, but a bulge forms on the back, and he questions the official method.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Ideal would be to not cut the back of the j-chan, only front. I did that. Works if hidden. A bulge is on the back, but it it not seen thus I question this official method."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What J-channel size do we use for the siding we install?",
+   "why": "The slide weighs 3/4 or 5/8 inch from a web forum, with no decision.",
+   "about": [
+    1
+   ]
+  },
+  {
+   "field": "mistakes",
+   "kind": "confirm",
+   "prompt": "The slide's author cut only the front of the J-channel, not the back, and questions the official method. Which method do we teach?",
+   "why": "One overlap is shown as a leak point, and the author's own method leaves a bulge on the back.",
+   "about": [
+    6,
+    8
+   ]
+  }
+ ]
+}

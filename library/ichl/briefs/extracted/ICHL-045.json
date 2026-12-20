@@ -1,0 +1,98 @@
+{
+ "key": "ICHL-045",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page links a concept for reducing 27 steps into 3.",
+   "source": {
+    "page": "Electrical Wiring Ergonomics",
+    "quote": "Concept for reducing '''27 steps into 3'''"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Fast wiring uses Wago lever nuts and Leviton quick-wire receptacles.",
+   "source": {
+    "page": "Electrical Wiring Ergonomics",
+    "quote": "Fast wiring - wago lever nuts + Leviton quick-wire receptacles"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Cutouts in drywall are made with a multitool and a reciprocating tool, located magnetically.",
+   "source": {
+    "page": "Electrical Wiring Ergonomics",
+    "quote": "Cutouts are done using multitool in drywall with reciprocating tool and magnetic location"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "At module build the steps are: dispense, measure, cut, strip, label, locate, drill holes, route, staple, partly terminate, circuit test, and fix mounting blocking.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Dispense, measure, Cut, strip, label, locate, drill holes, route wire, staple, partially terminate, circuit test, fix mounting blocking - at the module build stege"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A box plus pigtail is stapled and coiled into the module, with the wire attached to the box but not through the built-in circuit clamps.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Key to this is a box+pigtail combo stapled and coiled into module. Wire attached to box, but not through built-in circuit clamps"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The spooling strategy should be documented before the build; it can save 2-5x the wire pulling time.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "The spooling strategy should be documented prior to build, can save 2-5x the wire pulling time"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Round boxes are useless where protrusions prevent locking the round box in.",
+   "source": {
+    "page": "Electrical Wiring Ergonomics",
+    "quote": "Understand useless round boxes where protrusions prevent ability to lock round box in"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The wire pulling jig has a stud-mounting bracket and should be able to pull right through a stud-mounted dispenser and a 1 inch hole.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Wire pulling jig: \nHas stud-mounting bracket\nShould be able to pull right through a stud-mounted dispenser and through a 1” hole."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The jig needs setting up specifically for clockwise or counterclockwise pull-off; for bidirectional pulling, measure to each end and place the spool near the wall hole.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Need to set up specifically for clockwise vs counterclockwise pullof\nFor bidirectional pulling - use 2 measurements - one to each end. Place spool near wall hole."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "tools",
+   "kind": "confirm",
+   "prompt": "The deck says 27 steps become 3 in one place and 25 steps with 2 left in another. Which count do we teach?",
+   "why": "The two counts appear in the same slide, so a learner would see both.",
+   "about": [
+    3
+   ],
+   "drop": "the 27 and 25 step counts are in none of its statements"
+  },
+  {
+   "field": "tools",
+   "kind": "gap",
+   "prompt": "The wire pulling jig needs setting up for clockwise or counterclockwise pull-off. How do you decide which?",
+   "why": "The slide says it must be set up for one but does not say which.",
+   "about": [
+    8
+   ]
+  }
+ ]
+}

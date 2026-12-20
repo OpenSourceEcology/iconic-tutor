@@ -1,0 +1,96 @@
+{
+  "key": "ICHL-190",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page points to the Build 4 kitchen and bath slide.",
+      "source": {
+        "page": "Kitchen Sink Drain Finish",
+        "quote": "Kitchen and bath"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "dimensions",
+      "text": "Kitchen drains are 1.5 inch.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Kitchen drains are 1.5”, bath are 1.25”"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Standard cabinets are 24 inches deep, countertops 25 inches and sinks 22 inches.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Standard cabinets are 24”, countertops are 25”, and sinks are 22” deep"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Design for 8 inches minimum under the sink outlet for the tailpiece and extension, that is, the drop to the horizontal.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Design for 8” minimum under sink outlet for tailpiece + extension - ie, the drop to the horizontal"
+      }
+    },
+    {
+      "field": "parameters",
+      "text": "On the bathroom 2 double sink assembly, easy adjustment with flexible traps allows complete pre-build from the street elbow on, with about 2 inches of tolerance in each direction.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height\n33” drain separation required\nHeight of outlet is 8”, but that will be more like 9” due to rise\nEasy adjustment with flexible traps allows for complete pre-build from street elbow on: about 2” tolerance in each direction."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The vertical expansion requirement for a flexible tailpiece is 4 inches, so the tee should be right above the elbow, no higher.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Vertical expansion requirement for flexible tailpiece - 4”. Easy extension. Thus, Tee should be right above elbow, no higher."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The drain is about 10 inches or 15 inches from the back wall.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Our drain is about 10” or 15” from back wall"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "On the sinks with street elbow slide, if the rough plumbing stub is 2 inches from the wall, the elbow is 4 inches away and the slip joint at 6 inches.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Plumbing Assy 6: Sinks With Street Elbow \n\nNotes:\nKitchen, Bath 1, Bath 2 are similar\nKitchen drains are 1.5”, bath are 1.25”\nStandard cabinets are 24”, countertops are 25”, and sinks are 22” deep\nOur drain is about 10” or 15” from back wall\nIf rough plumbing stub is 2” from wall, elbow at 4” away, and slip joint at 6”"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "On another sinks slide, if the rough plumbing stub is 5 inches from the wall, the elbow is 7 inches away and the slip joint at 9 inches.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Plumbing Assy 6: Sinks \n\nNotes:\nKitchen, Bath 1, Bath 2 are similar\nKitchen drains are 1.5”, bath are 1.25”\nStandard cabinets are 24”, countertops are 25”, and sinks are 22” deep\nOur drain is about 10” or 15” from back wall\nIf rough plumbing stub is 5” from wall, elbow at 7” away, and slip joint at 9”"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "variants",
+      "kind": "conflict",
+      "prompt": "The sinks with street elbow slide puts the rough stub 2 inches from the wall, and another sinks slide puts it 5 inches. These look like two versions; which should new kitchen builds use?",
+      "why": "The elbow and slip joint positions change with it.",
+      "about": [
+        7,
+        8
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "Is the kitchen trap the flexible bellows trap or a rigid p-trap, and what brand and part number?",
+      "why": "The slides mention both with no final choice."
+    }
+  ]
+}

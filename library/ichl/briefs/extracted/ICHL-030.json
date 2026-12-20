@@ -1,0 +1,74 @@
+{
+ "key": "ICHL-030",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Roof Insulation page links a build doc slide on the staggered insulation pattern for EPS solid foam insulation.",
+   "source": {
+    "page": "Roof Insulation",
+    "quote": "Staggered insulation pattern for EPS solid foam insulation"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Rigid insulation is listed as 1.5 plus 1.5 plus 2, for 5 inches.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Rigid Insulation - 1.5+1.5+2 = 5”"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Three layers are installed and the top is taped; 5 inch stacks need 6 inch screws with washers.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Install 3 layers of insulation. Tape the top. If layers are 5” tall - need 6” screws + washers"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A note says insulation is 4 inches but we have 5 inches, and that the top band can be lowered to keep the same proportionality.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Note insulation is 4”. We have 5”. We can lower the top band to keep same proportionality."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "A proposed rooftop workflow says to nail off the top 2 feet from the roof, put on house wrap, then put on insulation and EPDM.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Proposed Rooftop Workflow\nWork Flow Considerations\nNail off  everything. \nSeam tape everything.\nNail off  top 2 feet from roof. Put on House Wrap\nPut on insulation and EPDM"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The roof drawing says 4 inches of insulation, but the Seed Eco-Home 4 roof was built with 5 inches (1.5, 1.5 and 2). Which thickness is the standard?",
+   "why": "Thickness sets the screw length and the top band height.",
+   "drop": "source itself explains the 4 vs 5 inch difference and how to handle it; prompt rests on facts not in the statements",
+   "about": [
+    2,
+    3
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "How are the three roof layers staggered, and where do the 6 inch screws go (spacing, count per sheet)?",
+   "why": "The staggering pattern is on a slide but gives no numbers in text."
+  },
+  {
+   "field": "function",
+   "kind": "confirm",
+   "prompt": "The wiki calls the roof insulation EPS solid foam and the build slide calls it rigid insulation. Is it EPS, and what R-value per inch?",
+   "why": "Needed for the bill of materials and the thermal requirement.",
+   "about": [
+    0,
+    1
+   ]
+  }
+ ]
+}

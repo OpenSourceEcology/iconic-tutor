@@ -1,0 +1,35 @@
+{
+ "key": "ICHL-070",
+ "statements": [
+  {
+   "field": "variants",
+   "text": "The Roof page's build doc folder list points to SH7 for the tapered truss roof.",
+   "source": {
+    "page": "11 Roof",
+    "quote": "=Build Doc folder=\n*[[Seed Eco-Home 4 Build Instructions]]\n*SH7 for tapered truss roof"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The same build doc folder list points to SH6 for an i-truss roof and SH2-4 for a 2x12 joist roof with tapers.",
+   "source": {
+    "page": "11 Roof",
+    "quote": "=Build Doc folder=\n*[[Seed Eco-Home 4 Build Instructions]]\n*SH7 for tapered truss roof\n*SH6 for i-truss roof\n*SH2-4 for 2x12 joist roof with tapers"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "How much does a tapered truss change in depth from end to end, and which end is the low one?",
+   "why": "The sources say tapered trusses exist but give no profile."
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "How is a tapered truss built differently from a regular truss, in its webs, chords and scabs?",
+   "why": "No source describes the tapered truss members."
+  }
+ ]
+}

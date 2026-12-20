@@ -1,0 +1,132 @@
+{
+ "key": "ICHL-111",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Rough Water page links a Rough water cheatsheet slide.",
+   "source": {
+    "page": "28 Rough Water",
+    "quote": "*Rough water cheatsheet [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The page's CAD entry for Water Finish SH4 points to the SH4 3D CAD master files and says it is the same as SH2, not updated.",
+   "source": {
+    "page": "28 Rough Water",
+    "quote": "Water Finish - SH4 - [[Seed_Eco-Home_4_3D_CAD#Master_Files]]. Same as SH2, not updated."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The whole water system is 11 PEX assemblies with 34 pipes.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "There are only 11 PEX Assemblies WIth 34 Pipes in the Entire Water System"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The utility wall build overview has steps to build a water supply preassembly, install the water expansion assembly, and build 8 PEX preassemblies.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Utility Wall Build Overview\n\n3\nBuild Water Supply Preassembly.  Expansion Tank life is 5-10 years. \n2\n1\nInstall Water Expansion Assembly\n1\n3\n4\nBuild 12 Plumbing Pre-assemblies.  List: toilet 2 assy. Main stack. Etc.\n4\n5\nBuild 8 PEX Preassemblies"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A template for the bottom puts water, plumbing and water at 3, 6 and 9 inches from the left stud.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Use template for bottom - with water-plumbing-water at 3-6-9 inches from left stud."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Water holes are drilled 1 inch up on the 2x6 blocking.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "2x6 blocking catches 1.5” of top BB, 4” bottom\nWater hole 1” up on blocking"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The on-demand heater hot outlet line is 38 inches from the right wall at 68 inches high.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Run hot water outlet line from on-demand heater - 38” f right wall at 68” high."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A 2 inch water hole gives about 1/2 inch of tolerance each way.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Drill 2” hole for water - giving us about ½” tolerance each way."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The beadboard is taken off and drilled with a 1.5 inch hole, then the actual piping is reinstalled with a Suspensulator clamp on the blocking to hold the tubing.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Take off beadboard. Drill beadboard using 1.5” hole. Reinstall the actual piping and use the Suspensulator clamp on the blocking to hold tubing in place."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Water lines must be loose at the back so they can be pulled out, and must not be lost.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Water lines take a little more effort - they must be loose at the back so they can be pulled out - but we must make sure not to lose them."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A cap and a 1 inch hole prevent losing the line.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Use cap + 1” hole to prevent losing line"
+   }
+  },
+  {
+   "field": "function",
+   "text": "Wall blocking for water lines puts the lines at a specific height from the base plate.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Wall blocking for water lines\nLines are at a specific height from base plate"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "The Build 4 deck says 11 PEX assemblies, and the Build 7 utility wall deck says build 8 PEX preassemblies. Which count is right for the current house?",
+   "why": "The parts list and cheat sheet count depend on it.",
+   "drop": "different scopes: 11 assemblies in the whole water system vs 8 PEX preassemblies at one utility wall step, which also builds a supply and an expansion assembly",
+   "about": [
+    2,
+    3
+   ]
+  },
+  {
+   "field": "best_source",
+   "kind": "confirm",
+   "prompt": "The wiki says the SH4 water finish CAD is the same as SH2, not updated. Is that still true?",
+   "why": "Tells us whether to trust the CAD for dimensions.",
+   "about": [
+    1
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "One deck says the water lines sit at a specific height from the base plate but never gives it. What is that height for each line?",
+   "why": "The blocking and holes need a number.",
+   "about": [
+    11
+   ]
+  }
+ ]
+}

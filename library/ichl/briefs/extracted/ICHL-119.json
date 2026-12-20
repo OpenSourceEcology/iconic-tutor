@@ -1,0 +1,80 @@
+{
+ "key": "ICHL-119",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "Under Build Doc folder, the Tub/Shower page links slides titled Install trim and water supply.",
+   "source": {
+    "page": "29 Tub/Shower",
+    "quote": "=Build Doc folder=\n*Install trim and water supply - ["
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Hang the stem and faucet from the mount, then attach the faucet to the eccentrics.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Hang stem + faucet from mount.\nAttach faucet to eccentrics"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Fit from the tub side and fix from the back side with 3 screws that suck in to make the escutcheons tight.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Fit from tub side, fix from back side with 3  screws that suck in to make escutcheons tight"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The mount is a 1x4 with a shorter 1x4 inset; the slide notes 1:02 with the old style head mount and says a new one should shave 5 minutes.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "(Mount is a 1x4 with a shorter 1x4 inset)\n1x4\n1x4 inset\n1:02 with old style head mount, new one should shave 5 min."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Mark the holes, then drill 1-3/4 inch.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Mark holes - DfF f.  head\n5\nDrill 1-3/4 inch"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Shower Water Supply slide labels 3 inches of flex exposed for tolerancing shower handles, a 7/8 inch hole, an escutcheon and 1/2 inch PEX.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Shower Water Supply\n\nModule Map\n1\nShower: straight + elbow\nEscutcheons work with push-fit fittings\nGentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.\nWood block attached to tub framing \n3” of flex exposed for tolerancing shower handles\n7/8” hole\nEscutcheon\n1/2” PEX"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Escutcheons work with push-fit fittings.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Escutcheons work with push-fit fittings"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In the water test, 80 PSI water (or 50 PSI air) must hold for 15 minutes, and both showers are tested by running water.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "80 PSI water (or 50 PSI air) must hold for 15 minutes. Test both showers by running water."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "The slide says a new head mount should shave 5 minutes off the old style head mount. What is the current head mount?",
+   "why": "The slide only records a 1:02 time with the old mount.",
+   "about": [
+    3
+   ]
+  }
+ ]
+}

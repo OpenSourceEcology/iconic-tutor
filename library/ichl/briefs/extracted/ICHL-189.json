@@ -1,0 +1,91 @@
+{
+ "key": "ICHL-189",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Shelves + Closets page links a refrigerator closet shelves slide.",
+   "source": {
+    "page": "36.7 Shelves + Closets",
+    "quote": "*Refrigerator closet shelves [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Washer closet shelves: mount 1.5 inch support strips on the wall on 3 sides with brad nails at a 45 degree downward angle to maximize penetration through the beadboard; go direct if on a stud.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Washer Closet Shelves\nWasher Shelves:\nCut 1.5” from existing edges of boards on table saw.\nMount 1.5” support strips on wall (3 sides) with brad nails at 45 degree downward angle to maximize penetration through beadboard. Can go direct if on stud."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The front reinforcement is added after the shelf is attached on three sides.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "After shelf is attached on 3 sides, add the front reinforcement."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The bottom shelf clears the washer water supply and power outlet; the second shelf is spaced half way up.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Bottom shelf clears the washer water supply and power outlet.\nSpace second shelf half way up."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Refrigerator closet shelves: use 2 shelf levels, with shelves of 12 and 16 inch width, the wide shelf in back so it has an extra support point on the back wall.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Refrigerator Closet Shelves\nFridge Shelves:\nUse 2 shelf levels, using 2 shelves of 12” and 16” width.\nUse wide shelf in back so it has extra support point on back wall."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Measure so the first shelf is at 72.25 inches, to fit 6 foot fridges.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Measure height so first shelf is 72.25” - to fit 6’ fridges."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The slide says to use 4 screw brackets with 1/2 inch screws, 2 per edge and one at back: 5 total for the rear shelf and 4 total for the front shelf.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Use 4 screw brackets with ½” screws. 2 per edge, one at back - 5 total for rear shelf and  4 total for front shelf on the fridge."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Laundry shelves are fit to the folding door: 81 inches is the door height, with the shelf capping the door.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Shelves - Laundry\nLaundry CAD  \nProcedure:\nFit to folding door. 81” is the height of door, with the shelf capping door."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "For the fridge nook shelves, there can't be space behind a shelf; push the shelf back.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Shelves - Fridge\nFridge Nook CAD \nProcedure:\n\nMatch shelves.\nMark locations on nook - vertical height and bracket location\nMount shelves using steel brackets + deck screws + ¾” screws.\n1\nCan’t have space behind shelf - push shelf back"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What board stock and thickness are the shelves made from?",
+   "why": "The cut list needs it."
+  },
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "Does the washer closet header reinforcement go on top of the shelf or underneath?",
+   "why": "It is left open in the slide."
+  }
+ ]
+}

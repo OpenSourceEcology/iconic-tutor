@@ -1,0 +1,127 @@
+{
+ "key": "family:sill-plates-and-connectors",
+ "statements": [
+  {
+   "field": "joints",
+   "text": "The back mount can be on any side of the runner, but universal hurricane ties must be on one side only (not left- or right-hand sided).",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Back mount can be any side of runner, but universal hurricane ties must be on one side only (not left- or right-hand sided)"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A parts note lists hurricane ties of 6.5 inch and 4.5 inch; the Simpson equivalent is 6 inches long, and the Simpson H2.5A comes single-sided while other ties come in right- and left-hand versions.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Hurricane tie 6.5” - and 4.5”\nNote Simpson equiv is 6” long\nNote Simpson H2.5A comes in single-sided form, while other ties come in right- and left-hand side versions"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "Under Sourcing, the Hurricane Tie page links a build deck slide for a 6.5 inch long version.",
+   "source": {
+    "page": "Hurricane Tie",
+    "quote": "=Sourcing=\n*6.5\" long version - [https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The Hurricane Ties page lists the H3 size at 48 cents.",
+   "source": {
+    "page": "Hurricane Ties",
+    "quote": "H3 size - 48 cents"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The parts list has 108 hurricane ties at 45 cents, $50 usage, on Amazon.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "[108] hurricane ties @45cents and $50 usage on Amazon"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The PV screw schedule, 800 lb uplift and 400 lb shear, calls for 4 hurricane ties per panel.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "PV Screw Schedule - 800 lb uplift, 400 lb shear\n4 hurricane ties  per panel"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "One process step says to attach the hurricane tie to the modules only.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Attach hurricane tie - to modules only."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Double straps have 6 nails at 100 lb minimum, for 2400 lb hold-down per 2 runners for solar panels.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Double Straps have 6 nails at 100 lb min for 2400 lb hold-down per 2 runners for solar panels."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Nail off the triple hurricane straps on the garage with a palm nailer.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Nail off  triple hurricane straps on garage with palm nailer."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Foundation flashing is Ramset into the foundation about every 4 feet, through a 3 inch by 3 inch washer (written as a question in the deck).",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Ramset every 4 feet into foundation into a 3”x3” washer? 146 feet means 37 nails"
+   },
+   "drop": "about foundation flashing, not sill plates or connectors; covered in ICHL-008"
+  },
+  {
+   "field": "joints",
+   "text": "The panel mount note: slit a 2x4 and cut it into 5.5 inch segments, 54 needed; this eliminates the hurricane tie at the front of the panel, and at the back you just screw through the 2x4.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Slit 2x4 board, then cut into 5.5” long segments\nNeed 54 of these - or 3 sticks of 8’ if use 10-⅝” per pair. (5.25” pieces)\nEliminates need for hurricane tie at front of panel!\nAnd hurricane tie at back of panel - just screw through the 2x4 on the back"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "The hurricane tie page lists a 6.5 inch tie, but the build slides also mention 4.5 inch and a 6 inch Simpson equivalent. Which tie length do we actually buy?",
+   "why": "The bill of materials and the screw pattern depend on the tie size.",
+   "about": [
+    1,
+    2
+   ],
+   "drop": "statements agree on the 6.5 inch tie; 4.5 inch is a second listed size"
+  },
+  {
+   "field": "joints",
+   "kind": "conflict",
+   "prompt": "The PV screw schedule calls for 4 hurricane ties per panel, while the panel mount note says slit 2x4 blocks eliminate the ties at front and back. Which should new PV mounts follow?",
+   "why": "It changes tie counts and the build steps.",
+   "about": [
+    5,
+    10
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "confirm",
+   "prompt": "The slide asks whether Ramset every 4 feet through a 3 inch washer is right for the foundation flashing. Is that the pattern we use?",
+   "why": "The count of 37 nails is derived from it.",
+   "drop": "its only statement was withdrawn as off-family",
+   "about": [
+    9
+   ]
+  }
+ ]
+}

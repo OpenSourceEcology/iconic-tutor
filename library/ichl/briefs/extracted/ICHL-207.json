@@ -1,0 +1,88 @@
+{
+ "key": "ICHL-207",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page says the ceiling rails are installed after doors and painting.",
+   "source": {
+    "page": "Garage Door Upper Rail",
+    "quote": "After doors and painting, ceiling rails are installed"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Fasten the horizontal angle to the horizontal track with 4 screws in the mid holes, heads inside the track.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Fasten horizontal angle to horizontal track. Use 4 screws in mid holes (6), with heads inside track."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Attach the curved track to the vertical track with 2 track bolts, 1/4 x 1/2, heads inside the track.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Attach curved track to vertical track (7) with [2] ¼”x ½” track bolts, head inside track."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The track hanger takes one 3/8 inch bolt at each joint, 4 in total.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Attach track hanger, one ⅜” bolt at each joint, 4 total."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "To square the horizontal track, measure a; measure b, from the wall where the angle bracket is attached to the very end of the horizontal track; calculate c as the square root of a squared plus b squared; then measure c and set it to the calculated value to set the angle of b.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Measure a to begin process of triangulation.\nMeasure B, the distance between the wall where angle bracket is attached, and the very end of the horizontal track. Horizontal track is suspended from ceiling or propped with ladder etc.\nCalculate the square root of a2+b2 to obtain ccalc.\nMesure c and set c=ccalc to determine the angle of b."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Both diagonals must agree within 1/2 inch, and a and a' within 1/2 inch.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Re-measure both diagonals to verify that they are within ½” of each other. A and a’ must also be within ½” of each other."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "If the rails diverge the door can fall out of the rails; if they converge the door jams.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "QC: PARALLEL IS CRITICAL. IF THE rails diverge, the door can fall out of the rails and crash to the floor. If the rails converge, the door will jam."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The rail hanger mount must be perpendicular to the rail so the rails do not wobble sideways.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "QC: The rail hanger mount must be perpendicular to the rail for the rails not do wobble sideways."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Take a picture of the tape measure at both diagonals, with one person, using a smart attachment point at the flag bracket.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "QC: Take a picture of tape measure at both diagonals. Do this with one person - using a smart attachment point at flag bracket."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "tools",
+   "kind": "gap",
+   "prompt": "Does the rail squaring really need only one person, and how long does it take to square both rails?",
+   "why": "The notes say one person with a flag bracket attachment point but give no time.",
+   "about": [
+    8
+   ]
+  }
+ ]
+}

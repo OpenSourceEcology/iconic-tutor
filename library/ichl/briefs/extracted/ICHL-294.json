@@ -1,0 +1,16 @@
+{
+ "key": "ICHL-294",
+ "statements": [
+  {"field": "why", "text": "Garage wall beadboard must also have drywall because of fire code.", "source": {"page": "Beadboard", "quote": "Garage wall beadboard - must also have drywall due to fire code"}},
+  {"field": "function", "text": "A Garage slide notes that it needs drywall as a firewall.", "source": {"deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM", "quote": "Garage\n\n\n\n\n\n\n\nNeeds Light. Mid Bay (bay with blocking for railing. 3” hole saw cutout.\nNeeds drywall as firewall"}},
+  {"field": "parts", "text": "Garage side sheathing is 3 layers.", "source": {"deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y", "quote": "Garage side sheathing - 3 layers"}},
+  {"field": "dimensions", "text": "The drywall is installed 3/4 inch above the floor, with full sheets everywhere except above the door.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "Install drywall - ¾” above floor. Note full sheets everywhere but above door"}},
+  {"field": "sequence", "text": "For the subpanel, only wires can be run at first; penetrations are done only after the garage beadboard is installed, as beadboard, drywall and OSB are penetrated all at the same time.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "When we do the Subpanel, only wires can be run, and penetrations are done only after garage beadboard is installed (as we penetrate beadboard-drywall-OSB all at the same time)"}},
+  {"field": "joints", "text": "Beadboard, drywall and OSB are penetrated all at the same time.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "penetrate beadboard-drywall-OSB all at the same time"}},
+  {"field": "materials", "text": "The subpanel wiring slide, which runs 100A SER cable through 1.5 inch holes in studs and above the door, notes 1/2 inch drywall for fire rating.", "source": {"deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM", "quote": "Subpanel Wiring\n\n50’ wire to on-demand water heater\nLP212 manual.\nMarey 14.5kW\nvBOM\n100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door. ½” drywall for fire rating"}}
+ ],
+ "questions": [
+  {"field": "materials", "kind": "confirm", "prompt": "One slide says 1/2 inch drywall for fire rating. Is that the thickness and type we use for the whole garage firewall?", "why": "It sets the drywall thickness and the inspection answer.", "about": [6]},
+  {"field": "function", "kind": "gap", "prompt": "Does the fire boundary cover the garage ceiling as well as the walls, and what is done at the seams and penetrations to keep it continuous?"}
+ ]
+}

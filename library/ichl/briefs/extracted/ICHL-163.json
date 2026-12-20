@@ -1,0 +1,32 @@
+{
+ "key": "ICHL-163",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "A walkway is up to 4 by 30 feet, about 120 sf.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Walkway - up to 4*30 around 120 sf"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "On the Driveway to Walkway slide: use geogrid and Holland stone edging, identical to the way the driveway is done.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Driveway to Walkway\n50’  to road\nPorch\nGarage\nRoad\nUse geogrid + Holland stone edging identical to the way the driveway is done"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "The notes give a walkway of up to 4 by 30 feet. What slope should the walkway have?",
+   "why": "Only the area is given.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "key": "ICHL-181",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Masking page lists one build doc: a Build 7 slide titled Taping and sheet.",
+   "source": {
+    "page": "Masking",
+    "quote": "=Build Docs=\n*Taping and sheet [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Doors are masked with 22 inch wide pretaped film on 3 sides.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Do doors. 22” wide pretaped film, 3 sides"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Trim is masked with 1 inch masking tape.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Do trim. Use 1” masking tape."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Electrical boxes get 2 inch masking tape, doubled for double boxes.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Do electrical boxes. 2” masking tape. Double for double boxes."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Windows are masked with a 1 inch tape line plus a pretaped cover; two steps is faster than a pretaped mask alone.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Windows - 1” mask + pretaped cover. 2 step technique is faster than pretaped mask only."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The vent fan gets 1 inch mask on its edge; do not use saran wrap on it, it is too sticky.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Vent fan - 1” mask on edge. Saran wrap. Don’t use saran, too sticky."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Hinges and vent grates are masked; smoke alarms are removed and taped up.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Mask hinges\nTaper stair treads so you can paint behind them.  \nMask vent grates\nRemove smoke alarms, tape up."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The paint prep slide notes 2 cents per foot for 1 inch, or 3 cents per foot for 2 inch, without naming the item.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "2c/ft for 1”\nOr 3c/ft for 2”"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "1 inch tape is quoted at 1.5 cents per foot, or 1 cent per foot on Amazon.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "1” Tape - 1.5 cent/foot. 1c/foot on Amazon."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Masking tape did not come off well above the front door when masking tape was used instead of painter's tape.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Above front door - masking tape did not come off well. Used masking instead of painter’s."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "materials",
+   "kind": "conflict",
+   "prompt": "One slide prices 1 inch masking tape at 2 cents per foot; another says 1.5 cents, or 1 cent on Amazon. Which supplier and price do we use?",
+   "why": "The bill of materials needs one price.",
+   "drop": "both lines are on the same paint prep slide, the first may price a different item (the masker), and a shopping price is not a question for the expert",
+   "about": [
+    7,
+    8
+   ]
+  },
+  {
+   "field": "mistakes",
+   "kind": "confirm",
+   "prompt": "The Build 8 touchup notes say masking tape did not come off well above the front door, where it was used instead of painter's tape. Should we specify painter's tape there?",
+   "why": "It changes the materials line.",
+   "about": [
+    9
+   ]
+  }
+ ]
+}

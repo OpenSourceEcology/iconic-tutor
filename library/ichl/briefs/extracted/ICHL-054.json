@@ -1,0 +1,14 @@
+{
+ "key": "ICHL-054",
+ "statements": [
+  {"field": "best_source", "text": "The Material calculations wiki page holds only links to steel types, steel weights and material strengths.", "source": {"page": "Material calculations", "quote": "Types of steel and weights:"}, "drop": "link label only"},
+  {"field": "what", "text": "With 100% digital design in a full CAD model, OSE's model has zero waste and every piece of material is accounted for.", "source": {"deck": "1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE", "quote": "The key is 100% digital design - a full CAD model - which never happens in practice because the build is left to the contractors and trades. In our model, there is zero waste and every piece of material is accounted for."}},
+  {"field": "what", "text": "A list of compilers, next to the CAD compiler and icon compiler, includes total cost and weight compilers.", "source": {"deck": "1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE", "quote": "CAD Compiler - generates FreeCAD file of any stock part.\nIcon Compiler - generates icon from real pictures in a consistent format\nLayout Validator for major building types\nTotal cost and weight compilers"}},
+  {"field": "materials", "text": "One 60 lb bag of concrete mix makes 0.45 cu ft and 10 feet of edge.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "One 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge."}},
+  {"field": "materials", "text": "A yard of concrete takes 60 bags of 60 lb, or $240 in materials.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "60x 60 lb bags per yard, or $240 in materials per yard."}}
+ ],
+ "questions": [
+  {"field": "what", "kind": "gap", "prompt": "How do you turn a module's geometry into counts of studs, sheets and fasteners, and what waste allowance do you add?"},
+  {"field": "what", "kind": "confirm", "prompt": "Is zero waste literal, or do you still order extra lumber and sheet goods for cuts and mistakes?", "about": [1]}
+ ]
+}

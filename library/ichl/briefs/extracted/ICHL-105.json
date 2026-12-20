@@ -1,0 +1,73 @@
+{
+ "key": "ICHL-105",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page points to the slide with components to integrate into framing.",
+   "source": {
+    "page": "Electrical Integration",
+    "quote": "Components to integrate into framing"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The top breaker is at most 6.5 feet high.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Max height of top breaker  is 6.5’."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The subpanel has a 30 inch space requirement side to side.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Device Mount Blocking: Subpanel\nSubpanel blocking + penetrations\n30” space requirement side to side"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The conclusion is one 2x6 blocking, 6.6 feet to the bottom of the blocking, so circuit breakers will be lower than this by design.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Conclusion: one 2x6 blocking, 6.6’ to bottom of blocking, which means circuit breakers will be lower than this by design."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Mount this 2x6 blocking at 6 feet 6 inches to the top, to make sure the circuits are below that.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Mount this blocking (2x6) at 6’6” to the top, to make sure the circuits are below that."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Wiring and conduits go in before sheathing but after penetrations.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Wiring and other conduits - need to install prior to sheathing, but after penetrations."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Access cannot be closed up before all wire runs are in.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Penetrations - can’t close up access prior to all wire runs or other conduit, etc."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "Is the subpanel blocking at 6.6 feet to its bottom or 6 feet 6 inches to its top?",
+   "why": "The same slide gives both.",
+   "about": [
+    3,
+    4
+   ]
+  }
+ ]
+}

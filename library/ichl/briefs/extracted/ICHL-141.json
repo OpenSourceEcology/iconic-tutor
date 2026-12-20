@@ -1,0 +1,131 @@
+{
+  "key": "ICHL-141",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Build 7 deck has a vacuum test cheatsheet and a caps and test slide.",
+      "source": {
+        "page": "Plumbing System Test",
+        "quote": "Vacuum test cheatsheet"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "why",
+      "text": "A vacuum test lets a common shop vac be used while avoiding water; a water column test may be problematic when water is not connected yet, in winter, or with tough inspectors (a 10 foot extension on top of the stack vent).",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent)"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "For the vacuum test, the only big extra is a $10 pressure gauge.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent), mess if a test cap blows. The only big extra is a $10 pressure gauge."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Disconnect the overflows from the 2 tubs and cap them, then close the cleanout with a 4 inch balloon (30 PSI for 4 inch, needs a bike pump or valve extender), or a 17 PSI test cap or regular cap.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Disconnect overflows  from 2 tubs, cap it using assembly at right\n2\nClose cleanout with 4” balloon.\n30 PSI for 4”- needs bike pump or valve extender\n17 PSI test cap\nor regular cap"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Cap 2 sinks with a 2 inch cap; the third sink is the vacuum suction.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Cap 2 sinks with 2” cap, third sink is vacuum suction"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "The stack vent is capped with a 3 inch cap.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Cap stack vent with 3” cap"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Toilet 2 is capped with a 4 inch cap assembly caulked temporarily to the PVC.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Use 4” cap assembly for toilet 2, caulking temporarily to PVC"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The complete cap list is cleanout, tub 1 overflow, tub 1 drain, kitchen sink, bath 1 sink, washer, heater pan, and on floor 2 tub 2 drain, tub 2 overflow, toilet 2, sink 2 and stack vent.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Complete list: cleanout, tub 1 overflow, tub 1 drain, kitchen sink, bath 1 sink, washer, heater pan. Floor 2: Tub 2 drain, tub 2 overflow, toilet 2, sink 2, stack vent."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "The 2 tub traps and the washer traps must be sucked out by closing off everything outside, upstream of the traps.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Notes: must suck out 2 tub traps and washer traps by closing off everything outside of upstream of traps."
+      }
+    },
+    {
+      "field": "checks",
+      "text": "A full vacuum is about 30 inches of mercury, which is 14.7 psi; 10 inches of mercury is about 5 psi.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "10 inch mercury =  250 mm hg = 5 psi\n~30 in hg = 14.7 psi - for complete vacuum if negative"
+      }
+    },
+    {
+      "field": "checks",
+      "text": "In the water test, cap the 2 first floor sinks, plug the exterior cleanout and toilet 1 with 4 inch plugs and the 2nd floor toilet with a 3 inch plug, then fill the 2nd floor tub to its overflow so it fills all the 2nd floor plumbing, and look for leaks while it overflows.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Plumbing 2: Cap the 2 1st floor sinks, plug exterior cleanout and toilet 1 with 4” plugs, and 2nd floor toilet with 3” plug. Fill 2nd floor tub to bath-tub overflow, letting it fill all of 2nd floor plumbing. Look for leaks while overflowing."
+      }
+    },
+    {
+      "field": "checks",
+      "text": "For the 10 foot test, some inspectors will have you add 10 feet above the stack vent.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "10’ test: some inspectors will have you add 10’ above stack vent"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "checks",
+      "kind": "gap",
+      "prompt": "How many inches of mercury of vacuum do you pull, and how long must it hold without dropping, for the drain test to pass?",
+      "why": "The slides give the conversions but no target or hold time for the vacuum test.",
+      "about": [
+        9
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "confirm",
+      "prompt": "The cheatsheet closes the cleanout with a 4 inch balloon at 30 PSI, or a 17 PSI test cap, or a regular cap. Which do you actually use there?",
+      "why": "The slide gives three options.",
+      "about": [
+        3
+      ]
+    },
+    {
+      "field": "checks",
+      "kind": "gap",
+      "prompt": "Does the local inspector accept the vacuum test, or do you still need the 10 foot extension above the stack vent?",
+      "why": "The slide says the water column over the stack vent is unresolved.",
+      "about": [
+        11
+      ]
+    }
+  ]
+}

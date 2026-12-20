@@ -1,0 +1,81 @@
+{
+ "key": "ICHL-088",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Canopy Finish page links a build slide on canopy finish with drip cap and metal top.",
+   "source": {
+    "page": "Canopy Finish",
+    "quote": "Canopy finish with drip cap and metal top"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The canopy sits above the existing drip cap, so a drip cap is added to keep the canopy level with the siding.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Need to add drip cap because canopy is above existing drip cap in order to keep canopy level with siding as opposed to keeping canopy level with j-channel"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The vinyl is slit above the metal roofing to the end of the canopy; the cut is hidden by the J-channel.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Slit vinyl siding above metal roofing all the way to the end of the canopy. Cut does not need to be aesthetic, as it is covered by j-channel."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The drip cap and J-channel are the same length as the slit.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Drip cap is same length as slit\nJ-channel is same length as slit"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Drip cap and J-channel are installed with the vinyl pulled up to expose the nailing surface.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Install drip cap, pulling vinyl up to expose nailing surface. Install j-channel, pulling up vinyl to expose nailing surface"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Canopy Frame + Trim cut list includes steel roofing, 21 inches long, 3 pieces.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Canopy Frame + Trim\nMJ Tech Drawing\nCM CAD source\nCut List\n[2] 2x6 treated 109” (mid 54.5)\n[8] 2x6 treated 16”\n[5] 1x4 treated, 8’\n[1] 109” 1x6 treated\n\nSteel Roofing- 21” long, 3 pcs"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Roof metal is added, cut and screwed down (30 minutes), then microtrim is added and glued down (15 minutes).",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Add roof metal (30 min)\nCut and screw down\nAdd microtrim (15 min)\nGlue down"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "On the canopy drawing, the front trim is labelled 1x4 PVC trim.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Canopy\nMJ Tech Drawing\nFrame\nFront Trim\n1x4 PVC trim"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "confirm",
+   "prompt": "The slide first says the J-channel leaks water onto the drip cap, then says to perforate the bottom of the J-channel so water drains out. Is perforating the bottom the rule?",
+   "why": "The water path decides whether the canopy leaks into the house.",
+   "drop": "prompt rests on J-channel leak and perforation facts in none of its statements; the source itself resolves it",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

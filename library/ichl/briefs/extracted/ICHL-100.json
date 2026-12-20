@@ -1,0 +1,113 @@
+{
+ "key": "ICHL-100",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "quote is only a bare link label",
+   "text": "The Subpanel page links a Build 6 build cheatsheet.",
+   "source": {
+    "page": "Subpanel",
+    "quote": "Build cheatsheet"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The subpanel module is prepared with 2 knockouts, 2 adapters, blocking and screws, and breakers installed in order.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Prepare the subpanel module - 2 knockouts, 2 adapters, blocking, screws, install breakers in order below."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The Build 5 deck mounts the subpanel with 4 heavy wood mounting screws or deck screws with washers, and says no blocking is needed as the screws go into 1-3/8 inch total of beadboard, drywall and OSB.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Subpanel consists of 2” clamp connector, breakers, and heavy wood mounting screws (4) or deck screws with washer - no blocking needed as we are going into 1-⅜” total of material (beadboard, drywall, OSB)"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A Build 3 deck slide concludes on one 2x6 blocking, 6.6 feet to the bottom of the blocking, so the circuit breakers are lower than this by design.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Conclusion: one 2x6 blocking, 6.6’ to bottom of blocking, which means circuit breakers will be lower than this by design."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The Build 6 deck says to add 4 blocking at mid and top.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Add [4] blocking at mid + top"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The box mounts on the 2 mid studs of the corner panel.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Mount box on the 2 mid studs of corner panel"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The adapter hole is 2.5 inches, 4 inches from the left in the mid bay.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "2.5” hole for adapter, 4” from left in mid bay"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The subpanel's main wire bundle aperture is made with a template block, to +/- 1 inch.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Subpanel: template block for main wire bundle aperture. +/- 1”"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "On the Build 3 subpanel wiring slide, 100A SER cable (1.06 inch diameter) runs directly through 1.5 inch holes in the studs and above the door.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Subpanel Wiring\n\n50’ wire to on-demand water heater\nLP212 manual.\nMarey 14.5kW\nvBOM\n100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door."
+   }
+  },
+  {
+   "field": "why",
+   "text": "The subpanel needs neutral and ground separated.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Subpanel requires separation of neutral and ground"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Circuits are tested at the last box in each series with the breaker on and voltage measured.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Test circuits at last box in series by turning breaker on and measuring voltage at."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "conflict",
+   "prompt": "Build 3 used one 2x6 blocking behind the subpanel, Build 5 used none and screwed through the sheathing, and Build 6 added 4 blocking at mid and top. Which should new builds follow?",
+   "why": "Blocking is a cut-list item and a framing step before sheathing.",
+   "about": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "On the subpanel, is the garage circuit a regular 20 amp breaker or a GFCI breaker?",
+   "why": "The breaker list does not settle it."
+  }
+ ]
+}

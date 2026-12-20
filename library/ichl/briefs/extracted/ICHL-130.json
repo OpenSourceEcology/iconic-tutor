@@ -1,0 +1,91 @@
+{
+ "key": "ICHL-130",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Washer Drain page links a slide with the vBOM and pictures.",
+   "source": {
+    "page": "Washer Drain",
+    "quote": "vBOM + pictures -"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The final plumbing review shows a 2 inch washer standpipe, 30 inches tall.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Plumbing Review Final:\nSingle Stack Vent \n3” Single Stack Vent \nEnds up 6” above roof\n2” sink drain\nAir Admittance Valve Serves Lavatory\n2” Washer Standpipe\n30” tall"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The standpipe assembly runs from the trap to the washer box in the washer closet framing, and the washer box has Sharkbites ready for interconnection.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Standpipe assembly from trap to washer box i sin the washer closet framing. Washer box has sharkbites ready for interconnection."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "On the laundry utility module a protector plate goes over the trap area, and the stub out of the trap slips into the utility wall on install.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Laundry utility module - put protector plate over trap area; stub out of the trap slips into Utility Wall upon install."
+   }
+  },
+  {
+   "field": "function",
+   "text": "A condensing, ventless washer/dryer is used.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Condensing washer/dryer is used (ventless)"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In the vacuum test setup a 2 inch balloon is used for the washer, 40 PSI for 2 inch.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Connect Vacuum Gauge to heater drain overflow\nUse 2” balloon for washer 40 PSI for 2”"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The washer can share an air admittance valve with the bathroom sink.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Get rid of this air admittance valve (AAV) - washer can share AAV with bathroom sink"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A note says the washer drain needs to empty into the 3 inch drain, and asks whether the maximum run is set by the vent location; if so, the pipe should be 3 inch.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Washer drain needs to ‘empty’ into 3” drain. But what is maximum ‘run’ allowed before it empties? Is that determined by location of vent? If so, this pipe should be 3”."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "Is the washer drain 2 inch or 3 inch? The SH4 review shows a 2 inch, 30 inch tall standpipe, but an SH4 note asks whether the pipe should be 3 inch because it must empty into the 3 inch drain.",
+   "why": "It sets the pipe, the trap and the test cap.",
+   "drop": "one side is only an open question; covered by the gap",
+   "about": [
+    1,
+    7
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "How far can the washer drain run before it empties into the 3 inch drain, and does that make it a 3 inch pipe?",
+   "why": "A note asks it and no source answers it.",
+   "about": [
+    7
+   ]
+  }
+ ]
+}

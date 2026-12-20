@@ -1,0 +1,63 @@
+{
+ "key": "ICHL-288",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "Gravel holder is hardware cloth with a 1 inch fender washer.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Gravel holder hardware cloth with 1” fender washer"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A spacer screw with ferrule makes the unsupported gutter mesh distance 10 inches.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Spacer screw with ferrule so unsupported gutter mesh distance is 10” inches"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The pea gravel ballast guard detail shows 2x4 vertical supports and gutter mesh, or hardware cloth bent for right angle reinforcement.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Pea Gravel Ballast Guard Detail - Top View\n\nTop 12” band\n2x4 vertical supports\nGutter mesh. Or hardware cloth bent at 90” for right angle reinforcement"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Before: a 2x6 board with no verticals, and a window screen gravel block underneath the 2x6 board, stapled under the white band.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Before:\n2x6 board, no verticals\nWindow screen gravel block  underneath 2x6 board, stapled under white band"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In the task list, installing the top band mount and gravel mesh comes before hoisting and spreading the pea gravel.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Install Top Band mount + Gravel Mesh\nInstall Top Band except 1 piece\nRubber caulk top band (3 sides)\nFix any Roofing Membrane punctures\nHoist and Spread Pea Gravel"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "confirm",
+   "prompt": "Is hardware cloth with fender washers the current mesh, replacing the earlier window screen?",
+   "why": "Slides show both.",
+   "about": [
+    3,
+    0
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What is the hardware cloth opening size, and how high does it stand above the roof?",
+   "why": "Neither is given in the decks."
+  }
+ ]
+}

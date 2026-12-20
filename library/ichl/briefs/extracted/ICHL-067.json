@@ -1,0 +1,66 @@
+{
+ "key": "ICHL-067",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Membrane Detail page links a build deck slide with the EPDM detail and termination bar.",
+   "source": {
+    "page": "Membrane Detail",
+    "quote": "*EPDM detail with termination bar - [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Bottom line: blocking for the top band is 8 inches, the band is 1x10, and the termination bar starts 5 inches below the EPDM.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Bottom line: Blocking for top band is 8”, band is 1x10, and termination bar starts at 5” below EPDM."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The termination bar is lower on the front because the blocking for the top band goes above it; otherwise keep it as close to the top as possible so no EPDM is exposed, and move the side termination bar up.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Why is termination bar lower on the front? Because blocking for top band goes above it. Otherwise, keep termination bar as close to top as possible so no EPDM is exposed. Move the side termination bar up."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A note says insulation is 4 inches but we have 5 inches, so the top band can be lowered to keep the same proportionality.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Note insulation is 4”. We have 5”. We can lower the top band to keep same proportionality."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Drip cap is 1.25 inches; the CAD needs to be corrected.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Drip cap is 1.25”. Need to correct the CAD."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "The notes say the drip cap is 1.25 inches and the CAD needs correcting. Is 1.25 inches right for new builds?",
+   "why": "Edge geometry is driven by it.",
+   "about": [
+    4
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "With 5 inches of insulation instead of 4, the notes say the top band can be lowered. Does the termination bar still start 5 inches below the EPDM?",
+   "why": "The note compares 4 inches with the 5 inches used.",
+   "about": [
+    1,
+    3
+   ]
+  }
+ ]
+}

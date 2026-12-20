@@ -1,0 +1,129 @@
+{
+ "key": "ICHL-176",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Garage Door page's build doc folder links slides on mounting garage doors.",
+   "source": {
+    "page": "33 Garage Door",
+    "quote": "Mounting garage doors"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The garage door is nominally the same size as the rough opening, hence the stop molding.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Garage Door\nWorking Doc 5 - Ref Doc 3\nSize of door is nominally same as rough opening. Hence ‘stop molding’."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The hanger bracket attaches flat against a surface, and the installation instructions say 2x6 frame around the door for all hardware.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Installation Instructions\nRear Track Hanger not included. Doesn’t need blocking, as it can be arranged to span 2 joists.\nHanger bracket attached flat against a surface. They say 2x6 frame around door for all hardware"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A 2 inch protrusion into the garage was no good; a flat mounting surface (2x6) is needed for the garage door frame and flush hardware mounting.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "2” protrusion into garage. No good, need flat mounting surface (2x6) for garage door frame and flush hardware mounting."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The suggested solution is 1x8 trim, either cut down to 6.75 inches or made to stick out the front of the house.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Solution suggestion: use 1x8 trim. Either cut it down to 6.75” or make it stick out the front of the house."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A slide asks whether the 1x10 of the garage door frame will make it more difficult to mount the garage door.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Will 1x10 of garage door frame make it more difficult to mount garage door??"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The three upper sections are identical; only the bottom section has the weather strip.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "3 upper sections are identical. Only bottom has weather strip."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The kit had 4 long brackets and no short ones, and long ones were used on the bottom.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "There were 4 long brackets in kit, no short brackets. Used long on bottom."
+   }
+  },
+  {
+   "field": "function",
+   "text": "The door weighs about 200 lb.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Door is about 200 lb."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "QC: the edge of the door is 1/2 inch from the track and the bottom of the track is 1/2 inch off the floor; make sure the track is not so high that rollers can fall out in the bottom-most position.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "QC:  edge of door is ½” from track (2), and bottom of track is off the floor (½”) as in (3). Make sure track is not so high that rollers can fall out in bottom-most position."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The flag bracket takes 3 lag bolts into 2x material, predrilled 3/16 inch for 5/16 inch lags.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Fasten flag bracket with 3 lag bolts for 2x material (4). Predrill 3/16” for 5/16” lags."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The door installation work doc names Model 5ST instructions and says to use the door reinforcement bracket.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Door Installation work doc. Model 5ST Instructions.\nDoor reinforcement bracket. Use it."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "neighbors",
+   "kind": "gap",
+   "prompt": "The door instructions want a 2x6 frame around the door for all hardware, and the build notes suggest 1x8 trim cut to 6.75 inches. What frame should new builds use?",
+   "why": "The hardware needs a flat mounting surface and the 1x10 may get in the way.",
+   "about": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "Is the spring tension set with the door up or down?",
+   "why": "The spring step has a blank where the tension setting should be."
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "The install used Model 5ST instructions. What width and height is the door we build?",
+   "why": "Sources never give the door size.",
+   "about": [
+    11
+   ]
+  }
+ ]
+}

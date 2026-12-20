@@ -1,0 +1,57 @@
+{
+ "key": "ICHL-233",
+ "statements": [
+  {
+   "field": "materials",
+   "text": "The Refrigerator page names a Criterion 18.3 cu ft top-freezer refrigerator from Menards as Option Best.",
+   "source": {
+    "page": "Refrigerator",
+    "quote": "Option Best - https://www.menards.com/main/appliances/refrigerators/top-freezer-refrigerators/criterion-reg-18-3-cu-ft-top-freezer-refrigerator"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "For the fridge shelves, measure so the first shelf is at 72.25 inches, to fit 6 foot fridges.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Measure height so first shelf is 72.25” - to fit 6’ fridges."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A full-size fridge is 66 to 72 inches high.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Full size fridge is 66”- 72” high"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A tight fit of the counter to the refrigerator wall is obtained by making the wall movable, with a mount flange that can be attached to the back wall as needed.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Tight fit of counter to refrigerator wall is obtained by making the wall movable with a Mount Flange that can be attached to back wall as needed"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Build 3 circuit list gives the refrigerator 15A.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Refrigerator 15A"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "Shelves are set to fit 6 foot fridges. What width, depth and side clearance does the fridge alcove need?",
+   "why": "The chosen model's size is not given.",
+   "about": [
+    1,
+    2
+   ]
+  }
+ ]
+}

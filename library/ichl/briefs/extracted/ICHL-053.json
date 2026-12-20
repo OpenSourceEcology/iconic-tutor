@@ -1,0 +1,51 @@
+{
+ "key": "ICHL-053",
+ "statements": [
+  {
+   "field": "materials",
+   "text": "One 60 lb bag makes 0.45 cu ft of concrete; 60 bags make a yard, or $240 in materials per yard, and it is cheaper to get a truck to deliver.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "60x 60 lb bags per yard, or $240 in materials per yard. Cheaper to get a truck to deliver.\nOne 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The Steele mixer takes 1 minute 30 seconds per 60 lb bag.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Steele Mixer takes 1:30 min per 60 lb bag."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The Steele mixer is the most effective manual mixer OSE knows of.",
+   "source": {
+    "deck": "1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8",
+    "quote": "These are instructions for the manual Steele Mixer, the most effective manual mixer that we know of."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Steele mixer assembly: assemble the handles with 3 bolts each, don the axle with heads outside the tub, then place it on legs.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Steele Mixer Assembly\n\n1\nAssemble handles - 3 bolts each\n2\n3\nDon axle - heads outside tub\nPlace on legs"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "gap",
+   "prompt": "When do we mix concrete by hand in the Steele mixer instead of having a truck deliver it?",
+   "why": "The sources cost bag mixing and say a truck is cheaper per yard but give no threshold."
+  },
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "What consistency or slump do we aim for in the Steele mixer, and how do we test it?",
+   "why": "No consistency check is stated."
+  }
+ ]
+}

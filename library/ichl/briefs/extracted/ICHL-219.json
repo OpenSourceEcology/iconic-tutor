@@ -1,0 +1,61 @@
+{
+ "key": "ICHL-219",
+ "statements": [
+  {
+   "field": "materials",
+   "text": "Coverage is 250 sf; it dries in 2-4 hours, can be reapplied after as little as 2 hours, and 2 coats are recommended for this one.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "250 sf coverage. Dry 2-4 hr, reapply as little as 2 hr, 2 coats recommended for this one"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Light traffic is allowed after 24 hours and heavy traffic after 3-4 days.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Light traffic - 24 hr. Heavy traffic - 3-4 days"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The sealer used is water base, satin, clear.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "We got water base satin clear"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Water-based sealers are often preferred because they let moisture escape, unlike some solvent-based sealers that can trap moisture.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Water-based sealers are often preferred because they allow moisture to escape, unlike some solvent-based sealers that can trap moisture."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Apply with a long roller; a low pressure sprayer can also be used.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Use long roller for comfort. Can use low p sprayer."
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "Ground-only concrete can be sealed, but it will not have the natural shine of polishing.",
+   "source": {
+    "page": "Concrete Polishing",
+    "quote": "If you just grind, no polish - you can use sealer - but then it won't be the natural shine that is obtained from going to finer grit."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "Which concrete surfaces get this sealer as their finish: the interior slab, the garage, or both?",
+   "why": "The slides show the product but not where it goes."
+  }
+ ]
+}

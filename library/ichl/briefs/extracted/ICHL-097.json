@@ -1,0 +1,81 @@
+{
+ "key": "ICHL-097",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page says the overall design is largely based on SH2.",
+   "source": {
+    "page": "Overall Electrical Design",
+    "quote": "Largely based on SH2"
+   }
+  },
+  {
+   "field": "function",
+   "text": "The design guide describes how the Seed Eco-Home 2 electrical system was designed.",
+   "source": {
+    "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "quote": "This is a basic design guide that describes how the Seed Eco-Home 2 electrical system was designed."
+   }
+  },
+  {
+   "field": "why",
+   "text": "The guide's rules aim to reduce cost to about 25% of industry standards: half the savings from smart design and half from the owner builder doing the electrical work in the simplest way possible.",
+   "source": {
+    "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "quote": "reduce costs of an equivalent system to about 25% of industry standards using our methods of construction. 50% savings are from smart design, and 50% are from the ability of the owner builder to do the electrical work in the simplest way possible"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "Use 15A wire for all loads 15A or less, including 240V.",
+   "source": {
+    "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "quote": "Use 15A wire for all loads 15A or less, including 240V"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Wiring is mounted in the panels, not during a separate wiring stage.",
+   "source": {
+    "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "quote": "Mount wiring in panels, not during the wiring stage."
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "All wires are labelled for their circuit; the circuit list given is Fridge, Ind, SA, Washer, Living, Heat Pump, Water Heater, Bed, Bath.",
+   "source": {
+    "deck": "1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "quote": "Label all wires - label for which circuit. Label details such as switch1, lights, etc.\nFridge, Ind, SA, Washer, Living, Heat Pump, Water Heater, Bed, Bath"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Multiwire circuits need a double breaker with handle ties, or a single 2-pole breaker if the circuit also provides 240; here 2-pole breakers are used, as Leviton PON breakers do not appear to come in a handle-tie version.",
+   "source": {
+    "deck": "1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "quote": "Note that multiwire circuits must have a double breaker, with handle ties, or if that circuit also provides 240 - it can only be a single 2-pole breaker. While it seems that a handle tie would suffice, it appears the internals leak and the handle ties don’t suffice. In our case, we use 2-pole breakers, as Leviton PON breakers do not appear to come in the handle-tie version."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Multiwire circuits are used to simplify wire runs.",
+   "source": {
+    "deck": "1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "quote": "We use multiwire circuits to simplify wire runs."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "why",
+   "kind": "confirm",
+   "prompt": "The design guide describes how the Seed Eco-Home 2 electrical system was designed. Is that still the design we document, or has it changed since?",
+   "why": "The guide may be outdated for current builds.",
+   "about": [
+    0,
+    1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+  "key": "ICHL-180",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page lists a Build 7 slide called 'Procedure and order'.",
+      "source": {
+        "page": "32 Painting",
+        "quote": "*Procedure and order"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "sequence",
+      "text": "The procedure for actual paint, after learnings, starts with the Bedroom 1 ceiling, then the BR1 walls, then BR2 ceiling then walls.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Procedure for actual paint (after learnings), with detail:\nDo ceiling, Bedroom (BR) 1\nDo walls. BR1.\nDo BR2: ceiling then walls."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Spray the distance farthest from the sprayer first, so the hose doesn't rub.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Spray distance farthest from sprayer first, so hose doesn’t rub"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "In the corridor, work with the hose behind you in BR3: start at top, go horizontally and work downwards, so hoses do not hit already painted walls.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Corridor - work with hose behind you in BR3. Start at top, go horizontally. Work downwards, so hoses do not hit already painted walls"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "A 515 tip at 0.24 gpm empties a 5 gallon bucket in about 20 minutes.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Note that if you use a 515 tip at 0.24 gpm, then you are using up a 5 gallon bucket in only 20 minutes!"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "A 50 foot hose holds about 1/8 gallon of paint, enough for 4 feet of a 16 foot wide ceiling.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "1 pint in hoses 50’ - ⅛ gal =  4’ of ceiling (16’ wide)"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Ceiling cut-in is back-rolled so the texture matches the wall with no halo.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Back-roll the ceiling cut-in to get same texture on wall, no halo"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "All together, painting appears to have taken around double the predicted 42 hours, due to touchup of imperfections, trim and rough texture.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "All together, appears to be around double the predicted 42 hour time due to touchup of imperfections, trim, and rough texture."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "For trim paint, lay the trim out on the floor and paint standing up with a 3/4 inch nap roller and extender handle; let dry, then do the second side and edges plus a 2nd coat.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Trim Paint\nLay out on floor.\nPaint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.\nSecond side edges, + 2nd coat. Let dry."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "HVAC is turned off while spraying.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Turn off HVAC while spraying."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "sequence",
+      "kind": "confirm",
+      "prompt": "The paint procedure starts with the Bedroom 1 ceiling and walls, then Bedroom 2. Is that room-by-room order still what we follow?",
+      "why": "The sequence is tied to one house layout.",
+      "about": [
+        1
+      ]
+    },
+    {
+      "field": "tools",
+      "kind": "gap",
+      "prompt": "Painting appears to have taken around double the predicted 42 hours. What crew size and time should we plan for painting now?",
+      "why": "Only the 42 hour prediction and the doubling are given.",
+      "about": [
+        7
+      ]
+    },
+    {
+      "field": "sequence",
+      "kind": "gap",
+      "prompt": "Is primer applied everywhere before the first paint coat, and how long do we wait before recoating?",
+      "why": "The sequence slide leaves the recoat time as a question."
+    }
+  ]
+}

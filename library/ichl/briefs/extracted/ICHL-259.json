@@ -1,0 +1,115 @@
+{
+ "key": "ICHL-259",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "Ladder blocking defaults to 2x4 lumber in a set of 3 above the utility channel blocking.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Ladder Blocking\nDefault: 2x4 lumber, set of 3 above utility chan blocking"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On the first floor, exterior blocking is at 92.75.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "First floor - ext blocking is at 92.75"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Exterior blocking on the second floor is at 19.75 inches.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "First floor - ext blocking is at 92.75\".\n19.75” for 2nd floor"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Interior bottom blocking is 2x4 with a default height of 9.75 for both floors.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Next, 2x4 interior blocking is added at the bottom. The default height is 9.75 for both floors"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Blocking location is set by where the beadboard ends at the bottom.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Blocking location is determined by location where beadboard ends up at the bottom"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The blocking mid-point is 11.625 inches from the bottom of the module, for 9 foot wall modules.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Beadboad ends 96” from the top. This means exactly 11.625” from the bottom of the module.\n11.625 marks the mid-point of the blocking\nThis is the same for any floor with 9’ walls"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Outlet blocking for an exterior outlet is 2x6, 18 inches up the wall.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Exterior outlet - 2x6, 18” up wall, so bottom of 2x6 blocking is 15.25-1.5=13.75 if box is centered."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Blocking is made flat to avoid drilling into wires.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Make blocking flat to avoid any wire drilling."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Blocking for device mounts needs specific mount locations before sheathing goes on.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Blocking - need specific locations of mounts, prior to sheathing"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In railing build notes, 16 blockings are installed for interior and exterior sheathing as the sheathing goes on, at the end of each sheet.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Install sheathing. As you go along, install 16 blockings for interior + exterior sheathing- at end of each sheet\nRailing Build - v2"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In the door module notes, blocking is added at 19.75 inches, 4 feet and 6 feet; 19.75 inches matches the exterior blocking on the 2nd floor.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Jack stud always has a 39” opening\nCripples are studs with door cutout\nHeader assy\n¾” spacer on RHS\nTop depends on floor 1 or 2 - measured from bottom\n\nAdded blocking at 19.75”, 4’, 6’. 19.75” matches exterior blocking on 2nd floor."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "One slide sets interior bottom blocking at a default height of 9.75 for both floors, and another puts the blocking mid-point at 11.625 from the bottom of the module. Is 9.75 the bottom edge of that same blocking, so the two agree?",
+   "why": "The blocking position drives the module drawing and the beadboard fit.",
+   "about": [
+    3,
+    5
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "Exterior blocking is 92.75 inches on the first floor but 19.75 inches on the second. Are both measured from the bottom of the module?",
+   "why": "The datum for each number is not stated.",
+   "about": [
+    1,
+    2
+   ]
+  }
+ ]
+}

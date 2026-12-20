@@ -1,0 +1,142 @@
+{
+  "key": "ICHL-102",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The page links a Build 6 final build cheatsheet for this connection.",
+      "source": {
+        "page": "Transfer Switch to Subpanel",
+        "quote": "Final Build Cheatsheet"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "what",
+      "text": "The transfer switch takes a main feed from the exterior main breaker box and a second feed from the inverter.",
+      "source": {
+        "page": "Transfer Switch to Subpanel",
+        "quote": "Main wiring inside transfer switch involves main feed from exterior main breaker box, and second feed from the inverter."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "7 ft of 2/2/4 aluminum wire goes to the subpanel.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "7’ of 2/2/4 Al wire going to subpanel"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Another deck: strip 3 ends of the 7 ft 4/4/2 cable, connect them to the middle terminals of the transfer switch and the neutral bar, and run it out the 1.25 inch LFNC to the subpanel.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Strip 3 ends of the 7’ - 4/4/2 cable, connect to middle terminals of transfer switch, and to neutral bar, and out the 1.25” LFNC to the subpanel"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The ground from main panel to subpanel is 9 ft of 8 ga, connected at the transfer switch ground bar.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "9’ total of 8 ga ground from main panel to subpanel. Connect at transfer switch ground bar."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The transfer switch to subpanel, heater and AC disconnect vBOM labels a run 2/2/4 100A plus a 6 ground.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "vBOM - Transfer Switch to Subpanel + Heater + AC Disconnect 1.25” LFNC 4 To main panel To heater subpanel 2/2/4 100A +6 ground"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Attach 33 inches of 1.25 inch LFNC, and determine if the subpanel can be match fit to the LFNC.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Attach 33” of 1.25” LFNC - determine if subpanel can be match fit to LFNC."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "On the transfer switch, a 1.75 inch hole for the 1.25 inch knockout to the subpanel.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Transfer Switch 2.5” hole for 2” knockout 7/8” hole for 1/2” knockout to AC disconnect 1.75” hole for 1.25” knockout to subpanel"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The feeder between the transfer switch and the subpanel totals 6 ft 11 in; make it 7 ft.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "To transfer switch Feeder 7’ Subpanel ¾ of top circle = 14” 14”+22”+18”=54” to corner 29” to corner 6’11” total - make it 7’"
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "Entrance is on the top and bottom of the transfer switch, in the middle of the framing bay, to satisfy bend radius.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "Entrance on top and bottom of transfer switch, and middle of framing bay to satisfy bend radius"
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "After the transfer switch entrances, the exit to the subpanel is out the side.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "Entrance on top and bottom of transfer switch, and middle of framing bay to satisfy bend radius Exit to Subpanel is out the side"
+      }
+    },
+    {
+      "field": "why",
+      "text": "The slide asks whether the 8 ga ground is there to protect a possible short of the 100A feeder.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "8 ga ground because we need to protect possible short of 100A feeder?"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "conflict",
+      "prompt": "One slide runs an 8 gauge ground from main panel to subpanel; the vBOM labels the 2/2/4 100A run with a 6 ground. Which ground size is right?",
+      "why": "The code size for a 100A feeder ground drives the wire purchase.",
+      "about": [
+        4,
+        5
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "conflict",
+      "prompt": "One deck runs 7 feet of 2/2/4 aluminum to the subpanel; another strips a 7 foot 4/4/2 cable for the same run. If these are different builds, which cable should new work use?",
+      "why": "It is the main conductor size on a 100A feed.",
+      "about": [
+        2,
+        3
+      ]
+    },
+    {
+      "field": "why",
+      "kind": "confirm",
+      "prompt": "Is 8 ga ground right for a 100A feeder, or does the code require larger?",
+      "why": "The slide ends in a question mark.",
+      "about": [
+        11
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "Can the subpanel be match fit to the 1.25 inch LFNC?",
+      "why": "The slide says to determine this.",
+      "about": [
+        6
+      ]
+    }
+  ]
+}

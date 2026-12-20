@@ -1,0 +1,43 @@
+{
+  "key": "ICHL-184",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page says to use Bondo on scratched metal: apply, fine sand, then paint.",
+      "source": {
+        "page": "Repairing Scratched Metal",
+        "quote": "Use Bondo - apply, fine sand, then paint"
+      }
+    },
+    {
+      "field": "materials",
+      "text": "Bondo comes as a paste and a hardener.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Bondo\n\nPaste + hardener"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "For Bondo, put a thin line of hardener across a wad of paste and use a spreader.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Bondo\n\nPaste + hardener\nThin line of hardener across wad of paste - like this cut\nUse a spreader"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "sequence",
+      "kind": "gap",
+      "prompt": "Which scratched metal items get this repair, and what grit sands the Bondo before paint?",
+      "why": "The source says 'fine sand' without a grit or an item."
+    },
+    {
+      "field": "materials",
+      "kind": "gap",
+      "prompt": "What primer and paint go over the Bondo on metal, and how long does it take to cure?",
+      "why": "Nothing in the sources names them."
+    }
+  ]
+}

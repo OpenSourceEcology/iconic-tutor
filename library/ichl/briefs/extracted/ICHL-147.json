@@ -1,0 +1,151 @@
+{
+ "key": "ICHL-147",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "quote is only a bare link label",
+   "text": "The wiki page links the combiner cheatsheet and mount plate design in the Build 6 deck, and its final location in Build 3.",
+   "source": {
+    "page": "Iconic PV Combiner",
+    "quote": "Design with mount plate"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The combiner build cheatsheet starts by cutting and staining a 9x9 plate from treated 1x10, then screwing the combiner down with 1 inch deck screws.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "PV Combiner Submodule Build Cheatsheet\n\nProcedure\nCut and stain a 9x9 plate, treated 1x10\nScrew down Combiner with 1” deck screws"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A 40 inch 2x4 is cut and stained, the combiner is mounted to it lightly with 2.5 inch screws, adjusted later, and the 3 inch mounting screws are added to the 2x4.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut 40” of 2x4, stain it\nMount the combiner to the 2x4 lightly, with 2.5” screws - adjusted later\nAdd the 3” mounting screws to the 2x4"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "MC4 extensions of 3 feet and two of 6 feet are needed in the current layout, assuming the combiner sits mid-panel under a PV panel.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Measure lengths of MC4 extensions and ground required: 3’ and [2] 6’ in the current layout, assuming mid-panel location of combiner under PV panel"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The ground wire from the panels runs into a Wago 221 connector.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Run ground wire from panels into Wago 221 connector"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A 3 foot span between PV runners gives 2 feet of adjustment in each direction.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "3’ span between PV runners gives 2’ of adjustment in each direction"
+   }
+  },
+  {
+   "field": "what",
+   "text": "The done state: combiner with ground terminated, MC4 connectors attached, LFMC attached, mounted to the 2x4 and ready to attach to the runners.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "DoD: combiner with ground terminated with Wago inside, MC4 connectors attached; LFMC attached, mounted to 2x4, ready for attachment to PV runners"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "Standard combiners go to 250V or 600V depending on the breaker rating; fuses and lightning protection are not the limiter.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Standard combiners go to 250V or 600V - pay attention to this. This depends on the breaker rating. Fuses and lightning protection are not the limiter."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A roof combiner is not readily accessible, so it needs an accessible disconnect.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "On roof means that combiner is not readily accessible, needs accessible disconnect."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In the Build 7 start and QC procedure, the PV panels are plugged into the combiner with its breaker off.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Start + QC Procedure manual\n\n\nPlug PV panels into the combiner, with breaker in off position"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "One box listed on the Combiner Box page takes 250 VDC max input.",
+   "source": {
+    "page": "Combiner Box",
+    "quote": "250 VDC max input"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Another box listed on the Combiner Box page takes only 125 VDC in.",
+   "source": {
+    "page": "Combiner Box",
+    "quote": "Only 125 VDC in."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Another Build 6 combiner procedure uses a 9 by 9 inch, 3/4 inch treated plywood mount plate.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Attach 9”x 9” by 3/4” treated plywood Mount Plate"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "In that procedure the plate goes on the edge of a 12 inch treated 2x4, with 2 deck screws of 3 inches half way in for attaching to the 2x6 leg of the PV panel.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "to the edge of a 12” treated 2x4, with [2] 3” deck screws half way in for attaching to 2x6 leg of PV panel"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "Two Build 6 combiner procedures differ: one cuts the 9x9 mount plate from treated 1x10, the other uses 3/4 inch treated plywood. Which should new builds use?",
+   "why": "It changes the stock on the cut list.",
+   "about": [
+    1,
+    12
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "One Build 6 procedure mounts the combiner on a 40 inch 2x4, the other on a 12 inch treated 2x4 screwed to the panel's 2x6 leg. Which should new builds follow?",
+   "why": "They are two different mounting methods.",
+   "about": [
+    2,
+    13
+   ]
+  },
+  {
+   "field": "materials",
+   "kind": "gap",
+   "prompt": "The sources list combiner boxes taking 125, 250 or 600 volts, set by the breaker rating. Which combiner and breaker do we buy?",
+   "why": "No source says which one was bought.",
+   "about": [
+    7,
+    10,
+    11
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+  "key": "ICHL-165",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page links a slide on how to cut into a hillside for a retaining wall.",
+      "source": {
+        "page": "Retaining Walls",
+        "quote": "How to cut into hillside for retaining wall"
+      },
+      "drop": "link label only; says nothing about the work"
+    },
+    {
+      "field": "sequence",
+      "text": "The retaining wall plan starts: dig and cut the shape to 10 inches below the house, compact, and correct the base.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Retaining Wall\nDig & Cut Shape to 10” below house\nCompact\nCorrect the base"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Next in the plan: geotextile up the wall, 2 inch gravel plus 2 inch leveling gravel, first course level, then lay 6 courses, marked 10:10 hr.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Geotextile up wall\n2” gravel + 2” leveling gravel\nFirst course level\nLay 6 courses. 10:10 hr."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "After backfill and geotextile, 3 more courses go on, with geotextile separating earth from gravel and reinforcing geotextile under the cap.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Backfill + Geotextile\nGo up 3 more courses\nEarth-gravel separating geotextile\nReinforcing geotextile under Cap"
+      }
+    },
+    {
+      "field": "materials",
+      "text": "Woven 5.2 oz geotextile is stronger but less permeable than nonwoven.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "5.2 oz woven (stronger)\nLess permeable than nonwoven.  Strength over drainage."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "Laying the retaining wall block is planned at 4 hours.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Lay block for retaining wall\n4 hr"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "For gravel spread for the skirt retaining wall, the time plan says it needs to be done in layers and gives 3.9 yard for a 12 inch space behind.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Gravel spread for skirt retaining wall\n15 min\nNeeds to do layers\n3.9  yard for 12” space behind"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "The plan lays 6 courses, then 3 more, but gives no block size or finished height. What block size and total wall height do we use?",
+      "why": "The course count alone does not fix the geometry.",
+      "about": [
+        2,
+        3
+      ]
+    },
+    {
+      "field": "sequence",
+      "kind": "confirm",
+      "prompt": "The plan says 'Lay 6 courses. 10:10 hr.' What does 10:10 mean here, and is the 6 then 3 courses split still right?",
+      "why": "The time note is unclear.",
+      "about": [
+        2
+      ]
+    },
+    {
+      "field": "neighbors",
+      "kind": "gap",
+      "prompt": "How does the wall meet the house foundation and the drainage? Is there a drain pipe in the gravel behind it?",
+      "why": "The slides show gravel behind but no pipe or foundation detail.",
+      "about": [
+        6
+      ]
+    }
+  ]
+}

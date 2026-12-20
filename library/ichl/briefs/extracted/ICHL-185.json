@@ -1,0 +1,125 @@
+{
+ "key": "ICHL-185",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page links a Cabinet Build Cheatsheet.",
+   "source": {
+    "page": "34 Kitchen Cabinets",
+    "quote": "Cabinet Build Cheatsheet"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The wiki says to start with wall cabinets so floor cabinets are not damaged.",
+   "source": {
+    "page": "34 Kitchen Cabinets",
+    "quote": "Procedure - start with wall cabinets, so you don't damage floor cabinets if you build floor cabinets first,"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In one procedure the countertop is attached, finished, sanded and oiled before the cabinets above the sink and stove are done.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Attach countertop\nFinish other cabinet.\nFine Finish the countertops\nSand\nButcher block oil\nDo cabinet above sink.\nDo cabinet above stove."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Cabinet alignment starts by measuring the cabinets to verify 34.5 inches.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Measure cabinets, verify 34.5”"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Shoot a laser around at 34.5 inches plus whatever the floor unevenness is, then place shims at cabinet bottom locations so there is 34.5 inches above the shims everywhere.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Shoot laser around 34.5”+ whatever unevenness of floor is: ________-___\nMeasure everywhere the laser shoots, next to wall and front, to verify that lowest height to floor is 34.5”\nPlace shims at cabinet bottom locations as needed  everywhere so that there is 34.5” above shims everywhere"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Leave a 24 inch gap, plus or minus 1/8 inch, between spacer 1 and cabinet 2.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Leave 24” +/- 1/8” space between spacer 1 and cabinet 2. (verify 24”)"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The front face joining cabinets 4 and 5 must span at least 36.25 inches.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Install front face, connecting cabinets 4-5. Space is 36.25” - make sure front face is this or more."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Spacer 1 is a 3/4 inch flat 1x2 on cabinet 1, predrilled and countersunk.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Add spacer 1 (¾” flat on cabinet 1)  to first cabinet (1x2). Predrill screws and countersink."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Cabinet 4 is clamped to cabinet 3, predrilled from inside, and joined with 1-5/8 inch screws.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Clamb cabinet 4 to 3, predrill 3 from inside, and connect 4 to 3 with 1-⅝” screws"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Attach 8 corner brackets from the cabinets to the butcher block.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Attach 8 corner brackets of cabinets to butcher block."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Cabinets 2 and 5 have their backs ripped out and cabinet 3 needs a hole for the expansion tank line.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Rip out back of cabinet 2 and 5.\nCut hole for expansion tank line in cabinet 3."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Between getting space 5 and space 6 correct, the dishwasher is dry fitted.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Get space 5 correct \nDry fit dish-washer\nGet space 6 correct"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "sequence",
+   "kind": "conflict",
+   "prompt": "The wiki says to start with wall cabinets so you don't damage the floor cabinets, but one procedure finishes the countertop first and does the cabinets above the sink and stove after. Which order do we teach?",
+   "why": "The build order and what protects the floor cabinets depend on it.",
+   "about": [
+    1,
+    2
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "Are the cabinet boxes bought or built, and if built, from what stock?",
+   "why": "The parts list and cut list cannot start without it."
+  },
+  {
+   "field": "variants",
+   "kind": "gap",
+   "prompt": "Besides the numbered kitchen cabinet run in the cheatsheet, which other cabinet layouts need documenting?",
+   "why": "Only one kitchen layout appears in the slides."
+  }
+ ]
+}

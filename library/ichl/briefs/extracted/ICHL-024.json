@@ -1,0 +1,81 @@
+{
+ "key": "ICHL-024",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "At the first floor ceiling, joist slots are made with 2x12 blocking 4 inches long attached to the rim joist.",
+   "source": {
+    "deck": "1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "quote": "1st Floor Ceiling - Joist ‘Slots’\nUse blocking (1&2)to localize joints - 2x12, 4” long\nAttach blocking 1&2 to rim joist (5) - to make a ‘slot’"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Site installation tasks include preparing the joists: staple, sill gasket and cut to length.",
+   "source": {
+    "deck": "1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "quote": "Bottleneck avoidance: site installation has many tasks:\nTop plate\nMark the edge joists + make slots\nPrep joists - staple + sill gasket + cut to length"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Mark every 24 inches first as the middle of each joist, then mark each slot 0.75 inch to each side.",
+   "source": {
+    "deck": "1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "quote": "Mark every 24” first as mid of every joist\nMark Slot location - 0.75” to each side"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A hurricane strap is attached to the joist and the top plate before the cavity is closed.",
+   "source": {
+    "deck": "1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "quote": "Attach a hurricane strap (7) to to joist and top plate prior to cavity closure."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Spacers for the rim joists are 4 inches.",
+   "source": {
+    "deck": "1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "quote": "Spacers for Rim Joists - 4”"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The nailing schedule has an entry for the 3/4 inch OSB subfloor to the joists.",
+   "source": {
+    "deck": "1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "quote": "Nailing Schedule (3:4)\nSUBFLOOR (¾” OSB) TO JOISTS"
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "A modules list in the deck names the rim joist, the 2nd story platform and the subfloor as separate items.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Rim Joist\n2nd Story Platform\nSubfloor"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What stock size are the second floor joists, and are they 24 inches on center as the slot marks suggest?",
+   "why": "The framing sources do not give the joist stock size.",
+   "about": [
+    2
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "What is the nailing schedule for the 3/4 inch OSB subfloor to the joists: which fastener, and what spacing?",
+   "why": "The nailing schedule names the connection but no fastener or spacing.",
+   "about": [
+    5
+   ]
+  }
+ ]
+}

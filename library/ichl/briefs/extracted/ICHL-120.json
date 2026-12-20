@@ -1,0 +1,86 @@
+{
+ "key": "ICHL-120",
+ "statements": [
+  {
+   "field": "what",
+   "text": "Tub trim is oak with the edge grain hidden.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Tub trim is oak, edge grain hidden."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Oak is used on the tub trim to match the oak vanity, stained walnut like all interior stain.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Oak is used on tub because vanity is oak. Match. Stain is walnut, same as all interior stain."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Tub Trim BOM lists four red oak 1x3x8 and four red oak 1x3x6.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Tub Trim\nAerate and dethatch lawn\nBOM:\n(4) red oak 1x3x8\n(4) red oak 1x3x6"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The 8 foot boards are the verticals; the 6 foot boards are the tops, one for the back and one split for the sides.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Cut to size. 8’ are the verticals, 6’ are tops (1 back, 1 split for sides)"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Apply a second coat of stain with a brush and let it dry overnight; once the second coat is dry, apply a third coat.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Apply a second coat with a brush. Allow it to dry overnight. \nOnce the second coat is dry, apply a third coat."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Trim ends up 1x3 away from the edge of the tub, including on top.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Trim ends up 1x3 away from edge of tub including on top"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The casing runs into the tub trim.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Casing runs into tub trim"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "1x3 oak around the tub was a placeholder with pieces cut to size.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "1x3 oak around tub as placeholder cut pieces to size"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "One slide calls the 1x3 oak around the tub a placeholder. Is oak 1x3 the final tub trim?",
+   "why": "The trim detail slide marks it as a placeholder.",
+   "about": [
+    7
+   ]
+  },
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "Is the tub trim nailed or screwed to the tub framing, and with what fastener?",
+   "why": "The stain steps are given but the fastening is not."
+  }
+ ]
+}

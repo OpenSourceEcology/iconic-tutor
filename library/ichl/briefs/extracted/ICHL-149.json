@@ -1,0 +1,153 @@
+{
+  "key": "ICHL-149",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page links the PV grounds, commissioning procedure and final connection slides in Build 8, Build 5 and Build 7.",
+      "drop": "bare link label; build names not in the quote",
+      "source": {
+        "page": "Iconic PV Panels",
+        "quote": "Commissioning procedure"
+      }
+    },
+    {
+      "field": "parameters",
+      "text": "The string design slide gives, for our case, 8.0A short circuit, 37.3V open circuit and Vmpp 31 VDC.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Our case: 8.0A SC, 37.3V OC, Vmpp 31 VDC"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Panels have 3 substrings of 20 cells each, running lengthwise.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "Panels have 3 substrings - 3 sets of 20 cells - each set runs lengthwise"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "Panel frames should be grounded; 10 or 12 ga is OK.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Panel frames should be grounded. 10 or 12 ga ok."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "One listed option is wire plus screw, the minimalist version, 2 per panel: cheapest and easiest; clean with a stainless wire brush and twist the wire around the screw.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Wire + screw - minimalist version. 2 per panel. 18 cents per panel, total of $11 for entire job.\nCheapest\nEasiest to do. Clean with stainless wire brush. Twist wire around screw."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "Tin-plated copper with SS set screws is the industry standard for PV panel ground lugs.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Tin-plated copper is industry standard for pv panel ground lugs with SS set screws"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Treated lumber to aluminum is no good; the listed solutions are plastidip, butyl tape or paint on the treated lumber, or engineered lumber.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Treated lumber to aluminum - no good\nSolutions\nPlastidip on treated\nButyl tape on treated\nPaint on treated\nEngineered lumber"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "A PV mounting slide lists the panel as 1640x992x38 mm (65.6x39.7x1.5 in), with a note that 992 is wrong and it is 39 inches flat.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Simple interface to mounting rails - 12 screws per panel\n\n1640x992x38 mm 65.6x39.7x1.5 in 992 is wrong. It is 39” flat."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "A roof runners slide lists Adani panels at 39.4 by 78.7 inches.",
+      "source": {
+        "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+        "quote": "Adani Panels: 39.4″ × 78.7″"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "A roof runner layout lists panels at 2,000 by 1,010 mm.",
+      "source": {
+        "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+        "quote": "Panels: 2,000 × 1,010 mm"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "On the panel arrangement, red lines are cables about 8 feet long that need extension of the PV cables; green lines are the 39 inch cables included with the PV, going to the combiner.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "Red means cable about 8’ long - needs extension of PV cables.\nGreen means 39” cables included with PV going to combiner."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "A note says 6 ga exposed on the roof for grounding frames.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "6 ga exposed on roof for grounding frames"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "A note says the PV panel connectors are not MC4.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "PV panel connectors are not MC4"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The final PV hookup says to make MC4 extension cables and connect them to the panel side only.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Final PV Hookup\n\n\nProcedure:\nPV Panels\nConnect ground wires. Connect rows at far end to minimize worker tripping\nMake MC4 extension cables, connect to panel side only."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "conflict",
+      "prompt": "A PV mounting slide lists a 1640 by 992 mm panel, while the roof runner slides list Adani panels at 39.4 by 78.7 inches and panels at 2000 by 1010 mm. Are these different panels for different builds, and which should new work use?",
+      "why": "Runner spacing and mount width depend on the panel size.",
+      "about": [
+        7,
+        8,
+        9
+      ],
+      "drop": "different panel products"
+    },
+    {
+      "field": "joints",
+      "kind": "conflict",
+      "prompt": "The Build 5 deck shows 6 ga exposed on the roof for grounding frames, but also says 10 or 12 ga is fine. What gauge do we use for frame grounds?",
+      "why": "The wire is bought in bulk for every array.",
+      "drop": "statements agree: 10 or 12 ga is given as acceptable and 6 ga is heavier; the deck also uses 6 ga for the main PV ground",
+      "about": [
+        11,
+        3
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "conflict",
+      "prompt": "One note says the PV panel connectors are not MC4, but the final hookup says to make MC4 extension cables and connect them to the panel side. Which connector does the panel have?",
+      "why": "Extension cables must match the panel connector.",
+      "about": [
+        12,
+        13
+      ]
+    }
+  ]
+}

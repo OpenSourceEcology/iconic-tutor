@@ -1,0 +1,64 @@
+{
+ "key": "ICHL-231",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "quote is only a bare link label",
+   "text": "The wiki page links a 20a version in Build 6 and an About slide in Build 7.",
+   "source": {
+    "page": "Iconic Oven",
+    "quote": "*20a version [https://docs.google.com/presentation/d/1HqEL"
+   }
+  },
+  {
+   "field": "function",
+   "text": "A Build 8 connections list gives the oven as 240V 2 wire.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Oven 240V 2 wire"
+   }
+  },
+  {
+   "field": "function",
+   "text": "The oven has a built-in cooling fan.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Oven has built-in cooling fan"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Cut the cooktop hole and drill oven and cooktop wire holes, fit both appliances, then remove them until the top cabinet is done.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Cut out induction cooktop hole. Drill out wire holes for oven and cooktop. Fit cooktop with wire, fit oven with wire. Spacing requirements. Remove appliances until top cabinet is done."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A Build 6 slide titled Stove Option: Fits in a Cabinet notes a 20A circuit and a 20A oven as a common size.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Stove Option: Fits in a Cabinet\n20A circuit\n\n1\n30A subpanel $21. 70A flush mount $21\n2\n20A oven - common size"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "Build 6 shows a 20 amp oven that fits in a cabinet, and Build 8 lists the oven as 240 volt 2 wire. Is that one 20 amp, 240 volt oven, and is it still the one we plan for?",
+   "why": "Build 6 says 20A is the common size, while Build 8 gives the oven as 240V.",
+   "about": [
+    1,
+    4
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What are the oven cabinet opening and door-swing clearance?",
+   "why": "The slides link an oven stand without giving the opening size."
+  }
+ ]
+}

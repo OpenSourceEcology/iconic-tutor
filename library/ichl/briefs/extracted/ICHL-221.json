@@ -1,0 +1,45 @@
+{
+ "key": "ICHL-221",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Tub/Shower wiki page's build docs begin with install trim and water supply.",
+   "source": {
+    "page": "29 Tub/Shower",
+    "quote": "=Build Doc folder=\n*Install trim and water supply - ["
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Drill 1-3/4 inch, then remove the faucet, send the eccentrics through the tub, and mount the escutcheons.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Drill 1-3/4 inch\n8\nRemove faucet, send eccentrics through tub,\n\nMount escutcheons."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Frame for the tub flange; the tub is 75-¾ inches to the flange, 77-¼ inches with the flange.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Frame for tub flange. \nTub is 75-¾” to flange.\n77-¼” with flange."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The top gasket works with no leaks when the tub is full; verify by leaving the tub full overnight.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Top gasket works. No leaks when tub is full. Verify by leaving tub full overnight."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "Are the tub-shower rough plumbing and the final tub-shower install one module, or two?",
+   "why": "Both IDs name the same target."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+  "key": "ICHL-214",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Exterior Lights wiki page links the garage exterior light slide in Build 3.",
+      "source": {
+        "page": "Exterior Lights",
+        "quote": "*Garage exterior light - ["
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "parts",
+      "text": "The light mounting drawing shows a 7 inch wood block (2x8) that the light base rests on, and a 1.5 inch deep box.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "7” wood block (2x8)\nLight base rests on wood block, not on vinyl mounting block\n1.5” deep box"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The light base rests on the wood block, not on the vinyl mounting block; if this must be a solid surface, the vinyl mounting block (7.6 inches) must have a hard spacer underneath.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "If this must be a solid surface, then vinyl mounting block (7.6”)must have a hard spacer underneath.\n3.5”\n7” wood block (2x8)\nLight base rests on wood block, not on vinyl mounting block"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Outside lights need a 1.5 inch flat box because the receiver does not fit inside.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Need to use 1.5” flat box for outside lights - receiver doesn’t fit inside"
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "The garage light switch and front garage light switch are self-powered and surface mounted with no wires, with AC power in the device box.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Light switches, such as  Garage Light, Front Garage Light switch are self-powered - and surface mounted, no wires. AC power is in the device box."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Tape up the canopy light gasket before hanging: once hung, working upside down at height is much harder, and the gasket falls out with gravity.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Tape up the canopy light gasket. Prior to hanging. Once hung, working upside down at height is much more difficult. This gasket falls out with gravity, must be taped."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "The canopy light connection should use ferrules because the wires are too small.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Ferrules - Canopy light connection should use ferrules - wires are too small."
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "L18 and L19 should be connected to L13, which is closer, not L12.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "L18+L19 should be connected to L13 which is closer, not L12."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "joints",
+      "kind": "gap",
+      "prompt": "If the light must sit on a solid surface, the vinyl mounting block needs a hard spacer underneath. What spacer do we use?",
+      "why": "The spacer is not specified.",
+      "about": [
+        2
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "Which box do we use behind the exterior light, round or square?",
+      "why": "The slide leaves it as a question."
+    }
+  ]
+}

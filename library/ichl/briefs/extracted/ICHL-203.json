@@ -1,0 +1,50 @@
+{
+ "key": "ICHL-203",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "Outside doors get a vinyl flooring end cap.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Install endcaps to outside doors. Vinyl flooring end cap."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A transition strip into concrete is fixed with deck screws into the concrete.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Transition strip into concrete - deck screws into concrete"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A list of flooring items includes one line reading stair transition, door termination.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Stair transition, door termination"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "The notes call for a vinyl flooring end cap at outside doors and list a door termination. What product and profile is that strip?",
+   "why": "The sources name an end cap and a door termination but no product.",
+   "about": [
+    0,
+    2
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "confirm",
+   "prompt": "One slide says a transition strip into concrete gets deck screws into the concrete. Is that how we fasten the strip at an exterior door?",
+   "why": "Only one slide mentions it.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

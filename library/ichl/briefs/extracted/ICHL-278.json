@@ -1,0 +1,32 @@
+{
+ "key": "ICHL-278",
+ "statements": [
+  {
+   "field": "variants",
+   "text": "The SEH 4 build doc has a garage deck detail with cant strip, on the house side; the front and back were missed.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Garage Deck Detail - With Cant Strip\n(house side, missed the front + back)"
+   }
+  },
+  {
+   "field": "why",
+   "text": "A carpet and moisture slide showing the cant strip at the front of the door says to leave a gap so the edge can dry and use EPDM coverage for UV protection.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Carpet and Moisture\nFront of Door View\nCant Strip\n\n\n1”\nCarpet\nLeave gap so edge can dry. Use EPDM coverage for UV protection."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "gap",
+   "prompt": "The build doc shows a cant strip at the garage deck. Is one also used on the main roof?",
+   "why": "Its use beyond the garage deck is not stated.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

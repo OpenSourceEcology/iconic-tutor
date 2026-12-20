@@ -1,0 +1,99 @@
+{
+ "key": "ICHL-091",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Service Entrance page lists a cheatsheet for the build after the meter base and main breaker submodules are complete.",
+   "source": {
+    "page": "Service Entrance",
+    "quote": "Cheatsheet for build, after meter base and main breaker submodules are complete"
+   }
+  },
+  {
+   "field": "what",
+   "text": "Trenching and Conduit is a part of the Electrical Service Entrance.",
+   "source": {
+    "page": "Trenching and Conduit",
+    "quote": "Part of [[Electrical Service Entrance]]"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The 3 inch Schedule 80 meter riser is 46 inches, or a length such that the expander is 3 inches underground.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "46” - or length such that Expander is 3” underground.\n3” Schedule 80 \nMeter Riser"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A 6 inch stub is glued to the last elbow at the pole.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Glue 6” stub to last elbow at pole"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The 3 inch conduit clamp goes 14 inches below the meter base, at the same height as the other clamps.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Add the 3” conduit clamp 14” below meter base, same height as other clamps."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The ground wire is sent through 50 inches of conduit, glued at the fitting, with a mounting clamp 14 inches below the meter base.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Straighten ground wire, send through 50” of conduit, glue conduit at fitting, attach conduit mounting clamp at 14” below meter base"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "A fish tape is sent through the meter base to the pole end and left in the meter base enclosure, with duct tape on the other end so it doesn't get clogged.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Fish Tape. Send fish tape through the meter base, ending it at pole end. Leave the fish tape in the meter base enclosure, and put duct tape on other end so end doesn’t get clogged."
+   }
+  },
+  {
+   "field": "function",
+   "text": "The Ameren spec calls for 2-1/2 inch conduit, and Ameren will pull in 3/0-1/0-3/0 underground service cable.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Ameren specs calls for 2-1/2\" conduit.  Ameren will pull in 3/0-1/0-3/0 UG Service cable"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The 3 inch system can be sourced locally in big box stores, and the 2.5 inch system cannot.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "3” system can be sourced locally in big box stores, 2.5” system cannot"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "drop": "source gives the reason for 3 inch (local sourcing); prompt rests on facts not in the statements",
+   "prompt": "The earlier plan uses 2.5 inch conduit from the utility spec, and the later build uses 3 inch Schedule 80 with a 2.5 to 3 inch expander. Which size do we document?",
+   "why": "Sets the conduit, fittings and meter riser on the bill of materials.",
+   "about": [
+    7,
+    8
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "A 6 inch stub is glued to the last elbow at the pole. How high above ground should the conduit end at the pole?",
+   "why": "The pole end is described only as a 6 inch stub.",
+   "about": [
+    3
+   ]
+  }
+ ]
+}

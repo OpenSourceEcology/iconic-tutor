@@ -1,0 +1,21 @@
+{
+ "key": "ICHL-267",
+ "statements": [
+  {
+   "field": "joints",
+   "text": "Floor sheathing follows the 6/12 nailing schedule.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Post-Framing - nail off everything. Schedules - 6/12 for sheathing (floor, exterior, roof);"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What thickness is the subfloor, and is adhesive used?",
+   "why": "The sources give only the nailing schedule."
+  }
+ ]
+}

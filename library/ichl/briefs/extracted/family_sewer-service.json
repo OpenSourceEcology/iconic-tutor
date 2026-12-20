@@ -1,0 +1,17 @@
+{
+ "key": "family:sewer-service",
+ "statements": [
+  {"field":"parameters","text":"Slope for 4 inch sewer pipe is 1/4 to 1/2 inch per foot, and gravel is used to get the pipe level.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Gravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot"}},
+  {"field":"parameters","text":"The leveling work plan says to do a drop of 1/4 inch per foot max, 10 inches for 40 feet.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Do a drop of ¼” per foot max - 10” for 40’"}},
+  {"field":"joints","text":"Glue long pipe runs with the bell uphill for sewer.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Glue long pipe runs - Bell uphill for sewer"}},
+  {"field":"joints","text":"Lay out sewer pipe next to the trench and preglue full sections, leaving the ends.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Lay out sewer pipe, next to trench, and preglue full sections (leave ends)"}},
+  {"field":"why","text":"Tracer wire should be used for the sewer line.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Tracer wire for sewer line - Yes, should be used."}},
+  {"field":"tools","text":"Use a plane or rotary laser, not a transit; a transit requires 2 people.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Use plane or rotary laser, not transit as here. Transit requires 2 people."}},
+  {"field":"tools","text":"When digging the sewer pit with a 2 foot bucket, use a depth stick as a gauge, and when close (starting at 7 feet deep), use a 3 foot probing rod.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Switch bucket to 2’ and dig  sewer pit. Use depth stick as gauge,  and when close (starting 7’ deep), use 3’ probing rod"}},
+  {"field":"tools","text":"Total predicted dig time was 8 hours, which would be nice if no pipes were in the way; it was derailed by unmapped crossing pipes.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes."}}
+ ],
+ "questions": [
+  {"field":"parameters","kind":"conflict","prompt":"The materials slide gives 1/4 to 1/2 inch per foot for 4 inch pipe, while the leveling plan says 1/4 inch per foot max. What fall do we allow?","why":"The trench bottom and the grade checks depend on one allowed range.","about":[0,1]},
+  {"field":"why","kind":"gap","prompt":"Besides tracer wire, is buried warning tape standard over the sewer line, and how far above it?"}
+ ]
+}

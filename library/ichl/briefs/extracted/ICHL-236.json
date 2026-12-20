@@ -1,0 +1,71 @@
+{
+ "key": "ICHL-236",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "quote is only a heading and a bare link label",
+   "text": "The wiki page links a punch list slide in Build 8 and then lists a general new construction final punch list.",
+   "source": {
+    "page": "Final Touchup List",
+    "quote": "=Work Doc=\n*Punch list"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Paint and drywall items on the punch list: touch up interior and exterior paint, repair drywall dings and nail pops, caulk gaps at trim and countertops, repaint patched areas, remove paint drips, clean overspray.",
+   "source": {
+    "page": "Final Touchup List",
+    "quote": "=== Paint & Drywall ===\n* [[Touch Up Interior Paint]]\n* [[Touch Up Exterior Paint]]\n* [[Repair Drywall Dings]]\n* [[Repair Nail Pops]]\n* [[Caulk Gaps at Trim]]\n* [[Caulk Countertops]]\n* [[Repaint Patched Areas]]\n* [[Remove Paint Drips]]\n* [[Clean Overspray]]"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The final walkthrough section starts by verifying all punch list items are complete, no cosmetic damage and no water leaks.",
+   "source": {
+    "page": "Final Touchup List",
+    "quote": "=== Final Walkthrough ===\n* [[Verify All Punch List Items Complete]]\n* [[Verify No Cosmetic Damage]]\n* [[Verify No Water Leaks]]"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Stains on the front door are remedied with 1000 grit and solvent, and 1000 grit rids it of primer mist.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Front door - some stains. Remedy: 1000 grit + solvent\nFront door - 1000 grit rids of primer mist"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Masking defects are sanded with 1000 grit and feathered out with a little more stain.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Masking defects. Remedy: sand with 1000 grit, feather it out with a little bit of additional stain."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Baseboards are touched up before they are reinstalled.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Baseboard - touch it up prior to reinstall"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "checks",
+   "kind": "confirm",
+   "prompt": "The wiki's final punch list has paint, drywall and walkthrough items like any new house. Which of its items apply to our houses?",
+   "why": "It keeps the closeout list to what the build has.",
+   "about": [
+    1
+   ]
+  },
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "Who signs off the final punch list before handoff?",
+   "why": "The list has a walkthrough item but no pass criteria."
+  }
+ ]
+}

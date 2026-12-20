@@ -1,0 +1,33 @@
+{
+  "key": "ICHL-193",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki points to a Water connections and doubler slide in the Build 8 deck.",
+      "source": {
+        "page": "Bathroom Sink Water Connection",
+        "quote": "Water connections and doubler"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "parts",
+      "text": "The bath finalization checklist includes a water source doubler.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Bath Finalization Checklist\n\n\nWater source doubler"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "What is the water source doubler, and what does it connect to at the bathroom sink?",
+      "why": "The checklist names it but does not describe it.",
+      "about": [
+        1
+      ]
+    }
+  ]
+}

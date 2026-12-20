@@ -1,0 +1,91 @@
+{
+ "key": "family:interior-trim-and-millwork",
+ "statements": [
+  {
+   "field": "why",
+   "text": "Install piece 2 before piece 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Install 2 before 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 - and thus you don’t need to shim 1 to the door frame. This is part of the Trim-for-Shim Doctrine."
+   }
+  },
+  {
+   "field": "why",
+   "text": "For walls that wave, make casing or trim linear by spacing it away from the wall, using a trim puller under the casing when nailing; the nail shank provides the offset.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "For walls that wave, make casing or trim linear by spacing it away from wall - using trim puller under the casing when nailing to create space. Nail shank provides offset."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Tub trim is oak, edge grain hidden, to match the oak vanity; the stain is walnut, same as all interior stain.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Tub trim is oak, edge grain hidden. \nOak is used on tub because vanity is oak. Match. Stain is walnut, same as all interior stain."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Casing always butts into square.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Casing always buts into square"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Oak bottom vertical trim is mitered at the corners and attached with trim screws or deck screws, predrilling and countersinking.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Cut oak bottom vertical trim 6. Miter the corners. Attach with trim screws or deck screws, predrilling and countersinking"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Install the top and shelves with 1-1/4 inch trim screws into the sides and 2-1/2 inch screws into the studs in the back.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Install top and shelves: drive 1-¼” trim screws into the sides and 2-½” into the studs in the back"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A laser is used to align the tops of cabinets.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Use vertical alignment, with laser to align top of cabinets"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Use tape or a track saw so as not to chip the edges.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Use tape or track saw to not chip edges."
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "For the water heater cabinet, cut the edge-glued board sides 1 inch longer, from 8 foot stock.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Water Heater Cabinet 4\n\n\nBuild Sides\nCut edge-glued board sides 1” longer from 8’ stock"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "What is the standard fastener for interior trim: finish nails or trim screws, what size, and how far apart?",
+   "why": "The sources show screws on cabinet trim but give no spacing or nail size for casing and baseboard."
+  },
+  {
+   "field": "parameters",
+   "kind": "gap",
+   "prompt": "What decides the trim stock size from one module to the next, and what must stay fixed?",
+   "why": "Each module names a different stock size without saying what drives it."
+  }
+ ]
+}

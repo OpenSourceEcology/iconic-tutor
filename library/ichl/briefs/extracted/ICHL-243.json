@@ -1,0 +1,10 @@
+{
+ "key": "ICHL-243",
+ "statements": [
+  {"field": "sequence", "text": "Wiring and other conduits need to go in before sheathing but after penetrations; access cannot be closed up before all wire runs and conduit are in.", "source": {"deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM", "quote": "Needs to consider: Penetrations - can’t close up access prior to all wire runs or other conduit, etc. Wiring and other conduits - need to install prior to sheathing, but after penetrations."}},
+  {"field": "sequence", "text": "Blocking needs specific mount locations before sheathing.", "source": {"deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM", "quote": "Blocking - need specific locations of mounts, prior to sheathing"}}
+ ],
+ "questions": [
+  {"field": "parts", "kind": "gap", "prompt": "Which interior walls get sheathing under the beadboard or drywall, and is it OSB?"}
+ ]
+}

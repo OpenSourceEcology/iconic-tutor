@@ -1,0 +1,62 @@
+{
+ "key": "ICHL-006",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The slab build procedure refers to pages for the frost protected shallow foundation and a horizontal insulation skirt.",
+   "source": {
+    "deck": "1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "quote": "Build Procedure - Slab\nPage 18 - SH2 forms and digging. SH4 - P5. \nP1 - squaring. For squaring a non-square of SH4 - P3\nP28 - rough plumbing\nP9 - Frost Protected Shallow Foundation \nP2 - Horizontal Insulation Skirt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "For an 18 inch frost protected shallow foundation, the rim is dug 14 inches down for 4 inches of gravel.",
+   "source": {
+    "deck": "1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "quote": "Dig rim for 18“ Frost Protected Shallow Foundation - 14” down for 4” gravel."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The gravel skirt box is a stained 2x6 next to the vinyl foundation insulation skirt, part of a 12 inch wide box all around the house, with 12 inch wide horizontal insulation below it.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Gravel Skirt Box - CAD\nConcept:\nStained 2x6 next to the vinyl foundation insulation skirt - part of a long box that is 12\" wide - all around house.\n2\" of vinyl skirt exposed above, so top of box is 2\" below start of vinyl siding\nHorizontal insulation below box 12\" wide"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "2 inches of vinyl skirt stay exposed above the box, so the top of the box is 2 inches below the start of the vinyl siding.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "2\" of vinyl skirt exposed above, so top of box is 2\" below start of vinyl siding"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A deck note asks, as an open question, what the industry standard is for protecting buried horizontal insulation from rodents.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "What is industry standard for protecting buried horizontal insulation from rodents?"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "For the slab, how wide is the horizontal insulation skirt, how thick, and how deep is it buried?",
+   "why": "The slab pages name the skirt but give no numbers; the 12 inch figure belongs to the gravel skirt box detail."
+  },
+  {
+   "field": "mistakes",
+   "kind": "gap",
+   "prompt": "What do we use to protect buried horizontal insulation from rodents?",
+   "why": "The SH4 deck leaves this open.",
+   "about": [
+    4
+   ]
+  }
+ ]
+}

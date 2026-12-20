@@ -1,0 +1,109 @@
+{
+ "key": "ICHL-202",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "Under Build Doc folder, the Flooring page links slides for the hallway flooring procedure.",
+   "source": {
+    "page": "36.5 Flooring",
+    "quote": "=Build Doc folder=\n*Hallway flooring procedure [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk/edit?slide=id.g32c213d823c_0_0"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The Flooring page's Build Doc folder also links slides of installation hints and a cheatsheet.",
+   "source": {
+    "page": "36.5 Flooring",
+    "quote": "=Build Doc folder=\n*Hallway flooring procedure [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk/edit?slide=id.g32c213d823c_0_0#slide=id.g32c213d823c_0_0]\n*Installation hints and cheatsheet ["
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Flooring Installation slide, which references the EZ Plank instructions, gives the direction as perpendicular to the front door.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Flooring Installation\nReference doc. EZ Plank Instructions\nMake sure that you can tilt up when installing.\nTransition to garage\nDirection: perp to front door"
+   }
+  },
+  {
+   "field": "function",
+   "text": "Concrete subfloors shall be cured at least 90 days before beginning the installation; moisture vapor transmission shall not exceed 3 lbs per 1000 sq ft per 24 hours per the ASTM F 1869 calcium chloride test.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Concrete n Concrete subfloors shall be cured for at least 90 days before beginning the installation (Moisture Test: Moisture vapor transmission shall not exceed 3 lbs./1000 sq.ft./24 hours per ASTM F 1869 Calcium Chloride Test)."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The underlayment is 0.8 mm; the slide asks whether a moisture barrier is needed in addition and says it seems the all-in-one underlayment does both.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Underlayment is 0.8 mm \nIs moisture barrier needed in addition to underlayment? Seems that all-in-one underlayment does both."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A floor detail slide notes from the install instructions: needs a .2 mm (8 mil) poly barrier, 6 mil even if it has a vapor barrier; it then asks what applies if the underlayment has a vapor barrier.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Install instrux - \nNeeds .2 mm poly barrier (8 mil). 6 mil even if it has vapor barrier. But if underlayment has vapor barrier?"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Use a moisture barrier on concrete.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Use moisture barrier on concrete."
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "Use a T-molding if the floor is 30 feet in length or width.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "T-molding if 30’ L or W"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Do not use wedges; walls are not straight, so use a laser to see where the wall bows and space the planks accordingly.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "No wedges! Point is - walls will not be straight. Therefore, use a laser to see where the wall bows, and space the plank accordingly"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "One slide asks for a 0.2 mm (8 mil) poly barrier, another has a 0.8 mm underlayment with a note that it may already be a vapor barrier. What layers go under the floor on the concrete slab?",
+   "why": "The substrate layers set the parts list and the floor height at doors.",
+   "about": [
+    5,
+    4
+   ],
+   "drop": "Not a conflict: different layers, and both slides only ask whether the underlayment replaces the barrier; the gap question asks this"
+  },
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "One installation slide references the EZ Plank instructions. What floor product do we install now?",
+   "why": "The underlayment, cutting tools and gap rules depend on the product.",
+   "about": [
+    2
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "Is a separate moisture barrier needed in addition to the underlayment, or does the all-in-one underlayment do both?",
+   "why": "The slide asks the question and never answers it.",
+   "about": [
+    4,
+    5
+   ]
+  }
+ ]
+}

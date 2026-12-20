@@ -1,0 +1,129 @@
+{
+  "key": "ICHL-208",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page links installation and programming slides in Build 8.",
+      "source": {
+        "page": "37 Garage Door Opener",
+        "quote": "*Installation"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "materials",
+      "text": "The Genie Door Opener Programming slide points to the official instructions for the Genie 1 hp belt garage opener, model 7055-TPV, at Menards.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Genie Door Opener Programming\n\n\nOfficial instructions for Genie 1 hp Belt Garage Opener model 7055-TPV at Menards"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The header bracket goes 2.5 inches above the highest point of door travel.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Attach header bracket 2.5” above highest point of door travel."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The powerhead is centered and strapped 112 inches behind the front wall.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Center and mount powerhead with strap 112” behind the front wall."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The door bracket attaches to the reinforcement bracket with a pin at level of the top door roller; holes are predrilled with a 1/8 inch bit using the door bracket as template, and it is connected with self-tapping screws, not bolts.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Attach door bracket to reinforcement  bracket with pin at level of top door roller.\nPin\n1a\nPredrill holes using ⅛” bit, using door bracket as template.\nConnect with self-tapping screws, not bolts."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The reinforcement bracket is fixed with 2 #14x5/8 sheet metal screws.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Door Opener - Reinforcement Bracket\nProcedure:\nRemove screw from L angle on top of door at the center\nSlide bracket under where the screw was located\nScrew with 2 #14x5/8” sheet metal screws"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The photocells are mounted 5 to 6 inches above the floor, facing each other.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Mount photocells 5-6” up from floor, facing each other"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The arm is attached to the door bracket like a check mark, at an angle of about 20 to 30 degrees.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Attach arm to door bracket like a check mark. Angle about 20-30 degrees."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Thread the belt through, close it and tighten with the turnbuckle; once tensioned so it is 1/4 inch from bottom, lock the turnbuckle.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Thread belt through, close belt and tighten using turnbuckle. Once tensioned so it’s ¼” from bottom, lock the turnbuckle."
+      }
+    },
+    {
+      "field": "checks",
+      "text": "Reversal test: put a 2x4 on the floor, close the door, and it should reverse on hitting the board.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Reversal test\nPut a 2x4 on the floor at the bottom.\nTest the door by closing. \nDoor will reverse after hitting the board"
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "A 3/8 inch hole, 2 inches away from the box, takes 24 feet of 14/2 signal wire to the opener.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "⅜” hole for 24’ of 14/2 signal wire to opener 2” away from box"
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "The garage door opener needs a GFCI outlet.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Garage door opener\nNeeds GFCI outlet"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "neighbors",
+      "kind": "confirm",
+      "prompt": "Two notes give 112 inches: the powerhead strap is 112 inches behind the front wall, and the door opener prewire is 112 inches. Is that the same dimension or two?",
+      "why": "One quote is the mount position and the other is wire length.",
+      "drop": "rests on a prewire fact in none of its statements; the two measure different things",
+      "about": [
+        3
+      ]
+    },
+    {
+      "field": "variants",
+      "kind": "confirm",
+      "prompt": "The programming slide covers the Genie 1 hp belt opener, model 7055-TPV. Is that the opener we use on every build?",
+      "why": "The programming notes cover only this model.",
+      "about": [
+        1
+      ]
+    },
+    {
+      "field": "sequence",
+      "kind": "gap",
+      "prompt": "What force setting do we use on the opener, or is the factory setting enough?",
+      "why": "The notes defer to the manual chart."
+    }
+  ]
+}

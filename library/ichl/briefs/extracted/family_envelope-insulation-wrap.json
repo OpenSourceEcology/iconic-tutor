@@ -1,0 +1,86 @@
+{
+ "key": "family:envelope-insulation-wrap",
+ "statements": [
+  {
+   "field": "tools",
+   "text": "After the OSB, house wrap is installed using a cap nailer; the house wrap is hung on a hanger.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Post-OSB - install house wrap using cap nailer. House wrap hung on a hanger."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Roof insulation uses an insulation stapler.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Roof Insulation - insulation stapler. See above link."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The house wrap unroller's problem statement is smooth unrolling of 9 foot wide insulation with only 1 person.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "House Wrap Unroller\nProblem Statement - smooth unrolling of 9’ wide insulation, with only 1 person"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "For house wrap 11 to 12 feet off the ground, a stake friction-fit in the hole raises the roll 1 to 2 feet off the ground.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "For house wrap at 11-12 feet off the ground, put a stake in the hole with friction fit to raise roll 1-2 feet off the ground."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A spray foam insulation knife works as a cutting knife for batts.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Batt insulation workflow\n\nGood cutting knife. Does spray foam insulation knife work? Yes."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A batt time estimate says maybe 20 seconds per cavity plus half a minute per cut and feature, 1.5 to 6 minutes for complex cavities, so 2 minutes may be correct on average.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "20 seconds per cavity. Maybe call it 20 sec per cavity, and ½ minute per each cut and feature: 1.5 min above thus makes sense for a typical cavity. 1.5 min to 6 min for complex ones. Most are typical, add  50% complex, so 2 min may be correct on average."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The batt estimate for 43 walls was 6.45 hours.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "43 walls means 43*3*3/60=6.45 hr"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In the roof workflow, insulation is screwed in with 6 inch screws and taped with red tape.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Roof is priority before sides? It should be:\nInsulation - screwed in with 6” screws and taped with red tape."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "tools",
+   "kind": "gap",
+   "prompt": "Which tape do you use on OSB seams, on the rigid roof insulation, and on the house wrap?",
+   "why": "A parts list needs the tape product for each use."
+  },
+  {
+   "field": "tools",
+   "kind": "confirm",
+   "prompt": "One slide estimates that 2 minutes per batt cavity may be correct on average. Is that what a first-timer crew gets?",
+   "why": "Sets the time target a learner works toward.",
+   "about": [
+    5
+   ]
+  }
+ ]
+}

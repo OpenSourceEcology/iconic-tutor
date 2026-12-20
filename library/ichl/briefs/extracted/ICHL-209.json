@@ -1,0 +1,46 @@
+{
+ "key": "ICHL-209",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Finish Electrical wiki page links a bill of materials spreadsheet; its picture folder link is the only other content.",
+   "source": {
+    "page": "37.5 Finish Electrical",
+    "quote": "https://docs.google.com/spreadsheets/d/1gdLj8JvYkAdIkUwGFVTFmwaP_HZ9aqMLucWQEEtCTTk/edit?gid=974819817#gid=974819817"
+   },
+   "drop": "bare URL; supports nothing"
+  },
+  {
+   "field": "mistakes",
+   "text": "Boxes may be slightly slanted, because the elongated device mount screw on the device itself allows for such minor adjustment.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Box Straightness - boxes may be slightly slanted, because elongated device mount screw on the device itself allows for such minor adjustment"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "An old work lever failed because horizontal blocking was in the way; brad nails are a good solution, but they can break the box if no backing exists.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Old work lever failure - this failed because horizontal blocking was in the way. Good solution is brad nails, but they can break the box if no backing exists."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "For heat loss, insulate around the edge if needed, and make a neat cutout to leave the insulation intact as much as possible.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Heat Loss - insulate around edge if needed. Make a neat cutout to leave insulation intact as much as possible."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "best_source",
+   "kind": "gap",
+   "prompt": "Which deck or slides do you point a newcomer to for the finish electrical steps?",
+   "why": "The wiki page gives only a picture folder and a bill of materials."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "key": "ICHL-160",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The landscape page links the landscape plan in Build 7.",
+   "source": {
+    "page": "26 Landscape",
+    "quote": "=Build Doc folder=\n*Landscape plan [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The landscape page links the grass seeding slide in Build 7.",
+   "source": {
+    "page": "26 Landscape",
+    "quote": "*Seeding grass - [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The garden plan steps start with laying out the plants in location.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Garden Plan\nSteps\nLay out plants in location"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Later garden plan steps plant the remaining holes, then cover plants with landscape fabric: all of the raised bed and around the base of the Green Giants.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Auger remaining holes and plant\nSeed remaining grass\nLay straw erosion blanket\nSpread straw on remaining locations\nCover plants with landscape fabric\nAll of ‘raised bed’\nAround base of Green Giants"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A 3 foot deep hole with a 6 inch auger is 0.6 cu ft.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "3 feet deep with 6” auger is 0.6 cu ft"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Supplies: landscape fabric, topsoil bags, wood chips, grass erosion blanket, wood chip mulch.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Supplies\nLandscape fabric\nTopsoil bags\nWood chips\nGrass erosion blanket\nWood chip mulch"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Steep slopes wash out and need a seed erosion control blanket.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Steep slope - washout - needs seed erosion control blanket."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "For a large hole made of 7 auger holes, dig the outer holes and scoop outwards so it does not cave in.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Large hole: 7 holes. Dig outer holes, scoop outwards so it doesn’t cave it"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "On the seeding grass slide, a pro installation uses a disk, a knocker on a Ditch Witch and a rapid fire stapler.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Seeding Grass\n\nRake\nPlant seed\nSteep slope - washout - needs seed erosion control blanket.\nSilt fence - for added security\nPro installation - disk, knocker on Ditch Witch, and rapid fire stapler."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What plant list and spacing should the landscape plan use around the house?",
+   "why": "The garden plan slides count holes but give no spacing."
+  },
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "Is the Build 7 planting plan the standard plan, or specific to one house?",
+   "why": "The page links one plan without saying.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

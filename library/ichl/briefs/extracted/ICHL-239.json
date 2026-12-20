@@ -1,0 +1,29 @@
+{
+ "key": "ICHL-239",
+ "statements": [
+  {
+   "field": "joints",
+   "text": "The post-framing nail-off schedule is 6/12 for sheathing, roof included.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Post-Framing - nail off everything. Schedules - 6/12 for sheathing (floor, exterior, roof);"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "3/4 inch floor or roof OSB is attached to the top chord, nailed every 12 inches in the field and 6 inches on the edges.",
+   "source": {
+    "deck": "1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs",
+    "quote": "¾” floor or roof OSB is attached to the top chord. Nailing schedule is every 12” in the field of the OSB, and 6” on the edges of the OSB."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "How are the roof OSB panels laid out, and where do their joints fall?",
+   "why": "The sources give nailing but not the roof panel layout."
+  }
+ ]
+}

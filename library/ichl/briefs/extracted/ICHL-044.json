@@ -1,0 +1,71 @@
+{
+  "key": "ICHL-044",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page points to a video of the lift in Build 4 and to the jack actually used in Build 5.",
+      "source": {
+        "page": "Panel Lift",
+        "quote": "*Actual jack used"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "tools",
+      "text": "The electric panel lift has no remote, so ergonomics are poor when the panel blocks the operator from the control switch.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "No remote, meaning ergonomics are poor when the panel blocks operator access to control switch"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "The electric panel lift is only $3k compared to $160.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Only $3k compared to $160."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "Mounting a sheet on the lift and lifting it into position took under 2 minutes in the video.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Mounting sheet on lift +Lifting a sheet into position - under 2 minutes in video"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "On the drywall jack, releases let the base and the drive wheel fold up; the head lifts off the trunk with no head lock (slip fit plus gravity), and the trunk lifts off the base, also a gravity fit with notches.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "3. Release on base allows base to fold up\n3. Release on drive wheel lets drive wheel fold up\nNo need to take apart head - knob sticks right in and spins freely, just gravity attachment\nDisassembly:\nLift head off the trunk. There is no head lock, it is slip fit + gravity\nLift trunk off base. No lock either, just gravity fit with notches"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "In nailing off ceiling sheets, the limiting factor is knowing where to nail.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Limiting factor is knowing where to nail"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "variants",
+      "kind": "confirm",
+      "prompt": "A slide says the electric panel lift is only $3k compared to $160. What is the $160 item, and which one do we use?",
+      "why": "The slide does not say what the $160 item is.",
+      "about": [
+        2
+      ]
+    },
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "What is the lift capacity and the maximum lift height of the panel lift, and does it handle a full wall module?",
+      "why": "No capacity or height is given in the decks."
+    }
+  ]
+}

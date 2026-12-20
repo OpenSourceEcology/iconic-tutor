@@ -1,0 +1,107 @@
+{
+ "key": "ICHL-049",
+ "statements": [
+  {
+   "field": "what",
+   "text": "The overhead crane design rationale is to hang it from the existing ridge using OSB bonding plates.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Overhead Crane\noverheadrail.fcstd\n\nDesign Rationale:\nHang from existing ridge using OSB bonding plates"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The core is a strongback made from 2x4 connected to a 2x6, hung with OSB and reinforced on the bottom with 3/4 inch OSB or plywood.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Core is a strongback made from 2x4 connected to a 2x6, hung with OSB and reinforced on the bottom with ¾” OSB or plywood"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The carriage is 1/4 inch steel plate.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Carriage is ¼” steel plate"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Clearances: 0.25 inch between carriage and rail bottom, and 1/8 inch between rail and carriage side.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Gap is 0.25” between carriage and rail bottom\nGap is 1/8” between rail and carriage side"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The 2x6 to 2x4 connection uses Simpson HD wood screws at 5 inches on 16 inch centers.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "2x6 to 2x4 connection is Simpson HD wood screws, 5” on 16” center"
+   }
+  },
+  {
+   "field": "function",
+   "text": "The design strength is 600 lb.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "600 lb design strength"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Build: attach a 2x6 under the existing ridge with ply plates, attach the 2x6 strongback, reinforce with plywood, make the carriage and slip it on the rail, then put stops on both ends.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Attach a 2x6 under existing ridge with ply plates (use 1.5” nails):\nAttach 2x6 strongback to these, and reinforce with plywood on on the underside of strongback assy\nMake the carriage assembly and slip it on the strongback rail\nPut stops on both ends of carriage"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Use 16 foot long members if possible, but stagger the breaks and span each workshop bay junction.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Use 16’ long members if possible, but stagger the breaks and span each workshop bay junction"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "One slide attaches the first 2x6 under the ridge with ply plates and 1.5 inch nails.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Attach a 2x6 under existing ridge with ply plates (use 1.5” nails):"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Another slide adds 12x12 plates to the ridge with 2-3/8 inch nails, or 1.5 inch nails with a siding nailer, as temporary attachment.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Add 12x12 plates to existing ridge with2-⅜” nails or 1.5” nails with siding nailer as temp attachment"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "conflict",
+   "prompt": "One slide says the ridge plates go on with 1.5 inch nails, another with 2-3/8 inch nails or a siding nailer as temporary attachment. Which do we use, and are they temporary or final?",
+   "why": "The two Build 4 slides for the crane differ on the nail and on whether it is temporary.",
+   "drop": "statements agree: both allow 1.5 inch nails; the second only adds an alternative",
+   "about": [
+    8,
+    9
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "confirm",
+   "prompt": "Is the Simpson HD screw pattern really 5 inches on 16 inch centers, or is that 5 inch screws on 16 inch centers?",
+   "why": "The slide wording is ambiguous.",
+   "about": [
+    4
+   ]
+  }
+ ]
+}

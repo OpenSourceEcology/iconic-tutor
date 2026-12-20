@@ -1,0 +1,47 @@
+{
+ "key": "ICHL-213",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "For high boxes, smoke alarms are 8 inches from top (lights 12 inches from top).",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "2 smoke alarms are fed by 12/2 to B12.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "2 smoke alarms fed by 12/2 to B12"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A smoke alarm, marked L9 with a question mark, is listed among the boxes of the living room and garage circuit.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Living Room Circuit + Garage Circuit\nBoxes:\n 2 GFCI exterior outlets (front and back of house)\n 6 Garage\nGarage Door opener\nGarage Light\n2 Front Exterior Lights (L18-L19)\n2 GFCI \nCanopy light\nSmoke alarm (L9?)"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "neighbors",
+   "kind": "gap",
+   "prompt": "How many smoke alarms does the house have, and are they interconnected?",
+   "why": "The slides show two fed from B12 and one marked with a question mark but give no total.",
+   "about": [
+    1,
+    2
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "Which smoke alarm model do we use and is it hardwired with battery backup?",
+   "why": "No model is named in the sources."
+  }
+ ]
+}

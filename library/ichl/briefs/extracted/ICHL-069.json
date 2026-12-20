@@ -1,0 +1,85 @@
+{
+ "key": "ICHL-069",
+ "statements": [
+  {
+   "field": "what",
+   "text": "The 52 foot truss assembly is used on the Hangar as a top cover, lifted as 8 foot by 52 foot modules with a 6000 lb telehandler.",
+   "source": {
+    "page": "52' Truss Assembly",
+    "quote": "Used on [[Hangar]] as a top cover, lifted as 8'x52' modules using a 6000 lb [[Telehandler]]"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Five of the 52 foot trusses can be bound together with roof OSB, rim boards and soffit and lifted in 52 by 8 foot modules.",
+   "source": {
+    "page": "Truss Design",
+    "quote": "5 of the 52' long trusses can be bound together with roof OSB, rim boards, and soffit - and lifted in 52'x8' modules."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The supporting trusses are 16 feet long: 2 feet of roof overhang, 8 feet over the side rooms and 6 feet of support in the middle.",
+   "source": {
+    "page": "Truss Design",
+    "quote": "The supporting trusses are 16' long - 2' overhang of roof - 8' over side rooms - and 6' supporting section in the middle."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The design used for the Hangar achieves a 32 foot clear section in the middle: 20 foot effective span plus 6 feet of support on each side.",
+   "source": {
+    "page": "Truss Design",
+    "quote": "This is the design we are using for the [[Hangar]] to achieve a 32' clear section in the middle: 20' effective span + 6' support on each side"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Hangar roof connection assembly shows a 2 foot overlap of trusses.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Hangar Roof Connection Master Assembly 5\nOSB\nOSB\nTop OSB - 5 sheets\n2’ overlap of trusses"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "A hurricane tiedown slide calls for a minimum of 1200 lb per truss along an entire 60 foot truss: 12 screws, 24 nails.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Minimum for is 1200 lb per truss along entire 60’ truss - 12 screws, 24 nails."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "draft: Each 52 foot truss may be assembled from a 24 foot and two 16 foot sections with 2 foot overlaps (24 + 16 + 16 - 2 - 2 = 52).",
+   "draft": true
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The page says the Hangar top cover uses 52 foot modules; a tiedown slide counts screws along a 60 foot truss. Is that the same truss, and which length is built?",
+   "why": "The screw count at the walls depends on the length.",
+   "about": [
+    0,
+    5
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "confirm",
+   "prompt": "Is the 52 foot truss made of a 24 foot and two 16 foot sections with 2 foot overlaps?",
+   "why": "The pieces are not listed anywhere in text.",
+   "about": [
+    6
+   ]
+  },
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "In what order are the five trusses, the OSB, the rim boards and the soffit put together on the ground before the lift?",
+   "why": "Only the finished module and the lift are described."
+  }
+ ]
+}

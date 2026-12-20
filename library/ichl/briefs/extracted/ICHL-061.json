@@ -1,0 +1,77 @@
+{
+  "key": "ICHL-061",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page points to a two-handed sanding slide in the Build 7 deck.",
+      "source": {
+        "page": "Sanding",
+        "quote": "*2 handed can be done"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "tools",
+      "text": "A pole sander works best for sanding.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Pole sander works best for sanding."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Sand after priming, not before.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Sand after priming, not before."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "Two-handed sanding worked great: 100 feet of wall at hand level, 4 feet or so tall, in 40 minutes.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "2 Handed Sanding\n\nShopping:\nWorks great\n100’ of wall at hand level (4’ or so tall, about half of top floor - bed 1, 2, bath, hall - still need stairs, big bedroom) in 40 minutes"
+      }
+    },
+    {
+      "field": "materials",
+      "text": "The cleanup list includes sanding walls and ceilings, and fine grit (200) sandpaper.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Cleanup\n\nBrush, blow, sand walls and ceilings\nCaulk - clean if needed\nDenatured alcohol\nFine grit (200) sand paper"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Primer runs and overspray on trim, from spraying without a mask, are scraped and sanded by hand with 220+ grit, then painted white, or just covered with white paint.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Primer runs on top trim, floor 1, and other primer overspray as no mask was used. Scrape, Sand paper, by hand. 220+ grit, manual - followed by white paint - or just white paint to cover it all."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "sequence",
+      "kind": "confirm",
+      "prompt": "One slide says to sand after priming, not before, and a cleanup list includes sanding walls and ceilings. Is that cleanup sanding done after priming too?",
+      "why": "The build order for the prep sequence depends on it.",
+      "about": [
+        2,
+        4
+      ]
+    },
+    {
+      "field": "tools",
+      "kind": "gap",
+      "prompt": "What grit do we use with the pole sander, and on which surfaces?",
+      "why": "Only the 200 grit cleanup and 220+ trim grits are stated.",
+      "about": [
+        1,
+        4,
+        5
+      ]
+    }
+  ]
+}

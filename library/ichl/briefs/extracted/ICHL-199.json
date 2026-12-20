@@ -1,0 +1,71 @@
+{
+  "key": "ICHL-199",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Stair Handrail wiki page points to an 'Installation' slide in the Build 8 deck.",
+      "source": {
+        "page": "Stair Handrail",
+        "quote": "Installation"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "dimensions",
+      "text": "Handrail leaves 1.5 inches between wall and rail, and a return is required.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "1.5” space between the wall and railing. Return required to prevent snatching of clothes.."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Rail height from the tread nose is given as 32-34 inches, then 34 to 38, then 36 to 38.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "32-34” high from nose of tread. This one says 34 to 38. 36 to 38."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Measure the rail to 5 inches longer than the first and last step; it must extend longer than the stair run.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Measure distance to 5” longer than the first/last step. Must extend longer than stair run"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The return is cut at 45 degrees and attached with nails or screws and glue; brackets mount the rail to the hardware.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Cut off a return by cutting at 45 degrees. Attach return with nails or screws and glue. Measure 1.5” to short side.\nUse brackets to mount railing to hardware."
+      }
+    },
+    {
+      "field": "checks",
+      "text": "QC checks three points: length, height and distance from wall.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "QC: 3 points: length, height, and distance from wall."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "confirm",
+      "prompt": "One slide line says rail height is 32-34 inches from the tread nose, the next says 34 to 38 and then 36 to 38. Which height do we build?",
+      "why": "The bracket screw height is calculated from it.",
+      "about": [
+        2
+      ]
+    },
+    {
+      "field": "joints",
+      "kind": "gap",
+      "prompt": "How many brackets are used and at what spacing?",
+      "why": "The slide notes no hardware spacing; 3 to 4 feet is hearsay."
+    }
+  ]
+}

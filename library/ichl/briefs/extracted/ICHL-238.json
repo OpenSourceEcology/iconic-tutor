@@ -1,0 +1,88 @@
+{
+ "key": "ICHL-238",
+ "statements": [
+  {
+   "field": "variants",
+   "text": "The Glazing page lists three options: marine vinyl, acrylic and polycarbonate.",
+   "source": {
+    "page": "Glazing",
+    "quote": "=Options=\n*[[Marine Vinyl]].\n*[[Acrylic]]\n*[[Polycarbonate]]"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The marine vinyl page is only a supplier link.",
+   "source": {
+    "page": "Marine Vinyl",
+    "quote": "https://www.marinevinylfabric.com/products/clear-marine-vinyl"
+   },
+   "drop": "bare supplier link"
+  },
+  {
+   "field": "function",
+   "text": "The R value of twin wall polycarbonate is 1.5 at 6 mm and 1.7 at 8 mm, compared to 1 for glass; five-wall polycarbonate is R 3.",
+   "source": {
+    "page": "Polycarbonate",
+    "quote": "=R Value=\n*1.5 for twin wall, 6 mm, and 1.7 for 8 mm, compared to 1 for glass. R=3 for five-wall polycarbonate."
+   }
+  },
+  {
+   "field": "why",
+   "text": "With double wall polycarbonate at $1.5/sf (R 1.5) and five-wall (R 3) at $5/sf, 2 layers of double wall are more cost effective than a single five-wall system.",
+   "source": {
+    "page": "Polycarbonate",
+    "quote": "Since Double wall polycarbonate is $1.5/sf (R=1.5) and five-wall (R=3) is $5/sf, it is more cost effective to do 2 layers of double wall polycarbonate than a single five-wall system"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "From Regal Plastic, standard multiwall is 6 mm at $1.50/sf, 8 mm at $1.92 and 10 mm at $2.29.",
+   "source": {
+    "page": "Polycarbonate",
+    "quote": "*Regal Plastic - [http://www.regalplastic.com/polycarbonate/multiwall/plasic-sheet]\n:*They carry 35 mm plastic - [http://www.regalplastic.com/polycarbonate/multiwall/sheet/62535mm48tgcl]\n:*Standard is 6 mm, $1.50/sf, 8 mm = $1.92, 10 mm = $2.29."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "10 mm polycarbonate weighs .45 lb/sf.",
+   "source": {
+    "page": "Polycarbonate",
+    "quote": "Weight: 10 mm is .45 lb/sf"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Menards acrylic, 3 sf at 0.08 thickness, is $3/sf.",
+   "source": {
+    "page": "Acrylic",
+    "quote": "Menards 3 sf, 0.08 - $3/sf"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Acrylic can be laser cut in sheet form.",
+   "source": {
+    "page": "Acrylic",
+    "quote": "Can be laser cut if in sheet form"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "The Glazing page lists marine vinyl, acrylic and polycarbonate. Which one do we use, and where?",
+   "why": "The glazing page lists all three with no choice.",
+   "about": [
+    0
+   ]
+  },
+  {
+   "field": "materials",
+   "kind": "confirm",
+   "prompt": "The acrylic page says 1/32 inch polycarbonate in 4x8 sheets costs about $70. Is that thickness right?",
+   "why": "Greenhouse sheet is normally much thicker.",
+   "drop": "rests on a fact in none of the statements"
+  }
+ ]
+}

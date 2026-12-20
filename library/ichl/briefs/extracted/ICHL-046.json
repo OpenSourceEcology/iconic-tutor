@@ -1,0 +1,99 @@
+{
+ "key": "ICHL-046",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The slide 'Interior Modules - Jig v2' shows CAD and cites prior work: Jig v1, 43 modules.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Interior Modules - Jig v2 CAD. Prior work - Jig v1 43 modules."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Jig v2 slide gives 12 parts per interior module, or 16 for a door module with 4 verticals.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Interior Modules - Jig v2 CAD. Prior work - Jig v1 43 modules. Number of parts: 12 per module, 16 for door module.with 4 verticals."
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Door and regular are the 2 main modules; the slide asks what about height and width variation.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Door and Regular are 2 main modules but what about height + width variation"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Measureless design: only cutting is required, and 8 cuts take 2 minutes.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Measureless design. Cutting only is required. 8 cuts take 2 minutes."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "All locators hold from both sides and frame a nailing location.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "All locators hold from both sides, and frame a nailing location"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Other module widths are handled with additional markers on the jig.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Use additional markers for other widths"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "There are additional stops for all sizes of blocking.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Additional stops for all sizes of blocking"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The jig workflow's first item: move the pallet of precut 2x4x9 into the workshop next to the work table, by tractor, then precisely with a pallet jack.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Jig Workflow: Move pallet of 2x4x9 precut into the workshop next to work table, tractor then precise with pallet jack"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The SH4 interior modules workflow uses 2x4s, 9 ft (or 8 ft).",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "SH4 Interior Modules Workflow 2x4, 9’ (or 8’)"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "materials",
+   "kind": "gap",
+   "prompt": "The interior modules workflow lists 2x4s at 9 feet, or 8 feet. Which length does the jig take?",
+   "why": "The jig stops and the cut list depend on it.",
+   "about": [
+    7,
+    8
+   ]
+  },
+  {
+   "field": "variants",
+   "kind": "gap",
+   "prompt": "Door and regular are the two main modules. What other heights and widths does the jig have to handle?",
+   "why": "It sets how many markers and stops the jig needs.",
+   "about": [
+    2,
+    5
+   ]
+  }
+ ]
+}

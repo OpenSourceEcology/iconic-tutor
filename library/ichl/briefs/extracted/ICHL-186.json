@@ -1,0 +1,133 @@
+{
+  "key": "ICHL-186",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page lists the cut procedure, preparation and joining slides in Build 8.",
+      "source": {
+        "page": "Butcher Block",
+        "quote": "Butcher block cut procedure"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "parts",
+      "text": "Block 2 is 4 foot long stock.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Block 2 - 4’ long stock"
+      }
+    },
+    {
+      "field": "cuts",
+      "text": "Block 1 (8 ft stock): cut off the bevel end, and cut the front beveled side flat, not the factory bevel, so it matches the other piece.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Block 1 - 8’ stock Cut off bevel end of block. Cut front beveled side of block. Front will match other piece - needs to be cut flat and not factory bevel."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Notch the block before fitting for the sink hole, because the sink hole must be centered between the cabinets.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Notch block. Do this before fitting for sink hole, as sink hole must be centered between cabinets."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "The sink hole is cut with a forstner bit, then a circular saw, then a jig saw, which can only cut 1 inch deep.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Cut sink hole with forstner bit, then circular saw, then jig saw. Jig saw can do only 1” deep."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The faucet hole is 1-3/8 inch, 2 inches behind the sink hole edge, with its edge 5 inches from the back.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Cut out faucet hole (1-⅜”) at 2” behind sink hole edge (edge of faucet hole is 5” from back)"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "Add a 1x2 pinch block to the connecting side of butcher block 3, with 4 screws of 3 inches in predrilled holes.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Add 1x2 pinch block to connecting side of butcher block 3, with [4] 3” screws inserted into predrilled holes."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The block is screwed to the cabinet corner brackets, 12 brackets for 3 cabinets.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Screw block to corner brackers of cabinets (12 brackets total for 3 cabinets)"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The sink is removed from the bottom; it is replaceable from underneath.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Remove the sink - from the bottom. Sink is replaceable from underneath."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Sand, stain and oil the butcher block to its finished state, both sections.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Sand, stain, oil the butcher block to finished state - both sections."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The sink cleat assembly with T-back lists 2 pieces of 1x6 at 17.5 inches, 2 of 2x6 at 16 inches and 2 of 2x6 at 11 inches.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Make Cleat assembly with T-back: [2] 1x6 lumber, 17.5” long [2] 2x6, 16” long [2] 2x6, 11” long"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The next step attaches a 16 inch 2x8 to the cleats, as mirror images.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Attach 16” 2x8 to cleats, mirror images."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "conflict",
+      "prompt": "The sink cleat list gives 2x6 pieces 16 inches long, but a later step attaches a 16 inch 2x8 to the cleats. Is the T back 2x6 or 2x8?",
+      "why": "It sets the stock for the sink mount.",
+      "about": [
+        10,
+        11
+      ]
+    },
+    {
+      "field": "materials",
+      "kind": "gap",
+      "prompt": "The slides say to sand, stain and oil the butcher block. Which stain and oil, and how many coats?",
+      "why": "The finish products are not named.",
+      "about": [
+        9
+      ]
+    },
+    {
+      "field": "joints",
+      "kind": "confirm",
+      "prompt": "The slides use 12 corner brackets for the first cabinets and 8 for block 3. Is 12 right for the first run?",
+      "why": "Two bracket counts appear for the same block.",
+      "drop": "the 8 bracket count is in no statement; counts are for different blocks",
+      "about": [
+        7
+      ]
+    }
+  ]
+}

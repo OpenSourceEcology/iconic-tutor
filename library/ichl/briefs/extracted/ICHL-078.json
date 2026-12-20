@@ -1,0 +1,65 @@
+{
+  "key": "ICHL-078",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki Envelope Process page points to a roof-to-siding slide in SEH 4 Build Doc Part 1.",
+      "source": {
+        "page": "Envelope Process",
+        "quote": "From roof to siding"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "sequence",
+      "text": "The build process list goes roof insulation, then foundation base (insulation, vinyl flashing, starter strip, which gets the house ready for vinyl), then exterior trim, then siding.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Roof Insulation - insulation stapler. See above link.\nFoundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.\nExterior Trim - \nSiding -big job. Requires scaffolding."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Siding is a large job that needs scaffolding.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Siding -big job. Requires scaffolding."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "When the roof (insulation, EPDM, PV runners) is done before the sides, the house wrap must be on at the top by then, and the top must be nailed off.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Roof is priority before sides? It should be:\nInsulation - screwed in with 6” screws and taped with red tape.\nEPDM - with termination bar and water stop behind\n16’ runners for PV protect the EPDM from wind.\nBut - house wrap must be on by then at the top.\nTop must be nailed off."
+      }
+    },
+    {
+      "field": "why",
+      "text": "Doing the roof protects from rain, so the roof should be the priority before the sides.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "If we do the roof, we protect from rain. That is important.\nRoof is priority before sides? It should be:"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "sequence",
+      "kind": "confirm",
+      "prompt": "The build process list goes roof insulation, foundation base, exterior trim, then siding, with house wrap on at the top before the roof. Is that still the envelope order?",
+      "why": "Becomes the build order for the whole envelope.",
+      "about": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "sequence",
+      "kind": "gap",
+      "prompt": "Where do windows and doors go in the envelope order, relative to house wrap and siding?",
+      "why": "The build process list does not place them."
+    }
+  ]
+}

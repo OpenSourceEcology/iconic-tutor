@@ -1,0 +1,57 @@
+{
+ "key": "ICHL-276",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Garage Framing page lists a slide on the garage header, or wall connected to the house from which the garage roof hangs.",
+   "source": {
+    "page": "Garage Framing",
+    "quote": "Garage Header or wall connected to house from which garage roof hangs"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In the nailing pattern, the triple on the garage door is nailed off 12 feet up every 3 inches in a double row, and the header should be a 3 inch pattern.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Nail off triple on garage door. 12 feet up. This pattern should be every 3”. Double row.\nNail off  triple hurricane straps on garage with palm nailer.\nHeader should be 3” pattern"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The garage nailing-off slide shows an 8.5 inch total nailing face, a triple stud, and a top that is all header.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Nailing Off - Garage\n8.5” total nailing face\n8.5”\n4.5”\nTriple Stud\nTop is all header"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Garage Header slide labels a dimension of 19 feet 1 inch, described as 20 feet minus 2x the framing, with the note that it looks shorter than 19 feet 1 inch.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Garage Header\n\nThis looks like shorter than 19’1”. \nThis dimension is 20’ minus 2x our framing\n19’1”"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What is the header lumber size and exact span over the garage door, and what bearing does it have on each side?",
+   "why": "The slides show 19 feet 1 inch but do not give the lumber or bearing.",
+   "about": [
+    3
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "A slide notes the header length 'looks like shorter than 19 feet 1 inch'. Is 19 feet 1 inch right for the garage header?",
+   "why": "The slide itself doubts the number.",
+   "about": [
+    3
+   ]
+  }
+ ]
+}

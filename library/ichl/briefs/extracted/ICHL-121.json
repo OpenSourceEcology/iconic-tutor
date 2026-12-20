@@ -1,0 +1,57 @@
+{
+ "key": "ICHL-121",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki points to Pressurizing and Test slides in the Build 7 deck.",
+   "source": {
+    "page": "Water System Test",
+    "quote": "Pressurizing"
+   },
+   "drop": "bare link label; quote too short and says nothing"
+  },
+  {
+   "field": "checks",
+   "text": "With the main water valve turned on, 80 PSI water (or 50 PSI air) must hold for 15 minutes.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Turn on main water valve. 80 PSI water (or 50 PSI air) must hold for 15 minutes."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Cap all water outlets, close the washer outlets, and connect the gauge at one point, easiest through a Sharkbite coupler on an existing stub.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Cap all water outlets. Close washer outlets. Connect pressure gauge at one point - easiest is through a Sharkbite coupler to existing stubs."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Before insulating and closing the utility wall, turn the water on again to make sure everything is still tight (punctures, loosened connections).",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Prior to insulating and closing off utility wall, turn on water again to make sure everything is still tight (punctures, loosened connections)."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Test both showers by running water, and check visually for leaks at all outlet caps.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Test both showers by running water. Visual check for leaks at all outlet caps"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "One water test says 80 PSI water or 50 PSI air must hold for 15 minutes. Is that the pass number for every water pressure test, and is it what an inspector requires?",
+   "why": "The pass/fail number is needed for the checklist; the separate Water Pressure Test slide gives no pressure or hold time.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "key": "ICHL-134",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Rough Plumbing wiki page links an SH7 slide on in-floor plumbing for a framed floor, a concept with parts.",
+   "source": {
+    "page": "27 Rough Plumbing",
+    "quote": "SH7 in-floor plumbing for framed floor - concept with parts -"
+   }
+  },
+  {
+   "field": "what",
+   "text": "To make the floor openable, the OSB is cut right next to walls or under walls, as shown, to remove floor OSB panels.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Plumbing Build 1 - Make Floor Openable\nCut OSB at          -          right next to walls or under walls as shown to remove floor OSB panels"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The required square access panel area in the floor is cut out 4 inches larger than the device in question.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Cut out required square access panel area in floor 4” larger than device in question"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Support blocks about 6 inches long are cut from 2x6 lumber; 72 are inserted as shown, and the OSB is screwed down from the top into each block.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Plumbing Build 2 - Add Support Blocks\nCut support blocks, about 6” long, from 2x6 lumber\nInsert 72 support blocks as shown. Screw OSB down from top to the top of each block"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Each support block is marked with spray paint so the other side of the OSB can be screwed down after the plumbing is completed.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Mark every block with spray paint, so other side can be screwed down after plumbing is completed"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Plumbing is done by marking the exact location, cutting the access panel area, gluing a plumbing section together, laying it in place, and then assembling and gluing the full assembly.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Mark exact location first\nCut out required square access panel area in floor 4” larger than device in question\nGlue together plumbing section\nLay in place\nAssemble and glue full assembly"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Holes through the floor joists are drilled with hole saws.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Drill through floor joists using hole saws"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "boundary",
+   "kind": "confirm",
+   "prompt": "The slides describe cutting access panels into a framed floor to make it openable. Is the Framed Floor Plumbing Unit this openable-floor method, or a prefabricated floor frame that arrives with the plumbing locations built in?",
+   "why": "The registry describes a prefabricated unit and the slides describe cutting access panels in an existing floor.",
+   "about": [
+    1,
+    5
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "One slide inserts 72 support blocks for the whole floor. How many support blocks and access panels does one unit get?",
+   "why": "The count is needed for the cut list and the bill of materials.",
+   "about": [
+    3
+   ]
+  }
+ ]
+}

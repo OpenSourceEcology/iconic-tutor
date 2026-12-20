@@ -1,0 +1,67 @@
+{
+ "key": "ICHL-059",
+ "statements": [
+  {
+   "field": "sequence",
+   "text": "Nail holes are plugged with spackle and larger holes with wood filler.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Plug up nail holes with spackle\nLarger holes with wood filler"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Dynapatch and light spackle work.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Dynapatch and light spackle works"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Dap Fast'N Final is spackle and primer in one, but it does not last long in the container.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Dap Fast’N Final - Spackle + primer in one but doesn’t last long in container."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Quickwood is a wood epoxy, stronger than wood, and can be used to build up wood.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Quickwood is wood epoxy - stronger than wood. Can use it to build up wood."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "When trim is predrilled and screwed to suck in the beadboard, the screw heads need spackle before painting.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Solution: predrill trim, and regular 1.25” deck screws or interior star drive will work to suck in the beadboard. Need to spackle screw heads prior to painting."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Small chinks in beadboard are filled with a strip of beadboard and a brad nail.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Fill small chinks in BB with strip of BB + brad nail"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "Where does a hole stop being a fill job and become a structural repair?",
+   "why": "The module boundary excludes structural repair."
+  },
+  {
+   "field": "materials",
+   "kind": "gap",
+   "prompt": "Which spackle and which wood filler do we standardize on, and how many do we buy for a house?",
+   "why": "Several products are named and none is picked."
+  }
+ ]
+}

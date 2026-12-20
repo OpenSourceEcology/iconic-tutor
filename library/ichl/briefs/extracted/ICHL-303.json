@@ -1,0 +1,121 @@
+{
+  "key": "ICHL-303",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The 'Iconic Drywall' slides cover the drywall design for an 8 ft case.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Iconic Drywall - 8’ case"
+      },
+      "drop": "slide title only"
+    },
+    {
+      "field": "best_source",
+      "text": "The wiki links a slide on 'Beadboard or drywall cases'.",
+      "source": {
+        "page": "31 Drywall + Utility Channel",
+        "quote": "Beadboard or drywall cases"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "dimensions",
+      "text": "Wall drywall is 1/2 inch, including with 24 inch on-center framing.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Wall drywall is ½”, including 24” OC framing"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Ceiling drywall is 5/8 inch where the ceiling framing is 24 inches on center.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Ceiling drywall is ⅝” if 24 OC ceiling"
+      }
+    },
+    {
+      "field": "function",
+      "text": "5/8 inch drywall is standard for 24 inch on center to reduce sag over time between joists.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "⅝” drywall is standard for 24” oc to reduce sag over time between joists."
+      }
+    },
+    {
+      "field": "cuts",
+      "text": "On the ceiling the long sides run perpendicular to the joists and short edges must end up on joists.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Ceiling - long sides perpendicular to joists, but ⅝” drywall is standard for 24” oc to reduce sag over time between joists. Short edges must end up on joists."
+      }
+    },
+    {
+      "field": "cuts",
+      "text": "On walls an unsupported edge at the bottom can exist if protected by a utility channel; the channel protects the bottom 2 inches, and it is more robust if 3-4 inches are covered.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Walls - unsupported edge at bottom can exist - if protected by a utility channel. Channel protects bottom 2”, and more robust if 3-4” are covered."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Backing strips of 1/2 inch OSB are installed after the joists.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Backing strips of ½” OSB installed after joists"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Ceiling drywall is installed first, with drywall backing strips for the ceiling drywall installed on all walls.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Ceiling drywall installed first\nInstall drywall backing strips for ceiling drywall on all walls"
+      }
+    },
+    {
+      "field": "materials",
+      "text": "The build schema lists Easy Sand 45 and Plus 3 for drywall.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Build Schema\nEasy Sand 45 and Plus 3 for drywall"
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "For drywall, OSE is migrating to recessed outlets so the drywall can cover them and the electrical boxes are then cut out using magnetic location.",
+      "source": {
+        "page": "31 Drywall + Utility Channel",
+        "quote": "For drywall, we are migrating to recessed outlets so that we can cover drywall and then cut out electrical boxes with magnetic location."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "confirm",
+      "prompt": "Is wall drywall 1/2 inch everywhere, and is the ceiling 5/8 inch only on 24 inch centers?",
+      "why": "Thickness sets the box depth and the cut list.",
+      "about": [
+        2,
+        3
+      ]
+    },
+    {
+      "field": "neighbors",
+      "kind": "confirm",
+      "prompt": "The plan is recessed outlets with the boxes cut out after the drywall is up, using magnets to find them. Is that now the standard, or still being tested?",
+      "why": "It decides whether boxes are fixed before or after the drywall.",
+      "about": [
+        10
+      ]
+    },
+    {
+      "field": "cuts",
+      "kind": "gap",
+      "prompt": "For 9 to 10 foot walls, how are the drywall sheets laid out, and what happens with the offcut?"
+    }
+  ]
+}

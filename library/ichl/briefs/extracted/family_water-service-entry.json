@@ -1,0 +1,91 @@
+{
+  "key": "family:water-service-entry",
+  "statements": [
+    {
+      "field": "joints",
+      "text": "In meter setter installation, the connection is made by inserting the copper, screwing down 1.5 turns, and tightening the clamp screw.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Meter Setter installation:\nGravel on bottom for meter pit, so it doesn’t settle\nConnect - insert copper, screw down 1.5 turns, and tighten clamp screw"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "Under copper plumbing underground, the slide lists compression, flare and pack.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Copper plumbing underground Compression Flare Pack"
+      }
+    },
+    {
+      "field": "parameters",
+      "text": "A to-do says to verify the water location with Jeff, 40 inches deep, and reconcile the as-builts.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Verify water location with Jeff - 40” deep. Reconcile As-Builts"
+      }
+    },
+    {
+      "field": "parameters",
+      "text": "The dig procedure uses a 12 inch bucket at 4 feet deep for water; the city line is 4 feet deep.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Dig - 12” bucket  at 4’ deep for water. City line is 4’ deep."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "SH7 build notes list a CTS to SIDR transition, and note that SIDR black pipe does not work with CTS.",
+      "source": {
+        "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+        "quote": "Build Notes:\nCTS to SIDR transition SIDR -  black pipe does not work with CTS"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "The dig plan lists renting a Terex TLB840R with a 16.4 foot dig, at $420 plus an 8% damage waiver.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Rent Terex TLB840R 16.4’ dig. 16.8klb, 72 hp, 7.5’ wall dig. $420+8% damage waiver"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "The predicted dig time of 8 hours was derailed by unmapped crossing pipes.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parameters",
+      "kind": "conflict",
+      "prompt": "One slide says the water line is 40 inches deep, another says the city line is 4 feet deep. How deep do we dig for the tap and the service line?",
+      "why": "Dig depth sets the pit and trench dimensions and the frost cover.",
+      "about": [
+        2,
+        3
+      ],
+      "drop": "the 40 inch side is a to-do to verify one site's existing line, not a competing answer"
+    },
+    {
+      "field": "joints",
+      "kind": "gap",
+      "prompt": "Underground copper joints are listed as compression, flare and pack. Which one do we use at the meter setter, and which at the tap?",
+      "about": [
+        1
+      ]
+    },
+    {
+      "field": "joints",
+      "kind": "confirm",
+      "prompt": "SH7 notes say black SIDR pipe does not work with CTS and list a CTS to SIDR transition. Is that still the pipe combination we use?",
+      "why": "It decides the transition fitting on the bill of materials.",
+      "about": [
+        4
+      ]
+    }
+  ]
+}

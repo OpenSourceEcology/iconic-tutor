@@ -1,0 +1,139 @@
+{
+ "key": "ICHL-168",
+ "statements": [
+  {
+   "field": "what",
+   "text": "Permeable paving is ground paving that lets water pass through, reducing or removing the need for rainwater runoff management.",
+   "source": {
+    "page": "Permeable Paving",
+    "quote": "Methods of paving ground that allow for water to pass through thus reducing and/or eliminating the need for rainwater runoff management"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Gravel is the simplest method, yet not durable, and tends to spread over time.",
+   "source": {
+    "page": "Permeable Paving",
+    "quote": "==Gravel==\n*The simplest yet also not durable, and tends to spread over time"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Pervious concrete has little to no fine aggregate, which leaves gaps that give it permeability.",
+   "source": {
+    "page": "Permeable Paving",
+    "quote": "==Pervious Concrete==\n* [[Pervious Concrete]]\n*Essentially little to no fine aggregate, thus lots of gaps, thus lots of permeability"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The page's work doc link covers the types of products available.",
+   "source": {
+    "page": "Pervious Pavement",
+    "quote": "Types of products available"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Any paver can be used to make pervious pavement, with a 1/4 inch gap Gator Spacer.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Any paver can be used to make pervious? Yes - ¼” gap Gator Spacer."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The driveway to road interface (labeled DIY pervious concrete): geogrid 2 inches high, a 1.5 inch screed layer on top of 1 inch steel pipe, a 1.5 inch base correction, and a 4 inch open-grade drain base.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Driveway to Road Interface DIY Pervious concrete Geogrid 2” height\n                                  Screed layer 1.5” on top of 1” steel pipe\nBase correction (1.5”)\nDrain (open grade) base 4”)"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Driveway technique: excavate 10 inches with a wide bucket or Bobcat, add 7 inches of road base, add sand for easy screeding, pavers are 3 inches, compact it.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Driveway with PP Driveway 20-24’ wide 20x20+ 30*10 = 700 sf Apron and driveway size: Technique: Excavate 10”  -with wide bucket or Bobcat\nAdd  7” road base A\nAdd sand for easy scree\nPavers are 3”\nCompact it"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A permeable base is advised under nonpermeable pavers.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Permeable base is advised for nonpermeable pavers"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Compact and smooth is, once again, the hard part.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Compact and Smooth: once again the hard part."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A TrueGrid quote was $10/sf.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Truegrid quote $10/sf"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A honeycomb driveway plastic grid is listed at $5/SF with 60000 PDF strength when empty.",
+   "source": {
+    "page": "Pervious Pavement",
+    "quote": "$5/SF with 60000 PDF strength when empty [https://www.longviewsupply.com/products/honeycomb-driveway-plastic-grid"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Concrete block (Turfstone) at $1.25/SF is listed and marked NOT.",
+   "source": {
+    "page": "Pervious Pavement",
+    "quote": "$1.25/SF for concrete block + [https://www.valleymason.com/product/cst-turfstonegray159-00-per-pallet672-sf-available/?gQT=1]. NOT."
+   }
+  },
+  {
+   "field": "function",
+   "text": "Hardscape concept for the driveway: make curves, not straight lines, and use geogrid plus a sound edge strategy.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Hardscape Concept Driveway Design rationale: make curves, not straight\nUse Geogrid + sound edge strategy"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "conflict",
+   "prompt": "The wiki says gravel is not durable and spreads, but a Build 4 slide quotes that gravel driveways can last a lifetime with maintenance. Which do we believe for the geogrid gravel surface?",
+   "why": "It decides whether plain stabilized gravel is a valid variant.",
+   "drop": "lifetime quote is in no statement; loose and geogrid gravel differ",
+   "about": [
+    1,
+    12
+   ]
+  },
+  {
+   "field": "variants",
+   "kind": "gap",
+   "prompt": "Which surface do we build at the house: gravel in geogrid, pavers with gap spacers, or pervious concrete? The driveway to road detail is labeled pervious concrete but shows geogrid.",
+   "why": "The geometry has to be generated for one or a few of these.",
+   "about": [2, 4, 5]
+  },
+  {
+   "field": "materials",
+   "kind": "confirm",
+   "prompt": "Is the TrueGrid price of $10/sf still current, and what does '60000 PDF strength' mean on the $5/SF grid?",
+   "why": "The prices come from old sourcing notes and the strength unit is unclear.",
+   "about": [
+    9,
+    10
+   ]
+  }
+ ]
+}

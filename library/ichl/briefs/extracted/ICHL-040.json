@@ -1,0 +1,102 @@
+{
+ "key": "ICHL-040",
+ "statements": [
+  {
+   "field": "boundary",
+   "text": "As a first step, the Master Part Library is to list items used in builds and actively eliminate parts that are not used.",
+   "source": {
+    "page": "Master Part List",
+    "quote": "As a first step, create a Master Part Library of items that are used in builds, but actively eliminate parts that are not used"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Part entries are named MPL-#-PartName, where the number is the category number from 1 to 38.",
+   "source": {
+    "page": "Master Part List",
+    "quote": "Name them MPL-#-PartName - where the number is 1-38 as in categories below."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Engineered lumber in the list is I-joists and the OSE Truss.",
+   "source": {
+    "page": "Master Part List",
+    "quote": "'''Engineered lumber:''' I-joists, [[OSE Truss]]"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Prefabricated framing in the list is roof trusses, floor trusses and wall panels.",
+   "source": {
+    "page": "Master Part List",
+    "quote": "'''Prefabricated framing:''' roof trusses, floor trusses, wall panels."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Category 2, fasteners and general hardware, lists screws: wood, construction, deck, drywall, masonry, sheet-metal, machine and cabinet.",
+   "source": {
+    "page": "Master Part List",
+    "quote": "= 2. Fasteners and general hardware [https://www.menards.com/main/hardware/c-8693.htm?searchTermToCategory=hardware] =\n\n* '''Screws:''' wood, construction, deck, drywall, masonry, sheet-metal, machine, cabinet."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Category 37, tools, equipment and project supplies, lists hand tools: hammers, screwdrivers, pliers, wrenches, sockets, chisels and hand saws.",
+   "source": {
+    "page": "Master Part List",
+    "quote": "= 37. Tools, equipment, and project supplies [https://www.menards.com/main/tools-hardware/c-9070.htm] =\n\n* '''Hand tools:''' hammers, screwdrivers, pliers, wrenches, sockets, chisels, hand saws."
+   }
+  },
+  {
+   "field": "why",
+   "drop": "about the Truss module, not the part list",
+   "text": "The older truss was about 20 inches tall and very heavy with an imbalanced load on 2 people, and the page says the 2024 trusses appear much more effective.",
+   "source": {
+    "page": "Truss",
+    "quote": "About 20\" truss height, length was 150', weight was ~200 lb or so - very heavy with imbalanced load on 2 people. 2024 trusses appear much more effective."
+   }
+  },
+  {
+   "field": "best_source",
+   "drop": "about the Truss module, not the part list",
+   "text": "The Truss page points to a modified I-joist design file from 2024.",
+   "source": {
+    "page": "Truss",
+    "quote": "truss.fcstd]] - I-joist modified, 2024."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "The part list has screws in category 2 and hand tools in category 37. Should the part list keep fasteners and tools, or leave them out?",
+   "why": "Otherwise the same screw or saw gets documented twice.",
+   "about": [
+    4,
+    5
+   ]
+  },
+  {
+   "field": "best_source",
+   "kind": "gap",
+   "prompt": "The part list names the OSE Truss under engineered lumber. Which truss design does that entry mean?",
+   "why": "It decides which truss gets a part icon.",
+   "about": [
+    2
+   ]
+  },
+  {
+   "field": "why",
+   "kind": "confirm",
+   "drop": "about the Truss module and its statement was withdrawn",
+   "prompt": "The 2006 truss is described as 150 feet long and about 20 inches tall. Is the 150 feet right, or was it a shorter span?",
+   "why": "The page uses it as the reason to move to the lighter design.",
+   "about": [
+    6
+   ]
+  }
+ ]
+}

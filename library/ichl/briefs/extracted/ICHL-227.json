@@ -1,0 +1,152 @@
+{
+ "key": "ICHL-227",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The On-Demand Water Heater page's build docs link an on-demand install slide.",
+   "source": {
+    "quote": "=Build Docs=\n*On demand install [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "page": "Iconic On-Demand Water Heater"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The Tankless Electric Water Heater page lists a 14.6 kW Marey Eco150 at 240V; its manual explicitly says 6 ga wire but a 70A breaker.",
+   "source": {
+    "quote": "14.6 kW, with 14.6 at 240V - Marey Eco150 - manual explicitly says '''6 ga wire but 70A breaker'''",
+    "page": "Tankless Electric Water Heater"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "On-Demand Heater Install: 6/2 wire; ground it, as the 6/2 wire has 2 hots for 240V and 1 ground wire.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "On-Demand Heater Install\n\n6/2 wire\nGround it - has 2 hots for 240V and 1 ground wire in 6/2 wire"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The wiring was changed to a single box because the on-demand heater must be hard wired by manufacturer instructions.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Changed to single box as on-demand heater must be hard wired by mfg instructions"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Purge air from the heater on startup, or the heater can burn out.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Make sure to purge air upon startup. Or you can burn out the heater."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Angled fittings do not work for tightening to a repeatable angle, and the heater connection would break if overtorqued.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Angled fittings do not work for tightening to a replicable angle. Heater connection would break if overtorqued."
+   }
+  },
+  {
+   "field": "function",
+   "text": "The listed requirement is continuous hot water at 1.8 gpm; a normal shower head is 2.5 gpm and a low-flow head 1.8 gpm.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Requirements:\nContinuous hot water at 1.8 gpm. Normal shower head is 2.5 gpm. A low-flow head is 1.8 gpm."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Heater testing: with the heater off, test the flow rate of hot water only in shower 1 against a 2.5 gpm minimum requirement.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Heater Testing\n\nBuild Notes\nTest Flow rates. Heart 1 power on/off only, Heater 2 power off.\n1 connected, 2 disconnected. \nHeater off - Test flow rate (for hot water only) in shower 1  - 2.5 gpm minimum requirement."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Feed a 27 inch stub of 6/2 heater wire through an NM connector to the main panel and 70A breaker.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Feed 27” long stub of 6/2 heater wire through NM connector, to main panel and 70A breaker"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The wiki note says that in our case the actual minimum size is 3 gauge aluminum due to the 70A breaker, or the wire can burn out; the manual's 6 ga assumes separate wires, not NM-B.",
+   "source": {
+    "quote": "In our case the actual size minimum is 3 gauge aluminum due to the 70A breaker. Otherwise, wire can burn out. \n**The 6 ga in the manual assumes separate wires, not NM-B.",
+    "page": "Tankless Electric Water Heater"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "One slide says the 3/4 inch PEX heater inlet, 0.88 inch OD, is drilled with a 1 inch bit for a fit right through, no escutcheons needed.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Heater inlet - ¾” PEX - 0.88” OD, drill with 1“ bit for fit right through, no escutcheons needed"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Another slide says to drill the 3/4 inch PEX heater inlet with a 7/8 inch bit for a tight fit.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Heater inlet - ¾” PEX - 0.88” OD, drill with 7/8“ bit for tight fit"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A lockout is required at the subpanel for servicing the hard-wired on-demand heater.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Lockout is required at subpanel for servicing the on-demand water heater, which is hard-wired"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "Is the heater wire 6/2 with a 70A breaker, or does the 70A breaker need 3 gauge aluminum?",
+   "why": "The wiki page says a 70A breaker needs 3 gauge aluminum, while the decks run 6/2 to a 70A breaker.",
+   "about": [
+    8,
+    9
+   ],
+   "drop": "the wiki note gives the reason for moving off 6 ga"
+  },
+  {
+   "field": "function",
+   "kind": "conflict",
+   "prompt": "Is the hot water requirement 1.8 gpm continuous, or a 2.5 gpm minimum?",
+   "why": "Build 3 states 1.8 gpm; the Build 8 test sheet uses 2.5 gpm as the pass line.",
+   "about": [
+    6,
+    7
+   ],
+   "drop": "different measures: heated flow requirement vs flow test with heater off"
+  },
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "One slide drills the 3/4 inch PEX heater inlet with a 1 inch bit for a fit right through, another with a 7/8 inch bit for a tight fit. Which bit do we use?",
+   "why": "Two Build 6 slides give different bit sizes for the same 3/4 inch line.",
+   "about": [
+    10,
+    11
+   ]
+  },
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "The wiki page lists a 14.6 kW Marey Eco150. Is that the heater new builds should buy?",
+   "why": "The page lists several options without a stated final pick.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

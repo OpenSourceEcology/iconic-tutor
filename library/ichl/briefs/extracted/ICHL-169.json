@@ -1,0 +1,66 @@
+{
+ "key": "ICHL-169",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Iconic Living Walls wiki page links to Build 4 slides of living wall examples.",
+   "drop": "bare link",
+   "source": {
+    "page": "Iconic Living Walls",
+    "quote": "Examples - https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The email writer was thinking the most appropriate approach would be the 'living picture' technique, tiling a few of them to cover a bigger area.",
+   "source": {
+    "page": "Living Walls",
+    "quote": "was thinking that the most appropriate approach for our case would be to use the 'living picture' technique and tile a few of them to cover a bigger area"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "A living wall design and installation specialist suggested an external living wall panel system such as the one made by GLTi.",
+   "source": {
+    "page": "Living Walls",
+    "quote": "I specialize in the design and installation of living walls and wanted to touch base with you to see if I can help. I would suggest that you use an external living wall panel system such as that manufactured by GLTi."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "In the email, the writer's walls are CEB bricks, either stuccoed with an earth and sand mix or covered with wood siding.",
+   "source": {
+    "page": "Living Walls",
+    "quote": "our walls are made of CEB bricks and either stuccoed with an earth + sand mix with covered with wood siding"
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "On living retaining walls, Build 4 calls engineered systems a whole other body for integration, and names living walls and living roofs as other bodies.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Living Retaining Walls\nEngineered systems - whole other body for integration\nGeotextile can be used.\nOther bodies: living walls and living roofs"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "The only living wall notes are an email exchange about tiled boxes or a GLTi panel system on CEB brick walls. Is a living wall still planned for the current house, and on what kind of panel?",
+   "why": "The only detail is from that email.",
+   "about": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "field": "function",
+   "kind": "gap",
+   "prompt": "How do we handle irrigation, drainage and insulation behind the planted panels?",
+   "why": "No answer is recorded in the sources.",
+   "about": []
+  }
+ ]
+}

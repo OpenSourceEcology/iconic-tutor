@@ -1,0 +1,80 @@
+{
+ "key": "ICHL-153",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "Heat pump mount: hang the cross bar, then hang the arms.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "Heat Pump Mount\nHang cross bar\nHang arms."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The arms adjust in width, but the distance to each side is blank on the slide.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "Arms are adjustable in width - ________ inches to each side"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Premount the bar outside at the 0, 9, 18.5 and 28.5 points, then remove it to be mounted monolithically: reattach it to the outdoor unit assembly, lift into place with a lift table, and screw down with an impact wrench.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Premount bar on outside at 0, 9, 18.5, 28.5 points, and remove to be mounted monolithically\nReattach bar to outdoor unit assembly\nLift into place with lift table\nScrew down with impact wrench"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The bottom of the heat pump mount is even with the bottom of the plumbing hole.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Bottom of heat pump mount even with bottom of plumbing hole"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The exterior disconnect is the reference point for locating the mount.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Exterior disconnect is reference point for heat pump mount location"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "On the SH2 Heat Pump slide, 2 inch by 3/8 or 5/16 bolts are named the right thing for the mount.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "SH2 Heat Pump\nSenville 12k BTU- 15A fuse\n24k BTU - 20A breaker but 30A won’t hurt.? \nProcedure\nPlug in power meter into socket\nSplice wire, cover with PVC or other pipes\nConnect heat pump.\nInclude up to insulation, don’t need final tidy.\n4\n5\nPVC Riser or tube\n2” Cap\n1.25”\n40’\n20’\n3 needed\nK snap vinyl gutter 2.5”x2.5”\n2\"x3/8 or 5/16 bolts are the right thing for mount"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Mount the exterior unit on rubber blocks and plumb the drain hole.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Mount the exterior unit on robber blocks + plumb the drain hole"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Make sure the wall mount can handle 4 times the weight.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "Make sure wall mount can handle 4x the weight"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "The mount arms adjust in width, but the slide leaves the number blank. How many inches do they adjust to each side?",
+   "why": "The slide leaves the arm width blank.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

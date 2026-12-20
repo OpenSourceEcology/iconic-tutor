@@ -1,0 +1,135 @@
+{
+ "key": "ICHL-041",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Master Fasteners Schedules section lists as its headings: what types of fasteners to use, how many to use, the use cases for them, and the first principles calculations behind this.",
+   "source": {
+    "page": "Master Fastener List",
+    "quote": "=Master Fasteners Schedules=\n*What types of fasteners to use\n*How many to use\n*Use cases in which to use them\n*First principles calculations behind this"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The Fasteners page is a working document taken from the Fastener Schedules page, with an embedded slide deck.",
+   "drop": "heading only; embedded deck not in quote",
+   "source": {
+    "page": "Fasteners",
+    "quote": "=Working Doc from [[Fastener Schedules]]="
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Deck screws are used for exterior construction.",
+   "source": {
+    "page": "Fasteners",
+    "quote": "=Deck Screws=\nUsed for exterior construction"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A 3 inch deck screw is priced at 5.3 cents.",
+   "source": {
+    "page": "Fasteners",
+    "quote": "*3\" deck screw - 5.3 cents"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A 6 inch deck screw is priced at 26 cents each.",
+   "source": {
+    "page": "Fasteners",
+    "quote": "*6\" Deck Screws - 26 cents each"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Under lag screws or structural wood screws, an 8 inch, 3/8 inch screw with a T40 drive is about $1.50.",
+   "source": {
+    "page": "Fasteners",
+    "quote": "=Lag Screws or Structural Wood Screws=\n==8\"==\n*3/8\" monsters, about $1.50, 8\" T40"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The Strong Drive SDSW22300DB 3 inch screw costs 50 cents and uses a T40 bit.",
+   "source": {
+    "page": "Fasteners",
+    "quote": "=Strong Drive=\n*SDSW22300DB - 3\" 50 cents. Uses T40 bit."
+   }
+  },
+  {
+   "field": "function",
+   "text": "A 5/16 inch, 3 inch long Spax screw (T40 bit, 50 cents) is noted as about 2x the strength of the Simpson Strong Tie SDWS, with 300 lb pullout and 900 lb shear; the line is marked for checking.",
+   "source": {
+    "page": "Fasteners",
+    "quote": "{{check}}5/16\" Spax T40 bit 3\" long 50 cents [https://www.menards.com/main/hardware/fasteners-connectors/bolts/lag-screws/spax-reg-5-16-t-star-drive-hcr-exterior-coated-washer-head-lag-screws/4581820800765/p-1561357831067-c-8742.htm?tid=-1716202991703934359&ipos=10] (about 2x the strength of the Simpson Strong Tie SDWS) - 300 lb pullout, 900 lb shear"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "One slide's materials list names 2-3/8 inch ring shank nails, 0.120 gauge, bright, 30 degree, with an offset round head.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "2-⅜” ring shank nails, 0.120 gauge, bright, 30 degree. Offset round head."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "1-1/4 inch T25 screws are specified for temporary holding only; T25 identifies the drive, not drywall fastener suitability.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "User specifies 1-1/4-inch T25 screws for temporary holding only. T25 identifies the drive, not drywall fastener suitability."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "LedgerLOK is more expensive and thinner than the Simpson .220.",
+   "source": {
+    "page": "Fasteners",
+    "quote": "LedgerLOK - more expensive, thinner than Simson .220"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "The Master Fastener List names fastener types, counts, use cases and calculations as its headings. Where is the actual schedule of which fastener to use for each job?",
+   "why": "Counts and uses are what the bill of materials needs.",
+   "about": [
+    0
+   ]
+  },
+  {
+   "field": "function",
+   "kind": "confirm",
+   "prompt": "The 300 lb pullout and 900 lb shear for the 5/16 inch Spax screw is marked for checking on the page. Is that figure right, and who tested or published it?",
+   "why": "A capacity should not enter the registry unverified.",
+   "about": [
+    7
+   ]
+  },
+  {
+   "field": "materials",
+   "kind": "confirm",
+   "prompt": "The Fasteners page prices deck screws at 5.3 and 26 cents and the 8 inch structural screw at about $1.50. Should those prices be refreshed before they go into the parts list?",
+   "why": "Prices go straight into the bill of materials.",
+   "about": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "confirm",
+   "prompt": "The 3 inch Strong Drive part number is written SDSW22300DB, but the same Simpson screw is called SDWS elsewhere on the page. Which spelling is correct?",
+   "why": "A wrong part number breaks automated sourcing.",
+   "about": [
+    6,
+    7
+   ]
+  }
+ ]
+}

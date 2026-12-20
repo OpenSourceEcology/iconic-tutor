@@ -1,0 +1,80 @@
+{
+ "key": "family:reference-registries",
+ "statements": [
+  {
+   "field": "icon",
+   "text": "The protocol's howto says to create an SVG icon for parts, with text overlay for the parameters using standard formatting.",
+   "source": {
+    "page": "Iconic Part Icon Protocol",
+    "quote": "Create an SVG icon for parts, with text overlay for the parameters using standard formatting"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "For a part, the icon schema should include sourcing, so parsing allows automated BOM generation.",
+   "source": {
+    "page": "Iconic Part Icon Protocol",
+    "quote": "If it is a part, the icon schema should include sourcing, so parsing allows automated BOM generation"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "An icon specification in the deck asks for an SVG icon, 64x64 pixels.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Icon : Produce an icon in SVG, 64x64 pixels"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "2x height is 5.5 inches standard, with a range of 1.5 to 11.25 inches.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "2x Height -\n5.5” standard , range 1.5”-11.25”"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "A lumber type parameter lists 1x, 2x, 4x, 6x and 8x.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Lumber Type - 1x, 2x, 4x, 6x, 8x"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "Truss height is 16 inches standard, with a range of 3 to 48 inches.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Truss Height -\n16” standard, range 3”-48”"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "On the sheet icon slide, thickness is listed as 1/4, 7/16, 1/2, 3/4, 1, 1.5 and 2 inches, and platform size compiles to the best pattern for materials usage, based on the 4x8 foot sheet standard.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Thickness - \n¼” 7/16”, 1/2:”,  ¾”. 1”, 1.5”, 2”.\nSimplified visual of the icon\n1\nNotes:\nInclude ⅛” gap between sheets or use tongue and groove material\nSize of platform compiles correctly to best pattern for materials usage - based on 4x8’ sheet standard."
+   }
+  },
+  {
+   "field": "field_sheet",
+   "text": "An annotated template slide calls for a template diagram with numbers corresponding to the build steps, and icons or pictures of the tools used.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "TEMPLATE DIAGRAM with numbers corresponding to steps 4 BUILD STEPS: Correspond to green numbers in diagram 5 - Icons or pictures of tools used"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parameters",
+   "kind": "confirm",
+   "prompt": "The sheet icon lists thicknesses of quarter, 7/16, half, three-quarter, 1, 1.5 and 2 inches. Is that the full list we stock?",
+   "why": "The list sets the allowed range for a sheet icon.",
+   "about": [
+    6
+   ]
+  }
+ ]
+}

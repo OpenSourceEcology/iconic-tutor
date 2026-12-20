@@ -1,0 +1,98 @@
+{
+ "key": "family:roof-membrane-and-edge",
+ "statements": [
+  {
+   "field": "why",
+   "text": "No direct UV falls onto the EPDM; the roof trim shades it.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "No direct UV falls onto EPDM (roof trim shades it)"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The termination bar covers the EPDM; EPDM glue covers exposed EPDM completely, and EPDM caulk covers the EPDM from UV exposure completely.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Termination Bar - covers EPDM so that EPDM has minimum PV exposure. Use EPDM  glue to cover exposed EPDM completely\nEPDM caulk covers EPDM from UV exposure completely"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "At the front, use water stop, install the termination bar pinching the EPDM under it, and trim the excess EPDM off.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Use water stop at the front. Install the termination bar on the front, pinching the EPDM under it. Trim the excess EPDM off."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Layer order at the edge is drip edge, then EPDM, then termination bar, with EPDM ending above the drip edge.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "EPDM should end above drip edge. Termination bar is over EPDM is over drip edge"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The top band is nailed with a framing nailer.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Install top band on all 4 sides, nail with framing nailer"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A power ladder is used to carry all roof materials, including the EPDM roll.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Carrying materials - power ladder for all roof-related work. PV, gravel, 2x6x16s , even EPDM roll"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "If a strip of EPDM cutoff about 5 ft wide from 20x50 ft stock (44 ft long roof) is used, the T1-11 can be cut at the 6.5 inch mark.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Thus, if we are using a strip of EPDM cutoff of about 5’ wide from 20x50’ stock (44’ long roof) - we can cut the T1-11 at the 6.5” mark."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Top trim installed too early blocks moving PV materials onto the roof.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Top trim can’t be installed prior to moving all the PV materials to the roof - otherwise the trim is in the way."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The work flow asks whether the roof is priority before the sides and says it should be: insulation screwed in with 6 inch screws and taped, then EPDM with termination bar and water stop behind.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Roof is priority before sides? It should be:\nInsulation - screwed in with 6” screws and taped with red tape.\nEPDM - with termination bar and water stop behind"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "Drip cap comes in two SKUs; the generic one is half the price and not special order.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Drip Cap. Specs. Note that there are 2 SKUs - 2 different products. The generic one is ½ the price, and not special order."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "At the roof edge, which joint gets EPDM glue, which gets EPDM caulk, and where does the water stop go?",
+   "why": "The decks name these products without a table of which goes with which.",
+   "about": [
+    1,
+    2,
+    8
+   ]
+  }
+ ]
+}

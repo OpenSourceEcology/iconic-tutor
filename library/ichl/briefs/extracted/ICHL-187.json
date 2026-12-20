@@ -1,0 +1,54 @@
+{
+ "key": "ICHL-187",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "quote is only a bare link label",
+   "text": "The wiki page points to the Build 8 slides on the kitchen sink and water heater.",
+   "source": {
+    "page": "Kitchen Sink Plumbing",
+    "quote": "Kitchen sink, water heater"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In kitchen finalization, the faucet is attached, then the sink is mounted from the underside with caulk.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Kitchen Finalization\n\nSink. \nAttach faucet. (move to dishwasher)\nMount sink from underside, use caulk"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A materials list gives silicone for sinks (any) or for the kitchen sink (clear), with an undermount nozzle.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Silicone for sink (any) or kitchen sink (clear). Undermount nozzle."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The dishwasher power cord, water source and drain are connected.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Connect dishwasher power cord, water source, drain"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "For the dishwasher drain, the extension is already included inside the dishwasher, and the hose gets a high loop behind the sink.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Solution\nExtension is already included, peek inside dishwasher \nDo high loop behind sink"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "Where do the kitchen sink hot and cold supply stubs and shutoff valves sit relative to the cabinet back and the sink drain?",
+   "why": "The Build 8 slides list valves and escutcheons but no positions."
+  }
+ ]
+}

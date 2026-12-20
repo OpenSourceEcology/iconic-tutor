@@ -1,0 +1,86 @@
+{
+ "key": "ICHL-008",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Foundation Base Cover page points to the Seed Eco-Home 4 Build Instructions as its build doc.",
+   "source": {
+    "page": "3.5 Foundation Base Cover",
+    "quote": "=Build Doc folder=\nhttps://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Instructions"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The base cover page's pictures folder warns not to repeat the SH4 approach it shows.",
+   "source": {
+    "page": "3.5 Foundation Base Cover",
+    "quote": "=Pictures Folder=\nThis is super lame - do not do this as in SH4 again"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The foundation flashing plan uses 16 foot lengths, for convenience, with 6 inch overlaps.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Foundation Flashing Plan\nPerimeter outside of doors: 168’-16’ garage - 6’ front door = 146’ required\n16 foot lengths for convenience\n6” overlap"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The plan totals 10 pieces of 16 feet; the last one is 10 feet long.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Totals: need [10] 16’ pieces. Last one is 10’ long."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Foundation flashing is Ramset every 4 feet into the foundation, 1 inch up from the bottom edge of the vinyl; a 3 by 3 inch washer is queried. This holds insulation and vinyl against the foundation.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Foundation Flashing Technique\n[10] pieces of 16’ flashing Riveter at corners\nRiveter tool and rivets\nRamset every 4 feet into foundation into a 3”x3” washer? 146 feet means 37 nails\nRamset 1” up from the bottom edge of vinyl. Slip extra vinyl in if needed. This holds insulation and vinyl firmly against foundation"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Foundation base insulation, vinyl flashing and starter strip get the house ready for vinyl.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The starter strip requires plus or minus 1/8 inch on the foundation level, obtainable by grinding the sill plate.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Starter Strip integrated with exterior wall modules\nRequires +/- ⅛” on the foundation level. Obtainable via sill plate grinding"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "The build notes detail vinyl flashing Ramset to the foundation in 16 foot lengths. Is that still the detail new builds should follow?",
+   "why": "The sources document this one flashing detail only.",
+   "about": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "field": "mistakes",
+   "kind": "gap",
+   "prompt": "What was the SH4 base cover approach the wiki calls 'super lame', and what should be done instead?",
+   "why": "The page gives no description of what went wrong."
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "How is the foundation base covered on a slab foundation?",
+   "why": "Only one flashing detail is documented."
+  }
+ ]
+}

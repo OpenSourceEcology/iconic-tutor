@@ -1,0 +1,82 @@
+{
+ "key": "family:module-installation",
+ "statements": [
+  {
+   "field": "sequence",
+   "text": "In the Build 4 task list, the sill plate and top plate are installed, wall modules are made with boxes, pigtails, plumbing and PEX assemblies, and then the wall modules are installed.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Install sill plate. 1 hr from marked location.\nInstall top plate. 1 hr from marked location.\nMake wall modules with boxes, pigtails, plumbing, PEX assemblies, others.\nInstall wall modules"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Tolerancing is handled by starting from critical dimensions and spilling over to extra space, and landmarks are used instead of measuring as much as possible.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Design for tolerancing - addressed by starting from critical dimensions, spilling over to extra space\nUses non-measurement (landmarks) as much as possible."
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "After the sill plates are set by measurement and survey, the as-built space is measured and module sizes are modified as needed.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "After sill plates are done via measurement and survey, we take data on as-build space and modify any module sizes as needed."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "An overhead hoist with forks to the trailer means zero lifting of modules during build and loading, so effort can be sustained for 8 hour days with minimal fatigue.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Overhead hoist to forks to trailer\nHoist + Forks = Zero lifting of modules during build and loading -> effort can be sustained for 8 hour days with minimal fatigue"
+   }
+  },
+  {
+   "field": "why",
+   "text": "As an ergonomics example, the landing is built right after the sill plates, as it is harder to install after the walls are in place (requires lifting).",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "We account for ergonomics. For example, landing to be built right after sill plates, as it is harder to install it after the walls are in place (requires lifting)"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Cordless framing nailer is on the SH4 interior-modules tool list.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Tools:\nCordless framing nailer"
+   },
+   "drop": "quote does not show which list; the list belongs to the interior modules build workflow, not installation"
+  },
+  {
+   "field": "tools",
+   "text": "Modules are stacked 4 high on the trailer and the stacking order matters.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Stack 4 high on trailer. Order matters"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "How is a wall module fastened to the sill plate: what fastener, how many, and at what spacing?",
+   "why": "The nailing schedule template leaves the wall module to sill plate line blank."
+  },
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "Walk us through setting one wall module: how is it lifted, where does it land, and what holds it before it is nailed off?",
+   "why": "The decks list 'Install wall modules' as one line with no steps."
+  },
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "How do you check a placed module is plumb and square, with what tool, and how far off is acceptable?",
+   "why": "Only a plumb-bob method for the top plate is documented, not a check for a placed module."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+  "key": "ICHL-215",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Kinetic Switches wiki page links an instructions slide in Build 7 and a how to pair slide in Build 4.",
+      "source": {
+        "page": "Kinetic Switches",
+        "quote": "*How to pair - ["
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "sequence",
+      "text": "To pair, connect the receiver to power, hold its button for 3 seconds, then press the switch.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Connect receiver to power\nPress and hold button on receiver for 3 seconds to pair.\nPress the switch. That’s it."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "To erase programming, hold down the receiver until its light flashes 3 times.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "To erase programming, hold down receiver until light on the receiver flashes 3 times."
+      }
+    },
+    {
+      "field": "function",
+      "text": "The slide reasons that there is no reason the same switch could not be paired to as many receivers as we like, or as many switches as we like to the same receiver.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "there is no reason why the same switch could not be paired to as many other receivers as we like.  \nIf we press the same receiver for 3 seconds to enable pairing, then there is no reason why as many switches as you like could not be paired to the same receiver."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "When power goes out, all lights come on when power resets.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "The only issue is - when power goes out, all lights will go on when power resets."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "A 2-way controller was not compatible with the single controllers purchased before; it is on a different frequency regime.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "2 Way Controller - was not compatible with former purchased single controllers. On a different frequency regime."
+      }
+    },
+    {
+      "field": "variants",
+      "text": "A list headed 'Used' names living room, upstairs hallway, stair, canopy, front garage, garage and terrace lights.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Used:\n[2] living room light\n[2] upstairs hallway light\n[2] stair lights\nCanopy light\nFront garage lights\nGarage light\nTerrace light"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "sequence",
+      "kind": "gap",
+      "prompt": "Can all switches and receivers be paired and labeled on the bench before they are installed?",
+      "why": "The Build 4 slide says should be able, not that it was done."
+    },
+    {
+      "field": "function",
+      "kind": "gap",
+      "prompt": "What can be done about all lights coming on after a power outage?",
+      "why": "No fix is recorded.",
+      "about": [
+        4
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "What voltage should the load side of the kinetic switch controller show when it is off?",
+      "why": "The build notes record the reading with no explanation."
+    }
+  ]
+}

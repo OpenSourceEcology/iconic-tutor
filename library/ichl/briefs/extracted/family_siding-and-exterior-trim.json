@@ -1,0 +1,111 @@
+{
+ "key": "family:siding-and-exterior-trim",
+ "statements": [
+  {
+   "field": "sequence",
+   "text": "The foundation base step (insulation, vinyl flashing, starter strip) gets the build ready for vinyl.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Siding is a big job that needs scaffolding.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Siding -big job. Requires scaffolding."
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Trim strategy: collect data on the actual lengths required, cut all at once, and seal the edges on the ground with paint.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Trim Strategy\n\nCollect data on actual lengths required. Cut all at once. Seal edges on the ground with paint."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Cut all lengths, paint the edges, and install with a framing nailer.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Cut all lengths, paint edges, and install with framing nailer."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A slide next to the Side Walls - Vinyl Siding title notes: 30 degree angle for 1.75 inch siding nails.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "30 degree angle for 1.75” siding nails\n\nSide Walls - Vinyl Siding"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In the vinyl siding hints, under Nails, a slide lists galvanized roofing nails from Menards and says an article gives 2 inch roofing nails.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Tip - send water running down J-channel to the outside - hint 7\nNails\nGalvanized roofing nails Menards. This article says 2” roofing nails."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The stained trim pieces, cut to 68-1/4 inches for the height and 43-½ inches for the width, are attached with 2 inch stainless steel 15 ga finish nails.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Now measure  the 68-1/4” for the height and 43-½” for the width on the stained trim pieces\nCut [20] of the 68-¼” pieces from [20] long ones\nCut [20] of the 43-½” from [10] long ones (2 per)\nAttach with 2” stainless steel 15 ga finish nails"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Trim paint: lay the trim out on the floor and paint standing up with a 3/4 inch nap roller on an extender handle, using a tray and tray liner.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Trim Paint\nLay out on floor.\nPaint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry."
+   }
+  },
+  {
+   "field": "why",
+   "text": "All trim is stained in place before the white trim is installed, so there is no need for a separate staining step.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Stain all trim in place prior to installing white trim so there is no need for separate staining step."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Tip: send water running down the J-channel to the outside.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Tip - send water running down J-channel to the outside - hint 7"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A hint says overlap at least an inch, and add 3/8 inch if installing on a hot day.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Overlap at least an inch, and add ⅜” if installing on a hot day (hint 9)"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "conflict",
+   "prompt": "One slide notes 1.75 inch siding nails; another lists galvanized roofing nails and says an article gives 2 inch. Which nail do we use for vinyl siding?",
+   "why": "The nail length and type go straight into the bill of materials and the nailing pattern.",
+   "about": [
+    4,
+    5
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "What is the nail or screw spacing for siding, trim and J-channel?",
+   "why": "No nailing pattern is written in the build decks, so the connection details have no numbers."
+  }
+ ]
+}

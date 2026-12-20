@@ -1,0 +1,91 @@
+{
+ "key": "ICHL-014",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "The 4 inch SDR sewer line runs 86.5 feet to the double cleanout at the house.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "4” SDR Sewer Line 86.5’ to double cleanout at house"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The same diagram shows a slight bend in the sewer 45 feet from the cleanout.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Sewer slight bend at 45’ away from cleanout"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "One slide marks a drop of 1/6 inch per foot.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "1/6” drop per foot"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The sewer hookup materials slide lists SDR35 to ASTM D3034, marked sewer, and also lists Sch 40.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Sewer Hookup - Materials and Costs\n\nCan clamp a pipe shut under pressure\nGravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot\nTracer wire for sewer line - Yes, should be used.\nASTM D2729\nseptic\n$18\nSDR35\nASTM D3034\nSewer $26\nASTM D 4396\nSch 40"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The dig at the house is 64 inches: a 36 inch dig depth plus the 28 inch drop from the corner of the house to the corner of the parcel.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Drop from corner of house to corner of parcel = 28”.\nDig Depth: 36” - means at house dig is 36” + 28” drop=64”"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Warning tape is buried 2 feet above the sewer.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Warning tape buried 2’ above sewer"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The materials slide gives the slope for 4 inch pipe as 1/4 to 1/2 inch per foot.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Gravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "One slide marks a drop of 1/6 inch per foot, but the materials slide says 1/4 to 1/2 inch per foot for 4 inch pipe. Is 1/6 a typo, and which slope do we build to?",
+   "why": "The slope sets the pipe depth at the house.",
+   "about": [
+    2,
+    6
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "Of these sewer lengths and depths, which are fixed for every house and which depend on the lot?",
+   "why": "Only lot-independent numbers can go in the standard design.",
+   "about": [
+    0,
+    4
+   ]
+  },
+  {
+   "field": "materials",
+   "kind": "gap",
+   "prompt": "The materials slide lists both SDR35 and Sch 40. Which is the sewer pipe itself, and which parts are Sch 40?",
+   "about": [
+    3
+   ]
+  }
+ ]
+}

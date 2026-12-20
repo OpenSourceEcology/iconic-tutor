@@ -1,0 +1,113 @@
+{
+ "key": "ICHL-013",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Sewer Trenching page points to the sewer correction slides for the break at the final sewer drop.",
+   "source": {
+    "page": "Sewer Trenching",
+    "quote": "Sewer correction for break of horizontal-to-vertical connection at final sewer drop"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "At the house the sewer dig is 36 inches plus a 28 inch drop, 64 inches.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Dig Depth: 36” - means at house dig is 36” + 28” drop=64”"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The sewer depth is marked as 64, 28 and 45 inches at the house, at the dip and at the sewer.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Mark depths - 64, 28, 45” - at house, dip, and sewer"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The 4 inch SDR sewer line runs 86.5 feet to the double cleanout at the house.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "4” SDR Sewer Line 86.5’ to double cleanout at house"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In the correction slides, the straight line from house to city sewer is 76 feet.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Straight line from house to city sewer line is 76’"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A tracer wire runs from the two-way cleanout at the house to the future sewer stub cap.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Tracer  wire runs from 2-way  cleanout at house end, terminates at future sewer stub cap"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Warning tape is buried 2 feet above the sewer.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Warning tape buried 2’ above sewer"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The sewer drops first and then makes a 45 degree horizontal turn; the point is to protect it from freezing.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Drop first then 45 horiz. turn. Point: protect from freeze"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "One sewer was uncovered with a break in the tee going to a vertical drop to the city sewer, and a dip of about 1.5 inches in the line.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Yesterday uncovered a break in the tee going to a vertical drop to city sewer.\nThere is a dip in the line  ~1.5”"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Verify that 8-10 feet of distance from the manhole is OK.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Verify 8-10’ distance from manhole is ok."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "One slide gives 86.5 feet of sewer line to the house cleanout, and the correction slides give 76 feet straight to the city sewer. Which length should the route drawing use?",
+   "why": "The pipe order and the route depend on it.",
+   "drop": "different measures: pipe run vs straight-line distance",
+   "about": [
+    3,
+    4
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "What is the corrected detail for the horizontal-to-vertical connection at the final drop, and what caused the break?",
+   "why": "The correction slides lay out theories but state no final answer.",
+   "about": [
+    8
+   ]
+  },
+  {
+   "field": "neighbors",
+   "kind": "gap",
+   "prompt": "Can the sewer be doubled up for the next lot, and at what final descent angle?",
+   "why": "The checklist lists this as something to verify."
+  }
+ ]
+}

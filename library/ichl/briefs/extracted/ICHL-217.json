@@ -1,0 +1,69 @@
+{
+ "key": "ICHL-217",
+ "statements": [
+  {
+   "field": "parts",
+   "drop": "box sizing is box rough-in, outside this module",
+   "text": "A duplex combo box needs 22.5 ci, so a 25 ci box is used.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "22.5 CI duplex combo. Use 25ci box."
+   }
+  },
+  {
+   "field": "parts",
+   "drop": "box sizing is box rough-in, outside this module",
+   "text": "A duplex box with 2 devices is 28 CI.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Duplex, 2 devices - 28 CI;"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Internal clamps are hard to feed through, so use NM connectors and drill the old work boxes.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Simple-to-insert wires - internal clamps suck, they are hard to feed through. Use NM connectors, drill the old work boxes."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Two 12/2 wires fit in a half inch plastic adapter.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "[2] 12/2 wires fit in ½” plastic adapter."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "For exterior GFCI boxes, butyl tape is a waterproof addition to vinyl; leave the bottom knockout loose so water can drain and drill weepholes in the bottom plug. The only way to do it right is a threaded nipple through the wall, and this cannot be fixed if it is not set up at the rough-in stage.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain. Drill weepholes in bottom plug. Only way to do this right is a threaded nipple through wall for water tight connection on back. No way to fix this if this is not set up at the rough-in stage."
+   }
+  },
+  {
+   "field": "function",
+   "text": "Outlets with 2 ground levers would save 2 hours and about $35 for 70 of them.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Long term - outlets with 2 ground levers will save 2 hr and ~$35 for 70 of these"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "What is the order for installing a receptacle: the termination steps, how it is oriented, and what is tested before the cover goes on?",
+   "why": "The sources give box sizes and wire notes but no steps."
+  },
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "If an exterior GFCI test trip shows open neutral, what is the fix?",
+   "why": "The build notes record the symptom only."
+  }
+ ]
+}

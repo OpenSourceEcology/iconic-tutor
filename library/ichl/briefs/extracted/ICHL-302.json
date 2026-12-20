@@ -1,0 +1,98 @@
+{
+ "key": "ICHL-302",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "The jack stud always has a 39 inch opening.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Jack stud always has a 39” opening"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Cripples are studs with the door cutout.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Cripples are studs with door cutout"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "1.5 inch blocking goes at 2, 4 and 6 feet between the jack stud and the frame.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "1.5” blocking at 2-4-6 feet between jack stud and frame"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "For the door and expansion placeholder door, a notch on the bottom lets the bottom be cut out after installation; this is called our standard for construction and expansion.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Door & Expansion Placeholder Door\nFloor 1 vs 2. Slight difference in doors on floor 2 as there is no sill plate on floor 2\nHeader or headerless - for interior or exterior\nNotch on bottom to cut out bottom post-installation - this is our standard for construction and expansion."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A header assembly is used if there is a window or door; the standard header is 11.25 inches.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Header assy if window and door. 11.25” standard header."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The nailing notes mention 14 inch headers above all apertures.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Note there are 14” headers above all apertures, they can be nailed safely."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The standard rough opening needs to be 82.5 for interior doors, customizable; this means 81.0 on the first floor since there is a sill plate.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Standard RO needs to be 82.5 for interior doors. Cusomizable. Note this means 81.0 on first floor since there is a sill plate."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Interior doors have an 84 inch rough opening in CAD.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Interior doors have 84” rough opening in CAD."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The wall module spec gives an 11.25 inch standard header, but the nailing notes say there are 14 inch headers above all apertures. Is that the same header measured differently, and which should new door framing use?",
+   "why": "The header sets the stud lengths above the opening.",
+   "about": [
+    4,
+    5
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "drop": "same slide gives the correction: CAD has 84, the standard needs to be 82.5",
+   "prompt": "Interior door rough opening: 82.5 inches in one slide and 84 inches in the CAD. Which is right?",
+   "why": "It sets the header height.",
+   "about": [
+    6,
+    7
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "What is the nailing pattern for the king, jack and cripple studs and the header at an exterior door?",
+   "why": "The slides give blocking but not the fastener schedule for the door framing."
+  }
+ ]
+}

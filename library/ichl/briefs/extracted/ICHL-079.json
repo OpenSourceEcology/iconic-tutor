@@ -1,0 +1,101 @@
+{
+ "key": "ICHL-079",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki 6 Insulation page points to the Seed Eco-Home 4 Build Instructions page, which has no insulation section of its own.",
+   "source": {
+    "page": "6 Insulation",
+    "quote": "[[Seed Eco-Home 4 Build Instructions]]"
+   },
+   "drop": "bare link; the claim about no insulation section is not in the quote"
+  },
+  {
+   "field": "tools",
+   "text": "A batt insulation workflow slide says a spray foam insulation knife works for cutting, and times 4 minutes per batt with an electrical cutout and 1.5 minutes for the second.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Batt insulation workflow\n\nGood cutting knife. Does spray foam insulation knife work? Yes.\nPeeling layers\n4 minute per batt with electrical cutout. 1.5 min for second."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Install wall modules, interconnecting plumbing and electrical as you go along, then fill insulation, then do beadboard and trim.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Install wall modules Interconnect plumbing and electrical as you go along. Fill insulation. Do beadboard and trim."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "One drawing notes 1.5 in of insulation between studs.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "1.5” insulation between studs"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The dead space in corners needs to be insulated at the module build step, as it is later inaccessible.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Note for the dead space in corners - that needs to be insulated at the module build step as it is later inaccessible"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Front and back house corner modules should be pre-insulated because the corner is a cold bridge.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Note that front and back house corner modules should be pre-insulated - corner is a cold bridge."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Shiners complicate the insulation for outer walls when going under blocking.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Note that shiners complicate the insulation for outer walls when going under blocking."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Where the whole cavity rectangle is cut out instead of drilling 9 holes for plumbing and wires, the entire cavity is then filled with unfaced insulation.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Cut out all of cavity rectangle and save on drilling 9 holes: shower 2, main vent, cold water to 2nd shower, wires (4 including 2GFCI), hot water, 2nd sink drain. Then entire cavity is filled with unfaced insulation."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The ceiling beadboard and insulation notes say no insulation in the garage, insulation in the main house.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Ceiling Beadboard + Insulation\nNotes\nNo insulation in garage, insulation in main house"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What insulation product and R-value do we use in the wall cavities?",
+   "why": "The decks give 1.5 inch and unfaced but no product or R-value."
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "One slide shows 1.5 inches of insulation between studs. Is that the actual wall batt thickness, or only a detail?",
+   "why": "A 2x4 cavity is deeper than 1.5 inches.",
+   "about": [
+    3
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "Are wall batts face-stapled or inset-stapled?",
+   "why": "Sets the fastening step."
+  }
+ ]
+}

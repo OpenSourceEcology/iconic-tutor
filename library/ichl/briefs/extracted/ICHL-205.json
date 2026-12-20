@@ -1,0 +1,88 @@
+{
+ "key": "ICHL-205",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "Under Build Doc, the Stair Transition Strip page links the Stairway transition strip slides.",
+   "source": {
+    "page": "Stair Transition Strip",
+    "quote": "=Build Doc=\n*Stairway transition strip [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk/edit?slide=id.g32ab38b114e_0_0"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Nosing cantilever is 1-1/4 inch, with 2 riser spacers at 1.5 inch.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Nosing cantilever is 1-¼”, with 2 riser spacers at 1.5”"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The top nosing must end at mid-joist of the top landing, no longer, or the subfloor would not be supported on the joist.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "The top nosing must end at mid-joist of top landing, no longer. Otherwise subfloor would not be supported on joist."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The subfloor is cut back 3/4 inch from the face of the joist.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Subfloor is cut back ¾” from face of joist"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The nosing cut is 3.5 inches long.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Nosing cut is 3.5” long"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A transition strip joins the flooring to the very last step, which is a cutout of the same tread material.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Transition strip is used between flooring and and very last step. Last step is a cutoout of the same tread material."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "CAD shows the top stringer tread at 10-3/4 inch and all others at 10 inch.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "CAD shows top stringer tread at 10-¾”, and all others at 10”"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "All treads are uncut, at 11-1/4 inch; the exposed face, not hidden by the nosing, is always 10 inch.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "All treads are uncut, at 11-¼”. Thee exposed face (not hidden by nosing) is always 10”"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "CAD shows the top tread at 10-3/4 inch, but another slide says the exposed face is always 10 inch. Which is built?",
+   "why": "The top landing nosing and subfloor cut depend on it.",
+   "about": [
+    6,
+    7
+   ],
+   "drop": "Measure different things (stringer tread in CAD vs exposed tread face), stated together on one slide"
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What is the transition strip product at the last step, and how is it fastened to the tread cutout?",
+   "why": "The slide only says a strip is used."
+  }
+ ]
+}

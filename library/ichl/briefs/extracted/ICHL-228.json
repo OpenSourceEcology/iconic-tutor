@@ -1,0 +1,90 @@
+{
+ "key": "ICHL-228",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page links a slide on the water heater strategy.",
+   "source": {
+    "page": "Water Heater",
+    "quote": "*Water heater strategy"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The Seed Eco-Home can be powered completely by solar energy, if the user chooses, using an 8 gallon minitank heater.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Seed Eco-Home features superefficient operation that can be powered completely by solar energy if an eco-conscious user chooses to do so using an 8 gallon minitank heater."
+   }
+  },
+  {
+   "field": "why",
+   "text": "A user can also run fully from the grid; switching between the two modes is as simple as flipping a switch to turn on a grid-powered heater.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "A non-conscious user can run fully from the grid if they choose to.\nTransition between the two modes is as simple as flipping a switch to turn on a grid-powered heater."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "On the Marey the cold inlet is on the right, which in this build takes hot water.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Cold inlet for Marey is on the right, in our case that inlet is hot water."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The center of the heater is 49 inches from the wall.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Center of heater 49” from wall"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The suggested mode for low hot water demand is to turn off the water heater at the heater or at the breaker.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Suggested mode for low hot water demand is to turn off the hot water heater at the water heater or at the breaker."
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The wiki page links a 2023 vBOM.",
+   "source": {
+    "page": "Water Heater",
+    "quote": "vBOM, 2023 - [https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4/edit#slide=id.g23bb99adedc_0_255]"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The wiki page links a 2024 vBOM.",
+   "source": {
+    "page": "Water Heater",
+    "quote": "vBOM, 2024 - [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0/edit#slide=id.g2d0b2365b8f_0_104]"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "best_source",
+   "kind": "confirm",
+   "prompt": "Is the 2024 vBOM the current one, and is the 2023 one outdated?",
+   "why": "The wiki lists both and a newer build may have changed the parts.",
+   "about": [
+    6,
+    7
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "A slide puts the center of the heater 49 inches from the wall. Which heater is that, and from which wall?",
+   "why": "The slide gives the number without saying which heater it applies to.",
+   "about": [
+    4
+   ]
+  }
+ ]
+}

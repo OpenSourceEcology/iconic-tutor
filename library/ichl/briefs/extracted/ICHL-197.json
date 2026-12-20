@@ -1,0 +1,79 @@
+{
+ "key": "ICHL-197",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Stair Finish wiki page lists build slides for polyurethane, the top transition strip, riser and tread finishing, and the tread gauge.",
+   "drop": "quote is one link label; repeats statement 1",
+   "source": {
+    "page": "Stair Finish",
+    "quote": "Finish polyurethane coat - 4x minimum"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Finish is polyurethane, at least 4 coats.",
+   "source": {
+    "page": "Stair Finish",
+    "quote": "Finish polyurethane coat - 4x minimum"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The top nosing is 3.5 inches; the maximum nosing overhang is 1.5 inches.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Top nosing: 3.5”. Max nosing overhang is 1.5”"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "There is a 3 degree bevel on the riser top to put adhesive into.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "3 deg bevel on riser top to put adhesive into"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The last riser has a double spacer, each 3/4 inch.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Last riser - there is a double spacer, each ¾”"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The first riser is cut down and the landing slips under it for a cleaner finish.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Note first riser is cut down, and landing slips under for cleaner finish."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Use 1/8 inch spacers to level the treads; vinyl flooring cuts are good for this.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Use ⅛” spacers to level the treads (8) - vinyl flooring cuts are good for this."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "materials",
+   "kind": "gap",
+   "prompt": "Which polyurethane and stain do we use on the treads, and how long between coats?",
+   "why": "The page says 4 coats minimum but no product or dry time."
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "The top stair detail gives a 3.5 inch top nosing and a maximum nosing overhang of 1.5 inches. What overhang do we draw on the treads?",
+   "why": "Only a maximum is given.",
+   "about": [
+    2
+   ]
+  }
+ ]
+}

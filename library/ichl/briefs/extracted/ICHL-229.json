@@ -1,0 +1,109 @@
+{
+ "key": "ICHL-229",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Minitank Water Heater page links a Draining slide in the Build 8 deck.",
+   "source": {
+    "quote": "=Build Docs=\n*Draining [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "page": "Iconic Minitank Water Heater"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Draining the minitank leaves 1.5 quarts at bottom bung level, which is a freeze hazard; tilting down solves this.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "draining minitank heater results in 1.5 quarts remaining at bottom bung level. Freeze hazard. Tilting down solves this."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Leave the bottom bung pointing down so the tank drains more fully.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Leave bottom bung of heater pointing down, so that it can drain more fully"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "To blow the heater out, blow in through the hot side, which works with gravity; the cold side drains, with a cold faucet cracked open.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Blow in the reverse direction because that works with gravity: blow in through the hot side\nThe cold side drains. Crack open a cold faucet, such as cold on the tub."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The on-demand heater install slide says an expansion tank is not needed, but recommended for the minitank.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "On-Demand Heater Install\n\n6/2 wire\nGround it - has 2 hots for 240V and 1 ground wire in 6/2 wire\nExpansion tank not needed, but it is recommended for the minitank."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "IPC does not require an expansion tank for tankless heaters, but the Bosch 3000T minitank install instructions require one: use 1/2 gallon on the cold side.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "IPC does not require tankless heaters to have an expansion tank. But minitank install has special instructions:\nBosch 3000T minitank actually requires expansion tank. Use ½ gal on cold side."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A Build 6 link label says the ES8 manual requires hardwiring.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "ES8 Manual - req. hardwire"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In Build 4, minitank heater H1 is on 12/2 wire to a GFCI outlet, with an LED strip plugged into the second outlet.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Minitank + LED light plug\nH1 -12/2 wire. GFCI outlet. LED Strip plugged in to second outlet"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The Tankless Electric Water Heater page lists the Bosch 7 gallon Mini-Tank Tronic 3000 ES8 at $209.",
+   "source": {
+    "quote": "*Bosch 7 gal - $209 - [https://www.amazon.com/Bosch-Mini-Tank-Tronic-3000-ES8",
+    "page": "Tankless Electric Water Heater"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "Does the minitank need an expansion tank, and what size?",
+   "why": "One slide says it is only recommended; another says the Bosch 3000T requires a half-gallon on the cold side.",
+   "drop": "the source explains it: code does not require one for tankless, but the Bosch 3000T install instructions do",
+   "about": [
+    4,
+    5
+   ]
+  },
+  {
+   "field": "joints",
+   "kind": "conflict",
+   "prompt": "In Build 4 the minitank was plugged into a GFCI outlet, but the ES8 manual note says hardwire. Which should new builds do?",
+   "why": "The ES8 manual requires hardwiring, but the Build 4 wiring shows a GFCI outlet for heater 1.",
+   "about": [
+    6,
+    7
+   ]
+  },
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "Is the minitank we build with the 7 gallon Bosch Tronic 3000 ES8 listed on the wiki?",
+   "why": "The wiki lists several Bosch sizes.",
+   "about": [
+    8
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+  "key": "ICHL-206",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page lists the Terrace carpet slide as a work document.",
+      "source": {
+        "page": "Terrace Carpet",
+        "quote": "*Terrace carpet"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "sequence",
+      "text": "Unroll outdoor carpet and let it smooth itself for 1 hour.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Outdoor carpet Unroll, let it smooth itself for 1 hour"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "For double-sided tape installation, tape the edge and then place a tape X mark every 2 feet.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "For double sided tape installation - do edge and then a tape X mark every 2 feet"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "An overlap seam is called ghetto; do a double cut seam: lay the 2 layers on each other and cut through both at the same time.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Overlap is ghetto. Do a double cut seam - use 2 layers on each other and cut through the 2 layers at the same time."
+      }
+    },
+    {
+      "field": "function",
+      "text": "Carpet and moisture at the door: leave a gap so the edge can dry, and use EPDM coverage for UV protection.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Carpet and Moisture Front of Door View Cant Strip 1” Carpet Leave gap so edge can dry. Use EPDM coverage for UV protection."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "UV detailing 2: the termination bar covers the EPDM so it has minimum exposure, and EPDM glue covers exposed EPDM completely from UV.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "UV Detailing 2 OSB Trim K-Snap Gutter EPDM carpet Carpet Tape Termination Bar - covers EPDM so that EPDM has minimum PV exposure. Use EPDM glue to cover exposed EPDM completely EPDM glue covers EPDM from UV exposure completely"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Another UV detail has the termination bar cover both the carpet and the EPDM so the EPDM is not exposed; its issue is that carpet replacement is hard.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "UV Detailing OSB Trim K-Snap Gutter EPDM carpet Carpet Tape Termination Bar - covers carpet and EPDM so that EPDM is not exposed. Issue - carpet replacement is hard"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "An exterior carpet slide lists tape, glue and double tape instructions, and notes: glue down porch, line up seams.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Exterior Carpet Source Tape More Glue Instructions Double tape instructions Glue down porch Line up seams"
+      }
+    },
+    {
+      "field": "materials",
+      "text": "On carpet padding: a 3/8 inch pad at Menards is 40 cents per square foot.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "About: Carpet padding weight - in lb/cu ft ⅜” pad at menards 40c/sq ft"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "conflict",
+      "prompt": "In one UV detail the termination bar covers the EPDM, with glue over any exposed EPDM; in the other it covers carpet and EPDM, which makes carpet replacement hard. Which should new work use?",
+      "why": "It sets the edge detail, bar length and whether the carpet can be replaced.",
+      "about": [
+        5,
+        6
+      ]
+    },
+    {
+      "field": "joints",
+      "kind": "conflict",
+      "prompt": "One slide tapes the edge and puts a tape X every 2 feet; another says glue down the porch. Are these for different areas, or which should new work use?",
+      "why": "The attachment sets the materials and whether the carpet can be replaced.",
+      "about": [
+        2,
+        7
+      ],
+      "drop": "the source lists both methods"
+    }
+  ]
+}

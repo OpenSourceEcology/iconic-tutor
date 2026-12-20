@@ -1,0 +1,134 @@
+{
+ "key": "ICHL-026",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "bare link label; deck name not in quote",
+   "text": "The wiki page Garage Framing points to the Garage framing modules slides in the SEH 4 Build Doc Part 1 deck.",
+   "source": {
+    "page": "Garage Framing",
+    "quote": "Garage framing modules [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The downslope railing needs structural blocking under the garage ceiling.",
+   "source": {
+    "page": "Garage Framing",
+    "quote": "Downslope railing requires structural blocking under garage ceiling"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On Garage Build 3, the railing assembly with sides is 228 inches (19 feet).",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Garage Build 3\nRailing\nRailing Assembly with Sides is 228” (19’)"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Nail off triple on the garage door, 12 feet up, every 3 inches in a double row.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Nail off triple on garage door. 12 feet up. This pattern should be every 3”. Double row."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The triple hurricane straps on the garage are nailed with a palm nailer.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Nail off  triple hurricane straps on garage with palm nailer."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "One railing slide gives 2x8 for the right side top plate and 2x6 for the front and back top plates.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Railing Assembly with Sides is 228” (19’)\nOSB extends 1.5” above the railing - to the top plate of railing (38” total)\nBuild 3 posts first, then fit in blocking for OSB\n2x8 top plate on right side\n2x6 top plate on front and back"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Another railing slide says the top plate is a 2x8 that goes over the front and back walls.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Railing Profile\n\nNotch out this T1-11\nNotes\nT1-11 is 36.5”, but OSB on outside is 38”\nTop plate is 2x8. It goes over the front and back walls"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Garage railing: build the 3 posts first, then fit in the blocking for the OSB.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Build 3 posts first, then fit in blocking for OSB"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Mounting the front wall module frames on the garage was given 60 min and took 2.5 hr actual, with bending the header straight and notching lumber for hurricane ties; of 8 hangers used, the 4 outside ones could not be nailed into the wall modules.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "60 min. 2.5 hr actual - bending header to straight; notching lumber for hurricane ties. 8 hangers used, 4 outside ones - no way to nail them in to wall modules.Next day - added nailing board for hurricane straps, nailed off, straightened using top plate. Another 2 hr of work/figure out.  Mount front wall module frames  on Garage"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "After all modules are installed, a string line is run to check for leaning, and lean is corrected after the side wall is installed by adding the top plate.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Run a string line after all modules are installed for leaning adjustment.\nCorrect lean after side wall is installed, by adding top plate"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Tools and materials listed: rope for pulling up modules, a palm nailer, a compressor, and hurricane ties with nails for the front garage.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Tools and Materials\nRope (pulling up modules)\nPalm nailer\nCompressor\nHurricane ties + nails - front garage"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On the garage sheathing slide, a note says one layout would require blocking, asks why not 4 foot widths, and answers yes, 4 foot verticals.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Garage Sheathing\nThis would require blocking.\nWhy not do 4’ widths?\nYes, 4’ verticals."
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The Garage Framing page says the garage sheathing pattern must be selected for optimized material use.",
+   "source": {
+    "page": "Garage Framing",
+    "quote": "Garage sheathing pattern must be selected for optimized material use"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "One railing slide says a 2x8 top plate on the right side and 2x6 on front and back; another says the top plate is a 2x8 that goes over the front and back walls. Do these agree, and if not, which should new builds follow?",
+   "why": "The top plate size sets the cut list and the blocking height.",
+   "about": [
+    5,
+    6
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What are the stud size, stud spacing and header size for the main garage wall framing?",
+   "why": "The garage pages give nailing and railing details but not the member sizes of the main garage framing."
+  },
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "In what order do the garage walls and the railing go up, and what must be done before the sheathing goes on?",
+   "why": "The slides show Garage Build 1, 2 and 3 as pictures with little order text."
+  }
+ ]
+}

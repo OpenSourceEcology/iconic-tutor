@@ -1,0 +1,102 @@
+{
+  "key": "ICHL-074",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page points to the PV grounds section of the Build 8 deck as its build doc.",
+      "drop": "bare link label; grounding, not array layout",
+      "source": {
+        "page": "15 PV",
+        "quote": "*PV grounds [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Panel spacing: a 17 inch walkway through the middle for servicing.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Panel Spacing 17” Walkway through middle for servicing"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Panel spacing: 4 inches between panels.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Panel Spacing 17” Walkway through middle for servicing Away from roof edge for safety 4” spacing between panels"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "A 27-panel layout: 6 inch spacing everywhere left to right and 9 inch spacing north-south, with no space at the north and south roof edge.",
+      "source": {
+        "deck": "1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+        "quote": "PV - 27 Panels 6” spacing everywhere left to right 9” spacing N-S, no space at N+S roof edge"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The 'balanced missing panel' layout has 27 panels in 3 strings (24A short circuit, 335V, 6210W); the slide asks whether to put the missing panel off the corner.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "Balanced Missing Panel 3 strings - 27 panels - are 24A SC and 335V - 6210W Make missing panel not on the corner?"
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "Verify a 24 inch distance from the panels to the roof trim.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Verify 24” distance of panels to roof trim"
+      }
+    },
+    {
+      "field": "function",
+      "text": "Design optimization: 12 degree angle stands, with 8.2 MWhr expected per year.",
+      "source": {
+        "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+        "quote": "Design Optimization 12 degree angle stands - 8.2 MWhr expected per year."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "A layout of two 8 by 8 arrays (128 panels), one on each side of the aisle, spaces panels 10 inches between columns and 5 inches between rows.",
+      "source": {
+        "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+        "quote": "Two 8 × 8 arrays, one on each side of the aisle Panel size 1,640 × 992 × 38 mm 10″ between columns, 5″ between rows 18.7″ at east and west edges 13″ at north and south edges (approx.) 128 panels total = 29440W"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "conflict",
+      "prompt": "One deck spaces panels 4 inches apart; a 27-panel layout in another uses 6 inches left to right and 9 north-south. If these are different builds, which spacing should new work follow?",
+      "why": "Spacing sets the roof layout and the runner positions.",
+      "about": [
+        2,
+        3
+      ]
+    },
+    {
+      "field": "dimensions",
+      "kind": "conflict",
+      "prompt": "The 27-panel layout uses 6 inches left to right and 9 north-south; the 128-panel layout of two 8 by 8 arrays uses 10 inches between columns and 5 between rows. Do both stand for different buildings, or should one spacing rule apply?",
+      "why": "It decides whether spacing is one family rule or per-building.",
+      "about": [
+        3,
+        7
+      ],
+      "drop": "different arrays on different buildings"
+    },
+    {
+      "field": "variants",
+      "kind": "gap",
+      "prompt": "One layout leaves a panel missing and asks whether it should be off the corner. Is a missing panel standard, and where does it go?",
+      "why": "The slide leaves the position as a question.",
+      "about": [
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+ "key": "ICHL-051",
+ "statements": [
+  {
+   "field": "what",
+   "text": "The Cutting page compares cutting tools by material, speed, precision, blade cost, blade duration and practicality.",
+   "source": {
+    "page": "Cutting",
+    "quote": "This page explores what tools are useful for various cuts - based on material, speed (IPM, CPM), precision, blade cost, blade duration, and practicality."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Insulation is cut with a carving knife.",
+   "source": {
+    "page": "Cutting",
+    "quote": "Carving knife for insulation"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A regular hole saw is used for wood.",
+   "source": {
+    "page": "Cutting",
+    "quote": "=Hole Saw=\n*Regular for wood"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A carbide grit hole saw cuts wood, tile and block.",
+   "source": {
+    "page": "Carbide Grit Hole Saw",
+    "quote": "HF - for wood, tile, block, etc."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A reciprocating saw cuts wood and metal, and there are blades for concrete and brick.",
+   "source": {
+    "page": "Cutting",
+    "quote": "=Reciprocating Saw=\n\n*Wood, metal. \n*There are blades for concrete and brick"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "An open source waterjet cutter made by hacking a pressure washer to 3300 PSI cut 1/8 inch aluminum at 1 IPM, and 3/8 inch hardwood.",
+   "source": {
+    "page": "Cutting",
+    "quote": "The [[Open Source Water Jet Cutter]] emerges as a possibility for the GVCS, due to an open source version that has been demonstrated by hacking a pressure washer to 3300 PSI. This example demonstrates 1/8\" aluminum cutting at 1 IPM, and 3/8\" hardwood cutting."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "An oxy-fuel torch can do thicker cuts than plasma, up to 24 inches compared to about 2 inches.",
+   "source": {
+    "page": "Plasma vs Oxy-fuel Cutting",
+    "quote": "Torch can do thicker cuts than plasma - up to 24\" compared to 2\" or so"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The page concludes that if a minimum complete set is the priority, or one tool must be chosen, oxyfuel wins and the plasma cutter does not belong in the GVCS.",
+   "source": {
+    "page": "Plasma vs Oxy-fuel Cutting",
+    "quote": "If minimum complete set requirement is prioritized - or if we were to choose one over another - then oxyfuel is a clear winner and then the plasma cutter does not belong in the GVCS"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Waterjet cost is as low as $20/hr for 30 hp with a 0.01 orifice.",
+   "source": {
+    "page": "Open Source Waterjet Cutter",
+    "quote": "As low as $20/hr for 30 hp 0.01 orifice"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "At 30 hp a waterjet cuts 1/2 inch mild steel at 7 ipm with a total operating cost of $12/hr.",
+   "source": {
+    "page": "Open Source Waterjet Cutter",
+    "quote": "Cut rate - 7 ipm for 1/2\" mild steel with 30 hp, total operating cost $12/hr."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "To enlarge a hole saw hole, double mount a larger hole saw on the same holder with a smaller saw as the guide.",
+   "source": {
+    "page": "Workshop Tips and Tricks",
+    "quote": "If you want to enlarge a hole saw hole - double mount a hole saw on the same holder! [https://youtu.be/dP7r_CJ51xI?t=22]. '''Problem''' - larger hole saw has nothing to hold to. '''Solution''' - smaller hole saw used as a guide."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Rasps are faster than files.",
+   "source": {
+    "page": "Workshop Tips and Tricks",
+    "quote": "Rasps are faster than files"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "tools",
+   "kind": "conflict",
+   "drop": "two different cost calculators measuring different things; not a builder's choice",
+   "prompt": "The waterjet page gives the cost for a 30 hp machine as $20 an hour in one place and $12 an hour total operating cost in another. Which do we use?",
+   "why": "Both are from the same calculator source and cannot both be the cost of 30 hp.",
+   "about": [
+    8,
+    9
+   ]
+  },
+  {
+   "field": "tools",
+   "kind": "confirm",
+   "prompt": "The plasma page says that if one tool must be chosen, oxyfuel wins and plasma does not belong in the GVCS. Does that hold for cutting on the housing build?",
+   "why": "The sources predate the housing modules.",
+   "about": [
+    7
+   ]
+  }
+ ]
+}

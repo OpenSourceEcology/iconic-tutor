@@ -1,0 +1,82 @@
+{
+ "key": "family:electrical-finish-and-lighting",
+ "statements": [
+  {
+   "field": "why",
+   "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Cost elimination for kinetic switching is $40-60/box, or $20-40 savings per box."
+   }
+  },
+  {
+   "field": "why",
+   "text": "The parts kinetic switching eliminates are listed as the switch box, switch, switch cover, staples, and extra wire: about 40 feet for the main living room light, double if made 3-way.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Here are the eliminated parts:\nSwitch Box - $3.3\nSwitch - $2.48\nSwitch cover - $1.29\nStaples - 30 cents @3 cent each\nExtra wire - about 40’ extra wire  for main living room light, double  if made it 3 way - $20-40 savings"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "the Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots. For this, a ferrule is needed."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "For Leviton Decora Edge and others, prepare pigtails, either 3 or 5-slot, for any continuing circuit.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Prepare pigtails - Leviton Decora Edge and others - prepare pigtails, either 3 or 5-slot for any continuing circuit."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Premap all kinetic switches. Set up a pairing station. Use a power strip + ga 10 wires. Saves you from walking up and down the ladder to pair"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "In pairing mode, you can click 2 clickers to pair both to one controller in one shot.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "When in pairing mode - you can click on 2 clickers to pair 2 clickers to one controller in one shot."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Put devices in light boxes to simplify sourcing.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Put devices in light boxes to simplify sourcing."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "confirm",
+   "prompt": "The build notes use Leviton Decora Edge devices, with a ferrule for 14 and 12 gauge wire in adjacent slots and pigtails for continuing circuits. Is that still how we wire devices?",
+   "why": "The note comes from a build notes slide and may predate later builds.",
+   "about": [
+    2,
+    3
+   ]
+  },
+  {
+   "field": "why",
+   "kind": "confirm",
+   "prompt": "Is the saving of 20 to 40 dollars per box for kinetic switches still right with today's parts prices?",
+   "why": "The figure comes from an earlier cost slide.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

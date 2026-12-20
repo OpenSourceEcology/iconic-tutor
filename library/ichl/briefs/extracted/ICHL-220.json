@@ -1,0 +1,104 @@
+{
+ "key": "ICHL-220",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Toilet page links a build slide, noting that toilet installation starts with the wax ring.",
+   "source": {
+    "page": "X Toilet",
+    "quote": "*Toilet installation starts with wax ring"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Once the location is set, the toilet ring is installed oriented so the 2 side bolt heads are on the left and right side.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Once location is set - install toilet ring Oriented such that the location of the 2 side bolt heads is on the left and right side."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Floor 1 flange is a 3x4 slab flange: 3.5 inch ID fits over 3 inch pipe and 4 inch OD fits inside 4 inch pipe.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "3x4 Flange on Floor 1 - \n3.5” ID fits over 3” pipe, 4” OD fits inside 4” pipe\n4.5”\n4”\nFloor 1 Slab Flange"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The toilet bottom ceramic should have a 0.5-0.75 inch recess.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Toilet itself should have a 0.5-0.75” recess on the bottom ceramic."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The toilet flange on the floor is designed to go above finished floor, and is fastened with 1/4 inch tapcons into concrete.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Toilet - flange on floor - this Fernco seal makes seal if floor is above flange. Flange is designed to go above finished floor. Bottom of toilet is inset so flange can be above floor. Use ¼” tapcons into concrete."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Best is to fit and drill the flange, remove it, then install after the floor is installed; or just cut out around the whole flange, marked preferred because predrilling and refitting means screwing through the vinyl again.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Best to fit and drill, remove, then install after floor is installed. Or, just cut out around the whole flange. Preferred- due to difficulty of predrilling and then refitting - because then have to screw through vinyl again."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The toilet must pinch the vinyl floor; there is no other way, and the vinyl is cut around the flange.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Toilet must pinch vinyl floor. There is no other way to do it. Vinyl is cut around flange."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Toilets come with wax seals and the slide says just use that, though wax is a pain for maintenance and rubber (waxless) seals are made.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Toilets come with wax seals. Just use that. But it’s a pain for maintenance - they make rubber (waxless) toilet seals."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The sink water connection to the toilet area uses a 3/8 inch M-F compression fitting.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Sink ⅜” M-F Compression"
+   },
+   "drop": "bare purchase-list line; does not say it is the toilet water connection"
+  },
+  {
+   "field": "materials",
+   "text": "For the toilet flange on the floor, a Fernco seal makes the seal if the floor is above the flange.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Toilet - flange on floor - this Fernco seal makes seal if floor is above flange."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "materials",
+   "kind": "conflict",
+   "prompt": "The toilet installation slide says just use the wax seal that comes with the toilet, but the vinyl floor notes use a Fernco seal where the floor is above the flange. Which seal should we use?",
+   "why": "The seal type changes the flange height and install order.",
+   "about": [
+    7,
+    9
+   ]
+  },
+  {
+   "field": "neighbors",
+   "kind": "gap",
+   "prompt": "What flange and seal do we use for the second floor toilet?",
+   "why": "The slide says the second floor design seems to need a different flange."
+  }
+ ]
+}

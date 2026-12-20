@@ -1,0 +1,98 @@
+{
+  "key": "ICHL-095",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page points to a main map and a final check, both in the utility wall deck.",
+      "source": {
+        "page": "30 Rough Electrical",
+        "quote": "Main map in utility wall"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "sequence",
+      "text": "Boxes are located by reading their location from the blueprints, then adding the card stock and magnet.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Add boxes = Locate Boxes - reading location from blueprints, add the card stock + magnet."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Wire is run and fastened in location, out of the way of future routing.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Run wire + fasten wire in location - out of way of future routing"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Terminal points are tested before the front wall is framed.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Test terminal points\nFrame Front Wall + blocking"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "After the beadboard is added and the boxes routed, the recessed boxes are added, wired together, and the termini tested.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Add Beadboard\nRoute boxes\nAdd recessed boxes, wire together and test the termini"
+      }
+    },
+    {
+      "field": "checks",
+      "text": "Circuits are checked at the common wiring point before the wiring is closed off.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Check electrical circuits at Common Wiring Point  - prior to closing off wiring"
+      }
+    },
+    {
+      "field": "variants",
+      "text": "A non-quad build may sometimes be necessary in the absence of skill or prep.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Sometimes non-quad build may be necessary in absence of skill or prep."
+      }
+    },
+    {
+      "field": "variants",
+      "text": "The quad module route is build module, install, insulate, beadboard.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "In the quad module route - \n(1) module build, (2) installation, (3) insulation, (4) beadboard are the steps."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "The non-quad path becomes complicated because modules are not self-contained and access is difficult if all framing is done at once, so only one side can be worked at a time, a bottleneck.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Non-quad path actually becomes quite complicated, because modules are not self-contained and access is difficult if all framing is done at once - so only one side can be worked at a time. Bottleneck."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Stapling is harder after the second wall of the double wall is added, so all the stapling is done before the second wall is installed.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Noe that after the 2nd of the double wall is added - stapling will be harder - thus need to do all the stapling prior to installation of second wall"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "variants",
+      "kind": "confirm",
+      "prompt": "Is the quad module route the standard now, with the non-quad route only a fallback?",
+      "why": "The deck says the quad route needs a fully tested and frozen design, which may not be true yet.",
+      "about": [
+        6,
+        7
+      ]
+    }
+  ]
+}

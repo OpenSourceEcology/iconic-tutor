@@ -1,0 +1,112 @@
+{
+ "key": "ICHL-083",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki Siding Penetrations page sends the reader to the Seed Eco-Home 4 Build Instructions; the penetration strategy is in Build 4.",
+   "source": {
+    "page": "10 Siding Penetrations",
+    "quote": "[[Seed Eco-Home 4 Build Instructions]]"
+   },
+   "drop": "bare link"
+  },
+  {
+   "field": "sequence",
+   "text": "Siding penetrations should be done at the framing stage to simplify downstream finishing.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "There is a number of siding penetrations, and these should be done at the framing stage to simplify downstream finishing"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "With metal siding the siding goes on first and the holes are cut afterward.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "If metal siding - install siding and then cut"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Bushings sized to fit tightly in the blocking and exterior sheathing allow caulking against the wall for a watertight seal under the vinyl.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Use bushings with hole size that fits tightly into the blocking and exterior sheathing. This allows for caulking against the wall for watertight sealing under vinyl siding"
+   }
+  },
+  {
+   "field": "function",
+   "text": "Vinyl mounting blocks need only a simple hole with a plastic plug cable clamp, with no waterproofing caulk.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Vinyl Siding Mounting Blocks: unique case, as they do not require waterproofing caulking like the exterior surface-mounted electrical devices. Simple hole will do, with plastic plug cable clamp."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Aligning some exterior devices so their penetrations do not go through the ribs of vinyl siding, to minimize water intrusion, is a complication.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "There is a complication in terms of alignment of some exterior devices so that penetrations do not go through the ribs of vinyl siding to minimize water intrusion."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Items poking through the vinyl: main breaker, heat pump MEP hole, PV power, hose bib, exterior outlets, disconnect, stack vent, bath fan vents, hood vent.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Vinyl poke-through: main breaker, Heat Pump MEP hole, PV power, hose bib, ext. outlets, disco, stack vent, bath fan vents, hood vent"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "On Dutch Lap siding, do not end a hole up on a ridge, as drilling through the ridge adds complication.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Dutch Lap siding\nUse this + conduit with sealant. Do not end hole up on a ridge, as drilling through ridge adds complication"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "In cold weather, drill through the vinyl in reverse to avoid cracking it.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "When drilling - drill through vinyl in reverse if cold weather (risk of cracking vinyl)"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The light base rests on a wood block, not on the vinyl mounting block.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Light base rests on wood block, not on vinyl mounting block"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "At the range hood, vinyl goes above the top of the hood to drain water, and the hood's bottom flange is above the vinyl so there is no infiltration around the hood.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Range Hood Installation\nInstructions\n\nWe have a flat-bottom cabinet\nVinyl goes above top of hood to drain water, and bottom flange of hood is above vinyl so there is no infiltration around hood."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "How do we seal the heat pump disconnect penetration through the siding, and with which parts?",
+   "why": "The sealing method decides the parts and the steps for this penetration."
+  },
+  {
+   "field": "sequence",
+   "kind": "confirm",
+   "prompt": "The slides say siding penetrations should be done at the framing stage, but with metal siding the siding goes on first and is then cut. Is that still how we do it?",
+   "why": "The order of work depends on it.",
+   "about": [
+    1,
+    2
+   ]
+  }
+ ]
+}

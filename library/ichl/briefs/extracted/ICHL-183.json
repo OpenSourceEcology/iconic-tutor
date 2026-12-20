@@ -1,0 +1,97 @@
+{
+ "key": "ICHL-183",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page lists the garage door, terrace, back of house and oak trim for the tub as the stained trim build docs.",
+   "source": {
+    "page": "Stained Trim",
+    "quote": "Oak trim - staining for tub"
+   },
+   "drop": "bare link label; the other docs are not in the quote"
+  },
+  {
+   "field": "materials",
+   "text": "The tub trim BOM is four red oak 1x3x8 and four red oak 1x3x6 boards, with Minwax special walnut stain.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Tub Trim\nAerate and dethatch lawn\nBOM:\n(4) red oak 1x3x8\n(4) red oak 1x3x6\nMinwax stain special walnut"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The 8 foot boards are the verticals and the 6 foot boards are the tops, one for the back and one split for the sides.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Cut to size. 8’ are the verticals, 6’ are tops (1 back, 1 split for sides)"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Sand 1 face and 2 edges of each board with a 120 grit disk on a palm sander so the surface is smooth and even.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Sand 1 face and 2 edges of each board with 120 grit disk on palm sander so surface is smooth and even."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Apply 1 coat of stain with a brush to all sanded sides of the boards; it should not be dripping but needs to be wet, and it dries for about 1 hour.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Apply 1 coat of stain with brush to all sanded sides of the boards. It shouldn't be dripping, but needs to be wet (unlike rag staining which dries instantly). We want to get as much stain in the wood as possible. Let dry for about 1 hour."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The second coat is brushed on and dries overnight.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Apply a second coat with a brush. Allow it to dry overnight."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Once the third coat is dry, dark spots of stain that did not get absorbed appear; spread Wax and Feed on a rag over the stained sides, then with the wax still wet gently run very fine sandpaper (1000 grit or so) over the stain.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Once the 3rd coat is dry, there will be dark spots on the boards - this is stain that didn't get absorbed. Apply a bit of Wax and Feed on a rag and spread it well on all stained sides of the boards. Then, with the wax still wet, gently run very fine sandpaper (1000 grit or so) over the stain"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "One paint summary says: stain all in place, paint the white separately, and mount the white after the structure has been stained.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Paint summary: stain all in place, paint white separate, mount white after structure has been stained."
+   }
+  },
+  {
+   "field": "variants",
+   "text": "In one materials list, exterior trim (a 1x2x8 red cedar board for the garage door gap closure) is finished with Australian Timber Oil, Jarrah Brown.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "EXTERIOR TRIM\n1 x 2 x 8' Red Cedar Board\nGarage Door Gap Closure\nAustralian Timber Oil - Jarrah Brown"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "sequence",
+   "kind": "confirm",
+   "prompt": "The tub oak trim gets three brushed coats of stain and a wax and fine-sand finish. Do other stained trim pieces get the same schedule?",
+   "why": "The three-coat recipe is written only for the oak tub trim.",
+   "about": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "Which stained pieces count as this module: only the tub oak trim, or also exterior trim like the garage door gap closure?",
+   "why": "The sources stain both, with different products."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "key": "ICHL-173",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page points to the Build 6 slides on the interior door and the 1x2 around interior doors.",
+      "source": {
+        "page": "Interior Door Trim",
+        "quote": "1x2 around innterior doors"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "parts",
+      "text": "Door trim is installed on edge.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Door Trim\n\nTrim is ON EDGE."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "On door trim, the side trim runs all the way to the top, which hides the end grain of the top trim.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Door Trim\n\nTrim is ON EDGE.\n\nSide trim all way to top - hides end grain of top trim"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The floor 2 door slide shows 1x4 MDF and 1x2 primed pine on edge pieces; the outer band and inner band on edge are 1x2 primed.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "FLOOR 2 DOOR\n\nModule Map\n1\n1x4 MDF\n1x4 MDF\n3\n1x2 Primed Pine on edge\n1x4 MDF\n2\n1x2 Primed Pine on edge\n1x2 Primed Pine on edge\nOuter band + inner band on edge = 1x2 primed"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "On the floor 2 door, the jamb extension is ripped to 4.25 inches.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "FLOOR 2 DOOR\n\nModule Map\n1\n1x4 MDF\n1x4 MDF\n3\n1x2 Primed Pine on edge\n1x4 MDF\n2\n1x2 Primed Pine on edge\n1x2 Primed Pine on edge\nOuter band + inner band on edge = 1x2 primed\nJamb extension\nRip to 4.25”"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Under the stairs on the interior side, a 1x3 caps the top door frame trim.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Under Stairs - Interior\n\n1x3 or 1x4 MDF ripped to side with ripped side towards wall. ⅜” spacer under, goes all way to top. Caps the door frame trim.\nSame\n1x3 caps top door frame trim."
+      },
+      "drop": "placement under the stairs is not clear in the source"
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "How far is the door trim set back from the jamb edge, and how wide is the casing on a standard interior door?",
+      "why": "The slides give stock sizes but no reveal or width."
+    },
+    {
+      "field": "variants",
+      "kind": "confirm",
+      "prompt": "The floor 2 door slide shows both 1x4 MDF and 1x2 primed pine on edge. Is 1x2 on edge the trim for every interior door, and where does the 1x4 MDF go?",
+      "why": "The floor 2 door slide shows both.",
+      "about": [
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+ "key": "ICHL-142",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "A linked slide notes that the wiring has major terminals on the bottom.",
+   "source": {
+    "page": "Iconic CAD Inverter",
+    "quote": "*Wiring has major terminals on bottom"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "To prepare the inverter module, take off the cover and drill out 3 LFNC holes: DC power, AC power and power out.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Prepare the inverter module\nTake off cover\nDrill out 3 LFNC holes - DC power, AC power, and power out"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Three conduits are cut to length: DC in, AC in and AC out.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut 3 conduit to length (DC in, AC in, AC out), add insert on one side"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The conduit cut length for the output to the transfer switch is given as 4.5 inches, with a blank for the actual length.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut 3 conduit to length (DC in, AC in, AC out), add insert on one side\n4.5” output to transfer switch.  - ______________________ actual"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The conduit cut length to the AC disconnect is given as 12 inches, with a blank for the actual length.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut 3 conduit to length (DC in, AC in, AC out), add insert on one side\n4.5” output to transfer switch.  - ______________________ actual\n12” to AC disconnect. - ______________________ actual"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The conduit cut length to the DC disconnect is given as 14 inches, with a blank for the actual length.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut 3 conduit to length (DC in, AC in, AC out), add insert on one side\n4.5” output to transfer switch.  - ______________________ actual\n12” to AC disconnect. - ______________________ actual\n14” to DC disconnect. - ______________________ actual"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Wire cut to length for the transfer switch is given as 15 inches of 10/3, with a blank for the actual length; 2 go to the switch, plus neutral bar and ground bar.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut  wires to length \n15” 10/3 to transfer switch  - ______________________ actual. (2 go to switch, neutral bar, ground bar)"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Wire cut to length for the AC disconnect is given as 22 inches of 10/3, with a blank for the actual length.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut  wires to length \n15” 10/3 to transfer switch  - ______________________ actual. (2 go to switch, neutral bar, ground bar)\n22” 10/3 to AC disconnect  - ______________________ actual."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Wire cut to length for the DC disconnect is given as 24 inches of 10/2, with a blank for the actual length.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut  wires to length \n15” 10/3 to transfer switch  - ______________________ actual. (2 go to switch, neutral bar, ground bar)\n22” 10/3 to AC disconnect  - ______________________ actual. (2 switch, neutral feed-through, ground bar)\n24” 10/2 to DC disconnect. - ______________________ actual."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The inverter is mounted with 4 deck screws.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Mount the inverter using 4 deck screws"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "After mounting, AC out is connected to the inverter right away; PV and AC in are connected once the DC and AC disconnects are mounted.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Mount the inverter using 4 deck screws\nConnect the AC out to the inverter now\nConnect PV and AC in once the DC and AC disconnects are mounted"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "The BluePower TP6048 inverter voltage limit is 450V, with 120-430 recommended.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "BluePower TP6048 Inverter voltage limit is 450V - 120-430 recommended"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "The BluePower TP6048 solar input amperage max is 27 ADC, and max open-circuit voltage 450 VDC.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "BluePower TP6048 Inverter voltage limit is 450V - 120-430 recommended\nMax 450 VDC OC Voltage\n27 ADC  solar input amperage max"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In the power-on steps the inverter is set to SUB mode, the default, and setting 5 to load priority, so loads come before battery charging.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Set inverter to SUB mode.\t\nThat is the default\nSet setting 5 to load priority - loads are before battery charging"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Build 6 says the Bluepower TP6048 allows 450Vdc strings with Vmpp of 130-430Vdc, max 27A.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Bluepower TP6048 allows\n 450Vdc strings with Vmpp of 130-430Vdc\nMax amps 27A"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Build 3 deck names a Sungold 6kW inverter with islanding protection.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Sungold 6kW Inverter + Manual. Has islanding protection."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Hangar and RLF cheatsheets say 3 strings of 11 give the max handling capacity of the inverter, 10.7 kW for the PowMR.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "3 strings of 11 - give max handling capacity of inverter (10.7kw for the PowMR)"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "conflict",
+   "prompt": "Build 3 names a Sungold 6kW inverter, Build 6 a Bluepower TP6048, and the Hangar and RLF cheatsheets a PowMR. Which should new house builds use, and does the PowMR stand for the hangar?",
+   "why": "Mounting, terminals and string limits all depend on the model.",
+   "about": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "field": "parameters",
+   "kind": "confirm",
+   "prompt": "Voltage limits here come from the BluePower TP6048 data in the SEH4 deck. Do the 450V and 27A limits apply to the inverter we build now?",
+   "why": "If the model changed, the string design changes.",
+   "about": [
+    11,
+    12
+   ]
+  },
+  {
+   "field": "neighbors",
+   "kind": "gap",
+   "prompt": "Setting 5 puts loads before battery charging. Is a battery ever connected to this inverter, and where does it go?",
+   "why": "No battery connection is described.",
+   "about": [
+    13
+   ]
+  }
+ ]
+}

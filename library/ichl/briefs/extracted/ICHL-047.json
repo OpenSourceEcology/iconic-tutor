@@ -1,0 +1,88 @@
+{
+ "key": "ICHL-047",
+ "statements": [
+  {
+   "field": "what",
+   "text": "The idea is the simplest base for cutting, using the edge of the workpiece as the guide, which turns a circular saw into an edge-guided cutoff saw.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Innovate: simplest base for cutting by using edge of workpiece as the guide. ,Turning your circular saw into edge-guided cutoff saw"
+   }
+  },
+  {
+   "field": "function",
+   "text": "The modified base is a raised rail that rides along the edge of the guiding material.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Solution: Modified base is a raised rail, and it rides along the edge of the guiding material.."
+   }
+  },
+  {
+   "field": "function",
+   "text": "Wherever you ride the rail you cut, so you can cut on 2 sides of the stud.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Wherever you ride this rail you cut. So you can cut on 2 sides of the stud"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The modified base either straddles the material being cut or is elongated.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Note the modified base either straddles the material you want to cut, or the base is elongated:"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "On the Simple Edge Guide Jig slide, a fork is not necessary, only the mid guide works well, and it can straddle 2x8 lumber.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Fork not necessary - only mid guide works well. Can straddle 2x8 lumber\nEdge-guiding material\nSimple Edge Guide Jig  Allows Cutting of Exact Lengths Without Measuring"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Quick release from the base is with 4 toggle clamps.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Quick release from base with 4 toggle clamps"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The back of the guide is raised.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Back of guide: is raised"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The deck slides titled 'Saw Guide Problem Statement' and 'Saw Jig CAD' document the design.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Saw Guide Problem Statement"
+   },
+   "drop": "slide title only"
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "One slide says the modified base either straddles the material or is elongated, and another says a fork is not necessary and only the mid guide works well. Is the mid guide alone the design we build?",
+   "why": "It decides which parts the saw guide has.",
+   "about": [
+    3,
+    4
+   ]
+  },
+  {
+   "field": "tools",
+   "kind": "gap",
+   "prompt": "How is the saw guide set or adjusted for different cut lengths?",
+   "why": "The build instructions need the adjustment method."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "key": "ICHL-017",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Roof Framing page points to the Seed Eco-Home 4 Framing page for pictures and docs.",
+   "source": {
+    "page": "Roof Framing",
+    "quote": "*See Seed Eco-Home 4 [[4 Framing|Framing]] pictures and docs."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "best_source",
+   "kind": "gap",
+   "prompt": "The Roof Framing page only points to the Seed Eco-Home 4 Framing page. Which slides or drawings show the roof framing built right?",
+   "why": "There is no roof framing source to build a module from.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

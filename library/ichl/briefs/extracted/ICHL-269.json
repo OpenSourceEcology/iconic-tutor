@@ -1,0 +1,35 @@
+{
+ "key": "ICHL-269",
+ "statements": [
+  {
+   "field": "variants",
+   "text": "The roof page's Build Doc folder lists the Seed Eco-Home 4 Build Instructions and points to SH2-4 for the 2x12 joist roof with tapers.",
+   "source": {
+    "page": "11 Roof",
+    "quote": "=Build Doc folder=\n*[[Seed Eco-Home 4 Build Instructions]]\n*SH7 for tapered truss roof\n*SH6 for i-truss roof\n*SH2-4 for 2x12 joist roof with tapers"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The top OSB binds the roof joists to the tapered roof box.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Top OSB binds Roof Joists to tapered Roof Box"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What are the taper pieces: stock, thickness at each end, slope and length?",
+   "why": "The sources mention tapers but give no numbers."
+  },
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "Where does the roof taper go in the build order relative to the joists and the sheathing?",
+   "why": "No source gives the order."
+  }
+ ]
+}

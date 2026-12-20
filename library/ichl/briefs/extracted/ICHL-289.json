@@ -1,0 +1,37 @@
+{
+ "key": "ICHL-289",
+ "statements": [
+  {
+   "field": "sequence",
+   "text": "Any roofing membrane punctures are fixed before the pea gravel is hoisted and spread.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Fix any Roofing Membrane punctures\nHoist and Spread Pea Gravel"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The band-EPDM junction on the sides and back is EPDM caulked, because the trim band punctured the EPDM.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Caulk 2. EPDM caulk the band-EPDM junction on sides and back. Because we punctured the EPDM with the trim band."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The water stop goes over the area punctured by the temporary termination bar.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Water stop will go over area punctured with temporary termination bar."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "gap",
+   "prompt": "How do you patch a hole in the EPDM: patch size, cleaner, adhesive, and how you test it holds?",
+   "why": "No deck gives a patch procedure or acceptance check."
+  }
+ ]
+}

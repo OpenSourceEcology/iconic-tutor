@@ -1,0 +1,173 @@
+{
+  "key": "ICHL-098",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page lists a final box list and a box types slide.",
+      "source": {
+        "page": "Electrical Boxes",
+        "quote": "Final box list"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "best_source",
+      "text": "The wiki page says the next step is 3D printing, so that routing is facilitated with the smoothest geometry for magnetically-located boxes.",
+      "source": {
+        "page": "Electrical Boxes",
+        "quote": "Next step is 3D printing so that routing is facilitated with the smoothest geometry for magnetically-located boxes."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The first box of 12 ga multiwire is always a double (20.25 ci); for 14 ga it is 18.25 ci.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "First box of  12 ga multiwire is always double (20.25 ci), or 14 ga is 18.25 ci."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "A smoke alarm round box needs 18 ci.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Round box - smoke alarm - needs 18 ci"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "A standard 18 cu in box is 2.85 inches deep.",
+      "source": {
+        "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+        "quote": "Standard 18 cu in box is 2.85” deep"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "If beadboard is used, the box must stick out 3/8 inch to match the face of the beadboard.",
+      "source": {
+        "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+        "quote": "If we use beadboard, box must stick out ⅜” to match the face of the beadboard"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The bottom of the beadboard cutout is 4 inches above the bottom edge of the beadboard.",
+      "source": {
+        "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+        "quote": "Bottom of beadboard cutout is 4 inches above the bottom edge of the beadboard"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "High boxes put lights 12 inches from the top and smoke alarms 8 inches from the top.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Under heights, the Design Guide gives a wall switch as 48 inches to the bottom of the switch.",
+      "source": {
+        "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+        "quote": "Heights: \nWall switch - 48” to bottom of switch"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "By default the box is attached on the right side of the second stud from the left.",
+      "source": {
+        "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+        "quote": "As a default, use the stud second from left to attach the box on the right hand side of the stud"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "An old work lever failed because horizontal blocking was in the way; brad nails are a good solution, but they can break the box if no backing exists.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Old work lever failure - this failed because horizontal blocking was in the way. Good solution is brad nails, but they can break the box if no backing exists."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "For exterior GFCI boxes, butyl tape is a waterproof addition to vinyl; leave the bottom knockout loose so water can drain, and drill weepholes in the bottom plug.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain. Drill weepholes in bottom plug."
+      }
+    },
+    {
+      "field": "why",
+      "text": "New work is preferred; new work boxes are simplest.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "New work Preferred. New work boxes are simplest."
+      }
+    },
+    {
+      "field": "why",
+      "text": "Design-for-tolerancing, cutting the beadboard and locating the box independently, uses old work boxes with built-in circuit clamps.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Design-for-tolerancing (independent cut of beadboard and box locating) uses old work boxes with built-in circuit clamps"
+      }
+    },
+    {
+      "field": "why",
+      "text": "The Design Guide says don't for pre-marking box locations: transfer marking needs the panel lifted twice, so mark the panel before it goes on the wall by designing box locations for that.",
+      "source": {
+        "deck": "1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+        "quote": "Pre-Marking Box Locations: Don’t\n\nTransfer marking appears great. Except you need to lift the panel - twice. That works, but why not do better? Mark a panel prior to putting it on the wall - by designing box locations with such efficiency in mind."
+      }
+    },
+    {
+      "field": "why",
+      "text": "Magnetic marking reduces the marking requirement 50%, because the mark is transferred automatically.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Automation of marking - magnetic marking reduces marking requirement 50% - mark is ‘transferred’ automatically"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The wiki lists 48 inches to the top of a box, marked with a question mark.",
+      "source": {
+        "page": "Electrical Boxes",
+        "quote": "48\" to top of box ?"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "why",
+      "kind": "conflict",
+      "prompt": "One deck prefers new work boxes as simplest; another says design-for-tolerancing uses old work boxes with built-in clamps. Which should new builds use, or does each fit a different case?",
+      "why": "One deck prefers new work, another builds on old work for tolerance.",
+      "about": [
+        12,
+        13
+      ]
+    },
+    {
+      "field": "why",
+      "kind": "conflict",
+      "prompt": "The Design Guide rejects transfer marking because the panel is lifted twice, and the box deck uses magnetic marking that transfers the mark automatically. Which marking method should new builds use?",
+      "why": "The Design Guide and the box deck describe different marking methods.",
+      "about": [
+        14,
+        15
+      ]
+    },
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "The wiki lists 48 inches to the top of a box, with a question mark. What is the final box height?",
+      "why": "The wiki marks the height as uncertain.",
+      "about": [
+        16
+      ]
+    }
+  ]
+}

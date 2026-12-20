@@ -1,0 +1,44 @@
+{
+ "key": "ICHL-063",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Cleanup wiki page links one slide, on touchup: sanding, scratches, dirt.",
+   "source": {
+    "page": "Cleanup",
+    "quote": "Touchup - sanding, scraches, dirt, etc"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The Final Touchup List has a Cleaning group whose first item is Remove Construction Debris.",
+   "source": {
+    "page": "Final Touchup List",
+    "quote": "=== Cleaning ===\n* [[Remove Construction Debris]]"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The Cleaning group also lists Remove Protective Film and Remove Window Stickers.",
+   "source": {
+    "page": "Final Touchup List",
+    "quote": "* [[Remove Protective Film]]\n* [[Remove Window Stickers]]"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "The sources give a touchup slide and an end-of-job cleaning list. Is there a debris and tool-reset routine between tasks that is not written down?",
+   "why": "The module is about debris and work-area condition and the slides barely cover it."
+  },
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "What does the work area have to look like before painting starts and after it ends?",
+   "why": "No source gives the condition required between tasks.",
+   "drop": "repeats the first question; painting is in none of the statements"
+  }
+ ]
+}

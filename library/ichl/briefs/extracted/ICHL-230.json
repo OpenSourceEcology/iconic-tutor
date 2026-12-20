@@ -1,0 +1,114 @@
+{
+ "key": "ICHL-230",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "bare link label; text lists links the quote does not carry",
+   "text": "The wiki page links wiring detail, SH4 dimensions and parts, and geometry, fan hole and wiring slides.",
+   "source": {
+    "page": "Induction Cooktop",
+    "quote": "*Geometry, fan hole, wiring"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The cooktop cutout is 22.05 by 19.29 (width by depth).",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Cutout size (WxD) : 22.05' 'x 19.29''"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The cooktop must specify amps and gauge, 10 ga at 30A.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Make sure Cooktop specifies Amps and gauge - 10ga 30A."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The cooktop is one 30A 240V 10/3 circuit.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "1 Induction cooktop, 30A 240 V 10/3"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Cooktops use 240 or 240/120, so the same 4 prong plug can be used, with no neutral wire in the 240 case; run 10/3 for robustness.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Note that cooktops use 240 or 240/120, so you can use same 4 prong plug, no neutral wire in 240 case. Run 10/3 for robustness."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The induction cooktop box is 26 inches from the left wall to its center.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Induction cooktop box -26” from left wall to center"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "If the cooktop is prepped with a wire pigtail, it plugs right in after the cabinets are installed; otherwise it needs a surface box with a fitting for the wire, which would take longer at the appliance installation step.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "If we prep the cooktop with wire pigtail, then we plug right in after we install the cabinets.\nOtherwise, need a surface box with fitting for wire, would take longer at appliance installation step"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In the Module 15 wiring, 78 feet of 10/3 runs to the subpanel, inside the wall cavity then to the back wall.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Build upon former wiring of Module 15:\nMinimum turn takes 1.5D if bend radius is D.\n8’ of 14/2 to B32 \n\n78’ 10/3 to subpanel (inside wall cavity then to back wall)"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "After the cooktop cutout and plug notes, the slide gives the wire length to the light channel wiring point as 60 plus 19 feet, 79 feet.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Cutout size (WxD) : 22.05' 'x 19.29''\nPlug vs hardwire considerations:\nIf we prep the cooktop with wire pigtail, then we plug right in after we install the cabinets.\nOtherwise, need a surface box with fitting for wire, would take longer at appliance installation step\n\n\n\n\nBox is added to at K1\nWire length: to Light Channel Wiring Point - 60’+19’=79’."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The cooktop sources list a 24 inch Ecotouch burner at 240V, 7 kW.",
+   "source": {
+    "page": "Induction Cooktop",
+    "quote": "Ecotouch 24\" - burner - 240V - 7 kW - 30A at 240"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "conflict",
+   "drop": "different runs: 78 feet to the subpanel vs 79 feet to the light channel wiring point; 75 is in no statement",
+   "prompt": "Is the cooktop wire run 78 feet or 79 feet to the subpanel?",
+   "why": "Build 6 says 78 feet, Build 4 says 60 plus 19 feet, and Build 7 asks 75 or 79.",
+   "about": [
+    7,
+    8
+   ]
+  },
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "Does the cooktop go in with a pigtail, or a surface box with a fitting?",
+   "why": "One slide gives both options but no final choice.",
+   "about": [
+    6
+   ]
+  },
+  {
+   "field": "materials",
+   "kind": "gap",
+   "prompt": "Which cooktop model do we buy, and what are its measured cutout and clearance?",
+   "why": "The wiki lists several, one marked check."
+  }
+ ]
+}

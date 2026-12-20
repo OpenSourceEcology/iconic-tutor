@@ -1,0 +1,65 @@
+{
+  "key": "ICHL-218",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Outlet Covers wiki page's one build doc is about double covers with a blank.",
+      "source": {
+        "page": "Outlet Covers",
+        "quote": "=Build Docs=\n*Double covers with blank ["
+      }
+    },
+    {
+      "field": "parts",
+      "text": "For double outlet covers (one hole for the outlet, the other blank), the alternatives listed include a double plate with one blank and a blank wall plate insert in a 10 pack.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Double Outlet Covers\n\nOne hole for outlet, other blank\nUnderstand screw pattern first\nSelect alternatives:\nDouble with One blank.\nBlank wall plate insert. 10 pack."
+      }
+    },
+    {
+      "field": "why",
+      "text": "Use a double Decora plate with a blank insert, not a combination plate, which is 3x as expensive; this saves on distinct part count.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Use combination plate - No, these are 3x as expensive. Use a double decora plate with blank insert. This saves on Distinct Part Count."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "A cover-up cover plate only works to cover a non-decorator device, because a decorator has no mid hole; or an adapter can cover a non-decorator with a decorator.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Cover-up Cover Plate. But only works for coverup of non- decorator because decorator doesn’t have a mid hole. Or - use adapter to cover non-decorator with decorator."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The Build 7 notes first say to use a combination plate with one empty and one outlet opening, then say they are 3 times as expensive.",
+      "drop": "same source line now carried by statement 2; Build 7 and 'one empty and one outlet opening' not in the quote",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Use combination plate - No, these are 3x as expensive."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "conflict",
+      "prompt": "One Build 7 note says use a combination plate with one blank and one outlet, but another says no, they are 3 times as expensive, and use a double plate with a blank insert. Which do we use?",
+      "why": "The two notes in the same deck disagree.",
+      "drop": "not a conflict: the one source line rejects the combination plate ('No, these are 3x as expensive') and chooses the double plate",
+      "about": [
+        2,
+        4
+      ]
+    },
+    {
+      "field": "sequence",
+      "kind": "gap",
+      "prompt": "Do covers go on right after the device is wired, or after paint? What is the orientation rule for the plate?",
+      "why": "The page covers fit but gives no order or orientation."
+    }
+  ]
+}

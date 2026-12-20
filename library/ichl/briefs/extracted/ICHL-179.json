@@ -1,0 +1,78 @@
+{
+  "key": "ICHL-179",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page links 'Procedure and pictures' in Build 8 and a trim detail in Build 3.",
+      "source": {
+        "page": "Bi-Fold Folding Doors",
+        "quote": "*Procedure and pictures"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "variants",
+      "text": "The laundry bifold pivots on the right, based on flow considerations of carrying a basket to the laundry.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Pivot on right for laundry based on flow considerations of carrying a basket to the laundry"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The install steps say to insert 3 pivots.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Insert 3 pivots"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The track is fastened to the header with 1+ inch screws.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Fasten track to header with 1+” screws"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Mount the door by inserting it into the top track, then seating the bottom pivot in the jamb bracket.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Mount door: insert  in top track, then sit bottom pivot in jamb bracket"
+      }
+    },
+    {
+      "field": "checks",
+      "text": "Adjust door height by turning the threaded part and adjust horizontally by moving the pivot in the jamb bracket.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Adjust door height by turning threaded part\n6\nAdjust horizontally by moving pivot side to side in jamb bracket"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The door knob goes in the center of the guide door about 36 inches off the floor.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Mount door knob in center of guide door about 36” off floor."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The folding door is 81 inches high, with the laundry shelf capping the door.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Shelves - Laundry\nLaundry CAD  \nProcedure:\nFit to folding door. 81” is the height of door, with the shelf capping door."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "What width and rough opening do the bifold doors need, and what jamb bracket height?",
+      "why": "No door width or opening size is given."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+ "key": "ICHL-241",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "Among module generator rollout goals, the Interior Sill Plate Generator locates the sill plate by functional units (bath, laundry, closet), made from 12 foot members or the minimum that spans the whole length.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Module Generators: Rollout Goals\nBathroom wall modules - general interior wall module generator\nInterior Sill Plate Generator\nLocation -define based on functional units (bath, laundry, closet)\nMade from 12’ members or minimum that spans whole length"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The standard rough opening for interior doors is 82.5 (customizable), which means 81.0 on the first floor since there is a sill plate.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Standard RO needs to be 82.5 for interior doors. Cusomizable. Note this means 81.0 on first floor since there is a sill plate."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The exterior door header's height is the exterior door height minus 1.5 inches on the first floor, lower in the module because the module sits on a sill plate.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Z Location of header is based on Height of Exterior Door (extdoorheight)\n=extdoorheight - 1.5in * firstfloortoggle\nIf first floor, toggle is 1. Meaning the header is lower in the module, as the module sits on a sill plate"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "There is no sill plate on floor 2, so doors there differ slightly.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Floor 1 vs 2. Slight difference in doors on floor 2 as there is no sill plate on floor 2"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "On the second floor the sill plate is marked only and the top plate is a 1x; whether a 3/8 inch gap exists on top is posed as a question.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Second floor - sill plate is marked only, top plate is a 1x, and ⅜” gap exists on top?"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The rooftop nailing notes say: sill plate into edge joist only, 12 at splice.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Sill plate - into edge joist only. 12 at splice."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "On floor 1, sill plate joints get 12 nails, the same as top plate joints.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "On floor 1 - 12 nails at sill plate joints (equivalent to top plate joints)"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "A starter strip integrated with exterior wall modules requires plus or minus 1/8 inch on the foundation level, obtainable via sill plate grinding.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Starter Strip integrated with exterior wall modules\nRequires +/- ⅛” on the foundation level. Obtainable via sill plate grinding to get it exactly to +/1 1/8” and flow is perfect"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Installing the sill plate is listed as 1 hr from the marked location.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Install sill plate. 1 hr from marked location."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "conflict",
+   "prompt": "One slide says Ramset the sill plate on the first floor and screw into joists on the second. Another says the sill plate is nailed into the edge joist only, 12 at a splice. Which applies to the first floor?",
+   "why": "The fastener and count depend on it.",
+   "drop": "Ramset is in neither statement; both statements give 12 at splices/joints and agree",
+   "about": [
+    5,
+    6
+   ]
+  },
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "For the second floor, the slide marks the sill plate only and asks whether a 3/8 inch gap exists at the top. Is that right?",
+   "why": "The slide carries a question mark.",
+   "about": [
+    4
+   ]
+  }
+ ]
+}

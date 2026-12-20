@@ -1,0 +1,96 @@
+{
+ "key": "family:pv-system",
+ "statements": [
+  {
+   "field": "parameters",
+   "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "source": {
+    "page": "PV Array Design Guide",
+    "quote": "Run panels E-W lenghtwise to minimize  the runner lengths"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "The number of panels per string is determined by the inverter voltage, 500VDC, using Voc for design (here 43.2V).",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Number of panels per string is determined by voltage of inverter=500VDC.\nUse Voc for design - here 43.2V"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "Inverters are located on opposite sides of the workshop, north and south, to minimize wire lengths.",
+   "source": {
+    "page": "PV Array Design Guide",
+    "quote": "Locate inverters on opposite sides of workshop (N and S) to minimize wire lengths."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Metallic conduit is required for PV on rooftop and inside walls"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Bypass diodes protect a panel lengthwise, so horizontal is the preferred orientation for snow and debris shading: each panel has 3 substrings of 20 cells running lengthwise, and snow on the bottom eliminates one section of 20 cells if the bypass diode is activated.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Note that bypass diodes protect the PV panel ‘lengthwise’ and thus the preferred orientation of panels for snow/debris shading is horizontal\nSnow will accumulate on bottom\nPanels have 3 substrings - 3 sets of 20 cells - each set runs lengthwise\nThus, snow on bottom of one panel will eliminate one section of 20 cells if bypass diode is activated."
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "LFMC with wire inside is not easy to adjust in length, so it is not cut once wire is inside, and LFMC length is designed with plus or minus 12 inches of tolerance.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "LFMC with wire inside is not easy to adjust in length  - don’t cut once wire is inside.\nDesign +/- 12” tolerance for LFMC length"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "source": {
+    "deck": "1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "quote": "Crimper for PV wire"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The Build 6 procedure prepares the PV combiner submodule, feeds the PV conduit and wire to the combiner and mounts it, then installs the transfer switch, subpanel, DC disconnect with ground fault protection, AC disconnect, and inverter, in that order.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Prepare the PV Combiner submodule - cheatsheet \nFeed PV conduit/wire to combiner and mount combiner- cheatsheet\nInstall transfer switch - cheatsheet Install subpanel - cheatsheet Install DC disconnect  with Ground Fault Protection - cheatsheet Install AC disconnect - extra wire length if needed - cheatsheet Install inverter - cheatsheet"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Through the entire start-up procedure, polarity is checked on wire pairs, and continuity at both ends of all feed wires is checked so wires do not cross.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Through entire procedure - check polarity on wire pairs, and check that wires do not cross by checking continuity at both ends of all feed wires"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "To Do:\nGet PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parameters",
+   "kind": "confirm",
+   "prompt": "The Build 5 deck lists getting the PV approved by a qualified engineer as a to-do. Was that done, and is it still required?",
+   "why": "It decides whether the PV path can be released as an open design as is.",
+   "about": [
+    9
+   ]
+  }
+ ]
+}

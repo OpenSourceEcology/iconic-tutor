@@ -1,0 +1,134 @@
+{
+  "key": "ICHL-144",
+  "statements": [
+    {
+      "field": "function",
+      "text": "The PV DC Disconnect page says it also has a ground fault protection system for the PV panels.",
+      "source": {
+        "page": "PV DC Disconnect",
+        "quote": "It also has a ground fault protection system for the PV panels"
+      }
+    },
+    {
+      "field": "what",
+      "text": "The DC disconnect disconnects rooftop PV from the inverter and is located inside, at the power center next to the inverter.",
+      "source": {
+        "page": "PV DC Disconnect",
+        "quote": "where DC disconnect disconnects rooftop PV from inverter, and is located inside - at the power center next to inverter."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Preparing the DC disconnect module includes installing a 63A DC breaker and a 1A ground fault protection breaker with a 1A fuse.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Prepare the DC disconnect module\nDrill mounting holes\nPremount the breakers to determine adapter locations\nDrill out the hole for the power feed wire in the back, and power output hole in the side\nConnect LFMC adapters on these holes\nInstall 63A DC breaker and 1A ground fault protection breaker with 1A fuse installed"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The DC disconnect is mounted next to the inverter with the bottoms of both lined up.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Mount the DC disconnect next to inverter such that the bottom of inverter and DC disconnect line up"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "For the DC disconnect pre-assembly, the box is mounted after beadboard, so the build order is blocking, apertures, preassembly, beadboard, then box mounting.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Power Center Pre-assemblies: DC Disconnect\n\nNotes:\n½” LFMC feeds the box from the back\nChallenge: pre-wiring and fitting, such that box is mounted in minutes to a predesigned, pre-blocked, pre-apertured location\nBox mounted after beadboard - so build order is blocking/apertures/preassembly/beadboard/box mounting."
+      }
+    },
+    {
+      "field": "function",
+      "text": "In normal function the negative of the PV panels is connected to ground, draining small induced voltages from frames; shorts into frames pop the fuse, and the inverter should shut down from undervoltage.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Normal Function: negative of PV panels is connected to ground. Drains small induced voltages from frames, but not shorts into frames. Shorts into frames pop the fuse, and inverter should shut down from undervoltage."
+      }
+    },
+    {
+      "field": "checks",
+      "text": "In a ground fault the ground reference of the DC negative is broken and the inverter turns off; this can be tested by removing the 1A ground fault protection fuse, which simulates a ground fault.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "DC Disconnect Ground Fault protection: in case of ground fault, ground reference of - DC is broken and inverter turns off. We can test tnis by removing the 1A ground fault protection fuse (simulates a ground fault)"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The build cheatsheet says to connect the DC feed wire to the breaker, and that polarity does not matter.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Connect the DC feed wire to the breaker, polarity doesn’t matter."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "In the power-on checks, the DC disconnect feed is 270VDC and polarity matters; the output is 0, then 270VDC when the breaker is turned on.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "DC disconnect - feed 270VDC - polarity matters. Output 0, then 270VDC upon turning breaker on."
+      }
+    },
+    {
+      "field": "parameters",
+      "text": "One ground fault protection slide gives a 1000V rating on fuse, holder and breaker, and 600V on the Wago.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "1000V rating on fuse, holder, breaker, 600V Wago"
+      }
+    },
+    {
+      "field": "parameters",
+      "text": "Another ground fault protection slide lists both 1000V on fuse, holder and breaker with 600V on the Wago, and 1000V on fuse, holder and lightning arrestor with 500V on the breaker.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "1000V rating on fuse, holder, breaker, 600V Wago\n1000V rating on fuse, holder + lightning arrestor, 500V on breaker"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "A PV Ground Fault Protection Detail slide says a 15A fuse is required, and that the fuse connects between the negative of the PV and earth ground.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "PV Ground Fault Protection Detail\n15A fuse required\nSolid (effective) ground\nFuse connects between negative of PV and earth ground"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "joints",
+      "kind": "conflict",
+      "prompt": "The build cheatsheet says polarity does not matter when connecting the DC feed to the breaker, and the power-on checks say polarity matters at the DC disconnect feed. Which should the field sheet say?",
+      "why": "A wrong polarity note on the field sheet could damage equipment.",
+      "about": [
+        7,
+        8
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "conflict",
+      "prompt": "The cheatsheet installs a 1A ground fault protection breaker with a 1A fuse, but a ground fault protection detail slide says a 15A fuse is required. Which fuse goes in?",
+      "why": "The fuse size sets whether the ground fault protection works.",
+      "about": [
+        2,
+        11
+      ]
+    },
+    {
+      "field": "parameters",
+      "kind": "conflict",
+      "prompt": "One slide rates the breaker 1000V, and another lists both 1000V and 500V on the breaker. Which breaker voltage rating do we buy?",
+      "why": "The array voltage limit depends on it.",
+      "about": [
+        9,
+        10
+      ],
+      "drop": "the statements agree"
+    }
+  ]
+}

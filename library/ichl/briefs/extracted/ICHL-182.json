@@ -1,0 +1,70 @@
+{
+ "key": "ICHL-182",
+ "statements": [
+  {
+   "field": "sequence",
+   "text": "Cleanup: brush, blow and sand walls and ceilings; caulk, cleaning if needed.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Cleanup\nBrush, blow, sand walls and ceilings\nCaulk - clean if needed"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The cleanup slide lists denatured alcohol, fine grit (200) sandpaper, a razor, a scraper and putty knife, and a wet rag for dirt.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Cleanup\nBrush, blow, sand walls and ceilings\nCaulk - clean if needed\nDenatured alcohol\nFine grit (200) sand paper\nRazor\nScraper, putty knife\nDirt - use wet rag"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Sand visible roughness, plug more holes, and sand joints on curved surfaces.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Sand visible roughness\nPlug up more holes\nSand joints on curved surfaces"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Document corners before paint and masking.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Document corners prior to paint and mask."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "On drywall, use a drywall primer.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "About primer. Drywall - use drywall primer."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Taper stair treads so you can paint behind them.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Taper stair treads so you can paint behind them."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "What is the full prep order from bare drywall or beadboard to ready to paint, and what is the primer for each surface?",
+   "why": "Prep steps are scattered over several slides with no single order."
+  },
+  {
+   "field": "sequence",
+   "kind": "confirm",
+   "prompt": "The cleanup slide sands walls and ceilings before painting. Should that sanding come before or after priming?",
+   "why": "Prep order depends on it.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

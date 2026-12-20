@@ -1,0 +1,119 @@
+{
+  "key": "family:trenching-sitework",
+  "statements": [
+    {
+      "field": "tools",
+      "text": "Use a plane or rotary laser, not a transit, which requires 2 people; set the laser down at the house corner as reference on a solid block.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Use plane or rotary laser, not transit as here. Transit requires 2 people. Set laser down. At house corner as reference on a solid block."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "A machine with 12 foot dig depth is good for a 9 foot sewer, giving good vertical capacity to go under the pipe.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "11,000 lb, 39 hp 12’ dig depth\nCalled 11k\nSpec: 12’ is good for 9’ sewer - so we have good vertical capacity to go under pipe."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "Prepare a depth stick of 8 feet for sewer depth.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Prepare a depth stick of 8’ for sewer depth"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "Total predicted dig time was 8 hours, which would be nice if no pipes were in the way.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "The predicted 8 hour dig time was derailed by unmapped crossing pipes.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Mark exact dig locations with flags, and spray lines for pits.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Mark exact locations of dig with flags, spray lines for pits, etc."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Sewer pipe is laid out next to the trench with full sections pre-glued, leaving the ends.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Lay out sewer pipe, next to trench, and preglue full sections (leave ends)"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Electrical conduit is laid out next to the trench and pre-glued the same way.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Lay out electrical conduit, next to trench, and preglue full sections (leave ends)"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "The digging strategy digs 3 feet or clearly above known water lines, probes 18 inches further, then digs on in steps to 4 and 5 feet, probing again at 4 feet.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Digging Strategy:\nDig 3’ or clearly above known water lines.\nProbe at 3’ to 18” further depth\nDig 12” more\nDig to 4 feet.\nProbe at 4’, to 18” further depth\nDig to 5 feet."
+      }
+    },
+    {
+      "field": "checks",
+      "text": "Scope the final grade and verify no water pools anywhere.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Scope final grade - verify no water pools anywhere."
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The bell end goes over the spigot; spigots never go inside the pipe.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "Bell end goes over spigot. (Spigots never go inside pipe)"
+      }
+    },
+    {
+      "field": "why",
+      "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "We need to bury right after trenching, otherwise we need to make another equipment rental trip."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parameters",
+      "kind": "gap",
+      "prompt": "When sewer, water and power run close together or cross, what separation must we keep between them?",
+      "why": "The decks show a 36 inch separation on one diagram but give no rule."
+    },
+    {
+      "field": "mistakes",
+      "kind": "gap",
+      "prompt": "How do we find unmapped crossing water or other lines before the backhoe arrives?",
+      "why": "Hidden crossing pipes broke the dig plan, and the probing steps are only one build's workaround.",
+      "about": [
+        4,
+        8
+      ]
+    }
+  ]
+}

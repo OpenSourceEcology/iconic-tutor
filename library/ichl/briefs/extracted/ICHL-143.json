@@ -1,0 +1,81 @@
+{
+ "key": "ICHL-143",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page links a build cheatsheet.",
+   "source": {
+    "page": "Inverter AC Disconnect",
+    "quote": "*Build cheatsheet"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The input knockout is on the bottom left and the output knockout on the bottom right, each fitted with an LFNC fitting.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Knock out the input wire knockout on the bottom left, and the output wire knockout at the bottom right side. Add the LFNC fittings."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The AC disconnect cheatsheet says to cut 62 inches of 10/3 wire to the transfer switch, with a blank to write the actual length.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut 62” of 10/3 wire to the transfer switch. ______________________ actual"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Cut 13 inches of LFNC to the transfer switch.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut 13”  LFNC to the transfer switch"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The AC disconnect is mounted to the wall with 2 inch deck screws, its bottom lining up with the inverter.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Mount AC disconnect to wall with 2” deck screws, bottom lining up with inverter"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A diagram names a Square D QO 30A interior disconnect for usability, followed by a note asking 40A.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Square D QO 30AQO2L30SCP30A interior disconnect for usability. Tech draw.\n40A?"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A wiring diagram notes neutral feed-through, but spliced, with hots to the breaker and a ground bar.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Neutral Feed-Through, but spliced, hots to breaker. Has ground bar."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "confirm",
+   "prompt": "A diagram names a Square D QO 30A interior disconnect, with a note asking 40A. Is the AC disconnect 30A or 40A?",
+   "why": "The breaker rating sets the part and the wire size.",
+   "about": [
+    5
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "The cheatsheet says 62 inches of 10/3 wire to the transfer switch and leaves a blank for the actual length. What length should go on the drawing?",
+   "why": "Both are 10/3 and builders may mix them up.",
+   "about": [
+    2
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "key": "family:foundation-concrete",
+ "statements": [
+  {
+   "field": "parameters",
+   "text": "The slab foundation specifications call for 3000 PSI concrete.",
+   "source": {
+    "deck": "1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "quote": "Iconic Foundation: Slab\nFoundation Specifications \n3000 PSI concrete"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "The #4 rebar schedule is 18 inches for light residential and may range from 12 to 24 inches.",
+   "source": {
+    "deck": "1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "quote": "#4 Rebar schedule is 18” for light residential, but can be from 12” to 24”."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The slab foundation specifications give 3.5 inches thick for the body of the foundation.",
+   "source": {
+    "deck": "1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "quote": "Iconic Foundation: Slab\nFoundation Specifications \n3000 PSI concrete\n3.5” thick for body of foundation"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The slab perimeter footer is a thickened area 18 inches deep measured from the top of the slab.",
+   "source": {
+    "deck": "1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "quote": "Footer of the slab is a thickened area around the perimeter, and is 18” deep from top of slab"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Screw anchors into the slab use a 1/2 inch masonry bit for 5/8 inch anchors and a 3/8 inch bit for 1/2 inch anchors, with a hammer drill.",
+   "source": {
+    "deck": "1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "quote": "Build Procedure - Slab\nPage 18 - SH2 forms and digging. SH4 - P5. \nP1 - squaring. For squaring a non-square of SH4 - P3\nP28 - rough plumbing\nP9 - Frost Protected Shallow Foundation \nP2 - Horizontal Insulation Skirt\nUse ½” masonry bitwith hammer drill for ⅝” screw anchor, and ⅜” bit for ½” screw anchor."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Forms are built with adjustable 24 inch sections and include the insulation.",
+   "source": {
+    "deck": "1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "quote": "Build forms - include insulation -  use adjustable 24” sections like here"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "For forms, use 2x4 cutoffs plus forming stakes; according to the CAD, a 2x8 is the form and a 2x4 the support.",
+   "source": {
+    "deck": "1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "quote": "Do forms.\nUse 2x4 cutoffs + forming stakes \nAccording to this CAD, we use a 2x8 for the form, and 2x4 for the support."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Seed Eco-Home Design Guide drawing lists a 6 mil polyethylene vapor barrier, 4 inches of gravel and a 4 inch concrete slab.",
+   "source": {
+    "deck": "1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE",
+    "quote": "6 mil polyethylene vapor barrier\n4” of gravel\n4” concrete slab"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The slab foundation spec gives 3.5 inches for the slab body, and the Seed Eco-Home Design Guide drawing says 4 inch concrete slab. Which should new builds pour?",
+   "why": "Slab thickness sets concrete volume, form height and gravel depth.",
+   "about": [
+    2,
+    7
+   ]
+  },
+  {
+   "field": "parameters",
+   "kind": "gap",
+   "prompt": "The rebar schedule is 18 inches for light residential but can be 12 to 24 inches. What decides the spacing on a given build?",
+   "why": "The spec allows a 12 to 24 inch range with no stated trigger.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

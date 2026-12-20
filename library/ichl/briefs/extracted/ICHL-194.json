@@ -1,0 +1,129 @@
+{
+ "key": "ICHL-194",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page points to the detail around interior framing slides (p18-29) in Build 7.",
+   "drop": "bare link label; does not say it covers trim; Build 7 not in the quote",
+   "source": {
+    "page": "36 Interior Trim",
+    "quote": "Detail around interior framing (p18-29)"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Stairwell ledges (1st and 2nd story) are 1 x 8 x 8' select pine board, stained Minwax Special Walnut.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "1 x 8 x 8' Select Pine Board Stairwell ledges (1st and 2nd story) Minwax - Special Walnut"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Joist cavity closures are 1 x 12 x 8' quality pine.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "1 x 12 x 8' Quality Pine Board Joist cavity closures"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Garage baseboard is 1 x 4 x 8' select pine.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "1 x 4 x 8' Select Pine Board Garage baseboard"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Trim on top is always 1x3.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Trim on top is always 1x3"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The 1x3 goes on the long ends of the house but not the short ends, because it is used for sag between centers; the short sides have joists into which the ceiling beadboard is screwed.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "1x3 on long ends but  not on short ends of house. Because the 1x3 is used for sag between centers. Don’t need it for the short sides - there are joists there into which we have screwed in teh ceiling beadboard."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Stained trim sticks out 1.75 inches to the hall and 1.25 inches to the stairway.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Stained trim sticks out 1.75” to hall, 1.25” to stairway"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Baseboard by the landing ends 1.5 inches before the landing framing to make room for the landing trim.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Baseboard by landing ends 1.5” before landing framing to accommodate landing trim (2 layers of 1x material)"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The stairway overhead 1x2 goes directly on the joist so it caps the beadboard.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Stairway overhead 1x2 trim, goes directly on joist so it caps the Beadboard"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Beadboard ends 1.5 inches below the ceiling.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Beadboard ends 1.5” below ceiling"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The staining plan lists stairway wall trim as 1x8 select.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Finish Trim Staining Plan\nFront Door\n1x6 Select Tapered\nSpecial walnut\n1\n2\n3\n4 WIndows\n1x6 Select Ripped\nDoor to Garage\n1x6 Select\n5\nStairway Wall Trim\n1x8 Select"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A trim note says to take trim on stairs back to 1x6 from 6.5 inches: the 2nd floor is 1x8 stained trim, but the 1st floor can be 1x6 as there is no UC.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Take trim on stairs back to 1x6. Right now it is 6.5”. Take out ¾” to make it flush inside, and ¼” from the outside, so it’s about flush trim on the bottom.\nThus, 2nd floor is 1x8 stained trim, but 1st floor we can make it 1x6 as there is no UC."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The staining plan has 1x8 select for stairway wall trim. The later trim notes say take the first-floor stair trim back to 1x6 and keep 1x8 only on the second floor. Which do we build?",
+   "why": "The stock list and cut list depend on it.",
+   "drop": "source gives the reason for the change (1x6 on the 1st floor as there is no UC; 2nd floor stays 1x8)",
+   "about": [
+    10,
+    11
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "Corner trim is listed at both 96 inches and 95-5/8 inches. What decides which length goes where?",
+   "why": "Both lengths appear on the same slide.",
+   "drop": "prompt rests on corner trim lengths that are in no statement"
+  },
+  {
+   "field": "best_source",
+   "kind": "confirm",
+   "prompt": "Several Build 6 trim slides are marked 'Interior trim incorrect'. Which slides are still right?",
+   "why": "The map and details depend on them.",
+   "drop": "prompt rests on an 'Interior trim incorrect' marking that is in no statement"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "key": "family:bath-fixtures-and-accessories",
+ "statements": [
+  {
+   "field": "joints",
+   "text": "Add 2x blocking for flush mount boxes and for features such as mirror mounting or any other device that needs wall mount structure.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Add 2x blocking - blocking added flush mount boxes and other features such as mirror mounting or any other device that requires wall mount structures."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "On the shower water supply, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Shower: straight + elbow\nEscutcheons work with push-fit fittings\nGentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Caulk is cleaned up with a wet tile sponge and a finger.",
+   "drop": "source is about caulking baseboards in the painting steps, not bath fixtures",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Use wet tile sponge + finger for caulk."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "What screws, anchors or adhesive do you use to mount bathroom accessories and the mirror onto the blocking?",
+   "why": "The sources only mention blocking, not the fasteners or sealant for these accessories.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

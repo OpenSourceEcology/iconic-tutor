@@ -1,0 +1,60 @@
+{
+  "key": "ICHL-198",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Stair Landing wiki page points to a 'Structure blueprint' slide in the Build 6 deck.",
+      "source": {
+        "page": "Stair Landing",
+        "quote": "Structure blueprint"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "dimensions",
+      "text": "After the utility channel (UC), the landing is installed backing into the UC; 38 inches should stick out, then stairs.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Install utility channel\n5\n6\n5\nPicture shown as built - wires are already in but drywall isn’t in bottom \nInstall landing, backing into UC. \n38” should stick out. then stairs"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The landing backs out against the bottom of the UC, and the slide notes a 1/2 inch crack; it works for fire because the drywall underneath covers it, with the crack in the beadboard, not the drywall.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Landing backs out against bottom of UC, symmetric with exterior wall UC\n½” crack. Why? BC underneath is Drywall = fireproof, covering crack. No crack in drywall, crack in beadboard. Works for fire."
+      }
+    },
+    {
+      "field": "checks",
+      "text": "Landing QC: the crack allows a minimum of 43.5 inches for planks.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Landing QC: crack allows min 43.5” for planks, stringer end leaves ~1-2” less than this (planks are slipped under)"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Next time keep the landing 1/2 inch under the fit width for easy fit.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Next time: just keep landing ½” under the fit width for easy fit, then run planks + trim all the way to the wall."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "What is the landing's overall footprint and its height above the floor?",
+      "why": "Only the 38 inch projection is given."
+    },
+    {
+      "field": "joints",
+      "kind": "gap",
+      "prompt": "How is the landing frame fastened to the wall and the utility channel?",
+      "why": "No fastener is named for the frame."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "key": "ICHL-082",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki Siding page points to the vinyl slides in Build Doc Part 2 and a slide on the siding joint pattern.",
+      "source": {
+        "page": "9 Siding",
+        "quote": "Vinyl - [https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4/edit?slide=id.g20fa93bdc62_0_0#slide=id.g20fa93bdc62_0_0]"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "variants",
+      "text": "Exterior devices are aligned so penetrations do not go through the ribs of the vinyl siding, to minimize water intrusion; with the 12 inch siding width this can be planned for the meter base, main panel, heat pump disconnect and main stack vent.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "There is a complication in terms of alignment of some exterior devices so that penetrations do not go through the ribs of vinyl siding to minimize water intrusion. Given the specific 12” vinyl siding width, we can plan for this - such as height of the meter base, main panel, heat pump disconnect, main stack vent."
+      }
+    },
+    {
+      "field": "variants",
+      "text": "The back vinyl siding used 12 foot lengths.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Back Vinyl Siding - using 12’ lengths"
+      }
+    },
+    {
+      "field": "cuts",
+      "text": "Use a 2-4-6-8-10 or 3-6-9-12 pattern, separating joints by 3 rows, and do not stair step.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Pattern: \nUse 2-4-6-8-10 or 3-6-9-12 pattern - separate joints by 3 rows\nDo not stair step"
+      }
+    },
+    {
+      "field": "cuts",
+      "text": "The Siding page links a slide on the pattern on the side: don't repeat for 6 rows.",
+      "source": {
+        "page": "9 Siding",
+        "quote": "Pattern on the side - don't repeat for 6 rows"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "In Bay 1, the first full lengths of siding are mounted at bottom, top, mid low and joint, hung on a mid elongated slot.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Mount first full lengths of siding in Bay 1 at bottom, top, mid low, and joint. Hang on a mid elongated slot."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "The first stained trim, installed all the way to the top, determines the first bay width.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Install first stained trim - all way to the top. This determines the first bay width."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Install the bottom J-channel; finish the top of the house later to save a trip to the roof.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Install j-channel at the bottom. Finish top of house later to save a trip to roof"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "The east side took 90 minutes for 150 square feet, 1.7 square feet per minute, including starter strip.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "E side: 150 sf in 90 min =1.7 sf/min inc starter strip"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "Starting the vinyl, the prediction was 1 hour for the bottom 8 feet.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Start the vinyl. 1 hr prediction for bottom 8 feet."
+      }
+    },
+    {
+      "field": "checks",
+      "text": "Hang a string line from the top so the verticals are perfect and the vinyl fits without issues.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Hang a string line from the top so the verticals can be perfect and no issues arise with vinyl fit."
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "The manufacturer says to use undersill trim as the finish on top; a contractor video instead suggests caulk-connecting the top row with silicone.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Use undersill trim as the finish on top. Sez manufacturer. This leaves out an edge condition: siding ending up with slotted area on top. This is addressed in this video: caulk-connect the top row. This 30-year contractor (AlwaysFloored) suggests silicone (instead of undersill trim + tabs)."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "When the trellis goes over the edge, its corner scratches the vinyl.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Going Over the Edge 4\nPull top rope\nPull top rope\nCorner of trellis scratches vinyl"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "neighbors",
+      "kind": "gap",
+      "prompt": "The top row can finish with undersill trim, as the manufacturer says, or be caulk-connected with silicone, as a contractor suggests. Which do we use?",
+      "why": "The slides list both and do not say which was chosen.",
+      "about": [
+        11
+      ]
+    }
+  ]
+}

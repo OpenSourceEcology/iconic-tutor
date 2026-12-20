@@ -1,0 +1,88 @@
+{
+ "key": "ICHL-128",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Tub/Shower wiki page links two build slide sections: install trim and water supply, and leak proofing the tub outlet.",
+   "drop": "bare link label; quote supports one title only",
+   "source": {
+    "page": "29 Tub/Shower",
+    "quote": "*Leak proofing in outlet of tub ["
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The tub is 75-3/4 inch to the flange and 77-1/4 inch with the flange.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Tub is 75-¾” to flange.\n77-¼” with flange."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The tub is 30 inch to its edge and 31.5 inch to the flange.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Tub 30” to edge, \n31.5” to flange."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A tub spacer sticks out 1/2 inch beyond the flange.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Tub spacer sticks out ½” beyond flange"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The shower head is located 80 inches from the tub bottom, which locates the dropears.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "80” from tub bottom to shower head locates dropears"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Do not use sealant with the drain shoe gasket; the way it is done is a gasket between the shoe and the tub, and only that is required.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Beware about sealant with drain shoe gasket. Sealant will make gasket slide and slip out instead of compressing. This is how it’s done: gasket between shoe and tub - only that is required."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Sealant used with the drain shoe gasket makes the gasket slide and slip out instead of compressing.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Sealant will make gasket slide and slip out instead of compressing."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "For a busted bottom gasket: keep the top gasket tight and put thread tape between the shoe and the strainer; this seals leaks from the top even if the shoe gasket leaks.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Solution for a busted bottom gasket: Top gasket is tight Thread tape between shoe and strainer (‘tub basket’) This has the effect of sealing leaks from the top, even if there are leaks at the shoe gasket - because water does not leak through the shoe threads to the outside."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "mistakes",
+   "kind": "confirm",
+   "prompt": "The tub drain notes say only a gasket between the drain shoe and the tub is required, with no sealant. Is that the rule we teach?",
+   "why": "The drain leak test depends on it.",
+   "about": [
+    5
+   ]
+  },
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "The registry lists this tub-shower and ICHL-221 as one target. Is it one object with two process references?",
+   "why": "Registry flag on both entries.",
+   "drop": "rests on no statement; registry code is jargon; flag already recorded"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "key": "ICHL-300",
+ "statements": [
+  {
+   "field": "what",
+   "text": "In the PV procedure, the 1x12 trim band and 2x6 roof edge are hoisted near their mounting positions around the perimeter, with the hoist away from the break in the top trim band.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Hoisting. Set up hoist in middle of house (away from break in top trim band). Hoist the 1x12 trim band and 2x6 roof edge near their mounting positions around perimeter."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "At top band install, the top edge on the back should be even with the runners and the bottom edge right above the termination bar on top of the drip cap; the sides go from 7.25 inches to about 1.5 inches.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Top Band Install. Install trim band, except at hoist location as we are still hoisting PV panels. Top edge on back should be even with runners, bottom edge should be right above termination bar which is on top of the  drip cap. Sides go from 7.25” to about 1.5”."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The band is nailed off, then the band-EPDM junction is caulked with EPDM caulk on the sides and back, because the trim band punctured the EPDM.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Nail off band.\nCaulk 2. EPDM caulk the band-EPDM junction on sides and back. Because we punctured the EPDM with the trim band."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "When the last PV panel is installed, the last trim band is installed and gets its 2nd coat of paint.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Top Band Finish. When last PV panel is installed  - install last trim band and 2nd coat of paint."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "Is the top trim band on the roof perimeter the decorative band, or is that a different band?",
+   "why": "The sources only describe this top band, which also touches the PV roof.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

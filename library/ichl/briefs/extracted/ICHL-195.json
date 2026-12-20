@@ -1,0 +1,54 @@
+{
+  "key": "ICHL-195",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "Under Build Docs, the Door Knobs page links slides for hardware install.",
+      "source": {
+        "page": "Door Knobs",
+        "quote": "=Build Docs=\n*Hardware install - [https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY/edit?slide=id.g1f1a2ef0d13_0_3"
+      },
+      "drop": "link label only; says nothing about the work"
+    },
+    {
+      "field": "mistakes",
+      "text": "On the keyless entry front door slide (Schlage model FE595), predrill so as not to split the jamb.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Keyless Entry - Front Door\n\nSchlage Installation manual. \nModel FE595 installation video.\nPredrill to not split jamb"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Cutting the head off a screw lessens wood splitting.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Cutting head off a screw will lessen wood splitting"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Bend out the tab to prevent the door rattling.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Bend out tab to prevent door rattling"
+      }
+    },
+    {
+      "field": "tools",
+      "text": "Taking off a door knob takes 24 seconds.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Take off door knob in 24 seconds"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "What are the bore diameters, backset and the height of the knob or lever from the floor for the standard interior and exterior doors?",
+      "why": "The knob notes only cover the keyless Schlage lock and a bifold knob height."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+ "key": "ICHL-028",
+ "statements": [
+  {
+   "field": "what",
+   "text": "The Quad Modules page describes them as house modules with mechanical, electrical and plumbing included in addition to structure, and says they also include penetrations.",
+   "source": {
+    "page": "Quad Modules",
+    "quote": "House modules with mechanical, electrical, and plumbing included in addition to structural elements. '''Also includes penetrations'''."
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The Quad Modules page lists, as a working doc, a slide on how to generate electrical box blueprints for quad modules.",
+   "source": {
+    "page": "Quad Modules",
+    "quote": "=Working Doc=\n*How to generate electrical box blueprints for quad modules"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Wire is not routed through studs unless unavoidable; the utility channel is used instead.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Interior Electrical wire through studs - never done unless can’t avoid it. We use the Utility Channel instead."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Where a penetration cannot be avoided, studs are notched instead of drilled and then covered with protector plates; drilling is only for rare cases.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "In cases where we cannot avoid penetrations - we notch studs instead of drilling to avoid threading wire through holes, and then use protector plates. In rare cases only must we drill."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "The wiki page calls quad modules house modules with mechanical, electrical and plumbing included, plus penetrations. Do we also mean four modules combined into one structural unit?",
+   "why": "The page meaning and the module list meaning may differ.",
+   "about": [
+    0
+   ]
+  },
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "Which four modules make up a quad, and how are they joined?",
+   "why": "Neither the page nor the decks name the four modules or the joint between them."
+  }
+ ]
+}

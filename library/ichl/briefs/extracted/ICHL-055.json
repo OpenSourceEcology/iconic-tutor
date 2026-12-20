@@ -1,0 +1,16 @@
+{
+ "key": "ICHL-055",
+ "statements": [
+  {"field": "what", "text": "Building is a mental game, not a physical game: even heavy work such as building and hoisting modules can be designed out, tooled, jigged, mechanized and automated.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "Building is a mental game, not a physical game. Even for heavy work such as building and hoisting modules: each can be designed out, tooled, jigged, mechanized, and automated."}},
+  {"field": "what", "text": "For every build step, master each of the listed points, thinking about them and taking notes on them before starting any work.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "For every build step, make sure that you master each of these points - thinking about them and taking notes on them before starting any work."}},
+  {"field": "why", "text": "The speed or efficiency of a build can vary tremendously between good technique and amateur work; the proper way can easily be up to about 10x faster.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "Variable Efficiency - the range of speed or efficiency of a build can vary tremendously between good skill/technique/efficiency/effectiveness - and amateur work. This efficiency can easily be up to about 10x faster for the proper way"}},
+  {"field": "mistakes", "text": "Tolerancing is called perhaps the most important and overlooked aspect of building; tolerancing requirements have significant impact on the speed of a task.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "Tolerancing - this is perhaps the most important and overlooked aspect of building. Do you understand tolerancing requirements, which have significant impact on the speed of a task?"}},
+  {"field": "mistakes", "text": "The sequence of steps must be attended to carefully; it could make a huge difference in difficulty, depending on order of build.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "the sequence of steps to be followed must be attended to carefully. This could be a huge difference in difficulty, depending on order of build."}},
+  {"field": "tools", "text": "Ask whether parts of the work can be batched together, or whether there is too much overhead in keeping track of and moving batched parts.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "Batch - can parts of the work be batched together, or is there too much overhead in keeping track of/moving batched parts?"}},
+  {"field": "why", "text": "Ideally no problem-solving is left for the site, because the considerations are made during design and documentation of subassemblies.", "source": {"deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4", "quote": "Ideally, no problem-solving has to be done on site, as all considerations are made in the design/documentation phase of subassemblies"}}
+ ],
+ "questions": [
+  {"field": "field_sheet", "kind": "gap", "prompt": "Which of these planning points do you drill into a new builder first?", "about": [1]},
+  {"field": "why", "kind": "confirm", "prompt": "Is up to 10 times faster a measured figure from our builds or a rule of thumb?", "why": "The number is stated without a source.", "about": [2]}
+ ]
+}

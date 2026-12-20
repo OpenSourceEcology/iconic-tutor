@@ -1,0 +1,131 @@
+{
+  "key": "ICHL-042",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Iconic Build Technique page is only a list of three links: Tool Literacy 101, Integrated Tool Pedagogy and Alignment Leverage.",
+      "source": {
+        "page": "Iconic Build Technique",
+        "quote": "[[Tool Literacy 101]]"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "what",
+      "text": "Integrated tool pedagogy teaches tool use within the complete context of a build.",
+      "source": {
+        "page": "Integrated Tool Pedagogy",
+        "quote": "teaches tool use within the complete context of a build."
+      }
+    },
+    {
+      "field": "what",
+      "text": "Wood is never straight and things never align perfectly; Alignment Leverage is about how to align things, many of which do not want to move, by applying leverage strategically.",
+      "source": {
+        "page": "Alignment Leverage",
+        "quote": "Wood is never straight, and things never align perfectly. Here we explore how to align things, many of which do not want to move, in which case we apply leverage strategically."
+      }
+    },
+    {
+      "field": "why",
+      "text": "If a build design is difficult to build with known tools, one can consider a redesign that is easier to build.",
+      "source": {
+        "page": "Tool Literacy 101",
+        "quote": "If a build design makes it difficult to build using known tools, one can consider a redesign which is easier to build."
+      }
+    },
+    {
+      "field": "why",
+      "text": "The golden pentad: before beginning any work, ask whether you can facilitate progress in this order of priority or ease: redesign or design something out, get a better tool, create a jig, mechanize it, or automate it.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "The golden pentad - before beginning any work, and with sufficient time ahead and planning - ask if you can facilitate progress in this order of priority or ease: redesign something or design something out, get a better tool, create a jig, mechanize it, or automate it."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Do not be deceived by simple looking tasks: even the most simple tasks can be done much more efficiently, or even avoided, by careful consideration of procedure.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "don’t be deceived by simple looking tasks. Even the most simple tasks can be done much more efficiently - or even avoided - by careful consideration of Procedure."
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "On one build, 2.5 inch 15 ga DA finishing nails did not go in fully and 30-50% had to be punched down with a hammer, which effectively doubled ceiling beadboard install time compared with 2 inch 15 ga DA finish nails.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Just witnessed that 2.5” 15 ga DA finishing nails don’t go in 100%, needed to punch down 30-50% of them with a hammer. This effectively doubled the ceiling beadboard install time over using a 2” 15 ga DA finish nail."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "If one is doing several workflows in one day, it may be more effective to bring a general function tool than too many specific tools, simply because of tool logistics.",
+      "source": {
+        "page": "Tool Literacy 101",
+        "quote": "if one is doing several workflows in one day, it may be more effective to bring a general function tool as opposed to too many of the specific tools simply because of tool logistics."
+      }
+    },
+    {
+      "field": "tools",
+      "text": "For a cross cut with the cordless circular saw, measure and mark the cut line with a speed square and set blade depth about 1/4 in. below the workpiece.",
+      "source": {
+        "page": "Tool Literacy 101",
+        "quote": "|Cordless Circular Saw - [[DeWalt DCS391B]]\n|Cross Cut\n|Measure and mark the cut line with a speed square. Set blade depth about 1/4 in. below the workpiece."
+      }
+    },
+    {
+      "field": "cuts",
+      "text": "For repeated identical cuts with the cordless circular saw, clamp a stop block at the required measurement, measure only once, and cut each workpiece against the stop.",
+      "source": {
+        "page": "Tool Literacy 101",
+        "quote": "|Cordless Circular Saw\n|Repeated Identical Cuts\n|Clamp a stop block at the required measurement. Measure only once, then cut each workpiece against the stop for consistent lengths."
+      }
+    },
+    {
+      "field": "why",
+      "text": "Tolerancing is called perhaps the most important and overlooked aspect of building, with significant impact on the speed of a task: a precise cut can take up to an order of magnitude longer than a rough cut.",
+      "source": {
+        "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+        "quote": "Tolerancing - this is perhaps the most important and overlooked aspect of building. Do you understand tolerancing requirements, which have significant impact on the speed of a task? A precise cut can take up to an order of magnitude longer than a rough cut."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "tools",
+      "kind": "gap",
+      "prompt": "The tool literacy steps we have are cordless circular saw cuts. Which other tools and operations belong in a first tool lesson?",
+      "about": [
+        8,
+        9
+      ]
+    },
+    {
+      "field": "what",
+      "kind": "gap",
+      "prompt": "Alignment Leverage says to apply leverage strategically to things that do not want to move. Can you walk through one example of how you do it?",
+      "about": [
+        2
+      ]
+    },
+    {
+      "field": "mistakes",
+      "kind": "confirm",
+      "prompt": "Is a 2 inch 15 ga DA finish nail the right one for ceiling beadboard, since the 2.5 inch nails did not seat?",
+      "why": "The note comes from a single build.",
+      "about": [
+        6
+      ],
+      "drop": "beadboard nail choice belongs to the beadboard module, not build technique"
+    },
+    {
+      "field": "why",
+      "kind": "confirm",
+      "prompt": "Is the order redesign, better tool, jig, mechanize, automate still how you teach it?",
+      "about": [
+        4
+      ]
+    }
+  ]
+}

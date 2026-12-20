@@ -1,0 +1,79 @@
+{
+ "key": "ICHL-043",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Materials Handling page links a slide on how to use straps for beadboard and heavy boxes.",
+   "source": {
+    "page": "Materials Handling",
+    "quote": "*How to use straps for beadboard and heavy boxes"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Unloading at site: park closest to the door with the space in front clear; for the second floor, stand a pile of sheets vertical on the truck bed rim, already at 6 feet, and lift from the terrace.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Unload at site - Park closest to door. Space in front must be clear. Second floor - stand up a pile of sheets vertical on truck bed rim, which is already at 6’. Lift from terrace."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Panel carrying options listed include a carrier, top-lift clamp, belt, panel cart, plywood dolly, furniture moving straps and a drywall jack.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Panel Carrying - carrier, top-lift clamp, belt, panel cart, string on 2 corners, self-made hook, 6.5x15 self-made carrier, forearm carrying straps (no wrists), plywood dolly, furniture moving straps, drywall jack."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The leg lifter is a furniture moving strap worn by one person with a hook on the bottom, so the panel is lifted with the legs and no hands.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Leg Lifter: furniture moving strap worn by 1 person, with hook on bottom, lift with legs lifts panel, no hands."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Move the pallet of 2x4x9 precut into the workshop next to the work table, by tractor and then precisely with a pallet jack.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Move pallet of 2x4x9 precut into the workshop next to work table, tractor then  precise with pallet jack"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Pallets slide from the work table via hoist, and modules go by overhead hoist to forks to the trailer, so there is zero lifting of modules during build and loading.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Slide pallets from work table via hoist\nParts\nLumber\nWork table\nOverhead hoist to forks to trailer\nHoist + Forks = Zero lifting of modules during build and loading"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Bulk materials are ideally delivered from store to site; a yard item cannot be pulled.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Bulk materials transport - ideally delivered from store to site. Yard item cannot be pulled. Fork + truck."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "tools",
+   "kind": "confirm",
+   "prompt": "Of the panel carrying methods listed (carrier, belt, dolly, drywall jack, furniture straps, leg lifter), which one do you actually use now?",
+   "why": "The deck lists them all with no verdict.",
+   "about": [
+    2,
+    3
+   ]
+  },
+  {
+   "field": "mistakes",
+   "kind": "gap",
+   "prompt": "How do you strap a heavy box or a beadboard sheet so it lifts safely, and what goes wrong if it is done badly?",
+   "why": "The wiki page links to a straps slide but no text describes the technique."
+  }
+ ]
+}

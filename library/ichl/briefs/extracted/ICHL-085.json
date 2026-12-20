@@ -1,0 +1,136 @@
+{
+  "key": "ICHL-085",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The window boxes page links the cheatsheet in Build 6.",
+      "source": {
+        "page": "Window Boxes",
+        "quote": "Cheatsheet [https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "best_source",
+      "text": "The window boxes page links the planting slides in Build 7.",
+      "source": {
+        "page": "Window Boxes",
+        "quote": "Planting - [https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "parts",
+      "text": "The bottom of the window boxes is 2 x 8 x 12' ground-contact pressure treated lumber.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "2 x 8 x 12' Ground Contact Green Pressure Treated Lumber\nBottom of window boxes"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The back is 2 x 10 x 12' ground-contact pressure treated lumber.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "2 x 10 x 12' Ground Contact Green Pressure Treated Lumber\nBack of window boxes"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The front and sides are 1 x 10 x 8' above-ground pressure treated board.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "1 x 10 x 8' Above Ground Green Pressure Treated Board\nFront and Sides of window boxes"
+      }
+    },
+    {
+      "field": "materials",
+      "text": "The window box lumber list pairs the boards with Australian Timber Oil in Jarrah Brown.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "WINDOW BOXES\n2 x 8 x 12' Ground Contact Green Pressure Treated Lumber\nBottom of window boxes\nAustralian Timber Oil - Jarrah Brown"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The window boxes are 12.5 gallon.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "12.5 gallon window boxes"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The window boxes calculation gives 1.2 cu ft per box, and 5 cu ft needed.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Window Boxes\nHowto\n\nDrill holes on bottom - [3] ½” holes in bottom\nFor light weight, add styrofoam at bottom\nLine with plastic to save planter; fabric to minimize silt flow; Fill with lightweight, coarse soil\nPlant sedum\n\nCalculations:\n1.2 cu ft/box - need 5 cu ft"
+      }
+    },
+    {
+      "field": "function",
+      "text": "Weight is about 10 lb per gallon; plan for 200 lb planter weight when full.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Weight about 10 lb per gallon. Plan for 200 lb planter weight when full"
+      }
+    },
+    {
+      "field": "joints",
+      "text": "The box is attached to the framing with deck screws for a 200 lb design load, then holes are caulked: 4 deck screws and 4 framing nails.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Attach window box to framing using deck screws for 200 lb design load. Caulk holes. 4 deck screws, 4 framing nails."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Locate the window box right above the bottom horizontal after dry fitting the trim assembly.",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Dry fit trim assembly, locate window box right above bottom horizontal"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Drill three 1/2 inch holes in the bottom.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Drill holes on bottom - [3] ½” holes in bottom"
+      }
+    },
+    {
+      "field": "variants",
+      "text": "A boxless design uses a coconut fiber liner, a maxi pad, then soil.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Boxless design: Insert coconut fiber liner, Insert a maxi pad, then soil"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "dimensions",
+      "kind": "conflict",
+      "prompt": "One slide says 12.5 gallon window boxes; the planting calculation gives 1.2 cu ft per box. Which volume should new boxes hold?",
+      "why": "Volume sets the box size and the 200 lb load.",
+      "about": [
+        6,
+        7
+      ],
+      "drop": "box capacity and soil to buy are different quantities"
+    },
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "What are the outside length, width and depth of one box?",
+      "why": "The lumber list gives board sizes but no box dimensions."
+    },
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "How many of each board does one box use?",
+      "why": "The parts list needs counts."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "key": "ICHL-052",
+ "statements": [
+  {
+   "field": "mistakes",
+   "text": "If you just dig to a common point, the second dig buries the first, so you have to finish by hand, effectively doubling build time.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "If you just dig to a common point, then the second dig buries the first so that you have to finish by hand, effectively doubling build time."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The answer offered is digging deeper: for example, if the trench needs to be 2 feet, dig 4 feet at the intersection.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Digging deeper? Yes! Example: If trench needs to be 2 feet, we can dig 4 feet at the intersection"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "The swell factor S of clay is 40%.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Swell factor = S =  of clay is 40%"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The deeper dig formula is L=(1+S)L'*D/D', where L is the intersection length, L' the engaged digger length and D' the additional depth.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "“Intersection” Length L\n Engaged Digger Length L’\nL=(1+S)L’*D/D’\nD’=additional depth"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Real case: with L' = 6 feet, D = 30 inches and D' = 18 inches (if max dig depth is 48 inches), L = 14 feet, so dig a 14 foot deeper section.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Real case:\nL’=6’, D=30”, D’=18” (if max dig depth is 48”)\nL=(1.4)*6’*30/18=14’\nIn other words, dig a 14’ deeper section"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Bottom line: D = 34 inches on the first pass from pole to house is a good depth to have a 3 inch margin of depth.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Botom line: D=34” first pass from pole to house.  is a good depth to have 3” margin of depth"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "The slides give a 14 foot deeper section for 48 inches max depth, and also a 32 foot one for a 34 inch pass. Which technique do we teach as the standard?",
+   "why": "A crew needs one number for the length of the deeper section.",
+   "drop": "32 foot figure in no statement; both are cases of one formula",
+   "about": [
+    4,
+    5
+   ]
+  },
+  {
+   "field": "tools",
+   "kind": "gap",
+   "prompt": "Does this technique assume a trencher or a backhoe, and what is the engaged digger length for each?",
+   "why": "The formula depends on the digger length, which the slides take as 6 feet."
+  }
+ ]
+}

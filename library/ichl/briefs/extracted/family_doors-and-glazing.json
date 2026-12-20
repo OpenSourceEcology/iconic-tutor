@@ -1,0 +1,53 @@
+{
+ "key": "family:doors-and-glazing",
+ "statements": [
+  {
+   "field": "joints",
+   "text": "With the door open, affix the top right hinge with one screw, using shims; check plumb, level and gaps, then close the door and shim the remaining 5 hinges.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "With door open, affix top right hinge with one screw. Use shims. \nCheck plumb, level, and gaps around frame\nClose door - shim remaining 5 hinges -"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Keep adding shims everywhere until all gaps are equal, then open the door, fasten it to the frame and add the second screw at the top.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Keep adding shims everywhere until all gaps are equal.\nOpen door - fasten it to frame - and add second screw at top"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The top hinge always gets 2 screws because the doors are heavy.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Always use 2 screws on the top hinge since doors are heavy."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A door materials and supplies list includes string, caulk and caulk gun, 4 flashing corners, Vycor for the base, Future Flash for a flex sill pan, shims, a 4 foot level and a stapler for string.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Materials and Supplies:\nString\nCaulk + caulk gun\n4 Flashing corners\nVycor for base\nFuture Flash for flex sill pan, ¾”\nShims\nLevel - 4’\nStapler for string"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Trim piece 2 is installed before piece 1 for tolerancing, so 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Install 2 before 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 - and thus you don’t need to shim 1 to the door frame. This is part of the Trim-for-Shim Doctrine."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "tools",
+   "kind": "gap",
+   "prompt": "How many people does it take to hang a door, and how long does it take?",
+   "why": "The sources give no crew size or time for any door in this family."
+  }
+ ]
+}

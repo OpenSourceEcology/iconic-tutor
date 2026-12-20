@@ -1,0 +1,96 @@
+{
+ "key": "ICHL-204",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "Vinyl must be no more than 0.5 inch from the center of the transition strip.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Plugged ones - vinyl ends farther from center of transition strip\nIf install rail, can replace with \nVinyl must be no more than  0.5” from center"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "With plugged strips, the vinyl ends farther from the center of the strip.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Plugged ones - vinyl ends farther from center of transition strip"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Transition molding needs 1/8 to 1/4 inch less LVP for a gap.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Transition molding needs ⅛”- ¼” less LVP for gap"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Multitrim is a transition with plug mounts that can adjust between two surface heights.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Multitrim. Transition with plug mounts, can adjust between 2 surface heights"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The transition strip color needed is spring birch; French oak is close.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Transition strip - need spring birch color. French oak is close"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The molding uses plugs, not a rail.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Molding uses plugs, not rail."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A note asks about the rail, which is called LVP molding track.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "what about the rail? It’s called LVP molding track."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "In the floor procedure, the 2 transition strips under the door are step 4, after the horizontal floor and the vertical pattern.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Measure bedroom 3 for boundary to kitchen and cut the double wall large aperture (Step 0)\nDo all the horizontal floor (1 & 2) then the vertical pattern (3). All the green is blasted over with the flooring\nDo the 2 transition strip under the door (4)"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A slide asks whether a transition strip goes at every door, noting that one large distributor says the only claims are on jobs with no transition at doors.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Transition strip at every door? Only claims are on jobs with no transition at doors - sez one large distributor."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "conflict",
+   "prompt": "One slide says the molding uses plugs, not a rail. Another calls the rail-style product LVP molding track. Which mounting do we build?",
+   "why": "The fastener and the strip height depend on it.",
+   "about": [
+    5,
+    6
+   ],
+   "drop": "the statements agree: the rail is named, the molding uses plugs"
+  },
+  {
+   "field": "neighbors",
+   "kind": "gap",
+   "prompt": "Which openings get a transition strip: every doorway, only between rooms of different floor, or none?",
+   "why": "The slides list options and give no rule."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "key": "ICHL-178",
+ "statements": [
+  {
+   "field": "best_source",
+   "drop": "quote is only a bare link label",
+   "text": "The wiki page links a French door cheatsheet and a French door troubleshooting slide in Build 7.",
+   "source": {
+    "page": "8 Exterior Doors",
+    "quote": "*French door cheatsheet"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The French door cheatsheet starts: prepare the aperture, and prepare the bottom ledge so the door sits level on the ground.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "French Door Cheatsheet\n\nPrepare aperture. Prepare bottom ledge so door sits level on the ground."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Make one jamb vertical using a laser level and a bubble level, fix the door frame to the house framing, then make the door plane using string and fix the other side of the frame.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Make one jamb vertical using a level\nLaser level vertical  (YZ plane)\nBubble level the XZ plane, and fix door frame to house framing.\nMake door plane - using string. FIx other side of door frame to house framing."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Plumb is checked with a laser level and bubble level on each side, and level with a bubble level on the horizontal ledge, shimming if not level.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Plumb - via leveling with laser level and bubble level. On each side.\nLevel - horizontal ledge using bubble level. Shim if not level."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The door structure is heavy and flexible and can warp out of plane.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "The door structure is heavy and flexible, it can warp easily out of plane."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "If the cross lines are identical in length, the door frame is square.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "If cross lines are identical in length, this verifies for square door frame - which should validate plumbness of door frame"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "If the door reveal is not lined up but the door is in plane, the hinges need shims.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Door reveal - if not lined up but door is in plane, then the hinges need shims"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The reveal will not line up if the hinges are not at the same height from the floor and the door frame verticals are not parallel, as with a slanted floor.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Reveal will not line up if hinges are not at the same height from the floor and door frame verticals are not parallel (case of ‘slanted floor)"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The solution is to square up the frame: the sides can move by adjusting hinge shims, and both sides must move, otherwise the mid door gap becomes uneven.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Solution: square up the frame! Assume bottom and top cannot tilt back down, but sides can move if we adjust hinge shims. Both sides must move, otherwise mid door gap will become uneven."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The threshold is screwed to aluminum underneath, with a weather strip that slips onto it, and the bolt receiver goes into the threshold.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Threshold is screwed down to aluminum underneath \nThreshold has a weather strip, slips onto threshold and aluminum threshold.\nBolt receiver goes into the threshold"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "The registry lists Exterior Doors twice, here and at ICHL-081. Is this one module referenced from two steps, or two separate modules?",
+   "why": "The two entries share the same wiki page and slides."
+  }
+ ]
+}

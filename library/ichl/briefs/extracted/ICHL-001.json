@@ -1,0 +1,72 @@
+{
+  "key": "ICHL-001",
+  "statements": [
+    {
+      "field": "what",
+      "text": "Iconic CAD includes fully automated site plan design; the inputs are lot or land dimensions and a floor plan extracted from the framing designer.",
+      "source": {
+        "page": "Iconic Site Plan",
+        "quote": "Iconic CAD includes fully automated site plan design. The inputs are lot or land dimensions, and a building floor plan is extracted from the framing designer."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The site plan part library covers floor plan, trees, driveway, sewer, water, power and internet lines.",
+      "source": {
+        "page": "Iconic Site Plan",
+        "quote": "Part Library Created: library contains floor plan, landscape trees, driveway, sewer line, water line, power line, internet line."
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "The house compiler for walls produces the floor plan file that feeds the site plan.",
+      "source": {
+        "page": "Iconic Site Plan",
+        "quote": "the house compiler for walls extracts a floor plan file, which is fed into this schema."
+      }
+    },
+    {
+      "field": "best_source",
+      "text": "The Seed Eco-Home 4 site plan slides are listed as a work doc for this module.",
+      "source": {
+        "page": "Iconic Site Plan",
+        "quote": "Seed Eco-Home 4 site plan"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "sequence",
+      "text": "Site plans are made with OSE's Site Plan Inkscape Icons template and overlaid on a digital image of the site, or a survey, to get property boundaries at proper scale.",
+      "source": {
+        "page": "Site Plan",
+        "quote": "#Use OSE's [[Site Plan Inkscape Icons]] template for generating site plans. These include trees, ponds, shrubs, plants, homes, roads, boundaries, utility poles, gas lines, architecture-style text, styling, title block, '''textures,''' etc.\n#Overlay on any digital image of the site, or survey, to get property boundaries at proper scale."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "On one site plan the meter base is 20 feet from the NE corner of the house, between the garage and the house proper.",
+      "source": {
+        "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+        "quote": "Meter base is 20’ from NE corner of house between garage and house proper"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "best_source",
+      "kind": "confirm",
+      "prompt": "The Site Plan page says to draw site plans in Inkscape from our icon template, and the Iconic page says site plan design is fully automated. Which should a newcomer follow now?",
+      "why": "Decides which source a newcomer follows.",
+      "about": [
+        4,
+        0
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "Which items does the building department actually require on a site plan for one of our houses?",
+      "why": "The page points to a list of artifacts but no list is given in the sources."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "key": "ICHL-050",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Marking wiki page lists Velcro attachment under Methods, with a link to a slide.",
+      "source": {
+        "page": "Marking",
+        "quote": "=Methods=\n*Velcro attachment - [https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y/edit?slide=id.g25fe67dbee7_0_12#slide=id.g25fe67dbee7_0_12]"
+      },
+      "drop": "link label only; says nothing about the work"
+    },
+    {
+      "field": "tools",
+      "text": "A note on the Marking page says to find a way to hold a marker with ready access, whether attached, in a pocket or otherwise.",
+      "source": {
+        "page": "Marking",
+        "quote": "Find a way to hold a marker with ready access, whether attached, pocket, etc."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Mark the interior sill plate and top plate; it helps locate everything and takes 2 hours once the blueprint is available.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Mark sill plate and top plate - interior. Helps locate everything. 2 hrs once blueprint available."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "The marking phase is when bottom and top plates and the remaining penetrations through the double wall floor are done.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "The marking phase is when bottom and top plates, and outstanding penetrations through the double wall floor are done"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "When installing panels in the house, mark all 46 joist locations on the vertical walls for nailing, as they will be hidden.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Installation in House:\nMove materials to 2nd floor - stand panels on bed of pickup\nMark all joist locations (46) on the vertical walls  for nailing  (as they will be hidden)"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "tools",
+      "kind": "gap",
+      "prompt": "Do we mark with a marker or a pencil?",
+      "why": "The Marking page leaves this open.",
+      "about": [
+        1
+      ]
+    },
+    {
+      "field": "tools",
+      "kind": "gap",
+      "prompt": "How do we hold a marker so it can be grabbed and put back in seconds, and does the Velcro attachment do that?",
+      "why": "The page lists this as a goal with no answer.",
+      "about": [
+        0,
+        1
+      ]
+    }
+  ]
+}

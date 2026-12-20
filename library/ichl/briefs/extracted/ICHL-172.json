@@ -1,0 +1,80 @@
+{
+  "key": "ICHL-172",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page points to the Build 6 deck slide for the interior window trim assembly.",
+      "source": {
+        "page": "Interior Window Trim",
+        "quote": "Interior window trim assembly"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "dimensions",
+      "text": "Window trim, floor 1: rip the jamb flush with the beadboard; the 1x4 MDF casing is labeled narrow side out on some pieces and narrow side up or down on others.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Window Trim - Floor 1 Module Map Rip Jamb flush with beadboard. 1 1x4 MDF 1x4 MDF Casing (narrow side out) Casing (narrow side out) 1x4 MDF Casing(narrow side up) 1x4 MDF Casing (narrow side up) Casing (narrow side down)"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Window trim, floor 2: rip the jamb flush with the beadboard; every 1x4 MDF casing is labeled narrow side out.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Window Trim - Floor 2 Module Map Rip Jamb flush with beadboard. 1 1x4 MDF 1x4 MDF Casing (narrow side out) Casing (narrow side out) 1x4 MDF Casing (narrow side out) 1x4 MDF Casing (narrow side out)"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Window and door side jambs (and the garage door) are 1 x 6 x 8 ft select pine boards, finished Minwax Special Walnut.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "1 x 6 x 8' Select Pine Board Window and door side jambs + garage door Minwax - Special Walnut"
+      }
+    },
+    {
+      "field": "best_source",
+      "text": "Some slides in the window trim section of Build 6 are marked as incorrect.",
+      "drop": "quote is on a corridor wall slide, not window trim",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Interior trim incorrect"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "The window trim slides show 1x4 MDF casing and a jamb ripped flush with the beadboard, and the side jambs are 1x6 select pine. Which stock goes on the head, the sill and the sides?",
+      "why": "The slides label stock sizes without naming the pieces.",
+      "about": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "variants",
+      "kind": "gap",
+      "prompt": "Casing is narrow side out on floor two but narrow side up or down in places on floor one. When does each apply?",
+      "why": "The two window trim slides differ in casing orientation.",
+      "about": [
+        1,
+        2
+      ]
+    },
+    {
+      "field": "best_source",
+      "kind": "confirm",
+      "prompt": "Several trim slides in the Build 6 deck say 'Interior trim incorrect'. Is the window trim assembly slide still right?",
+      "why": "The wiki points to this deck as the build doc.",
+      "drop": "its only statement was withdrawn",
+      "about": [
+        4
+      ]
+    }
+  ]
+}

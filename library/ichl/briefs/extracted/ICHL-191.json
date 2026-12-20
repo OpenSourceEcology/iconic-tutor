@@ -1,0 +1,91 @@
+{
+ "key": "ICHL-191",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page points to the Build 4 kitchen and bath slide.",
+   "drop": "bare link label; Build 4 not in the quote",
+   "source": {
+    "page": "Bathroom Sink Drain Finish",
+    "quote": "Kitchen and bath"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On the sinks slide, kitchen drains are 1.5 inch and bath sink drains are 1.25 inch.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Plumbing Assy 6: Sinks \n\nNotes:\nKitchen, Bath 1, Bath 2 are similar\nKitchen drains are 1.5”, bath are 1.25”"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "For the Bathroom 2 double sink, 33 inches of drain separation is required.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height\n33” drain separation required"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "The sink plumbing design requirement keeps flexibility so it can be built at rough-in, with total play of plus or minus 8 inches sideways and plus or minus 6 inches up and down.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Plumbing Assy 6: Sink Plumbing Design for Tolerancing\n\nDesign Requirement:\nKeeps max flexibility so it can be built at rough-in and allow 10” of play around a circle.\nPlay total: \n+/- 8” sideways \n+/-6” up and down"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A note says to oversize the bath sink to allow non-use of an AAV if the authority having jurisdiction allows.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Oversize bath sink to allow non-use of AAV if AHJ allows"
+   }
+  },
+  {
+   "field": "why",
+   "text": "To be safe, make accommodation for an AAV at the tub and 3 sinks, as there are risers at each because the utility channel is low.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "To be safe, make accommodation for AAV in tub + 3 sinks, as we have risers at each bc our utility channel is low"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "For the Bathroom 2 double sink, the height of the outlet is 8 inches, but will be more like 9 inches due to rise.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height\n33” drain separation required\nHeight of outlet is 8”, but that will be more like 9” due to rise"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Bathroom 2 double sink uses a street elbow to a double sanitary tee for minimum vertical height.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Plumbing Assy 6: Double Sink (Bathroom 2)\n \n\nNotes:\nMinimum stub comes out of wall\nStreet elbow to double sanitary tee for minimum vertical height"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "The Bathroom 2 double sink slide says 33 inches of drain separation is required. Is 33 inches the final number?",
+   "why": "The slide marks it critical but unverified.",
+   "about": [
+    2
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "Do we install an AAV on each bath sink, or leave it off and rely on the oversized sink? Who decides that?",
+   "why": "The slides leave the AAV question to the inspector.",
+   "about": [
+    4,
+    5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "key": "ICHL-164",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Edgers page links a work doc slide of edger example patterns and blocks.",
+   "source": {
+    "page": "Edgers",
+    "quote": "Edger example patterns and blocks"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Concrete goes 1 inch below the paver surface at a steep angle so grass can establish, in a little trench dug 2 to 3 inches below the paver; two 80 lb bags make 20 to 25 feet of edge.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Concrete 1” below paver surface at a steep angle so grass can establish. Dig a little trench 2-3” below paver. 2x 80 lb bags get 20-25’ of edge (10-12’ per bag)."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "One 60 lb bag of concrete makes 0.45 cu ft and 10 feet of edge.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "One 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "For the driveway and walkway the edger is installed after base correction, geotextile, base and the leveling course.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Driveway + Walkway\nFinish grade slope and curve\nBase correction\nGeotextile\nBase\nLeveling course\nEdger install"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Laying edger block is listed at 4 hours.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Lay edger block\n4 hr"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "One planning option lists doing all edging in a day of laying, carrying with a bobcat.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Do all edging - day to lay. Carry with bobcat."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The edger forms the boundary between the geogrid-filled driveway or walkway and the adjoining grass or skirt.",
+   "draft": true
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What is the edger actually made of: poured concrete strip, edger blocks, or pavers? What size is each block?",
+   "why": "The slides show a concrete strip and a block-laying task but never name the stock.",
+   "about": [
+    1,
+    4
+   ]
+  },
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "Are the edging and the skirt the same thing, or two separate modules?",
+   "why": "It decides where this module stops.",
+   "about": []
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "Is the edge still set 1 inch below the paver surface with a trench 2 to 3 inches below the paver?",
+   "why": "This comes from a planning slide and may have changed.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

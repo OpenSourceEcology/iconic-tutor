@@ -1,0 +1,38 @@
+{
+  "key": "ICHL-087",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The terrace finishing page links the terrace edge detail in SEH 4 Part 2.",
+      "source": {
+        "page": "Terrace Finishing",
+        "quote": "Terrace edge detail"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "parts",
+      "text": "In the terrace trim list, the ledge top is treated 1x10, totaling 65'3\".",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Terrace\n[1] LP 1x8 -16’ + 3’8-¾”\n[1] 1x2 treated 31-⅜” (treated) \n[1] ledge verticals - 1x8 treated  - 48” + 144”+ 104 +144 + 97+ 144 + 96 = 64’8”\n[1] ledge top - 1x10 treated- 48¾” + 144 + 105.5” + 144 + 100 + 96.75 + 144 = 65’3”"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The base is treated 1x4, totaling 42'4-1/2\".",
+      "source": {
+        "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+        "quote": "Base 1x4 treated- 40.75+144+89.5+144+90.25=508.5”= 42’4-½”"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "what",
+      "kind": "gap",
+      "prompt": "What are the finish layers on the terrace surface, and how is the terrace edge finished off?",
+      "why": "The sources list edge trim only."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "ICHL-066",
+ "statements": [
+  {
+   "field": "sequence",
+   "text": "To get accurate corners, use diagonals: start with a line between 2 points and draw an arc with a cross line; the right angle length intersects in only 1 point, and that is the corner.",
+   "source": {
+    "deck": "1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "quote": "To get accurate corners, use diagonals. Start with a line between 2 points.\nDraw arc with cross line\nRight angle length will intersect in only 1 point. \nThat is the corner"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Once at step 11, verify the long diagonal at 9; once at step 15, verify the garage and main house diagonals; correct mistakes by redoing the steps from step 3.",
+   "source": {
+    "deck": "1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "quote": "Numbers correspond to build process sequence\nOnce we are at [11], verify long diagonal at [9]\nOnce we are at [15], verify garage and main house diagonals.\nCorrect mistakes by redoing steps starting at [3]"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The plan sets a corner stake at 64 feet 4 inches and measures a 20 foot 4 inch sweep hung at point 4.",
+   "source": {
+    "deck": "1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "quote": "Corner stake at 64’4”\nMeasure 20’4” sweep hung at [4]"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A superstring is a string 12 inches outside the foundation on a rebar stake, and the corner stake sits at the outside of the insulation.",
+   "source": {
+    "deck": "1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "quote": "Superstring = “string 12 inches  outside foundation” on rebar stake. Start in constrained location on back of house\nCorner stake at outside location of insulation"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In the Foundation + Floor review, staking declares corners 1 and 2, then finds corner 3 by the Pythagorean theorem, 41 feet 2.2 inches, at the intersection of arcs; the review asks to make that diagonal prominent in the cheatsheet.",
+   "source": {
+    "deck": "1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "quote": "Foundation + Floor Review\n3”-1.5”\n2:15 for 7 walls, 19 min each\nMake diagonal prominent in cheatsheet - 41’2.2”\nAlmost had it in 45 minutes.\n36 minutes\n\n1\n2\n3\n1. Measure floor modules to verify\n2. Stake site - \n\tDeclare 1 and 2\n\tPythagorean theorem for 3 - 41.18’ = 41’ 2.2”\n\tIntersection of arcs is the 3rd corner"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Before laying 1st story walls, measure that corners are within 1/2 inch of 16 and 32 feet, the cross within 1/2 inch of 35 feet 9.3 inches, and foundation height within 1/2 inch of 9 feet.",
+   "source": {
+    "deck": "1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE",
+    "quote": "1st Story Walls Procedure\nTo lay walls:\nmeasure that corners are within ½” of 16’ and 32’ and cross is within ½” of 35’9.3”and foundation height is within ½” of 9’."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "The foundation plan says to verify the long, garage and main house diagonals. What diagonal tolerance do we accept?",
+   "why": "That plan gives the diagonal checks but no tolerance.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

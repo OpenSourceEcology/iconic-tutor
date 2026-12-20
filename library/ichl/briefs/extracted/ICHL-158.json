@@ -1,0 +1,103 @@
+{
+ "key": "ICHL-158",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "Under Build Doc folder, the Hardscape page links a slide deck for block and materials and designs.",
+   "source": {
+    "page": "23 Hardscape",
+    "quote": "=Build Doc folder=\n*Block and materials and designs - [https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y/edit?slide=id.g23a06491a9a_0_57"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A slide lists driveway to garage, driveway to road and driveway to skirt interfaces.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Driveway to garage interface\nDriveway to road interface\nDriveway to skirt interface"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A slide lists walkway to porch and walkway to driveway interfaces.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Walkway to porch interface\nWalkway to driveway interface"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "One planning option lists a day of all grading with a bobcat, a day correcting the base, and a bulk gravel moving day to do the base for everything, including the retaining wall.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Or:\nAll grading - day with bobcat\nCorrect the base - day inc moving with bobcat \nDo base for everything inc. retaining wall - bulk gravel moving day"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The stabilized subgrade hardscaping detail goes: grade, tamp soil, then correct the base with 1-2 inches of gravel.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Detail of Stabilized Subgrade Hardscaping\n\n1\nGrade\n\n2\nTamp soil\n\n3\nCorrect the base - 1-2” of gravel."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "One layer callout lists a 2-3/8 inch paver, 4 inches of 2 inch minus base, and a 1.5 inch base correction.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "2-⅜” paver\n4” of base - 2” minus\nBase Correction - 1.5”"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Another detail labels a 0.5 inch base correction as the key layer.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "0.5” base correction - key layer"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Base correction gravel for 1200 sf at 1 inch is 100 cubic feet.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "1200 sf /12=100 cubic feet - base correction gravel at 1”"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Under Practice, the gravel calculations list 11 + 9 tons of 1 inch clean on trailer, 19 tons of 3/8 inch clean and 20 tons of 3 inch road base.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Practice: \n11 + 9 tons of 1” clean on trailer\n19 ton ⅜” clean\n20 ton 3” road base"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Compact and smooth is, once again, the hard part.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Compact and Smooth: once again the hard part."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The stabilized subgrade detail corrects the base with 1 to 2 inches of gravel, but another detail labels a 0.5 inch base correction as the key layer. Is the thinner layer for a different case, or which thickness should new work use?",
+   "why": "The gravel quantity and the final surface height depend on it.",
+   "about": [
+    4,
+    6
+   ]
+  },
+  {
+   "field": "best_source",
+   "kind": "gap",
+   "prompt": "Is there any CAD or drawing for the hardscape, or only the slides?",
+   "why": "The page lists no drawings."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "key": "ICHL-080",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The 7 Housewrap + Envelope Tape page lists a House wrap slide in its build doc folder.",
+   "source": {
+    "page": "7 Housewrap + Envelope Tape",
+    "quote": "=Build Doc folder=\n*House wrap [https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg/edit?slide=id.g200ba3a1157_0_31#slide=id.g200ba3a1157_0_31]"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "House wrap is started at a corner and run to the left.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "House Wrap\nFor house wrap at 11-12 feet off the ground, put a stake in the hole with friction fit to raise roll 1-2 feet off the ground.\nStart at corner and go left"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "After the OSB is on, its seams are taped; the next listed step installs the house wrap with a cap nailer.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Post-OSB - tape seams. Always a good idea.\nPost-OSB - install house wrap using cap nailer."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A proposed rooftop workflow seam tapes everything, then puts on house wrap, then insulation and EPDM.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Proposed Rooftop Workflow\nWork Flow Considerations\nNail off  everything. \nSeam tape everything.\nNail off  top 2 feet from roof. Put on House Wrap\nPut on insulation and EPDM"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "At window fins, house wrap is cut out and butyl tape covers the screw holes at the tops and sides.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Cut out housewrap, butyl tape over screw holes on window fins  at tops and sides."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "In the window flashing theory, the bottom house wrap sends water away from the j-channel.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "FLashing theory:\nBottom housewrap sends away water from the j-chan\nBottom flap"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "Which house wrap and which tape do we buy, and what lap and tape pattern do you use at seams, corners and openings?",
+   "why": "The sources name no product, lap width or tape pattern."
+  },
+  {
+   "field": "joints",
+   "kind": "confirm",
+   "prompt": "Is the Seed Eco-Home 4 window detail still current: house wrap cut out, butyl tape over the fin screw holes, and the bottom house wrap shedding water off the j-channel?",
+   "why": "It comes from the SEH 4 Build Doc.",
+   "about": [
+    4,
+    5
+   ]
+  }
+ ]
+}

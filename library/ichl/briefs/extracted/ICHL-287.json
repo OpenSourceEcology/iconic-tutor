@@ -1,0 +1,57 @@
+{
+ "key": "ICHL-287",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "Top band is 1x10 with 8 inch blocking.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Blocking for top band is 8”, band is 1x10"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The PV procedure hoists the 1x12 trim band and 2x6 roof edge near their mounting positions around the perimeter.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "PV Procedure\n\nHoisting. Set up hoist in middle of house (away from break in top trim band). Hoist the 1x12 trim band and 2x6 roof edge near their mounting positions around perimeter."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "When installing the top band, the top edge on the back should be even with the runners, and the bottom edge right above the termination bar, which is on top of the drip cap.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Top Band Install. Install trim band, except at hoist location as we are still hoisting PV panels. Top edge on back should be even with runners, bottom edge should be right above termination bar which is on top of the  drip cap."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "When the last PV panel is installed, the last trim band is installed and given its 2nd coat of paint.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Top Band Finish. When last PV panel is installed  - install last trim band and 2nd coat of paint."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The band-EPDM junction is EPDM-caulked on the sides and back, because the trim band punctured the EPDM.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Caulk 2. EPDM caulk the band-EPDM junction on sides and back. Because we punctured the EPDM with the trim band."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "One slide says the top band is a 1x10 over 8 inch blocking; the PV procedure hoists a 1x12 trim band. Which should new builds use?",
+   "why": "One deck says 1x10; the PV hoisting step says 1x12.",
+   "about": [
+    0,
+    1
+   ]
+  }
+ ]
+}

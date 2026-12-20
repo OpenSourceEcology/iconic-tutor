@@ -1,0 +1,90 @@
+{
+ "key": "ICHL-138",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page links a 2nd floor bath drain slide and says the design was modified slightly from it.",
+   "source": {
+    "page": "Second Floor Bath Tub Drain",
+    "quote": "*2nd floor bath drain - [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g251b8087080_0_113#slide=id.g251b8087080_0_113]\n*Design was modified slightly from this."
+   }
+  },
+  {
+   "field": "why",
+   "text": "The goal of the modified design is to use solid fittings, as code requires solid PVC when the drain is concealed.",
+   "source": {
+    "page": "Second Floor Bath Tub Drain",
+    "quote": "Design was modified slightly from this. Goal is to use solid fittings as code requires solid pvc when drain is concealed"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Most drains are 2 inch, but tub drains are 1.5 inch.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Most drains are 2” except for 1.5” tub drains"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The Floor 2 shower slide's instructions start with drilling a 4 inch hole through the floor for the PVC elbow.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "11. Floor 2 shower\n11\nVerify fit to Tub Drain Kit when shopping\nWasher goes on top of tub\n\nInstructions:\nDrill 4” hole thru floor for PVC elbow"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "All of the PVC is glued, with the elbow going straight down.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "PVC glue all, with elbow going straight down"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "After gluing, the instructions say to insert 2 slip joints and attach to the tub.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "PVC glue all, with elbow going straight down\nInsert 2 slip joints\nAttach to tub"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The drain washer goes on top of the tub and the overflow gasket goes outside the tub.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Drain Washer goes on top of tub\nOverflow gasket goes outside of tub"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The slide is marked reference only, not as built, and lists 3.56 by 3.56 inch and 5.8 by 5.8 inch with the note not future builds.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Reference only, not as built. \n3.56”x3.56”\n5.8”x5.8”\nnot future builds"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "confirm",
+   "prompt": "The tub drain slide is marked reference only, not as built, and the wiki says the design was modified to use solid fittings. Is the solid-fitting design the one we build now?",
+   "why": "The slide's assembly may not match the current fittings.",
+   "about": [
+    1,
+    7
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "The tub drain slide lists 3.56 inch and 5.8 inch squares marked not future builds. What cutout size does the current tub drain need?",
+   "why": "No current kit or cutout is named.",
+   "about": [
+    7
+   ]
+  }
+ ]
+}

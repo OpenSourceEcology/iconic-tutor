@@ -1,0 +1,107 @@
+{
+ "key": "ICHL-135",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The first floor tub drain page says the drain goes into concrete unless the floor is framed, and that in concrete a framed cutout must be made.",
+   "source": {
+    "page": "First Floor Bath Tub Drain",
+    "quote": "Goes into concrete, unless floor is framed. In concrete, a framed cutout must be made."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Floor 2 shower instructions: drill a 4 inch hole through the floor for the PVC elbow, PVC glue all with the elbow going straight down, insert 2 slip joints, attach to the tub.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "11. Floor 2 shower\n11\nVerify fit to Tub Drain Kit when shopping\nWasher goes on top of tub\n\nInstructions:\nDrill 4” hole thru floor for PVC elbow\nPVC glue all, with elbow going straight down\nInsert 2 slip joints\nAttach to tub"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The drain washer goes on top of the tub and the overflow gasket goes outside the tub.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Drain Washer goes on top of tub\nOverflow gasket goes outside of tub"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On the tub overflow and supply lines slide, the overflow is 13.5 inches up.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Tub Overflow and Supply Lines\n\n\nOverflow is 13.5” up."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Shower overflow height: the cutout already present in the tub-shower is about 15.5 inches above the floor.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Shower Overflow height: cutout already present in tub-shower, about 15.5” above floor"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Another shower kit tolerancing slide gives height 19 for the overflow and about 19 inches for the rim.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Shower Kit Tolerancing\nBasics: \nHeight - 19 for overflow\nAbout 19” for rim"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In the tub-shower, the drain is 4 inches above the floor, about 8 inches back from the envelope of the tub.",
+   "source": {
+    "deck": "1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "quote": "Shower Overflow height: cutout already present in tub-shower, about 15.5” above floor\nDrain is 4” above floor, about 8” back from envelope of tub"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The linked design was modified slightly; the goal is to use solid fittings, as code requires solid PVC when the drain is concealed.",
+   "source": {
+    "page": "Second Floor Bath Tub Drain",
+    "quote": "Design was modified slightly from this. Goal is to use solid fittings as code requires solid pvc when drain is concealed"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "As a fix for a busted bottom gasket, thread tape between the drain shoe and strainer (tub basket) seals leaks from the top even if the shoe gasket leaks.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Solution for a busted bottom gasket: \nTop gasket is tight\nThread tape between shoe and strainer (‘tub basket’)\nThis has the effect of sealing leaks from the top, even if there are leaks at the shoe gasket"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The floor 2 shower slide is marked reference only, not as built, and not for future builds.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "11. Floor 2 shower\n11\nVerify fit to Tub Drain Kit when shopping\nWasher goes on top of tub\n\nInstructions:\nDrill 4” hole thru floor for PVC elbow\nPVC glue all, with elbow going straight down\nInsert 2 slip joints\nAttach to tub\nDrain Washer goes on top of tub\nOverflow gasket goes outside of tub\nReference only, not as built. \n3.56”x3.56”\n5.8”x5.8”\nnot future builds"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The slides give the overflow as 13.5 inches up, about 15.5 inches above the floor, and 19. Which is right, or are they measured from different points?",
+   "why": "The overflow height sets where the drain kit and the access cutout sit.",
+   "about": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "confirm",
+   "prompt": "The floor 2 shower drain slide is marked reference only, not as built, and not for future builds. What drain do we build now instead?",
+   "why": "The older slide may be outdated.",
+   "about": [
+    9
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "key": "ICHL-035",
+ "statements": [
+  {
+   "field": "what",
+   "text": "A clear revenue model must arise from CEB walls, but they are much harder to execute than stick frame.",
+   "source": {
+    "page": "CEB Walls",
+    "quote": "A clear revenue model must arise from CEB walls, but is much harder to execute than stick frame."
+   }
+  },
+  {
+   "field": "variants",
+   "text": "An immediate solution could be OSB-face superinsulated panels with CEB outside, drywall inside, and metal or PV cladding.",
+   "source": {
+    "page": "CEB Walls",
+    "quote": "An immediate solution can be OSB-face superinsulated panels - CEB outside, drywall inside, and metal or PV cladding."
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Readiness for rapid build could come from lath panels with a CEB exterior and metal cladding that hides the brick.",
+   "source": {
+    "page": "CEB Walls",
+    "quote": "Technical readiness for rapid build can come from lath panels with CEB exterior and metal cladding for completely modern look that hides the brick."
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "Details are still needed for double walls and straw panels.",
+   "source": {
+    "page": "CEB Walls",
+    "quote": "Details need to be generated for double walls and straw panels."
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "Lath and house wrap may suffice for lightweight panels.",
+   "source": {
+    "page": "CEB Walls",
+    "quote": "Lath and house wrap may suffice for lightweight panels."
+   }
+  },
+  {
+   "field": "function",
+   "text": "PV cladding is an option that protects the CEB.",
+   "source": {
+    "page": "CEB Walls",
+    "quote": "PV cladding can be an interesting option, which protects the CEB."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "gap",
+   "prompt": "Which CEB wall do we document first: the OSB-face superinsulated panel, or the lath panel with a CEB exterior?",
+   "why": "The page offers both and picks neither.",
+   "about": [
+    1,
+    2
+   ]
+  },
+  {
+   "field": "undecided",
+   "kind": "gap",
+   "prompt": "What wall thickness and insulation does the CEB wall need, and how does it tie to the roof and floor?",
+   "why": "The page gives no dimensions or connection details.",
+   "about": [
+    3
+   ]
+  }
+ ]
+}

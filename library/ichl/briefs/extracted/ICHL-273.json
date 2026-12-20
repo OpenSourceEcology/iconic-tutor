@@ -1,0 +1,53 @@
+{
+ "key": "ICHL-273",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "Assume the siding bottom will be 1/4 inch below the starter strip.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Starter strip. Assume siding bottom will be ¼” below starter strip."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Assuming the siding bottom is 1/4 inch below the starter strip, the starter strip bottom is 1/4 inch above the corner trim.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Starter strip. Assume siding bottom will be ¼” below starter strip. \nThat means starter strip bottom is ¼” above corner trim."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "With the starter strip integrated with the exterior wall modules, the foundation level must be within plus or minus 1/8 inch, obtainable by sill plate grinding.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Starter Strip integrated with exterior wall modules\nRequires +/- ⅛” on the foundation level. Obtainable via sill plate grinding to get it exactly to +/1 1/8” and flow is perfect"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Use a string line for the starter strip, then mount the first row of vinyl.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Use string line for starter strip. Mount first row of vinyl"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Lineal, a wider J-channel (such as 3.5 inches like the trim), can be used as starter strip when shifting in height.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "Lineal - is wider J-channel. Such as 3.5” like our trim. $1/ft at Menards.\nCan use as starter strip when you are shifting in height."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What starter strip product, length and fastener do we use?",
+   "why": "The slides give positions and tolerances but no part or fastener for the strip."
+  }
+ ]
+}

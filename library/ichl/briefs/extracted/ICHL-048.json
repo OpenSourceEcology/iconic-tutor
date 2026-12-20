@@ -1,0 +1,33 @@
+{
+ "key": "ICHL-048",
+ "statements": [
+  {
+   "field": "boundary",
+   "text": "In the part list, hinges are listed under cabinet hardware, with knobs, pulls, slides, catches and shelf pins.",
+   "source": {
+    "page": "Master Part List",
+    "quote": "'''Cabinet hardware:''' knobs, pulls, hinges, slides, catches, shelf pins."
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "The part list's door hardware line also lists hinges.",
+   "source": {
+    "page": "Master Part List",
+    "quote": "'''Door hardware:''' hinges, knobs, levers, deadbolts, handlesets, closers, kick plates, viewers, knockers."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "boundary",
+   "kind": "gap",
+   "prompt": "Hinges are listed under both cabinet hardware and door hardware. Do cabinet hinges get their own entry, or share one hinge entry with door hinges?",
+   "why": "It decides whether the hinge registry splits by use.",
+   "about": [
+    0,
+    1
+   ]
+  }
+ ]
+}

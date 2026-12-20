@@ -1,0 +1,37 @@
+{
+ "key": "family:appliances-and-water-heaters",
+ "statements": [
+  {
+   "field": "joints",
+   "text": "Hardwiring can be done with plastic boxes if NM cable is used; this is rare, as hardwiring is often in metallic cable, which needs a metal box for ground.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Hardwiring can be done with plastic boxes if NM cable is used. This is rare, as hardwiring is often in metallic cable, which needs metal box for ground."
+   }
+  },
+  {
+   "field": "why",
+   "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Why aren’t plastic wall boxes used for hardwired devices?\nBecause of coordination issues. Metal is extra work, and they don’t make plastic covers with knockouts."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In practice, blocking for water heater 2 makes it difficult to insert boxes there, so surface mount is preferred for the 2 heaters.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "However, in practice blocking for water heater 2 makes it difficult to insert boxes there - surface mount is thus preferred for 2 heaters."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parameters",
+   "kind": "gap",
+   "prompt": "For every purchased appliance, do we build to one named model, or must the opening and connections work for any model of that size?",
+   "why": "The cutouts, box positions and shelf heights are all set from specific machines."
+  }
+ ]
+}

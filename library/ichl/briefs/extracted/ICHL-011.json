@@ -1,0 +1,13 @@
+{"key":"ICHL-011",
+"statements":[
+{"field":"best_source","text":"Build 5 has a slide, Water Tap to Meter - Copper, on underground copper pipe and meter setter installation.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Water Tap to Meter - Copper\n\nCan I use ⅞” copper? It is ¾”! ⅞” is OD.  Attractive at $6/ft\nK, L, M - k is heaviest by wall thickness. K is ASTM B88 - see sizes. ASTM B280 is refrigeration coil.\nCopper plumbing underground\nCompression\nFlare\nPack\nMeter Setter installation:"}},
+{"field":"materials","text":"The Water + Sewer Hookup diagram labels the meter pit with 3/4 inch type K copper.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Water + Sewer Hookup\n\nMeter Pit\n¾” type k copper"}},
+{"field":"dimensions","text":"The slide answers its own question: 7/8 inch copper is 3/4 inch pipe, because 7/8 inch is the outside diameter.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Can I use ⅞” copper? It is ¾”! ⅞” is OD."}},
+{"field":"dimensions","text":"The dig procedure says to dig a 4 by 4 foot water pit, offset to the side.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Dig 4’x4’ water pit, offset to the side"}},
+{"field":"neighbors","text":"The Water + Sewer Hookup diagram labels a 1 inch water line to the meter pit.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"1” Water Line\nTo meter pit\n3’+ 24’\n8’\n29’\nHouse\nGarage\n1003 Sycamore\n1005 Sycamore\nWater + Sewer Hookup"}},
+{"field":"tools","text":"The dig time list gives 30 minutes to dig the water pit.","source":{"deck":"1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4","quote":"Dig water pit - 30 min"}}
+],
+"questions":[
+{"field":"dimensions","kind":"confirm","prompt":"The hookup diagram labels the meter pit with 3/4 inch type K copper and the water line to the pit as 1 inch. Which size is each run, tap to meter and meter to house?","why":"Pipe sizes set the fittings and the bill of materials.","about":[1,4]},
+{"field":"neighbors","kind":"gap","prompt":"Which way does the meter have to face in the pit, and how much room does it need around it for reading and service?"}
+]}

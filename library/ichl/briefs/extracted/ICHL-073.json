@@ -1,0 +1,101 @@
+{
+ "key": "ICHL-073",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "A gutter schema prompt gives the downspout a 7.3 inch wide hole, with a PVC coupler of 7.3 inch OD, 6.6 inch ID and 6 inches long as the gutter drop.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "For the downspout, we have a hole 7.3” wide, with a pvc coupler of 7.3” OD and 6.6” ID and 6” long as the gutter drop."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Gutter Downspout schema slide labels an 8 inch hole and a 6.5 inch hole, both jigsawed, beside the 9.25 inch (2x10 lumber) gutter.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Gutter Downspout - Schema\n2 pathways - one is to ground drain connected to a pond\n\ngutter\ngutter\n9.25”\n(2x10 lumber)\n8” hole \n(jigsawed)\n6.5” hole \n(jigsawed)"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The downspout has two pathways, one of them a ground drain connected to a pond.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "2 pathways - one is to ground drain connected to a pond"
+   }
+  },
+  {
+   "field": "function",
+   "text": "A 6 inch pipe is acceptable: it gives 200 gpm flow rate, 1.9 inches/hr capacity vs 2.3 inches/hr if not occluded, capacity from a 10000 sf roof.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "6” pipe\n\nAcceptable - gives 200 gpm flow rate. 1.9”/hr capacity vs 2.3”/hr if not occluded -capacity from 10000 sf roof."
+   }
+  },
+  {
+   "field": "function",
+   "text": "Asked how many gallons per minute a perfectly flat gutter 5.5 inches tall and 6.25 inches wide, 160 feet long with a 6 inch drain hole in the middle, could collect without overflowing, the slide answers 300 GPM.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "If I have a gutter with dimensions of 5.5 inches tall and 6.25 inches wide, and assuming this gutter is perfectly flat, how many gallons per minute could this gutter collect without overflowing if the gutter is 160 feet and there is a 6-inch diameter drain hole in the middle? \n300 GPM"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The gutter drop is made of 3 pieces that are not glued.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Gutter drop is 3 pieces; not glued"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A materials list for vinyl gutter includes 2 10 ft sticks of u-style vinyl gutter, 1 joint connector, 1 drop outlet, 2 end caps, a downspout, a downspout holder, an outlet and PVC cement.",
+   "source": {
+    "deck": "1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "quote": "So we'll also need (2) 10 ft sticks of u-style vinyl gutter + 1 joint connector + 1 drop outlet + 2 end caps + downspout + downspout holder + outlet + PVC cement"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The trellis is cut out for the gutter, and the trellis module should have the cutout already.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Cut out trellis for gutter (trellis module should have cutout already)"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "A gutter schema prompt cuts a 7.3 inch hole for a PVC coupler, while the downspout schema slide labels 8 inch and 6.5 inch jigsawed holes. Which hole should new gutters use?",
+   "why": "The cut and the coupler fit depend on it.",
+   "about": [
+    0,
+    1
+   ]
+  },
+  {
+   "field": "function",
+   "kind": "conflict",
+   "prompt": "One slide accepts about 200 gpm from a 6 inch pipe, and a chat answer says 300 GPM for a 6 inch drain. Which flow rate do we design to?",
+   "why": "It sets how many outlets a 160 foot gutter needs.",
+   "about": [
+    3,
+    4
+   ],
+   "drop": "pipe flow and gutter capacity measure different things"
+  },
+  {
+   "field": "variants",
+   "kind": "gap",
+   "prompt": "The downspout has two pathways and only the ground drain to a pond is named. Where does the other one go?",
+   "why": "Defines where the downspout stops.",
+   "about": [
+    2
+   ]
+  }
+ ]
+}

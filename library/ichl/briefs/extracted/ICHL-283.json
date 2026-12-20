@@ -1,0 +1,88 @@
+{
+ "key": "ICHL-283",
+ "statements": [
+  {
+   "field": "parts",
+   "text": "The garage gutter install detail labels 45 mil EPDM.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Garage Gutter Install OSB Trim U-Snap Gutter\n45 mil EPDM\ncarpet"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Drip cap installation procedure: roll out the EPDM with at least 5 inches of front overhang, to be trimmed later, and 10.5 inches on the sides and back.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Drip Cap Installation Procedure 1 Roll out EPDM, with at least 5” overhang on the front, to be trimmed later. It must be 10.5” on the sides and back."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A build order with drip edge: roll out the EPDM with at least 6 inches of front overhang, to be trimmed later, then install the front drip edge on a string line 4 inches from the roof.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Build Order Roll out EPDM, with at least 6” overhang on the front, to be trimmed later. Install drip edge on the front, using a string line 4” from the roof."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Front overhang is 5 inches plus; sides and back are 5 plus 5.5, or 10.5 inches, due to the 5.5 inch slope of the roof.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "5”+ front 5”+5.5” on the sides and back= 10.5”  - due to 5.5” slope of roof"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Mount the mounts 1/2 inch above the EPDM, for moisture mitigation and so as not to puncture the EPDM.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Mount the mounts ½” above the EPDM for moisture mitigation and not to puncture EPDM"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "EPDM washers are used on PV screws.",
+   "drop": "a washer on PV mounting screws, not the membrane; quote too bare",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Use EPDM washer"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "EPDM goes 1 inch into the gutter.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "EPDM goes in 1” into gutter"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Proposed rooftop workflow: nail off everything, seam tape everything, nail off the top 2 feet from the roof, put on house wrap, then put on insulation and EPDM.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Proposed Rooftop Workflow Work Flow Considerations Nail off everything. Seam tape everything. Nail off top 2 feet from roof. Put on House Wrap Put on insulation and EPDM"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The drip cap procedure rolls out the EPDM with at least 5 inches of front overhang; the build order with drip edge says at least 6. Which should new work follow?",
+   "why": "The two versions use different edge hardware.",
+   "about": [
+    1,
+    2
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "If the EPDM field needs a seam, how wide is the lap and what tape joins it?",
+   "why": "No statement covers field seams."
+  }
+ ]
+}

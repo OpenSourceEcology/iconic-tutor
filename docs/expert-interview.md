@@ -42,3 +42,20 @@ Many modules share most of their facts. A family brief, such as light-frame pane
 ## When a brief is ready
 
 A brief is ready for contributors when the eight first-priority facts are settled: what it is, where it starts and stops, the best source, the versions we build, the pieces, the dimensions that matter, what fastens to what, and the build order. No first-priority conflict between sources may be open. Settled means sourced, said by a reviewer, or a draft a reviewer has confirmed. The remaining fields can be filled while contributors work.
+
+## Where the sourced statements came from
+
+In December 2026 the wiki pages and build decks linked from the module registry were read once, and the facts found were written to `library/ichl/briefs/extracted/`, one file per module or family. Each statement there names its source and the exact quote it rests on. A second reader then compared every statement with its quote and withdrew or corrected those that said more than the quote did. A withdrawn row stays in its file with a `drop` note saying why.
+
+The briefs in `library/ichl/briefs/` are built from those files:
+
+```
+python3 scripts/brief_corpus.py fetch      # read the source text into reports/brief-corpus
+python3 scripts/brief_prefill.py apply library/ichl/briefs/extracted/*.json
+```
+
+`apply` accepts a statement only if its quote is found word for word in the source text and the statement gives no number the quote lacks.
+
+Two independent checks of random samples measured the result. Before the second reading, 78 of 120 statements were fully supported by their quote and 10 said more than it or misread it. After it, 110 of 120 were fully supported, 2 said more than their quote and none misread it; the 10 named in that check were then withdrawn. Of 40 sampled questions where sources differ, 30 were fit to ask after the second reading and 9 were not; those 9 were withdrawn, so expect about one in five of the rest to need "set aside". Treat a sourced statement as a quotation with a summary, and read the quote when it matters.
+
+Only briefs nobody has answered yet should be rebuilt this way. Once an expert has answered, the workshop keeps its own copy of that brief.

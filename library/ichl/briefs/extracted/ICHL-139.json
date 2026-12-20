@@ -1,0 +1,96 @@
+{
+ "key": "ICHL-139",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "Under Work Docs, the First Floor Bath Tub Drain page links a slide for the first floor tub drain.",
+   "source": {
+    "page": "First Floor Bath Tub Drain",
+    "quote": "=Work Docs=\n*First floor tub drain [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g251b8087080_0_191"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The first floor tub drain goes into concrete unless the floor is framed.",
+   "source": {
+    "page": "First Floor Bath Tub Drain",
+    "quote": "Goes into concrete, unless floor is framed."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "When the drain goes into concrete, a framed cutout must be made.",
+   "source": {
+    "page": "First Floor Bath Tub Drain",
+    "quote": "In concrete, a framed cutout must be made."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The instructions for Plumbing Assembly 1, Shower 1, start with cleaning out the drain pit and exposing the toilet flange.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Plumbing Assy 1: Shower 1 \n\nInstructions:\nClean out drain pit, and expose toilet flange"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Dry fit four components, then cut the 1.5 inch vertical pipe to the main drain at the correct height.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Dry  fit 4 components. Cut the 1.5” vertical pipe to main drain at the correct height."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The drain is secured with a gasket on top of the tub, screwed in with pliers from the top of the tub.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Secure drain, with gasket on top of tub, screwing in with pliers from top of tub"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The overflow and its cap are secured with 2 screws.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Secure overflow and its cap, with the 2 screws"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The slide, marked concept only and simplified by 2 parts, says to break out the toilet flange first, and gives 23 inches right and 19 inches back from the main drain.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Concept only\nSimplified by 2 parts\nBreak out the toilet frange first. 23” right + 19” back from main drain."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Most drains are 2 inch, except tub drains, which are 1.5 inch.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Most drains are 2” except for 1.5” tub drains"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "sequence",
+   "kind": "confirm",
+   "prompt": "The slide with these tub drain steps is marked concept only and simplified by 2 parts. Do the steps match what you build today?",
+   "why": "The slide is marked concept only.",
+   "about": [
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "At what height above the slab or floor is the 1.5 inch vertical pipe cut to meet the main drain?",
+   "why": "The slide says to cut it at the correct height but gives no number."
+  }
+ ]
+}

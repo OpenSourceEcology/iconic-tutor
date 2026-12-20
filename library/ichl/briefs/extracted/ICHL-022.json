@@ -1,0 +1,146 @@
+{
+  "key": "ICHL-022",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Stairs wiki page lists a 'Stair build procedure' link in its build doc folder.",
+      "source": {
+        "page": "5 Stairs",
+        "quote": "=Build Doc folder=\n*Stair build procedure"
+      }
+    },
+    {
+      "field": "best_source",
+      "text": "The Stairs wiki page links 'Stringers for stairs' and 'Stairway framing' slides in one deck.",
+      "source": {
+        "page": "5 Stairs",
+        "quote": "*Stringers for stairs - [https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY/edit?slide=id.g2a87de7e3f9_1_46#slide=id.g2a87de7e3f9_1_46]\n*Stairway framing [https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The stringers are laid out for 14 treads and 15 risers.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Stringers - 14 Treads\u000b15 Risers"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Treads are 1 inch thick and 11.25 inches wide.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "1” treads, 11.25” wide\n14 needed got 16"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "Risers: 15 needed and 16 got, 7.5 inches tall; the CAD shows 7.25 inches.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Riser\n15 needed got 16. 7.5” tall. CAD shows 7.25” 1/24"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The stringers are 177.1 inches overall length.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Stringers - 14 Treads\u000b15 Risers\n177.1” OAL"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "Each stringer hangs 7.75 inches below the top face of the joists.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Hang stringer 7.75” below top face of joists"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "All treads are uncut at 11-1/4 inches, with 10 inches of tread exposed past the nosing.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "All treads are uncut, at 11-¼”. Thee exposed face (not hidden by nosing) is always 10”"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "After the utility channel is installed, the landing goes in backing into the utility channel with 38 inches sticking out, then the stairs.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Install utility channel\n5\n6\n5\nPicture shown as built - wires are already in but drywall isn’t in bottom \nInstall landing, backing into UC. \n38” should stick out. then stairs"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Stringers are fixed to the sides and to the landing; later steps add a cross bar under the stairs for the drywall, insulation, and drywall and beadboard under the stairs.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Fix stringers to sides and to landing\n2\n1\nStaple wire to landing, away from trim\n2\n4\nFill landing with insulation for noise redux\n5\nInstall cross bar under stairs for attachment of drywall. Attach drywall. Fill this cavity with insulation from above.\nInstall drywall + beadboard under stairs"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Drywall under the stairs is installed as soon as the stringers are in.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Drywall - install underside as soon as stringers are installed"
+      }
+    },
+    {
+      "field": "checks",
+      "text": "The landing check is that the gap leaves at least 43.5 inches for the planks.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Landing QC: crack allows min 43.5” for planks"
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "The CAD shows the top stringer tread at 10-3/4 inches and all others at 10 inches.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "CAD shows top stringer tread at 10-¾”, and all others at 10”"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "confirm",
+      "prompt": "The stringer slide says 14 treads and 15 risers. Is that the count on the current design?",
+      "why": "The cut list needs the count.",
+      "about": [
+        2
+      ]
+    },
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "What is the total rise from floor to floor, and what is the rise per step?",
+      "why": "No slide gives the floor-to-floor height."
+    },
+    {
+      "field": "dimensions",
+      "kind": "conflict",
+      "prompt": "The CAD shows the top stringer tread at 10-3/4 inches and the others at 10, but the build note says the exposed tread face is always 10 inches. Which should new builds follow?",
+      "why": "It sets the top notch of the stringer.",
+      "about": [
+        7,
+        12
+      ],
+      "drop": "different measurements"
+    },
+    {
+      "field": "dimensions",
+      "kind": "confirm",
+      "prompt": "The riser boards were 7.5 inches tall but the CAD shows 7.25 inches. Which height should the risers be?",
+      "why": "The stringer notch depends on it.",
+      "about": [
+        4
+      ]
+    }
+  ]
+}

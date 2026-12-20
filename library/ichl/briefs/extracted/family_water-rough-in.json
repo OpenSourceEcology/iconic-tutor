@@ -1,0 +1,89 @@
+{
+ "key": "family:water-rough-in",
+ "statements": [
+  {
+   "field": "why",
+   "text": "A module that provides water to the outside hose, kitchen and bathroom is required to use Sharkbite quick connect for rapid assembly and PEX tubing for flexibility.",
+   "source": {
+    "deck": "1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE",
+    "quote": "Provides water source to the outside water hose, kitchen, and bathroom\nRequirements:\nUses Sharkbite quick connect for rapid assembly, and PEX tubing for flexibility"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Build PEX assemblies: 1 hr from cheatsheets and parts, done while picking parts.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Build PEX assemblies. 1 hr from cheatsheets + parts. Do while picking parts."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A tool list includes a Sharkbite removal tool, PEX cutters and a PEX deburr tool.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Sharkbite removal tool PEX cutters PEX deburr"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Leave 1/2 inch between a suspension clamp and a push-fit fitting.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Leave 1/2“ space between suspension clamp and push-fit fitting"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Clamp 24 inches away, so the PEX can be pulled 8 inches inside the cavity wall.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Clamp 24” away, so pex can be pulled 8” inside cavity wall"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "In the tankless heater notes, PEX can't be within 18 inches of the heater: IRC is silent on PEX to heaters, UPC doesn't allow it and needs the 18 inches.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "P relief not needed in tankless. PEX can’t be within 18” of heater. IRC is silent on PEX to heaters, UPC doesn’t allow, needs the 18”."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The parts list has PEX pipe in 1/2 inch and 3/4 inch, and PEX hanger clamps in 1/2 inch and 3/4 inch.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "PEX pipe, ½”&¾”\nPEX hanger clamps, ½” & ¾”"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "At the shower, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Shower: straight + elbow\nEscutcheons work with push-fit fittings\nGentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Make sure no nails stick out close to the tubing, and route the tubing so the slack moves in a controlled, predictable way with no binding when pulled.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Make sure there are no nails sticking out anywhere close to the tubing. Route the tubing so the slack moves in a controlled, predictable way (no binding upon pulling"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "The sources show Sharkbite push-fit fittings on PEX. Do we crimp or clamp PEX anywhere, or is it all push-fit?",
+   "why": "Decides which tools and fittings the family lists.",
+   "about": [
+    0,
+    7
+   ]
+  }
+ ]
+}

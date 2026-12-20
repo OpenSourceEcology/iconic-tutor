@@ -1,0 +1,88 @@
+{
+  "key": "ICHL-211",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Interior Lights page links a list of lights in the Build 8 deck.",
+      "source": {
+        "page": "Interior Lights",
+        "quote": "=Build Doc=\n*List of lights [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The Build 8 lights list has 4 vanity lights, bathroom 1 light channel lights, a bathroom 2 ceiling light, and 2 stairway/hallway lights doubled on both sides, 4 lights total.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Lights\n\n\n\n4 vanity lights. Cheatsheet\nBathroom 1 light channel lights\nBathroom 2 ceiling light\n2 stairway/hallway lights. Double on both sides, 4 lights total."
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The round box in the second floor bath ceiling needs 12 ci; use an 18 ci box.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Round box in 2nd floor bath ceiling needs 12 ci, use 18 ci box"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The kitchen light box is round, 16 ci, with clamps and a receiver for the light switch; it is a heavy fixture box on the Kitchen Lights circuit, with the light in the center of the kitchen accounting for cabinets.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Round box - has receiver for light switch. 16 ci, with clamps. Heavy fixture box (on Kitchen Lights circuit). Light in center of kitchen accounting for cabinets."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "High boxes put lights 12 inches from the top.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "For the ceiling light: turn off power, install the light, then test it.",
+      "source": {
+        "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+        "quote": "Ceiling Light\nTurn off power and Install ceiling light\nTest light"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "The hallway light was not set up for a light switch; fixing it took a lot of time to trace the wiring.",
+      "source": {
+        "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+        "quote": "Hallway light was not set up for light switch. Had to fix, sucked up  lot of time to trace wiring"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "A Build 4 list of lights used includes 2 living room lights, 2 upstairs hallway lights and 2 stair lights.",
+      "source": {
+        "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+        "quote": "Used:\n[2] living room light\n[2] upstairs hallway light\n[2] stair lights"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "conflict",
+      "prompt": "One slide says 2 stairway or hallway lights, doubled on both sides for 4 lights, while the wiring slides count 2 stair lights and 2 upstairs hallway lights. How many lights are on the stairs and hallway in total?",
+      "why": "Build 8 and Build 4 count them differently.",
+      "drop": "the statements agree: both come to 4 stair and hallway lights",
+      "about": [
+        1,
+        7
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "What fixture do we buy for each light: vanity, bathroom ceiling, kitchen, stair and hallway?",
+      "why": "The slides list locations but not the fixture models."
+    }
+  ]
+}

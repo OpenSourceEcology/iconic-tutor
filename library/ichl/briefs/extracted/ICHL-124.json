@@ -1,0 +1,113 @@
+{
+ "key": "ICHL-124",
+ "statements": [
+  {
+   "field": "dimensions",
+   "text": "A 1/4 inch per foot drop for 4 inch pipe is good.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "¼” per foot drop for 4” pipe is good"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The sewer hookup materials slide gives the slope for 4 inch pipe as 1/4 to 1/2 inch per foot.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Sewer Hookup - Materials and Costs\n\nCan clamp a pipe shut under pressure\nGravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Sewer from 1005 Sycamore diagram shows a 1/6 inch drop per foot.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Sewer from 1005 Sycamore\n\n                     \n7’ stub\n5’ drop\n3’ below ground\n4.5’ \nSewer\nFuture Stub\n36” \n   1/6” drop per foot"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Tamp with the bucket to exactly 10 inches below the mark, dump in 6 inches of gravel so the bed is 4 inches below the mark at the correct grade, then install and glue the pipe.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Tamp with bucket to get exactly 10 below mark\nDump in 6” gravel, so we are 4” below mark now, with correct grade.\nInstall and glue pipe"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Use small rock fines for setting the final grade, and clean gravel that flows easily.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Use small rock fines for setting final grade. Use clean gravel that flows easily"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Each ton of gravel covers about 30 feet of a 2 foot trench at 4 inch rock depth.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "30’/ton - For 2’ trench, each ton covers  about 30’ of trench at 4” rock depth"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Install the pipe onto the leveled trench, check the initial level, make fine adjustments, make bell holes and glue; after all is glued, check the final slope.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Then install pipe onto leveled trench. Check initial level. Make fine adjustments. Make bell holes, and glue. After all is glued, check final slope."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Bury the sides, scope the final grade to verify no water pools anywhere, then do the final bury in 2 foot lifts.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Now bury the sides. Scope final grade - verify no water pools anywhere. Final bury in 2' lifts."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "6 feet is pretty deep; the issue becomes straddling the trench without cave-in. Work in 2 pieces of 40 feet.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Note 6’ is pretty deep - issue becomes straddling without cave-in. Work in 2 pieces of 40’."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Pipe cost $133 per 100 feet, belled pipe the same price, and SDR35 $180.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "$133 pipe/100 ft. Belled - same price. SDR35 - $180"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The decks call 1/4 inch per foot good and give 1/4 to 1/2 inch per foot for 4 inch pipe, but the 1005 Sycamore sewer diagram shows 1/6 inch per foot. Which slope should new builds use?",
+   "why": "The slope sets the trench bottom and the checks.",
+   "about": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "What tolerance on slope and depth do we accept at the ends and along the run?",
+   "why": "The correction slides give plus or minus 4 inches at the ends and plus or minus 2 inches in process, but not for a standard job."
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "Pipe was priced at $133 per 100 feet and SDR35 at $180. Which pipe do we specify for the sewer run?",
+   "why": "Both are priced on the materials slide.",
+   "about": [
+    9
+   ]
+  }
+ ]
+}

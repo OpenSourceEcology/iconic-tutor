@@ -1,0 +1,97 @@
+{
+ "key": "ICHL-096",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page's build docs begin with interior runs around the front door and garage wire runs.",
+   "source": {
+    "page": "Wire Runs",
+    "quote": "=Build Docs=\n\n*Interior runs around front door [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g22921d4925a_1_40#slide=id.g22921d4925a_1_40]\n*Garage wire runs"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The wiki links a build doc titled: validate continuity at end of each circuit.",
+   "source": {
+    "page": "Wire Runs",
+    "quote": "Validate continuity at end of each circuit"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "From the door frame to the outer rail is 4 inches, so all wires should be within a 2x4's width from the frame and 1 inch away from it.",
+   "source": {
+    "deck": "1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "quote": "From door frame to outer rail - we have 4” - so all wires should be within a 2x4’s width from frame, and 1” away from frame"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In the wire length formula, each door crossing adds 13.5 feet, which is 2 rises of 80 inches each.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "door crossing vertical = 13.5’: horizontal straight-through + Termination + n*13.5’ where n is the number of door crossings. 13.5’ is 2 rises of 80” each."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Two circuits are run as a pair and stapled together to cut stapling.",
+   "source": {
+    "deck": "1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "quote": "Run 1 circuit, and a second circuit - and staple 2 together to minimize the amount of stapling"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Wire is held 1.5 inches behind the beadboard so the router cannot cut it.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Hold wire 1.5” behind beadboard so that router cannot cut it by mistake"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Keep the staple order consistent at the door: start at the top and work down as 4 pairs, with induction the sole single line.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Keep staple order consistent at door, start at top and work down as 4 pairs, with induction being the sole single line."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The Bathrooms 12/2 and Heater/Lights multiwire 12/3 circuits are run together.",
+   "source": {
+    "deck": "1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "quote": "5-6: Run Bathrooms 12/2 and Heater/Lights Multiwire 12/3 circuits together"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The last staple is within 12 inches of the hole center.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Last staple point within 12” of hole center."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "Is 13.5 feet per door crossing, from two 80 inch rises, still right for the current doors?",
+   "why": "It is derived from door height and may not match the current door module.",
+   "about": [
+    3
+   ]
+  },
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "What does the continuity check use, and how is a pass recorded for each circuit?",
+   "why": "The wiki only says to validate continuity at the end of each circuit.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

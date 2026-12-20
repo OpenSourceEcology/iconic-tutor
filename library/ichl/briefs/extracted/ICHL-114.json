@@ -1,0 +1,83 @@
+{
+ "key": "ICHL-114",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The page's build docs link an SH4 supply slide labelled 'use sharkbites'.",
+   "source": {
+    "page": "Tub Shower Water Supply",
+    "quote": "=Build Docs=\n*SH4 supply - use sharkbites"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The first floor tub supply used drop ears and the second floor used Sharkbites, with more tolerance; the page asks whether the Sharkbite route should be preferred.",
+   "source": {
+    "page": "Tub Shower Water Supply",
+    "quote": "Note that first floor used drop ears, but second floor used sharkbites - with more tolerance. Would not the sharkbite route be preferred?"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Shower trim 1 uses 2 drop ears.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Shower trim 1 (2 dropears)"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "80 inches from the tub bottom to the shower head locates the drop ears.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "80” from tub bottom to shower head locates dropears"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "3 inches of flex is left exposed for tolerancing the shower handles.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "3” of flex exposed for tolerancing shower handles"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A wood block is attached to the tub framing.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Wood block attached to tub framing"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Escutcheons work with push-fit fittings.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Escutcheons work with push-fit fittings"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "variants",
+   "kind": "conflict",
+   "prompt": "The tub page says use Sharkbites for the supply, but Build 4 lists shower trim with drop ears. Which do we build now?",
+   "why": "It sets the fittings and the blocking.",
+   "about": [
+    0,
+    2
+   ],
+   "drop": "the page explains it: first floor drop ears, second floor Sharkbites; repeats the next question"
+  },
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "The first floor tub used drop ears and the second floor used Sharkbites, which gave more tolerance. Should new builds use Sharkbites?",
+   "why": "The note is phrased as an open question.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

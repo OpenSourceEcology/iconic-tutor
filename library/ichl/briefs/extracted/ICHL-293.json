@@ -1,0 +1,97 @@
+{
+ "key": "ICHL-293",
+ "statements": [
+  {
+   "field": "sequence",
+   "text": "The ground rod is punched in under the meter base with a rotary hammer, using the hammer function, and another rod is punched in for the main panel.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Punch in ground rod with rotary hammer under the meter base, using the hammer function. Punch in another rod  for the main panel."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Punching a rod took 47 seconds.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "47 seconds to punch"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The main breaker needs two ground rods, with conduit running to the ground surface.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Need 2 ground rods for main breaker. Conduit goes all the way to ground surface"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Build 5 instructions prepare 3/4 inch conduit, 50 inches long, for the ground rod, with clamp.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Prepare 3/4“ conduit, 50” long for the ground rod with clamp"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Build 3 deck says the ground rod's 1/2 inch conduit terminates underground.",
+   "source": {
+    "deck": "1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "quote": "Ground Rod. ½” conduit terminates underground."
+   }
+  },
+  {
+   "field": "why",
+   "text": "In Build 5, 3/4 inch is used because 1/2 inch is not sourceable locally.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "¾” because ½” is not sourceable locally"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The conduit clamp sits 14 inches below the meter base.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "attach conduit mounting clamp at 14” below meter base"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "A check list says: 2 grounds connected, ground clamp tight, clamps even.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "2 grounds connected, ground clamp tight. Clamps even."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "PV can be grounded at the service entrance panel using the same ground, with 6 ga aluminum or 8 ga copper.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "PV can be grounded at the service entrance panel using the same ground. Use 6 ga al or 8 ga copper."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "drop": "the source gives the reason for the change to 3/4 inch",
+   "prompt": "Build 3 shows the rod conduit as 1/2 inch and Build 5 uses 3/4 inch because 1/2 is not available locally. Is 3/4 inch the final size?",
+   "why": "The conduit and clamp sizes in the parts list depend on it.",
+   "about": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "What length, diameter and material is the ground rod?",
+   "why": "No source gives rod size, and the cut list and bill of materials need it."
+  }
+ ]
+}

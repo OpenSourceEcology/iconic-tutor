@@ -1,0 +1,40 @@
+{
+ "key": "ICHL-039",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Master Tool List page links a photo album from the SH4 build.",
+   "source": {
+    "page": "Master Tool List",
+    "quote": "Photos from Builds=\n*SH4 - [https://photos.google.com/share"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "One build cheat sheet lists its tools as a 1 inch crown stapler with hoses, a 3 inch framing nailer, cordless circular saw, cordless drill, cordless impact, and chalk line with tape measure.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Tools:\n1” crown stapler + hoses\n3” framing nailer\nCordless circular saw\nCordless drill\nCordless impact\nChalk line + tape measure"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Another build cheat sheet lists its tools as a cordless circular saw, cordless impact, string line and tape measure.",
+   "source": {
+    "deck": "1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "quote": "Tools:\nCordless circular saw\nCordless impact\nString line \ntape measure"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "tools",
+   "kind": "gap",
+   "prompt": "Where is the master tool list kept, or should we build it from the tools named on the build cheat sheets?",
+   "why": "Every task's tool list is meant to point at this registry.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}

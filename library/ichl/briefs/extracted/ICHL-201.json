@@ -1,0 +1,75 @@
+{
+  "key": "ICHL-201",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The Keyless Entry wiki page points to a slide titled keyless entry part selection in the Build 6 deck.",
+      "source": {
+        "page": "Keyless Entry",
+        "quote": "*Keyless entry part selection ["
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "best_source",
+      "text": "The Build 6 slide 'Keyless Entry - Front Door' cites the Schlage installation manual and the Model FE595 installation video.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Keyless Entry - Front Door\n\nSchlage Installation manual. \nModel FE595 installation video."
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "In the slide's list, taking off the door knob (in 24 seconds) comes before the electronic deadbolt install, where the wire is fed through the designated hole in the base plate.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Take off door knob in 24 seconds\nCutting head off a screw will lessen wood splitting\nBend out tab to prevent door rattling\nElectronic Deadbolt Install\nFeed wire thru designated hole in base plate"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Predrill so the door jamb does not split.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Predrill to not split jamb"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Cutting the head off a screw lessens wood splitting.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Cutting head off a screw will lessen wood splitting"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "Bend out the tab to stop the door rattling.",
+      "source": {
+        "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+        "quote": "Bend out tab to prevent door rattling"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "parts",
+      "kind": "gap",
+      "prompt": "The slides name a Schlage deadbolt but not how it is powered or whether it talks to anything. What does the lock run on, and does it connect to a network or hub?",
+      "why": "The module scope includes power and communication but the slides do not say.",
+      "about": [
+        1,
+        2
+      ]
+    },
+    {
+      "field": "parts",
+      "kind": "confirm",
+      "prompt": "Is the Schlage FE595 still the lock we install on the front door?",
+      "why": "It is named in the Build 6 slide only.",
+      "about": [
+        1
+      ]
+    }
+  ]
+}

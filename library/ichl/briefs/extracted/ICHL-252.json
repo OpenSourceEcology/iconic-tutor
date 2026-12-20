@@ -1,0 +1,30 @@
+{
+ "key": "ICHL-252",
+ "statements": [
+  {
+   "field": "joints",
+   "text": "Ramset is used on the first floor, and screws into joists on the second floor.",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "Second floor - sill plate is marked only, top plate is a 1x, and ⅜” gap exists on top?\n\nUse string for alignment\nRamset on first floor, screw into joists on second floor"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Interior modules install at a goal of 5 minutes per module with a team of 3, two carriers and one installer.",
+   "drop": "about interior module install time, not Ramset sill anchoring",
+   "source": {
+    "deck": "190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "quote": "5 minutes per module goal - whole interior both floors done in 2.5 hours! With a team of 3 (2 carriers + 1 installer)"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "gap",
+   "prompt": "What Ramset pin or nail length and how many per sill plate length do we use on a first floor interior sill plate?",
+   "why": "The slides give 1 inch Ramset nails only for flashing, not for sill plates."
+  }
+ ]
+}

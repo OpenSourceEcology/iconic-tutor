@@ -1,0 +1,45 @@
+{
+ "key": "ICHL-235",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Appliance Connections page links a Build 8 slide on appliance connections at the cabinet phase.",
+   "source": {
+    "quote": "*Appliance connections at cabinet phase",
+    "page": "Appliance Connections"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The backs of 2 cabinets are cut out, the sink cabinet is notched for the drain, the dishwasher drain is notched, and holes are made for dishwasher, oven and induction stove power, the cooktop vent fan, and the water source to the on-demand.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "Cut out back of 2 cabinets.\nNotch drain in sink cabinet.\nNotch dishwasher drain.\nHole for dishwasher power.\nHole for oven power\nHole for induction stove power\nHole for cooktop vent fan\nWater source hole to on-demand"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "A QC item asks whether the conductors in a multiwire circuit are wired to separate phases.",
+   "source": {
+    "deck": "1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "quote": "QC: are conductors wired to separate phases in multiwire circuit?"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In a Build 7 test note, 2 orange lights is the proper result; a red light is incorrect and has no code, which happens with accidental wiring at 240.",
+   "source": {
+    "deck": "1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "quote": "Proper test is 2 orange lights on.\nIncorrect - red light is on. No code exists for this, which happens with accidental wiring at 240."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "gap",
+   "prompt": "Which connections are common to all appliances: valve type, outlet type, hole sizes?",
+   "why": "The slides show each appliance separately without a shared standard."
+  }
+ ]
+}

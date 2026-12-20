@@ -1,0 +1,137 @@
+{
+ "key": "ICHL-148",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The wiki page describes the interior terminus of the PV run as a 30A 10 ga line at 300V.",
+   "source": {
+    "page": "PV Run from Roof",
+    "quote": "Interior terminus of PV run - 30A 10 ga line at 300V"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Cut 23 feet of LFMC to reach the pull junction, terminated with the screw-in metal insert on each end, and 20 feet of LFMC from the pull junction to the DC disconnect.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Cut 23’ feet of LFMC so it reaches the pull junction, terminate LFMC with the screw-in metal insert on each end Cut 20’ feet of LFMC from pull junction to DC disconnect"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Drill 7/8 inch in the blocking, match drill through the wall, and send the conduit through the wall hole using a drip loop.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Drill ⅞” in blocking, match drill through wall, send conduit through wall hole (using drip loop)"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The roof wire routing steps run the conduit to the back right edge of the house, screw it down with 4 clamps, take it inside through a hole in the top band and a hole entering the house, and run it to the inverter, with the length to the DC disconnect left blank.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Run conduit to back right edge of house\nScrew down conduit with 4 clamps\nRun conduit to the inside of the house\nMake conduit body assembly with ________” of conduit\nMake hole through top band\nMake hole entering house\nRun conduit to Inverter\nCut conduit length of ________” to DC disconnect and thread through walls"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Make sure the penetration is not on a vinyl joint outside, which is bad for leakage; move up or down if too near a seam.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Make sure you are not on a vinyl joint outside,  which is bad for leakage. Move up or down if too near a seam."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A routing slide warns of a leak point, with the solution to caulk from inside.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Warning: leak point\nSolution: caulk from inside"
+   }
+  },
+  {
+   "field": "why",
+   "text": "LFNC should not be used on the roof.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "LFNC should not be used on roof."
+   }
+  },
+  {
+   "field": "why",
+   "text": "The final design was a drip loop, shown in pictures of the LFMC from the roof.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Note - final design was a Drip Loop see pictures of LFMC from roof"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "In the wire feed to the roof, measure and cut 23 feet of conduit and thread 10 ga wire through it, 3 strands.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "Verify length, measure and cut 23’ of conduit\nThread 10 ga wire through it (3 strands)"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The wire is cut in three sections and marked red, black and green.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Cut wire - 3 sections - and mark red, black, green"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Run 1/2 inch LFMC with connectors to the inverter feed with 10 ga THHN wire.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Run 1/2”  LFMC with connectors to inverter feed with 10 ga THHN wire"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "THWN-2 is preferred after the combiner.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "THWN-2 is preferred after combiner."
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Roof wire can be UF.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Roof wire can be UF."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "parts",
+   "kind": "conflict",
+   "prompt": "One slide runs the LFMC to the inverter feed with 10 ga THHN wire, and another says THWN-2 is preferred after the combiner. Which wire should new builds use after the combiner?",
+   "why": "Wire type decides the bill of materials.",
+   "about": [
+    10,
+    11
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "The roof wire routing steps leave the conduit length to the DC disconnect blank. What length goes on the drawing?",
+   "why": "The slide leaves blanks to fill after the first build.",
+   "about": [3]
+  },
+  {
+   "field": "parts",
+   "kind": "confirm",
+   "prompt": "The routing steps cut 23 feet and 20 feet of LFMC. Do those lengths hold for other houses, or does each layout set its own?",
+   "why": "Lengths vary with roof height and combiner position.",
+   "about": [
+    1
+   ]
+  }
+ ]
+}

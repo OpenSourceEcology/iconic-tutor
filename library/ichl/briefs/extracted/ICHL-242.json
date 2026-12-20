@@ -1,0 +1,79 @@
+{
+ "key": "ICHL-242",
+ "statements": [
+  {
+   "field": "materials",
+   "text": "The page lists $1/sf, linking a Rapid Set 50 lb CTS indoor-outdoor self-leveling concrete underlayment, with the note on pavers.",
+   "source": {
+    "page": "Self-Leveling Concrete",
+    "quote": "*$1/sf [https://www.homedepot.com/p/Rapid-Set-50-lb-CTS-Indoor-Outdoor-Self-Leveling-Concrete-Underlayment-186010050/204414391#overlay] on pavers"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Ten yards of concrete was enough for SH2 at 500 sf, about 50 sf per yard, or $3/sf.",
+   "source": {
+    "page": "Self-Leveling Concrete",
+    "quote": "Concrete 10 yard was enough for SH2 - 500 sf - or 50 sf/yard. This comes out to $3/sf."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The page notes 5 bags of Portland per yard of concrete.",
+   "source": {
+    "page": "Self-Leveling Concrete",
+    "quote": "5 bags Portland per yard of concrete."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The Mudmixer mixes a yard an hour, the same throughput as the Steele mixer.",
+   "source": {
+    "page": "Mudmixer",
+    "quote": "The Automatic Version of the $200 [[Steele Mixer]]=\n*Throughput is the same - Mudmixer mixes a yard an hour"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The Steele mixer takes 45 seconds to mix a bag.",
+   "source": {
+    "page": "Mudmixer",
+    "quote": "Steele mixer takes 45 second to mix a bag. For real."
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The SpecMix does a yard an hour, about 40 bags of 80 lb.",
+   "source": {
+    "page": "Mudmixer",
+    "quote": "SpecMix - [https://www.specmix.com/d2w-workhorse/]. Does a yard an hour, about 40 bags of 80 lb."
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "The page says official guidance for a house slab is M20 or better.",
+   "source": {
+    "page": "Self-Leveling Concrete",
+    "quote": "Probably not. Official word is M20+."
+   },
+   "drop": "about structural house slab strength, which this module excludes; quote also lacks the slab context"
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "confirm",
+   "prompt": "The page lists a bagged self-leveling concrete underlayment at $1/sf. Is the self-leveling concrete in our houses that bagged underlayment, or a poured mix?",
+   "why": "The cost, thickness and tools depend on which one it is.",
+   "about": [
+    0
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "gap",
+   "prompt": "What thickness and area does the self-leveling layer cover, and what flatness must it reach before the floor goes on?",
+   "why": "No slide gives them."
+  }
+ ]
+}

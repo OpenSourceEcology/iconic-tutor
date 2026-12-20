@@ -1,0 +1,85 @@
+{
+ "key": "ICHL-004",
+ "statements": [
+  {
+   "field": "best_source",
+   "text": "The Build Docs section of the Foundation page lists 2 slab types, slab and stabilized subgrade.",
+   "source": {
+    "page": "3 Foundation (Slab or Portable)",
+    "quote": "=Build Docs=\n*2 slab types, slab and stabilized subgrade"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The 1300 sf version has a full garage and is the as-built for 1005 Sycamore Dr, Mayville, Missouri.",
+   "source": {
+    "page": "3 Foundation (Slab or Portable)",
+    "quote": "The 1300 sf version has full garage, and is the as-built for the Mayville 1005 Sycamore Dr, Missouri."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "When the slab foundation is used for an attached garage, it goes out exactly 4 feet in front of the house, which makes the garage wall a regular size, 4 feet wide.",
+   "source": {
+    "deck": "1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08",
+    "quote": "When we use the slab foundation for the garage,  the foundation goes out exactly 4’ in front of the house for an attached garage. This makes the garage wall a regular size - 4’ wide."
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The garage can be on the east or west side, and the default is a south-facing front.",
+   "source": {
+    "deck": "1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08",
+    "quote": "House Orientation - the default is that the front of the house is South-facing.\nGarage side - can be on the East or West side of house."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The cited American Concrete Institute figure is 1/2 inch accuracy over 10 feet; OSE's preferred standard is half of that for polished floors, or plus or minus 3/8 inch over the entire foundation from the mid point.",
+   "source": {
+    "deck": "1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE",
+    "quote": "½” accuracy over 10’ (p28, American Concrete Institute). OSE standards preferred:  ½ of this for polished floors, or +/- ⅜” over entire foundation from mid point."
+   }
+  },
+  {
+   "field": "function",
+   "text": "The floor design guide says to use polished concrete; the shine comes from smoothness, not sealer.",
+   "source": {
+    "deck": "1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE",
+    "quote": "Floor Design Guide\nUse polished concrete - the shine comes from smoothness, not sealer."
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The foundation itself is about 40k lb of concrete, 10 yards at 4k lb per yard.",
+   "source": {
+    "deck": "1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE",
+    "quote": "Foundation itself is about 40k lb of concrete, 10 yd at 4klb/yd."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "sequence",
+   "kind": "gap",
+   "prompt": "Walk us through the pour day: truck or on-site mixing, who is on the crew, and the order of screed, float, trowel and polish.",
+   "why": "The sources describe forms and polish goals but not the pour itself."
+  },
+  {
+   "field": "checks",
+   "kind": "gap",
+   "prompt": "Where do the relief cuts go, how deep, and when after the pour?",
+   "why": "Relief cuts are named in the scope but no source gives locations or depth."
+  },
+  {
+   "field": "materials",
+   "kind": "confirm",
+   "prompt": "An older design guide puts the foundation at about 10 yards, 40 thousand pounds of concrete. Is that still right for the 1300 square foot version?",
+   "why": "It comes from design guide version v20.10.17, not a current build doc.",
+   "about": [
+    6,
+    1
+   ]
+  }
+ ]
+}

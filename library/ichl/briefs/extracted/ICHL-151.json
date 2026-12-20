@@ -1,0 +1,319 @@
+{
+ "key": "ICHL-151",
+ "statements": [
+  {
+   "field": "what",
+   "text": "On SH7 the heat pump has been modularized to a single 3x5 foot module, with 3 feet being the width of metal siding.",
+   "source": {
+    "page": "17 Heat Pump",
+    "quote": "SH7 - heat pump has been modularized to a single 3x5 foot module [https://photos.app.goo.gl/9daWS9opzhxNMXXZ8] - with 3' being the width of metal siding."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The SH7 heat pump module is 3 feet 2 inches wide and 5 feet high.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "SH7 Heat Pump Module\n\n1\nFrame\n3\nModule is 3’2” wide, 5 feet high"
+   }
+  },
+  {
+   "field": "best_source",
+   "drop": "bare link label; check mark and 'current build' not in quote",
+   "text": "The wiki marks the SH7 heat pump module slides as the current build and flags them for checking.",
+   "source": {
+    "page": "17 Heat Pump",
+    "quote": "SH7 - '''heat pump module'''."
+   }
+  },
+  {
+   "field": "best_source",
+   "drop": "bare link label; deck not named in quote",
+   "text": "The wiki points to a slide section called the overall procedure cheatsheet in the Build 5 deck.",
+   "source": {
+    "page": "17 Heat Pump",
+    "quote": "Overall procedure cheatsheet"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "A one-hour complete video of the SH7 heat pump build is referenced.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "SH7 Heat Pump Build Instructions 1 hr complete video"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A heat pump module diagram labels exterior mount blocking, interior mount blocking, interior unit mount, drain assembly and AC disconnect.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Exterior Mount Blocking 8 Interior Mount Blocking 9 Interior Unit Mount 10 Drain Assembly 11 AC Disconnect"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The SH2 heat pump slide lists a Senville 12k BTU unit with a 15A fuse.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "SH2 Heat Pump\nSenville 12k BTU- 15A fuse"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The 24000 BTU R410a charge slide gives 91.7 oz for the Senville Aura 24000, and 89.6 oz for this one.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "24000 BTU R410a charge\n89.6 oz for this one - 5.6 lb. @$10/b.\n91.7 oz for Senville Aura 24000"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The sourcing page lists a 24k BTU unit for SH6 at $1400, -4F.",
+   "source": {
+    "page": "Heat Pump Sourcing",
+    "quote": "SH6 - $1400 24k btu -4F"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The sourcing page lists Hangar x5 at $1100, -4F.",
+   "source": {
+    "page": "Heat Pump Sourcing",
+    "quote": "Hangar x5 - $1100 -4F"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The sourcing page lists a unit at $535, -13F.",
+   "source": {
+    "page": "Heat Pump Sourcing",
+    "quote": "$535 -13F [https://www.amazon.com/ROVSUN-Conditioner"
+   }
+  },
+  {
+   "field": "function",
+   "text": "Overcharge sends liquid back to the compressor and breaks it; undercharge freezes the outdoor heat exchanger.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "Don’t overcharge, or you can have liquid going back into the compressor, which will break the compressor. Undercharged - means you can freeze the outdoor heat exchanger."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "When building in winter, the heat pump is done first.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Heat pump done first when in winter."
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "SH7 build steps: assemble the exterior heat pump mount assembly with the heat pump using a lift table, build the heat pump disconnect assembly, then prepare the interior unit connection bundle.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Assemble exterior heat pump mount assembly with heat pump. Use lift table. Build Heat pump disconnect assembly Prepare interior unit connection bundle, sticking out straight from the back once ready for mounting"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The last SH7 steps are: make all connections and pump out, then install the finished assembly.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Make all connections and pump out Install finished assembly"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "After the pump is off 10 minutes, the system must read under 500 microns.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "After pump is off 10 minutes - condition of satisfaction is <500 microns on the gauge."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Another slide shows pumpdown to 300 micron.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Pumpdown to 300 micron shown"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "One slide says pump it for 15 minutes to -30 mm hg.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "Pump it for 15 minutes to -30 mm hg."
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Quality control for the drain hose from the inner unit: remove the air filter and pour a small amount of water into the drain pan to make sure water flows from the unit smoothly.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "Quality Control\n\nDrain hose - from inner unit -  Remove the air filter and pour a small amount of water into the drain pan to make sure that water flows from the unit smoothly."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Tubes kink easily, and a tight space between the exterior and interior unit makes tube routing difficult.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "Tubes kink easily. If you leave a tight space between exterior and interior unit, tube routing is difficult."
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "On the SEH 1 install, opening up the low pressure valve resulted in refrigerant escaping through the valve around the allen key.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "SEH 1 Field Notes: SEH 1 Install\nOpening up the low pressure valve resulted in refrigerant escaping through the valve around allen key"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A lesson says that in cold weather the vac pump does not work, air entraps in the pump oil and the top smokes; the next line says this is actually ok, the oil gets cloudy and some smoke comes out.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "in cold weather, vac pump does not work, air entraps in pump oil and top smokes (video on YT)\nBut, this is actually ok. Oil gets cloudy and some smoke comes out"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Outlet boxes L3 and L2 go in the 3rd house module from the back corner to allow expansion to the back (12 foot stagger), which means the heat pump must be within 12 feet as well.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Box L3 + L2 \nStandard box. 3rd house module from back corner in order to allow expansion to the back (12’ stagger). This means the heat pump must be within 12’ as well."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The through-wall penetration is 3 inch PVC at a slight down angle.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Through-wall penetration\n3” PVC, Slight down angle"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The heat pump installation cheatsheet says make the penetration using 2.5 inch PVC.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Heat Pump Installation\nCheatsheet\n\nSteps\nMount blocking: AC disconnect, outdoor unit, indoor unit\nRun wire from subpanel to disconnect\nWire the disconnect, with pass-through neutral and ground connected to box\nMake penetration, using 2.5” PVC"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Another slide gives a 3.5 inch hole with 3 inch PVC angled down to the outside, then asks about a 2-⅜ inch hole for 2 inch PVC.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "3.5” hole with 3” PVC angled down to outside\n(2-⅜” hole for 2” pvc?)"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The heat pump penetration and blocking slide says the line set is 16 feet.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Heat Pump Penetration + Blocking\nSource. Former doc and wiki.\nInstructions do not match template. Which is correct?\nDiagram is not to scale - though the critical dimension (right hole to right finger) is close; 10.6” in template, 10.8 in diagram\nThey don’t say which is Model D, so judging by template of 47” length, that is Model D.\nLine set is 16 feet."
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The heat pump mount slide says a 6 foot lineset is ok.",
+   "source": {
+    "deck": "1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "quote": "Heat Pump Mount\nHang cross bar\nHang arms.\nArms are adjustable in width - ________ inches to each side\nLineset 6’ is ok"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The circuit list gives the heat pump one 30A 240 10/2 circuit.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Heat Pump\n1 30A 240 10/2 heat pump"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The SH2 heat pump slide notes that a 24k BTU unit takes a 20A breaker but 30A won't hurt, ending with a question mark.",
+   "source": {
+    "deck": "1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "quote": "SH2 Heat Pump\nSenville 12k BTU- 15A fuse\n24k BTU - 20A breaker but 30A won’t hurt.?"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "How the module meets trim inside and outside is an open question on the SH7 slides.",
+   "source": {
+    "deck": "1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "quote": "Question: how will we interface with trim to inside and outside?"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The heat pump penetration and blocking slide, sourced from a former doc and the wiki, says the instructions do not match the template and asks which is correct.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Heat Pump Penetration + Blocking\nSource. Former doc and wiki.\nInstructions do not match template. Which is correct?"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "checks",
+   "kind": "conflict",
+   "drop": "different measures: hold reading after pump-off, a pumpdown level shown, and a pump time",
+   "prompt": "What is the vacuum target before releasing refrigerant: under 500 microns after 10 minutes, 300 microns, or 15 minutes to -30 mm hg?",
+   "why": "Three slides give three pumpdown end points.",
+   "about": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "One cheatsheet says 3 inch PVC for the through-wall penetration, the installation cheatsheet says 2.5 inch PVC, and another slide gives 3 inch PVC in a 3.5 inch hole but asks about 2 inch. Which should new builds use?",
+   "why": "The cheatsheets disagree and the blocking aperture depends on it.",
+   "about": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "conflict",
+   "prompt": "The penetration slide says the line set is 16 feet; the heat pump mount slide says a 6 foot lineset is ok. What length should new builds use?",
+   "why": "The sources give different line set lengths.",
+   "about": [
+    26,
+    27
+   ]
+  },
+  {
+   "field": "variants",
+   "kind": "confirm",
+   "prompt": "The circuit list gives the heat pump a 30A 10/2 circuit; the SH2 slide has a 12k unit on a 15A fuse and says a 24k unit takes 20A but 30A won't hurt. Which unit size and breaker do new builds use?",
+   "why": "The circuit and breaker size differ by unit.",
+   "about": [
+    28,
+    29,
+    6
+   ]
+  },
+  {
+   "field": "dimensions",
+   "kind": "confirm",
+   "prompt": "A slide says the SH7 module is 3 feet 2 inches wide; the wiki calls it a 3x5 foot module, with 3 feet the width of metal siding. Which width do we draw?",
+   "why": "The wiki says 3 feet is the metal siding width.",
+   "about": [
+    0,
+    1
+   ]
+  }
+ ]
+}

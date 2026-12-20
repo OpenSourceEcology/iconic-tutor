@@ -1,0 +1,97 @@
+{
+ "key": "family:hvac-ventilation",
+ "statements": [
+  {
+   "field": "why",
+   "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Usual workflow requires using a template on a wall, and then attaching the heat pump mount, and then making the penetration through the wall. However, the OSE case does the penetration first. Meassure penetration location and module build phase, then penetration is installed. This is done prior to interior sheathing. Heat pump is mounted on an interface pladte."
+   }
+  },
+  {
+   "field": "why",
+   "text": "HVAC and MEP functional units are prepared as much as possible before going into wall modules, including cutting pipe, wire and other lengths, because the little steps and measurement take up most of the installation time and suit benchtop work.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "(HVAC + MEP) as much as possible prior to installing them into modules at the wall module build step or wall module installation setp - by digital design. Includes cutting pipe/wire/other lengths. The counterintuitive part is that the little steps are just details. The reality is that the little steps and measurement take up most of the installation time, so are best suited for benchtop work"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Flare joints get Nylog on the flare only, not the threads.",
+   "source": {
+    "deck": "1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "quote": "Nylog when connecting tubes, just on flare, not threads."
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Flare and torque: 18.4-19.2 in lb, and 33.2-34.7 lb.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Flare + Torque - 18.4-19.2 in lb, and 33.2-34.7 lb"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "To connect tubing, use Nylog and 11/16 and 15/16 crowfeet at 90+ degrees so the pivot point distance is the same.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Connect tubing  -  Use Nylog, 11/16, 15/16 crowfeet at 90+ deg so pivot point distance is same"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The outdoor unit assembly is lifted into place with a lift table.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Reattach bar to outdoor unit assembly\nLift into place with lift table"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "A slide asks whether the line set can be precut to length from the CAD or the tolerance is too tight, and says to try it with the formula 33 inches plus the length to the indoor unit joint.",
+   "source": {
+    "deck": "1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "quote": "Is it possible to precut length from the CAD, or is tolerance too tight? Try it, formula is 33” + length to indoor unit joint."
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Proper install cuts the line set to the correct length; otherwise you would coil the lines up (oil sump issues).",
+   "source": {
+    "page": "Heat Pump Installation",
+    "quote": "Proper install means you cut the line set to the correct length, otherwise you would coil them up (oil sump issues)"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "The outdoor unit may sit higher or lower than the indoor unit.",
+   "source": {
+    "page": "Heat Pump Installation",
+    "quote": "Outdoor unit may be higher or lower than indoor unit"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "joints",
+   "kind": "confirm",
+   "prompt": "The torque slide reads 18.4-19.2 in lb and 33.2-34.7 lb. Are those inch-pounds for the small line and foot-pounds for the large one, and which is which?",
+   "why": "The unit on the second number is missing, and a wrong torque cracks a flare.",
+   "about": [
+    3
+   ]
+  },
+  {
+   "field": "cuts",
+   "kind": "gap",
+   "prompt": "A slide proposes precutting the line set from CAD as 33 inches plus the length to the indoor unit joint. Did that formula hold, or did you still trim on site?",
+   "why": "It decides whether lines can be precut in the shop.",
+   "about": [
+    6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+  "key": "ICHL-170",
+  "statements": [
+    {
+      "field": "best_source",
+      "text": "The wiki page links the 'Utility channel trim with beadboard' slide for how the channel meets the finish.",
+      "source": {
+        "page": "31 Drywall + Utility Channel",
+        "quote": "Utility channel trim with beadboard"
+      },
+      "drop": "bare link label"
+    },
+    {
+      "field": "variants",
+      "text": "There is an 8 ft wall case for drywall with utility channel.",
+      "drop": "slide title only",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Iconic Drywall - 8’ case"
+      }
+    },
+    {
+      "field": "variants",
+      "text": "In the 9 to 10 ft case, which is used in production 2-story homes, the box is installed behind the drywall and an extender is added afterwards.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Iconic Drywall - 9’-10’ case\n\n\nConcept\nUsed in production 2-story homes\nBox is installed behind drywall, and extender is added afterwards."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "On walls, an unsupported bottom drywall edge can exist if a utility channel protects it; the channel protects the bottom 2 inches, and it is more robust if 3 to 4 inches are covered.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Walls - unsupported edge at bottom can exist - if protected by a utility channel. Channel protects bottom 2”, and more robust if 3-4” are covered."
+      }
+    },
+    {
+      "field": "dimensions",
+      "text": "In the 8 ft case the drywall is notched at the outlet because the box is deeper than the 1.5 inch depth of the channel.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Outlet box is installed right in the utility channel in the 8’ wall case to create a modular utility channel with outlets built right in favorable jurisdictions\nDrywall is notched at outlet location, as the outlet box is deeper than the 1.5” depth of the utility channel"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "The channel is made of 1x2 and 1x6 lumber.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Utility channel consists of 1x2 lumber and 1x6 lumber"
+      }
+    },
+    {
+      "field": "parts",
+      "text": "A 4 by 5.5 inch tab, made of 1x6 lumber, on the back side connects sections.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "4”x5.5” Tab (made of 1x6 lumber) on back side connects sections"
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "For drywall, OSE is migrating to recessed outlets, with boxes cut out after the drywall is up using magnetic location; the standard procedure is to put outlets above the utility channel, so the channel is simply an access cover.",
+      "source": {
+        "page": "31 Drywall + Utility Channel",
+        "quote": "For drywall, we are migrating to recessed outlets so that we can cover drywall and then cut out electrical boxes with magnetic location. The standard procedure for outlets is to put them above the utility channel, such that a new utility channel design, simply an access cover."
+      }
+    },
+    {
+      "field": "neighbors",
+      "text": "In the 8 ft wall case the outlet box is installed right in the utility channel, to make a modular channel with outlets built in, in favorable jurisdictions.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Outlet box is installed right in the utility channel in the 8’ wall case to create a modular utility channel with outlets built right in favorable jurisdictions"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Build the box into the channel before the channel is installed; for connecting to other boxes leave a long coiled tail and unwind it before installation.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "For utility channel, build box into channel prior to utility channel installation. For connecting to other boxes, leave a long tail coiled up and unwind prior to installation"
+      }
+    },
+    {
+      "field": "sequence",
+      "text": "Channel is built in long sections, straight runs are connected with a tab, and with 'successive overlap' each section locks in the next going clockwise, so one section for each channel can be pulled off.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "Build channel in long sections\nConnect straight runs with a tab\nUse ‘successive overlap’ method - going clockwise, each section locks in the next section such that one section for each channel can be pulled off"
+      }
+    },
+    {
+      "field": "mistakes",
+      "text": "At corners the channel is notched as needed so wires can pass through.",
+      "source": {
+        "deck": "1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+        "quote": "At corner, notch channel as needed so wires can pass through"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "field": "neighbors",
+      "kind": "conflict",
+      "prompt": "The wiki says the standard is outlets above the channel, with the channel only an access cover. The 8 foot drywall case builds the outlet box into the channel in favorable jurisdictions. Which should new builds use, or do both stand?",
+      "why": "It decides the channel depth and where the drywall is notched.",
+      "about": [
+        7,
+        8
+      ]
+    },
+    {
+      "field": "dimensions",
+      "kind": "gap",
+      "prompt": "Apart from notching the channel so wires pass, how do the channel and drywall meet at interior and exterior corners?",
+      "about": [
+        11
+      ]
+    },
+    {
+      "field": "dimensions",
+      "kind": "confirm",
+      "prompt": "The channel protects the bottom 2 inches of drywall, and covering 3 to 4 inches is more robust. Which do we build to?",
+      "why": "The channel height sets the blocking and the baseboard height.",
+      "about": [
+        3
+      ]
+    }
+  ]
+}

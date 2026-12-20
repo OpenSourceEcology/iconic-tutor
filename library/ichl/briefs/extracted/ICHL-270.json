@@ -1,0 +1,33 @@
+{
+ "key": "ICHL-270",
+ "statements": [
+  {
+   "field": "what",
+   "text": "The Seed Eco-Home 4 roof EPDM drawing labels an Insulation Box of 5 inches, alongside ceiling, fiber insulation, EPDM, termination bar, PV mount runners, gutter and OSB.",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Seed Eco-Home 4 - Roof EPDM\nCeiling\nFiber Insulation\nEPDM\nTermination Bar\nPV Mount Runners\nGutter\nInsulation Box - 5”\n \n\nOSB"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The top OSB binds the roof joists to the tapered roof box.",
+   "drop": "about the roof box; quote does not show it is the insulation box",
+   "source": {
+    "deck": "1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "quote": "Top OSB binds Roof Joists to tapered Roof Box"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "field": "what",
+   "kind": "gap",
+   "prompt": "What is the Insulation Box: a frame that holds the rigid roof insulation, or part of the tapered rafter box? What are its members and sizes?",
+   "why": "The sources only name it with the 5 inch label.",
+   "about": [
+    0
+   ]
+  }
+ ]
+}
