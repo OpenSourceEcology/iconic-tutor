@@ -270,6 +270,13 @@ function render() {
   $('project-label').hidden = !state;
   if (state) $('project-label').textContent = state.project.module_id + ' · ' + state.project.name + ' · Revision ' + state.project.version;
   if (claimedTask()) $('project-label').textContent += ' · Frontier usage linked to “' + claimedTask().title + '”';
+  document.getElementById('brief-link')?.remove();
+  if (state?.brief) {
+    const p = node('p'); p.id = 'brief-link';
+    link(p, 'What the builders have said about this module', state.brief.url);
+    p.append(' · ' + state.brief.first_done + ' of ' + state.brief.first_total + ' first facts settled');
+    $('project-label').after(p);
+  }
   drawMessages(); drawActions(); syncTransfer();
 }
 function currentBrief() {

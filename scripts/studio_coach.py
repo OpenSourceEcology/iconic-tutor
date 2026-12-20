@@ -22,14 +22,130 @@ MODULE_INTAKE = author.read_json(author.ROOT / "web/data/coach/module-intake.jso
 INTAKE = {row["id"]: row["prompt"] for row in MODULE_INTAKE if row["id"] in author.STREAMS}
 
 
-def lessons_for(project):
+REGISTRY_TITLE = "Iconic CAD Housing Library Registry"
+KNOWN_LIMIT = 4
+BRIEF_SOURCE_LIMIT = 6
+
+
+def load_brief(db, project):
+    """(brief, family) for the project's registry module, or None. Never raises: no brief means today's coach."""
+    module_id = project.get("module_id")
+    if db is None or author.is_part(module_id):
+        return None
+    try:
+        # Imported here so a broken brief catalog can never stop the coach from loading.
+        import expert_briefs
+        import module_brief
+        brief, family, _ = expert_briefs.current(db, module_id)
+        if module_brief.validate(brief) or (family is not None and module_brief.validate(family)):
+            return None
+        return brief, family
+    except Exception:
+        return None
+
+
+def registry_scope(statement):
+    """The boundary statement every registry module starts with. It says nothing the coach does not already show."""
+    sources = statement.get("sources") or []
+    return (statement.get("field") == "boundary" and statement.get("status") == "sourced"
+            and len(sources) == 1 and sources[0].get("title") == REGISTRY_TITLE)
+
+
+def statement_order(statement):
+    return 0 if statement.get("status") == "expert" else 1
+
+
+def credit(statement):
+    if statement.get("status") != "expert" and statement.get("sources"):
+        return statement["sources"][0].get("title") or "source"
+    return statement.get("by") or statement.get("confirmed_by") or "contributor"
+
+
+def brief_lessons(base, loaded):
+    """Generic intake lessons with what the brief knows and the first open question for each schema."""
+    import module_brief
+    brief, family = loaded
+    prompts = module_brief.coach_prompts(brief, family)
+    grouped = module_brief.by_field(brief, family)
+    stored = {q["field"] for q in brief.get("questions", []) if q.get("state") == "open"}
+    out = []
+    for row in base:
+        stream = "module" if row["id"] == "welcome" else row["id"] if row["id"] in author.STREAMS else None
+        entry = prompts.get(stream) if stream else None
+        fields = [f for f, spec in module_brief.FIELDS.items() if spec["stream"] == stream]
+        content = any(not registry_scope(s) for f in fields for s in grouped[f]) or bool(stored & set(fields))
+        if not entry or not content:
+            out.append(row)
+            continue
+        known = sorted((s for s in entry["known"] if not registry_scope(s)), key=statement_order)[:KNOWN_LIMIT]
+        steps = ["Known: %s: %s (%s)" % (s["label"], s["text"], credit(s)) for s in known]
+        lesson = {**row, "steps": [*steps, *row["steps"]]}
+        if entry["open"]:
+            lesson["prompt"] = entry["open"][0]["prompt"]
+        out.append(lesson)
+    return out
+
+
+def lessons_for(project, db=None):
+    """Lessons for a project. With a database handle, a registry module's lessons carry its brief."""
     module_id = project["module_id"]
     if author.is_part(module_id):
         return PART_LESSONS
     if module_id == "ICHL-015":
         return LESSONS
     wiki = {"label":"Open the module page", "url":f"{author.WIKI}/wiki/{module_id}"}
-    return [{**row, "resources":[wiki, *row["resources"]]} for row in MODULE_INTAKE]
+    lessons = [{**row, "resources":[wiki, *row["resources"]]} for row in MODULE_INTAKE]
+    loaded = load_brief(db, project)
+    if not loaded:
+        return lessons
+    try:
+        return brief_lessons(lessons, loaded)
+    except Exception:
+        return lessons
+
+
+def brief_sources(db, project, stream):
+    """Settled brief statements for one schema, shaped like the coach's other sources."""
+    if project["module_id"] == "ICHL-015":
+        return []
+    loaded = load_brief(db, project)
+    if not loaded:
+        return []
+    try:
+        import module_brief
+        brief, family = loaded
+        grouped = module_brief.by_field(brief, family)
+        rows = [s for f, spec in module_brief.FIELDS.items() if spec["stream"] == stream
+                for s in grouped[f] if module_brief.settled(s) and not registry_scope(s)]
+        out = []
+        for s in sorted(rows, key=statement_order)[:BRIEF_SOURCE_LIMIT]:
+            label = module_brief.FIELDS[s["field"]]["label"]
+            sourced = s["status"] != "expert" and s.get("sources")
+            if sourced:
+                first = s["sources"][0]
+                title, url = first.get("title") or "source", first.get("url") or ""
+            else:
+                title = ", ".join(filter(None, [credit(s), (s.get("at") or s.get("confirmed_at") or "")[:10]]))
+                url = "extract.html?key=" + project["module_id"]
+            out.append({"id": "brief-" + s["id"], "kind": "brief", "title": label + " · " + title,
+                        "url": url, "revision": s["id"], "excerpt": s["text"]})
+        return out
+    except Exception:
+        return []
+
+
+def brief_summary(db, project):
+    loaded = load_brief(db, project)
+    if not loaded:
+        return None
+    try:
+        import module_brief
+        state = module_brief.coverage(*loaded)
+        return {"key": project["module_id"], "ready": state["ready"], "first_done": state["first_done"],
+                "first_total": state["first_total"], "open": state["open"],
+                "url": "extract.html?key=" + project["module_id"]}
+    except Exception:
+        return None
 
 
 def coach(project):
@@ -106,6 +222,7 @@ def contribution_brief(task_id, project, lesson):
 def evidence(db, project, prompt="", stream=None, task=None):
     stream = stream or project["active_workstream"]
     current = author.sources_for(project["module_id"], stream, prompt, author.project_sources(db, project))
+    current = [*brief_sources(db, project, stream), *current]
     if task is None:
         task = next((row for row in TASKS if (row["module_id"], row["workstream"]) == (project["module_id"], stream)), None)
     build = project.get("build")
@@ -138,7 +255,7 @@ def evidence(db, project, prompt="", stream=None, task=None):
 
 def view(db, project):
     state = coach(project)
-    lessons = lessons_for(project)
+    lessons = lessons_for(project, db)
     lesson = next(item for item in lessons if item["id"] == state["lesson_id"])
     stream = next((row for row in build_report(project).get("workstreams", []) if row["id"] == lesson["workstream"]), None)
     if stream:
@@ -159,6 +276,7 @@ def view(db, project):
     public.pop("coach", None)
     return {"project": public, "lesson": lesson, "lessons": lessons, "messages": state["messages"],
             "pending": pending, "actions": list(choices(project).values()), "sources": evidence(db, project),
+            "brief": brief_summary(db, project),
             "links": {"author": f"author.html?project={project['id']}", "package": revision + "/package",
                       **({"publication": revision + "/publication"} if project.get("build") else {}),
                       "wiki": revision + "/wiki", "live_wiki": revision + "/wiki?source=live", "upload": wiki + "Special:Upload",
@@ -215,7 +333,7 @@ def orientation_sources():
     return refs
 
 
-def relevant_lesson(project, lesson, text):
+def relevant_lesson(project, lesson, text, db=None):
     # Answer common cross-lesson questions from their actual procedure even while
     # the builder's current workspace and pending workstream stay selected.
     topics = [("wiki", r"\b(wiki upload|upload|publish|wiki draft)\b"),
@@ -225,7 +343,7 @@ def relevant_lesson(project, lesson, text):
               ("repair", r"\b(obsolete|missing stud|failed drawing)\b"),
               ("bom", r"\b(price|supplier|quote|purchase)\b"),
               ("cuts", r"\b(kerf|cut list)\b")]
-    lookup = {item["id"]: item for item in lessons_for(project)}
+    lookup = {item["id"]: item for item in lessons_for(project, db)}
     if orientation_question(text):
         return lookup["welcome"]
     topic = next((key for key, pattern in topics if key in lookup and re.search(pattern, text, re.I)), None)
@@ -383,7 +501,7 @@ def answer(db, project, lesson, body, cookie, model_json):
     brief = {key: task[key] for key in ("id", "title", "question", "scope", "completion")} if task else None
     actions = choices(project, text)
     if not body.get("action_id") and not infer_action(text, actions):
-        lesson = relevant_lesson(project, lesson, text)
+        lesson = relevant_lesson(project, lesson, text, db)
     sources = [workflow_source(project, lesson), *evidence(db, project, text, lesson["workstream"], task)]
     if lesson["id"] in ("welcome", "evidence"):
         sources.extend(orientation_sources())
@@ -528,7 +646,7 @@ def dispatch(method, target, body, model_json, cookie=""):
         if type(expected) is not int or project["version"] != expected:
             raise author.RequestError("The project changed. Reload this revision before continuing.", 409)
         state = coach(project)
-        lessons = {lesson["id"]: lesson for lesson in lessons_for(project)}
+        lessons = {lesson["id"]: lesson for lesson in lessons_for(project, db)}
         files = None
         operation = segments[-1]
         if operation == "lesson":
