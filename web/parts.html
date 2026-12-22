@@ -1,46 +1,100 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parts library tutor · Open Source Ecology</title><link rel="stylesheet" href="css/studio.css"><link rel="stylesheet" href="css/coach.css"><link rel="stylesheet" href="css/parts.css"></head>
-<body><header class="masthead"><a class="wordmark" href="studio.html">✳ OPEN SOURCE ECOLOGY</a><nav aria-label="Tutor navigation"><a class="section-nav-link" href="studio.html">All lessons</a> <a class="section-nav-link" href="coach.html">Module tutor</a></nav></header>
-<main class="coach parts"><h1>Parts library tutor</h1><p class="intro-text">Help the next builder recognize a part. Find one item in the Seed Eco-Home 4 materials list and show where it appears in a photo or CAD model.</p>
-<nav class="links" aria-label="Parts"><a href="#start">Start a record</a><a href="#sources">Search libraries</a><a href="#academy">Future Builders Academy</a><a href="#trimmer">Worked example</a></nav>
+<title>Parts library tutor · Open Source Ecology</title><link rel="stylesheet" href="css/studio.css"><link rel="stylesheet" href="css/coach.css"><link rel="stylesheet" href="css/parts.css?v=library-2"><link rel="stylesheet" href="css/suite.css">
+<script type="module" src="js/suite.js"></script></head>
+<body><header class="suite">
+  <a class="brand" id="studio-home" href="studio.html"><b aria-hidden="true">✳</b> Iconic Tutor <span>Open Source Ecology</span></a>
+  <nav aria-label="Iconic Tutor"><a id="back-to-studio" href="studio.html">Studio</a></nav>
+</header>
+<main class="coach parts desk">
+  <div class="part-heading">
+    <div><p class="part-kicker">Iconic CAD &nbsp; / &nbsp; Field guide</p>
+      <h1>Parts library tutor</h1>
+      <p>Could another builder find the same part from your notes?</p>
+      <ol class="route"><li>Pick a part</li><li>Check a source</li><li>Leave a field note</li></ol>
+    </div>
+    <img class="detail-art" src="data/coach/field-guide.svg" width="386" height="196" alt="">
+  </div>
+  <aside class="part-rail">
+    <label for="view-picker">Part library</label><select id="view-picker"></select>
+    <nav aria-label="Part library">
+      <strong>Contribute</strong>
+      <a href="#first-task">Check one item</a>
+      <a href="#compare">Compare sources</a>
+      <a href="#start">Start a record</a>
+      <strong>Reference</strong>
+      <a href="#cad">Search CAD files</a>
+      <a href="#sources">Source libraries</a>
+      <a href="#trimmer">Worked example</a>
+      <a href="#doors">Door framing</a>
+      <a href="#academy">Academy practice</a>
+    </nav>
+  </aside>
+  <div class="part-body">
 <section id="first-task">
   <span class="section-label">SEED ECO-HOME 4 · WALLS</span>
-  <h2>Check one item</h2>
-  <p>Choose a row to open its field notes. Cite the exact photo or CAD object. If you can’t confirm a match, leave the next builder a specific question.</p>
+  <h2>Pick a wall component</h2>
+  <p>Open a part below. Follow its spreadsheet link, then look for a photo or drawing that confirms the size and use. Add the row to your notes and describe what you found.</p>
+  <details class="sample"><summary>What if I can’t confirm a match?</summary>
+    <p>Leave a specific question. For example, “The wall list names a 2½″ deck screw in row 49. Which installation photo or drawing identifies that length at the joint?”</p>
+    <a href="#compare">Try a comparison with two sources →</a>
+  </details>
   <div id="assignments"></div>
-  <div id="compare" hidden>
-    <h3>Compare a spreadsheet row with a slide</h3>
+  <p class="next-link">Have a part in mind? <a href="#cad">Find a CAD file →</a></p>
+</section>
+<section id="compare" hidden>
+    <h2>Compare a spreadsheet row with a slide</h2>
     <p>The same label appears in both sources. Check whether the size, material and use agree. Record any differences.</p>
     <form id="compare-form">
       <label>Part to investigate<select id="pair"></select></label>
       <button>Compare sources →</button>
     </form>
-  </div>
-  <p id="storage">Download your notes or bring them into the workshop with an invitation.</p>
+  <p class="next-link">Can’t find a match? <a href="#start">Start a part record →</a></p>
 </section>
-<section id="start"><h2>Start a part record</h2><p>Check the <a href="https://wiki.opensourceecology.org/wiki/MPL-ICHL_Registry">MPL-ICHL Registry</a> and the <a href="https://wiki.opensourceecology.org/wiki/Master_Part_List">38 categories</a> first. Reuse an existing name when the same part appears in several modules. A draft name and workshop number stay local until registry review.</p>
+<section id="start" hidden><h2>Start a part record</h2><p>Check the <a href="https://wiki.opensourceecology.org/wiki/MPL-ICHL_Registry">MPL-ICHL Registry</a> and the <a href="https://wiki.opensourceecology.org/wiki/Master_Part_List">38 categories</a> first. Reuse an existing name when the same part appears in several modules. A draft name and workshop number stay local until registry review.</p>
+<div id="selected-file" hidden>Source for your field notes · <a target="_blank" rel="noopener noreferrer"></a> <button type="button">Remove</button><p>Choose the category and enter the part name you can identify in this file. Add the citation in the tutor.</p></div>
 <form id="start-part"><label>Category<select id="category" required></select></label><label>Part name or existing slug<input id="slug" list="known" required maxlength="62" value="2x6"></label><datalist id="known"></datalist>
 <label>Used in<select id="parent"></select></label><label>Contributor initials<input id="initials" pattern="[A-Za-z0-9.\-]{1,16}" maxlength="16" autocomplete="off"></label>
-<button>Open part tutor →</button></form><p id="identity" role="status"></p></section>
-<section id="sources">
-  <h2>Search the source libraries</h2>
-  <p>Look for a drawing, a visual bill of materials (vBOM) or an existing part record before starting another one.</p>
-  <div id="libraries"></div>
+<button>Open part tutor →</button></form><p id="identity" role="status"></p>
+<h3>From parts to structural modules</h3><p>Start with foundations, then wall types and truss types. Select the module that uses your part above. <a href="https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h2e9a746de37e78b5_0_35">Open the structural inventory</a>.</p>
+<p><a id="module-tutor" href="coach.html?module=ICHL-302">Open the selected module tutor</a> · <a id="module-wiki" href="https://wiki.opensourceecology.org/wiki/ICHL-302">Read its wiki record</a></p><a href="slide-icons.html">Compile a Google Slides icon in FreeCAD →</a></section>
+<section id="cad" hidden>
+  <h2>Find a CAD file</h2>
+  <p>Search OSE library links and the <a href="https://starterkit.goodancestor.com/#files">Civilization Starter Kit</a> wiki archive. Open a source page to inspect the file. It may contain a whole assembly. Check the revision and license before reuse.</p>
+  <div id="cad-filters" class="source-filters">
+    <input type="search" id="cad-search" aria-label="Search CAD files" placeholder="Try trellis, elbow or bearing">
+    <select id="cad-format" aria-label="CAD format"><option value="">All formats</option></select>
+    <select id="cad-group" aria-label="Source collection"><option value="">All collections</option></select>
+    <button id="cad-clear">Clear</button>
+  </div>
+  <p role="status" id="cad-count" tabindex="-1">Loading file names…</p>
+  <ul id="cad-list"></ul>
+  <div class="paging"><button id="cad-prev" disabled>← Previous</button><button id="cad-next" disabled>Next →</button></div>
+  <p class="next-link">Looking for drawings or slides? <a href="#sources">Search source libraries →</a></p>
 </section>
-<section id="academy">
+<section id="sources" hidden>
+  <h2>Search the source libraries</h2>
+  <p>Look for a drawing, a visual bill of materials (vBOM) or an existing part record before starting another one. You can also <a href="#cad">search CAD files by name</a>.</p>
+  <div id="libraries"></div>
+  <p class="next-link"><a href="#start">Start a record with your source →</a></p>
+</section>
+<section id="academy" hidden>
   <span class="section-label">FUTURE BUILDERS ACADEMY · SUMMER 2027</span>
   <h2>Practice with a partner</h2>
-  <p>Pick two similar screws above. Find the evidence for each size, then ask a partner to repeat the match using only your notes. Record the time, mismatches and missing details. Revise one clue and try again.</p>
+  <p>Choose two deck screws from the wall materials list. Find the evidence for each size, then ask a partner to repeat the match using only your notes. Record the time, mismatches and missing details. Revise one clue and try again.</p>
   <p><a href="#first-task">Choose a part</a> · <a href="https://wiki.opensourceecology.org/wiki/Rapid_Learning_Facility_Microskills">Explore the microskills list</a> · <a href="https://wiki.opensourceecology.org/wiki/Iconic_Learning_for_the_Future_Builders_Acadamy#The_Grand_Experiment">Read the experiment plan</a></p>
   <h3>Rapid learning resources</h3>
   <div id="learning"></div>
 </section>
-<section id="trimmer"><h2>Work through a Maysville 2×6</h2><p>Follow the left trimmer from the first-floor double door through all eleven schemas. The example includes an editable FreeCAD part, a drawing, cut list, BOM, icon inputs and a comparison with the source solid.</p>
-<p><a href="coach.html?part=MPL-01-2x6&amp;used_in=ICHL-302&amp;reference=trimmer&amp;lesson=geometry">Open the worked trimmer in the tutor</a> · <a href="data/coach/trimmer.zip" download>Download the reference package</a></p></section>
-<section id="doors"><h2>Door framing library</h2><p><a href="https://wiki.opensourceecology.org/wiki/ICHL-302">ICHL-302</a> is the wiki target for the framing around interior and exterior door openings. Use the <a href="https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library_Registry#ICHL-302">registry row</a> for its scope. The <a href="https://wiki.opensourceecology.org/wiki/ICHL-276">garage door header has its own record, ICHL-276</a>.</p>
+<section id="trimmer" hidden><h2>Work through a Maysville 2×6</h2><p>Follow the left trimmer from the first-floor double door through all eleven schemas. The example includes an editable FreeCAD part, a drawing, cut list, BOM, icon inputs and a comparison with the source solid.</p>
+<p><a href="coach.html?part=MPL-01-2x6&amp;used_in=ICHL-302&amp;reference=trimmer&amp;lesson=geometry">Open the worked trimmer in the tutor</a> · <a href="data/coach/trimmer.zip" download>Download the reference package</a></p><p class="next-link"><a href="#doors">Inspect the full door frame →</a></p></section>
+<section id="doors" hidden><h2>Door framing library</h2><p><a href="https://wiki.opensourceecology.org/wiki/ICHL-302">ICHL-302</a> is the wiki target for the framing around interior and exterior door openings. Use the <a href="https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library_Registry#ICHL-302">registry row</a> for its scope. The <a href="https://wiki.opensourceecology.org/wiki/ICHL-276">garage door header has its own record, ICHL-276</a>.</p>
 <h3>Maysville 1.3k variants</h3><p>Open the <a href="https://drive.google.com/file/d/144Nv-Esxe3_kN4BwLTOm7HYDOBJqvu0S/view">SH4 master FreeCAD file</a> and inspect the named solids. Dimensions below describe the modeled geometry. Load capacity and as-built dimensions need separate evidence.</p>
 <p><a href="data/coach/maysville-double-door.FCStd">Download the Maysville double-door frame</a>. The extract keeps the source position and all 22 solids. FreeCAD flags source Solid10 as invalid with zero volume. The measurements below use other solids.</p><div id="variants"></div><h3 id="garage-header">Measured openings and header evidence</h3><div id="measurements"></div><p>Marcin recorded a 14-foot garage opening. The two face pairs above measure about 16 feet in this model. Matching the opening to his photograph or site measurement is still open. <a href="https://wikibot.goodancestor.com/decisions#decision-20260904-201903-697242655-5085">Read the recorded garage answer</a>.</p><p><a href="data/coach/maysville.json">Source file hash and FreeCAD face references</a> · <a href="https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_3D_CAD">Door variants, build sheets and detail CAD</a></p>
-</section><section><h2>From parts to structural modules</h2><p>Start with foundations, then wall types and truss types. Select the module that uses your part above. <a href="https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk/edit#slide=id.h2e9a746de37e78b5_0_35">Open the structural inventory</a>.</p>
-<p><a id="module-tutor" href="coach.html?module=ICHL-302">Open the selected module tutor</a> · <a id="module-wiki" href="https://wiki.opensourceecology.org/wiki/ICHL-302">Read its wiki record</a></p><a href="slide-icons.html">Compile a Google Slides icon in FreeCAD →</a></section><p><a href="part-reviews.html">Workshop part registry reviews</a></p></main>
-<script type="module" src="js/parts.js"></script></body></html>
+</section><div class="desk-footer">
+  <p id="storage">Notes stay in this browser. Download them or bring them into the workshop with an invitation.</p>
+  <a href="part-reviews.html">Workshop part registry reviews →</a>
+</div>
+</div>
+</main>
+<script type="module" src="js/parts.js?v=library-2"></script></body></html>

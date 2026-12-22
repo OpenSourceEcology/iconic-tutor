@@ -202,3 +202,11 @@ Check the [MPL-ICHL Registry](https://wiki.opensourceecology.org/wiki/MPL-ICHL_R
 The source browser indexes the [library inventory](https://wiki.opensourceecology.org/wiki/Existing_Part_Libraries_at_OSE) and [Future Builders Academy knowledge base](https://wiki.opensourceecology.org/wiki/Iconic_Learning_for_the_Future_Builders_Acadamy). Titles and groupings come from OSE contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The index retains revision numbers. Word counts approximate visible text, excluding the table of contents. A short page may point to a much longer external resource. With beautifulsoup4 installed, run `python scripts/index_learning.py reports/ose-index --refresh` and review the JSON diff before publishing a refresh.
 
 The comparison menu pairs a worksheet cell with an editable slide that uses the same label. The draft slug and suggested category help contributors open the same question. Compare the two records before using a shared name as evidence of part identity. The invitation workflow carries citations with the field note.
+
+### Find and cite a CAD source
+
+Open [Search CAD files](https://opensourceecology.github.io/iconic-tutor/parts.html#cad) from **All tools**. Filter by file name, format or collection. **Use as source** opens a draft. Choose the part name and category, then add the citation in the evidence lesson. Check the object name, revision, permissions and dimensions independently. A file may contain multiple assemblies.
+
+The December 2026 index in `web/data/coach/cad-sources.json` combines the OSE library survey and the [Civilization Starter Kit](https://starterkit.goodancestor.com/#files) wiki snapshot. Each entry links to the source page and identifies the indexed file or archive member by SHA-256. Source pages may change. The collection shows one route to a file. It does not classify the part. OSE wiki attribution and license are above. No CAD from this index is served by the tutor.
+
+Run `node scripts/verify_parts.mjs` against the Pages preview to check the menu, deep links, CAD search and citation flow.

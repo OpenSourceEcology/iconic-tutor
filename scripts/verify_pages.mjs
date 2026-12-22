@@ -27,8 +27,10 @@ try {
     if (deployment.workshop_url) assert.equal(await link.getAttribute("href"),deployment.workshop_url);
   }
   assert.equal(await page.getByRole("link",{name:"Read the module lessons"}).getAttribute("href"),"coach.html");
+  await page.locator(".suite summary").click();
   assert.equal(await page.getByRole("link",{name:"Build a module package"}).getAttribute("href"),"author.html");
   assert.equal(await page.getByRole("link",{name:"Choose a contribution"}).getAttribute("href"),"contribute.html");
+  await page.keyboard.press("Escape");
   await page.locator("#mount-fit").click();
   await page.waitForFunction(
     () => document.querySelector("#viewport").dataset.livePlateWidth === "90",
@@ -54,13 +56,18 @@ try {
   );
   await page.goto(url + "studio.html");
   await page.locator('.lesson-picker a[href="parts.html"]').click();
-  await page.locator("#learning li").first().waitFor();
+  await page.locator('.part-rail a[href="#sources"]').click();
+  await page.locator("#libraries li").first().waitFor();
   assert.equal(await page.locator("#category option").count(), 38);
   await page.getByRole("searchbox", {name:"Search source libraries"}).fill("SharkBite");
   assert.equal(await page.locator("#libraries li").count(), 1);
+  await page.locator('.suite a[href="parts.html#academy"]').click();
   await page.locator("#learning input[type=checkbox]").check();
   await page.locator("#learning button").click();
   assert.ok(await page.locator("#learning li").count() > 6);
+  await page.goBack();
+  assert.equal(await page.locator("#libraries input").inputValue(), "SharkBite");
+  await page.locator('.part-rail a[href="#compare"]').click();
   await page.locator("#pair").selectOption("MPL-03-hurricane-ties");
   await page.locator("#compare-form button").click();
   await page.locator("#assignment button").click();
@@ -75,6 +82,7 @@ try {
   await page.locator("#next").click();
   assert.equal(await page.locator("#lesson").inputValue(), "rationale");
   await page.goto(url + "parts.html");
+  await page.locator('.part-rail a[href="#trimmer"]').click();
   await page.getByRole("link", {name:"Open the worked trimmer in the tutor"}).click();
   await page.getByRole("button",{name:"11. Parametric Icons",exact:true}).click();
   await page.getByRole("link", {name:"Compile a Slides icon"}).click();
@@ -84,6 +92,8 @@ try {
   assert.equal(new URL(page.url()).searchParams.get("lesson"), "icons");
   assert.equal(new URL(page.url()).searchParams.get("reference"), "trimmer");
   await page.getByRole("link",{name:"Parts library tutor",exact:true}).click();
+  assert.equal(new URL(page.url()).hash,"#trimmer");
+  await page.locator('.part-rail a[href="#start"]').click();
   await page.locator("#module-tutor").click();
   await page.getByRole("link",{name:"Open the module page"}).waitFor();
   assert.ok(await page.locator(".lesson-grid").isVisible());

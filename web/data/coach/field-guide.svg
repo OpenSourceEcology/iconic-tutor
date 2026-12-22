@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 196" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(37)"><path stroke="#d1894e" d="M1 0v5"/></pattern>
+    <g id="stock" stroke="#253d36" stroke-width="1.4">
+      <path fill="#e0a865" d="M38 115 237 57l71 21v24l-199 59-71-22z"/>
+      <path fill="#f2d18e" d="M38 115 237 57l71 21-199 59z"/>
+      <path fill="#bd7948" d="M38 115l71 22v24l-71-22z"/>
+      <path fill="url(#hatch)" d="M38 115l71 22v24l-71-22z"/>
+      <path stroke="#925930" stroke-width="1" d="M68 115q55-19 97-28t54-16m-126 50q50-16 96-27t78-22m-138 72 49-15q43-14 69-18t53-17m-87 13 67-23m-160 65 20-6"/>
+      <path stroke="#ffe9b6" d="m110 138 197-58M39 117l68 21"/>
+      <path stroke="#714126" d="M43 135q23-13 51 17m-35-14q13-1 24 10M49 124q24-3 45 18"/>
+    </g>
+    <g id="screw" stroke="#19382f" stroke-width="1.2">
+      <path fill="#d1dbca" d="M-10 0h20v4l-7 7v31L0 51l-3-9V11l-7-7Z"/>
+      <ellipse cy="0" rx="10" ry="3.7" fill="#f8f7e6"/>
+      <path d="M-5 0H5M0-2v4M-4 20l8-3m-8 8 8-3m-8 8 8-3m-8 8 8-3m-8 8 8-3m-7 8 6-3"/>
+    </g>
+  </defs>
+  <g stroke="#cee1ba" stroke-width=".9" opacity=".85">
+    <path stroke-dasharray="4 5" d="M16 121 266 48m-23 49 97-29M109 130v55m199-94v48M38 111v51M6 131l120 37"/>
+    <path d="M112 178l196-58m-193 53-6 10m202-68-6 10M39 153l67 21m-71-18 8-7m59 29 8-7"/>
+  </g>
+  <use href="#stock"/>
+  <g stroke="#fcf6de" stroke-dasharray="3 4"><path d="M113 82v27m67-47v27m65-45v26"/></g>
+  <g fill="#58412c"><ellipse cx="113" cy="109" rx="3.5" ry="1.7"/><ellipse cx="180" cy="89" rx="3.5" ry="1.7"/><ellipse cx="245" cy="70" rx="3.5" ry="1.7"/></g>
+  <use href="#screw" x="113" y="31"/><use href="#screw" x="180" y="11"/>
+  <g stroke="#d5e7a9"><circle cx="245" cy="70" r="17"/><path d="M258 58l25-25h65M210 128l29 24h88"/></g>
+  <g fill="#d5e7a9" font-family="monospace" font-size="10" letter-spacing="1"><text x="285" y="27">DETAIL A</text><text x="258" y="166">FIG. 01</text></g>
+</svg>

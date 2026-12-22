@@ -5,9 +5,13 @@
   <title>Iconic Tutor · A village of twelve</title>
   <link rel="stylesheet" href="css/studio.css?v=20260912-village-4"><link rel="stylesheet" href="css/village.css?v=20260912-village-4">
   <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
-</head>
+<link rel="stylesheet" href="css/suite.css">
+<script type="module" src="js/suite.js"></script></head>
 <body class="village">
-<header class="masthead"><a class="wordmark" href="studio.html"><span class="mark">✳</span> OPEN SOURCE ECOLOGY</a><span class="edition">ICONIC TUTOR</span><nav><a href="studio.html?lesson=house">Housing</a><a href="studio.html?lesson=machines">Machines</a><a href="village.html" aria-current="page">Village</a></nav></header>
+<header class="suite">
+  <a class="brand" id="studio-home" href="studio.html"><b aria-hidden="true">✳</b> Iconic Tutor <span>Open Source Ecology</span></a>
+  <nav aria-label="Iconic Tutor"><a id="back-to-studio" href="studio.html">Studio</a></nav>
+</header>
 <main>
   <section class="village-heading"><div><p class="eyebrow">03 / VILLAGE CONSTRUCTION SET</p><h1>A place to live.<br><em>A village to shape.</em></h1><p>Twelve two-story cabins. One shared landscape. Build the plan with your tutor.</p></div><div class="file-actions"><button id="save">Save project ↓</button><button id="open">Open project</button><input id="file" type="file" accept=".json,application/json" hidden><button id="export">Export plan ↓</button></div></section>
   <div id="notice" role="status" aria-live="polite">Loading the source cabin…</div>

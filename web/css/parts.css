@@ -15,11 +15,7 @@
 .parts form label {max-width:100%;min-width:0}
 #variants details {border-bottom:1px solid var(--line);padding:.65rem 0;overflow-x:auto}
 #variants summary {cursor:pointer;font-weight:600}
-#first-task {background:#e9efdf;border:0;border-radius:10px;padding:clamp(1rem,3vw,2rem)}
-#assignments,.source-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.65rem;list-style:none;padding:0}
-#assignments a {display:grid;gap:.4rem;background:var(--white);padding:.9rem 1rem;border-radius:6px;color:var(--forest);font-size:.86rem;text-decoration:none;border:1px solid var(--line)}
-#assignments strong {font-size:1.04rem}
-#assignments a:is(:hover,:focus-visible) {border-color:var(--forest);background:#fbfff3}
+.source-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.65rem;list-style:none;padding:0}
 #storage,.source-filters~p {font-size:.9rem;margin-bottom:0}
 .source-filters {display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}
 .source-filters input[type=search] {width:20rem}
@@ -28,4 +24,114 @@
 .source-list~a {display:inline-block;font-size:.86rem;margin:.8rem 0}
 .source-list~button {margin-right:1rem}
 .parts #identity {overflow-wrap:anywhere}
-#compare {margin-top:1.4rem;border-top:1px solid #cbd5bf;padding-top:1rem}
+
+/* Part library workspace */
+.desk {display:grid;max-width:78rem;grid-template-columns:13rem minmax(0,1fr);gap:1.75rem 2.7rem;margin-top:1.45rem}
+.part-heading {grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.part-heading h1 {font-size:clamp(2.2rem,4.3vw,3.7rem)}
+.part-heading p {margin:.5rem 0 0;max-width:61ch;color:#48584a;font-size:1.05rem}
+.part-heading .part-kicker,.part-rail strong,.desk .section-label {margin:0;font-size:.7rem;font-weight:750;color:#526941;text-transform:uppercase;letter-spacing:.12em}
+.detail-art {flex:none}
+.part-rail {position:sticky;top:1.4rem;align-self:start}
+.part-rail strong {display:block;padding:.55rem .9rem}
+.part-rail a+strong {margin-top:1.25rem}
+.part-rail a {display:block;border-radius:6px;padding:.78rem .9rem;text-decoration:none;font-size:.95rem;margin:.1rem 0;font-weight:540}
+.part-rail a:hover {background:#e6ebdc}
+.part-rail a[aria-current] {background:#304831;color:white;font-weight:650}
+.part-rail a[aria-current]::after {content:'›';float:right;color:var(--green)}
+.part-rail label,.part-rail select {display:none}
+.part-body {min-width:0}
+.desk .part-body section {margin:0;background:var(--white);padding:clamp(1.2rem,2.55vw,2.1rem);border:1px solid var(--line);border-radius:10px}
+.desk h2 {margin-top:0}
+.desk span+h2 {margin-top:.45rem}
+.desk h3 {margin-top:1.6rem}
+.desk section p {max-width:68ch;margin:.7rem 0 1rem}
+.desk section p:last-child {margin-bottom:0}
+.desk .next-link {border-top:1px solid var(--line);padding-top:1rem;font-size:.91rem}
+.desk a:not(.part-rail a) {text-decoration-color:#90a87e}
+.desk a:hover {text-decoration-color:currentColor}
+.desk button:hover {background:#465f39}
+#assignments {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin:1.35rem 0}
+#assignments a {display:grid;align-items:center;border-radius:6px;border:1px solid #d9dfd2;color:var(--forest);text-decoration:none}
+#assignments strong {font-size:1.06rem}
+#assignments a:after {content:'→';font-size:1.25rem}
+#assignments a:is(:hover,:focus-visible) {border-color:#6d8559;background:#e6efcf}
+.desk form {background:#f2f4ea;padding:1.2rem;border-radius:6px;gap:1rem}
+#start-part {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.desk form :is(input,select) {width:100%;max-width:100%;height:2.8rem;font-weight:450}
+.desk form button {justify-self:start;min-height:2.8rem}
+#compare-form label {flex:1 1 18rem}
+.desk .source-filters>* {max-width:100%;min-width:0}
+.desk .source-list {grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.3rem}
+.desk-footer {color:#53624f;font-size:.88rem;line-height:1.6}
+.desk-footer #storage {margin:.95rem 0 .3rem}
+@media(max-width:930px){
+ .desk {grid-template-columns:11.7rem minmax(0,1fr);gap:1.3rem}
+}
+@media(max-width:760px){
+ .desk {display:block;margin-top:1.1rem}
+ .part-rail nav,.part-heading .part-kicker {display:none}
+ .part-heading p {font-size:.94rem}
+ .part-rail {top:0;background:var(--paper);padding:.4rem 0 .8rem;z-index:1}
+ .part-rail select {display:block;background:#304831;color:white;max-width:none;width:100%;font-weight:600;padding:.75rem}
+ .part-rail label {display:block;position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .desk .part-body section {padding:1rem;scroll-margin-top:5rem}
+ .desk [id] {scroll-margin-top:5rem}
+ .desk form {padding:.8rem}
+}
+@media(max-width:540px){
+ #assignments,#start-part,.desk .source-list {grid-template-columns:1fr}
+ #assignments a {min-height:3.35rem}
+ #assignments strong {grid-column:2;font-size:.96rem}
+}
+.desk .part-heading {background-color:#213f35;color:#fffdf1;border:0;padding:1.5rem clamp(1.3rem,3vw,2.6rem);border-radius:12px;position:relative;isolation:isolate;overflow:hidden}
+.part-heading:before {content:"";position:absolute;inset:0;background-image:linear-gradient(#ebffd50e 1px,transparent 1px),linear-gradient(90deg,#ebffd50e 1px,transparent 1px);background-size:20px 20px;mask-image:linear-gradient(90deg,transparent 28%,black);z-index:-1}
+.desk .detail-art {width:36%;height:auto;max-height:12rem;margin:-1rem 0}
+.desk .part-heading p {color:#ecf0e5}
+.desk .part-heading .part-kicker {color:#d3eaa4;font:.74rem ui-monospace,monospace;letter-spacing:.14em}
+.desk h1 {font-weight:500;letter-spacing:-.045em;margin:.55rem 0}
+.route {display:flex;gap:1.15rem;flex-wrap:wrap;margin:1.15rem 0 0;list-style:none;padding:0;counter-reset:step}
+.route li {font-size:.88rem;display:flex;align-items:center;gap:.42rem}
+.route li:before {counter-increment:step;content:counter(step);font-size:.75rem;display:grid;place-items:center;background:#dbeaaf;color:#1e4033;width:1.42rem;height:1.42rem;border-radius:50%;font-weight:750}
+.desk h2 {font-weight:500}
+.desk .sample {font-size:.94rem;color:#415939}
+.sample summary {text-decoration:underline;text-decoration-color:#abbc91;text-underline-offset:4px}
+.sample[open],#selected-file {background:#f4f4e5;border-radius:6px;padding:1rem;margin-bottom:1rem;overflow-wrap:anywhere}
+#assignments a {grid-template-columns:4rem 1fr auto;grid-template-rows:auto auto;gap:.22rem .8rem;background:#fffef9;padding:.75rem}
+#assignments a:after {grid-row:1/3;grid-column:3;margin-right:.3rem}
+#assignments span,#assignments strong {grid-column:2}
+#assignments img {width:100%;grid-column:1;grid-row:1/3;background:#eff2e5;border-radius:6px}
+#assignments span {align-self:end;font:.75rem ui-monospace,monospace;color:#577054;text-transform:uppercase;letter-spacing:.07em}
+#assignments strong {align-self:start}
+#cad-list {list-style:none;padding:0}
+#cad-list li {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem .8rem;align-items:center;padding:.95rem 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#cad-list li button {grid-area:1/2/3/3}
+#cad-list li a {font-weight:600}
+#cad-list li small {grid-column:1}
+#cad-filters select,#cad-filters input {flex:1 1 11rem}
+#cad-count {font-variant-numeric:tabular-nums}
+.desk button:disabled {background:#d5dacd;color:#525e50}
+.desk :is(.source-list,#cad-list) a {line-height:1.4}
+@media(max-width:960px){
+ #assignments a {grid-template-columns:3rem 1fr auto;gap:.2rem .5rem}
+ .route {gap:.65rem}
+ .route li {font-size:.8rem}
+}
+@media(max-width:760px){
+ .desk {margin-top:.75rem}
+ .desk .part-heading {padding:1.15rem;margin-bottom:.28rem}
+ .desk .part-heading p {max-width:29ch;font-size:.93rem;margin:.3rem 0 0}
+ .desk .part-heading h1 {font-size:clamp(1.76rem,7.5vw,2.5rem);margin:.1rem 0}
+ .route {margin-top:.8rem;gap:.45rem}
+ .route li {font-size:.77rem;gap:.25rem}
+ .route li:before {width:1.1rem;height:1.1rem;font-size:.68rem}
+ .desk .detail-art {display:block;position:absolute;width:29%;right:-1%;top:40%;opacity:.85;z-index:-1}
+}
+@media(max-width:490px){
+ .route {flex-direction:column;gap:.24rem}
+ .desk .detail-art {width:48%;top:auto;bottom:12%;right:-2%}
+ #cad-list li {display:block}
+ #cad-list li small {display:block;margin:.35rem 0}
+ #assignments a {grid-template-columns:3.25rem 1fr auto;gap:.15rem .75rem}
+}
+@media(max-width:370px){.desk .detail-art {display:none}}

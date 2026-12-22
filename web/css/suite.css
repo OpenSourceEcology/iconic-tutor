@@ -1,0 +1,26 @@
+.suite {display:flex;align-items:center;justify-content:space-between;position:relative;z-index:10;gap:1rem;margin:0 4%;padding:1rem 0;border-bottom:1px solid #ccd3c5;color:#27382d}
+.suite a,.suite summary {text-decoration:none;line-height:1.4;font-size:.88rem;font-weight:600;white-space:nowrap}
+.suite a.brand {display:flex;align-items:center;gap:.5rem;letter-spacing:-.035em;font-size:1.3rem}
+.suite .brand b {font:2.15rem/1 Georgia;color:#5b7438}
+.suite .brand span {letter-spacing:.08em;text-transform:uppercase;font-size:.62rem;margin-left:.3rem;padding-left:.7rem;border-left:1px solid #b4bcab}
+.suite nav {display:flex;align-items:center;gap:.25rem}
+.suite nav a,.suite summary {display:block;border-radius:6px;padding:.62rem .92rem}
+.suite summary {cursor:pointer;list-style:none;background:#304831;color:white}
+.suite summary::-webkit-details-marker {display:none}
+.suite summary:after {content:'⌄';margin-left:.55rem}
+.suite details[open] summary:after {content:'⌃'}
+.suite nav a:hover,.suite nav a:focus-visible {background:#e6ebdc}
+.suite nav a[aria-current],.suite summary.active {background:#dbeaaf;color:#243822}
+.suite .tool-list {position:absolute;top:calc(100% - .4rem);right:0;width:min(54rem,100%);display:grid;grid-template-columns:repeat(4,1fr);background:#fffef9;border:1px solid #cdd6c6;box-shadow:0 12px 32px #1e33241a;border-radius:.6rem;padding:1rem;max-height:70vh;overflow:auto}
+.suite .tool-list strong {display:block;padding:.5rem .65rem;color:#576c46;font-size:.73rem;text-transform:uppercase;letter-spacing:.06em}
+.suite .tool-list a {font-size:.85rem;white-space:normal;padding:.55rem .65rem}
+.suite-context {display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 4%;font-size:.88rem}
+@media(max-width:960px){.suite .brand span {display:none}}
+@media(max-width:760px){
+ .suite {display:block;padding:.65rem 0 .45rem}
+ .suite nav {margin-top:.45rem;justify-content:space-between;max-width:26rem}
+ .suite nav>a {padding:.56rem .45rem;font-size:.81rem}
+ .suite summary {position:absolute;top:.7rem;right:0;font-size:.8rem;padding:.49rem .7rem}
+ .suite .tool-list {grid-template-columns:repeat(2,minmax(0,1fr));padding:.55rem;row-gap:.5rem}
+ .suite .tool-list a {font-size:.81rem;overflow-wrap:anywhere}
+}

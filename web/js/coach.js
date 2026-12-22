@@ -1,3 +1,4 @@
+import {loadCad} from './cad-directory.js';
 import {tasks, loadPairs} from './part-tasks.js';
 import {partNoteImport,sendPartNotes} from './part-note-transfer.js';
 import {consumeInvitation} from './workshop-invite.js';
@@ -10,7 +11,23 @@ const partId = requestedPart.length <= 72 && /^MPL-(0[1-9]|[12][0-9]|3[0-8])-[a-
 const requestedModule = /^ICHL-\d{3}$/.test(params.get('module')) ? params.get('module') : '';
 const moduleIntake = !partId && requestedModule && requestedModule !== 'ICHL-015';
 const trimmer = partId === 'MPL-01-2x6' && params.get('used_in') === 'ICHL-302' && params.get('reference') === 'trimmer';
-let workedRecord;
+let workedRecord, cadSource;
+if (partId && /^[a-f0-9]{64}$/.test(params.get('cad'))) {
+  try { cadSource = (await loadCad()).find(r => r.sha256 === params.get('cad')); }
+  catch { /* A missing source index must not prevent reading or saving notes. */ }
+}
+function citationButton(label, citation) {
+  const cite = node('button', label);
+  cite.onclick = () => {
+    const field = $('field-note');
+    if (!field.value.includes(citation)) {
+      field.value = [field.value.trimEnd(), citation].filter(Boolean).join('\n');
+      field.dispatchEvent(new Event('input'));
+    }
+    field.focus();
+  };
+  return cite;
+}
 if (trimmer) workedRecord = await (await fetch('data/coach/trimmer.json')).json();
 let entryBrief = null;
 const guide = 'https://github.com/OpenSourceEcology/iconic-tutor/blob/main/docs/ichl-authoring.md';
@@ -196,18 +213,23 @@ function render() {
     }
     assignment.append(node('p', task.question || 'Which details show these are the same variant? Compare dimensions, material and use. Record differences or missing evidence.'));
     if (current.id === 'evidence' && (!workshop || workshopAccount)) {
-      const cite = node('button', task.slide ? 'Add both references to my notes' : 'Add row reference to my notes');
-      cite.onclick = () => {
-        const field = $('field-note');
-        const citation = label + ' · ' + task.bom + (task.slide ? '\nSlide ' + task.number + ' · ' + task.slide : '');
-        if (!field.value.includes(citation)) {
-          field.value = [field.value.trimEnd(), citation].filter(Boolean).join('\n');
-          field.dispatchEvent(new Event('input'));
-        }
-        field.focus();
-      };
-      assignment.append(cite);
+      const citation = label + ' · ' + task.bom + (task.slide ? '\nSlide ' + task.number + ' · ' + task.slide : '');
+      assignment.append(citationButton(task.slide ? 'Add both references to my notes' : 'Add row reference to my notes', citation));
     }
+  }
+  if (part && moduleId === partId && params.has('cad')) {
+    assignment.hidden = false;
+    if (cadSource) {
+      const {name,url,sha256} = cadSource;
+      const source = node('a', name + ' ↗');
+      source.href = url;
+      source.target = '_blank';
+      source.rel = 'noopener noreferrer';
+      assignment.append(node('p','Which object in this file shows the part? Record its label and the dimensions you checked.'), source);
+      if (!workshop || workshopAccount) {
+        assignment.append(node('p',''),citationButton('Add CAD citation to my notes', name + ' · ' + url + '\nSHA-256 ' + sha256));
+      }
+    } else link(assignment,'Source unavailable · find a CAD file','parts.html#cad');
   }
   if (part && state) {
     const documented = rows.filter(l=>l.workstream && state.project.notes[l.workstream]?.trim()).length;
@@ -256,6 +278,23 @@ function render() {
   for (const r of current.resources || []) {
     const url = r.url === 'slide-icons.html' && part ? r.url + '?' + workbenchParams : r.url;
     link($('refs'),r.label,url);
+  }
+  const home = document.querySelector('#part-return');
+  home.href = !part ? 'parts.html' : context.reference === 'trimmer' ? 'parts.html#trimmer' :
+    task?.slide ? 'parts.html?compare=' + encodeURIComponent(moduleId) + '#compare' :
+    task ? 'parts.html#first-task' : 'parts.html#start';
+  if (part && (!task || cadSource) && context.reference !== 'trimmer') {
+    const draft = new URLSearchParams({draft:moduleId, used_in:context.used_in || ''});
+    if (cadSource && moduleId === partId) draft.set('cad',cadSource.sha256);
+    home.href = 'parts.html?' + draft + '#start';
+  }
+  if (part) {
+    for (const [label,path] of [['Find a CAD file','parts.html#cad'],['Search source libraries','parts.html#sources']]) {
+      link($('refs'), label, path);
+      const entry = $('refs').lastElementChild;
+      entry.target = '_blank';
+      entry.rel = 'noopener noreferrer';
+    }
   }
   if (moduleId === 'ICHL-302') link($('refs'),'Inspect door framing variants','parts.html#doors');
   if (moduleId === 'ICHL-276') link($('refs'),'Inspect the Maysville garage opening','parts.html#garage-header');
@@ -536,7 +575,7 @@ try {
     $('availability').textContent = 'Public walkthrough · Read each lesson, inspect the example files and keep notes here. For conversation and CAD generation, ';
     if (partId) transferUrl = deployment.parts_workshop_url;
     const workshopUrl = ((partId || moduleIntake) && deployment.parts_workshop_url) || deployment.workshop_url;
-    link($('availability'),workshopUrl ? 'Chat with the AI tutor in the workshop' : 'open your Studio',(workshopUrl || 'http://127.0.0.1:8766/coach.html') + ((partId || requestedModule) ? '?' + new URLSearchParams([...params].filter(([k])=>['module','part','used_in','initials','lesson','reference'].includes(k))) : ''));
+    link($('availability'),workshopUrl ? 'Chat with the AI tutor in the workshop' : 'open your Studio',(workshopUrl || 'http://127.0.0.1:8766/coach.html') + ((partId || requestedModule) ? '?' + new URLSearchParams([...params].filter(([k])=>['module','part','used_in','initials','lesson','reference','cad'].includes(k))) : ''));
     $('availability').append(' or use the '); link($('availability'),'setup guide',guide); $('availability').append('.');
   }
 } catch (e) { notice(e.message,true); }
