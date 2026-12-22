@@ -61,6 +61,11 @@ try {
   await page.locator("#learning input[type=checkbox]").check();
   await page.locator("#learning button").click();
   assert.ok(await page.locator("#learning li").count() > 6);
+  await page.locator("#pair").selectOption("MPL-03-hurricane-ties");
+  await page.locator("#compare-form button").click();
+  await page.locator("#assignment button").click();
+  assert.match(await page.locator("#field-note").inputValue(), /range=B438[\s\S]+#slide=id\./);
+  await page.goto(url + "parts.html");
   await page.locator("#assignments a").nth(3).click();
   await page.locator("#assignment button").click();
   await page.locator("#assignment button").click();

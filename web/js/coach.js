@@ -1,4 +1,4 @@
-import {tasks, wallBom} from './part-tasks.js';
+import {tasks, loadPairs} from './part-tasks.js';
 import {partNoteImport,sendPartNotes} from './part-note-transfer.js';
 import {consumeInvitation} from './workshop-invite.js';
 import {contributionStorageKeys} from './contribute-core.js?v=review-1';
@@ -184,13 +184,22 @@ function render() {
   assignment.hidden = !task;
   assignment.replaceChildren();
   if (task) {
-    link(assignment, task.title + ' · SH4 master BOM · 6-Walls row ' + task.row, wallBom + task.row);
-    assignment.append(node('p', task.question));
-    if (current.id === 'evidence') {
-      const cite = node('button','Add row reference to my notes');
+    const label = task.title + ' · SH4 master BOM · ' + task.sheet + ' row ' + task.row;
+    link(assignment, label, task.bom);
+    if (task.slide) {
+      assignment.append(node('br'));
+      link(assignment, 'Compare with slide ' + task.number, task.slide);
+    }
+    for (const a of assignment.querySelectorAll('a')) {
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+    }
+    assignment.append(node('p', task.question || 'Which details show these are the same variant? Compare dimensions, material and use. Record differences or missing evidence.'));
+    if (current.id === 'evidence' && (!workshop || workshopAccount)) {
+      const cite = node('button', task.slide ? 'Add both references to my notes' : 'Add row reference to my notes');
       cite.onclick = () => {
         const field = $('field-note');
-        const citation = 'SH4 · 6-Walls row ' + task.row + ' · ' + task.title + ' · ' + wallBom + task.row;
+        const citation = label + ' · ' + task.bom + (task.slide ? '\nSlide ' + task.number + ' · ' + task.slide : '');
         if (!field.value.includes(citation)) {
           field.value = [field.value.trimEnd(), citation].filter(Boolean).join('\n');
           field.dispatchEvent(new Event('input'));
@@ -500,8 +509,12 @@ try {
     lessons = lessons.map(row=>({...row,resources:[wiki,...row.resources]}));
   }
   const resumeRequested = deployment.backend === 'same-origin' && params.has('project');
-  if (!resumeRequested) render();
   workshop = !!deployment.workshop;
+  if (partId || resumeRequested) {
+    try { tasks.push(...await loadPairs()); }
+    catch { notice('Comparison references could not load. Reload to try again.', true); }
+  }
+  if (!resumeRequested) render();
   live = deployment.backend === 'same-origin';
   if (workshop) {
     incomingNotes = partNoteImport(params);

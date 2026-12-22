@@ -1,4 +1,4 @@
-import {tasks} from './part-tasks.js';
+import {tasks, loadPairs} from './part-tasks.js';
 import {showSources} from './part-sources.js';
 const $ = id => document.getElementById(id);
 for (const task of tasks) {
@@ -9,6 +9,17 @@ for (const task of tasks) {
   a.append(label, '6-Walls · Row ' + task.row + ' →');
   $('assignments').append(a);
 }
+loadPairs().then(pairs => {
+  for (const pair of pairs) $('pair').add(new Option(pair.title, pair.id));
+  $('compare-form').onsubmit = event => {
+    event.preventDefault();
+    location.href = 'coach.html?' + new URLSearchParams({part:$('pair').value, lesson:'evidence'});
+  };
+  $('compare').hidden = false;
+}).catch(() => {
+  $('compare').hidden = false;
+  $('compare').textContent = 'The comparison list could not load. Reload to try again.';
+});
 showSources().catch(() => {
   $('libraries').textContent = $('learning').textContent = 'The source index could not load. Reload to try again.';
 });
