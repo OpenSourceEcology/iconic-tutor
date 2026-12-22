@@ -90,7 +90,7 @@ def registry_entries():
     return entries
 
 
-PART_ID = re.compile(r"MPL-(0[1-9]|[12][0-9]|3[0-6])-[a-z0-9]+(?:-[a-z0-9]+)*")
+PART_ID = re.compile(r"MPL-(0[1-9]|[12][0-9]|3[0-8])-[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
 PART_LESSON_NOTES = frozenset(lesson["id"] for lesson in read_json(ROOT / "web/data/coach/parts.json")["lessons"] if not lesson["workstream"])
@@ -639,8 +639,13 @@ def wiki_text(db, project, live=False):
         lines += ["* Stage: source intake. No generated assets are ready to upload."]
     if project.get("part"):
         part = project["part"]
-        lines += [f"* Part ID: [[{wiki_id}]]", f"* Workshop part number: {part['workshop_number']}",
-                  "* Index: [[Master Parts List Registry]]"]
+        identity = f"* Part ID: [[{wiki_id}]]" if link else f"* Workshop draft: {module_id} (registry review pending)"
+        lines += [identity, f"* Workshop part number: {part['workshop_number']}",
+                  "* Index: [[MPL-ICHL Registry]]"]
+        for key, label in (("welcome", "Identification"), ("evidence", "Evidence"), ("wiki", "Handoff")):
+            note = project.get("lesson_notes", {}).get(key, "").strip()
+            if note:
+                lines.append(f"* {label}: <nowiki>" + note.replace("<", "&lt;") + "</nowiki>")
         if part["used_in"]:
             lines.append(f"* Used in: [[{part['used_in']}]]")
         if part["initials"]:

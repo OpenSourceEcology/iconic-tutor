@@ -12,7 +12,7 @@ export function presentationLink(value) {
   return {source:base+'/edit'+(page?'#slide=id.'+page:''),exportUrl:base+'/export/pptx',page};
 }
 const decimal = '(?:\\d+(?:\\.\\d+)?|\\.\\d+)';
-const stockLabel = new RegExp('^(MPL-(?:0[1-9]|[12]\\d|3[0-6])-[a-z0-9]+(?:-[a-z0-9]+)*)\\s*\\|\\s*('+decimal+')\\s*[x×]\\s*('+decimal+')\\s*[x×]\\s*('+decimal+')\\s*in$','i');
+const stockLabel = new RegExp('^(MPL-(?:0[1-9]|[12]\\d|3[0-8])-[a-z0-9]+(?:-[a-z0-9]+)*)\\s*\\|\\s*('+decimal+')\\s*[x×]\\s*('+decimal+')\\s*[x×]\\s*('+decimal+')\\s*in$','i');
 export function stock(text) {
   const fields = text.trim().match(stockLabel);
   if (!fields) throw Error('Use an MPL part ID, three actual dimensions and the unit in, as shown in the stock label.');

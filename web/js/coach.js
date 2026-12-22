@@ -1,3 +1,4 @@
+import {tasks, wallBom} from './part-tasks.js';
 import {partNoteImport,sendPartNotes} from './part-note-transfer.js';
 import {consumeInvitation} from './workshop-invite.js';
 import {contributionStorageKeys} from './contribute-core.js?v=review-1';
@@ -5,7 +6,7 @@ const $ = id => document.getElementById(id);
 const invitation = consumeInvitation();
 const params = new URLSearchParams(location.search);
 const requestedPart = params.get('part') || '';
-const partId = requestedPart.length <= 72 && /^MPL-(0[1-9]|[12][0-9]|3[0-6])-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(requestedPart) ? requestedPart : '';
+const partId = requestedPart.length <= 72 && /^MPL-(0[1-9]|[12][0-9]|3[0-8])-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(requestedPart) ? requestedPart : '';
 const requestedModule = /^ICHL-\d{3}$/.test(params.get('module')) ? params.get('module') : '';
 const moduleIntake = !partId && requestedModule && requestedModule !== 'ICHL-015';
 const trimmer = partId === 'MPL-01-2x6' && params.get('used_in') === 'ICHL-302' && params.get('reference') === 'trimmer';
@@ -178,9 +179,31 @@ function render() {
   $('prompt').textContent = current.prompt;
   $('steps').replaceChildren(...(current.steps || []).map(s=>node('li',s)));
   $('completion').textContent = current.completion || '';
+  const task = tasks.find(t=>t.id === moduleId);
+  const assignment = $('assignment');
+  assignment.hidden = !task;
+  assignment.replaceChildren();
+  if (task) {
+    link(assignment, task.title + ' · SH4 master BOM · 6-Walls row ' + task.row, wallBom + task.row);
+    assignment.append(node('p', task.question));
+    if (current.id === 'evidence') {
+      const cite = node('button','Add row reference to my notes');
+      cite.onclick = () => {
+        const field = $('field-note');
+        const citation = 'SH4 · 6-Walls row ' + task.row + ' · ' + task.title + ' · ' + wallBom + task.row;
+        if (!field.value.includes(citation)) {
+          field.value = [field.value.trimEnd(), citation].filter(Boolean).join('\n');
+          field.dispatchEvent(new Event('input'));
+        }
+        field.focus();
+      };
+      assignment.append(cite);
+    }
+  }
   if (part && state) {
     const documented = rows.filter(l=>l.workstream && state.project.notes[l.workstream]?.trim()).length;
-    $('position').textContent += ' · '+documented+' of 11 schemas have saved notes';
+    const priority = rows.filter(l=>l.priority && state.project.notes[l.workstream]?.trim()).length;
+    $('position').textContent += ' · Notes saved for '+priority+' of 6 priority schemas and '+documented+' of 11 overall';
   }
   $('save-part-note').hidden = !part || !live || (workshop && !workshopAccount);
   $('note-storage').textContent = part && live ? 'Edits stay in this browser until you save them to the part record.' : 'Saved in this browser for this walkthrough.';
@@ -199,6 +222,9 @@ function render() {
   }
   $('outline').replaceChildren(); $('lesson').replaceChildren();
   for (const lesson of rows) {
+    if (part && ['geometry','connections'].includes(lesson.id)) {
+      $('outline').append(node('strong', lesson.priority ? 'Priority schemas' : 'Additional schemas'));
+    }
     $('lesson').add(new Option(lesson.title,lesson.id));
     const b = node('button',lesson.title);
     if (lesson.id === lessonId) b.setAttribute('aria-current','step');
@@ -235,7 +261,7 @@ function render() {
     if (['export','wiki'].includes(lessonId)) {
       if (part) link($('refs'),'Submit this revision for registry review','part-reviews.html?project='+state.project.id);
       link($('refs'),'Open OSE wiki upload',urls.upload);
-      link($('refs'),'Read current module page',urls.canonical);
+      link($('refs'),part ? 'Check the part registry or reviewed page' : 'Read current module page',urls.canonical);
       link($('refs'),'Review on the discussion page',urls.discussion);
       link($('refs'),'Download generated files for wiki upload',urls.publication);
       link($('refs'),'Download private project backup',urls.package);
@@ -405,7 +431,7 @@ $('download-notes').onclick = () => {
   const memo = {...state?.project.lesson_notes,...state?.project.notes,...notes(),[lessonId]:$('field-note').value};
   const lines = [state?.project.name || partId || 'ICHL-015 wall example', ...((state?.lessons || lessons)
     .filter(l=>memo[l.id]?.trim()).map(l=>l.title + '\n' + memo[l.id]))];
-  const a = node('a'); a.download = 'ose-module-field-notes.txt';
+  const a = node('a'); a.download = (state?.project.part ? state.project.module_id : partId || 'ose-module') + '-field-notes.txt';
   a.href = URL.createObjectURL(new Blob([lines.join('\n\n')],{type:'text/plain'}));
   a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };

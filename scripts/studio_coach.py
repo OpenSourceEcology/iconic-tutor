@@ -274,13 +274,17 @@ def view(db, project):
     wiki = f"{author.WIKI}/wiki/"
     public = author.public(db, project)
     public.pop("coach", None)
+    target = project["module_id"]
+    if project.get("part"):
+        link = db.execute("SELECT target FROM part_registry_links WHERE part_id=?", (target,)).fetchone()
+        target = link["target"] if link else "MPL-ICHL_Registry"
     return {"project": public, "lesson": lesson, "lessons": lessons, "messages": state["messages"],
             "pending": pending, "actions": list(choices(project).values()), "sources": evidence(db, project),
             "brief": brief_summary(db, project),
             "links": {"author": f"author.html?project={project['id']}", "package": revision + "/package",
                       **({"publication": revision + "/publication"} if project.get("build") else {}),
                       "wiki": revision + "/wiki", "live_wiki": revision + "/wiki?source=live", "upload": wiki + "Special:Upload",
-                      "canonical": wiki + project["module_id"], "discussion": wiki + "Talk:" + project["module_id"]}}
+                      "canonical": wiki + target, "discussion": wiki + "Talk:" + target}}
 
 
 def lesson_status(project, lesson):

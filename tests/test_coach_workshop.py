@@ -328,13 +328,17 @@ def test_mpl_identity_is_shared_and_schema_notes_stay_with_the_contributor(serve
     bob.request(route, expected=404)
     state = alice.request("/api/coach/projects/" + a["id"])
     streams = [row["workstream"] for row in state["lessons"] if row["workstream"]]
-    assert streams == list(workshop.author.STREAMS)
+    assert sorted(streams) == sorted(workshop.author.STREAMS)
+    assert [row["id"] for row in state["lessons"] if row.get("priority")] == [
+        "geometry", "rationale", "bom", "drawings", "interfaces", "icons"]
     assert any(row["id"] == "maysville-cad" for row in state["sources"])
     alice.request(route + "/save", {"version": a["version"], "notes": {"geometry": "Stock length unverified."}})
     draft = alice.request(route + "/wiki").decode()
     assert "Stock length unverified." in draft and "[[ICHL-302]]" in draft
     assert bob.request(PROJECTS + "/" + b["id"])["notes"] == {}
-    alice.request(PROJECTS, {**body, "module_id": "MPL-37-tool"}, expected=400)
+    for key in ("MPL-37-tool", "MPL-38-mower"):
+        assert alice.request(PROJECTS, {"module_id": key})["module_id"] == key
+    alice.request(PROJECTS, {**body, "module_id": "MPL-39-tool"}, expected=400)
 
 
 def test_worked_part_registry_review(server, monkeypatch):
@@ -373,3 +377,33 @@ def test_worked_part_registry_review(server, monkeypatch):
     reviewer.request(route+"/decision",decision,expected=409)
     assert "Part ID: [[MPL-1-2x6]]" in author.request(PROJECTS+"/"+project["id"]+"/wiki").decode()
     assert "coach" not in reviewer.request(route)["snapshot"]
+
+
+def test_housing_registry_reconciles_evidence_and_rejects_collisions(server, monkeypatch):
+    builder = Participant(server).sign_in("FBA builder")
+    reviewer = Participant(server).sign_in("FBA reviewer")
+    with workshop.credits.database(True) as db:
+        db.execute("INSERT INTO workshop_reviewers SELECT id FROM credit_accounts WHERE label='FBA reviewer'")
+    target = "MPL-ICHL-02-015"
+    registry = {"revid": 12, "text": "| " + target + " || Deck screw"}
+    pages = {"MPL-ICHL Registry": registry}
+    monkeypatch.setattr(workshop.author, "live_source", pages.get)
+    base = "/api/part-reviews"
+    for index, slug in enumerate(("deck-screw-3-in", "three-inch-screw")):
+        project = builder.request(PROJECTS, {"module_id": "MPL-02-" + slug})
+        path = PROJECTS + "/" + project["id"]
+        builder.request(path + "/save", {"version": 1, "lesson_notes": {"evidence": "6-Walls row 50"}})
+        body = {"project_id": project["id"], "version": 2, "target": target}
+        for invalid in ("MPL-ICHL-02-000", "MPL-ICHL-02-12", "MPL-ICHL-03-015"):
+            builder.request(base, {**body, "target": invalid}, expected=400)
+        review = builder.request(base, body)
+        route = base + "/" + review["id"]
+        assert reviewer.request(route)["snapshot"]["lesson_notes"]["evidence"] == "6-Walls row 50"
+        decision = {"outcome": "reuse_existing", "reason": "Matched registry entry."}
+        registry["revid"] += 1
+        reviewer.request(route + "/decision", decision, expected=409)
+        registry["revid"] -= 1
+        reviewer.request(route + "/decision", decision, expected=409 if index else 200)
+        draft = builder.request(path + "/wiki").decode()
+        assert ("[[" + target + "]]" in draft) == (index == 0)
+        assert "6-Walls row 50" in draft and "[[MPL-ICHL Registry]]" in draft

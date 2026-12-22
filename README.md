@@ -192,3 +192,11 @@ complete Markdown book, print/save a PDF, and draft their own source-aware story
 No story is transmitted, no wiki page is tagged, and no funding request is sent.
 Run `node scripts/verify_book.mjs` against the static Pages preview for regression
 checks. Book text is CC BY-SA 4.0; application software keeps its existing license.
+
+### Start with one SH4 finding
+
+The [part walkthrough](https://opensourceecology.github.io/iconic-tutor/parts.html) offers six items from the 6-Walls sheet in the [SH4 master BOM](https://docs.google.com/spreadsheets/d/1GqRsHKrpSahzMiWSgLGvGiv0XvfEQAaoPbE6rJ1ipnY/edit#gid=746796462). Cite a row and look for a matching photo or CAD object. An unresolved question can go to a reviewer. The part path prioritizes geometry, rationale, BOM, drawings, interfaces and icons. Every schema stays accessible. Module lessons retain their existing order.
+
+Check the [MPL-ICHL Registry](https://wiki.opensourceecology.org/wiki/MPL-ICHL_Registry) for a permanent ID. A workshop slug is shared locally. Only an independent reviewer can accept a proposed link to a wiki ID. The workshop does not assign permanent numbers or write to the wiki.
+
+The source browser indexes the [library inventory](https://wiki.opensourceecology.org/wiki/Existing_Part_Libraries_at_OSE) and [Future Builders Academy knowledge base](https://wiki.opensourceecology.org/wiki/Iconic_Learning_for_the_Future_Builders_Acadamy). Titles and groupings come from OSE contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The index retains revision numbers. Word counts approximate visible text, excluding the table of contents. A short page may point to a much longer external resource. With beautifulsoup4 installed, run `python scripts/index_learning.py reports/ose-index --refresh` and review the JSON diff before publishing a refresh.

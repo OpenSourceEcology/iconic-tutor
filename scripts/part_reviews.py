@@ -13,11 +13,23 @@ CREATE TABLE IF NOT EXISTS part_reviews (
  evidence TEXT NOT NULL, submitted TEXT NOT NULL, outcome TEXT NOT NULL DEFAULT 'pending',
  reviewer TEXT, reason TEXT, decided TEXT, UNIQUE(project, version, target));
 """
-TITLE = re.compile(r"MPL-(?:0?[1-9]|[12][0-9]|3[0-9])-[a-z0-9]+(?:[ -][a-z0-9]+)*", re.I)
+TITLE = re.compile(r"MPL-(?:0?[1-9]|[12][0-9]|3[0-8])-[a-z0-9]+(?:[ -][a-z0-9]+)*", re.I)
+HOUSING_ID = re.compile(r"MPL-ICHL-(0[1-9]|[12][0-9]|3[0-8])-(?!000)\d{3}", re.ASCII)
 TOKEN = re.compile(r"(?<![\w-])MPL-\d{1,2}-[\w]+(?:-[\w]+)*(?![\w-])", re.I)
 
 
 def wiki_check(target):
+    housing = HOUSING_ID.fullmatch(target)
+    if housing:
+        registry = author.live_source("MPL-ICHL Registry")
+        if not registry:
+            raise author.RequestError("The MPL-ICHL Registry could not be verified.", 502)
+        page = author.live_source(target)
+        # The registry can list an ID before its page is created.
+        ids = set(re.findall(r"(?<![\w-])MPL-ICHL-\d{2}-\d{3}(?![\w-])", registry["text"].upper()))
+        return {"revisions": {"MPL-ICHL Registry": registry["revid"], target: page["revid"] if page else None},
+                "listed": target in ids,
+                "related": sorted(key for key in ids if key.startswith(f"MPL-ICHL-{housing[1]}-"))}
     sources = {}
     matches = set()
     prefix, category, slug = target.split("-", 2)
@@ -52,7 +64,10 @@ def dispatch(db, method, path, body, account, reviewer, label):
         if project["version"] != body.get("version"):
             raise author.RequestError("The project changed. Reload before sharing.",409)
         target = author.short_text(body.get("target"),72,"Wiki part ID").strip()
-        if not TITLE.fullmatch(target):
+        housing = HOUSING_ID.fullmatch(target)
+        if housing and housing[1] != project["module_id"].split("-")[1]:
+            raise author.RequestError("The registry category must match this part.")
+        if not housing and not TITLE.fullmatch(target):
             raise author.RequestError("Enter an MPL wiki part ID.")
         old = db.execute("SELECT id FROM part_reviews WHERE project=? AND version=? AND target=?",
                          (project["id"],project["version"],target)).fetchone()
@@ -60,6 +75,7 @@ def dispatch(db, method, path, body, account, reviewer, label):
             return {"id":old["id"]}
         evidence = wiki_check(target)
         snapshot = {k:project[k] for k in ("module_id","part","notes","instance","version")}
+        snapshot["lesson_notes"] = project.get("lesson_notes", {})
         key = uuid4().hex
         with db:
             db.execute("""INSERT INTO part_reviews(id,project,version,account,part_id,target,snapshot,evidence,submitted)
@@ -101,6 +117,10 @@ def dispatch(db, method, path, body, account, reviewer, label):
         if updated.rowcount != 1:
             raise author.RequestError("This review already has a decision.",409)
         if outcome != "needs_evidence":
+            if HOUSING_ID.fullmatch(row["target"]) and db.execute(
+                    "SELECT 1 FROM part_registry_links WHERE target=? AND part_id<>?",
+                    (row["target"], row["part_id"])).fetchone():
+                raise author.RequestError("Another workshop part already uses that MPL-ICHL ID. Reconcile the two records.", 409)
             link = db.execute("SELECT target FROM part_registry_links WHERE part_id=?",(row["part_id"],)).fetchone()
             if link and link[0].casefold() != row["target"].casefold():
                 raise author.RequestError("This workshop part already has a different reviewed identity.",409)

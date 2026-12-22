@@ -1,4 +1,17 @@
+import {tasks} from './part-tasks.js';
+import {showSources} from './part-sources.js';
 const $ = id => document.getElementById(id);
+for (const task of tasks) {
+  const a = document.createElement('a');
+  a.href = 'coach.html?' + new URLSearchParams({part:task.id, lesson:'evidence'});
+  const label = document.createElement('strong');
+  label.textContent = task.title;
+  a.append(label, '6-Walls · Row ' + task.row + ' →');
+  $('assignments').append(a);
+}
+showSources().catch(() => {
+  $('libraries').textContent = $('learning').textContent = 'The source index could not load. Reload to try again.';
+});
 const data = await (await fetch('data/coach/part-categories.json')).json();
 Object.entries(data.categories).sort(([a],[b])=>a.localeCompare(b)).forEach(([id,label]) => $('category').add(new Option(id+' · '+label,id)));
 $('parent').add(new Option('Select later',''));
@@ -25,6 +38,11 @@ function update(){
   $('identity').textContent=valid ? id + (known?' · Workshop part '+known.number+(known.wiki_id?' · reviewed wiki identity '+known.wiki_id:''):' · Draft part ID') : '';
   return id;
 }
+$('category').onchange = () => {
+  $('slug').value = '';
+  $('parent').value = '';
+  update();
+};
 $('start-part').oninput=update;
 $('start-part').onsubmit=e=>{
   e.preventDefault();
@@ -73,6 +91,7 @@ datum.textContent='Double-door frame top in model coordinates: Z = '+receipt.wal
 $('measurements').append(datum);
 const deployment=await (await fetch('deployment.json')).json();
 if (deployment.workshop) {
+  $('storage').textContent = 'Use your workshop invitation to save notes and submit a revision for review.';
   for (const home of document.querySelectorAll('.masthead a[href="studio.html"]')) {
     home.href='https://opensourceecology.github.io/iconic-tutor/studio.html';
   }

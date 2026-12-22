@@ -60,7 +60,7 @@ try {
     await queue();
     if (params.has('project')) {
       project=await api('/api/authoring/projects/'+encodeURIComponent(params.get('project')));
-      if(project.part){$('submit-section').hidden=false;$('target').value=project.module_id;
+      if(project.part){$('submit-section').hidden=false;$('target').placeholder='MPL-ICHL-'+project.module_id.split('-')[1]+'-NNN';
         $('revision').textContent=project.name+' · revision '+project.version;}
     }
     if(params.has('review')) await detail(params.get('review'));

@@ -2,11 +2,32 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Parts library tutor · Open Source Ecology</title><link rel="stylesheet" href="css/studio.css"><link rel="stylesheet" href="css/coach.css"><link rel="stylesheet" href="css/parts.css"></head>
 <body><header class="masthead"><a class="wordmark" href="studio.html">✳ OPEN SOURCE ECOLOGY</a><nav aria-label="Tutor navigation"><a class="section-nav-link" href="studio.html">All lessons</a> <a class="section-nav-link" href="coach.html">Module tutor</a></nav></header>
-<main class="coach parts"><h1>Parts library tutor</h1><p class="intro-text">Pick one part you can point to in a drawing, photo or materials list. Give it an identity that follows it into the model, the cut list and the build instructions.</p>
-<section><h2>Start a part record</h2><p>Check the <a href="https://wiki.opensourceecology.org/wiki/Master_Part_List">Master Part List</a> for an existing ID. The workshop reuses the same category and part name across contributors. Its sequence numbers are local until the wiki registry is reconciled.</p>
+<main class="coach parts"><h1>Parts library tutor</h1><p class="intro-text">Help the next builder recognize a part. Find one item in the Seed Eco-Home 4 materials list and show where it appears in a photo or CAD model.</p>
+<nav class="links" aria-label="Parts"><a href="#start">Start a record</a><a href="#sources">Search libraries</a><a href="#academy">Future Builders Academy</a><a href="#trimmer">Worked example</a></nav>
+<section id="first-task">
+  <span class="section-label">SEED ECO-HOME 4 · WALLS</span>
+  <h2>Check one item</h2>
+  <p>Choose a row to open its field notes. Cite the exact photo or CAD object. If you can’t confirm a match, leave the next builder a specific question.</p>
+  <div id="assignments"></div>
+  <p id="storage">Download your notes or bring them into the workshop with an invitation.</p>
+</section>
+<section id="start"><h2>Start a part record</h2><p>Check the <a href="https://wiki.opensourceecology.org/wiki/MPL-ICHL_Registry">MPL-ICHL Registry</a> and the <a href="https://wiki.opensourceecology.org/wiki/Master_Part_List">38 categories</a> first. Reuse an existing name when the same part appears in several modules. A draft name and workshop number stay local until registry review.</p>
 <form id="start-part"><label>Category<select id="category" required></select></label><label>Part name or existing slug<input id="slug" list="known" required maxlength="62" value="2x6"></label><datalist id="known"></datalist>
 <label>Used in<select id="parent"></select></label><label>Contributor initials<input id="initials" pattern="[A-Za-z0-9.\-]{1,16}" maxlength="16" autocomplete="off"></label>
 <button>Open part tutor →</button></form><p id="identity" role="status"></p></section>
+<section id="sources">
+  <h2>Search the source libraries</h2>
+  <p>Look for a drawing, a visual bill of materials (vBOM) or an existing part record before starting another one.</p>
+  <div id="libraries"></div>
+</section>
+<section id="academy">
+  <span class="section-label">FUTURE BUILDERS ACADEMY · SUMMER 2027</span>
+  <h2>Practice with a partner</h2>
+  <p>Pick two similar screws above. Find the evidence for each size, then ask a partner to repeat the match using only your notes. Record the time, mismatches and missing details. Revise one clue and try again.</p>
+  <p><a href="#first-task">Choose a part</a> · <a href="https://wiki.opensourceecology.org/wiki/Rapid_Learning_Facility_Microskills">Explore the microskills list</a> · <a href="https://wiki.opensourceecology.org/wiki/Iconic_Learning_for_the_Future_Builders_Acadamy#The_Grand_Experiment">Read the experiment plan</a></p>
+  <h3>Rapid learning resources</h3>
+  <div id="learning"></div>
+</section>
 <section id="trimmer"><h2>Work through a Maysville 2×6</h2><p>Follow the left trimmer from the first-floor double door through all eleven schemas. The example includes an editable FreeCAD part, a drawing, cut list, BOM, icon inputs and a comparison with the source solid.</p>
 <p><a href="coach.html?part=MPL-01-2x6&amp;used_in=ICHL-302&amp;reference=trimmer&amp;lesson=geometry">Open the worked trimmer in the tutor</a> · <a href="data/coach/trimmer.zip" download>Download the reference package</a></p></section>
 <section id="doors"><h2>Door framing library</h2><p><a href="https://wiki.opensourceecology.org/wiki/ICHL-302">ICHL-302</a> is the wiki target for the framing around interior and exterior door openings. Use the <a href="https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library_Registry#ICHL-302">registry row</a> for its scope. The <a href="https://wiki.opensourceecology.org/wiki/ICHL-276">garage door header has its own record, ICHL-276</a>.</p>
