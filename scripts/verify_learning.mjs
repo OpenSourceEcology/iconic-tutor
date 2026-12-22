@@ -43,8 +43,8 @@ try {
   await page.setViewportSize({width:1440,height:1000});
   await page.screenshot({path:'reports/learning-desktop.png',fullPage:true});
   await page.goto(`${base}studio.html`);
-  assert.equal(await page.locator('a[href="learn.html?track=wiki"]').count(), 1);
-  assert.equal(await page.locator('a[href="learn.html?track=freecad"]').count(), 1);
+  assert.equal(await page.locator('.lesson-picker a[href="learn.html?track=wiki"]').count(), 1);
+  assert.equal(await page.locator('.lesson-picker a[href="learn.html?track=freecad"]').count(), 1);
   assert.deepEqual(errors, []); assert.deepEqual(writes, []);
   console.log('PASS both learning paths, quizzes, saved progress, draft safety/downloads, mobile and main-page links; no writes');
 } finally { await browser.close(); }
