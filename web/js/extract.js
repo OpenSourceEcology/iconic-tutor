@@ -317,7 +317,7 @@ $('join').onsubmit = event => {
 (async () => {
   let settings = {};
   try { settings = await (await fetch('deployment.json', {cache: 'no-store'})).json(); } catch { /* a local Studio has no deployment file */ }
-  if (settings.backend && settings.backend !== 'same-origin') {
+  if ('backend' in settings && settings.backend !== 'same-origin') {
     say('Interviews run on the invited workshop. ');
     if (settings.workshop_url) $('status').append(el('a', {href: new URL('extract.html', settings.workshop_url).href, textContent: 'Open the workshop'}));
     return;

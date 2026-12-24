@@ -61,6 +61,7 @@ try {
   assert.equal(await page.locator("#category option").count(), 38);
   await page.getByRole("searchbox", {name:"Search source libraries"}).fill("SharkBite");
   assert.equal(await page.locator("#libraries li").count(), 1);
+  await page.locator(".suite summary").click();
   await page.locator('.suite a[href="parts.html#academy"]').click();
   await page.locator("#learning input[type=checkbox]").check();
   await page.locator("#learning button").click();

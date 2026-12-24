@@ -69,7 +69,7 @@ try {
   const taskEntry = base+'/coach.html?brief=wall-fastening&lesson=connections';
   await page.goto(taskEntry);
   await page.locator('#join').waitFor();
-  assert.equal(await page.locator('#back-to-studio').getAttribute('href'),'https://opensourceecology.github.io/iconic-tutor/studio.html');
+  assert.equal(await page.locator('#back-to-studio').getAttribute('href'),'https://opensourceecology.github.io/iconic-tutor/academy.html');
   assert.match(await page.locator('#availability').innerText(),/stud-to-plate/);
   await page.locator('[name=invite]').fill(invitation);
   await page.getByRole('button',{name:'Join workshop'}).click();

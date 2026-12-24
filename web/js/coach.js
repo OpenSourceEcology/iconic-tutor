@@ -557,7 +557,7 @@ try {
   live = deployment.backend === 'same-origin';
   if (workshop) {
     incomingNotes = partNoteImport(params);
-    const studio = 'https://opensourceecology.github.io/iconic-tutor/studio.html';
+    const studio = 'https://opensourceecology.github.io/iconic-tutor/academy.html';
     $('back-to-studio').href = studio;
     $('studio-home').href = studio;
     const account = await api('/api/credits/status');

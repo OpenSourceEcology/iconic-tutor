@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a part · Iconic Tutor</title>
+<link rel="stylesheet" href="css/path.css"><link rel="stylesheet" href="css/suite.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+<script type="module" src="js/suite.js"></script><script type="module" src="js/bench.js"></script></head>
+<body><header class="suite">
+  <a class="brand" id="studio-home" href="academy.html"><b aria-hidden="true">✳</b> Iconic Tutor <span>Open Source Ecology</span></a>
+  <nav aria-label="Iconic Tutor"><a id="back-to-studio" href="academy.html">Academy</a></nav>
+</header>
+<main class="bench">
+  <div class="bench-head">
+    <h1 id="part-name">Make a part</h1>
+    <div class="file-row">
+      <label>Part <select id="part-picker"></select></label>
+      <button id="open-file" type="button">Open a file</button><input id="file" type="file" accept=".json,application/json" hidden>
+      <button id="save-file" type="button">Save part and drawing</button>
+    </div>
+  </div>
+  <nav class="route" aria-label="Steps"><ol id="route"></ol></nav>
+  <p id="status" role="status"></p>
+  <div class="table">
+    <section class="instructions" id="panel" aria-live="off"></section>
+    <section class="sheet" id="canvas" aria-label="Work area"></section>
+  </div>
+</main></body></html>

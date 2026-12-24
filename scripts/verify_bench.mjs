@@ -1,0 +1,109 @@
+// The student route in a real browser: describe, check, draw, correct, use, print.
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+const url = process.env.STUDIO_PAGES_URL || 'http://127.0.0.1:8777/iconic-tutor/';
+const browser = await chromium.launch({args: ['--use-angle=swiftshader', '--enable-webgl']});
+const errors = [];
+async function open(path, size = {width: 1366, height: 900}) {
+  const context = await browser.newContext({viewport: size, acceptDownloads: true}), page = await context.newPage();
+  page.setDefaultTimeout(12000); page.on('pageerror', e => errors.push(`${path}: ${e.message}`));
+  await page.goto(url + path); return page;
+}
+const station = (page, id) => page.locator(`[data-station="${id}"]`);
+async function dimension(page, from, to) { await station(page, from).click(); await station(page, to).click(); }
+const view = (page, name) => page.locator('.tools').getByRole('button', {name, exact: true}).click();
+const send = page => page.getByRole('button', {name: 'Send it to the shop'}).click();
+
+async function drawStud() {
+  const page = await open('academy.html');
+  await page.locator('#starters li').nth(1).waitFor();
+  await page.getByRole('link', {name: 'Start with the stud'}).click();
+  await page.getByRole('heading', {name: 'Does it match the real part?'}).waitFor();
+  await page.locator('.stage3d canvas').waitFor();
+  assert.match(await page.locator('.facts').innerText(), /91 1\/2″/);
+  await page.getByRole('button', {name: 'It matches. Draw it'}).click();
+  await send(page);
+  assert.match(await page.locator('#verdict').innerText(), /guess/);
+  await view(page, 'Side');
+  await dimension(page, 'Z:blank.min', 'Z:blank.max');
+  await dimension(page, 'Z:blank.min', 'Z:bolt_low');
+  await dimension(page, 'Z:blank.min', 'Z:bolt_mid');
+  await dimension(page, 'Z:bolt_mid', 'Z:pin');
+  await dimension(page, 'Z:bolt_high', 'Z:blank.max');
+  await dimension(page, 'Y:blank.min', 'Y:blank.max');
+  await dimension(page, 'Y:blank.min', 'Y:bolt_low');
+  await page.locator('[data-size="bolt_low.diameter"]').click();
+  await page.locator('[data-size="pin.diameter"]').click();
+  await send(page);
+  assert.match(await page.locator('#verdict').innerText(), /guess one thing/); // thickness is still missing
+  await view(page, 'Front');
+  await dimension(page, 'X:blank.min', 'X:blank.max');
+  await send(page);
+  assert.match(await page.locator('#verdict').innerText(), /The shop built your part/);
+  // One wrong number must be caught, and its feature named.
+  const field = page.locator('#dims li').filter({hasText: /lower bolt hole center/i}).filter({hasText: /bottom/i}).locator('input');
+  await field.fill('25 1/2'); await field.blur(); await send(page);
+  assert.match(await page.locator('#verdict').innerText(), /lower bolt hole[\s\S]*25 1\/2″[\s\S]*24″/i);
+  await field.fill('24'); await field.blur();
+  // The same length twice is redundant and can be removed in place.
+  await view(page, 'Front'); await dimension(page, 'Z:blank.min', 'Z:blank.max'); await send(page);
+  await page.getByRole('button', {name: 'Remove it'}).first().click(); await send(page);
+  assert.match(await page.locator('#verdict').innerText(), /The shop built your part/);
+  await page.locator('#t-drawn_by').fill('J. Builder');
+  const popup = page.waitForEvent('popup'); await page.getByRole('button', {name: 'Print the sheet'}).click();
+  const sheet = await popup; await sheet.locator('svg').first().waitFor();
+  const words = await sheet.locator('svg').first().evaluate(node => node.textContent);
+  assert.match(words, /Left side stud/); assert.match(words, /J\. Builder/); await sheet.close();
+  await page.reload();
+  assert.equal(await page.locator('#dims li').count(), 10);
+  await page.locator('#route').getByRole('button', {name: /Use it in a wall/}).click();
+  assert.match(await page.locator('#panel').innerText(), /It fits/);
+  await page.locator('#route').getByRole('button', {name: /Check the shape/}).click();
+  await page.locator('#v-length').fill('90'); await page.locator('#v-length').blur();
+  await page.locator('#route').getByRole('button', {name: /Use it in a wall/}).click();
+  assert.match(await page.locator('#panel').innerText(), /Too short[\s\S]*1 1\/2″/);
+  await page.locator('#route').getByRole('button', {name: /Print the house set/}).click();
+  assert.match(await page.locator('#panel').innerText(), /Export Fab Drawings/);
+  await page.context().close();
+}
+async function describeOwn() {
+  const page = await open('bench.html?step=describe&new=1');
+  await page.locator('#words').fill('a two by four, with a half inch hole through the wide face, centered, 6 inches from the bottom');
+  await page.getByRole('button', {name: 'Read my description'}).click();
+  await page.locator('.question').waitFor(); // the length was left out
+  assert.match(await page.locator('.question label').innerText(), /long|length|tall/i);
+  await page.locator('#answer').fill('thirty six and a half'); await page.getByRole('button', {name: 'Answer', exact: true}).click();
+  await page.getByRole('heading', {name: 'Every size is accounted for'}).waitFor();
+  await page.getByRole('button', {name: 'Check the shape', exact: true}).last().click();
+  assert.match(await page.locator('.facts').innerText(), /36 1\/2″/);
+  const saved = page.waitForEvent('download'); await page.getByRole('button', {name: 'Download for FreeCAD'}).click();
+  assert.match((await saved).suggestedFilename(), /\.py$/);
+  await page.context().close();
+}
+async function files() {
+  const page = await open('bench.html?part=side-stud&step=shape');
+  const pick = (name, text) => page.locator('#file').setInputFiles({name, mimeType: 'application/json', buffer: Buffer.from(text)});
+  await pick('notes.json', 'hello'); await page.waitForFunction(() => /not a part/.test(document.querySelector('#status').textContent));
+  await pick('bad.json', JSON.stringify({schema: 'ose.part/1', id: 'x', name: '<img src=x onerror=alert(1)>', units: 'in', parameters: {}, base: {id: 'blank', name: 'B', type: 'block', size: [1, 2, -3]}, cuts: []}));
+  await page.waitForFunction(() => document.querySelector('#status').classList.contains('bad') && !/not a part/.test(document.querySelector('#status').textContent));
+  await pick('named.json', JSON.stringify({schema: 'ose.part/1', id: 'x', name: '<img src=x onerror=alert(1)>', units: 'in', material: '<b>oak</b>', source: {label: 'x', url: 'javascript:alert(1)'}, parameters: {}, base: {id: 'blank', name: 'B', type: 'block', size: [1, 2, 3]}, cuts: []}));
+  await page.waitForFunction(() => document.querySelector('#part-name').textContent.includes('<img'));
+  assert.equal(await page.locator('main img, a[href^="javascript"]').count(), 0);
+  await page.context().close();
+}
+async function small(width) {
+  for (const step of ['describe', 'shape', 'draw', 'wall', 'house']) {
+    const page = await open(`bench.html?part=motor-plate&step=${step}`, {width, height: 850});
+    await page.locator('#panel h2').waitFor();
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${step} at ${width}`);
+    await page.context().close();
+  }
+  const page = await open('academy.html', {width, height: 850}); await page.locator('#starters li').nth(1).waitFor();
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `home at ${width}`);
+  await page.context().close();
+}
+try {
+  await Promise.all([drawStud(), describeOwn(), files(), small(390), small(320)]);
+  assert.deepEqual(errors, []);
+  console.log('PASS the route from a description to a checked drawing, file safety and small screens');
+} finally { await browser.close(); }
