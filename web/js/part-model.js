@@ -1,5 +1,7 @@
 // Part files (ose.part/1): formulas, and the positions and sizes a drawing must give.
 // The format is described in docs/part-format.md.
+export {validatePart, partMesh, partVolume, freecadMacro} from './part-shape.js';
+
 export const AXES = ['X', 'Y', 'Z'];
 export const VIEW_FOR = {X: 'side', Y: 'front', Z: 'top'}; // the view that looks along each axis
 const SAME = 1e-6;
@@ -41,7 +43,7 @@ export function evaluate(value, names = {}) {
 
 export function resolvePart(part, overrides = {}) {
   const names = {};
-  for (const [name, row] of Object.entries(part.parameters || {})) names[name] = overrides[name] ?? row.value;
+  for (const [name, row] of Object.entries(part.parameters || {})) names[name] = (Object.hasOwn(overrides, name) ? overrides[name] : null) ?? row.value;
   const walk = (value, key) => {
     if (typeof value === 'string' && value.startsWith('=')) return evaluate(value, names);
     if (Array.isArray(value)) return value.map(item => walk(item, key));
