@@ -1,0 +1,305 @@
+# id	need	sheet	quote from OSE's module breakdown	objects in the house model (regex on the label path)	note
+# need: house | garage | site | option | none.   sheet: build | layout | diagram | install | task | guide.   A dash is empty.
+015	house	build	Wall Modules Install	 / (1st|2st) - wall - (front|left|right|back) \d+$	without header
+016	house	build	Exterior, with Blocking + Apertures	 / (1st|2st) - wall - (front|left|right|back) \d+$	with header
+017	house	build	Roof Joists	roof - 16x44 - frame	-
+018	garage	build	Garage - main + top modules	garage - 20x20 - front offset - wall frame	terrace railing panels are inside the garage frame object
+019	house	build	Front Deck	front door deck - frame	-
+020	house	build	Canopy including stain	front door canopy - assembly	-
+021	option	build	-	-	-
+023	house	build	Build 1st + 2nd Fl Interior Modules	int wall - |laundry closet - |fridge nook - (ceiling|side wall|back wall)	-
+024	house	build	First Floor Joists	2st - floor - (frame|subfloor)	-
+025	house	build	Floating Deck Install	front door deck - 	-
+026	garage	build	Garage Main Modules	garage - 20x20 - 	-
+027	option	build	-	-	-
+028	option	guide	-	-	a way to build four panels together
+068	option	build	-	-	this house has joists, not trusses
+069	option	build	-	-	-
+070	option	build	-	-	-
+237	house	build	Install I1 and connect to Water Line Sewer	-	-
+239	house	layout	Roof Sheathing	roof - 16x44 - decking	-
+240	house	layout	First Floor Joists	2st - floor - frame	-
+245	option	build	-	-	this house has a slab
+267	house	layout	Subfloor + Scrails	2st - floor - subfloor	-
+268	house	layout	Roof Joists	roof - 16x44 - frame	-
+269	house	build	Roof Tapers	roof - 16x44 - tapers	-
+272	house	layout	Install Mid OSB band	ext sheat(h)?ing - 	-
+276	garage	build	Garage Door Header	-	-
+279	garage	build	Deck Railing Posts	-	-
+285	house	build	Main Trellis Build	trellis - \d+ft	-
+291	house	build	Floating Deck Install	front door deck - 	-
+302	house	build	Double Door + sill support	1st - wall - (front door|double door|garage door)|1st - wall - back 008|2st - wall - terrace door	-
+241	house	layout	Sill plate ramsetting	2x6 - sill plate	-
+246	house	layout	Forms + Insulation + Plumbing + anchors	-	-
+250	house	layout	Mark position + number  of module on sill plate	2x6 - sill plate	-
+251	house	install	Sill Plate Gasket attachment	-	-
+252	house	layout	Ramset Sill Plate on First Floor	int bottom plate	-
+258	house	task	Nail outside OSB to sill plate	-	-
+259	house	layout	Wall Blocking	nailing board|beadboard blocking|blocking - bath	-
+261	house	layout	Mid band - all except 6	middle - exterior sheathing	-
+262	house	layout	1st FLoor Top Plate + nailoff	2x6 - top plate	-
+263	house	build	Rim Joists  Install	joist cavity .*blocking|2st - floor - frame	-
+264	house	install	Plywood Clips	-	-
+265	house	install	Joist Squeak Gasket	-	-
+266	house	install	Hurricane ties	-	-
+277	garage	layout	Garage Roof Ledger	garage - 20x20 - front offset - roof/floor	-
+292	house	build	Double Door + sill support	2x6 threshold - front	-
+295	garage	layout	Garage Door Mounting Blocking	-	-
+043	none	guide	-	-	-
+044	none	guide	-	-	-
+049	none	guide	-	-	-
+253	house	task	Locate modules on marks	-	-
+254	house	task	Gear Bar Clamp to adjacent modules	-	-
+255	house	task	Attach with 3” 5/16” screw to base	-	-
+256	house	task	Set corner for plumb, square	-	-
+257	house	task	Nail off as you go along for all modules	-	-
+022	house	build	Install Stairs with temp treads	1st - staircase	-
+197	house	build	Make Stair Runners	staircase - (treads|risers)	-
+198	house	build	Install Landing	staircase - landing	-
+199	house	install	-	-	-
+260	house	build	Stair Stringers	staircase - stringers	-
+004	house	layout	Foundation	^FOUNDATION / foundation - (house|garage)	-
+005	house	layout	Forms + Insulation + Plumbing + anchors	^FOUNDATION / foundation - (house|garage)	-
+006	house	layout	Forms + Insulation + Plumbing + anchors	^FOUNDATION / foundation - (house|garage)	-
+007	option	layout	-	-	-
+008	option	install	-	-	-
+053	none	guide	-	-	-
+066	house	task	Correct + Square + Flat (3D)	-	-
+136	house	layout	-	-	-
+247	house	task	Pour	-	-
+248	house	task	Form Removal	-	-
+249	house	layout	Relief Cuts (2) + Garage (2)	-	-
+271	house	install	Install Foundation Flashing	-	-
+297	house	layout	Forms + Insulation + Plumbing + anchors	foundation - insultion - 	-
+001	site	layout	-	-	-
+002	site	layout	Final grading	-	-
+009	site	layout	Trench conduit from pole to meter	-	-
+010	site	layout	Trench water line	-	-
+013	site	layout	Run sewer line to sewer	-	-
+052	none	guide	-	-	-
+091	site	layout	Trench conduit from pole to meter	-	-
+124	site	layout	Trench water line	-	-
+014	site	layout	Run sewer line to sewer	-	-
+122	site	layout	Run sewer line to sewer	-	-
+123	site	layout	Run sewer line to sewer	-	-
+125	site	install	-	-	-
+126	option	layout	-	-	-
+011	site	install	Connect water line to city	-	-
+106	site	layout	Connect water line to city	-	-
+108	site	install	Connect water line to city	-	-
+109	site	install	Connect water line to city	-	-
+110	house	install	Connect water line to city	-	-
+107	house	layout	Forms + Insulation + Plumbing + anchors	-	-
+111	house	diagram	Interior plumbing/water	-	-
+112	house	install	Hose Bib	-	-
+113	house	install	-	-	-
+114	house	diagram	Connect bathtub trim to I1 + I8	-	-
+115	house	diagram	Interior plumbing/water	-	-
+116	house	diagram	Interior plumbing/water	-	-
+117	house	diagram	Interior plumbing/water	-	-
+118	house	diagram	Interior plumbing/water	-	-
+121	house	task	Do Water System Pressure Test	-	-
+192	house	install	Install remaining under sink plumbing	-	-
+193	house	install	Install remaining under sink plumbing	-	-
+003	house	layout	Forms + Insulation + Plumbing + anchors	-	-
+127	house	diagram	Interior plumbing/water	-	-
+129	house	diagram	Main Vent	-	-
+130	house	diagram	Interior plumbing/water	-	-
+131	house	install	-	-	-
+132	house	diagram	Interior plumbing/water	-	-
+133	house	diagram	Interior plumbing/water	-	-
+134	house	build	Interior plumbing/water	-	-
+135	option	build	-	-	-
+137	house	layout	Forms + Insulation + Plumbing + anchors	-	-
+138	house	diagram	Interior plumbing/water	-	-
+139	house	diagram	Interior plumbing/water	-	-
+140	house	diagram	Interior plumbing/water	-	-
+141	house	task	Do rough Plumbing Test	-	-
+187	house	install	Install remaining under sink plumbing	-	-
+190	house	install	Install remaining under sink plumbing	-	-
+191	house	install	Install remaining under sink plumbing	-	-
+119	house	install	-	-	-
+120	house	install	Connect bathtub trim to I1 + I8	-	-
+128	house	install	Insulation + Beadboard behind + top of tub1	bathroom - bathtub	-
+220	house	install	Install Toilets	bathroom - toilet	-
+221	house	install	Insulation + Beadboard behind + top of tub1	bathroom - bathtub	-
+222	house	install	-	-	-
+223	house	install	-	-	-
+224	house	install	-	-	-
+225	house	install	-	bathroom - mirror	-
+226	house	install	laundry	washer-drywer combo	-
+227	option	install	-	-	-
+228	house	install	2 Water Heaters	above sink - water heater	-
+229	house	install	2 Water Heaters	above sink - water heater	-
+230	house	install	Install appliances	induction cooktop	-
+231	house	install	Install appliances	insert oven	-
+232	house	install	Dishwasher	kitchen - base cabinets / dishwasher	-
+233	house	install	Install appliances	fridge nook / fridge$	-
+234	house	install	Range	range hood	-
+235	house	install	Install appliances	-	-
+012	house	install	-	-	-
+089	house	diagram	Service Entrance + Ground Rod	-	-
+090	house	build	Power center + PV	-	-
+092	house	install	Install Meter base	-	-
+093	house	install	Install Main Panel	-	-
+094	house	build	Power center + PV	-	-
+100	house	install	Subpanel	-	-
+101	house	install	Transfer Switch	-	-
+102	house	diagram	Transfer Switch	-	-
+104	house	install	-	-	-
+293	house	install	Service Entrance + Ground Rod	-	-
+045	none	guide	-	-	-
+095	house	diagram	All wiring	-	-
+096	house	diagram	Electrical wiring	-	-
+097	house	diagram	All wiring	-	-
+098	house	install	Wall Outlet + Light Boxes	1st - electrical boxes	-
+099	house	layout	Wall Outlet + Light Boxes	1st - electrical boxes|2st - electrical - 	-
+103	house	diagram	2 Water Heaters	-	-
+105	none	guide	-	-	-
+275	house	install	3 Light Mounting Boxes	light mounting box	-
+201	house	install	-	-	-
+209	house	install	Install outlet devices	-	-
+210	option	install	-	-	-
+211	house	install	Install lights	2st - electrical - wall light fixture	-
+212	house	install	Blocking for both bathroom lights	-	-
+213	house	install	-	-	-
+214	house	install	Tail Wire & Install front garage, canopy, and terrace lights	-	-
+215	house	install	-	-	-
+216	house	install	-	-	-
+217	house	install	Install outlet devices	-	-
+218	house	install	Install outlet covers	-	-
+074	house	layout	Hoist and Mount PV Panels	-	-
+075	house	build	Hoist PV Runners + Install with straps + mastic	2x6 - runner	-
+142	house	install	Install Inverter	-	-
+143	house	install	-	-	-
+144	house	install	-	-	-
+145	option	install	-	-	-
+146	house	diagram	Wire Panels to Inverter + Test Power	-	-
+147	house	install	Install Combiner	-	-
+148	house	diagram	Interconnect Panels up to the Combiner	-	-
+149	house	install	Hoist and Mount PV Panels	-	-
+150	house	install	Mark and mount panel mounts (27 panels)	-	-
+151	house	install	Install Heat Pump Indoor + Outdoor Unit	-	-
+152	house	install	-	-	-
+153	house	install	Heat Pump Mount	-	-
+154	house	install	Install Heat Pump Indoor + Outdoor Unit	-	-
+155	house	install	Install Heat Pump Indoor + Outdoor Unit	-	-
+156	house	install	Bathroom Fans	-	-
+157	house	install	Heat Pump DIsconnect	-	-
+067	house	layout	Hoist EPDM and Install	roof - 16x44 - epdm	-
+076	house	task	Hoist and Spread Pea Gravel	-	-
+077	option	install	-	-	-
+278	garage	build	Cant Strip on house side	cant strip	-
+282	house	layout	Drip Cap	drip cap assembly	-
+283	house	layout	Hoist EPDM and Install	epdm - 16x44	-
+284	house	layout	Termination Bar all around + mastic + rubber caulk	termination bar	-
+287	house	build	Install Top Band mount + Gravel Mesh	roof - edge trim	-
+288	house	install	Install Top Band mount + Gravel Mesh	-	-
+289	none	task	Fix any Roofing Membrane punctures	-	-
+071	option	build	-	-	-
+072	house	install	Main Gutter + Downspout	-	-
+073	house	install	Main Gutter + Downspout	-	-
+030	house	layout	Hoist + Install Rigid insulation + seam tape	roof - 16x44 - rigid insulation	-
+078	none	guide	-	-	-
+079	house	install	Install all interior Insulation	-	-
+080	house	install	Seam Tape	-	-
+270	house	build	Insulation Box	roof - 16x44 - insulation box	-
+082	house	layout	Vinyl Siding	lap siding	-
+083	house	layout	Exterior Wall Penetrations (first and second floor)	-	-
+084	house	build	Make Main House  Corner Trim Assemblies	house corner|house back / 	-
+086	house	build	Install Window Trim Assemblies	(1st|2st) window trim	-
+088	house	install	Canopy including stain + trim assy + roofing metal predrill	canopy - (header|corrugated)|drip cap - canopy	-
+273	house	install	Starter Strip	-	-
+274	house	layout	J-Channel	j-channel - 	-
+280	garage	layout	Railing Exterior Sheathing	terrace sheathing|2st terrace - ext sheathing	-
+281	garage	layout	Deck T1-11	-	-
+286	house	build	Trellis Corner Finish	trellis - (front|back)-(left|right) corner	-
+299	option	install	-	-	-
+300	option	build	-	-	-
+081	house	install	Double Door + sill support	DOORS & WINDOWS / .*ext door	-
+171	house	install	Install interior doors, mask the hinges	int door .*split-jamb	same name as ICHL-177
+176	garage	install	Garage Door Installation	-	-
+177	house	install	Install interior doors, mask the hinges	int door .*split-jamb	-
+178	house	install	Double Door + sill support	DOORS & WINDOWS / .*ext door	same name as ICHL-081
+179	house	install	-	int door .*bifold	-
+195	house	install	Install interior door-knobs	-	-
+207	garage	install	Garage Door Installation	-	-
+208	garage	install	Garage Door Installation	-	-
+238	option	install	-	-	-
+170	house	layout	Sheathe the utility channel	1/2 osb - utility channel	-
+174	house	install	-	-	-
+175	house	layout	Sheathe Beadboard on all walls	beadboard	-
+196	house	layout	Sheathe the utility channel	1/2 osb - utility channel	-
+243	house	layout	Sheathe Beadboard on all walls	beadboard	-
+294	garage	layout	Garage Drywall Firewall	gypsum board - garage	-
+303	garage	layout	Garage Drywall Firewall	gypsum board|drywall - 	-
+172	house	build	Install ceiling, corner, baseboard, window, and door trim	Window Trim - 	-
+173	house	build	Install ceiling, corner, baseboard, window, and door trim	interior trim - .*door	-
+183	house	build	Stain all Trim	-	-
+185	house	build	Build Countertop + Install Kitchen Cabinets	cabinet - (wall|base|open|above)	-
+186	house	build	Build Countertop + Install Kitchen Cabinets	butcher block	-
+188	house	build	Build Bathroom Cabinets	bathroom - vanity	-
+189	house	build	-	- shelf	-
+194	house	build	Install ceiling, corner, baseboard, window, and door trim	interior trim - 	-
+200	house	layout	Install ceiling, corner, baseboard, window, and door trim	interior trim - 	-
+059	none	task	-	-	-
+061	none	task	-	-	-
+062	none	task	-	-	-
+063	none	task	-	-	-
+180	house	task	Paint everything after installing casing	-	-
+181	house	task	Mask doors, windows, hinges	-	-
+182	house	task	Oil Primer for raw wood walls+ceiling	-	-
+184	none	task	-	-	-
+236	house	task	Final Paint + Trim Touchup	-	-
+064	house	layout	Install finish flooring	2st - flooring - 	-
+202	house	layout	Install finish flooring	2st - flooring - 	-
+203	house	install	-	-	-
+204	house	install	-	-	-
+205	house	install	-	-	-
+206	garage	install	Install deck carpet	-	-
+219	option	task	-	-	-
+242	option	task	-	-	-
+244	option	layout	-	-	-
+298	option	task	-	-	-
+085	house	build	Install Planter Boxes	window box	-
+087	garage	install	Install deck carpet	-	-
+158	site	layout	Do final landscaping	-	-
+159	option	layout	-	-	-
+160	site	layout	Do final landscaping	-	-
+161	option	layout	-	-	-
+162	site	layout	Install Driveway	-	-
+163	site	layout	Do final landscaping	-	-
+164	option	install	-	-	-
+165	option	layout	-	-	-
+166	option	task	-	-	-
+167	site	layout	Plant Trees	-	-
+168	option	layout	-	-	-
+169	option	layout	-	-	-
+290	option	build	-	-	-
+301	site	install	Install Mailbox with Address	-	-
+046	none	guide	-	-	a jig for the shop
+047	none	guide	-	-	-
+050	none	guide	-	-	-
+051	none	guide	-	-	-
+057	none	guide	-	-	-
+060	none	guide	-	-	-
+039	none	guide	-	-	-
+040	none	guide	-	-	-
+041	none	guide	-	-	-
+048	none	guide	-	-	-
+029	house	layout	Mark Penetrations  on both floors	-	-
+031	none	guide	-	-	another building
+032	none	guide	-	-	another building
+033	none	guide	-	-	-
+034	none	guide	-	-	another building
+035	option	build	-	-	-
+036	house	diagram	Interconnect MEP	-	-
+037	house	diagram	Interconnect MEP	-	-
+038	none	guide	-	-	-
+042	none	guide	-	-	-
+054	none	guide	-	-	-
+055	none	guide	-	-	-
+056	none	guide	-	-	-
+058	none	guide	-	-	-
+065	none	guide	-	-	-
+296	garage	layout	Garage Drywall Firewall	gypsum board - garage	-
