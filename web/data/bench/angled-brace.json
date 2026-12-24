@@ -1,0 +1,18 @@
+{
+  "schema": "ose.part/1",
+  "id": "angled-brace",
+  "name": "Angled brace",
+  "units": "in",
+  "material": "2×4 lumber, actual 1½ × 3½",
+  "use": "A practice part. Both ends are cut at 45 degrees so it fits into a square corner.",
+  "source": null,
+  "parameters": {
+    "length": { "label": "Long side length", "value": 24, "min": 12, "max": 72 },
+    "angle": { "label": "End angle", "value": 45, "min": 15, "max": 60 }
+  },
+  "base": { "id": "blank", "name": "Brace", "type": "block", "size": ["=length", 1.5, 3.5] },
+  "cuts": [
+    { "id": "left_end", "name": "Left end cut", "type": "angle_cut", "along": "X", "end": "min", "across": "Z", "long_side": "max", "angle": "=angle" },
+    { "id": "right_end", "name": "Right end cut", "type": "angle_cut", "along": "X", "end": "max", "across": "Z", "long_side": "max", "angle": "=angle" }
+  ]
+}

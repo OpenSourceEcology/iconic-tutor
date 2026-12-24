@@ -1,0 +1,143 @@
+{
+  "schema": "ose.part/1",
+  "id": "motor-plate",
+  "name": "Motor mounting plate",
+  "units": "mm",
+  "material": "Flat plate, 3 mm",
+  "use": "Holds a small stepper motor on two frame rails.",
+  "source": {
+    "label": "Motor mount lesson",
+    "url": "studio.html?lesson=machines"
+  },
+  "parameters": {
+    "width": {
+      "label": "Width",
+      "value": 90,
+      "min": 60,
+      "max": 110
+    },
+    "height": {
+      "label": "Height",
+      "value": 60,
+      "min": 60,
+      "max": 90
+    },
+    "thickness": {
+      "label": "Thickness",
+      "value": 3,
+      "min": 3,
+      "max": 8
+    }
+  },
+  "base": {
+    "id": "blank",
+    "name": "Plate",
+    "type": "block",
+    "size": [
+      "=width",
+      "=height",
+      "=thickness"
+    ]
+  },
+  "cuts": [
+    {
+      "id": "boss",
+      "name": "Center opening",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": "=width/2",
+        "y": "=height/2"
+      },
+      "diameter": 23
+    },
+    {
+      "id": "motor_lower_left",
+      "name": "Motor hole, lower left",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": "=width/2-15.5",
+        "y": "=height/2-15.5"
+      },
+      "diameter": 3.4
+    },
+    {
+      "id": "motor_lower_right",
+      "name": "Motor hole, lower right",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": "=width/2+15.5",
+        "y": "=height/2-15.5"
+      },
+      "diameter": 3.4
+    },
+    {
+      "id": "motor_upper_left",
+      "name": "Motor hole, upper left",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": "=width/2-15.5",
+        "y": "=height/2+15.5"
+      },
+      "diameter": 3.4
+    },
+    {
+      "id": "motor_upper_right",
+      "name": "Motor hole, upper right",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": "=width/2+15.5",
+        "y": "=height/2+15.5"
+      },
+      "diameter": 3.4
+    },
+    {
+      "id": "frame_lower_left",
+      "name": "Frame hole, lower left",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": 7,
+        "y": 7
+      },
+      "diameter": 5.5
+    },
+    {
+      "id": "frame_lower_right",
+      "name": "Frame hole, lower right",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": "=width-7",
+        "y": 7
+      },
+      "diameter": 5.5
+    },
+    {
+      "id": "frame_upper_left",
+      "name": "Frame hole, upper left",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": 7,
+        "y": "=height-7"
+      },
+      "diameter": 5.5
+    },
+    {
+      "id": "frame_upper_right",
+      "name": "Frame hole, upper right",
+      "type": "hole",
+      "through": "Z",
+      "at": {
+        "x": "=width-7",
+        "y": "=height-7"
+      },
+      "diameter": 5.5
+    }
+  ]
+}
