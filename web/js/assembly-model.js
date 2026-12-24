@@ -1,0 +1,123 @@
+// A module made of several pieces: walls, floors, plates, stairs, trim. Sizes are inches.
+// The format is in docs/assembly-format.md.
+const AXIS = {x: 0, y: 1, z: 2}, NAMES = ['x', 'y', 'z'];
+export const others = along => NAMES.filter(n => n !== along).map(n => AXIS[n]);
+
+// The space a member takes up: {min: [x, y, z], max: [x, y, z]}
+export function bounds(member) {
+  if (!member.outline) return {min: [...member.at], max: member.at.map((v, i) => v + member.size[i])};
+  const min = [], max = [], [a, b] = others(member.along), i = AXIS[member.along];
+  min[a] = Math.min(...member.outline.map(p => p[0])); max[a] = Math.max(...member.outline.map(p => p[0]));
+  min[b] = Math.min(...member.outline.map(p => p[1])); max[b] = Math.max(...member.outline.map(p => p[1]));
+  min[i] = member.from; max[i] = member.from + member.thickness;
+  return {min, max};
+}
+export const sizeOf = member => { const {min, max} = bounds(member); return max.map((v, i) => v - min[i]); };
+
+// Fill in a module's parameters and build it. overrides is {name: value}.
+export function makeAssembly(family, id, overrides = {}) {
+  const module = family.MODULES[id], values = {};
+  if (!module) throw new Error(`${id} is not in this family.`);
+  for (const [name, p] of Object.entries(module.parameters)) values[name] = overrides[name] ?? p.value;
+  for (const name of Object.keys(overrides)) if (!(name in module.parameters)) throw new Error(`${id} has no parameter ${name}.`);
+  const made = module.build(values);
+  return {schema: 'ose.assembly/1', id, name: module.name, sheet: module.sheet, family: family.KEY, units: 'in', values, parameters: module.parameters,
+    members: made.members, views: made.views, joints: made.joints ?? module.joints ?? [], steps: made.steps ?? module.steps ?? [], questions: made.questions ?? module.questions ?? [], notes: made.notes ?? module.notes ?? []};
+}
+
+const GAP = 1 / 16; // pieces drawn this close are touching
+const overlap = (a, b, i) => Math.min(a.max[i], b.max[i]) - Math.max(a.min[i], b.min[i]);
+
+// Pairs of roles that touch, face to face, with one example of each: [{between: [role, role], example: [id, id]}]
+export function contacts(assembly) {
+  const boxes = assembly.members.map(m => ({m, ...bounds(m)})), found = new Map();
+  boxes.forEach((a, n) => boxes.slice(n + 1).forEach(b => {
+    const o = [0, 1, 2].map(i => overlap(a, b, i));
+    if (o.some(v => v < -GAP) || o.filter(v => v > GAP).length < 2) return;
+    const between = [a.m.role, b.m.role].sort(), key = between.join('|');
+    if (!found.has(key)) found.set(key, {between, example: [a.m.id, b.m.id]});
+  }));
+  return [...found.values()];
+}
+
+const pair = roles => [...roles].sort().join('|');
+export function openContacts(assembly) { // touching roles that no joint and no question covers
+  const covered = new Set([...assembly.joints, ...assembly.questions.filter(q => q.between)].map(row => pair(row.between)));
+  return contacts(assembly).filter(c => !covered.has(pair(c.between)));
+}
+
+// Everything wrong with an assembly, as plain messages. quotes is library/ichl/house/quotes.json.
+export function validateAssembly(assembly, quotes) {
+  const out = [], ids = new Set(), roles = new Set(assembly.members.map(m => m.role)), ok = v => typeof v === 'number' && Number.isFinite(v);
+  if (!assembly.members.length) out.push('It has no pieces.');
+  for (const m of assembly.members) {
+    if (!m.id || ids.has(m.id)) out.push(`Two pieces are called ${m.id}.`);
+    ids.add(m.id);
+    if (!m.role || !m.name || !m.stock) out.push(`${m.id} needs a role, a name and a stock.`);
+    const numbers = m.outline ? [...m.outline.flat(), m.from, m.thickness] : [...(m.at ?? []), ...(m.size ?? [])];
+    if (numbers.length < 6 || !numbers.every(ok)) out.push(`${m.id} has a position or size that is not a number.`);
+    else if (sizeOf(m).some(v => v < 0.01)) out.push(`${m.id} has no thickness, width or length.`);
+  }
+  if (out.length) return out;
+  const boxes = assembly.members.filter(m => !m.outline).map(m => ({m, ...bounds(m)}));
+  boxes.forEach((a, n) => boxes.slice(n + 1).forEach(b => {
+    if ([0, 1, 2].every(i => overlap(a, b, i) > 0.02)) out.push(`${a.m.id} and ${b.m.id} take up the same space.`);
+  }));
+  for (const [name, p] of Object.entries(assembly.parameters)) {
+    if (!p.label || !ok(p.value) || !ok(p.min) || !ok(p.max) || p.min > p.value || p.max < p.value) out.push(`Parameter ${name} needs a label and a value between its limits.`);
+    if (!p.source || !(p.source.model || quotes[p.source.quote])) out.push(`Parameter ${name} has no source.`);
+  }
+  for (const j of assembly.joints) {
+    if (!(j.between?.length === 2) || !j.between.every(r => roles.has(r))) out.push(`A joint names a role that is not here: ${j.between}.`);
+    if (!j.fastener || !quotes[j.quote]) out.push(`The joint between ${j.between?.join(' and ')} needs a fastener and a quote.`);
+    if (!j.count && !j.spacing && !assembly.questions.some(q => q.between && pair(q.between) === pair(j.between))) out.push(`The joint between ${j.between?.join(' and ')} has no count or spacing, and no question asks for it.`);
+  }
+  for (const s of assembly.steps) if (!s.text || !quotes[s.quote]) out.push(`Step "${s.text}" needs a quote.`);
+  for (const q of assembly.questions) if (!q.ask || !q.why) out.push('A question needs ask and why.');
+  for (const c of openContacts(assembly)) out.push(`${c.between[0]} touches ${c.between[1]} (${c.example.join(', ')}) and nothing says how they are fastened.`);
+  if (!assembly.views?.length) out.push('It has no views.');
+  return out;
+}
+
+// A sheet is issued to builders only when nothing about it is still a question.
+export const issued = assembly => assembly.questions.length === 0;
+
+const near = (a, b, t = 0.02) => Math.abs(a - b) <= t;
+function flatShape(m) { // an outline moved to the origin, for comparing shapes
+  const u = Math.min(...m.outline.map(p => p[0])), v = Math.min(...m.outline.map(p => p[1]));
+  return m.outline.map(p => [p[0] - u, p[1] - v]);
+}
+export function samePolygon(a, b, t = 0.05) { // the same corners in the same order, starting anywhere, either way round
+  if (a.length !== b.length) return false;
+  return [b, [...b].reverse()].some(c => c.some((_, s) => a.every((p, i) => { const q = c[(i + s) % c.length]; return near(p[0], q[0], t) && near(p[1], q[1], t); })));
+}
+function alike(a, b) {
+  if (a.stock !== b.stock || !!a.outline !== !!b.outline) return false;
+  const [x, y] = [a, b].map(m => sizeOf(m).sort((p, q) => q - p));
+  return x.every((v, i) => near(v, y[i])) && (!a.outline || a.along === b.along && samePolygon(flatShape(a), flatShape(b)) || a.along !== b.along && samePolygon(flatShape(a), flatShape(b)));
+}
+
+// Pieces that are cut the same share a mark: [{mark, qty, name, stock, size: [thick, wide, long], shaped, ids}]
+export function cutList(assembly) {
+  const groups = [];
+  for (const m of assembly.members) {
+    const group = groups.find(g => g.name === m.name && alike(g.first, m));
+    if (group) group.ids.push(m.id); else groups.push({first: m, name: m.name, stock: m.stock, ids: [m.id]});
+  }
+  const letters = n => (n >= 26 ? letters(Math.floor(n / 26) - 1) : '') + String.fromCharCode(65 + n % 26);
+  return groups.map((g, n) => ({mark: letters(n), qty: g.ids.length, name: g.name, stock: g.stock, size: sizeOf(g.first).sort((a, b) => a - b), shaped: !!g.first.outline, ids: g.ids}));
+}
+
+// Compare with the solids OSE drew. solids come from library/ichl/house/sh4-members.json, origin is where this
+// module's 0, 0, 0 sits in the house. → {match, missing: [solid], extra: [member id], same: n}
+export function compareToHouse(assembly, solids, origin = [0, 0, 0], tolerance = 0.06) {
+  const left = solids.map(s => ({...s})), extra = [];
+  let same = 0;
+  for (const m of assembly.members) {
+    const {min} = bounds(m), size = sizeOf(m), at = min.map((v, i) => v + origin[i]);
+    const n = left.findIndex(s => s.at.every((v, i) => near(v, at[i], tolerance)) && s.size.every((v, i) => near(v, size[i], tolerance)) && !!s.fill === !!m.outline
+      && (!s.outline || !m.outline || s.along === m.along && samePolygon(s.outline, m.outline.map(p => p.map((v, i) => v + origin[others(m.along)[i]])), tolerance)));
+    if (n < 0) extra.push(m.id); else { left.splice(n, 1); same++; }
+  }
+  return {match: !left.length && !extra.length, missing: left, extra, same};
+}
