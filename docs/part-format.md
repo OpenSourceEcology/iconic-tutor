@@ -46,6 +46,7 @@ Station ids are stable when a parameter changes: a merged station takes the id o
 ```json
 {"schema": "ose.drawing/1", "part_id": "…", "units": "in", "title": {"name": "…", "drawn_by": "", "date": "", "revision": "A"},
  "views": ["front", "side", "top"],
+ "lines": {"X": [["X:blank.min"], ["X:blank.max"]], "Y": [["Y:blank.min"], ["Y:bolt_low", "Y:bolt_mid"], ["Y:blank.max"]], "Z": […]},
  "dimensions": [
    {"id": "d1", "view": "front", "kind": "linear", "axis": "Z", "from": "Z:blank.min", "to": "Z:blank.max", "value": 91.5, "place": 1},
    {"id": "d2", "view": "side", "kind": "size", "size": "bolt_low.diameter", "value": 0.5, "covers": ["bolt_low.diameter", "bolt_mid.diameter"]}
@@ -55,18 +56,30 @@ Station ids are stable when a parameter changes: a merged station takes the id o
 
 Views: front shows X and Z, top shows X and Y, side shows Y and Z. `place` is the row the dimension line sits on, counted outward from the part. `covers` lets one note such as `3× ⌀1/2` apply to several equal holes.
 
+`lines` is what the views show without any numbers: the positions along each axis in order, with the ones that line up in one group. `newDrawing` writes it. `rebuildFromDrawing` reads it, so nothing comes from the part's own numbers. A drawing without `lines` is read with the part's current order. When a changed part puts positions in a new order, start from `newDrawing(part)` or copy its `lines`.
+
+`from` and `to` may be given in either order, and `value` is always a positive distance. A dimension that repeats what the drawing already gives may carry `"reason": "keep"`. It is then not reported, unless its value conflicts.
+
 `web/js/part-drawing.js`
 
 ```js
 VIEWS                                  // {front: {h: "X", v: "Z", depth: "Y"}, side: {...}, top: {...}}
-viewGeometry(resolved, view)           // → {width, height, lines: [{x1,y1,x2,y2,style}], circles: [{cx,cy,r,style,feature}], picks: [{station, axis, position, x1, y1, x2, y2}]} in part units, y up; style is "visible"|"hidden"|"center"
+viewGeometry(resolved, view)           // → {width, height, lines: [{x1,y1,x2,y2,style}], circles: [{cx,cy,r,style,feature}], picks: [{station, axis, position, x1, y1, x2, y2}], outline: [[[x, y], …], …]} in part units, y up; style is "visible"|"hidden"|"center"
 newDrawing(part)                       // → an empty drawing for the part
 checkDrawing(resolved, drawing)        // → {complete, missing: [{station|size, view, message}], redundant: [{dimension, message}], conflicts: [{dimensions, message}], wrong_view: [{dimension, message}]}
 rebuildFromDrawing(resolved, drawing)  // → {part: resolved part or null, unknown: [{station|size, message}]}; positions and sizes come only from dimension values
 compareParts(original, rebuilt)        // → {match, differences: [{feature, name, what, expected, actual, difference}]}
 suggestDrawing(resolved)               // → a complete, non-redundant drawing, used for the worked example and tests
-sheetSVG(resolved, drawing, options)   // → the printable sheet
+sheetSVG(resolved, drawing, options)   // → the printable sheet; options.title replaces title block fields
+TOLERANCE                              // {in, mm, angle}: numbers closer than this count as equal
 ```
+
+- `complete` means nothing is missing, conflicting or in the wrong view. A redundant dimension does not change it.
+- A linear dimension in a view that does not show its axis, or any dimension in a view that is not in `views`, does not count until it is moved.
+- A `missing` row also has `features`, the ids it is about. It has `dimension` when that dimension is there but has no usable number. A missing angle has both `station` and `size`. Several positions tied to each other but not to the datum are one row, since one dimension fixes them.
+- `outline` is the closed loops around the material, for filling with the even-odd rule. Curves that are not whole circles come as short `lines`.
+- `rebuildFromDrawing` can return a shape that cannot be made, for example a hole outside the part, because the drawing says so. Run `validatePart` before meshing it.
+- Messages are plain text that contains names from the file. Show them with `textContent`.
 
 ## Description
 
