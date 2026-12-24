@@ -8,7 +8,9 @@ const errors = [];
 async function open(path, {size = {width: 1366, height: 900}, engine = flat} = {}) {
   const context = await engine.newContext({viewport: size, acceptDownloads: true}), page = await context.newPage();
   page.setDefaultTimeout(25000); page.on('pageerror', e => errors.push(`${path}: ${e.message}`)); page.on('requestfailed', r => errors.push(`${path}: failed ${r.url()}`));
-  await page.goto(url + path); return page;
+  await page.goto(url + path);
+  if (path.startsWith('bench')) await page.locator('#panel h2').waitFor(); // the page has finished starting
+  return page;
 }
 const station = (page, id) => page.locator(`[data-station="${id}"]`);
 async function dimension(page, from, to) { await station(page, from).click(); await station(page, to).click(); }
