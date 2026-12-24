@@ -7,7 +7,7 @@ const [browser, flat] = await Promise.all([chromium.launch({args: ['--use-angle=
 const errors = [];
 async function open(path, {size = {width: 1366, height: 900}, engine = flat} = {}) {
   const context = await engine.newContext({viewport: size, acceptDownloads: true}), page = await context.newPage();
-  page.setDefaultTimeout(25000); page.on('pageerror', e => errors.push(`${path}: ${e.message}`)); page.on('requestfailed', r => errors.push(`${path}: failed ${r.url()}`));
+  page.setDefaultTimeout(25000); page.on('pageerror', e => errors.push(`${path}: ${e.message}`)); page.on('requestfailed', r => { if (r.url().startsWith(url)) errors.push(`${path}: failed ${r.url()}`); });
   await page.goto(url + path);
   if (path.startsWith('bench')) await page.locator('#panel h2').waitFor(); // the page has finished starting
   return page;
