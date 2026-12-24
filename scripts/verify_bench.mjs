@@ -89,6 +89,17 @@ async function files() {
   await pick('named.json', JSON.stringify({schema: 'ose.part/1', id: 'x', name: '<img src=x onerror=alert(1)>', units: 'in', material: '<b>oak</b>', source: {label: 'x', url: 'javascript:alert(1)'}, parameters: {}, base: {id: 'blank', name: 'B', type: 'block', size: [1, 2, 3]}, cuts: []}));
   await page.waitForFunction(() => document.querySelector('#part-name').textContent.includes('<img'));
   assert.equal(await page.locator('main img, a[href^="javascript"]').count(), 0);
+  // A hostile name, note and title stay as words on the printed sheet.
+  const nasty = '"><script>window.hit=1</script><img src=x onerror="window.hit=1">';
+  await pick('sheet.json', JSON.stringify({part: {schema: 'ose.part/1', id: 'x', name: nasty, units: 'in', material: nasty, use: nasty, source: null, parameters: {}, base: {id: 'blank', name: nasty, type: 'block', size: [1, 2, 3]}, cuts: []},
+    drawing: {schema: 'ose.drawing/1', part_id: 'x', units: 'in', title: {name: nasty, drawn_by: nasty, revision: '<b>'}, notes: [nasty], dimensions: [
+      {view: 'front', kind: 'linear', axis: 'X', from: 'X:blank.min', to: 'X:blank.max', value: 1}, {view: 'front', kind: 'linear', axis: 'Z', from: 'Z:blank.min', to: 'Z:blank.max', value: 3},
+      {view: 'side', kind: 'linear', axis: 'Y', from: 'Y:blank.min', to: 'Y:blank.max', value: 2}]}}));
+  await page.getByRole('heading', {name: /Draw it for someone/}).waitFor(); await send(page);
+  const popup = page.waitForEvent('popup'); await page.getByRole('button', {name: 'Print the sheet'}).click();
+  const sheet = await popup; await sheet.locator('svg').first().waitFor();
+  assert.equal(await sheet.locator('script, img, image, foreignObject').count(), 0);
+  assert.equal(await sheet.evaluate(() => window.hit), undefined); assert.equal(await page.evaluate(() => window.hit), undefined);
   await page.context().close();
 }
 async function small(width) {

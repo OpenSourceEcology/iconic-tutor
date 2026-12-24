@@ -2,6 +2,7 @@
 import {validatePart, resolvePart, stations, sizes, extent, partMesh, freecadMacro} from './part-model.js';
 import {VIEWS, viewGeometry, newDrawing, checkDrawing, rebuildFromDrawing, compareParts, sheetSVG} from './part-drawing.js';
 import {describePart, answerQuestion, finishPart} from './part-describe.js';
+import {safeLink, cleanDrawing, sheetElement} from './part-file.js';
 import {createPartView} from './bench-view.js';
 import {isoSVG, wallSVG, houseSVG} from './bench-art.js';
 
@@ -150,7 +151,8 @@ function shapeStep(panel, canvas) {
   const facts = [['Left to right', size[0]], ['Front to back', size[1]], ['Bottom to top', size[2]], ...sizes(resolved).filter(row => row.kind !== 'angle').map(row => [row.name, row.value])];
   const problems = el('div');
   panel.append(el('h2', {textContent: 'Does it match the real part?'}), el('p', {textContent: part.use || 'Compare the solid with the part in your hand, a photo or a drawing.'}));
-  if (part.source?.url && /^(https?:|[\w-]+\.html)/.test(part.source.url)) panel.append(el('p', {className: 'quiet'}, 'Source: ', el('a', {href: part.source.url, textContent: part.source.label || part.source.url})));
+  const source = safeLink(part.source?.url);
+  if (source) panel.append(el('p', {className: 'quiet'}, 'Source: ', el('a', {href: source, textContent: part.source.label || source})));
   const table = el('tbody');
   const list = rows => table.replaceChildren(...rows.map(([name, value]) => el('tr', {}, el('th', {scope: 'row', textContent: name}), el('td', {textContent: show(value, units)}))),
     ...sizes(resolvePart(state.part)).filter(row => row.kind === 'angle').map(row => el('tr', {}, el('th', {scope: 'row', textContent: row.name}), el('td', {textContent: `${Math.round(row.value * 100) / 100}°`}))));
@@ -353,8 +355,10 @@ function titleBlock() {
 function printSheet() {
   const svg = sheetSVG(resolvePart(state.part), state.drawing), page = window.open('', '_blank');
   if (!page) { download(`${state.part.id}-drawing.svg`, svg, 'image/svg+xml'); say('The browser blocked the print window, so the sheet was downloaded instead.'); return; }
-  page.document.write('<!doctype html><title>Shop drawing</title><style>@page{size:letter landscape;margin:0}body{margin:0}svg{width:100vw;height:auto;display:block}</style>' + svg);
-  page.document.close(); page.focus(); page.print();
+  const style = page.document.createElement('style');
+  style.textContent = '@page{size:letter landscape;margin:0}body{margin:0}svg{width:100vw;height:auto;display:block}';
+  page.document.title = 'Shop drawing'; page.document.head.append(style); page.document.body.replaceChildren(sheetElement(svg, page.document));
+  page.focus(); page.print();
 }
 function drawStep(panel) {
   panel.append(el('h2', {textContent: 'Draw it for someone who has never seen it'}),
@@ -419,7 +423,7 @@ $('file').onchange = async event => {
     if (file.size > 1e6) throw new Error();
     const data = JSON.parse(await file.text()), part = data.part || data, problems = validatePart(part);
     if (problems.length) { say(problems[0].message, true); return; }
-    const drawing = data.drawing?.schema === 'ose.drawing/1' && Array.isArray(data.drawing.dimensions) ? data.drawing : null;
+    const drawing = cleanDrawing(data.drawing);
     usePart(part, {drawing, done: {describe: true}}); state.draft = null; fillPicker(); go(drawing ? 'draw' : 'shape');
   } catch { say('That file is not a part. Choose a .json file saved from this page.', true); }
 };
@@ -427,7 +431,7 @@ $('file').onchange = async event => {
 const query = new URLSearchParams(location.search);
 try { service = (await (await fetch('deployment.json')).json()).backend === 'same-origin'; } catch { /* static page */ }
 let saved = null; try { saved = JSON.parse(localStorage.getItem(KEY)); } catch { /* start fresh */ }
-if (saved?.part && !validatePart(saved.part).length) Object.assign(state, saved, {from: null, verdict: null, view: firstView(saved.part)});
+if (saved?.part && !validatePart(saved.part).length) Object.assign(state, saved, {drawing: cleanDrawing(saved.drawing) || newDrawing(saved.part), from: null, verdict: null, view: firstView(saved.part)});
 const step = STEPS.some(([id]) => id === query.get('step')) ? query.get('step') : state.step, starter = query.get('part');
 if (query.has('new')) { Object.assign(state, {part: null, drawing: null, draft: null, said: '', done: {}, starter: ''}); fillPicker(); go('describe'); }
 else if (STARTERS.some(([id]) => id === starter) && state.starter !== starter) await openStarter(starter, step);

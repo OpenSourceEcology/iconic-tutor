@@ -1,5 +1,6 @@
 // The solid of a part (ose.part/1): checking it, meshing it, and writing it as a FreeCAD macro.
 // Import these from part-model.js, which re-exports them.
+import {safeLink} from './part-file.js';
 import {AXES, evaluate, resolvePart} from './part-model.js';
 
 const SIDES = 48; // sides of a meshed hole
@@ -353,7 +354,7 @@ function check(part, say) {
   for (const key of ['material', 'use']) if (part[key] != null && typeof part[key] !== 'string') bad(key, `Write “${key}” as text.`);
   if (part.source != null) {
     const {label, url} = isObject(part.source) ? part.source : {};
-    if (typeof label !== 'string' || typeof url !== 'string' || /^\s*(?!https?:)[a-z][a-z0-9+.-]*:/i.test(url)) bad('source', 'A source needs a label and a web address (http or https), or set source to null.');
+    if (typeof label !== 'string' || !safeLink(url)) bad('source', 'A source needs a label and a web address (http or https), or set source to null.');
   }
 
   const names = {};

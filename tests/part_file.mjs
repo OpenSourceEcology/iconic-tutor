@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {safeLink, cleanDrawing} from '../web/js/part-file.js';
+for (const bad of ['javascript:alert(1)', 'java\nscript:alert(1)', 'java\tscript:alert(1)', '\u0001javascript:alert(1)', ' javascript:alert(1)', 'data:text/html,x', '//evil', '', null, {}]) assert.equal(safeLink(bad), null, JSON.stringify(bad));
+assert.equal(safeLink('https://wiki.opensourceecology.org/wiki/X'), 'https://wiki.opensourceecology.org/wiki/X');
+assert.equal(safeLink('parts.html'), 'parts.html');
+const good = {id: 'd1', view: 'front', kind: 'linear', axis: 'Z', from: 'Z:blank.min', to: 'Z:blank.max', value: 91.5, place: 1};
+const drawing = rows => cleanDrawing({schema: 'ose.drawing/1', part_id: 'p', units: 'in', title: {name: 'P', drawn_by: {x: 1}, date: '<b>', extra: 1}, dimensions: rows, notes: ['ok', {}], onload: 'x'});
+const kept = drawing([good, {...good}, {...good, value: '91.5'}, {...good, value: Infinity}, {...good, value: -1}, {...good, view: 'constructor'}, {...good, axis: 'Y'}, {...good, kind: '<script>'}, null, {...good, to: 'Z:pin', place: 1e9, evil: '<img>'}]);
+assert.deepEqual(kept.dimensions, [good, {...good, id: 'd2', to: 'Z:pin', place: 40}]);
+assert.deepEqual(kept.title, {name: 'P', drawn_by: '', date: '', revision: 'A'});
+assert.deepEqual(kept.notes, ['ok']); assert.equal('onload' in kept, false);
+assert.equal(cleanDrawing({schema: 'x'}), null); assert.equal(cleanDrawing(null), null);
+console.log('part file: ok');

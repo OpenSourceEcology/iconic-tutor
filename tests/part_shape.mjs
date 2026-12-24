@@ -124,7 +124,7 @@ says(edit(p => { p.cuts[0].depth = 2; }), /deep, but the stud is only/);
 says(edit(p => { p.schema = 'x'; }), /ose\.part\/1/);
 says(edit(p => { p.units = 'ft'; }), /units/);
 says(edit(p => { p.id = '../../x'; }), /id made of letters/);
-says(edit(p => { p.source.url = 'javascript:alert(1)'; }), /web address/);
+for (const url of ['javascript:alert(1)', 'java\nscript:alert(1)', '\u0001javascript:alert(1)']) says(edit(p => { p.source.url = url; }), /web address/);
 says(make(block(10, 10, 10), [notch('a', [20, 0, 0], [30, 10, 10])]), /removes nothing/);
 says(make(block(10, 10, 10), [notch('a', [2, 0, 0], [2, 10, 10])]), /no size along X/);
 says(make(block(10, 10, 10), [notch('a', [-1, -1, -1], [11, 11, 11])]), /whole block/);
