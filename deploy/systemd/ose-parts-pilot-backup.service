@@ -1,0 +1,14 @@
+[Unit]
+Description=Back up the OSE parts workshop database
+
+[Service]
+Type=oneshot
+# The workshop runs as a dynamic user, so its data is under /var/lib/private and only root can read it.
+CapabilityBoundingSet=CAP_DAC_READ_SEARCH
+ExecStart=/usr/bin/python3 /opt/ose-tutor/current/scripts/backup_workshop.py /var/lib/private/ose-parts-pilot/workshop.sqlite3 /var/backups/ose-parts-pilot
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/backups/ose-parts-pilot
+ProtectHome=true
+PrivateTmp=true
