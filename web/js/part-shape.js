@@ -367,7 +367,7 @@ function check(part, say) {
     text(row.label, `${path}.label`, 'the variable a label');
     names[name] = row.value;
     if (row.min > row.max) bad(path, `The smallest allowed “${name}” (${row.min}) is larger than the largest (${row.max}). Swap them.`);
-    else if (row.value < row.min || row.value > row.max) bad(`${path}.value`, `“${name}” is ${row.value}, but it has to be from ${row.min} to ${row.max}. Change the value.`);
+    else if (row.value < row.min || row.value > row.max) bad(`${path}.value`, `${typeof row.label === 'string' && row.label || name} is ${row.value}, but it has to be from ${row.min} to ${row.max}.`);
   }
 
   // A number or formula. Returns undefined, after saying why, when it cannot be used.

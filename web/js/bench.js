@@ -197,22 +197,10 @@ function layout(resolved, view) {
   const place = (a, b) => turned ? [left + b * scale, base - (w - a) * scale] : [left + a * scale, base - b * scale];
   return {h, v, turned, across, up, wide, tall, scale, left, base, place, w};
 }
-// The part's flat shadow in this view, so notches and angled ends fill correctly and holes stay open.
-function silhouette(resolved, L) {
-  const at = {X: 0, Y: 1, Z: 2}, {positions} = partMesh(resolved), out = [];
-  for (let i = 0; i < positions.length; i += 9) {
-    const [a, b, c] = [0, 3, 6].map(k => L.place(positions[i + k + at[L.h]], positions[i + k + at[L.v]]));
-    const area = (b[0] - a[0]) * (c[1] - a[1]) - (c[0] - a[0]) * (b[1] - a[1]);
-    if (Math.abs(area) < 1e-3) continue;
-    const [p, q, r] = (area > 0 ? [a, b, c] : [a, c, b]).map(point => point.map(n => n.toFixed(2)).join(' '));
-    out.push(`M${p}L${q}L${r}Z`);
-  }
-  return out.join('');
-}
 function board(resolved, view, {interactive = false} = {}) {
   const L = layout(resolved, view), {left, base, scale, wide, tall, place} = L, geometry = viewGeometry(resolved, view), top = base - tall * scale;
   const svg = mark('svg', {class: 'board', viewBox: '0 0 1000 560', role: 'group', 'aria-label': `${VIEW_NAMES[view]} view`});
-  mark('path', {d: silhouette(resolved, L), fill: '#f1e8d3', stroke: '#f1e8d3', 'stroke-width': .6}, svg);
+  mark('path', {d: geometry.outline.map(loop => `M${loop.map(([x, y]) => place(x, y).join(' ')).join('L')}Z`).join(''), fill: '#f1e8d3', 'fill-rule': 'evenodd'}, svg);
   for (const line of geometry.lines) {
     const [x1, y1] = place(line.x1, line.y1), [x2, y2] = place(line.x2, line.y2);
     mark('line', {x1, y1, x2, y2, stroke: line.style === 'center' ? '#0f7a4e' : '#27382d', 'stroke-width': line.style === 'visible' ? 2 : 1, 'stroke-dasharray': line.style === 'hidden' ? '6 4' : line.style === 'center' ? '14 3 3 3' : 'none', opacity: line.style === 'center' ? .5 : 1}, svg);

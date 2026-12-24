@@ -2,10 +2,11 @@
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 const url = process.env.STUDIO_PAGES_URL || 'http://127.0.0.1:8777/iconic-tutor/';
-const browser = await chromium.launch({args: ['--use-angle=swiftshader', '--enable-webgl']});
+// Only solid() uses 3D. The rest run without it, which is lighter and covers computers that can't show 3D.
+const [browser, flat] = await Promise.all([chromium.launch({args: ['--use-angle=swiftshader', '--enable-webgl']}), chromium.launch({args: ['--disable-3d-apis']})]);
 const errors = [];
-async function open(path, size = {width: 1366, height: 900}) {
-  const context = await browser.newContext({viewport: size, acceptDownloads: true}), page = await context.newPage();
+async function open(path, {size = {width: 1366, height: 900}, engine = flat} = {}) {
+  const context = await engine.newContext({viewport: size, acceptDownloads: true}), page = await context.newPage();
   page.setDefaultTimeout(25000); page.on('pageerror', e => errors.push(`${path}: ${e.message}`)); page.on('requestfailed', r => errors.push(`${path}: failed ${r.url()}`));
   await page.goto(url + path); return page;
 }
@@ -19,7 +20,6 @@ async function drawStud() {
   await page.locator('#starters li').nth(1).waitFor();
   await page.getByRole('link', {name: 'Start with the stud'}).click();
   await page.getByRole('heading', {name: 'Does it match the real part?'}).waitFor();
-  await page.locator('.stage3d canvas').waitFor();
   assert.match(await page.locator('.facts').innerText(), /91 1\/2″/);
   await page.getByRole('button', {name: 'It matches. Draw it'}).click();
   await send(page);
@@ -70,6 +70,16 @@ async function drawStud() {
   assert.match(await page.locator('#panel').innerText(), /Export Fab Drawings/);
   await page.context().close();
 }
+async function solid() {
+  const page = await open('bench.html?part=motor-plate&step=shape', {engine: browser});
+  await page.locator('.stage3d canvas').waitFor();
+  const look = () => page.locator('.stage3d canvas').screenshot();
+  const corner = await look(); await view(page, 'Top'); const top = await look();
+  assert.ok(!corner.equals(top)); // the view turns
+  await page.locator('#v-width').fill('100'); await page.locator('#v-width').blur();
+  assert.ok(!top.equals(await look())); // the solid follows a changed size
+  await page.context().close();
+}
 async function describeOwn() {
   const page = await open('bench.html?step=describe&new=1');
   await page.locator('#words').fill('a two by four, with a half inch hole through the wide face, centered, 6 inches from the bottom');
@@ -80,6 +90,8 @@ async function describeOwn() {
   await page.getByRole('heading', {name: 'Every size is accounted for'}).waitFor();
   await page.getByRole('button', {name: 'Check the shape', exact: true}).last().click();
   assert.match(await page.locator('.facts').innerText(), /36 1\/2″/);
+  assert.equal(await page.locator('.stage3d canvas').count(), 0);
+  assert.ok(await page.locator('.stage3d svg').isVisible()); // a drawing stands in when 3D is unavailable
   const saved = page.waitForEvent('download'); await page.getByRole('button', {name: 'Download for FreeCAD'}).click();
   assert.match((await saved).suggestedFilename(), /\.py$/);
   await page.context().close();
@@ -111,7 +123,7 @@ async function files() {
 }
 // One load per page, measured at both phone widths. Software 3D is slow when many pages start together.
 async function small() {
-  const page = await open('academy.html', {width: 390, height: 850});
+  const page = await open('academy.html', {size: {width: 390, height: 850}});
   for (const path of ['academy.html', ...['describe', 'shape', 'draw', 'wall', 'house'].map(step => `bench.html?part=motor-plate&step=${step}`)]) {
     await page.goto(url + path);
     await page.locator(path === 'academy.html' ? '#starters li:nth-child(2)' : '#panel h2').waitFor();
@@ -123,7 +135,7 @@ async function small() {
   await page.context().close();
 }
 try {
-  await Promise.all([drawStud(), describeOwn(), files(), small()]);
+  await Promise.all([drawStud(), solid(), describeOwn(), files(), small()]);
   assert.deepEqual(errors, []);
   console.log('PASS the route from a description to a checked drawing, file safety and small screens');
-} catch (error) { if (errors.length) console.error('Page errors:', errors); throw error; } finally { await browser.close(); }
+} catch (error) { console.error(error, 'Page errors:', errors); process.exitCode = 1; } finally { await Promise.all([browser.close(), flat.close()]); }
