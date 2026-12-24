@@ -630,7 +630,7 @@ function questions(d) {
   }
   if (d.pick) out.push({id: 'pick', ask: `Which hole should be ${a(d.pick.value)}?`, hint: 'Say first, second, or all.'});
   for (const f of d.features) {
-    const name = title(d, f).toLowerCase(), q = (key, text, hint) => ask(`${f.id}.${key}`, text, hint);
+    const name = title(d, f).toLowerCase(), q = (key, text, hint) => ask(`${f.id}.${key}`, text.replace(/\bthe ((?:hole|notch|cut) \d)/, '$1'), hint);
     if (f.type === 'cut') {
       if (!f.end) q('end', 'Which end gets the angle cut?', d.upright ? 'Top, bottom, or both.' : 'Left, right, or both.');
       if (f.angle === null || !(f.angle > 0 && f.angle < 80)) q('angle', `What is the angle of the ${name.replace('cut at the ', 'cut at the ')}?`, 'Degrees away from a square cut, like 45.');
@@ -855,7 +855,7 @@ export function finishPart(draft) {
     name: name.replace(/^./, c => c.toUpperCase()),
     units: d.units,
     material: material.replace(/^./, c => c.toUpperCase()),
-    use: 'Made from a student’s description.',
+    use: '',
     source: null,
     parameters,
     base: {id: 'blank', name: noun.replace(/^./, c => c.toUpperCase()), type: 'block', size},

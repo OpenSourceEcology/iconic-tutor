@@ -181,3 +181,7 @@ for (const text of ['a stud', 'a 2x6 with a hole', 'a plate with four holes in t
 }
 assert.ok(new Set(phrasings).size >= 40, String(phrasings.length));
 console.log(`part describe: ok (${new Set(phrasings).size} phrasings)`);
+{
+  const {questions} = describePart('2x6 stud 90 long with half inch holes 20 from each end');
+  for (const {ask} of questions) assert.ok(!/the hole \d/.test(ask), ask);
+}

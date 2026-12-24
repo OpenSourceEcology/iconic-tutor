@@ -475,7 +475,7 @@ def questions(d):
         out.append({"id": "pick", "ask": f"Which hole should be {a(d['pick']['value'])}?", "hint": "Say first, second, or all."})
     for f in d["features"]:
         name = title(d, f).lower()
-        q = lambda key, text, hint: ask(f"{f['id']}.{key}", text, hint)
+        q = lambda key, text, hint: ask(f"{f['id']}.{key}", re.sub(r"\bthe ((?:hole|notch|cut) \d)", r"\1", text), hint)
         if f["type"] == "cut":
             if not f["end"]:
                 q("end", "Which end gets the angle cut?", "Top, bottom, or both." if d["upright"] else "Left, right, or both.")
