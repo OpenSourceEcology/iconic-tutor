@@ -44,6 +44,10 @@ async function drawStud() {
   const field = page.locator('#dims li').filter({hasText: /lower bolt hole center/i}).filter({hasText: /bottom/i}).locator('input');
   await field.fill('25 1/2'); await field.blur(); await send(page);
   assert.match(await page.locator('#verdict').innerText(), /lower bolt hole[\s\S]*25 1\/2″[\s\S]*24″/i);
+  // A hole past the end of the stud cannot be built.
+  await field.fill('200'); await field.blur(); await send(page);
+  assert.match(await page.locator('#verdict').innerText(), /lower bolt hole/i);
+  assert.match(await page.locator('.compare').innerText(), /can’t make this/);
   await field.fill('24'); await field.blur();
   // The same length twice is redundant and can be removed in place.
   await view(page, 'Front'); await dimension(page, 'Z:blank.min', 'Z:blank.max'); await send(page);

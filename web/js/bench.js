@@ -57,6 +57,7 @@ function save() {
 }
 function usePart(part, {drawing = null, starter = '', done = {}} = {}) {
   Object.assign(state, {part, drawing: drawing || newDrawing(part), starter, done, from: null, verdict: null, view: firstView(part)});
+  lineUp();
 }
 // Start on the view that shows the most holes and cuts.
 function firstView(part) {
@@ -64,7 +65,9 @@ function firstView(part) {
   for (const size of sizes(resolvePart(part))) count[size.view]++;
   return Object.keys(count).reduce((best, view) => count[view] > count[best] ? view : best, 'front');
 }
-function changed() { state.verdict = null; state.done.draw = false; state.done.shape = false; }
+// The drawing records which positions line up. Take that from the part whenever the part changes.
+const lineUp = () => { state.drawing.lines = newDrawing(state.part).lines; };
+function changed() { lineUp(); state.verdict = null; state.done.draw = false; state.done.shape = false; }
 function go(step) {
   if (!state.part && step !== 'describe') { say('Describe a part first, or pick one from the list above.', true); return; }
   stopListening(); state.step = step; state.from = null; say();
@@ -340,8 +343,12 @@ function redraw() {
 }
 function builtBeside(resolved) {
   const {rebuilt} = state.verdict, thumb = part => { const svg = board(part, state.view); svg.classList.remove('board'); const L = layout(part, state.view); svg.setAttribute('viewBox', `${L.left - 12} ${L.base - L.tall * L.scale - 12} ${L.wide * L.scale + 24} ${L.tall * L.scale + 24}`); return svg; };
+  let built = null;
+  // A wrong number can describe a shape nobody can make, such as a hole past the end of the part.
+  try { built = rebuilt && !validatePart(rebuilt).length && thumb(rebuilt); } catch { /* explained below */ }
+  const why = rebuilt ? 'The shop can’t make this. A number on the drawing puts a hole or a cut outside the part.' : 'Nothing yet. The shop is still missing a size or a position.';
   return el('div', {className: 'compare'}, el('figure', {}, el('figcaption', {textContent: 'Your part'}), thumb(resolved)),
-    el('figure', {}, el('figcaption', {textContent: 'What the shop built from your drawing'}), rebuilt ? thumb(rebuilt) : el('p', {className: 'quiet', textContent: 'Nothing yet. The shop is still missing a size or a position.'})));
+    el('figure', {}, el('figcaption', {textContent: 'What the shop built from your drawing'}), built || el('p', {className: 'quiet', textContent: why})));
 }
 function sendToShop() {
   const resolved = resolvePart(state.part), check = checkDrawing(resolved, state.drawing), {part: rebuilt} = rebuildFromDrawing(resolved, state.drawing);
@@ -449,7 +456,7 @@ $('file').onchange = async event => {
 const query = new URLSearchParams(location.search);
 try { service = (await (await fetch('deployment.json')).json()).backend === 'same-origin'; } catch { /* static page */ }
 let saved = null; try { saved = JSON.parse(localStorage.getItem(KEY)); } catch { /* start fresh */ }
-if (saved?.part && !validatePart(saved.part).length) Object.assign(state, saved, {drawing: cleanDrawing(saved.drawing) || newDrawing(saved.part), from: null, verdict: null, view: firstView(saved.part)});
+if (saved?.part && !validatePart(saved.part).length) Object.assign(state, saved, {drawing: cleanDrawing(saved.drawing) || newDrawing(saved.part), from: null, verdict: null, view: firstView(saved.part)}), lineUp();
 const step = STEPS.some(([id]) => id === query.get('step')) ? query.get('step') : state.step, starter = query.get('part');
 if (query.has('new')) { Object.assign(state, {part: null, drawing: null, draft: null, said: '', done: {}, starter: ''}); fillPicker(); go('describe'); }
 else if (STARTERS.some(([id]) => id === starter) && state.starter !== starter) await openStarter(starter, step);
