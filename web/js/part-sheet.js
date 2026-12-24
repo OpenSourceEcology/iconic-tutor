@@ -88,21 +88,25 @@ function drawView(resolved, drawing, view, spec, geometry, lines, k, fill) {
   for (const [side, rows] of Object.entries(stacks)) {
     rows.sort((a, b) => a.place - b.place || a.span - b.span);
     const flat = side === 'above' || side === 'below', taken = [], on = (t, s) => side === 'above' ? [t, -s] : side === 'below' ? [t, tall + s] : side === 'left' ? [-s, t] : [w + s, t];
-    const ranks = [...new Set(rows.map(d => d.place))], reaches = new Map(); // place 1 is the row nearest the part
+    const others = [...boxes], ranks = [...new Set(rows.map(d => d.place))], reaches = new Map(); // place 1 is the row nearest the part
     for (const d of rows) {
       const [a, b] = d.ends, room = wide(d.text), tight = d.span < 24, inside = !tight && d.span >= room;
       const tail = tight ? 14 : 3, choices = inside ? [[a.t, b.t, (a.t + b.t) / 2]] : [[a.t - (tight ? 14 : 0), b.t + tail + room, b.t + tail + room / 2], [a.t - tail - room, b.t + (tight ? 14 : 0), a.t - tail - room / 2]];
-      const free = (row, [low, high]) => !(taken[row] || []).some(([p, q]) => low < q - .5 && p < high - .5);
+      const boxesOf = (row, [low, high, mid]) => { // the words and the line; both stay clear of the stack around the corner
+        const s = FIRST + row * ROW, [x, y] = on(mid, s), [p, q] = [on(low, s), on(high, s)];
+        return [flat ? {x: x - room / 2, y: y - 14, w: room, h: 12} : {x: x - 14, y: y - room / 2, w: 12, h: room},
+          {x: Math.min(p[0], q[0]) - 2, y: Math.min(p[1], q[1]) - 2, w: Math.abs(p[0] - q[0]) + 4, h: Math.abs(p[1] - q[1]) + 4}];
+      };
+      const free = (row, choice) => !(taken[row] || []).some(([p, q]) => choice[0] < q - .5 && p < choice[1] - .5) && !boxesOf(row, choice).some(box => others.some(b => hit(box, b, 1)));
       let row = ranks.indexOf(d.place), choice;
       while (!(choice = choices.find(c => free(row, c)))) row++;
       (taken[row] ??= []).push([choice[0], choice[1]]);
-      const s = FIRST + row * ROW, [low, high, mid] = choice;
+      const s = FIRST + row * ROW, [low, high] = choice;
       for (const e of [a, b]) { const spot = Math.round(e.t * 10), r = reaches.get(spot) || {t: e.t, s: e.s, end: 0}; reaches.set(spot, {t: r.t, s: Math.min(r.s, e.s), end: Math.max(r.end, s + 5)}); }
       text.push(line(on(inside ? a.t : low, s), on(inside ? b.t : high, s), GREEN, .8), arrow(on(a.t, s), on(tight ? a.t - 9 : b.t, s)), arrow(on(b.t, s), on(tight ? b.t + 9 : a.t, s)));
-      const [x, y] = on(mid, s);
-      label(flat ? {x: x - room / 2, y: y - 14, w: room, h: 12} : {x: x - 14, y: y - room / 2, w: 12, h: room}, d.text, !flat);
-      const [p, q] = [on(low, s), on(high, s)];
-      boxes.push({x: Math.min(p[0], q[0]) - 2, y: Math.min(p[1], q[1]) - 2, w: Math.abs(p[0] - q[0]) + 4, h: Math.abs(p[1] - q[1]) + 4});
+      const [box, rule] = boxesOf(row, choice);
+      label(box, d.text, !flat);
+      boxes.push(rule);
     }
     for (const r of reaches.values()) green.push(line(on(r.t, r.s + 3), on(r.t, r.end), GREEN, .5));
     const deep = taken.length ? FIRST + (taken.length - 1) * ROW + 5 : 0; // keep notes off the extension lines

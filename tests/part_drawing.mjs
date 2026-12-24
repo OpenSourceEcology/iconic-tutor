@@ -210,6 +210,9 @@ for (const part of parts) {
 assert.ok(layoutSheet(stud, chain, newDrawing(stud).lines).scale >= 1 / 12); // the long stud lies across the page
 assert.match(sheetSVG(stud, suggestDrawing(stud)), />3× Ø1\/2″</);
 assert.match(sheetSVG(stud, suggestDrawing(stud), {title: {drawn_by: 'Ada', date: '2026-12-24', revision: 'C'}}), />Ada<[\s\S]*>2026-12-24<[\s\S]*>C</);
+const slim = resolvePart({schema: 'ose.part/1', id: 'slim', name: 'Slim bar', units: 'in', parameters: {}, base: {id: 'blank', name: 'Bar', type: 'block', size: [93.5, 2, 6]}, // short edges on both sides of a corner
+  cuts: [{id: 'a', name: 'Hole A', type: 'hole', through: 'X', at: {y: 1, z: 1.2}, diameter: 1.125, depth: 46.75, from: 'max'}, {id: 'b', name: 'End cut', type: 'angle_cut', along: 'Z', end: 'min', across: 'Y', long_side: 'max', angle: 10}, {id: 'c', name: 'Hole C', type: 'hole', through: 'X', at: {y: .8, z: .6}, diameter: .375}]});
+assert.deepEqual(overlaps(layoutSheet(slim, suggestDrawing(slim), suggestDrawing(slim).lines).labels), []);
 const crowded = suggestDrawing(plate); // everything on place 1 still does not overlap
 crowded.dimensions.forEach(d => { d.place = 1; });
 assert.deepEqual(overlaps(layoutSheet(plate, crowded, crowded.lines).labels), []);
