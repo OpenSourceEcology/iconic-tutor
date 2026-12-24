@@ -91,7 +91,9 @@ async function describeOwn() {
   await page.locator('#answer').fill('thirty six and a half'); await page.getByRole('button', {name: 'Answer', exact: true}).click();
   await page.getByRole('heading', {name: 'Every size is accounted for'}).waitFor();
   await page.getByRole('button', {name: 'Check the shape', exact: true}).last().click();
+  // The hole stays where the student said: 6 inches from the bottom.
   assert.match(await page.locator('.facts').innerText(), /36 1\/2″/);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('iconic.bench')).part.cuts[0].at.z), 6);
   assert.equal(await page.locator('.stage3d canvas').count(), 0);
   assert.ok(await page.locator('.stage3d svg').isVisible()); // a drawing stands in when 3D is unavailable
   const saved = page.waitForEvent('download'); await page.getByRole('button', {name: 'Download for FreeCAD'}).click();

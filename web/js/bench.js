@@ -11,7 +11,7 @@ const STEPS = [['describe', 'Describe'], ['shape', 'Check the shape'], ['draw', 
 const STARTERS = [['side-stud', 'Left side stud'], ['angled-brace', 'Angled brace'], ['motor-plate', 'Motor mounting plate']];
 const SVG = 'http://www.w3.org/2000/svg';
 const state = {part: null, drawing: null, draft: null, said: '', done: {}, step: 'describe', view: 'front', from: null, verdict: null, starter: ''};
-let viewer = null, listening = null, service = false;
+let viewer = null, listening = null;
 
 // ---- small helpers ----
 function el(tag, props = {}, ...children) {
@@ -90,15 +90,6 @@ function listen(box, toggle) {
   session.onend = () => { if (listening === session) try { session.start(); } catch { stopListening(); } };
   listening = session; session.start(); toggle.textContent = 'Stop listening'; toggle.setAttribute('aria-pressed', 'true');
 }
-async function interpret(words, draft) {
-  if (service) {
-    try {
-      const reply = await fetch('api/parts/describe', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({text: words, draft})});
-      if (reply.ok) return await reply.json();
-    } catch { /* the reader below works without a connection */ }
-  }
-  return describePart(words, draft || undefined);
-}
 function take(result) {
   state.draft = result; save();
   if (!result.questions.length) {
@@ -113,10 +104,10 @@ function take(result) {
 function describeStep(panel, canvas) {
   const box = el('textarea', {id: 'words', value: state.said, placeholder: 'A two by six stud, 91 and a half inches long, with a half inch hole through the wide face, centered, 24 inches from the bottom', on: {input: () => { state.said = box.value; }}});
   const speak = Recognition && button('Speak', () => listen(box, speak));
-  const submit = async () => {
+  const submit = () => {
     stopListening();
     if (!box.value.trim()) { say('Say or type a description first.', true); box.focus(); return; }
-    say(); take(await interpret(box.value, null));
+    say(); take(describePart(box.value));
   };
   panel.append(el('h2', {textContent: 'Describe the part'}),
     el('p', {textContent: 'Start with the biggest piece and its size. Then go through the holes and cuts: how big, which face, and how far from an edge.'}),
@@ -442,7 +433,6 @@ $('file').onchange = async event => {
 };
 
 const query = new URLSearchParams(location.search);
-try { service = (await (await fetch('deployment.json')).json()).backend === 'same-origin'; } catch { /* static page */ }
 let saved = null; try { saved = JSON.parse(localStorage.getItem(KEY)); } catch { /* start fresh */ }
 if (saved?.part && !validatePart(saved.part).length) Object.assign(state, saved, {drawing: cleanDrawing(saved.drawing) || newDrawing(saved.part), from: null, verdict: null, view: firstView(saved.part)}), lineUp();
 const step = STEPS.some(([id]) => id === query.get('step')) ? query.get('step') : state.step, starter = query.get('part');
