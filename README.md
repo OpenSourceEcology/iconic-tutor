@@ -15,6 +15,12 @@ wall-layout lesson, a motor mounting-plate lesson and a twelve-cabin village les
 Derived from Iconic CAD by Collin DeSantis and Open Source Ecology.
 See [attribution and source records](NOTICE.md) and [AGPL-3.0](LICENSE).
 
+## Future Builders Academy
+
+[The Academy](https://opensourceecology.github.io/iconic-tutor/) takes one part from a spoken or typed description to a printed house set: describe it, check the shape, draw it, use it in a wall, print the house set. The [part bench](https://opensourceecology.github.io/iconic-tutor/bench.html) runs in the browser and accepts any part made from a block or a profile with holes, notches and angled ends. Its drawing check builds the part again from the drawing alone and lists every size the shop would have to guess.
+
+[Part and drawing files](docs/part-format.md) are JSON. Starter parts are in `web/data/bench/`. Run `node scripts/verify_bench.mjs` against a Pages preview to test the whole route.
+
 ## Document a part
 
 Open [the parts tutor](http://127.0.0.1:8766/parts.html) in a running Studio or visit `/parts.html` on an invited workshop. Choose an MPL category, part name and using module. The workshop shares part IDs and category sequence numbers across contributors. Each contributor can resume their own project, save evidence for the eleven schemas, and download a wiki draft. The static walkthrough keeps field notes in the current browser. Choose **Bring my notes into the workshop** to sign in, compare notes with the part record and save a selection. Existing notes can be kept, appended to or replaced.
