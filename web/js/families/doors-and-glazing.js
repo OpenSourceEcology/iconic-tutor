@@ -2,8 +2,7 @@
 export const KEY = 'doors-and-glazing';
 
 const inches = v => { const n = Math.round(v * 16), whole = Math.floor(n / 16); let top = n % 16, bottom = 16; while (top && !(top % 2)) { top /= 2; bottom /= 2; } return top ? `${whole ? `${whole}-` : ''}${top}/${bottom}` : `${whole}`; };
-// unit names the door these parts come fixed together as; without it, how they join is an open question.
-const piece = (id, name, stock, at, size, unit) => ({id, role: 'unit', roleName: 'door frame and trim', name, stock, at, size, bought: true, ...(unit ? {unit} : {})});
+const piece = (id, name, stock, at, size) => ({id, role: 'unit', roleName: 'door frame and trim', name, stock, at, size, bought: true});
 const step = (text, quote) => ({text, quote});
 
 // Front view of a unit in its opening: opening width above, shim gaps below, heights on the left.
@@ -50,7 +49,6 @@ const exterior = {
     const notes = [
       `Unit ${inches(width)} x ${inches(height)} in. in a ${inches(p.opening_width)} x ${inches(p.opening_height)} in. rough opening.`,
       `Shim gaps: ${inches(p.side_gap)} in. each side, ${inches(p.head_gap)} in. at the head.`,
-      ...(double ? ['The door comes with its frame and trim fixed on.'] : []),
     ];
     const steps = double ? [
       step('Prepare the opening. Make the bottom ledge level so the door sits level.', 'q-b2c1bf04'),
@@ -86,19 +84,19 @@ const exterior = {
     ];
     const questions = [
       {ask: 'What screws fasten the door frame to the framing, how many, and where?', why: 'They carry the door.'},
+      {between: ['unit', 'unit'], ask: 'Does the door come with its frame and trim fixed on?', why: 'It decides what is nailed on site.'},
       {ask: 'Does this door open in or out, and which side is it hinged on?', why: 'The door is ordered by its swing.'},
       ...(double ? [
         {ask: 'What holds up the front door sill, and is it fitted before the door goes in?', why: 'The door is heavy.'},
         {ask: 'Which hinge is shimmed first: top left on the fixed door, or top right?', why: 'It sets how the frame is squared.'},
         {ask: 'What goes up the sides of the French door, Future Flash or Vycor?', why: 'It keeps water out of the wall.'},
       ] : [
-        {between: ['unit', 'unit'], ask: 'Does the 36 in. door come with its frame and trim fixed on?', why: 'It decides what is nailed on site.'},
         {ask: 'Where is the 36 in. door shimmed?', why: 'It keeps the door from binding.'},
         {ask: 'For the 36 in. deck door flashing, what is the 5-1/4 in. (4-1/2 + 3/4) measured from?', why: 'A short sill pan leaks.'},
         {ask: 'Is the door from the house to the garage flashed like the deck door, or not at all?', why: 'It opens into the garage.'},
       ]),
     ];
-    return {members: double ? members.map(m => ({...m, unit: 'door'})) : members, views, joints: [], steps, questions, notes};
+    return {members, views, joints: [], steps, questions, notes};
   },
 };
 
