@@ -53,3 +53,10 @@ views: [{view: 'top', roles: ['joist', 'rim'], title: 'PLAN', page: 1, zoom: 1, 
 ```
 
 `view` is `top`, `bottom`, `front`, `back` or `side`. A chain of three or more equal gaps prints as one dimension, `22 × 24″`. `group: false` turns that off. Put a crowded view on its own `page`.
+
+## Bought parts and openings
+
+- `bought: true` on a member lists it under "Buy. Do not cut" instead of the cut list. How bought parts join still needs a joint or a question.
+- `unit: 'door'` on several members says they arrive fixed together, so they need no joint between them. Use it only when OSE says so.
+- `openings: [{from: [x, z], to: [x, z]}]` on a view draws a framed opening as a dashed outline, in the two axes that view shows.
+- `bottom` views are mirrored left to right, as you see it standing underneath.

@@ -19,7 +19,7 @@ export function shopLength(value) {
 const line = (a, b, stroke = GREEN, width = .8) => `<line x1="${n2(a[0])}" y1="${n2(a[1])}" x2="${n2(b[0])}" y2="${n2(b[1])}" stroke="${stroke}" stroke-width="${width}"/>`;
 const words = (x, y, text, {size = SIZE, fill = INK, anchor = 'start', font = SANS, weight = 400, extra = ''} = {}) => `<text x="${n2(x)}" y="${n2(y)}" font-family="${font}" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}"${extra}>${esc(text)}</text>`;
 export const VIEW = { // which axes the page shows, and which way the eye looks: near returns larger for closer
-  top: {h: 0, v: 1, near: b => b.max[2], name: 'TOP VIEW'}, bottom: {h: 0, v: 1, near: b => -b.min[2], name: 'SEEN FROM BELOW'},
+  top: {h: 0, v: 1, near: b => b.max[2], name: 'TOP VIEW'}, bottom: {h: 0, v: 1, flip: true, near: b => -b.min[2], name: 'SEEN FROM BELOW'},
   front: {h: 0, v: 2, near: b => -b.min[1], name: 'FRONT VIEW'}, back: {h: 0, v: 2, near: b => b.max[1], name: 'BACK VIEW, THROUGH THE FRONT'},
   side: {h: 1, v: 2, near: b => b.max[0], name: 'SIDE VIEW'}};
 
@@ -53,10 +53,12 @@ function spread(wanted, room, low, high) { // move centres apart until each has 
 function drawView(assembly, view, marks, k) {
   const eye = VIEW[view.view], show = assembly.members.filter(m => !view.roles || view.roles.includes(m.role)), svg = [], labels = [];
   const boxes = show.map(m => ({m, b: bounds(m), shape: shapeIn(m, eye)})).sort((a, b) => eye.near(a.b) - eye.near(b.b));
-  const low = i => Math.min(...boxes.map(x => x.b.min[i])), high = i => Math.max(...boxes.map(x => x.b.max[i]));
+  const gaps = view.openings ?? [], edge = (i, side) => i === eye.h ? gaps.map(o => o[side][0]) : i === eye.v ? gaps.map(o => o[side][1]) : [];
+  const low = i => Math.min(...boxes.map(x => x.b.min[i]), ...edge(i, 'from')), high = i => Math.max(...boxes.map(x => x.b.max[i]), ...edge(i, 'to'));
   const [h0, h1, v0, v1] = [low(eye.h), high(eye.h), low(eye.v), high(eye.v)], w = (h1 - h0) * k, tall = (v1 - v0) * k;
-  const X = h => (h - h0) * k, Y = v => tall - (v - v0) * k, put = (x, y, bw, bh, text) => labels.push({x, y, w: bw, h: bh, text});
+  const X = h => (eye.flip ? h1 - h : h - h0) * k, Y = v => tall - (v - v0) * k, put = (x, y, bw, bh, text) => labels.push({x, y, w: bw, h: bh, text});
   for (const {m, shape} of boxes) svg.push(`<path data-id="${esc(m.id)}" d="M${shape.map(p => `${n2(X(p[0]))} ${n2(Y(p[1]))}`).join('L')}Z" fill="${fillFor(m)}" stroke="${INK}" stroke-width=".9"/>`);
+  for (const o of gaps) { const x = [X(o.from[0]), X(o.to[0])].sort((a, b) => a - b); svg.push(`<rect data-opening="1" x="${n2(x[0])}" y="${n2(Y(o.to[1]))}" width="${n2(x[1] - x[0])}" height="${n2((o.to[1] - o.from[1]) * k)}" fill="none" stroke="${HOLD}" stroke-width="1.2" stroke-dasharray="7 4"/>`); }
   const visible = ({b}, n) => { // the middle of the piece, if nothing nearer covers it
     const h = (b.min[eye.h] + b.max[eye.h]) / 2, v = (b.min[eye.v] + b.max[eye.v]) / 2;
     return !boxes.slice(n + 1).some(o => o.b.min[eye.h] < h && h < o.b.max[eye.h] && o.b.min[eye.v] < v && v < o.b.max[eye.v]);
@@ -87,7 +89,7 @@ function drawView(assembly, view, marks, k) {
   const slash = (x, y) => line([x - 3, y + 3], [x + 3, y - 3], INK, 1.1);
   for (const d of view.dims ?? []) {
     const flat = d.axis === NAMES[eye.h], at = [...new Set(d.at.map(v => Math.round(v * 1e4) / 1e4))].sort((a, b) => a - b), parts = d.group === false ? at.slice(1).map((b, i) => ({a: at[i], b, ticks: [at[i], b], text: shopLength(b - at[i])})) : grouped(at);
-    const ends = at.map(v => flat ? X(v) : Y(v));
+    const ends = at.map(v => flat ? X(v) : Y(v)).sort((a, b) => flat ? a - b : b - a);
     if (flat) {
       const fits = parts.map(p => (p.b - p.a) * k >= p.text.length * WIDE + 8), tightest = Math.max(0, ...parts.filter((_, i) => !fits[i]).map(p => p.text.length * WIDE)), above = d.side === 'above';
       const y = above ? up - 16 : down + 18;
@@ -154,8 +156,10 @@ export function assemblySheets(assembly) {
   // tables: two columns of blocks that flow onto as many pages as they need
   const col = {w: (area.w - 34) / 2}, blocks = [], cell = (x, text, more) => ({x, text: String(text), ...more});
   const block2 = (title, rows) => rows.length && blocks.push({title, rows});
-  const cut = marks.map(m => { const size = [...m.size]; return {cells: [cell(0, m.mark, {weight: 700}), cell(30, m.qty), cell(62, m.name), cell(270, m.stock, {fill: SOFT}), cell(col.w, m.shaped ? `${shopLength(size[2])} long, shaped` : `${/^[124]x\d/.test(m.stock) ? '' : `${shopLength(size[1])} × `}${shopLength(size[2])}`, {anchor: 'end', font: MONO})]}; });
-  block2('CUT LIST', [{cells: [cell(0, 'Mark', {fill: SOFT}), cell(30, 'Qty', {fill: SOFT}), cell(62, 'Piece', {fill: SOFT}), cell(270, 'Stock', {fill: SOFT}), cell(col.w, 'Cut to', {fill: SOFT, anchor: 'end'})]}, ...cut]);
+  const row = m => ({cells: [cell(0, m.mark, {weight: 700}), cell(30, m.qty), cell(62, m.name), cell(270, m.stock, {fill: SOFT}), cell(col.w, `${m.cut.map(shopLength).join(' × ')}${m.shaped ? ', shaped' : ''}`, {anchor: 'end', font: MONO})]});
+  const cut = marks.filter(m => !m.bought), bought = marks.filter(m => m.bought), heads = last => ({cells: [cell(0, 'Mark', {fill: SOFT}), cell(30, 'Qty', {fill: SOFT}), cell(62, 'Piece', {fill: SOFT}), cell(270, 'Stock', {fill: SOFT}), cell(col.w, last, {fill: SOFT, anchor: 'end'})]});
+  if (cut.length) block2('CUT LIST', [heads('Cut to'), ...cut.map(row)]);
+  if (bought.length) block2('BUY. DO NOT CUT', [heads('Size'), ...bought.map(row)]);
   const names = Object.fromEntries(assembly.members.map(m => [m.role, m.roleName ?? m.role.replaceAll('_', ' ')]));
   const para = (lead, text, more = {}) => wrap(text, Math.floor((col.w - 26) / 5.7)).map((row, i) => ({cells: [...(i ? [] : [cell(0, lead, {weight: 700, ...more})]), cell(26, row, more)], last: false}));
   block2('FASTENING', assembly.joints.flatMap(j => para('•', `${names[j.between[0]]} to ${names[j.between[1]]}: ${[j.count, j.fastener].filter(Boolean).join(' ')}${j.spacing ? `, ${j.spacing}` : ''}${j.note ? `. ${j.note}` : ''}`)));

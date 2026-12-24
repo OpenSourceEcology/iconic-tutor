@@ -33,11 +33,33 @@ export function contacts(assembly) {
   const boxes = assembly.members.map(m => ({m, ...bounds(m)})), found = new Map();
   boxes.forEach((a, n) => boxes.slice(n + 1).forEach(b => {
     const o = [0, 1, 2].map(i => overlap(a, b, i));
+    if (a.m.unit && a.m.unit === b.m.unit) return; // comes assembled
     if (o.some(v => v < -GAP) || o.filter(v => v > GAP).length < 2) return;
     const between = [a.m.role, b.m.role].sort(), key = between.join('|');
     if (!found.has(key)) found.set(key, {between, example: [a.m.id, b.m.id]});
   }));
   return [...found.values()];
+}
+
+// Is a point inside a member, at least t from its surface?
+function inside(m, box, p, t) {
+  if ([0, 1, 2].some(i => p[i] < box.min[i] + t || p[i] > box.max[i] - t)) return false;
+  if (!m.outline) return true;
+  const [a, b] = others(m.along), [u, v] = [p[a], p[b]];
+  let odd = false;
+  for (let i = 0, pts = m.outline; i < pts.length; i++) {
+    const [x1, y1] = pts[i], [x2, y2] = pts[(i + 1) % pts.length], l = Math.hypot(x2 - x1, y2 - y1), k = l && Math.max(0, Math.min(1, ((u - x1) * (x2 - x1) + (v - y1) * (y2 - y1)) / l ** 2));
+    if (Math.hypot(x1 + k * (x2 - x1) - u, y1 + k * (y2 - y1) - v) < t) return false;
+    if (y1 > v !== y2 > v && u < (x2 - x1) * (v - y1) / (y2 - y1) + x1) odd = !odd;
+  }
+  return odd;
+}
+function sameSpace(a, b) { // boxes are compared exactly, shaped pieces at a grid of points in the space they might share
+  const o = [0, 1, 2].map(i => overlap(a, b, i));
+  if (o.some(v => v <= 0.02)) return false;
+  if (!a.m.outline && !b.m.outline) return true;
+  const low = [0, 1, 2].map(i => Math.max(a.min[i], b.min[i])), steps = [1, 3, 5, 7, 9, 11, 13, 15].map(n => n / 16);
+  return steps.some(x => steps.some(y => steps.some(z => { const p = [x, y, z].map((f, i) => low[i] + f * o[i]); return inside(a.m, a, p, 0.03) && inside(b.m, b, p, 0.03); })));
 }
 
 const pair = roles => [...roles].sort().join('|');
@@ -59,9 +81,9 @@ export function validateAssembly(assembly, quotes) {
     else if (sizeOf(m).some(v => v < 0.01)) out.push(`${m.id} has no thickness, width or length.`);
   }
   if (out.length) return out;
-  const boxes = assembly.members.filter(m => !m.outline).map(m => ({m, ...bounds(m)}));
+  const boxes = assembly.members.map(m => ({m, ...bounds(m)}));
   boxes.forEach((a, n) => boxes.slice(n + 1).forEach(b => {
-    if ([0, 1, 2].every(i => overlap(a, b, i) > 0.02)) out.push(`${a.m.id} and ${b.m.id} take up the same space.`);
+    if (sameSpace(a, b)) out.push(`${a.m.id} and ${b.m.id} take up the same space.`);
   }));
   for (const [name, p] of Object.entries(assembly.parameters)) {
     if (!p.label || !ok(p.value) || !ok(p.min) || !ok(p.max) || p.min > p.value || p.max < p.value) out.push(`Parameter ${name} needs a label and a value between its limits.`);
@@ -97,6 +119,15 @@ function alike(a, b) {
   return x.every((v, i) => near(v, y[i])) && (!a.outline || a.along === b.along && samePolygon(flatShape(a), flatShape(b)) || a.along !== b.along && samePolygon(flatShape(a), flatShape(b)));
 }
 
+// What to cut from the stock: [length], or [width, length] when the width is not the stock's own. Actual lumber sizes.
+const WIDTHS = {2: 1.5, 3: 2.5, 4: 3.5, 6: 5.5, 8: 7.25, 10: 9.25, 12: 11.25}, THICKS = {1: .75, 2: 1.5, 4: 3.5};
+export function cutSize(stock, size) {
+  const [, t, w] = /^(\d+)x(\d+)\b/.exec(stock) ?? [], left = [...size].sort((a, b) => a - b), take = v => { const i = left.findIndex(x => near(x, v)); if (i >= 0) left.splice(i, 1); return i >= 0; };
+  if (!w || !take(THICKS[t])) return t ? left : left.slice(1); // sheet goods: width and length
+  take(WIDTHS[w]);
+  return left;
+}
+
 // Pieces that are cut the same share a mark: [{mark, qty, name, stock, size: [thick, wide, long], shaped, ids}]
 export function cutList(assembly) {
   const groups = [];
@@ -105,7 +136,7 @@ export function cutList(assembly) {
     if (group) group.ids.push(m.id); else groups.push({first: m, name: m.name, stock: m.stock, ids: [m.id]});
   }
   const letters = n => (n >= 26 ? letters(Math.floor(n / 26) - 1) : '') + String.fromCharCode(65 + n % 26);
-  return groups.map((g, n) => ({mark: letters(n), qty: g.ids.length, name: g.name, stock: g.stock, size: sizeOf(g.first).sort((a, b) => a - b), shaped: !!g.first.outline, ids: g.ids}));
+  return groups.map((g, n) => ({mark: letters(n), qty: g.ids.length, name: g.name, stock: g.stock, size: sizeOf(g.first).sort((a, b) => a - b), cut: cutSize(g.stock, sizeOf(g.first)), shaped: !!g.first.outline, bought: !!(g.first.unit || g.first.bought), ids: g.ids}));
 }
 
 // Compare with the solids OSE drew. solids come from library/ichl/house/sh4-members.json, origin is where this

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync, readdirSync} from 'node:fs';
-import {bounds, compareToHouse, contacts, cutList, issued, makeAssembly, openContacts, validateAssembly} from '../web/js/assembly-model.js';
+import {bounds, compareToHouse, contacts, cutList, cutSize, issued, makeAssembly, openContacts, validateAssembly} from '../web/js/assembly-model.js';
 import {assemblySheets, sheetProblems, shopLength} from '../web/js/assembly-sheet.js';
 import {checkHeld, checkModule} from '../scripts/check_family.mjs';
 const read = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url)));
@@ -47,6 +47,27 @@ assert.ok(hostile.includes('&lt;img') && !hostile.includes('<img'));
 assert.ok(assemblySheets(make([plate], {questions: [{ask: 'Which?', why: 'b'}]}))[0].svg.includes('Do not build'));
 
 assert.equal(checkHeld({MODULES: {a: {}}, HELD: {a: {name: 'A', questions: [{ask: 'x', why: 'y'}]}, b: {name: 'B', questions: []}, c: {name: 'C', questions: [{ask: 'x'}]}}}).length, 3);
+
+// Shaped pieces are checked by shape: a post through a wedge is caught, one in the empty corner beside it is not.
+const wedge = {id: 'w', role: 'taper', name: 'Wedge', stock: '2x6', along: 'x', from: 0, thickness: 1.5, outline: [[0, 0], [100, 0], [100, 40]]};
+const clash = at => validateAssembly(make([wedge, piece('post', 'post', at, [1.5, 5.5, 8])]), quotes).filter(m => m.includes('same space')).length;
+assert.equal(clash([0, 90, 10]), 1);
+assert.equal(clash([0, 5, 30]), 0);
+
+// The cut list prints every size the stock does not already set.
+assert.deepEqual([cutSize('2x6', [96, 5.5, 1.5]), cutSize('2x10', [1.5, 4, 9.25]), cutSize('2x6', [1.5, 5, 60]), cutSize('3/4 OSB', [48, 96, .75])], [[96], [4], [5, 60], [48, 96]]);
+
+// Bought parts are listed apart from the cut list, and only parts that arrive together skip the joint.
+const frameParts = [piece('left', 'unit', [0, 0, 0], [1, 4, 80], {bought: true}), piece('head', 'unit', [0, 0, 80], [30, 4, 1], {bought: true})];
+says(make(frameParts), 'nothing says how they are fastened');
+assert.deepEqual(validateAssembly(make(frameParts.map(m => ({...m, unit: 'door'}))), quotes), []);
+const buying = assemblySheets(make(frameParts)).map(x => x.svg).join('');
+assert.ok(buying.includes('BUY. DO NOT CUT') && !buying.includes('CUT LIST'));
+
+// From below, left and right swap. An opening is drawn at its own size.
+const across = view => assemblySheets(make([piece('long', 'plate', [0, 0, 0], [96, 5.5, 1.5]), piece('mark', 'block', [0, 20, 0], [6, 5.5, 1.5])], {views: [{view}]}))[0].svg.match(/data-id="mark" d="M([\d.-]+)/)[1];
+assert.ok(Number(across('top')) < Number(across('bottom')));
+assert.ok(assemblySheets(make([plate], {views: [{view: 'front', openings: [{from: [-1, 0], to: [97, 10]}]}]}))[0].svg.includes('data-opening'));
 
 // Every family module: matches the house, holds at its limits, prints cleanly.
 const kept = read('library/ichl/house/quotes.json');
