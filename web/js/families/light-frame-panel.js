@@ -380,7 +380,7 @@ export const MODULES = {
           {text: 'Glue down the tiny trim.', quote: 'q-248e6fae'},
         ],
         questions: [
-          {between: ['joist', 'rail'], ask: 'What screw is the “220” screw and how long, and and does each joist get one at the front and one at the back?', why: 'These screws hold the frame together over the door.'},
+          {between: ['joist', 'rail'], ask: 'What is the “220” screw, how long is it, and does each joist get one at the front and one at the back?', why: 'These screws hold the frame together over the door.'},
           {between: ['block', 'rail'], ask: 'What screws hold the two flat blocks into the frame?', why: 'The blocks are part of the frame.'},
           {between: ['block', 'edge_trim'], ask: 'Is the 1x2 end trim nailed up into the flat blocks?', why: 'The trim runs right under them.'},
           {between: ['block', 'ceiling'], ask: 'Do the ceiling boards screw into the flat blocks too?', why: 'The blocks sit right on the ceiling boards.'},
