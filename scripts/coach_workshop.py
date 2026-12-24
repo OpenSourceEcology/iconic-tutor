@@ -15,6 +15,7 @@ from uuid import uuid4
 from urllib.parse import urlsplit
 
 import expert_briefs
+import part_describe
 import part_note_handoff
 import part_reviews
 import studio_authoring as author
@@ -138,6 +139,16 @@ class Workshop(Handler):
         if method == "POST" and path == "/api/slide-icons":
             allowance(db,account,"CAD exports",40)
             return slide_export.export(self,body)
+        if method == "POST" and path == "/api/parts/describe":
+            # Invited participants only: service() has already required a session.
+            if part_describe.configured():
+                allowance(db,account,"part descriptions",40)
+            if not SLOTS.acquire(blocking=False):
+                raise author.RequestError("The workshop is busy. Retry in a moment.",429)
+            try:
+                return part_describe.handle(self,body,model_json)
+            finally:
+                SLOTS.release()
         if path == "/api/authoring/modules" and method == "GET":
             return author.handle_authoring(self,method,body,model_json)
         if path == "/api/authoring/projects":

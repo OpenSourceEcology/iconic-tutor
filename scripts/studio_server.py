@@ -22,6 +22,7 @@ import urllib.parse
 import uuid
 from contextlib import closing
 import expert_briefs
+import part_describe
 import part_reviews
 import studio_authoring as author
 import slide_export
@@ -270,6 +271,8 @@ class Handler(SimpleHTTPRequestHandler):
                 return handle_authoring(self, "POST", body, model_json)
             if self.path == "/api/slide-icons":
                 return slide_export.export(self, body)
+            if self.path == "/api/parts/describe":
+                return part_describe.handle(self, body, model_json)
             if self.path == "/api/studio/tutor":
                 return self.json_response(200, tutor_reply(body))
             if self.path == "/api/studio/generate":
