@@ -64,7 +64,7 @@ select,input,textarea{background:var(--sheet);border:1px solid #9aa793;border-ra
 .sheet>.tools span{margin-left:auto;font-size:.9rem;color:var(--muted)}
 .stage3d{flex:1;min-height:440px;position:relative;touch-action:none}
 .stage3d canvas{display:block;position:absolute;inset:0}
-.board{flex:1;display:block;width:100%;min-height:440px}
+.board{flex:1;display:block;width:100%;min-height:440px;max-height:min(74vh,680px)}
 .facts{width:100%;border-collapse:collapse;font-size:.93rem}
 .facts th{text-align:left;font-weight:500;padding:.36rem .5rem .36rem 0}
 .facts td{text-align:right;padding:.36rem 0;font-variant-numeric:tabular-nums}

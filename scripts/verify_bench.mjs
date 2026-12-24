@@ -6,7 +6,7 @@ const browser = await chromium.launch({args: ['--use-angle=swiftshader', '--enab
 const errors = [];
 async function open(path, size = {width: 1366, height: 900}) {
   const context = await browser.newContext({viewport: size, acceptDownloads: true}), page = await context.newPage();
-  page.setDefaultTimeout(12000); page.on('pageerror', e => errors.push(`${path}: ${e.message}`));
+  page.setDefaultTimeout(25000); page.on('pageerror', e => errors.push(`${path}: ${e.message}`)); page.on('requestfailed', r => errors.push(`${path}: failed ${r.url()}`));
   await page.goto(url + path); return page;
 }
 const station = (page, id) => page.locator(`[data-station="${id}"]`);
@@ -86,7 +86,10 @@ async function files() {
   await pick('notes.json', 'hello'); await page.waitForFunction(() => /not a part/.test(document.querySelector('#status').textContent));
   await pick('bad.json', JSON.stringify({schema: 'ose.part/1', id: 'x', name: '<img src=x onerror=alert(1)>', units: 'in', parameters: {}, base: {id: 'blank', name: 'B', type: 'block', size: [1, 2, -3]}, cuts: []}));
   await page.waitForFunction(() => document.querySelector('#status').classList.contains('bad') && !/not a part/.test(document.querySelector('#status').textContent));
-  await pick('named.json', JSON.stringify({schema: 'ose.part/1', id: 'x', name: '<img src=x onerror=alert(1)>', units: 'in', material: '<b>oak</b>', source: {label: 'x', url: 'javascript:alert(1)'}, parameters: {}, base: {id: 'blank', name: 'B', type: 'block', size: [1, 2, 3]}, cuts: []}));
+  const named = source => JSON.stringify({schema: 'ose.part/1', id: 'x', name: '<img src=x onerror=alert(1)>', units: 'in', material: '<b>oak</b>', use: '', source, parameters: {}, base: {id: 'blank', name: 'B', type: 'block', size: [1, 2, 3]}, cuts: []});
+  await pick('link.json', named({label: 'x', url: 'java\nscript:alert(1)'}));
+  await page.waitForFunction(() => /web address/.test(document.querySelector('#status').textContent));
+  await pick('named.json', named(null));
   await page.waitForFunction(() => document.querySelector('#part-name').textContent.includes('<img'));
   assert.equal(await page.locator('main img, a[href^="javascript"]').count(), 0);
   // A hostile name, note and title stay as words on the printed sheet.
@@ -102,19 +105,21 @@ async function files() {
   assert.equal(await sheet.evaluate(() => window.hit), undefined); assert.equal(await page.evaluate(() => window.hit), undefined);
   await page.context().close();
 }
-async function small(width) {
-  for (const step of ['describe', 'shape', 'draw', 'wall', 'house']) {
-    const page = await open(`bench.html?part=motor-plate&step=${step}`, {width, height: 850});
-    await page.locator('#panel h2').waitFor();
-    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${step} at ${width}`);
-    await page.context().close();
+// One load per page, measured at both phone widths. Software 3D is slow when many pages start together.
+async function small() {
+  const page = await open('academy.html', {width: 390, height: 850});
+  for (const path of ['academy.html', ...['describe', 'shape', 'draw', 'wall', 'house'].map(step => `bench.html?part=motor-plate&step=${step}`)]) {
+    await page.goto(url + path);
+    await page.locator(path === 'academy.html' ? '#starters li:nth-child(2)' : '#panel h2').waitFor();
+    for (const width of [390, 320]) {
+      await page.setViewportSize({width, height: 850});
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${path} at ${width}`);
+    }
   }
-  const page = await open('academy.html', {width, height: 850}); await page.locator('#starters li').nth(1).waitFor();
-  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `home at ${width}`);
   await page.context().close();
 }
 try {
-  await Promise.all([drawStud(), describeOwn(), files(), small(390), small(320)]);
+  await Promise.all([drawStud(), describeOwn(), files(), small()]);
   assert.deepEqual(errors, []);
   console.log('PASS the route from a description to a checked drawing, file safety and small screens');
-} finally { await browser.close(); }
+} catch (error) { if (errors.length) console.error('Page errors:', errors); throw error; } finally { await browser.close(); }

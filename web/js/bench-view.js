@@ -9,7 +9,7 @@ export function createPartView(host) {
   host.append(renderer.domElement);
   const scene = new THREE.Scene(), camera = new THREE.OrthographicCamera(-1, 1, 1, -1, -5000, 5000);
   camera.up.set(0, 0, 1);
-  scene.add(new THREE.HemisphereLight(0xffffff, 0xb9b39c, 2.1));
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xd8d2bd, 2.6));
   const sun = new THREE.DirectionalLight(0xffffff, 1.6); scene.add(sun);
   const controls = new OrbitControls(camera, renderer.domElement);
   let group = null, reach = 1, center = new THREE.Vector3(), box = null;
@@ -45,10 +45,7 @@ export function createPartView(host) {
       geometry.setAttribute('normal', new THREE.BufferAttribute(mesh.normals, 3));
       group = new THREE.Group();
       group.add(new THREE.Mesh(geometry, new THREE.MeshLambertMaterial({color: 0xe6d8b6, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1})));
-      if (mesh.edges) {
-        const edges = new THREE.BufferGeometry(); edges.setAttribute('position', new THREE.BufferAttribute(mesh.edges, 3));
-        group.add(new THREE.LineSegments(edges, new THREE.LineBasicMaterial({color: 0x6e5a30})));
-      }
+      group.add(new THREE.LineSegments(new THREE.EdgesGeometry(geometry, 30), new THREE.LineBasicMaterial({color: 0x4d3f22})));
       scene.add(group);
       geometry.computeBoundingBox(); box = geometry.boundingBox; box.getCenter(center); reach = box.getSize(new THREE.Vector3()).length();
       camera.near = -reach * 10; camera.far = reach * 10;
