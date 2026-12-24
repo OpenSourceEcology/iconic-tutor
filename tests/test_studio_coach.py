@@ -256,3 +256,12 @@ def test_task_entry_keeps_stud_joint_context_for_a_short_question(tmp_path, monk
     assert reply["mode"] == "free"
     assert "stud-to-plate joint" in reply["text"]
     assert {s["id"] for s in reply["sources"]} == {"standard-wall-card", "wall-workflow"}
+
+
+def test_tutor_quotes_the_wall_card_from_the_pinned_compiler():
+    if not (author.cad_root() / "web/data/card_templates/standard.json").is_file():
+        pytest.skip("Install the pinned CAD compiler or set STUDIO_ICONIC_ROOT.")
+    pin = json.loads((author.ROOT / "library/ichl/compiler.lock.json").read_text())["revision"]
+    card = next(s for s in author.sources_for("ICHL-015", "connections") if s["id"] == "standard-wall-card")
+    assert card["revision"] == pin
+    assert "T25" in card["excerpt"]

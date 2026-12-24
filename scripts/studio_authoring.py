@@ -164,12 +164,12 @@ def sources_for(module_id, workstream="geometry", prompt="", records=None):
             else source_excerpt(record["text"], terms), "kind": "source",
         })
     if module_id == "ICHL-015":
-        pinned = "63c3618e8e8ccd2e66fa2eec325c8648366fb5c6"
+        pinned = "9e3eab9d64b647f28b7b7096c07f57267aaad082"
         card = cad_root() / "web/data/card_templates/standard.json"
         # Quote only from the pinned source. The repo file can be edited by an author.
         if card.is_file():
             data = card.read_bytes()
-            if sha256(data).hexdigest() == "d3d1565cf248f184fb9858a8ba371bb5752676a03a602d625a604175f2bb6a25":
+            if sha256(data).hexdigest() == "2b5338d82f9c9aa2fef33734913723d6a21f0fcbf1f3379509ac694d641cdb6f":
                 raw = data.decode("utf-8")
                 evidence.append({
                     "id": "standard-wall-card", "title": "OSE standard wall fabrication card",

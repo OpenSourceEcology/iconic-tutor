@@ -28,8 +28,8 @@ try {
   }
   assert.equal(await page.getByRole("link",{name:"Read the module lessons"}).getAttribute("href"),"coach.html");
   await page.locator(".suite summary").click();
-  assert.equal(await page.getByRole("link",{name:"Build a module package"}).getAttribute("href"),"author.html");
-  assert.equal(await page.getByRole("link",{name:"Choose a contribution"}).getAttribute("href"),"contribute.html");
+  assert.equal(await page.locator(".suite").getByRole("link",{name:"Build a module package"}).getAttribute("href"),"author.html");
+  assert.equal(await page.locator(".suite").getByRole("link",{name:"Choose a contribution"}).getAttribute("href"),"contribute.html");
   await page.keyboard.press("Escape");
   await page.locator("#mount-fit").click();
   await page.waitForFunction(
