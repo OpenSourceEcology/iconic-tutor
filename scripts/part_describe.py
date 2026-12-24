@@ -39,6 +39,7 @@ def words(text):
         (r"([a-z])-(?=[a-z])", r"\1 "), (r"(\d)-(?=[a-z])", r"\1 "), (r"(\d),(?=\d{3}\b)", r"\1"),
         (r"\b(by|x) (two|four|six|eight|ten|twelve)e?s\b", r"\1 \2"), (r"\b(by|x) sixe\b", r"\1 six"),
         (r"\b(from|off) one (end|side|edge)\b", r"\1 an \2"),
+        (r"\b(first|second|third|other|last|that|this) one\b", r"\1"),
     ):
         clean = re.sub(pattern, new, clean)
     return re.findall(r"\d+/\d+|\d*\.\d+|\d+|[a-z]+|[.,;!?](?!\d)", clean)

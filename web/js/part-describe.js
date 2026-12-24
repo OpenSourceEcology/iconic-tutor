@@ -26,7 +26,7 @@ function words(text) {
     .replace(/([a-z])-(?=[a-z])/g, '$1 ').replace(/(\d)-(?=[a-z])/g, '$1 ')
     .replace(/(\d),(?=\d{3}\b)/g, '$1')
     .replace(/\b(by|x) (two|four|six|eight|ten|twelve)e?s\b/g, '$1 $2').replace(/\b(by|x) sixe\b/g, '$1 six')
-    .replace(/\b(from|off) one (end|side|edge)\b/g, '$1 an $2');
+    .replace(/\b(from|off) one (end|side|edge)\b/g, '$1 an $2').replace(/\b(first|second|third|other|last|that|this) one\b/g, '$1');
   return clean.match(/\d+\/\d+|\d*\.\d+|\d+|[a-z]+|[.,;!?](?!\d)/g) || [];
 }
 
@@ -173,6 +173,7 @@ function patterns() {
   on(`(?:(?:in )?(?:the |each |all four )?corners? )?${N}(?: in)? (?:from|off) (?:each|every|both|all) (?:the )?(?:edges?|sides?)`, 'corners', (m, c) => ({inset: c.num(m[1])}));
   on(`(?:(?:one )?(?:in|at|near) )?(?:the |each |all |all four |every )corners?(?: ${N}(?: in)? from (?:the )?(?:edges?|sides?))?`, 'corners', (m, c) => ({inset: m[1] ? c.num(m[1]) : null}));
   // spacing
+  on(`(?:at )?${N} centers`, 'spacing', (m, c) => ({num: c.num(m[1])}));
   on(`(?:spaced(?: out)?|spacing(?: of| is)?|every) (?:at )?${N}(?: apart| on center| on centers| oc)?`, 'spacing', (m, c) => ({num: c.num(m[1])}));
   on(`${N} (?:apart|on center|on centers|oc|between (?:centers|them|each))`, 'spacing', (m, c) => ({num: c.num(m[1])}));
   // positions
@@ -181,6 +182,9 @@ function patterns() {
   on(`(?:(?:the )?first (?:one |hole )?(?:is )?)?(?:(?:move|moved) (?:it |the hole )?to |at ((?:[#]\\d+(?: ,)?(?: and)? )+)|at )?${N} (?:(?:up|down|over|in) )?(?:from|off|above|below) (?:the |an |either |that )?(top|bottom|left|right|front|back|lower|upper|rear)?(?: hand)? ?(end|edge|side|face)?`, 'pos', (m, c) => ({num: c.num(m[2]), ref: refOf(m[3]), word: m[3], what: m[4], list: m[1] && [...m[1].match(/#\d+/g), m[2]].map(c.num)}));
   on(`${N} up`, 'pos', (m, c) => ({num: c.num(m[1]), ref: 'min', word: 'bottom'}));
   on(`(?:the )?(?:first(?: one| hole)? (?:is )?)?(?:(?:move|moved)(?: it| the hole)? to|at|starting at|located at|first(?: one| hole)?(?: at)?) ${N}((?:(?: ,)?(?: and)? [#]\\d+)*)(?! degrees)`, 'at', (m, c) => ({nums: [m[1], ...(m[2].match(/#\d+/g) || [])].map(c.num)}));
+  // things that are not read, so they are reported instead of skipped over
+  on(`not (?:centered|centred|in the (?:center|middle))`, 'unread', () => ({}));
+  on(`(?:into|through|in) the end(?: grain)?(?! of)`, 'unread', () => ({}));
   // centering
   on(`(?:(?:dead )?(?:centered|centred|center|centre)|(?:in|at|down) the (?:center|middle|centre)|halfway)(?: (?:on|along|in|across|of|up)(?: the)?(?: (length|width|face|edge|board|plate|part|stud|post|sheet|panel|thickness|way))?)?`, 'center', (m, c) => ({of: m[1] || (/halfway/.test(m[0]) ? 'length' : null)}));
   // faces, depth
@@ -418,6 +422,7 @@ export function describePart(text, previous = null, options = {}) {
   for (const e of found) {
     if (['stock', 'material', 'noun', 'upright'].includes(e.kind)) continue;
     if (e.kind === 'cut') { cut(e); targets = []; continue; }
+    if (e.kind === 'unread') { lost(e); continue; }
     if (e.kind === 'long') {
       const cuts = draft.features.filter(f => f.type === 'cut');
       if (e.value === 'parallel') cuts.forEach(f => f.long = f.end === 'max' ? 'min' : 'max');

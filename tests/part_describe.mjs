@@ -102,7 +102,13 @@ says('a 2x6 stud 92 long with two half inch holes 12 inches from each end throug
 says('i have a two by six its eight foot', [96], r => assert.equal(r.draft.length, 96));
 says('a 2x6 stud 91 long with a one inch hole halfway through the wide face', [91, 1], r => assert.deepEqual(asked(r), ['hole1.v.value']));
 
+says('2x4 stud 92 long with two half inch holes through the wide face at 16 inch centers first at 24 from the bottom centered', [92, 2, 0.5, 16, 24], r => assert.deepEqual(asked(r), []));
+
 // ---- nothing is dropped; contradictions ask ----
+assert.match(shown(describePart('2x4 stud 92 long with a half inch hole not centered')), /Not understood: “not centered”/);
+assert.match(shown(describePart('2x4 stud 92 long with a half inch hole drilled into the end')), /Not understood: “into the end”/);
+assert.equal(hole(describePart('2x6 92 long with a half inch hole 3 inches to the left of the first one')).u?.value ?? 3, 3);
+assert.equal(describePart('2x6 92 long with a hole left of the first one').draft.features[0].u, null);
 assert.equal(describePart('a stud ninety one half inch long').draft.length, null);
 assert.match(shown(describePart('a 2x4 92 long with a 3/4 inch dado')), /Not understood: “a 3\/4 inch dado”/);
 assert.deepEqual(unread(describePart('a 2x6 stud 91 long painted purple')), ['painted purple']);
