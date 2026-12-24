@@ -320,7 +320,7 @@ function nameOf(d) {
   const resolved = resolvePart(state.part);
   if (d.kind === 'size') { const s = sizes(resolved).find(row => row.id === d.size); return `${s ? s.name : 'A size that is no longer on the part'}${d.covers?.length > 1 ? ` and ${d.covers.length - 1} equal` : ''}`; }
   const find = id => stations(resolved)[d.axis].find(s => s.id === id)?.names[0] || 'a feature that is no longer on the part';
-  const words = `${find(d.from)} to ${find(d.to)}`; return words[0].toUpperCase() + words.slice(1);
+  const end = find(d.to), words = `${find(d.from)} to ${end[0].toLowerCase()}${end.slice(1)}`; return words[0].toUpperCase() + words.slice(1);
 }
 function redraw() {
   const resolved = resolvePart(state.part), tools = el('div', {className: 'tools'});
@@ -381,8 +381,8 @@ function printSheet() {
 function drawStep(panel) {
   panel.append(el('h2', {textContent: 'Draw it for someone who has never seen it'}),
     el('p', {textContent: 'Pick two round handles to place a dimension between them. Click a dashed circle to give a hole’s diameter or a cut’s angle. Give each size and position once.'}),
-    el('h3', {textContent: 'On your drawing'}), el('p', {id: 'none', className: 'quiet', textContent: 'No dimensions yet. Start with the overall length.'}), el('ul', {id: 'dims', className: 'dims'}),
-    el('div', {className: 'row'}, button('Send it to the shop', sendToShop, true), button('Clear', () => { state.drawing = {...newDrawing(state.part), title: state.drawing.title}; edited(); })), el('div', {id: 'verdict'}));
+    el('div', {className: 'row'}, button('Send it to the shop', sendToShop, true), button('Clear', () => { state.drawing = {...newDrawing(state.part), title: state.drawing.title}; edited(); })), el('div', {id: 'verdict'}),
+    el('h3', {textContent: 'On your drawing'}), el('p', {id: 'none', className: 'quiet', textContent: 'No dimensions yet. Start with the overall length.'}), el('ul', {id: 'dims', className: 'dims'}));
   redraw();
 }
 
