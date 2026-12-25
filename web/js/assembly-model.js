@@ -54,6 +54,17 @@ function inside(m, box, p, t) {
   }
   return odd;
 }
+// The middle of a member as [u, v] on the two axes it is outlined on. When that lands outside the shape or on its edge, the roomiest point inside.
+const hearts = new WeakMap();
+export function heart(m) {
+  if (hearts.has(m)) return hearts.get(m);
+  const box = bounds(m), [a, b] = others(m.along), mid = [a, b].map(i => (box.min[i] + box.max[i]) / 2), at = ([u, v]) => { const p = [0, 1, 2].map(i => (box.min[i] + box.max[i]) / 2); p[a] = u; p[b] = v; return p; };
+  const room = q => { let t = 0; for (let step = Math.max(box.max[a] - box.min[a], box.max[b] - box.min[b]) / 4, n = 0; n < 9; n++, step /= 2) if (inside({...m, thickness: 1e9}, {min: box.min.map((v, i) => i === AXIS[m.along] ? -1e9 : v), max: box.max.map((v, i) => i === AXIS[m.along] ? 1e9 : v)}, at(q), t + step)) t += step; return t; };
+  const tries = [mid, ...[...Array(23 * 23)].map((_, n) => [box.min[a] + (n % 23 + 1) / 24 * (box.max[a] - box.min[a]), box.min[b] + (Math.floor(n / 23) + 1) / 24 * (box.max[b] - box.min[b])])].map(q => [q, room(q)]);
+  const most = Math.max(...tries.map(t => t[1])), far = ([q]) => Math.hypot(q[0] - mid[0], q[1] - mid[1]);
+  hearts.set(m, tries.filter(t => t[1] >= most * .85).sort((p, q) => far(p) - far(q))[0][0]);
+  return hearts.get(m);
+}
 function sameSpace(a, b) { // boxes are compared exactly, shaped pieces at a grid of points in the space they might share
   const o = [0, 1, 2].map(i => overlap(a, b, i));
   if (o.some(v => v <= 0.02)) return false;
@@ -80,6 +91,7 @@ export function validateAssembly(assembly, quotes) {
     const numbers = m.outline ? [...m.outline.flat(), m.from, m.thickness] : [...(m.at ?? []), ...(m.size ?? [])];
     if (numbers.length < 6 || !numbers.every(ok)) out.push(`${m.id} has a position or size that is not a number.`);
     else if (sizeOf(m).some(v => v < 0.01)) out.push(`${m.id} has no thickness, width or length.`);
+    if (m.drawnPlain && !(m.outline && quotes[m.drawnPlain])) out.push(`${m.id} is shaped where the house model is plain: that needs an outline and OSE's words.`);
   }
   if (out.length) return out;
   const boxes = assembly.members.map(m => ({m, ...bounds(m)}));
@@ -113,6 +125,13 @@ function flatShape(m) { // an outline moved to the origin, for comparing shapes
 export function samePolygon(a, b, t = 0.05) { // the same corners in the same order, starting anywhere, either way round
   if (a.length !== b.length) return false;
   return [b, [...b].reverse()].some(c => c.some((_, s) => a.every((p, i) => { const q = c[(i + s) % c.length]; return near(p[0], q[0], t) && near(p[1], q[1], t); })));
+}
+const area = pts => Math.abs(pts.reduce((sum, p, i) => sum + p[0] * pts[(i + 1) % pts.length][1] - pts[(i + 1) % pts.length][0] * p[1], 0)) / 2;
+// The same shape, whether or not a straight run has extra points on it: every corner of each lies on the other's edge.
+export function sameOutline(a, b, t = 0.06) {
+  const off = ([u, v], pts) => Math.min(...pts.map(([x1, y1], i) => { const [x2, y2] = pts[(i + 1) % pts.length], l = (x2 - x1) ** 2 + (y2 - y1) ** 2, k = l && Math.max(0, Math.min(1, ((u - x1) * (x2 - x1) + (v - y1) * (y2 - y1)) / l)); return Math.hypot(x1 + k * (x2 - x1) - u, y1 + k * (y2 - y1) - v); }));
+  const size = pts => Math.max(...[0, 1].map(i => Math.max(...pts.map(p => p[i])) - Math.min(...pts.map(p => p[i]))));
+  return a.every(p => off(p, b) <= t) && b.every(p => off(p, a) <= t) && Math.abs(area(a) - area(b)) <= Math.min(t * size(a), area(a) * .08);
 }
 function alike(a, b) {
   if (a.stock !== b.stock || !!a.outline !== !!b.outline) return false;
@@ -155,18 +174,17 @@ export function cutList(assembly) {
 // Compare with the solids OSE drew. solids come from library/ichl/house/sh4-members.json, origin is where this
 // module's 0, 0, 0 sits in the house. → {match, missing: [solid], extra: [member id], same: n}
 // One solid of the house against the members that make it up: the same bounds, the same volume, and the same shape
-// where the house was cut through the middle in each direction.
+// where the house was cut, 47% of the way through in each direction.
 function sameSolid(s, parts, origin, tolerance) {
   const boxes = parts.map(m => ({m, ...bounds(m)})), move = p => p.map((v, i) => v - origin[i]);
   const low = [0, 1, 2].map(i => Math.min(...boxes.map(b => b.min[i])) + origin[i]), size = [0, 1, 2].map(i => Math.max(...boxes.map(b => b.max[i])) + origin[i] - low[i]);
   if (!low.every((v, i) => near(v, s.at[i], tolerance)) || !size.every((v, i) => near(v, s.size[i], tolerance))) return false;
-  const area = pts => Math.abs(pts.reduce((sum, p, i) => sum + p[0] * pts[(i + 1) % pts.length][1] - pts[(i + 1) % pts.length][0] * p[1], 0)) / 2;
   const volume = parts.reduce((sum, m) => sum + (m.outline ? area(m.outline) * m.thickness : m.size[0] * m.size[1] * m.size[2]), 0), box = s.size[0] * s.size[1] * s.size[2];
   if (Math.abs(volume / box - (s.fill ?? 1)) > 0.004 || s.fill && !s.outline && !s.sections) return false;
   return Object.entries(s.sections ?? {}).every(([axis, loops]) => {
     const i = NAMES.indexOf(axis), [a, b] = others(axis), steps = [...Array(37)].map((_, n) => (n + .4137) / 37);
     return steps.every(u => steps.every(v => {
-      const p = []; p[i] = s.at[i] + s.size[i] / 2 + 0.0007; p[a] = s.at[a] + u * s.size[a]; p[b] = s.at[b] + v * s.size[b];
+      const p = []; p[i] = s.at[i] + s.size[i] * .47; p[a] = s.at[a] + u * s.size[a]; p[b] = s.at[b] + v * s.size[b];
       const cut = loops.filter(loop => inside({along: axis, outline: loop}, {min: [0, 0, 0].map(() => -1e9), max: [0, 0, 0].map(() => 1e9)}, p, 0)).length % 2 === 1;
       return cut === boxes.some(x => inside(x.m, x, move(p), 0));
     }));
@@ -182,8 +200,8 @@ export function compareToHouse(assembly, solids, origin = [0, 0, 0], tolerance =
   }
   for (const m of assembly.members.filter(m => !m.whole)) {
     const {min} = bounds(m), size = sizeOf(m), at = min.map((v, i) => v + origin[i]);
-    const n = left.findIndex(s => s.at.every((v, i) => near(v, at[i], tolerance)) && s.size.every((v, i) => near(v, size[i], tolerance)) && !!s.fill === !!m.outline
-      && (!s.fill || s.outline || sameSolid(s, [m], origin, tolerance)) && (!s.outline || !m.outline || s.along === m.along && samePolygon(s.outline, m.outline.map(p => p.map((v, i) => v + origin[others(m.along)[i]])), tolerance)));
+    const n = left.findIndex(s => s.at.every((v, i) => near(v, at[i], tolerance)) && s.size.every((v, i) => near(v, size[i], tolerance)) && !!s.fill === (!!m.outline && !m.drawnPlain)
+      && (!s.fill || s.outline || sameSolid(s, [m], origin, tolerance)) && (!s.outline || !m.outline || s.along === m.along && sameOutline(s.outline, m.outline.map(p => p.map((v, i) => v + origin[others(m.along)[i]])), tolerance)));
     if (n < 0) extra.push(m.id); else { left.splice(n, 1); same++; }
   }
   return {match: !left.length && !extra.length, missing: left, extra, same};

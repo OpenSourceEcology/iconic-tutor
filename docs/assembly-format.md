@@ -61,4 +61,5 @@ views: [{view: 'top', roles: ['joist', 'rim'], title: 'PLAN', page: 1, zoom: 1, 
 - `unit: 'door'` on several members says they arrive fixed together, so they need no joint between them. Use it only when OSE says so.
 - `openings: [{from: [x, z], to: [x, z]}]` on a view draws a framed opening as a dashed outline, in the two axes that view shows.
 - `bottom` views are mirrored left to right, as you see it standing underneath.
-- `whole: 'slab'` on several members says they are blocks of one piece: a pour, or a bent or stepped part that is not one flat outline. Together they must have the bounds, volume and cross-sections the house model gives. In the data such a solid has `sections`, the loops cut through its middle square to each axis.
+- `drawnPlain: 'q-…'` on a shaped piece says the house model draws it as a plain box, and cites OSE's words for the shape. A mitred trim board is one.
+- `whole: 'slab'` on several members says they are blocks of one piece: a pour, or a bent or stepped part that is not one flat outline. Together they must have the bounds, volume and cross-sections the house model gives. In the data such a solid has `sections`, the loops cut 47% of the way through it, square to each axis.

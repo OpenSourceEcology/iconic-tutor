@@ -11,10 +11,22 @@ const root = new URL('../', import.meta.url), read = path => JSON.parse(readFile
 const house = read('library/ichl/house/sh4-members.json');
 export const solidsFor = pattern => house.objects.filter(o => new RegExp(pattern, 'i').test(o.path.join(' / '))).flatMap(o => o.solids);
 
+// The words a claim and its quote share. A wrong quote id shows up as a pair about different things.
+const SMALL = new Set('the and for with from that this each every all then not into out over under before after when where use put set one two three four are its has'.split(' '));
+const stems = text => new Set((text.normalize('NFKC').replace(/⁄/g, '/').toLowerCase().match(/[a-z]{3,}|\d+(?:\.\d+)?/g) ?? []).filter(w => !SMALL.has(w)).map(w => w.replace(/(ing|ed|es|s|e)$/, '')));
+export function unlikeQuotes(assembly, quotes) {
+  const claims = [...assembly.steps.map(s => [s.text, s.quote]), ...assembly.joints.map(j => [[j.fastener, j.count, j.spacing].filter(Boolean).join(' '), j.quote])];
+  return claims.filter(([, id]) => quotes[id]).flatMap(([text, id]) => {
+    const a = stems(text), b = stems(quotes[id].quote), same = [...a].filter(w => b.has(w)).length;
+    return same < Math.min(2, a.size) ? [`"${text}" cites ${id}, which says "${quotes[id].quote}". Wrong quote? Use OSE's own words for the claim.`] : [];
+  });
+}
+
 export function checkModule(family, id, quotes) {
   const module = family.MODULES[id], problems = [], reference = makeAssembly(family, id);
   problems.push(...validateAssembly(reference, quotes));
   if (problems.length) return {problems, reference};
+  problems.push(...unlikeQuotes(reference, quotes));
   if (module.house) {
     const solids = solidsFor(module.house.objects).filter(s => !module.house.only || module.house.only(s));
     const result = compareToHouse(reference, solids, module.house.origin);

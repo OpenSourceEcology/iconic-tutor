@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync, readdirSync} from 'node:fs';
-import {bounds, boardSize, compareToHouse, contacts, cutList, cutSize, issued, makeAssembly, openContacts, validateAssembly} from '../web/js/assembly-model.js';
+import {bounds, boardSize, compareToHouse, sameOutline, contacts, cutList, cutSize, issued, makeAssembly, openContacts, validateAssembly} from '../web/js/assembly-model.js';
 import {assemblySheets, sheetProblems, shopLength} from '../web/js/assembly-sheet.js';
 import {checkHeld, checkModule} from '../scripts/check_family.mjs';
 const read = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url)));
@@ -67,6 +67,12 @@ assert.equal(clash([0, 5, 30]), 0);
 
 // The cut list prints every size the stock does not already set.
 assert.deepEqual([cutSize('2x6', [96, 5.5, 1.5]), cutSize('2x10', [1.5, 4, 9.25]), cutSize('2x6', [1.5, 5, 60]), cutSize('3/4 OSB', [48, 96, .75])], [[96], [4], [5, 60], [48, 96]]);
+
+assert.ok(sameOutline([[0, 0], [10, 0], [10, 5]], [[0, 0], [5, 0], [10, 0], [10, 5]]), 'an extra point on a straight run');
+assert.ok(!sameOutline([[0, 0], [10, 0], [10, 5]], [[0, 0], [10, 0], [10, 5], [0, 5]]));
+const miter = {id: 't', role: 't', name: 'Trim', stock: '1x6', along: 'z', from: 0, thickness: 5.5, outline: [[0, 0], [40, 0], [39.25, .75], [0, .75]]}, box40 = [{size: [40, .75, 5.5], at: [0, 0, 0]}];
+assert.ok(!compareToHouse(make([miter]), box40).match);
+assert.ok(compareToHouse(make([{...miter, drawnPlain: 'q-1'}]), box40).match);
 
 const slant = {id: 's', role: 's', name: 'Stringer', stock: '2x12', along: 'x', from: 0, thickness: 1.5, outline: [[0, 0], [9, -12], [105, 60], [96, 72]].map(p => p.map(v => v * .75))};
 assert.deepEqual(cutSize('2x12', boardSize(slant)).map(v => Math.round(v * 100) / 100), [90], 'a stringer is a length of 2x12');

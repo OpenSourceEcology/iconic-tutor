@@ -1,7 +1,7 @@
 // The printable sheets for an assembly: the first page is the drawing, the pages after it are the cut list,
 // fastening, build order and open questions. Colors and title block match the part sheet.
 import {esc, showLength} from './part-sheet.js';
-import {bounds, cutList, issued, others} from './assembly-model.js';
+import {bounds, cutList, heart, issued, others} from './assembly-model.js';
 
 const PAGE = {w: 1100, h: 850, edge: 24, block: 62}, GREEN = '#0f8a57', INK = '#14110c', SOFT = '#6f6a60', RULE = '#d8d2c6', HOLD = '#b3261e';
 const SANS = `'Helvetica Neue',Arial,sans-serif`, MONO = `'SF Mono',Menlo,Consolas,monospace`, SIZE = 11, WIDE = SIZE * .61, ROW = 30;
@@ -69,7 +69,8 @@ function drawView(assembly, view, marks, k) {
     const seen = boxes.map((x, n) => ({...x, n})).filter(x => row.ids.includes(x.m.id) && visible(x, x.n));
     if (!seen.length) continue;
     const span = x => [(x.b.max[eye.h] - x.b.min[eye.h]) * k, (x.b.max[eye.v] - x.b.min[eye.v]) * k], center = x => [X((x.b.min[eye.h] + x.b.max[eye.h]) / 2), Y((x.b.min[eye.v] + x.b.max[eye.v]) / 2)];
-    const best = seen.sort((a, b) => Math.min(...span(b)) - Math.min(...span(a)))[0], [cx, cy] = center(best), room = row.mark.length * 9 + 8;
+    const middle = x => { if (!x.m.outline || others(x.m.along).some(i => i !== eye.h && i !== eye.v)) return center(x); const c = [], q = heart(x.m); others(x.m.along).forEach((i, n) => { c[i] = q[n]; }); return [X(c[eye.h]), Y(c[eye.v])]; };
+    const best = seen.sort((a, b) => Math.min(...span(b)) - Math.min(...span(a)))[0], [cx, cy] = middle(best), room = row.mark.length * 9 + 8;
     if (span(best)[0] >= room + 2 && span(best)[1] >= 17 && !labels.some(l => cx - room / 2 < l.x + l.w && l.x < cx + room / 2 && cy - 9 < l.y + l.h && l.y < cy + 9)) {
       svg.push(words(cx, cy + 5, row.mark, {size: 14, weight: 700, anchor: 'middle'})); put(cx - room / 2, cy - 8, room, 16, row.mark);
     } else { // point at the end nearest the row, just inside the piece
@@ -155,15 +156,18 @@ export function assemblySheets(assembly) {
   }
   // tables: two columns of blocks that flow onto as many pages as they need
   const col = {w: (area.w - 34) / 2}, blocks = [], cell = (x, text, more) => ({x, text: String(text), ...more});
+  // The stock column moves left to make room, and a size that still does not fit goes on a line of its own.
+  const table = ms => {
+    const size = m => m.cut.map(shopLength).join(' × ') + (m.shaped ? ', shaped' : ''), most = f => Math.max(...ms.map(m => String(f(m)).length)), at = Math.max(62 + most(m => m.name) * 6.1 + 10, Math.min(270, col.w - most(size) * WIDE - most(m => m.stock) * 6.1 - 10));
+    return [at, ms.flatMap(m => { const end = cell(col.w, size(m), {anchor: 'end', font: MONO}), start = [cell(0, m.mark, {weight: 700}), cell(30, m.qty), cell(62, m.name), cell(at, m.stock, {fill: SOFT})]; return at + m.stock.length * 6.1 + 8 + size(m).length * WIDE > col.w ? [{cells: start}, {cells: [end]}] : [{cells: [...start, end]}]; })];
+  };
+  const listed = (title, ms, last) => { if (!ms.length) return; const [at, rows] = table(ms); block2(title, [{cells: [cell(0, 'Mark', {fill: SOFT}), cell(30, 'Qty', {fill: SOFT}), cell(62, 'Piece', {fill: SOFT}), cell(at, 'Stock', {fill: SOFT}), cell(col.w, last, {fill: SOFT, anchor: 'end'})]}, ...rows]); };
   const block2 = (title, rows) => rows.length && blocks.push({title, rows});
-  const row = m => ({cells: [cell(0, m.mark, {weight: 700}), cell(30, m.qty), cell(62, m.name), cell(270, m.stock, {fill: SOFT}), cell(col.w, `${m.cut.map(shopLength).join(' × ')}${m.shaped ? ', shaped' : ''}`, {anchor: 'end', font: MONO})]});
-  const cut = marks.filter(m => !m.bought && !m.whole), whole = marks.filter(m => m.whole), bought = marks.filter(m => m.bought), heads = last => ({cells: [cell(0, 'Mark', {fill: SOFT}), cell(30, 'Qty', {fill: SOFT}), cell(62, 'Piece', {fill: SOFT}), cell(270, 'Stock', {fill: SOFT}), cell(col.w, last, {fill: SOFT, anchor: 'end'})]});
-  if (cut.length) block2('CUT LIST', [heads('Cut to'), ...cut.map(row)]);
-  if (whole.length) block2('MADE AS ONE PIECE', [heads('Size'), ...whole.map(row)]);
-  if (bought.length) block2('BUY. DO NOT CUT', [heads('Size'), ...bought.map(row)]);
+  const cut = marks.filter(m => !m.bought && !m.whole), whole = marks.filter(m => m.whole), bought = marks.filter(m => m.bought);
+  listed('CUT LIST', cut, 'Cut to'); listed('MADE AS ONE PIECE', whole, 'Size'); listed('BUY. DO NOT CUT', bought, 'Size');
   const names = Object.fromEntries(assembly.members.map(m => [m.role, m.roleName ?? m.role.replaceAll('_', ' ')]));
   const para = (lead, text, more = {}) => wrap(text, Math.floor((col.w - 26) / 5.7)).map((row, i) => ({cells: [...(i ? [] : [cell(0, lead, {weight: 700, ...more})]), cell(26, row, more)], last: false}));
-  block2('FASTENING', assembly.joints.flatMap(j => para('•', `${names[j.between[0]]} to ${names[j.between[1]]}: ${[j.count, j.fastener].filter(Boolean).join(' ')}${j.spacing ? `, ${j.spacing}` : ''}${j.note ? `. ${j.note}` : ''}`)));
+  block2('FASTENING', assembly.joints.flatMap(j => para('•', `${names[j.between[0]]} to ${names[j.between[1]]}: ${(/^\d+$/.test(j.count ?? '') ? `${j.count} ${j.fastener}` : [j.fastener, j.count].filter(Boolean).join(', '))}${j.spacing ? `, ${j.spacing}` : ''}${j.note ? `. ${j.note}` : ''}`)));
   block2('BUILD ORDER', assembly.steps.flatMap((s, i) => para(`${i + 1}.`, s.text)));
   block2('NOTES', assembly.notes.flatMap(n => para('•', n)));
   block2('OPEN QUESTIONS', assembly.questions.flatMap((q, i) => para(`${i + 1}.`, q.ask, {fill: HOLD})));

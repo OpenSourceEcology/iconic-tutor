@@ -6,10 +6,12 @@ Writes library/ichl/house/sh4-members.json. Sizes and positions are inches, axis
 own coordinates. "fill" appears on a solid that does not fill its bounds: a slope, notch, hole or cutout. Its
 bounds are then the space it takes up, not its cut size. If it is one flat outline of constant thickness, "outline"
 gives the corners in the two other axes and "along" the axis the thickness runs in. Any other shape with straight
-edges gets "sections": for each axis, the loops cut by a plane through the middle of its bounds.
+edges gets "sections": for each axis, the loops cut by a plane 47% of the way through its bounds.
+The exact middle often lies on a face.
 """
 from hashlib import sha256
 import json
+from math import hypot
 from pathlib import Path
 import sys
 
@@ -24,6 +26,12 @@ GROUP = "App::DocumentObjectGroup"
 
 def inches(values):
     return [round(v / 25.4, 3) + 0.0 for v in values]
+
+
+def off_line(p, a, b):
+    """How far p is from the straight run between its neighbors a and b."""
+    long = hypot(b[0] - a[0], b[1] - a[1])
+    return abs((p[0] - a[0]) * (b[1] - p[1]) - (p[1] - a[1]) * (b[0] - p[0])) / long if long else hypot(p[0] - a[0], p[1] - a[1])
 
 
 def outline(solid):
@@ -42,18 +50,17 @@ def outline(solid):
                 continue
             points = [inches([c for k, c in enumerate(v.Point) if k != i]) for v in face.OuterWire.OrderedVertexes]
             # Drop points in the middle of a straight run, left by joined pieces.
-            keep = [p for n, p in enumerate(points) if abs((p[0] - points[n - 1][0]) * (points[(n + 1) % len(points)][1] - p[1])
-                    - (p[1] - points[n - 1][1]) * (points[(n + 1) % len(points)][0] - p[0])) > 1e-2]
+            keep = [p for n, p in enumerate(points) if off_line(p, points[n - 1], points[(n + 1) % len(points)]) > 0.01]
             return axis, keep
     return None
 
 
 def sections(solid):
-    """The straight-edged loops cut through the middle of a shape, square to each axis."""
+    """The straight-edged loops cut 47% of the way through a shape, square to each axis."""
     b, found = solid.BoundBox, {}
     for i, axis in enumerate("xyz"):
         normal = FreeCAD.Vector(*(1 if k == i else 0 for k in range(3)))
-        middle = (b.XMin + b.XMax, b.YMin + b.YMax, b.ZMin + b.ZMax)[i] / 2
+        middle = (b.XMin + .47 * b.XLength, b.YMin + .47 * b.YLength, b.ZMin + .47 * b.ZLength)[i]
         loops = solid.slice(normal, middle)
         if not loops or any(e.Curve.TypeId not in ("Part::GeomLine", "Part::GeomLineSegment") for w in loops for e in w.Edges):
             return None
