@@ -28,6 +28,8 @@ Questions go into one queue that OSE's founder answers. Each should be worth tha
 - Ask what a builder needs in order to build safely or buy the right thing. Combine small ones: one question about how the trim is fastened, covering every trim joint, in place of six.
 - Make each stand on its own away from the sheet. Name the part and where it is in the house, and give the size when it matters. Ask one thing, answerable in a sentence.
 - When OSE's own material disagrees, give both values.
+- The framing nail, OSB nailing, joist hangers, Ramset nails, anchors, plywood clips, hurricane ties and garage door size are already asked once for the whole house. Use `ASK` from `web/js/house-questions.js` for them.
+- Give `options: ['Yes', 'No (say what)']` when OSE's material points to a likely answer. The materials lists (`house_quotes.py search` prints them as `Seed Eco-Home 4 BOM` and `Master BOM`) name many of the things that were bought.
 - If another family already asks the same thing, copy its `ask` and `why` word for word, so it is asked once. `grep -n "ask:" web/js/families/*.js` lists them.
 
 ## Modules that overlap

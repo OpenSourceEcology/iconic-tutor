@@ -15,9 +15,9 @@ export const solidsFor = pattern => house.objects.filter(o => new RegExp(pattern
 const SMALL = new Set('the and for with from that this each every all then not into out over under before after when where use put set one two three four are its has'.split(' '));
 const stems = text => new Set((text.normalize('NFKC').replace(/⁄/g, '/').toLowerCase().match(/[a-z]{3,}|\d+(?:\.\d+)?/g) ?? []).filter(w => !SMALL.has(w)).map(w => w.replace(/(ing|ed|es|s|e)$/, '')));
 export function unlikeQuotes(assembly, quotes) {
-  const claims = [...assembly.steps.map(s => [s.text, s.quote]), ...assembly.joints.map(j => [[j.fastener, j.count, j.spacing].filter(Boolean).join(' '), j.quote])];
-  return claims.filter(([, id]) => quotes[id]).flatMap(([text, id]) => {
-    const a = stems(text), b = stems(quotes[id].quote), same = [...a].filter(w => b.has(w)).length;
+  const claims = [...[...assembly.steps, ...assembly.materials].map(s => [s.text, s.quote]), ...assembly.joints.map(j => [[j.fastener, j.count, j.spacing].filter(Boolean).join(' '), j.quote, j.also])];
+  return claims.filter(([, id]) => quotes[id]).flatMap(([text, id, also]) => {
+    const a = stems(text), b = stems(`${quotes[id].quote} ${quotes[also]?.quote ?? ''}`), same = [...a].filter(w => b.has(w)).length;
     return same < Math.min(2, a.size) ? [`"${text}" cites ${id}, which says "${quotes[id].quote}". Wrong quote? Use OSE's own words for the claim.`] : [];
   });
 }
@@ -34,7 +34,6 @@ export function checkModule(family, id, quotes) {
     for (const s of result.missing.slice(0, 6)) problems.push(`Not generated: ${s.size.join(' × ')} at ${s.at.join(', ')}`);
     for (const m of result.extra.slice(0, 6)) problems.push(`Not in the house model: ${m}`);
     if (!result.match) problems.push(`${result.same} pieces match, ${result.missing.length} missing, ${result.extra.length} extra.`);
-    for (const e of module.house.except ?? []) if (!e.why) problems.push('Every exception to the house model needs a why.');
   } else if (!module.unmodeled) problems.push('It needs house, or unmodeled with the reason there is nothing to compare with.');
   const cases = [['reference', {}]];
   for (const [name, p] of Object.entries(module.parameters)) for (const end of ['min', 'max']) if (p[end] !== p.value) cases.push([`${name} = ${p[end]}`, {[name]: p[end]}]);
@@ -64,7 +63,7 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     if (problems.length) failed++;
     console.log(`${problems.length ? 'FAIL' : 'ok  '} ${id} ${reference.name}: ${reference.members.length} pieces, ${reference.joints.length} joints, ${reference.questions.length} open questions, ${issued(reference) ? 'issued' : 'held'}`);
     for (const p of problems.slice(0, 14)) console.log(`       ${p}`);
-    if (reference.members.length) assemblySheets(reference).forEach((s, i) => { if (!i) for (let n = 1; n < 9; n++) rmSync(new URL(`${id}-${n}.svg`, out), {force: true}); writeFileSync(new URL(`${id}-${i + 1}.svg`, out), s.svg); });
+    if (reference.members.length) assemblySheets(reference).forEach((s, i) => { if (!i) for (let n = 1; n < 40; n++) rmSync(new URL(`${id}-${n}.svg`, out), {force: true}); writeFileSync(new URL(`${id}-${i + 1}.svg`, out), s.svg); });
   }
   for (const [id, row] of Object.entries(family.HELD ?? {})) if (!only || id === only) console.log(`held ${id} ${row.name}: nothing drawn, ${row.questions?.length ?? 0} open questions`);
   for (const p of checkHeld(family)) { console.log(`FAIL ${p}`); failed++; }

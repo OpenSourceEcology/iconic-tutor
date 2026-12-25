@@ -23,7 +23,7 @@ def flat(text):
 
 
 def sources():
-    for path in [*sorted((CORPUS / "decks").glob("*.json")), *sorted((CORPUS / "pages").glob("*.json"))]:
+    for path in [p for kind in ("decks", "pages", "extra") for p in sorted((CORPUS / kind).glob("*.json"))]:  # extra: house_sources.py
         row = json.loads(path.read_text(encoding="utf-8"))
         text = row.get("text") or row.get("wikitext") or ""
         yield {"title": row["title"], "url": row["url"], "captured": row.get("fetched") or row.get("timestamp")}, text

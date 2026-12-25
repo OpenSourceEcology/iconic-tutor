@@ -2,6 +2,7 @@
 // See docs/assembly-format.md. Each slab is one pour, drawn as blocks that share a whole.
 import {showLength} from '../part-sheet.js';
 import {shopLength} from '../assembly-sheet.js';
+import {ASK, LISTED} from '../house-questions.js';
 export const KEY = 'foundation-concrete';
 const inches = v => showLength(v, 'in');
 const INSULATION = 'foundation - insultion - ';
@@ -46,11 +47,11 @@ function slabs({length, width, body, edge, depth, garage, front, lap}) {
 const BOTH = [['house_body', 'garage_body'], ['house_edge', 'garage_edge'], ['house_end', 'garage_edge'], ['house_edge', 'garage_body'], ['house_end', 'garage_body'], ['house_body', 'garage_edge']];
 const THICKNESS = {ask: 'Is the slab body 4″ thick, as in the house model and design guide, or 3-1/2″, as in the foundation slides, and is 3000 PSI concrete right?', why: 'It sets the order and the strength of the floor.'};
 const SLAB_JOINT = {between: BOTH, ask: 'Are the garage and house slabs poured together, and do bars or anything else tie them where they meet?', why: 'A cold joint between them can open or settle.'};
-const INSULATION_THICK = {ask: 'Is the slab-edge insulation 2″ thick, as in the house model and plumbing plan, or 1-1/2″, as in the interface design?', why: 'It changes the form size, the plumbing positions and what to buy.'};
+const INSULATION_THICK = {ask: 'The materials list has R-8 insulation for the slab edge. Is that 2″ foam, as in the house model and plumbing plan, or 1-1/2″, as in the interface design, and what foam type and strength is it?', why: 'It changes the form size and the plumbing positions, and it is buried against wet soil.'};
 
 export const MODULES = {
   'ICHL-004': {
-    name: 'Foundation', sheet: 'layout', house: slabHouse, parameters: slabParameters,
+    name: 'Foundation', materials: [LISTED.concrete, LISTED.edgeFoam], sheet: 'layout', house: slabHouse, parameters: slabParameters,
     build(p) {
       const {length, width, body, edge, depth} = p, {members, down, back, left, right, yards} = slabs(p), {front} = p;
       return {
@@ -88,7 +89,7 @@ export const MODULES = {
   },
 
   'ICHL-005': {
-    name: 'Slab Foundation Forms', sheet: 'layout', house: slabHouse, parameters: slabParameters,
+    name: 'Slab Foundation Forms', materials: [LISTED.forms], sheet: 'layout', house: slabHouse, parameters: slabParameters,
     build(p) {
       const {length, front} = p, {members, back, left, right} = slabs(p);
       // Form lines, outside the concrete by the insulation thickness.
@@ -117,7 +118,7 @@ export const MODULES = {
           `The garage form line starts ${shopLength(length - left + FORM)} inside the right end of the house slab and runs ${shopLength(house - garage)} in front of the house form line.`,
         ],
         questions: [
-          {ask: 'What are the slab forms built from: 2x8 boards with 2x4 supports (build plan), 2x10 boards, or adjustable 24″ form sections, and how far apart are the supports?', why: 'A form that gives way during the pour ruins the slab.'},
+          {ask: 'The slab forms are 2x8 boards on the materials list and in the build plan, but the slab edge is 18″ deep. How is the rest of the depth formed, and how far apart are the 2x4 supports?', why: 'A form that gives way during the pour ruins the slab.'},
           SLAB_JOINT,
           INSULATION_THICK,
           {ask: 'How far above the finished ground is the top of the slab?', why: 'It sets the height of the strings and forms and keeps water out of the house.'},
@@ -130,7 +131,7 @@ export const MODULES = {
   },
 
   'ICHL-297': {
-    name: 'Foundation Insulation', sheet: 'layout', house: {objects: INSULATION, origin: [178.125, -2, -18]},
+    name: 'Foundation Insulation', materials: [LISTED.edgeFoam, LISTED.skirtFoam], sheet: 'layout', house: {objects: INSULATION, origin: [178.125, -2, -18]},
     parameters: {
       beside: param('Board beside the door, length', 48, 24, 48), door: param('Board under the door, length', 76, 40, 96),
       thick: param('Insulation thickness', 2, 1.5, 2), tall: param('Height beside the door, at the concrete face', 17, 14, 18),
@@ -168,7 +169,6 @@ export const MODULES = {
         questions: [
           {between: ['beside', 'under'], ask: 'What holds the foundation insulation boards in place while the concrete is poured, and are the joints between boards taped or sealed?', why: 'A board that moves or floats cannot be fixed after the pour.'},
           {ask: 'The build plan stakes the outside of the insulation round house and garage, but the house model draws it only at the front double door. Does it go round the whole slab edge, including the garage?', why: 'It is cast in with the pour and sets how much board to buy.'},
-          {ask: 'Which insulation board goes at the slab edge: what foam type and strength rating?', why: 'It is buried against wet soil and carries backfill.'},
           INSULATION_THICK,
           {ask: 'At the slab edge beside the front door, the model bevels the insulation top from 1″ below the slab top at the concrete to 3″ below at the outer face, with the bottom 18″ below the slab top. Is that the top edge to cut all round?', why: 'The top edge cannot be reshaped easily once it is cast in.'},
         ],
@@ -179,7 +179,7 @@ export const MODULES = {
 
 export const HELD = {
   'ICHL-006': {name: 'Slab Foundation Frost Protected Footer', questions: [
-    {ask: 'What horizontal insulation skirt goes round the foundation: board type, thickness, width (a build note says 12″), depth below ground and slope?', why: 'It is what keeps frost from lifting the shallow footer.'},
+    {ask: 'For the R-4 insulation skirt round the foundation: how thick and how wide is it (a build note says 12″), how deep below ground, and at what slope?', why: 'It keeps frost from lifting the shallow footer.'},
     {ask: 'Does the unheated garage slab get the same frost protection as the house, and what winter climate is the 18″ slab edge designed for?', why: 'A shallow footer that is not heated or insulated enough can heave.'},
     {ask: 'What protects the buried horizontal insulation from rodents and from digging?', why: 'It cannot be inspected once backfilled.'},
   ]},

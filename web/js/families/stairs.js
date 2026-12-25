@@ -2,6 +2,7 @@
 // x runs from the top of the stair (left) to the bottom (right), y across the stair.
 import {shopLength} from '../assembly-sheet.js';
 
+import {ASK, LISTED} from '../house-questions.js';
 export const KEY = 'stairs';
 
 const T = 1.5;       // actual thickness of 2x lumber
@@ -77,7 +78,7 @@ const headroom = {ask: 'At the upper floor opening the drawn headroom above the 
 
 export const MODULES = {
   'ICHL-260': {
-    name: 'Stair Stringers', sheet: 'build', house: {objects: STRINGERS, origin: [192.75, 144.875, 6.625]},
+    name: 'Stair Stringers', materials: [LISTED.stringer], sheet: 'build', house: {objects: STRINGERS, origin: [192.75, 144.875, 6.625]},
     parameters: {...flight(STRINGERS), board: {label: 'Stringer stock width', value: 11.25, min: 9.25, max: 11.25, source: {quote: 'q-73d9a0f9'}}},
     build(p) {
       const s = sawtooth(p), mid = (p.width - T) / 2;
@@ -106,7 +107,7 @@ export const MODULES = {
           `Each board is ${shopLength(s.long)} from tip to tip along the slope, so a 14′ board is too short.`,
         ],
         questions: [
-          {ask: 'What holds the top of each stair stringer to the second floor joist: which hanger or ledger, and which nails or screws?', why: 'The whole stair hangs from this joint.'},
+          {ask: 'What nails or screws hold the 3 adjustable stringer connectors at the top of the stair, and how many go in the stringer and in the second floor joist?', why: 'The whole stair hangs from this joint.'},
           {ask: 'What fastens the foot of each stair stringer to the landing?', why: 'It keeps the stair from sliding.'},
           {ask: 'What fastens the two outer stair stringers to the walls beside them, and how often?', why: 'The walls carry the stair along its length.'},
           firstStep, headroom,
@@ -115,7 +116,7 @@ export const MODULES = {
     },
   },
   'ICHL-197': {
-    name: 'Stair Finish', sheet: 'build', house: {objects: FINISH, origin: [192, 144.375, 6.625]},
+    name: 'Stair Finish', materials: [LISTED.stain], sheet: 'build', house: {objects: FINISH, origin: [192, 144.375, 6.625]},
     parameters: {...flight(FINISH), nosing: {label: 'Nosing past the riser', value: 1.25, min: 0.75, max: 1.25, source: {quote: 'q-d55a1683'}}},
     build(p) {
       const members = finish(p, [SPACER, WIDER, 0]), rise = p.total_rise / p.risers, treads = p.risers - 1;
@@ -149,7 +150,7 @@ export const MODULES = {
           {between: ['riser', 'tread'], ask: 'Are the screws through each stair riser into the back of the tread 2″ or 2 1/2″ long? OSE’s steps give both.', why: 'These screws stop the steps squeaking.'},
           {between: ['riser', 'riser'], ask: 'What fastens the two 3/4″ riser boards together at the top of the stair?', why: 'The top nosing rests on both.'},
           {ask: 'Which adhesive glues the stair treads and risers?', why: 'It has to be bought, and it holds the steps.'},
-          {ask: 'Which stain and polyurethane go on the stair treads and risers?', why: 'They must be bought before the stair is built.'},
+          {ask: 'Are the stair treads and risers stained special walnut (Minwax), the interior stain on the materials list, and which clear coat goes over it?', why: 'They must be bought before the stair is built.'},
           {ask: 'Riser stock is 7 1/2″ tall but the stair is drawn with 7 1/4″ risers. Is every riser ripped to 7 1/4″?', why: 'A wrong riser height stops the tread seating.'},
           {ask: 'The ninth stair riser from the bottom is drawn 1/4″ lower than the rest, leaving a gap under its tread. Should it sit tight like the others?', why: 'It sets where that riser is nailed.'},
         ],
@@ -211,7 +212,7 @@ Object.assign(MODULES, {
     build: p => ({members: landing(p, [0, 0, 0]), views: landingViews(p, 1), joints: LANDING_JOINTS, steps: LANDING_STEPS, questions: LANDING_QUESTIONS}),
   },
   'ICHL-022': {
-    name: 'Stairs', sheet: 'build', house: {objects: STAIRS, origin: [192, 144.375, 0]},
+    name: 'Stairs', materials: [LISTED.stringer, LISTED.stain], sheet: 'build', house: {objects: STAIRS, origin: [192, 144.375, 0]},
     parameters: {...flight(STAIRS), ...landingParameters(STAIRS),
       board: {label: 'Stringer stock width', value: 11.25, min: 9.25, max: 11.25, source: {quote: 'q-73d9a0f9'}},
       nosing: {label: 'Nosing past the riser', value: 1.25, min: 0.75, max: 1.25, source: {quote: 'q-d55a1683'}},

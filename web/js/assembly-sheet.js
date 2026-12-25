@@ -54,10 +54,12 @@ function drawView(assembly, view, marks, k) {
   const eye = VIEW[view.view], show = assembly.members.filter(m => !view.roles || view.roles.includes(m.role)), svg = [], labels = [];
   const boxes = show.map(m => ({m, b: bounds(m), shape: shapeIn(m, eye)})).sort((a, b) => eye.near(a.b) - eye.near(b.b));
   const gaps = view.openings ?? [], edge = (i, side) => i === eye.h ? gaps.map(o => o[side][0]) : i === eye.v ? gaps.map(o => o[side][1]) : [];
-  const low = i => Math.min(...boxes.map(x => x.b.min[i]), ...edge(i, 'from')), high = i => Math.max(...boxes.map(x => x.b.max[i]), ...edge(i, 'to'));
+  const sized = i => (view.dims ?? []).filter(d => d.axis === NAMES[i]).flatMap(d => d.at); // a size may reach past the pieces drawn
+  const low = i => Math.min(...boxes.map(x => x.b.min[i]), ...edge(i, 'from'), ...sized(i)), high = i => Math.max(...boxes.map(x => x.b.max[i]), ...edge(i, 'to'), ...sized(i));
   const [h0, h1, v0, v1] = [low(eye.h), high(eye.h), low(eye.v), high(eye.v)], w = (h1 - h0) * k, tall = (v1 - v0) * k;
   const X = h => (eye.flip ? h1 - h : h - h0) * k, Y = v => tall - (v - v0) * k, put = (x, y, bw, bh, text) => labels.push({x, y, w: bw, h: bh, text});
-  for (const {m, shape} of boxes) svg.push(`<path data-id="${esc(m.id)}" d="M${shape.map(p => `${n2(X(p[0]))} ${n2(Y(p[1]))}`).join('L')}Z" fill="${fillFor(m)}" stroke="${INK}" stroke-width=".9"/>`);
+  const loop = pts => `M${pts.map(p => `${n2(X(p[0]))} ${n2(Y(p[1]))}`).join('L')}Z`;
+  for (const {m, shape} of boxes) svg.push(`<path data-id="${esc(m.id)}" d="${[shape, ...(shape === m.outline ? m.holes ?? [] : [])].map(loop).join('')}" fill-rule="evenodd" fill="${fillFor(m)}" stroke="${INK}" stroke-width=".9"/>`);
   for (const o of gaps) { const x = [X(o.from[0]), X(o.to[0])].sort((a, b) => a - b); svg.push(`<rect data-opening="1" x="${n2(x[0])}" y="${n2(Y(o.to[1]))}" width="${n2(x[1] - x[0])}" height="${n2((o.to[1] - o.from[1]) * k)}" fill="none" stroke="${HOLD}" stroke-width="1.2" stroke-dasharray="7 4"/>`); }
   const visible = ({b}, n) => { // the middle of the piece, if nothing nearer covers it
     const h = (b.min[eye.h] + b.max[eye.h]) / 2, v = (b.min[eye.v] + b.max[eye.v]) / 2;
@@ -69,13 +71,15 @@ function drawView(assembly, view, marks, k) {
     const seen = boxes.map((x, n) => ({...x, n})).filter(x => row.ids.includes(x.m.id) && visible(x, x.n));
     if (!seen.length) continue;
     const span = x => [(x.b.max[eye.h] - x.b.min[eye.h]) * k, (x.b.max[eye.v] - x.b.min[eye.v]) * k], center = x => [X((x.b.min[eye.h] + x.b.max[eye.h]) / 2), Y((x.b.min[eye.v] + x.b.max[eye.v]) / 2)];
-    const middle = x => { if (!x.m.outline || others(x.m.along).some(i => i !== eye.h && i !== eye.v)) return center(x); const c = [], q = heart(x.m); others(x.m.along).forEach((i, n) => { c[i] = q[n]; }); return [X(c[eye.h]), Y(c[eye.v])]; };
+    const shaped = x => x.m.outline && !others(x.m.along).some(i => i !== eye.h && i !== eye.v), tight = x => shaped(x) && heart(x.m).room * 2 * k < 12;
+    const middle = x => { if (!shaped(x)) return center(x); const c = [], q = heart(x.m); others(x.m.along).forEach((i, n) => { c[i] = q[n]; }); return [X(c[eye.h]), Y(c[eye.v])]; };
     const best = seen.sort((a, b) => Math.min(...span(b)) - Math.min(...span(a)))[0], [cx, cy] = middle(best), room = row.mark.length * 9 + 8;
-    if (span(best)[0] >= room + 2 && span(best)[1] >= 17 && !labels.some(l => cx - room / 2 < l.x + l.w && l.x < cx + room / 2 && cy - 9 < l.y + l.h && l.y < cy + 9)) {
+    if (!tight(best) && span(best)[0] >= room + 2 && span(best)[1] >= 17 && !labels.some(l => cx - room / 2 < l.x + l.w && l.x < cx + room / 2 && cy - 9 < l.y + l.h && l.y < cy + 9)) {
       svg.push(words(cx, cy + 5, row.mark, {size: 14, weight: 700, anchor: 'middle'})); put(cx - room / 2, cy - 8, room, 16, row.mark);
     } else { // point at the end nearest the row, just inside the piece
       const [x, n] = seen.map(o => [o, Y(o.b.max[eye.v])]).sort((p, q) => p[1] - q[1] || center(p[0])[0] - center(q[0])[0]).find(([o]) => Math.max(...span(o)) >= Math.max(...span(best)) * .5);
-      lifted.push({row, x: center(x)[0], y: n + Math.min(span(x)[1] / 2, 12)});
+      const [mx, my] = middle(x);
+      lifted.push(tight(x) ? {row, x: mx, y: my} : {row, x: center(x)[0], y: n + Math.min(span(x)[1] / 2, 12)});
     }
   }
   let up = 0, down = tall, left = 0, right = w;
@@ -168,6 +172,7 @@ export function assemblySheets(assembly) {
   const names = Object.fromEntries(assembly.members.map(m => [m.role, m.roleName ?? m.role.replaceAll('_', ' ')]));
   const para = (lead, text, more = {}) => wrap(text, Math.floor((col.w - 26) / 5.7)).map((row, i) => ({cells: [...(i ? [] : [cell(0, lead, {weight: 700, ...more})]), cell(26, row, more)], last: false}));
   block2('FASTENING', assembly.joints.flatMap(j => para('•', `${names[j.between[0]]} to ${names[j.between[1]]}: ${(/^\d+$/.test(j.count ?? '') ? `${j.count} ${j.fastener}` : [j.fastener, j.count].filter(Boolean).join(', '))}${j.spacing ? `, ${j.spacing}` : ''}${j.note ? `. ${j.note}` : ''}`)));
+  block2('ON OSE’S MATERIALS LIST', (assembly.materials ?? []).flatMap(m => para('•', m.text)));
   block2('BUILD ORDER', assembly.steps.flatMap((s, i) => para(`${i + 1}.`, s.text)));
   block2('NOTES', assembly.notes.flatMap(n => para('•', n)));
   block2('OPEN QUESTIONS', assembly.questions.flatMap((q, i) => para(`${i + 1}.`, q.ask, {fill: HOLD})));

@@ -1,5 +1,6 @@
 // Sill plates, top plates, mid band, rim joist, garage ledger, door sill support and blocking. See docs/assembly-format.md.
 import {showLength} from '../part-sheet.js';
+import {ASK, LISTED} from '../house-questions.js';
 export const KEY = 'sill-plates-and-connectors';
 const inches = v => showLength(v, 'in');
 const T = 1.5; // actual thickness of 2x lumber
@@ -76,7 +77,7 @@ const TOP = '1st - top plate', BAND = 'middle - exterior sheathing', INT = 'int 
 
 export const MODULES = {
   'ICHL-241': {
-    name: 'Sill Plate', sheet: 'layout', house: {objects: SILL, origin: [0, 0, 0]},
+    name: 'Sill Plate', materials: [LISTED.treated, LISTED.gasket], sheet: 'layout', house: {objects: SILL, origin: [0, 0, 0]},
     parameters: sillParameters,
     build(p) {
       const walls = sill(p);
@@ -90,8 +91,8 @@ export const MODULES = {
           {text: 'Ramset the sill plate to the slab.', quote: 'q-de509148'},
         ],
         questions: [
-          {ask: 'Which Ramset nail and load hold the sill plate to the slab, how far apart, and how far from each board end and door opening?', why: 'This holds the house to the slab.'},
-          {between: ['plate', 'plate'], ask: 'Which nail is used for the 12 at each sill plate joint?', why: 'The count is set but not the nail.'},
+          {...ASK.ramset},
+          {between: [['rim', 'slot'], ['rim', 'mid']], ...ASK.nails},
         ],
       };
     },
@@ -118,7 +119,7 @@ export const MODULES = {
           `Left and right walls: modules 1 to ${side}, numbered from the front. The garage door is in module 3 of the right wall.`,
           'Front and back modules run to the corners. Side modules fit between them.',
         ],
-        questions: [{ask: 'Does the outside edge of the sill plate line up with the edge of the concrete, or with the outside face of the 2″ foundation insulation?', why: 'Every mark is measured from that line.'}],
+        questions: [{ask: 'Does the outside edge of the sill plate line up with the edge of the concrete, or with the outside face of the slab edge insulation?', why: 'Every mark on the sill plate is measured from that line.', options: ['Edge of the concrete', 'Outside face of the insulation']}],
       };
     },
   },
@@ -145,7 +146,7 @@ export const MODULES = {
           {text: 'Screw it down every 12″ with screws 3″ or longer, alternating the angle. Use 12 at each joint and 3 at each corner.', quote: 'q-b8f050d1'},
         ],
         notes: ['Cut and fasten the second floor top plate the same way.'],
-        questions: [{ask: 'Which screw, 3″ or longer, holds the top plate: what type and diameter?', why: 'This ties the tops of the walls together.'}],
+        questions: [{ask: 'Are the top plates held down with the 3-1/8″ construction screws on the materials list?', why: 'They tie the tops of the walls together.', options: ['Yes', 'No, a different screw (say which)']}],
       };
     },
   },
@@ -190,10 +191,9 @@ export const MODULES = {
         ],
         notes: ['The bottom edge of the band is 96-1/2″ above the slab all round.'],
         questions: [
-          {between: ['long', 'long'], ask: 'On the rim joist, is the mid band nailed once every 6″ at sheet edges and 12″ elsewhere, or in a double row every 6″, and with which nail?', why: 'The band ties the two floors together.'},
-          {between: ['left', 'left'], ask: 'Where two end wall sheets meet, what is behind the joint to nail into?', why: 'Both sheet edges need nails.'},
-          {between: ['right', 'right'], ask: 'Which nails and spacing go round the door notch on the right wall?', why: 'The sheet is weakest there.'},
-          {ask: 'Which 6′ of the band stays off until the wall modules are up?', why: 'It decides which sheet to hold back.'},
+          {between: [['long', 'long'], ['right', 'right']], ...ASK.osb},
+          {between: ['left', 'left'], ask: 'Where two sheets of the mid band meet on an end wall, what is behind the joint to nail into?', why: 'Both sheet edges need nails.'},
+          {ask: 'Which 6′ of the mid band stays off until the wall modules are up?', why: 'It decides which sheet to hold back.'},
         ],
       };
     },
@@ -232,7 +232,7 @@ export const MODULES = {
           'The front end of the bathroom end wall is 103-1/2″ from the outside edge of the front sill plate.',
           'The near face of the stair wall plate is 37″ behind that point. Its left end is 185-3/4″ from the left ends of the other two.',
         ],
-        questions: [{between: ['plate', 'plate'], ask: 'Which Ramset nail and load go in the interior plates, how far apart, and how far from each plate end and door opening?', why: 'The walls stand on these plates, and pipes and wires may be in the slab.'}],
+        questions: [{between: ['plate', 'plate'], ...ASK.ramset}],
       };
     },
   },
@@ -279,17 +279,16 @@ export const MODULES = {
           'Figures above the plan are running spaces to the left edge of each block, for the first two bays and the last one.',
         ],
         questions: [
-          {between: ['rim', 'slot'], ask: 'Which nails hold each slot block to the rim joist, and how many?', why: 'The blocks locate the joists.'},
-          {between: ['rim', 'mid'], ask: 'Which nails hold each mid block to the rim joist, and how many?', why: 'The ceiling edge is fixed to these.'},
-          {between: ['rim', 'rim'], ask: 'What joins two rim joist boards where they meet end to end?', why: 'The rim is longer than one board.'},
-          {ask: 'Are the slot blocks cut from 2x12 (11-1/4″ tall) or are they 9-1/4″ tall?', why: 'The written instruction says 2x12; the drawing is 9-1/4″.'},
+          {between: [['rim', 'slot'], ['rim', 'mid']], ...ASK.nails},
+          {between: ['rim', 'rim'], ...ASK.rim},
+          {ask: 'The blocks that make the joist slots on the rim joist: are they 2x12, 11-1/4″ tall, as the instruction says, or 9-1/4″ tall, as drawn?', why: 'They are cut in a batch before the rim goes up.', options: ['11-1/4″, from 2x12', '9-1/4″, as drawn']},
         ],
       };
     },
   },
 
   'ICHL-277': {
-    name: 'Garage Roof Ledger', sheet: 'layout',
+    name: 'Garage Roof Ledger', materials: [LISTED.sdws, LISTED.hangers, LISTED.joistNails], sheet: 'layout',
     house: {objects: GARAGE, origin: [528.5, -42.5, 104.5], only: s => !s.fill && s.at[0] < 600},
     parameters: {length: param('Ledger length', 229, 192, 240, GARAGE)},
     build({length}) {
@@ -304,9 +303,8 @@ export const MODULES = {
         steps: [{text: 'Hang the garage roof from the ledger on the house wall.', quote: 'q-cbccf2be'}],
         notes: ['The bottom of the ledger is 104-1/2″ above the slab.', 'The front corner of the house is 42-1/2″ from the front end of the ledger.'],
         questions: [
-          {ask: 'Which screws or bolts hold the ledger to the house, how many, and into what framing?', why: 'The ledger carries half the garage roof and deck.'},
-          {ask: 'Which joist hanger takes each sloped 2x12 garage joist on the ledger, and which nails fill it?', why: 'The hangers carry the deck.'},
-          {ask: 'The front 42-1/2″ of the ledger stands past the front of the house. What holds that end?', why: 'There is no house wall behind it.'},
+          {ask: 'How many 5″ Simpson SDWS22500DB screws hold the garage roof ledger to the house, how far apart, and into what framing? What holds the front 42-1/2″, which stands past the front of the house?', why: 'The ledger carries half the garage roof and deck.'},
+          {...ASK.hangers},
         ],
       };
     },
@@ -328,8 +326,7 @@ export const MODULES = {
         steps: [{text: 'Put in the sill support for the front double door.', quote: 'q-8396355b'}],
         notes: ['The boards go just outside the wall line, under the front door, with their top edges level with the top of the slab.', 'Center them on the door opening. They pass it by about 1-7/8″ each side.'],
         questions: [
-          {between: ['board', 'board'], ask: 'What fastens the two 2x6 boards to each other and to the foundation, and how many?', why: 'People and the door bear on them.'},
-          {ask: 'Must these boards be pressure-treated?', why: 'They sit outside, against concrete and insulation.'},
+          {between: ['board', 'board'], ask: 'Under the front door sill, what fastens the two 2x6 support boards to each other and to the foundation, how many, and are they treated?', why: 'People and the door bear on them, and they sit against concrete.'},
         ],
       };
     },
@@ -354,7 +351,7 @@ export const MODULES = {
           `The board is centered where the bathroom end wall meets the back wall: ${inches(wall)} from the left edge of the module.`,
           'Heights are from the bottom of the wall module. Lay the board flat, flush with the inside face of the studs.',
         ],
-        questions: [{ask: 'Which nails hold a nailing board in the wall module, and how many at each end?', why: 'The interior wall is fixed to it.'}],
+        questions: [{...ASK.nails}],
       };
     },
   },
@@ -362,34 +359,26 @@ export const MODULES = {
 
 export const HELD = {
   'ICHL-246': {name: 'Foundation Anchors', questions: [
-    {ask: 'Which mudsill anchor goes in this slab, and how far into the concrete is it set?', why: 'It is placed during the pour and cannot be moved.'},
-    {ask: 'How many anchors go round the house, how far apart, and how far from each corner and door opening?', why: 'They hold the house down in wind.'},
-    {ask: 'Do the anchors replace the Ramset nails on the sill plate, or go in as well?', why: 'It decides what is set before the pour.'},
+    {...ASK.anchors},
   ]},
   'ICHL-251': {name: 'Sill Plate Gasket', questions: [
-    {ask: 'Which foam sill gasket is bought, and what width?', why: 'It must cover a 2x6 plate.'},
-    {ask: 'Is the gasket fixed to the underside of the sill plate, or glued to the slab first?', why: 'It changes the order of work.'},
-    {ask: 'Does the gasket also go under the 2x4 interior wall plates?', why: 'It changes how much to buy.'},
+    {ask: 'Is the 5-1/2″ sill gasket fixed to the underside of the sill plate, or glued to the slab first, and does it also go under the 2x4 interior wall plates?', why: 'It changes the order of work and how much to buy.'},
   ]},
   'ICHL-258': {name: 'OSB-to-Sill Fastening', questions: [
-    {ask: 'Is the outside OSB nailed to the sill plate with one row every 6″ or a double row every 6″?', why: 'This ties the walls to the sill plate.'},
-    {ask: 'Which nail is used, and how far up from the bottom edge of the sheet?', why: 'The sill plate is only 1-1/2″ thick.'},
+    {...ASK.osb},
+    {ask: 'How far up from the bottom edge of the wall OSB do the nails into the sill plate go?', why: 'The sill plate is only 1-1/2″ thick.'},
   ]},
   'ICHL-264': {name: 'Plywood Clips', questions: [
-    {ask: 'Which size plywood clip is bought for the 3/4″ OSB floor?', why: 'The clip sets the gap between sheets.'},
-    {ask: 'How many clips go on each sheet edge between two joists?', why: 'It sets how many to buy.'},
-    {ask: 'Do the roof and deck sheets get clips too?', why: 'It changes where clips are fitted.'},
+    {...ASK.clips},
   ]},
   'ICHL-265': {name: 'Joist Squeak Gasket', questions: [
-    {ask: 'Is the squeak gasket the same foam as the sill gasket, stapled along the top of each joist?', why: 'It decides what to buy.'},
-    {ask: 'Which floors get it: first floor ceiling joists only, or the roof and garage deck as well?', why: 'It sets the length to buy.'},
+    {ask: 'Is the joist squeak gasket the same foam as the sill gasket, stapled along the top of each joist with 3/8″ staples? Does it go on the first floor ceiling joists only, or on the roof and garage deck too?', why: 'It decides what to buy and how much.'},
   ]},
   'ICHL-266': {name: 'Hurricane Ties', questions: [
-    {ask: 'Which hurricane tie joins each floor and roof joist to the top plate, and how many nails fill it?', why: 'It holds the floor and roof down in wind.'},
-    {ask: 'Does every joist get a tie at both ends, and on which face of the joist?', why: 'The ties must go on before the joist spaces are closed.'},
+    {...ASK.ties},
   ]},
   'ICHL-295': {name: 'Garage Door Mounting Blocking', questions: [
-    {ask: 'Is the blocking only a flat 2x6 frame round the garage door opening, and what size is that opening?', why: 'The door hardware needs a flat solid face.'},
-    {ask: 'Does the opener or spring bracket need any other block, and at what height?', why: 'It cannot be added after the wall is closed.'},
+    {...ASK.garageDoor},
+    {...ASK.garageFrame},
   ]},
 };

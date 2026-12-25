@@ -44,6 +44,8 @@ questions: [{between: ['joist', 'rim'], ask: 'Which joist hanger, and how many n
 
 - `quote` is an id in `library/ichl/house/quotes.json`. Only `python3 scripts/house_quotes.py add "exact words"` puts one there, after finding the words in OSE's captured pages and decks. `search` looks through them.
 - Every two roles that touch need a joint or a question. A joint needs a fastener and a count or spacing, or a question that asks for the rest.
+- `also: 'q-…'` on a joint is a second quote, when the fastener and its spacing come from different lines.
+- Bought items on OSE's materials list go in the module's `materials: [LISTED.hangers]`, from `web/js/house-questions.js`. A question that waits on one answer for the whole house comes from `ASK` in the same file: `{between: ['rim', 'rim'], ...ASK.rim}`.
 - One question may cover several joints: `between: [['trim', 'frame'], ['trim', 'block']]`.
 - A sheet with a question prints "Do not build" and is not issued. Never fill in a size, fastener, count or spacing to close a question. OSE's builders answer it.
 
@@ -57,6 +59,7 @@ views: [{view: 'top', roles: ['joist', 'rim'], title: 'PLAN', page: 1, zoom: 1, 
 
 ## Bought parts and openings
 
+- `holes: [[[u, v], …]]` next to `outline` cuts openings, such as a window, out of a sheet.
 - `bought: true` on a member lists it under "Buy. Do not cut" instead of the cut list. How bought parts join still needs a joint or a question.
 - `unit: 'door'` on several members says they arrive fixed together, so they need no joint between them. Use it only when OSE says so.
 - `openings: [{from: [x, z], to: [x, z]}]` on a view draws a framed opening as a dashed outline, in the two axes that view shows.

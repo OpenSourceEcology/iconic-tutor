@@ -1,4 +1,5 @@
 // Doors and glazing: bought units set into framed openings. See docs/assembly-format.md.
+import {ASK, LISTED} from '../house-questions.js';
 export const KEY = 'doors-and-glazing';
 
 const inches = v => { const n = Math.round(v * 16), whole = Math.floor(n / 16); let top = n % 16, bottom = 16; while (top && !(top % 2)) { top /= 2; bottom /= 2; } return top ? `${whole ? `${whole}-` : ''}${top}/${bottom}` : `${whole}`; };
@@ -16,7 +17,7 @@ function frontView({left, width, gap, height, openingHeight, casingWidth, title,
 }
 
 const exterior = {
-  name: 'Exterior Doors', sheet: 'install',
+  name: 'Exterior Doors', materials: [LISTED.vycor, LISTED.sillPan, LISTED.corners], sheet: 'install',
   house: {objects: 'ext door 72 - front', origin: [226.875, -1.5, 0]},
   parameters: {
     opening_width: {label: 'Rough opening width', value: 72.25, min: 38.25, max: 72.25, source: {model: '1st - wall - double door'}},
@@ -83,16 +84,12 @@ const exterior = {
       step('Fit the drip cap and caulk around the door.', 'q-bdbd0982'),
     ];
     const questions = [
-      {ask: 'What screws fasten the door frame to the framing, how many, and where?', why: 'They carry the door.'},
-      {between: ['unit', 'unit'], ask: 'Does the door come with its frame and trim fixed on?', why: 'It decides what is nailed on site.'},
-      {ask: 'Does this door open in or out, and which side is it hinged on?', why: 'The door is ordered by its swing.'},
+      {between: ['unit', 'unit'], ask: 'Which screws fasten an exterior door frame to the framing, how many and where, and do the doors come with frame and trim fixed on?', why: 'They carry the door, and it decides what is nailed on site.'},
+      {ask: 'Which way do the front French door, the deck door and the door to the garage open, and which side is each hinged on?', why: 'The doors are ordered by their swing.'},
       ...(double ? [
-        {ask: 'What holds up the front door sill, and is it fitted before the door goes in?', why: 'The door is heavy.'},
-        {ask: 'Which hinge is shimmed first: top left on the fixed door, or top right?', why: 'It sets how the frame is squared.'},
-        {ask: 'What goes up the sides of the French door, Future Flash or Vycor?', why: 'It keeps water out of the wall.'},
+        {ask: 'On the front French door, one note shims the top right hinge first, and another the top left one, looking from inside, on the fixed door. Are these the same hinge?', why: 'It sets how the frame is squared.', options: ['Yes, the same hinge', 'No (say which is first)']},
       ] : [
-        {ask: 'Where is the 36 in. door shimmed?', why: 'It keeps the door from binding.'},
-        {ask: 'For the 36 in. deck door flashing, what is the 5-1/4 in. (4-1/2 + 3/4) measured from?', why: 'A short sill pan leaks.'},
+        {ask: 'Where is the 36″ deck door shimmed, and what is the 5-1/4″ (4-1/2 + 3/4) in its flashing note measured from?', why: 'It keeps the door from binding, and a short sill pan leaks.'},
         {ask: 'Is the door from the house to the garage flashed like the deck door, or not at all?', why: 'It opens into the garage.'},
       ]),
     ];
@@ -132,10 +129,9 @@ const interior = {
       joints: [],
       steps: [step('Install the doors before painting and mask the hinges. Fit the knobs later.', 'q-3166ce96')],
       questions: [
-        {between: ['unit', 'unit'], ask: 'Do the 32 in. split-jamb doors come with jambs and trim fixed on?', why: 'It decides what is assembled on site.'},
-        {ask: 'Which side is each interior door hinged on, and which room does it open into?', why: 'The doors are ordered by their swing.'},
-        {ask: 'What rough opening height do we frame for the interior doors? The unit is 82-1/2 in. tall.', why: 'The framed height on the drawings leaves no room above the door.'},
-        {ask: 'Where do the shims go, and what nails or screws hold the jamb to the framing?', why: 'They hold the door plumb.'},
+        {between: ['unit', 'unit'], ask: 'Do the interior doors come with jambs and trim fixed on, where do the shims go, and what nails or screws hold the jamb?', why: 'It decides what is assembled on site and holds the door plumb.'},
+        {ask: 'A materials list has two 36″ bedroom doors, left inswing, and a 30″ bathroom door, right inswing. The house model draws five 32″ doors. Which sizes and swings are right, room by room?', why: 'The doors are ordered by size and swing.'},
+        {ask: 'The build notes give an 84″ rough opening for interior doors, but the framed height in the house model leaves no room above the 82-1/2″ door unit. Frame them at 84″?', why: 'The openings are framed long before the doors arrive.', options: ['Yes, 84″', 'No (say what height)']},
       ],
       notes: [
         `Unit ${inches(width)} x ${inches(p.height)} in. in a ${inches(p.opening_width)} in. wide rough opening.`,
@@ -175,8 +171,7 @@ const bifold = {
         step('Mount the knob in the center of the guide door, about 36 in. off the floor.', 'q-192fa618'),
       ],
       questions: [
-        {ask: 'Is the laundry bi-fold opening 30 in. or 36 in. wide?', why: 'The door is bought to the opening.'},
-        {ask: 'What is the finished opening height, and what board at the head carries the track?', why: 'The track must reach solid wood.'},
+        {ask: 'The build notes give the bi-fold door a finished opening 36″ wide and 80-3/4″ high; the house model draws the laundry one 30″ wide. Which width is right, and what board at the top carries the track?', why: 'The door is bought to the opening, and the track must reach solid wood.'},
       ],
       notes: [`Door ${inches(width)} x ${inches(p.height)} in. in a ${inches(p.opening_width)} in. wide finished opening.`, `Gap: ${inches(p.side_gap)} in. each side.`],
     };
@@ -185,30 +180,26 @@ const bifold = {
 
 export const MODULES = {'ICHL-081': exterior, 'ICHL-177': interior, 'ICHL-179': bifold};
 
-const same = (name, other) => ({name, questions: [{ask: `Is this the same job as ${other}, or a second one? If second, what is different?`, why: 'Two modules have the same name.'}]});
+const same = (name, held, other) => ({name, questions: [{ask: `The module list has ${name} twice, as ${held} and ${other}. Are they the same job?`, why: 'Two modules have the same name.', options: ['Yes, the same job', 'No (say what is different)']}]});
 
 export const HELD = {
-  'ICHL-171': same('Interior Doors', 'ICHL-177'),
-  'ICHL-178': same('Exterior Doors', 'ICHL-081'),
+  'ICHL-171': same('Interior Doors', 'ICHL-171', 'ICHL-177'),
+  'ICHL-178': same('Exterior Doors', 'ICHL-178', 'ICHL-081'),
   'ICHL-176': {name: 'Garage Door', questions: [
-    {ask: 'What width and height garage door do we buy for the 193-1/2 x 84-3/4 in. framed opening?', why: 'The door and tracks are bought to size.'},
-    {ask: 'What frames the door for the hardware: 2x6, or 1x8 trim cut to 6-3/4 in.?', why: 'The tracks need a flat face to mount on.'},
-    {ask: 'Are the springs tensioned with the door up or down?', why: 'A wrong setting can injure.'},
+    {...ASK.garageDoor},
+    {...ASK.garageFrame},
+    {ask: 'Is the garage door up or down while the spring cables are tensioned? OSE’s own note says the manual does not say.', why: 'A wrong setting can injure.', options: ['Up', 'Down']},
   ]},
   'ICHL-207': {name: 'Garage Door Upper Rail', questions: [
-    {ask: 'How long are the horizontal tracks, and how high above the floor do they hang?', why: 'They set where the hangers go.'},
-    {ask: 'What holds the track hangers to the ceiling framing?', why: 'The door weighs about 200 lb.'},
+    {ask: 'How long are the garage door’s horizontal tracks, how high above the floor do they hang, and what fixes the track hanger kit to the ceiling framing?', why: 'They hold the door, about 200 lb, overhead.'},
   ]},
   'ICHL-208': {name: 'Garage Door Opener', questions: [
-    {ask: 'Is the opener the Genie 1 hp belt model 7055-TPV on every house?', why: 'Its rail length and brackets set the layout.'},
-    {ask: 'How long is the opener rail, and how high above the floor is the header bracket?', why: 'They place the powerhead and its outlet.'},
+    {ask: 'Is the garage door opener the chain drive on the materials list or the Genie 1 hp belt model 7055-TPV in the build slides? How long is its rail, and how high above the floor is the header bracket?', why: 'They place the opener and its outlet.'},
   ]},
   'ICHL-195': {name: 'Door Knobs', questions: [
-    {ask: 'What bore size, backset and knob height do the swing doors use?', why: 'The holes cannot be moved once drilled.'},
-    {ask: 'Which lock goes on each outside door?', why: 'It is bought with the door.'},
+    {ask: 'The materials list has 2 knob and deadbolt sets, 1 plain knob and 5 privacy knobs. Which door gets which, and what bore size, backset and knob height do they use?', why: 'The holes cannot be moved once drilled.'},
   ]},
   'ICHL-238': {name: 'Glazing', questions: [
-    {ask: 'Where on the house is glazing installed, and in what material: marine vinyl, acrylic or polycarbonate?', why: 'Nothing can be cut without it.'},
-    {ask: 'What size is each pane, and what holds and seals it?', why: 'It keeps weather out.'},
+    {ask: 'Where on the house does the Glazing module go, in what material (marine vinyl, acrylic or polycarbonate), what size is each pane, and what holds and seals it?', why: 'Nothing can be cut without it.'},
   ]},
 };

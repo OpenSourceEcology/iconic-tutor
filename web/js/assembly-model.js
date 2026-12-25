@@ -22,7 +22,14 @@ export function makeAssembly(family, id, overrides = {}) {
   for (const name of Object.keys(overrides)) if (!(name in module.parameters)) throw new Error(`${id} has no parameter ${name}.`);
   const made = module.build(values);
   return {schema: 'ose.assembly/1', id, name: module.name, sheet: module.sheet, family: family.KEY, units: 'in', values, parameters: module.parameters,
-    members: made.members, views: made.views, joints: made.joints ?? module.joints ?? [], steps: made.steps ?? module.steps ?? [], questions: made.questions ?? module.questions ?? [], notes: made.notes ?? module.notes ?? []};
+    members: made.members, views: made.views, joints: made.joints ?? module.joints ?? [], steps: made.steps ?? module.steps ?? [], questions: once(made.questions ?? module.questions ?? []), materials: made.materials ?? module.materials ?? [], notes: made.notes ?? module.notes ?? []};
+}
+
+// The same question on several joints is one question.
+function once(list) {
+  const pairs = q => !q.between ? [] : Array.isArray(q.between[0]) ? q.between : [q.between], found = new Map();
+  for (const q of list) { const seen = found.get(q.ask), all = [...(seen ? pairs(seen) : []), ...pairs(q)]; found.set(q.ask, {...(seen ?? q), ...(all.length ? {between: all} : {})}); }
+  return [...found.values()];
 }
 
 const GAP = 1 / 16; // pieces drawn this close are touching
@@ -47,7 +54,7 @@ function inside(m, box, p, t) {
   if (!m.outline) return true;
   const [a, b] = others(m.along), [u, v] = [p[a], p[b]];
   let odd = false;
-  for (let i = 0, pts = m.outline; i < pts.length; i++) {
+  for (const pts of [m.outline, ...(m.holes ?? [])]) for (let i = 0; i < pts.length; i++) {
     const [x1, y1] = pts[i], [x2, y2] = pts[(i + 1) % pts.length], l = Math.hypot(x2 - x1, y2 - y1), k = l && Math.max(0, Math.min(1, ((u - x1) * (x2 - x1) + (v - y1) * (y2 - y1)) / l ** 2));
     if (Math.hypot(x1 + k * (x2 - x1) - u, y1 + k * (y2 - y1) - v) < t) return false;
     if (y1 > v !== y2 > v && u < (x2 - x1) * (v - y1) / (y2 - y1) + x1) odd = !odd;
@@ -60,9 +67,15 @@ export function heart(m) {
   if (hearts.has(m)) return hearts.get(m);
   const box = bounds(m), [a, b] = others(m.along), mid = [a, b].map(i => (box.min[i] + box.max[i]) / 2), at = ([u, v]) => { const p = [0, 1, 2].map(i => (box.min[i] + box.max[i]) / 2); p[a] = u; p[b] = v; return p; };
   const room = q => { let t = 0; for (let step = Math.max(box.max[a] - box.min[a], box.max[b] - box.min[b]) / 4, n = 0; n < 9; n++, step /= 2) if (inside({...m, thickness: 1e9}, {min: box.min.map((v, i) => i === AXIS[m.along] ? -1e9 : v), max: box.max.map((v, i) => i === AXIS[m.along] ? 1e9 : v)}, at(q), t + step)) t += step; return t; };
+  // No point has more room than half the narrow side, so a middle close to that is the answer.
+  const half = Math.min(box.max[a] - box.min[a], box.max[b] - box.min[b]) / 2, there = room(mid);
+  if (there > 0.02 && there >= half * .85) { hearts.set(m, Object.assign(mid, {room: there})); return mid; }
   const tries = [mid, ...[...Array(23 * 23)].map((_, n) => [box.min[a] + (n % 23 + 1) / 24 * (box.max[a] - box.min[a]), box.min[b] + (Math.floor(n / 23) + 1) / 24 * (box.max[b] - box.min[b])])].map(q => [q, room(q)]);
   const most = Math.max(...tries.map(t => t[1])), far = ([q]) => Math.hypot(q[0] - mid[0], q[1] - mid[1]);
-  hearts.set(m, tries.filter(t => t[1] >= most * .85).sort((p, q) => far(p) - far(q))[0][0]);
+  const longest = m.outline.map((p, i) => [p, m.outline[(i + 1) % m.outline.length]]).sort((p, q) => Math.hypot(q[1][0] - q[0][0], q[1][1] - q[0][1]) - Math.hypot(p[1][0] - p[0][0], p[1][1] - p[0][1]))[0];
+  // Sheet metal has no room inside: point at the middle of its longest side.
+  const best = most > 0.02 ? tries.filter(t => t[1] >= most * .85).sort((p, q) => far(p) - far(q))[0][0] : [0, 1].map(i => (longest[0][i] + longest[1][i]) / 2);
+  hearts.set(m, Object.assign(best, {room: most}));
   return hearts.get(m);
 }
 function sameSpace(a, b) { // boxes are compared exactly, shaped pieces at a grid of points in the space they might share
@@ -105,10 +118,12 @@ export function validateAssembly(assembly, quotes) {
   for (const j of assembly.joints) {
     if (!(j.between?.length === 2) || !j.between.every(r => roles.has(r))) out.push(`A joint names a role that is not here: ${j.between}.`);
     if (!j.fastener || !quotes[j.quote]) out.push(`The joint between ${j.between?.join(' and ')} needs a fastener and a quote.`);
+    if (j.also && !quotes[j.also]) out.push(`The joint between ${j.between?.join(' and ')} cites a second quote that is not kept.`);
     if (!j.count && !j.spacing && !assembly.questions.some(q => asked(q).includes(pair(j.between)))) out.push(`The joint between ${j.between?.join(' and ')} has no count or spacing, and no question asks for it.`);
   }
   for (const s of assembly.steps) if (!s.text || !quotes[s.quote]) out.push(`Step "${s.text}" needs a quote.`);
-  for (const q of assembly.questions) if (!q.ask || !q.why) out.push('A question needs ask and why.');
+  for (const m of assembly.materials ?? []) if (!m?.text || !quotes[m.quote]) out.push(`Material "${m?.text}" needs a quote.`);
+  for (const q of assembly.questions) if (!q.ask || !q.why) out.push(`A question needs ask and why: ${q.ask}`);
   for (const c of openContacts(assembly)) out.push(`${c.between[0]} touches ${c.between[1]} (${c.example.join(', ')}) and nothing says how they are fastened.`);
   if (!assembly.views?.length) out.push('It has no views.');
   return out;
@@ -118,9 +133,9 @@ export function validateAssembly(assembly, quotes) {
 export const issued = assembly => assembly.questions.length === 0;
 
 const near = (a, b, t = 0.02) => Math.abs(a - b) <= t;
-function flatShape(m) { // an outline moved to the origin, for comparing shapes
+function flatShape(m, pts = m.outline) { // an outline moved to the origin, for comparing shapes
   const u = Math.min(...m.outline.map(p => p[0])), v = Math.min(...m.outline.map(p => p[1]));
-  return m.outline.map(p => [p[0] - u, p[1] - v]);
+  return pts.map(p => [p[0] - u, p[1] - v]);
 }
 export function samePolygon(a, b, t = 0.05) { // the same corners in the same order, starting anywhere, either way round
   if (a.length !== b.length) return false;
@@ -134,7 +149,8 @@ export function sameOutline(a, b, t = 0.06) {
   return a.every(p => off(p, b) <= t) && b.every(p => off(p, a) <= t) && Math.abs(area(a) - area(b)) <= Math.min(t * size(a), area(a) * .08);
 }
 function alike(a, b) {
-  if (a.stock !== b.stock || !!a.outline !== !!b.outline) return false;
+  if (a.stock !== b.stock || !!a.outline !== !!b.outline || (a.holes?.length ?? 0) !== (b.holes?.length ?? 0)) return false;
+  if (a.holes?.length && (a.along !== b.along || !a.holes.every((h, i) => samePolygon(flatShape(a, h), flatShape(b, b.holes[i]))))) return false;
   const [x, y] = [a, b].map(m => sizeOf(m).sort((p, q) => q - p));
   return x.every((v, i) => near(v, y[i])) && (!a.outline || a.along === b.along && samePolygon(flatShape(a), flatShape(b)) || a.along !== b.along && samePolygon(flatShape(a), flatShape(b)));
 }
@@ -179,7 +195,7 @@ function sameSolid(s, parts, origin, tolerance) {
   const boxes = parts.map(m => ({m, ...bounds(m)})), move = p => p.map((v, i) => v - origin[i]);
   const low = [0, 1, 2].map(i => Math.min(...boxes.map(b => b.min[i])) + origin[i]), size = [0, 1, 2].map(i => Math.max(...boxes.map(b => b.max[i])) + origin[i] - low[i]);
   if (!low.every((v, i) => near(v, s.at[i], tolerance)) || !size.every((v, i) => near(v, s.size[i], tolerance))) return false;
-  const volume = parts.reduce((sum, m) => sum + (m.outline ? area(m.outline) * m.thickness : m.size[0] * m.size[1] * m.size[2]), 0), box = s.size[0] * s.size[1] * s.size[2];
+  const volume = parts.reduce((sum, m) => sum + (m.outline ? (area(m.outline) - (m.holes ?? []).reduce((all, hole) => all + area(hole), 0)) * m.thickness : m.size[0] * m.size[1] * m.size[2]), 0), box = s.size[0] * s.size[1] * s.size[2];
   if (Math.abs(volume / box - (s.fill ?? 1)) > 0.004 || s.fill && !s.outline && !s.sections) return false;
   return Object.entries(s.sections ?? {}).every(([axis, loops]) => {
     const i = NAMES.indexOf(axis), [a, b] = others(axis), steps = [...Array(37)].map((_, n) => (n + .4137) / 37);
