@@ -1,7 +1,7 @@
 // The printable sheets for an assembly: the first page is the drawing, the pages after it are the cut list,
 // fastening, build order and open questions. Colors and title block match the part sheet.
 import {esc, showLength} from './part-sheet.js';
-import {bounds, cutList, heart, issued, others} from './assembly-model.js';
+import {bounds, contacts, cutList, heart, issued, others} from './assembly-model.js';
 
 const PAGE = {w: 1100, h: 850, edge: 24, block: 62}, GREEN = '#0f8a57', INK = '#14110c', SOFT = '#6f6a60', RULE = '#d8d2c6', HOLD = '#b3261e';
 const SANS = `'Helvetica Neue',Arial,sans-serif`, MONO = `'SF Mono',Menlo,Consolas,monospace`, SIZE = 11, WIDE = SIZE * .61, ROW = 30;
@@ -174,7 +174,7 @@ export function assemblySheets(assembly) {
   // One line for each joint, or one line for a fastener that four or more joints share.
   const claims = new Map();
   for (const j of assembly.joints) { const how = `${/^\d+$/.test(j.count ?? '') ? `${j.count} ${j.fastener}` : [j.fastener, j.count].filter(Boolean).join(', ')}${j.spacing ? `, ${j.spacing}` : ''}${j.note ? `. ${j.note}` : ''}`; claims.set(how, [...(claims.get(how) ?? []), `${names[j.between[0]]} to ${names[j.between[1]]}`]); }
-  block2('FASTENING', [...claims].flatMap(([how, where]) => where.length > 3 ? para('•', claims.size === 1 && !assembly.questions.some(q => q.between) ? `every joint: ${how}` : `${how}: ${where.join('; ')}`) : where.flatMap(w => para('•', `${w}: ${how}`))));
+  block2('FASTENING', [...claims].flatMap(([how, where]) => where.length > 3 ? para('•', claims.size === 1 && contacts(assembly).every(c => assembly.joints.some(j => [...j.between].sort().join('|') === c.between.join('|'))) ? `every joint: ${how}` : `${how}: ${where.join('; ')}`) : where.flatMap(w => para('•', `${w}: ${how}`))));
   block2('ON OSE’S MATERIALS LIST', (assembly.materials ?? []).flatMap(m => para('•', m.text)));
   block2('BUILD ORDER', assembly.steps.flatMap((s, i) => para(`${i + 1}.`, s.text)));
   block2('NOTES', assembly.notes.flatMap(n => para('•', n)));
