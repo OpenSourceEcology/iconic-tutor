@@ -37,4 +37,6 @@ Questions go into one queue that OSE's founder answers. Each should be worth tha
 
 ## Answers OSE has already given
 
+Answers from the question queue are in `library/ichl/house/answers.json`. Cite one like a quote: `quote: 'ask-…'`.
+
 - The garage door opening is 14 ft wide (Marcin Jakubowski, in the question queue, December 2026). The house model shows a framed opening of 193-1/2 in.

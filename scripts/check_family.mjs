@@ -44,7 +44,7 @@ export const checkHeld = family => Object.entries(family.HELD ?? {}).flatMap(([i
   ...(row.questions ?? []).filter(q => !q.ask || !q.why).map(() => `${id}: a question needs ask and why.`)]);
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const [key, only] = process.argv.slice(2), family = await import(new URL(`web/js/families/${key}.js`, root)), quotes = read('library/ichl/house/quotes.json');
+  const [key, only] = process.argv.slice(2), family = await import(new URL(`web/js/families/${key}.js`, root)), quotes = {...read('library/ichl/house/quotes.json'), ...read('library/ichl/house/answers.json')};
   const out = new URL(`reports/modules/${key}/`, root); mkdirSync(out, {recursive: true});
   let failed = 0;
   for (const id of Object.keys(family.MODULES).filter(id => !only || id === only)) {

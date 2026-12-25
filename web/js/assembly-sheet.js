@@ -157,8 +157,9 @@ export function assemblySheets(assembly) {
   const col = {w: (area.w - 34) / 2}, blocks = [], cell = (x, text, more) => ({x, text: String(text), ...more});
   const block2 = (title, rows) => rows.length && blocks.push({title, rows});
   const row = m => ({cells: [cell(0, m.mark, {weight: 700}), cell(30, m.qty), cell(62, m.name), cell(270, m.stock, {fill: SOFT}), cell(col.w, `${m.cut.map(shopLength).join(' × ')}${m.shaped ? ', shaped' : ''}`, {anchor: 'end', font: MONO})]});
-  const cut = marks.filter(m => !m.bought), bought = marks.filter(m => m.bought), heads = last => ({cells: [cell(0, 'Mark', {fill: SOFT}), cell(30, 'Qty', {fill: SOFT}), cell(62, 'Piece', {fill: SOFT}), cell(270, 'Stock', {fill: SOFT}), cell(col.w, last, {fill: SOFT, anchor: 'end'})]});
+  const cut = marks.filter(m => !m.bought && !m.whole), whole = marks.filter(m => m.whole), bought = marks.filter(m => m.bought), heads = last => ({cells: [cell(0, 'Mark', {fill: SOFT}), cell(30, 'Qty', {fill: SOFT}), cell(62, 'Piece', {fill: SOFT}), cell(270, 'Stock', {fill: SOFT}), cell(col.w, last, {fill: SOFT, anchor: 'end'})]});
   if (cut.length) block2('CUT LIST', [heads('Cut to'), ...cut.map(row)]);
+  if (whole.length) block2('MADE AS ONE PIECE', [heads('Size'), ...whole.map(row)]);
   if (bought.length) block2('BUY. DO NOT CUT', [heads('Size'), ...bought.map(row)]);
   const names = Object.fromEntries(assembly.members.map(m => [m.role, m.roleName ?? m.role.replaceAll('_', ' ')]));
   const para = (lead, text, more = {}) => wrap(text, Math.floor((col.w - 26) / 5.7)).map((row, i) => ({cells: [...(i ? [] : [cell(0, lead, {weight: 700, ...more})]), cell(26, row, more)], last: false}));

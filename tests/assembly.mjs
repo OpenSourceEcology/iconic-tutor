@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync, readdirSync} from 'node:fs';
-import {bounds, compareToHouse, contacts, cutList, cutSize, issued, makeAssembly, openContacts, validateAssembly} from '../web/js/assembly-model.js';
+import {bounds, boardSize, compareToHouse, contacts, cutList, cutSize, issued, makeAssembly, openContacts, validateAssembly} from '../web/js/assembly-model.js';
 import {assemblySheets, sheetProblems, shopLength} from '../web/js/assembly-sheet.js';
 import {checkHeld, checkModule} from '../scripts/check_family.mjs';
 const read = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url)));
@@ -40,6 +40,16 @@ assert.deepEqual(bounds(taper), {min: [0, 0, 0], max: [1.5, 100, 5]});
 assert.ok(compareToHouse(make([taper]), slope).match);
 assert.ok(!compareToHouse(make([{...taper, outline: [[0, 0], [100, 0], [0, 5]]}]), slope).match, 'a taper the wrong way round');
 
+// A slab with a deep edge is one solid. Its blocks must add up to it, and a plain box or a wrong edge does not pass.
+const deep = 18, slab = (edge, thick) => [['body', [0, 0, deep - thick], [100, 80, thick]], ['left', [0, 0, 0], [edge, 80, deep - thick]], ['right', [100 - edge, 0, 0], [edge, 80, deep - thick]],
+  ['front', [edge, 0, 0], [100 - 2 * edge, edge, deep - thick]], ['back', [edge, 80 - edge, 0], [100 - 2 * edge, edge, deep - thick]]].map(([id, at, size]) => piece(id, 'slab', at, size, {whole: 'slab'}));
+const ring = (n, edge) => [[0, 0], [n, 0], [n, deep], [n - edge, deep], [n - edge, 4], [edge, 4], [edge, deep], [0, deep]].map(([u, v]) => [u, deep - v]);
+const poured = {size: [100, 80, deep], at: [0, 0, 0], fill: (100 * 80 * 4 + 14 * (100 * 80 - 76 * 56)) / (100 * 80 * deep), sections: {x: [ring(80, 12)], y: [ring(100, 12)], z: [[[0, 0], [100, 0], [100, 80], [0, 80]], [[12, 12], [88, 12], [88, 68], [12, 68]]]}};
+assert.ok(compareToHouse(make(slab(12, 4)), [poured]).match);
+assert.deepEqual(contacts(make(slab(12, 4))), []);
+for (const wrong of [slab(10, 4), slab(12, 5), [piece('box', 'slab', [0, 0, 0], [100, 80, deep])], [piece('box', 'slab', [0, 0, 0], [100, 80, deep], {whole: 'slab'})]]) assert.ok(!compareToHouse(make(wrong), [poured]).match);
+assert.ok(!compareToHouse(make([{...taper}]), [{size: [1.5, 100, 5], at: [0, 0, 0], fill: .5}]).match, 'a shape the model does not describe cannot be matched');
+
 assert.deepEqual(cutList(make([plate, stud, {...stud, id: 's2'}, {...stud, id: 's3', size: [1.5, 5.5, 80]}])).map(r => [r.mark, r.qty]), [['A', 1], ['B', 2], ['C', 1]]);
 assert.deepEqual([47.25, 48, 189, 528, 143.99].map(shopLength), ['47 1/4″', '4′-0″', '15′-9″', '44′-0″', '12′-0″']);
 assert.ok(sheetProblems([{labels: [{x: 100, y: 100, w: 50, h: 10, text: 'a'}, {x: 120, y: 105, w: 50, h: 10, text: 'b'}, {x: 1060, y: 100, w: 50, h: 10, text: 'c'}]}]).length === 2);
@@ -58,6 +68,10 @@ assert.equal(clash([0, 5, 30]), 0);
 // The cut list prints every size the stock does not already set.
 assert.deepEqual([cutSize('2x6', [96, 5.5, 1.5]), cutSize('2x10', [1.5, 4, 9.25]), cutSize('2x6', [1.5, 5, 60]), cutSize('3/4 OSB', [48, 96, .75])], [[96], [4], [5, 60], [48, 96]]);
 
+const slant = {id: 's', role: 's', name: 'Stringer', stock: '2x12', along: 'x', from: 0, thickness: 1.5, outline: [[0, 0], [9, -12], [105, 60], [96, 72]].map(p => p.map(v => v * .75))};
+assert.deepEqual(cutSize('2x12', boardSize(slant)).map(v => Math.round(v * 100) / 100), [90], 'a stringer is a length of 2x12');
+assert.deepEqual(boardSize(taper), [1.5, 100, 5]);
+
 // Bought parts are listed apart from the cut list, and only parts that arrive together skip the joint.
 const frameParts = [piece('left', 'unit', [0, 0, 0], [1, 4, 80], {bought: true}), piece('head', 'unit', [0, 0, 80], [30, 4, 1], {bought: true})];
 says(make(frameParts), 'nothing says how they are fastened');
@@ -71,7 +85,7 @@ assert.ok(Number(across('top')) < Number(across('bottom')));
 assert.ok(assemblySheets(make([plate], {views: [{view: 'front', openings: [{from: [-1, 0], to: [97, 10]}]}]}))[0].svg.includes('data-opening'));
 
 // Every family module: matches the house, holds at its limits, prints cleanly.
-const kept = read('library/ichl/house/quotes.json');
+const kept = {...read('library/ichl/house/quotes.json'), ...read('library/ichl/house/answers.json')};
 for (const file of readdirSync(new URL('../web/js/families/', import.meta.url)).filter(f => f.endsWith('.js'))) {
   const family = await import(`../web/js/families/${file}`);
   assert.equal(`${family.KEY}.js`, file);

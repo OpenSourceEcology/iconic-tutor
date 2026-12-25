@@ -5,7 +5,8 @@
 Writes library/ichl/house/sh4-members.json. Sizes and positions are inches, axis-aligned bounds in the model's
 own coordinates. "fill" appears on a solid that does not fill its bounds: a slope, notch, hole or cutout. Its
 bounds are then the space it takes up, not its cut size. If it is one flat outline of constant thickness, "outline"
-gives the corners in the two other axes and "along" the axis the thickness runs in.
+gives the corners in the two other axes and "along" the axis the thickness runs in. Any other shape with straight
+edges gets "sections": for each axis, the loops cut by a plane through the middle of its bounds.
 """
 from hashlib import sha256
 import json
@@ -36,12 +37,28 @@ def outline(solid):
                 continue
             if any(e.Curve.TypeId not in ("Part::GeomLine", "Part::GeomLineSegment") for e in face.Edges):
                 continue
+            f = face.BoundBox  # a web of a bent sheet has the right volume by chance; the outline has to span the whole piece
+            if any(abs(p - q) > 0.05 for k, (p, q) in enumerate(((f.XLength, b.XLength), (f.YLength, b.YLength), (f.ZLength, b.ZLength))) if k != i):
+                continue
             points = [inches([c for k, c in enumerate(v.Point) if k != i]) for v in face.OuterWire.OrderedVertexes]
             # Drop points in the middle of a straight run, left by joined pieces.
             keep = [p for n, p in enumerate(points) if abs((p[0] - points[n - 1][0]) * (points[(n + 1) % len(points)][1] - p[1])
                     - (p[1] - points[n - 1][1]) * (points[(n + 1) % len(points)][0] - p[0])) > 1e-2]
             return axis, keep
     return None
+
+
+def sections(solid):
+    """The straight-edged loops cut through the middle of a shape, square to each axis."""
+    b, found = solid.BoundBox, {}
+    for i, axis in enumerate("xyz"):
+        normal = FreeCAD.Vector(*(1 if k == i else 0 for k in range(3)))
+        middle = (b.XMin + b.XMax, b.YMin + b.YMax, b.ZMin + b.ZMax)[i] / 2
+        loops = solid.slice(normal, middle)
+        if not loops or any(e.Curve.TypeId not in ("Part::GeomLine", "Part::GeomLineSegment") for w in loops for e in w.Edges):
+            return None
+        found[axis] = [[inches([c for k, c in enumerate(v.Point) if k != i]) for v in w.OrderedVertexes] for w in loops]
+    return found
 
 
 def extract(path):
@@ -72,6 +89,8 @@ def extract(path):
                 row["fill"] = round(fill, 3)
                 if shape := outline(s):
                     row["along"], row["outline"] = shape
+                elif len(s.Faces) <= 60 and (cuts := sections(s)):
+                    row["sections"] = cuts
             solids.append(row)
         if solids:
             rows.append({"object": o.Name, "path": path_labels, "solids": solids})
