@@ -236,7 +236,7 @@ export const MODULES = {
           {text: 'Second floor: add J-channel on three sides, not the bottom, with 1-1/2″ screws into the treated lumber, toward the front of the J-channel, away from water.', quote: 'q-cb4bc32b'},
           {text: 'Second floor windows have only a flange: put their trim up before the siding, because the assembly carries the J-channel.', quote: 'q-5b3af40a'},
           {text: 'First floor windows have their own J-channel: put their trim up after the siding.', quote: 'q-6f3ad142'},
-          {text: 'First floor: fix the window box to the framing just above the bottom board with 4 deck screws and 4 framing nails, for a 200 lb load, and caulk the holes.', quote: 'q-30329053'},
+          {text: 'First floor: dry fit the trim and put the window box right above the bottom board. How it is fastened is on the Window Boxes sheet.', quote: 'q-978aceb1'},
         ],
         notes: [
           'The drawing and cut list are for one window on each floor.',
