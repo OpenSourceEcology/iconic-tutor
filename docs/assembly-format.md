@@ -44,6 +44,7 @@ questions: [{between: ['joist', 'rim'], ask: 'Which joist hanger, and how many n
 
 - `quote` is an id in `library/ichl/house/quotes.json`. Only `python3 scripts/house_quotes.py add "exact words"` puts one there, after finding the words in OSE's captured pages and decks. `search` looks through them.
 - Every two roles that touch need a joint or a question. A joint needs a fastener and a count or spacing, or a question that asks for the rest.
+- One question may cover several joints: `between: [['trim', 'frame'], ['trim', 'block']]`.
 - A sheet with a question prints "Do not build" and is not issued. Never fill in a size, fastener, count or spacing to close a question. OSE's builders answer it.
 
 ## Views

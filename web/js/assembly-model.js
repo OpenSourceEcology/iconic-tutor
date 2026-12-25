@@ -63,8 +63,9 @@ function sameSpace(a, b) { // boxes are compared exactly, shaped pieces at a gri
 }
 
 const pair = roles => [...roles].sort().join('|');
+const asked = q => !q.between ? [] : (Array.isArray(q.between[0]) ? q.between : [q.between]).map(pair); // one question may cover several joints
 export function openContacts(assembly) { // touching roles that no joint and no question covers
-  const covered = new Set([...assembly.joints, ...assembly.questions.filter(q => q.between)].map(row => pair(row.between)));
+  const covered = new Set([...assembly.joints.map(j => pair(j.between)), ...assembly.questions.flatMap(asked)]);
   return contacts(assembly).filter(c => !covered.has(pair(c.between)));
 }
 
@@ -92,7 +93,7 @@ export function validateAssembly(assembly, quotes) {
   for (const j of assembly.joints) {
     if (!(j.between?.length === 2) || !j.between.every(r => roles.has(r))) out.push(`A joint names a role that is not here: ${j.between}.`);
     if (!j.fastener || !quotes[j.quote]) out.push(`The joint between ${j.between?.join(' and ')} needs a fastener and a quote.`);
-    if (!j.count && !j.spacing && !assembly.questions.some(q => q.between && pair(q.between) === pair(j.between))) out.push(`The joint between ${j.between?.join(' and ')} has no count or spacing, and no question asks for it.`);
+    if (!j.count && !j.spacing && !assembly.questions.some(q => asked(q).includes(pair(j.between)))) out.push(`The joint between ${j.between?.join(' and ')} has no count or spacing, and no question asks for it.`);
   }
   for (const s of assembly.steps) if (!s.text || !quotes[s.quote]) out.push(`Step "${s.text}" needs a quote.`);
   for (const q of assembly.questions) if (!q.ask || !q.why) out.push('A question needs ask and why.');

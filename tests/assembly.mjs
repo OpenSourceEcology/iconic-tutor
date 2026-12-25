@@ -19,6 +19,7 @@ assert.equal(contacts(make([plate, piece('far', 'stud', [0, 0, 2], [1.5, 5.5, 90
 assert.equal(contacts(make([plate, piece('corner', 'stud', [96, 5.5, 0], [1.5, 5.5, 90])])).length, 0, 'an edge is not a face');
 says(make([plate, stud]), 'nothing says how they are fastened');
 assert.equal(openContacts(make([plate, stud], {questions: [{between: ['plate', 'stud'], ask: 'a', why: 'b'}]})).length, 0);
+assert.equal(openContacts(make([plate, stud], {questions: [{between: [['plate', 'plate'], ['stud', 'plate']], ask: 'a', why: 'b'}]})).length, 0, 'one question, several joints');
 says(make([plate, stud], {joints: [{...nailed, quote: 'made-up'}]}), 'needs a fastener and a quote');
 says(make([plate, stud], {joints: [{...nailed, count: undefined}]}), 'no count or spacing');
 says(make([plate, stud], {joints: [nailed], steps: [{text: 'Nail it.', quote: 'made-up'}]}), 'needs a quote');
