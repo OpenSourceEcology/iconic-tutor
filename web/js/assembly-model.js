@@ -176,6 +176,9 @@ export function boardSize(m) {
   return [m.thickness, ...(best[0] * best[1] < 0.8 * flat[0] * flat[1] ? best : flat)];
 }
 
+// Four square corners, at any slant: a plain board or sheet set on the roof slope.
+const rectangle = pts => pts.length === 4 && pts.every((p, i) => { const [a, b] = [pts[(i + 3) % 4], pts[(i + 1) % 4]].map(q => [q[0] - p[0], q[1] - p[1]]); return Math.abs(a[0] * b[0] + a[1] * b[1]) < .004 * Math.hypot(...a) * Math.hypot(...b); });
+
 // Pieces that are cut the same share a mark: [{mark, qty, name, stock, size: [thick, wide, long], shaped, ids}]
 export function cutList(assembly) {
   const groups = [];
@@ -184,7 +187,7 @@ export function cutList(assembly) {
     if (group) group.ids.push(m.id); else groups.push({first: m, name: m.name, stock: m.stock, ids: [m.id]});
   }
   const letters = n => (n >= 26 ? letters(Math.floor(n / 26) - 1) : '') + String.fromCharCode(65 + n % 26);
-  return groups.map((g, n) => ({mark: letters(n), qty: g.ids.length, name: g.name, stock: g.stock, size: sizeOf(g.first).sort((a, b) => a - b), cut: cutSize(g.stock, boardSize(g.first)), shaped: !!g.first.outline, bought: !!(g.first.unit || g.first.bought), whole: !!g.first.whole, ids: g.ids}));
+  return groups.map((g, n) => ({mark: letters(n), qty: g.ids.length, name: g.name, stock: g.stock, size: sizeOf(g.first).sort((a, b) => a - b), cut: cutSize(g.stock, boardSize(g.first)), shaped: !!g.first.outline && (!!g.first.holes?.length || !rectangle(g.first.outline)), area: !!g.first.area, bought: !!(g.first.unit || g.first.bought), whole: !!g.first.whole, ids: g.ids}));
 }
 
 // Compare with the solids OSE drew. solids come from library/ichl/house/sh4-members.json, origin is where this

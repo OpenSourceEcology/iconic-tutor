@@ -167,8 +167,8 @@ export function assemblySheets(assembly) {
   };
   const listed = (title, ms, last) => { if (!ms.length) return; const [at, rows] = table(ms); block2(title, [{cells: [cell(0, 'Mark', {fill: SOFT}), cell(30, 'Qty', {fill: SOFT}), cell(62, 'Piece', {fill: SOFT}), cell(at, 'Stock', {fill: SOFT}), cell(col.w, last, {fill: SOFT, anchor: 'end'})]}, ...rows]); };
   const block2 = (title, rows) => rows.length && blocks.push({title, rows});
-  const cut = marks.filter(m => !m.bought && !m.whole), whole = marks.filter(m => m.whole), bought = marks.filter(m => m.bought);
-  listed('CUT LIST', cut, 'Cut to'); listed('MADE AS ONE PIECE', whole, 'Size'); listed('BUY. DO NOT CUT', bought, 'Size');
+  const cut = marks.filter(m => !m.bought && !m.whole && !m.area), areas = marks.filter(m => m.area), whole = marks.filter(m => m.whole), bought = marks.filter(m => m.bought);
+  listed('CUT LIST', cut, 'Cut to'); listed('AREAS TO COVER', areas, 'Size'); listed('MADE AS ONE PIECE', whole, 'Size'); listed('BUY. DO NOT CUT', bought, 'Size');
   const names = Object.fromEntries(assembly.members.map(m => [m.role, m.roleName ?? m.role.replaceAll('_', ' ')]));
   const para = (lead, text, more = {}) => wrap(text, Math.floor((col.w - 26) / 5.7)).map((row, i) => ({cells: [...(i ? [] : [cell(0, lead, {weight: 700, ...more})]), cell(26, row, more)], last: false}));
   block2('FASTENING', assembly.joints.flatMap(j => para('•', `${names[j.between[0]]} to ${names[j.between[1]]}: ${(/^\d+$/.test(j.count ?? '') ? `${j.count} ${j.fastener}` : [j.fastener, j.count].filter(Boolean).join(', '))}${j.spacing ? `, ${j.spacing}` : ''}${j.note ? `. ${j.note}` : ''}`)));
