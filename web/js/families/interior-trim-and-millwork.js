@@ -67,9 +67,9 @@ const windowTrim = {
     return {
       members: [...down, ...up],
       views: [
-        {view: 'back', roles: roles('_up'), title: 'UPSTAIRS WINDOW TRIM, SEEN FROM INSIDE THE ROOM', page: 1, dims: [across,
+        {view: 'rear', roles: roles('_up'), title: 'UPSTAIRS WINDOW TRIM, SEEN FROM INSIDE THE ROOM', page: 1, dims: [across,
           {axis: 'z', at: [0, 2.25, 5.75, 4.25 + p.up_height, 7.75 + p.up_height, 10 + p.up_height].map(v => v + 127), side: 'left', group: false}]},
-        {view: 'back', roles: roles('_down'), title: 'DOWNSTAIRS WINDOW TRIM, SEEN FROM INSIDE THE ROOM', page: 2, dims: [across,
+        {view: 'rear', roles: roles('_down'), title: 'DOWNSTAIRS WINDOW TRIM, SEEN FROM INSIDE THE ROOM', page: 2, dims: [across,
           {axis: 'z', at: [0, 3.5, p.drop, p.drop + p.down_height, p.drop + p.down_height + 2.75, p.drop + p.down_height + 5], side: 'left', group: false}]},
       ],
       joints: ['_up', '_down'].flatMap(tag => [['jamb_side', 'jamb_flat'], ['jamb_side', 'casing'], ['jamb_flat', 'casing'], ['casing', 'casing'], ['casing', 'cap'], ['cap', 'cap'], ['jamb_flat', 'cap']]
@@ -392,9 +392,9 @@ const bathroom = {
     const views = [['', 'DOWNSTAIRS VANITY (49″)', p.width, 0, 1], ['2', 'UPSTAIRS VANITY (61″)', p.width_up, 1, 4]].flatMap(([tag, title, w, x, page]) => {
       const z = tag ? 122.625 : 0, xs = [...new Set(members.filter(m => m.role === `frame${tag}`).flatMap(m => [m.at[0], m.at[0] + m.size[0]]))].sort((a, b) => a - b);
       return [
-        {view: 'back', roles: [`frame${tag}`], title: `${title}: FRONT FRAME`, page, dims: [{axis: 'x', at: xs, side: 'below', group: false}, {axis: 'z', at: [z, z + 3.5, z + p.height - 3.5, z + p.height], side: 'left', group: false}]},
+        {view: 'rear', roles: [`frame${tag}`], title: `${title}: FRONT FRAME`, page, dims: [{axis: 'x', at: xs, side: 'below', group: false}, {axis: 'z', at: [z, z + 3.5, z + p.height - 3.5, z + p.height], side: 'left', group: false}]},
         {view: 'top', roles: ['side', 'bottom', 'cleat', 'runner', 'bracket'].map(r => r + tag), title: `${title}: BOX FROM ABOVE. WALL AT THE BOTTOM OF THE DRAWING`, page: page + 1, dims: [{axis: 'x', at: [x, x + 0.75, x + w], side: 'below', group: false}, {axis: 'y', at: [0, p.depth], side: 'left', group: false}]},
-        {view: 'back', roles: [`door${tag}`, `frame${tag}`, `top${tag}`], title: `${title}: DOORS AND TOP ON`, page: page + 2, dims: [{axis: 'x', at: [x - 0.5, x + w], side: 'below', group: false}]},
+        {view: 'rear', roles: [`door${tag}`, `frame${tag}`, `top${tag}`], title: `${title}: DOORS AND TOP ON`, page: page + 2, dims: [{axis: 'x', at: [x - 0.5, x + w], side: 'below', group: false}]},
       ];
     });
     const say = {side: 'side', bottom: 'bottom', cleat: 'cleat', runner: 'runner', frame: 'front frame', door: 'door', bracket: 'corner bracket', top: 'vanity top'};

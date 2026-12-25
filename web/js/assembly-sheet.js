@@ -5,7 +5,7 @@ import {bounds, contacts, cutList, heart, issued, others} from './assembly-model
 
 const PAGE = {w: 1100, h: 850, edge: 24, block: 62}, GREEN = '#0f8a57', INK = '#14110c', SOFT = '#6f6a60', RULE = '#d8d2c6', HOLD = '#b3261e';
 const SANS = `'Helvetica Neue',Arial,sans-serif`, MONO = `'SF Mono',Menlo,Consolas,monospace`, SIZE = 11, WIDE = SIZE * .61, ROW = 30;
-const FILL = [[/osb|plywood|beadboard|drywall|gypsum/i, '#f4ecd8'], [/^1x|trim|pine|mdf|oak/i, '#f3e3c3'], [/^2x|^4x|lumber/i, '#ead9b5'], [/concrete/i, '#e3e2de'], [/foam|insul/i, '#e6eef5']];
+const FILL = [[/osb|plywood|beadboard|drywall|gypsum/i, '#f4ecd8'], [/^1x|trim|pine|mdf|oak/i, '#f3e3c3'], [/^2x|^4x|lumber/i, '#ead9b5'], [/concrete/i, '#e3e2de'], [/foam|insul/i, '#e6eef5'], [/^3\/8 sheet/, '#f4ecd8']];
 const fillFor = m => FILL.find(([k]) => k.test(m.stock))?.[1] ?? '#ecebe7';
 const n2 = x => String(Math.round(x * 100) / 100);
 const round = v => Math.round(v * 16) / 16;
@@ -16,11 +16,12 @@ export function shopLength(value) {
   return v < 48 ? showLength(v, 'in') : `${feet}′-${showLength(v - feet * 12, 'in')}`;
 }
 
-const line = (a, b, stroke = GREEN, width = .8) => `<line x1="${n2(a[0])}" y1="${n2(a[1])}" x2="${n2(b[0])}" y2="${n2(b[1])}" stroke="${stroke}" stroke-width="${width}"/>`;
-const words = (x, y, text, {size = SIZE, fill = INK, anchor = 'start', font = SANS, weight = 400, extra = ''} = {}) => `<text x="${n2(x)}" y="${n2(y)}" font-family="${font}" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}"${extra}>${esc(text)}</text>`;
+export const line = (a, b, stroke = GREEN, width = .8) => `<line x1="${n2(a[0])}" y1="${n2(a[1])}" x2="${n2(b[0])}" y2="${n2(b[1])}" stroke="${stroke}" stroke-width="${width}"/>`;
+export const words = (x, y, text, {size = SIZE, fill = INK, anchor = 'start', font = SANS, weight = 400, extra = ''} = {}) => `<text x="${n2(x)}" y="${n2(y)}" font-family="${font}" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}"${extra}>${esc(text)}</text>`;
 export const VIEW = { // which axes the page shows, and which way the eye looks: near returns larger for closer
   top: {h: 0, v: 1, near: b => b.max[2], name: 'TOP VIEW'}, bottom: {h: 0, v: 1, flip: true, near: b => -b.min[2], name: 'SEEN FROM BELOW'},
   front: {h: 0, v: 2, near: b => -b.min[1], name: 'FRONT VIEW'}, back: {h: 0, v: 2, near: b => b.max[1], name: 'BACK VIEW, THROUGH THE FRONT'},
+  rear: {h: 0, v: 2, flip: true, near: b => b.max[1], name: 'SEEN FROM THE BACK'}, // a true view from behind: left and right change places
   side: {h: 1, v: 2, near: b => b.max[0], name: 'SIDE VIEW'}};
 
 function shapeIn(m, eye) { // the member's outline as this view sees it
@@ -125,9 +126,9 @@ function wrap(text, chars) {
   for (const word of String(text).split(/\s+/)) { if (row && row.length + word.length + 1 > chars) { out.push(row); row = word; } else row = row ? `${row} ${word}` : word; }
   return row ? [...out, row] : out;
 }
-function frame(assembly, body, page, pages, scale) {
+export function frame(assembly, body, page, pages, scale) { // status replaces the line that says whether to build
   const {w, h, edge, block} = PAGE, floor = h - edge - block, out = issued(assembly), n = assembly.questions.length;
-  const cells = [['MODULE', `${assembly.id} · ${assembly.name}`, 400, 16], ['SCALE', scale, 110, 12], ['HOUSE', assembly.house ?? 'Seed Eco-Home 4', 170, 12], ['SHEET', `${page} of ${pages}`, 80, 12], ['STATUS', out ? 'For building' : `Do not build. ${n} open question${n === 1 ? '' : 's'}`, 292, 13]];
+  const cells = [['MODULE', `${assembly.id} · ${assembly.name}`, 400, 16], ['SCALE', scale, 110, 12], ['HOUSE', assembly.house ?? 'Seed Eco-Home 4', 170, 12], ['SHEET', `${page} of ${pages}`, 80, 12], ['STATUS', assembly.status ?? (out ? 'For building' : `Do not build. ${n} open question${n === 1 ? '' : 's'}`), 292, 13]];
   const svg = [`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="11in" height="8.5in" role="img"><title>${esc(`${assembly.id} ${assembly.name}, sheet ${page}`)}</title><rect width="${w}" height="${h}" fill="#fff"/>`, body,
     `<rect x="${edge}" y="${edge}" width="${w - 2 * edge}" height="${h - 2 * edge}" fill="none" stroke="${INK}" stroke-width="1.4"/><rect x="${edge}" y="${floor}" width="${w - 2 * edge}" height="${block}" fill="${out ? '#faf8f4' : '#fff3ec'}" stroke="${INK}" stroke-width="1.4"/>`];
   let x = edge;

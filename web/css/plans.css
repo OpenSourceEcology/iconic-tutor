@@ -1,0 +1,31 @@
+/* The house plan set: a contents list and letter-size sheets, one sheet to a printed page. */
+.plans{max-width:1500px;margin:auto;padding:clamp(1.6rem,4vw,3rem) 4% 4rem}
+.cover h1{font-size:clamp(2.2rem,4.6vw,4rem);margin-bottom:1rem}
+.cover p{max-width:44rem;margin:0 0 .8rem;font-size:1.05rem}
+.cover .actions{max-width:none;margin-top:1.4rem;font-size:1rem}
+.cover select{padding:.45rem .6rem;border:1px solid #9aa793;border-radius:5px;background:var(--sheet);max-width:100%}
+.hold{color:#b3261e}
+#count{color:var(--muted)}
+.contents{columns:3 20rem;column-gap:2.4rem;margin:2.2rem 0 3rem}
+.contents h2{font-size:1.25rem;margin:0 0 .4rem;break-after:avoid}
+.contents ul{list-style:none;margin:0 0 1.5rem;padding:0;font-size:.88rem;line-height:1.4}
+.contents li{display:grid;grid-template-columns:5.2rem minmax(0,1fr) auto;gap:.5rem;padding:.22rem 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.contents li>:first-child{color:var(--muted)}
+.contents li>:last-child{color:var(--muted);text-align:right;white-space:nowrap}
+.sheet{margin:0 0 1.6rem;background:#fff;border:1px solid var(--line);aspect-ratio:11/8.5;content-visibility:auto;contain-intrinsic-size:auto 1000px;scroll-margin-top:1rem}
+.sheet svg{display:block;width:100%;height:100%}
+@media(max-width:700px){.plans .sheet{margin-inline:-3%}}
+@page{size:11in 8.5in;margin:.5in}
+@page sheet{size:11in 8.5in;margin:0}
+@media print{
+  body{background:#fff}
+  .suite,.cover .actions{display:none}
+  .plans{max-width:none;padding:0;margin:0}
+  .cover h1{font-size:30pt}
+  .contents{margin:.25in 0 0;columns:3;font-size:9pt}
+  .contents ul{font-size:7.6pt;margin-bottom:.12in}
+  .contents h2{font-size:11pt}
+  .contents li{padding:.012in 0;grid-template-columns:.62in minmax(0,1fr) auto}
+  .contents a{text-decoration:none}
+  .sheet{page:sheet;break-before:page;break-inside:avoid;content-visibility:visible;margin:0;border:0;width:11in;height:8.48in;aspect-ratio:auto;overflow:hidden}
+}

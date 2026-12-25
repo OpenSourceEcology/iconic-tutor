@@ -55,7 +55,7 @@ questions: [{between: ['joist', 'rim'], ask: 'Which joist hanger, and how many n
 views: [{view: 'top', roles: ['joist', 'rim'], title: 'PLAN', page: 1, zoom: 1, dims: [{axis: 'x', at: [0, 24, 48], side: 'below'}]}]
 ```
 
-`view` is `top`, `bottom`, `front`, `back` or `side`. A chain of three or more equal gaps prints as one dimension, `22 × 24″`. `group: false` turns that off. Put a crowded view on its own `page`.
+`view` is `top`, `bottom`, `front`, `back`, `rear` or `side`. `back` looks through the module from the front, so left stays left. `rear` is the true view from behind. Use `rear` for any title that says "seen from outside" or "seen from inside the room". A chain of three or more equal gaps prints as one dimension, `22 × 24″`. `group: false` turns that off. Put a crowded view on its own `page`.
 
 ## Bought parts and openings
 

@@ -6,6 +6,7 @@ import {readFileSync, readdirSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {makeAssembly} from '../web/js/assembly-model.js';
 import {ASK} from '../web/js/house-questions.js';
+import {wallAssemblies} from '../web/js/house-walls.js';
 import {assemblySheets} from '../web/js/assembly-sheet.js';
 import {esc} from '../web/js/part-sheet.js';
 
@@ -20,10 +21,12 @@ export const questionKey = ask => `ask-${createHash('sha1').update(ask).digest('
 
 export async function collect(only = []) {
   const files = readdirSync(at('web/js/families/')).filter(f => f.endsWith('.js')).map(f => f.slice(0, -3)).sort((a, b) => Object.keys(TOPICS).indexOf(a) - Object.keys(TOPICS).indexOf(b));
-  const out = new Map();
+  const out = new Map(), panels = wallAssemblies(JSON.parse(readFileSync(at('web/data/plans/walls.json'))));
   for (const key of files) {
     const family = await import(at(`web/js/families/${key}.js`));
-    const rows = [...Object.keys(family.MODULES).map(id => ({id, assembly: makeAssembly(family, id)})), ...Object.entries(family.HELD ?? {}).map(([id, held]) => ({id, held}))];
+    const rows = [...Object.keys(family.MODULES).map(id => ({id, assembly: makeAssembly(family, id)})), ...Object.entries(family.HELD ?? {}).map(([id, held]) => ({id, held})),
+      // The wall panel sheets are framing too. The questions they share with the whole house are already asked.
+      ...(key === 'light-frame-panel' ? panels.map(a => ({id: a.id, assembly: {...a, questions: a.questions.filter(q => !WHOLE.has(q.ask))}})) : [])];
     for (const {id, assembly, held} of rows) for (const q of (assembly ?? held).questions) {
       const k = questionKey(q.ask), row = out.get(k) ?? {key: k, topic: `Seed Eco-Home 4: ${WHOLE.has(q.ask) ? 'Whole house, answer first' : TOPICS[key] ?? key}`, families: new Set(), ask: q.ask, why: q.why, options: q.options ?? [], modules: []};
       row.families.add(key);

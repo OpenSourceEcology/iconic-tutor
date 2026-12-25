@@ -106,6 +106,11 @@ try {
   await page.goto(url + "learn.html?track=freecad");
   await page.getByRole("link",{name:"open the Maysville trimmer example"}).click();
   assert.equal(new URL(page.url()).hash,"#trimmer");
+  await page.goto(url + "plans.html?part=walls");
+  await page.locator("#print:enabled").waitFor();
+  assert.match(await page.locator("#count").innerText(), /^\d+ sheets$/);
+  assert(await page.locator("#plan-first-floor-wall-panels svg").isVisible());
+  assert.equal(await page.locator("#sheets>section:visible").count(), 1);
   assert.deepEqual(api, [], "static site makes no backend API requests");
   assert.deepEqual(errors, []);
   console.log(

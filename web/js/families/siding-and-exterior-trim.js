@@ -110,7 +110,7 @@ export const MODULES = {
         members,
         views: [
           {view: 'front', roles: mine('front'), title: 'FRONT WALL, SEEN FROM OUTSIDE', dims: [{axis: 'x', at: [8.25, 221.125, 310, end - 7.25], side: 'below', group: false}, {axis: 'z', at: [0, 99.75, top], side: 'left', group: false}]},
-          {view: 'back', roles: mine('back'), page: 2, title: 'BACK WALL, SEEN FROM OUTSIDE', dims: [{axis: 'x', at: bays.flat(), side: 'below', group: false}, {axis: 'z', at: [0, top], side: 'left'}]},
+          {view: 'rear', roles: mine('back'), page: 2, title: 'BACK WALL, SEEN FROM OUTSIDE', dims: [{axis: 'x', at: bays.flat(), side: 'below', group: false}, {axis: 'z', at: [0, top], side: 'left'}]},
           {view: 'side', roles: mine('left'), page: 3, title: 'LEFT END WALL. FRONT OF THE HOUSE AT THE LEFT', dims: [{axis: 'y', at: [7.5, sideEnd, sideEnd + 1.75], side: 'below', group: false}, {axis: 'z', at: [0, top], side: 'left'}]},
           {view: 'side', roles: mine('right'), page: 4, title: 'RIGHT END WALL, ABOVE THE GARAGE DECK. FRONT OF THE HOUSE AT THE LEFT', dims: [{axis: 'y', at: [7.5, 94.75, 147.5, sideEnd + 1.75], side: 'below', group: false}, {axis: 'z', at: [117.125, 211.875, top], side: 'left', group: false}]},
         ],
@@ -166,7 +166,7 @@ export const MODULES = {
         members,
         views: [
           {view: 'front', roles: ['front_face', 'edge_strip'], title: 'FRONT WALL CORNERS, SEEN FROM THE FRONT', dims: [{axis: 'x', at: [0.75, x1 + T - 0.002], side: 'below'}, {axis: 'z', at: [0, 145.75, upper, stick, top], side: 'left', group: false}]},
-          {view: 'back', roles: ['back_face', 'back_board'], page: 2, title: 'BACK WALL, SEEN FROM OUTSIDE', dims: [{axis: 'x', at: [0, ...lefts, x1 + T], side: 'below', group: false}, {axis: 'z', at: [0, ...sticks(0, top, back_stick).map(s => s[1])], side: 'left', group: false}, {axis: 'z', at: [0, stick, top], side: 'right', group: false}]},
+          {view: 'rear', roles: ['back_face', 'back_board'], page: 2, title: 'BACK WALL, SEEN FROM OUTSIDE', dims: [{axis: 'x', at: [0, ...lefts, x1 + T], side: 'below', group: false}, {axis: 'z', at: [0, ...sticks(0, top, back_stick).map(s => s[1])], side: 'left', group: false}, {axis: 'z', at: [0, stick, top], side: 'right', group: false}]},
           {view: 'side', roles: ['left_end'], page: 3, title: 'LEFT END WALL CORNERS. FRONT OF THE HOUSE AT THE LEFT', dims: [{axis: 'y', at: [0.75, 0.75 + W, y1 - 7.25, y1], side: 'below', group: false}, {axis: 'z', at: [0, top - stick, stick, top], side: 'left', group: false}]},
           {view: 'side', roles: ['right_end'], page: 5, title: 'RIGHT END WALL CORNERS, ABOVE THE GARAGE DECK. FRONT OF THE HOUSE AT THE LEFT', dims: [{axis: 'y', at: [0.75, 0.75 + W, y1 - 7.25, y1], side: 'below', group: false}, {axis: 'z', at: [deck, upper, top], side: 'left', group: false}]},
           {view: 'top', title: 'PLAN. FRONT AT THE BOTTOM', page: 4, dims: [{axis: 'x', at: [0, x1 + T], side: 'below'}, {axis: 'y', at: [0, y1 + T], side: 'left'}]},
@@ -283,7 +283,7 @@ export const MODULES = {
         members,
         views: [
           {view: 'front', roles: ['front'], title: 'FRONT OF THE TERRACE RAILING. HOUSE AT THE LEFT. THE TOPS ARE LEVEL', dims: [{axis: 'x', at: marks, side: 'below'}, ...widths.map((_, i) => ({axis: 'z', at: [top - height - i * step, top], side: i % 2 ? 'right' : 'left'})).filter((_, i) => i === 0 || i === n - 1)]},
-          {view: 'back', roles: ['back'], page: 2, title: 'BACK OF THE TERRACE RAILING, SEEN FROM OUTSIDE. HOUSE AT THE RIGHT', dims: [{axis: 'x', at: marks, side: 'below'}]},
+          {view: 'rear', roles: ['back'], page: 2, title: 'BACK OF THE TERRACE RAILING, SEEN FROM OUTSIDE. HOUSE AT THE RIGHT', dims: [{axis: 'x', at: marks, side: 'below'}]},
           {view: 'side', roles: ['end'], page: 3, title: 'RIGHT END, SEEN FROM OUTSIDE. FRONT AT THE LEFT', dims: [{axis: 'y', at: [0.5, ...rows.map(r => r[1])], side: 'below'}, {axis: 'z', at: [2.375, 38.875], side: 'left'}]},
           {view: 'side', roles: ['strip'], page: 4, title: 'STRIP ON THE HOUSE SIDE, BELOW THE RAILING, FRONT CORNER', dims: [{axis: 'y', at: [0, 42], side: 'below'}, {axis: 'z', at: [top - height, top], side: 'left'}]},
           {view: 'top', title: 'PLAN. HOUSE AT THE LEFT, FRONT AT THE BOTTOM', page: 5, dims: [{axis: 'x', at: [0.5, length + 0.5], side: 'below'}, {axis: 'y', at: [0.5, depth + 0.5], side: 'left'}]},
@@ -319,7 +319,7 @@ export const MODULES = {
         stack.forEach(([kind, name, stock, z, h], i) => members.push(board(`${corner}-${i + 1}`, `${corner}_${kind}`, `${corner.replace('_', ' ')} ${name.toLowerCase()}`, name, stock, [x, y, z], [length, T, h])));
       }
       const own = corner => [[`${corner}_strip`, `${corner}_wide`], [`${corner}_wide`, `${corner}_narrow`], [`${corner}_narrow`, `${corner}_strip`]];
-      const view = ([corner, x, , length], page, title) => ({view: corner.startsWith('front') ? 'front' : 'back', roles: [`${corner}_strip`, `${corner}_wide`, `${corner}_narrow`], page, title, dims: [
+      const view = ([corner, x, , length], page, title) => ({view: corner.startsWith('front') ? 'front' : 'rear', roles: [`${corner}_strip`, `${corner}_wide`, `${corner}_narrow`], page, title, dims: [
         {axis: 'x', at: [x, x + length], side: 'below'}, {axis: 'z', at: [0, 1.75, 13, 18.5, 20.25], side: 'left', group: false}]});
       return {
         members,
