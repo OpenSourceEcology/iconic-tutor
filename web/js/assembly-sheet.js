@@ -171,7 +171,10 @@ export function assemblySheets(assembly) {
   listed('CUT LIST', cut, 'Cut to'); listed('AREAS TO COVER', areas, 'Size'); listed('MADE AS ONE PIECE', whole, 'Size'); listed('BUY. DO NOT CUT', bought, 'Size');
   const names = Object.fromEntries(assembly.members.map(m => [m.role, m.roleName ?? m.role.replaceAll('_', ' ')]));
   const para = (lead, text, more = {}) => wrap(text, Math.floor((col.w - 26) / 5.7)).map((row, i) => ({cells: [...(i ? [] : [cell(0, lead, {weight: 700, ...more})]), cell(26, row, more)], last: false}));
-  block2('FASTENING', assembly.joints.flatMap(j => para('•', `${names[j.between[0]]} to ${names[j.between[1]]}: ${(/^\d+$/.test(j.count ?? '') ? `${j.count} ${j.fastener}` : [j.fastener, j.count].filter(Boolean).join(', '))}${j.spacing ? `, ${j.spacing}` : ''}${j.note ? `. ${j.note}` : ''}`)));
+  // One line for each joint, or one line for a fastener that four or more joints share.
+  const claims = new Map();
+  for (const j of assembly.joints) { const how = `${/^\d+$/.test(j.count ?? '') ? `${j.count} ${j.fastener}` : [j.fastener, j.count].filter(Boolean).join(', ')}${j.spacing ? `, ${j.spacing}` : ''}${j.note ? `. ${j.note}` : ''}`; claims.set(how, [...(claims.get(how) ?? []), `${names[j.between[0]]} to ${names[j.between[1]]}`]); }
+  block2('FASTENING', [...claims].flatMap(([how, where]) => where.length > 3 ? para('•', claims.size === 1 && !assembly.questions.some(q => q.between) ? `every joint: ${how}` : `${how}: ${where.join('; ')}`) : where.flatMap(w => para('•', `${w}: ${how}`))));
   block2('ON OSE’S MATERIALS LIST', (assembly.materials ?? []).flatMap(m => para('•', m.text)));
   block2('BUILD ORDER', assembly.steps.flatMap((s, i) => para(`${i + 1}.`, s.text)));
   block2('NOTES', assembly.notes.flatMap(n => para('•', n)));

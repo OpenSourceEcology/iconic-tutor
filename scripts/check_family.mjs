@@ -14,13 +14,15 @@ export const solidsFor = pattern => house.objects.filter(o => new RegExp(pattern
 // The words a claim and its quote share. A wrong quote id shows up as a pair about different things.
 const SMALL = new Set('the and for with from that this each every all then not into out over under before after when where use put set one two three four are its has'.split(' '));
 const stems = text => new Set((text.normalize('NFKC').replace(/⁄/g, '/').toLowerCase().match(/[a-z]{3,}|\d+(?:\.\d+)?/g) ?? []).filter(w => !SMALL.has(w)).map(w => w.replace(/(ing|ed|es|s|e)$/, '')));
-export function unlikeQuotes(assembly, quotes) {
-  const claims = [...[...assembly.steps, ...assembly.materials].map(s => [s.text, s.quote]), ...assembly.joints.map(j => [[j.fastener, j.count, j.spacing].filter(Boolean).join(' '), j.quote, j.also])];
-  return claims.filter(([, id]) => quotes[id]).flatMap(([text, id, also]) => {
-    const a = stems(text), b = stems(`${quotes[id].quote} ${quotes[also]?.quote ?? ''}`), same = [...a].filter(w => b.has(w)).length;
-    return same < Math.min(2, a.size) ? [`"${text}" cites ${id}, which says "${quotes[id].quote}". Wrong quote? Use OSE's own words for the claim.`] : [];
+const compared = (assembly, quotes) => [...[...assembly.steps, ...assembly.materials].map(s => [s.text, s.quote]), ...assembly.joints.map(j => [[j.fastener, j.count, j.spacing].filter(Boolean).join(' '), j.quote, j.also])]
+  .filter(([, id]) => quotes[id]).map(([text, id, also]) => {
+    const a = stems(text), b = stems(`${quotes[id].quote} ${quotes[also]?.quote ?? ''}`);
+    return {text, id, says: quotes[id].quote, of: a.size, same: [...a].filter(w => b.has(w)).length};
   });
-}
+const unlike = c => c.same < Math.min(2, c.of);
+export const unlikeQuotes = (assembly, quotes) => compared(assembly, quotes).filter(unlike).map(c => `"${c.text}" cites ${c.id}, which says "${c.says}". Wrong quote? Use OSE's own words for the claim.`);
+// Less than half the claim's words are in its quote. Often only a rewording, so it is for a person to read, not a failure.
+export const looseQuotes = (assembly, quotes) => compared(assembly, quotes).filter(c => !unlike(c) && c.same * 2 < c.of).map(c => `"${c.text}" cites ${c.id}: "${c.says}"`);
 
 export function checkModule(family, id, quotes) {
   const module = family.MODULES[id], problems = [], reference = makeAssembly(family, id);
@@ -63,6 +65,7 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     if (problems.length) failed++;
     console.log(`${problems.length ? 'FAIL' : 'ok  '} ${id} ${reference.name}: ${reference.members.length} pieces, ${reference.joints.length} joints, ${reference.questions.length} open questions, ${issued(reference) ? 'issued' : 'held'}`);
     for (const p of problems.slice(0, 14)) console.log(`       ${p}`);
+    for (const c of looseQuotes(reference, quotes)) console.log(`       read again: ${c}`);
     if (reference.members.length) assemblySheets(reference).forEach((s, i) => { if (!i) for (let n = 1; n < 40; n++) rmSync(new URL(`${id}-${n}.svg`, out), {force: true}); writeFileSync(new URL(`${id}-${i + 1}.svg`, out), s.svg); });
   }
   for (const [id, row] of Object.entries(family.HELD ?? {})) if (!only || id === only) console.log(`held ${id} ${row.name}: nothing drawn, ${row.questions?.length ?? 0} open questions`);

@@ -18,6 +18,8 @@ Read `docs/assembly-format.md` first. `web/js/families/light-frame-panel.js` and
 ## Claims
 
 - A fastener, count, spacing, size or build step needs OSE's words about that same thing. A quote about trim does not cover a frame. A quote with a question mark is not an answer.
+- Read the lines around a quote before you use it. If the slide shows two ways to do the job, that is a question, not a choice for you to make. If the slide is about another wall or room, ask whether it applies.
+- `check_family.mjs` prints `read again` for a claim that shares few words with its quote. It may only be a rewording. Read both and be sure.
 - A parameter read from the house model has `source: {model: …}`. Use `{quote: …}` only when the words give that number.
 - Whether a bought item arrives assembled is a claim too.
 
