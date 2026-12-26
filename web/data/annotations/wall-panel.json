@@ -1,0 +1,33 @@
+{
+  "schema": "ose.drawing-rules/1",
+  "name": "Wall panel",
+  "source": "Dimensions follow Interiorwall4.png and Exteriorwall24.png on the OSE wiki. Callouts for pieces and sheet side added at Marcin Jakubowski's request.",
+  "rules": [
+    {"id": "frame-width", "kind": "size", "view": "front", "axis": "x", "side": "below", "of": {"group": "frame"}},
+    {"id": "frame-height", "kind": "size", "view": "front", "axis": "z", "side": "left", "of": {"group": "frame"}},
+    {"id": "bays", "kind": "gaps", "view": "front", "axis": "x", "side": "below", "of": {"roles": ["stud", "side_stud", "window_side", "filler"]}},
+    {"id": "short-stud-bays", "kind": "gaps", "view": "front", "axis": "x", "side": "above", "of": {"roles": ["short_stud", "stud"]}},
+    {"id": "plate-pieces", "kind": "size", "view": "front", "axis": "x", "side": "below", "of": {"roles": ["bottom_plate"]}},
+    {"id": "stud-length", "kind": "size", "view": "front", "axis": "z", "side": "left", "of": {"roles": ["stud"]}},
+    {"id": "short-stud-length", "kind": "size", "view": "front", "axis": "z", "side": "left", "of": {"roles": ["short_stud"]}},
+    {"id": "opening-height", "kind": "distance", "view": "front", "axis": "z", "side": "left", "from": {"roles": ["bottom_plate"], "pick": "first", "edge": "max"}, "to": {"roles": ["head"], "pick": "first", "edge": "min"}},
+    {"id": "sill-top", "kind": "distance", "view": "front", "axis": "z", "side": "left", "from": {"group": "frame", "edge": "min"}, "to": {"roles": ["sill"], "edge": "max"}},
+    {"id": "upper-section", "kind": "distance", "view": "front", "axis": "z", "side": "left", "from": {"roles": ["top_plate"], "pick": "first", "edge": "max"}, "to": {"group": "frame", "edge": "max"}},
+    {"id": "block-up", "kind": "distance", "view": "front", "axis": "z", "side": "left", "from": {"group": "frame", "edge": "min"}, "to": {"roles": ["block"], "edge": "min"}},
+    {"id": "block-height", "kind": "size", "view": "front", "axis": "z", "side": "left", "of": {"roles": ["block"]}},
+    {"id": "frame-depth", "kind": "size", "view": "side", "axis": "y", "side": "below", "of": {"group": "frame"}},
+    {"id": "sheet-thickness", "kind": "size", "view": "side", "axis": "y", "side": "above", "of": {"group": "cover"}},
+    {"id": "sheet-width", "kind": "size", "view": "rear", "axis": "x", "side": "above", "of": {"group": "cover"}},
+    {"id": "sheet-height", "kind": "size", "view": "rear", "axis": "z", "side": "left", "of": {"group": "cover"}},
+    {"id": "sheet-bottom", "kind": "distance", "view": "rear", "axis": "z", "side": "left", "from": {"group": "frame", "edge": "min"}, "to": {"group": "cover", "edge": "min"}},
+    {"id": "sheet-top", "kind": "distance", "view": "rear", "axis": "z", "side": "left", "from": {"group": "frame", "edge": "max"}, "to": {"group": "cover", "edge": "max"}},
+    {"id": "sheet-left", "kind": "distance", "view": "rear", "axis": "x", "side": "below", "from": {"group": "frame", "edge": "min"}, "to": {"group": "cover", "edge": "min"}},
+    {"id": "sheet-right", "kind": "distance", "view": "rear", "axis": "x", "side": "below", "from": {"group": "frame", "edge": "max"}, "to": {"group": "cover", "edge": "max"}},
+    {"id": "label-plates", "kind": "callout", "view": "front", "of": {"roles": ["top_plate", "bottom_plate"]}, "text": "{count} × {name}|{stock}|{length}"},
+    {"id": "label-studs", "kind": "callout", "view": "front", "of": {"roles": ["stud", "side_stud", "window_side", "short_stud", "filler"]}, "text": "{count} × {name}|{stock}|{length}"},
+    {"id": "label-opening", "kind": "callout", "view": "front", "of": {"roles": ["header", "head", "sill"]}, "text": "{count} × {name}|{stock}|{length}"},
+    {"id": "label-blocks", "kind": "callout", "view": "front", "of": {"roles": ["block"]}, "text": "{count} × {name}|{stock}|{up} up|{side}|cut {lengths}"},
+    {"id": "label-sheet-front", "kind": "callout", "view": "front", "of": {"group": "cover"}, "text": "{name}|on {side}"},
+    {"id": "label-sheet-rear", "kind": "callout", "view": "rear", "of": {"group": "cover"}, "text": "{name}|{width} × {length}|on {side}"}
+  ]
+}

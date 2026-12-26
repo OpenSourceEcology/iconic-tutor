@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mark up a drawing · Iconic Tutor</title>
+<meta name="description" content="Put dimensions and labels on one wall panel and use them on every panel like it.">
+<link rel="stylesheet" href="css/path.css"><link rel="stylesheet" href="css/suite.css"><link rel="stylesheet" href="css/markup.css">
+<script type="module" src="js/suite.js"></script><script type="module" src="js/markup.js"></script></head>
+<body><header class="suite">
+  <a class="brand" id="studio-home" href="academy.html"><b aria-hidden="true">✳</b> Iconic Tutor <span>Open Source Ecology</span></a>
+  <nav aria-label="Iconic Tutor"><a id="back-to-studio" href="academy.html">Academy</a></nav>
+</header>
+<main class="markup">
+  <div class="bench-head">
+    <h1>Mark up a drawing</h1>
+    <div class="file-row">
+      <label>Panel <select id="panel-picker"></select></label>
+      <label>Sizes <select id="units"><option value="fraction">1/16″ fractions</option><option value="decimal">Decimal inches</option></select></label>
+      <button id="open" type="button">Open rules</button><input id="file" type="file" accept=".json,application/json" hidden>
+      <button id="save" type="button">Save rules</button>
+      <button id="print" type="button">Print</button>
+    </div>
+  </div>
+  <p id="status" role="status"></p>
+  <div class="table">
+    <section class="instructions" aria-label="Dimensions and labels">
+      <details id="lists"><summary>Choose from lists instead</summary><form id="list-form"></form></details>
+      <h3>Add a row of blocks</h3>
+      <form id="blocks" class="row"><label>Height up <input id="block-height" type="number" min="2" max="110" step="0.0625" value="48" required> in</label><label>Face <select id="block-face"><option value="front">Front</option><option value="back">Back</option></select></label><button type="submit">Add blocks</button><button id="blocks-reset" type="button" hidden>Remove added blocks</button></form>
+      <h3 id="rules-heading">Rules</h3>
+      <ul id="rules"></ul>
+      <p class="row"><button id="starter" type="button">Go back to the starter rules</button><button id="clear" type="button">Remove all rules</button></p>
+    </section>
+    <section aria-label="Drawing"><div class="bar">
+      <div class="modes" role="group" aria-label="What to add"><button id="mode-dimension" type="button" aria-pressed="true">Dimension</button><button id="mode-label" type="button" aria-pressed="false">Label</button><button id="undo" type="button" disabled>Undo</button></div>
+      <p id="prompt"></p>
+      <div id="choices"></div>
+    </div><div id="sheets"></div></section>
+  </div>
+  <section class="others" aria-label="Other panels">
+    <h2>The same rules on other panels</h2>
+    <div id="others"></div>
+  </section>
+</main></body></html>
