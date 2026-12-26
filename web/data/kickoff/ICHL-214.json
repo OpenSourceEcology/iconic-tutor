@@ -4,7 +4,7 @@
  "wiki_page": "Exterior Lights",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Lighting fixture assembly. Scope: Defines exterior lights fixture geometry, mounting, electrical connection, clearance, and intended location. Boundary: excludes branch-circuit routing and unrelated lighting-control logic.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,140 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The light mounting drawing shows a 7 inch wood block (2x8) that the light base rests on, and a 1.5 inch deep box.",
+   "quote": "7” wood block (2x8) Light base rests on wood block, not on vinyl mounting block 1.5” deep box",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The light base rests on the wood block, not on the vinyl mounting block; if this must be a solid surface, the vinyl mounting block (7.6 inches) must have a hard spacer underneath.",
+   "quote": "If this must be a solid surface, then vinyl mounting block (7.6”)must have a hard spacer underneath. 3.5” 7” wood block (2x8) Light base rests on wood block, not on vinyl mounting block",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "quote": "Cost elimination for kinetic switching is $40-60/box, or $20-40 savings per box.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "quote": "Premap all kinetic switches. Set up a pairing station. Use a power strip + ga 10 wires. Saves you from walking up and down the ladder to pair",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Tape up the canopy light gasket before hanging: once hung, working upside down at height is much harder, and the gasket falls out with gravity.",
+   "quote": "Tape up the canopy light gasket. Prior to hanging. Once hung, working upside down at height is much more difficult. This gasket falls out with gravity, must be taped.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What it meets",
+   "field": "neighbors",
    "text": "The garage light switch and front garage light switch are self-powered and surface mounted with no wires, with AC power in the device box.",
+   "quote": "Light switches, such as Garage Light, Front Garage Light switch are self-powered - and surface mounted, no wires. AC power is in the device box.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Outside lights need a 1.5 inch flat box because the receiver does not fit inside.",
+   "quote": "Need to use 1.5” flat box for outside lights - receiver doesn’t fit inside",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The canopy light connection should use ferrules because the wires are too small.",
+   "quote": "Ferrules - Canopy light connection should use ferrules - wires are too small.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "L18 and L19 should be connected to L13, which is closer, not L12.",
+   "quote": "L18+L19 should be connected to L13 which is closer, not L12.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which box do we use behind the exterior light, round or square?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "If the light must sit on a solid surface, the vinyl mounting block needs a hard spacer underneath. What spacer do we use?",
-  "Walk through building one, in order. What has to be finished before you can start?"
- ],
- "open_count": 11
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "Which box do we use behind the exterior light, round or square?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "If the light must sit on a solid surface, the vinyl mounting block needs a hard spacer underneath. What spacer do we use?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

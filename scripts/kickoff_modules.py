@@ -6,21 +6,32 @@
 Facts come from the module briefs and keep their source. Statements without a source are left out.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import module_brief as mb
+from studio_authoring import STREAMS
 
 BRIEFS = ROOT / "library/ichl/briefs"
 OUT = ROOT / "web/data/kickoff"
-KNOWN, OPEN, LONG = 8, 6, 420
+LONG = 420
+COPIES = json.loads((ROOT / "library/ichl/text-copies.json").read_text(encoding="utf-8"))
 
 
 def short(text):
     text = " ".join(text.split())
     return text if len(text) <= LONG else text[:LONG].rsplit(" ", 1)[0] + " …"
+
+
+def source(row):
+    out = {k: row[k] for k in ("title", "url")}
+    found = re.search(r"google\.com/(\w+)/d/([\w-]{20,})", row["url"])
+    if found and "/".join(found.groups()) in COPIES["documents"]:
+        out["copy"] = COPIES["base"] + "/".join(found.groups()) + ".txt"
+    return out
 
 
 def known(brief, family):
@@ -29,12 +40,13 @@ def known(brief, family):
     # One fact from each field first, in the catalog's order of importance, then second facts.
     fields = sorted(mb.FIELDS, key=lambda f: mb.FIELDS[f]["priority"])
     rows = {f: [s for s in grouped[f] if s["status"] == "sourced" and s.get("sources")] for f in fields}
-    for turn in range(KNOWN):
+    for turn in range(max(map(len, rows.values()))):
         for field in fields:
-            if turn < len(rows[field]) and len(picked) < KNOWN:
+            if turn < len(rows[field]):
                 s = rows[field][turn]
-                picked.append({"label": mb.FIELDS[field]["label"], "text": short(s["text"]),
-                               "source": {k: s["sources"][0][k] for k in ("title", "url")}})
+                text, words = short(s["text"]), short(s["sources"][0].get("quote", ""))
+                picked.append({"field": field, "text": text, **({"quote": words} if words and words != text else {}),
+                               "source": source(s["sources"][0])})
     return picked
 
 
@@ -53,10 +65,13 @@ def build():
         questions = mb.queue(brief, family)
         files[icon["id"] + ".json"] = {
             "id": icon["id"], "name": icon["name"], "wiki_page": icon["wiki_target"].replace("_", " "),
-            "known": known(brief, family), "open": [short(q["prompt"]) for q in questions[:OPEN]],
-            "open_count": len(questions)}
+            "known": known(brief, family), "open": [{"field": q["field"], "text": short(q["prompt"])} for q in questions]}
         index.append({"id": icon["id"], "name": icon["name"]})
     files["modules.json"] = index
+    # The eleven Iconic CAD schemas, and the questions that fill each one.
+    files["schemas.json"] = [{"id": stream, "title": STREAMS.get(stream, "About the module"), "fields": [
+        {"id": f["id"], "label": f["label"], "ask": f["ask"]} for f in mb.FIELDS.values() if f["stream"] == stream]}
+        for stream in mb.STREAM_ORDER]
     return {name: json.dumps(data, ensure_ascii=False, indent=1) + "\n" for name, data in files.items()}
 
 

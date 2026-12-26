@@ -4,7 +4,7 @@
  "wiki_page": "concrete mixing",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Material preparation process. Scope: Defines batching and mixing concrete to the required consistency and quantity for a construction task. Boundary: excludes formwork, reinforcement, placement geometry, and cured-concrete finishing.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,122 @@
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The slab foundation specifications give 3.5 inches thick for the body of the foundation.",
+   "quote": "Iconic Foundation: Slab Foundation Specifications 3000 PSI concrete 3.5” thick for body of foundation",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Screw anchors into the slab use a 1/2 inch masonry bit for 5/8 inch anchors and a 3/8 inch bit for 1/2 inch anchors, with a hammer drill.",
+   "quote": "Build Procedure - Slab Page 18 - SH2 forms and digging. SH4 - P5. P1 - squaring. For squaring a non-square of SH4 - P3 P28 - rough plumbing P9 - Frost Protected Shallow Foundation P2 - Horizontal Insulation Skirt Use ½” masonry bitwith hammer drill for ⅝” screw anchor, and ⅜” bit for ½” screw anchor.",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Steele mixer assembly: assemble the handles with 3 bolts each, don the axle with heads outside the tub, then place it on legs.",
+   "quote": "Steele Mixer Assembly 1 Assemble handles - 3 bolts each 2 3 Don axle - heads outside tub Place on legs",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The slab foundation specifications call for 3000 PSI concrete.",
+   "quote": "Iconic Foundation: Slab Foundation Specifications 3000 PSI concrete",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "One 60 lb bag makes 0.45 cu ft of concrete; 60 bags make a yard, or $240 in materials per yard, and it is cheaper to get a truck to deliver.",
+   "quote": "60x 60 lb bags per yard, or $240 in materials per yard. Cheaper to get a truck to deliver. One 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The Steele mixer takes 1 minute 30 seconds per 60 lb bag.",
+   "quote": "Steele Mixer takes 1:30 min per 60 lb bag.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "For forms, use 2x4 cutoffs plus forming stakes; according to the CAD, a 2x8 is the form and a 2x4 the support.",
+   "quote": "Do forms. Use 2x4 cutoffs + forming stakes According to this CAD, we use a 2x8 for the form, and 2x4 for the support.",
    "source": {
     "title": "Maysville SH4 Working Doc",
-    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The Steele mixer is the most effective manual mixer OSE knows of.",
+   "quote": "These are instructions for the manual Steele Mixer, the most effective manual mixer that we know of.",
+   "source": {
+    "title": "Stabilized Subgrade",
+    "url": "https://docs.google.com/presentation/d/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1gOcqn3XRYmAh6P5s-lkD4mx_Xh29tyBos3AWhtbT6I8.txt"
    }
   }
  ],
  "open": [
-  "When do we mix concrete by hand in the Steele mixer instead of having a truck deliver it?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What goes wrong most often on this, and what is the trick that prevents it?"
- ],
- "open_count": 9
+  {
+   "field": "what",
+   "text": "When do we mix concrete by hand in the Steele mixer instead of having a truck deliver it?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "What consistency or slump do we aim for in the Steele mixer, and how do we test it?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,8 +4,11 @@
 
 1. The person picks a starter part or one of the 301 house modules.
 2. The page shows what OSE has, with sources, and what is missing.
-3. They copy a prompt into a chatbot. It asks one question at a time and may not supply sizes, prices or sources itself.
-4. They paste the draft back. The page stops a measurement that does not say how it was taken, or a source with no address. Then it gives them wiki text for the discussion page.
+3. They pick one of the eleven Iconic CAD schemas and copy its prompt into a chatbot. The chatbot reads OSE's documents first, then asks the person only what the documents leave out. It may not supply sizes or prices from memory.
+4. They paste the draft back. The page stops a measurement that does not say how it was taken, or a source with no address. Each chat adds to one schema file.
+5. The page names the file by OSE's convention, links to the wiki upload page, and writes the text for the discussion page.
+
+One chat fills one schema, so a prompt carries only that schema's facts and questions. The page keeps the answers between chats and gives them to the next prompt. **The whole module** puts everything in one longer chat.
 
 The page checks the form of a draft. It cannot tell whether a measurement is true, so a reviewer still reads the discussion page.
 
@@ -15,8 +18,26 @@ The page checks the form of a draft. It cannot tell whether a measurement is tru
 |---|---|
 | `web/data/kickoff/parts.json` | The starter parts: known sizes with sources, sizes to measure, open questions. Edit by hand. |
 | `web/data/kickoff/ICHL-*.json`, `modules.json` | Made from `library/ichl/briefs` by `python scripts/kickoff_modules.py`. Run it after a brief changes. |
-| `web/js/kickoff-core.js` | The prompt, the draft reader, the wiki text, and the box shape |
+| `web/data/kickoff/schemas.json` | The eleven schemas and their fields, from `library/ichl/briefs/fields.json`. Made by the same script. |
+| `library/ichl/text-copies.json` | OSE documents that have a plain-text copy a chatbot can open |
+| `web/js/kickoff-core.js` | The prompts, the draft reader, the schema file, the wiki text, and the box shape |
+| `web/js/wiki-file.js` | File names and wiki links |
 | `web/cad/starter/elbow-2in-draft.step` | Made by `freecadcmd scripts/elbow_draft.py` |
+
+## The schema file
+
+`ose.module-schemas/1` holds what is known about one module, sorted into the schemas:
+
+```json
+{"schema": "ose.module-schemas/1", "module": {"id": "ICHL-011", "name": "Water Meter", "wiki_page": "Water Meter"},
+ "by": "…", "date": "2026-12-26", "status": "for review",
+ "schemas": {"geometry": {"title": "Parametric CAD Geometry",
+   "added": [{"field": "parts", "kind": "seen", "text": "…", "where": "…"}],
+   "known": [{"field": "dimensions", "text": "…", "source": {"title": "…", "url": "…"}}],
+   "questions": [{"field": "variants", "text": "…"}]}}}
+```
+
+`added` is new from this person. `known` is what OSE's documents already said. This file is the input for writing a module's compiler schema. ICHL-015 has working compilers for all eleven; other modules need theirs written from this file.
 
 ## Starter parts
 

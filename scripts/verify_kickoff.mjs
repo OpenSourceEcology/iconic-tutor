@@ -30,16 +30,28 @@ if (shots) await page.screenshot({path: shots + '/kickoff.png', fullPage: true})
 const draft = page.locator('#draft');
 await draft.fill('OSE WIKI DRAFT\nBY: Sam\nMEASURED: 3 1/2 in deep\nEND OF DRAFT');
 assert.match(await text('problems'), /how it was measured/); assert.equal(await page.locator('#ready').isVisible(), false);
-await draft.fill('OSE WIKI DRAFT\nBY: Sam\nMEASURED: 3 1/2 in deep | how: caliper\nEND OF DRAFT');
+await draft.fill('OSE WIKI DRAFT\nBY: Sam\nMEASURED [dimensions]: 3 1/2 in deep | how: caliper\nEND OF DRAFT');
 assert.match(await page.locator('#wiki').inputValue(), /3 1\/2 in deep/);
 assert.match(await page.locator('#talk').getAttribute('href'), /^https:\/\/wiki\.opensourceecology\.org\/.*Talk%3ASH4_Electrical_Part_Library/);
+// A second chat, for another schema, adds to the same file.
+await page.locator('#schemas button', {hasText: 'Bill of Materials'}).click(); assert.equal(await draft.inputValue(), '');
+assert.match(await page.locator('#prompt').inputValue(), /one Iconic CAD schema, Bill of Materials/);
+await draft.fill('OSE WIKI DRAFT\nBY: Sam\nOPEN [materials]: Which box is bought now?\nEND OF DRAFT');
+assert.match(await page.locator('#wiki').inputValue(), /Parametric CAD Geometry[\s\S]*3 1\/2 in deep[\s\S]*Bill of Materials[\s\S]*Which box/);
+const [notes] = await Promise.all([page.waitForEvent('download'), page.click('#save-schemas')]), saved = JSON.parse(readFileSync(await notes.path()));
+assert.match(notes.suggestedFilename(), /^ICHL_electrical_box_single_schema_sam_\d{6}\.json$/);
+assert.deepEqual([saved.schemas.geometry.added.length, saved.schemas.bom.added.length], [1, 1]);
+assert((await page.locator('#upload').getAttribute('href')).endsWith('Special:Upload&wpDestFile=' + notes.suggestedFilename()));
+await page.locator('#schemas button', {hasText: 'Parametric CAD Geometry'}).click(); assert.match(await draft.inputValue(), /3 1\/2 in deep/);
+assert.match(await page.locator('#schemas [aria-pressed=true]').innerText(), /1 added/);
 await page.reload(); await page.locator('html[data-ready=true]').waitFor();
 assert.equal(await inputs.nth(2).inputValue(), '3 1/2'); assert(await page.locator('#ready').isVisible());
 
 await page.fill('#module', 'nothing like this'); await page.click('#find button'); assert.match(await text('status'), /No module/);
 await page.fill('#module', 'wall framing'); await page.click('#find button');
 await page.waitForFunction(() => document.getElementById('name').textContent === 'Wall Framing');
-assert.equal(await page.locator('#measure').isVisible(), false); assert.equal(await draft.inputValue(), '');
+assert.equal(await page.locator('#measure').isVisible(), false); assert.equal(await draft.inputValue(), ''); assert.equal(await page.locator('#schemas button').count(), 13);
+if (shots) await page.screenshot({path: shots + '/kickoff-module.png', fullPage: true});
 await page.setViewportSize({width: 390, height: 800});
 assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'the page scrolls sideways on a phone');
 if (shots) await page.screenshot({path: shots + '/kickoff-phone.png', fullPage: true});

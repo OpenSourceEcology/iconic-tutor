@@ -4,7 +4,7 @@
  "wiki_page": "Master Fastener List",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Reference / fastener registry. Scope: Defines fastener types, sizes, and intended uses across housing modules. Boundary: excludes non-fastener parts, tools, and connection geometry beyond what is needed to identify use.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,181 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Master Fasteners Schedules section lists as its headings: what types of fasteners to use, how many to use, the use cases for them, and the first principles calculations behind this.",
+   "quote": "=Master Fasteners Schedules= *What types of fasteners to use *How many to use *Use cases in which to use them *First principles calculations behind this",
    "source": {
     "title": "Master Fastener List",
     "url": "https://wiki.opensourceecology.org/wiki/Master_Fastener_List"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Deck screws are used for exterior construction.",
+   "quote": "=Deck Screws= Used for exterior construction",
    "source": {
     "title": "Fasteners",
     "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "2x height is 5.5 inches standard, with a range of 1.5 to 11.25 inches.",
+   "quote": "2x Height - 5.5” standard , range 1.5”-11.25”",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "A 5/16 inch, 3 inch long Spax screw (T40 bit, 50 cents) is noted as about 2x the strength of the Simpson Strong Tie SDWS, with 300 lb pullout and 900 lb shear; the line is marked for checking.",
+   "quote": "{{check}}5/16\" Spax T40 bit 3\" long 50 cents [https://www.menards.com/main/hardware/fasteners-connectors/bolts/lag-screws/spax-reg-5-16-t-star-drive-hcr-exterior-coated-washer-head-lag-screws/4581820800765/p-1561357831067-c-8742.htm?tid=-1716202991703934359&ipos=10] (about 2x the strength of the Simpson Strong Tie SDWS) - 300 lb pullout, 900 lb shear",
    "source": {
     "title": "Fasteners",
     "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "A 3 inch deck screw is priced at 5.3 cents.",
+   "quote": "*3\" deck screw - 5.3 cents",
    "source": {
     "title": "Fasteners",
     "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The Strong Drive SDSW22300DB 3 inch screw costs 50 cents and uses a T40 bit.",
+   "quote": "=Strong Drive= *SDSW22300DB - 3\" 50 cents. Uses T40 bit.",
    "source": {
     "title": "Fasteners",
     "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "1-1/4 inch T25 screws are specified for temporary holding only; T25 identifies the drive, not drywall fastener suitability.",
+   "quote": "User specifies 1-1/4-inch T25 screws for temporary holding only. T25 identifies the drive, not drywall fastener suitability.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "On the sheet icon slide, thickness is listed as 1/4, 7/16, 1/2, 3/4, 1, 1.5 and 2 inches, and platform size compiles to the best pattern for materials usage, based on the 4x8 foot sheet standard.",
+   "quote": "Thickness - ¼” 7/16”, 1/2:”, ¾”. 1”, 1.5”, 2”. Simplified visual of the icon 1 Notes: Include ⅛” gap between sheets or use tongue and groove material Size of platform compiles correctly to best pattern for materials usage - based on 4x8’ sheet standard.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "field_sheet",
+   "text": "An annotated template slide calls for a template diagram with numbers corresponding to the build steps, and icons or pictures of the tools used.",
+   "quote": "TEMPLATE DIAGRAM with numbers corresponding to steps 4 BUILD STEPS: Correspond to green numbers in diagram 5 - Icons or pictures of tools used",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "The protocol's howto says to create an SVG icon for parts, with text overlay for the parameters using standard formatting.",
+   "quote": "Create an SVG icon for parts, with text overlay for the parameters using standard formatting",
+   "source": {
+    "title": "Iconic Part Icon Protocol",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Part_Icon_Protocol"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "One slide's materials list names 2-3/8 inch ring shank nails, 0.120 gauge, bright, 30 degree, with an offset round head.",
+   "quote": "2-⅜” ring shank nails, 0.120 gauge, bright, 30 degree. Offset round head.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A 6 inch deck screw is priced at 26 cents each.",
+   "quote": "*6\" Deck Screws - 26 cents each",
+   "source": {
+    "title": "Fasteners",
+    "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "LedgerLOK is more expensive and thinner than the Simpson .220.",
+   "quote": "LedgerLOK - more expensive, thinner than Simson .220",
+   "source": {
+    "title": "Fasteners",
+    "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Under lag screws or structural wood screws, an 8 inch, 3/8 inch screw with a T40 drive is about $1.50.",
+   "quote": "=Lag Screws or Structural Wood Screws= ==8\"== *3/8\" monsters, about $1.50, 8\" T40",
+   "source": {
+    "title": "Fasteners",
+    "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "The Master Fastener List names fastener types, counts, use cases and calculations as its headings. Where is the actual schedule of which fastener to use for each job?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built.",
-  "The 3 inch Strong Drive part number is written SDSW22300DB, but the same Simpson screw is called SDWS elsewhere on the page. Which spelling is correct?"
- ],
- "open_count": 11
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "The Master Fastener List names fastener types, counts, use cases and calculations as its headings. Where is the actual schedule of which fastener to use for each job?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built."
+  },
+  {
+   "field": "parts",
+   "text": "The 3 inch Strong Drive part number is written SDSW22300DB, but the same Simpson screw is called SDWS elsewhere on the page. Which spelling is correct?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "function",
+   "text": "The 300 lb pullout and 900 lb shear for the 5/16 inch Spax screw is marked for checking on the page. Is that figure right, and who tested or published it?"
+  },
+  {
+   "field": "materials",
+   "text": "The Fasteners page prices deck screws at 5.3 and 26 cents and the 8 inch structural screw at about $1.50. Should those prices be refreshed before they go into the parts list?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

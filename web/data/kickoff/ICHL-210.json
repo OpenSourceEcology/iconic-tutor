@@ -4,7 +4,7 @@
  "wiki_page": "37.7 Light Channels",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Lighting fixture/support channel. Scope: Defines linear channel/profile carrying or concealing lighting components and its mounting/power interface. Boundary: excludes branch wiring upstream and general ceiling/wall finish.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,226 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "1x12 is cut down by 1/2 inch to accommodate duct height, and made into the 'duct'.",
+   "quote": "Cut 1x12 down by ½” to accommodate duct height, and make ‘duct’",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The framed structure is made 22 inches wide to have 1/4 inch of space between joists.",
+   "quote": "Frame up 16’ long -3” -5”=184”. The 5” gives it 1” leeway to fit lengthwise, and then 1.5” to be held up by ends. Make it 22” to have ¼” space between joists.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The closure edge is trimmed with 2.25 inch casing, fat side to the outside, with 18 gauge brads.",
+   "quote": "Trim edge with 2.25” casing, fat side to the outside of closure. 18 ga brads",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The procedure makes the frame 22 inches wide first, then snaps a chalk line on the floor, cuts and mounts beadboard and seams without the vent side beadboard, then makes the duct, attaches it to the beadboard and routes it out.",
+   "quote": "Procedure: Make frame - 22” wide by corresponding length Snap chalk line on floor, keeping one side straight. Cut and mount beadboard + seams, but don’t attach vent side beadboard. Make duct, attach to BB, and route it out.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "quote": "Cost elimination for kinetic switching is $40-60/box, or $20-40 savings per box.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "quote": "Premap all kinetic switches. Set up a pairing station. Use a power strip + ga 10 wires. Saves you from walking up and down the ladder to pair",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Shorten the structure to the beadboard to beadboard distance, otherwise it may not fit, squeeze the insulation or hit the joist hanger.",
+   "quote": "Shorten structure to Beadboard-Beadboard distance, otherwise risk not fitting, or squeezing insulation, or hitting the joist hanger.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The register hole is cut 3 inches from the wall or utility channel, or 4 inches from the wall, or 6 inches from the end of the light channel.",
+   "quote": "Cut register hole 3” away from wall or utility channel or 4” from wall - or 6” from end of the light channel.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "2x4s are slit for the edge.",
+   "quote": "Slit 2x4s for the edge",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The build procedure frames up 16 feet long minus 3 inches minus 5 inches, or 184 inches; the 5 inches gives 1 inch of leeway to fit lengthwise and 1.5 inches to be held up by the ends.",
+   "quote": "Frame up 16’ long -3” -5”=184”. The 5” gives it 1” leeway to fit lengthwise, and then 1.5” to be held up by ends.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Blocking goes at every beadboard seam.",
+   "quote": "Blocking at every BB seam",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Next, make the light box hole and measure the reinforcement height so the box mounts at the correct height, notching the reinforcement; attach the fan-end beadboard; then wire, add the box, wire both boxes and mount using under-supports.",
+   "quote": "Make light box hole, and measure height of reinforcement to mount box at the correct height. Notch reinforcement at correct height to mount box properly. Attach fan-end beadboard. Wire. Add box and wire both boxes. Mount using under-supports",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Attach the insulation using insulation holders so it doesn't droop over time, or use a beadboard panel attached to top blocking.",
+   "quote": "Attach insulation using insulation holders so it doesn’t droop over time, or use a beadboard panel attached to top blocking",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Module 44 has a three quarter inch hole feeding the light channel.",
+   "quote": "Penetrations - Module 44 has a ¾” hole feeding to light channel",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The other channels are living 137 inches, kitchen 115 inches and bath 64 inches long.",
+   "quote": "Other channels Living - 137” long Kitchen - 115” long Bath - 64” long",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Light channel build notes record that 2 adapters were used for the fan box and that the fan blows the wrong way.",
+   "quote": "Light Channel Build Module Map Shorten structure to Beadboard-Beadboard distance, otherwise risk not fitting, or squeezing insulation, or hitting the joist hanger. Note that joist hanger had to be banged down. 2 adapters were used for the fan box. Fan blows the wrong way.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The light channel trim is casing.",
+   "quote": "Light channel trim is casing",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "From beadboard to subfloor (insulation closure), it is 10.875 inches to the bottom of the light closure, so the light closure is flush with the joists.",
+   "quote": "Beadboard to subfloor (insulation closure) 10.875” to bottom of light closure so light closure is flush with joists.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "The build notes give a 184 inch frame and also list living at 137, kitchen 115 and bath 64. Which channel is the 184 inch one?",
-  "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "The build notes give a 184 inch frame and also list living at 137, kitchen 115 and bath 64. Which channel is the 184 inch one?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "The build notes say the light channel fan blows the wrong way. What was wrong, and what is the fix on the next build?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "Two adapters were used for the fan box. Which size and kind are they, and where do they go?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

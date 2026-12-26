@@ -4,15 +4,17 @@
  "wiki_page": "Bath Tub Trim",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "Tub trim is oak with the edge grain hidden.",
+   "quote": "Tub trim is oak, edge grain hidden.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Plumbing finish fixture / trim assembly. Scope: Defines visible bath tub trim components, mounting, valve/spout interface, and final sealing. Boundary: excludes concealed rough water lines and drain assemblies.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +22,128 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "1x3 oak around the tub was a placeholder with pieces cut to size.",
+   "quote": "1x3 oak around tub as placeholder cut pieces to size",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The Tub Trim BOM lists four red oak 1x3x8 and four red oak 1x3x6.",
+   "quote": "Tub Trim Aerate and dethatch lawn BOM: (4) red oak 1x3x8 (4) red oak 1x3x6",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Trim ends up 1x3 away from the edge of the tub, including on top.",
+   "quote": "Trim ends up 1x3 away from edge of tub including on top",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Add 2x blocking for flush mount boxes and for features such as mirror mounting or any other device that needs wall mount structure.",
+   "quote": "Add 2x blocking - blocking added flush mount boxes and other features such as mirror mounting or any other device that requires wall mount structures.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Apply a second coat of stain with a brush and let it dry overnight; once the second coat is dry, apply a third coat.",
+   "quote": "Apply a second coat with a brush. Allow it to dry overnight. Once the second coat is dry, apply a third coat.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Oak is used on the tub trim to match the oak vanity, stained walnut like all interior stain.",
+   "quote": "Oak is used on tub because vanity is oak. Match. Stain is walnut, same as all interior stain.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "On the shower water supply, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "quote": "Shower: straight + elbow Escutcheons work with push-fit fittings Gentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The casing runs into the tub trim.",
+   "quote": "Casing runs into tub trim",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The 8 foot boards are the verticals; the 6 foot boards are the tops, one for the back and one split for the sides.",
+   "quote": "Cut to size. 8’ are the verticals, 6’ are tops (1 back, 1 split for sides)",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Is the tub trim nailed or screwed to the tub framing, and with what fastener?",
-  "One slide calls the 1x3 oak around the tub a placeholder. Is oak 1x3 the final tub trim?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What goes wrong most often on this, and what is the trick that prevents it?"
- ],
- "open_count": 8
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "sequence",
+   "text": "Is the tub trim nailed or screwed to the tub framing, and with what fastener?"
+  },
+  {
+   "field": "variants",
+   "text": "One slide calls the 1x3 oak around the tub a placeholder. Is oak 1x3 the final tub trim?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

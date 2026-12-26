@@ -4,7 +4,7 @@
  "wiki_page": "Interior Window Trim",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Interior opening trim. Scope: Defines visible interior trim around windows and its joints/returns to wall finish and frame. Boundary: excludes window unit, exterior trim, and general wall finish.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,126 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Window trim, floor 2: rip the jamb flush with the beadboard; every 1x4 MDF casing is labeled narrow side out.",
+   "quote": "Window Trim - Floor 2 Module Map Rip Jamb flush with beadboard. 1 1x4 MDF 1x4 MDF Casing (narrow side out) Casing (narrow side out) 1x4 MDF Casing (narrow side out) 1x4 MDF Casing (narrow side out)",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Window trim, floor 1: rip the jamb flush with the beadboard; the 1x4 MDF casing is labeled narrow side out on some pieces and narrow side up or down on others.",
+   "quote": "Window Trim - Floor 1 Module Map Rip Jamb flush with beadboard. 1 1x4 MDF 1x4 MDF Casing (narrow side out) Casing (narrow side out) 1x4 MDF Casing(narrow side up) 1x4 MDF Casing (narrow side up) Casing (narrow side down)",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Oak bottom vertical trim is mitered at the corners and attached with trim screws or deck screws, predrilling and countersinking.",
+   "quote": "Cut oak bottom vertical trim 6. Miter the corners. Attach with trim screws or deck screws, predrilling and countersinking",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Install piece 2 before piece 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "quote": "Install 2 before 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 - and thus you don’t need to shim 1 to the door frame. This is part of the Trim-for-Shim Doctrine.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A laser is used to align the tops of cabinets.",
+   "quote": "Use vertical alignment, with laser to align top of cabinets",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Casing always butts into square.",
+   "quote": "Casing always buts into square",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "Use tape or a track saw so as not to chip the edges.",
+   "quote": "Use tape or track saw to not chip edges.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Window and door side jambs (and the garage door) are 1 x 6 x 8 ft select pine boards, finished Minwax Special Walnut.",
+   "quote": "1 x 6 x 8' Select Pine Board Window and door side jambs + garage door Minwax - Special Walnut",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Casing is narrow side out on floor two but narrow side up or down in places on floor one. When does each apply?",
-  "The window trim slides show 1x4 MDF casing and a jamb ripped flush with the beadboard, and the side jambs are 1x6 select pine. Which stock goes on the head, the sill and the sides?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Finish carpentry: cut-to-fit trim and cabinet, countertop and shelf assemblies fastened with finish nails and screws.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Casing is narrow side out on floor two but narrow side up or down in places on floor one. When does each apply?"
+  },
+  {
+   "field": "parts",
+   "text": "The window trim slides show 1x4 MDF casing and a jamb ripped flush with the beadboard, and the side jambs are 1x6 select pine. Which stock goes on the head, the sill and the sides?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Finish carpentry: cut-to-fit trim and cabinet, countertop and shelf assemblies fastened with finish nails and screws."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

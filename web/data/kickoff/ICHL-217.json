@@ -4,7 +4,7 @@
  "wiki_page": "Receptacle Installation",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical finish installation. Scope: Defines installation/termination of receptacle devices into prepared boxes and verification of mounting/orientation. Boundary: excludes concealed branch wiring and the electrical box rough-in.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,116 @@
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "quote": "the Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots. For this, a ferrule is needed.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "Outlets with 2 ground levers would save 2 hours and about $35 for 70 of them.",
+   "quote": "Long term - outlets with 2 ground levers will save 2 hr and ~$35 for 70 of these",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "quote": "Cost elimination for kinetic switching is $40-60/box, or $20-40 savings per box.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "quote": "Premap all kinetic switches. Set up a pairing station. Use a power strip + ga 10 wires. Saves you from walking up and down the ladder to pair",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Internal clamps are hard to feed through, so use NM connectors and drill the old work boxes.",
+   "quote": "Simple-to-insert wires - internal clamps suck, they are hard to feed through. Use NM connectors, drill the old work boxes.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Two 12/2 wires fit in a half inch plastic adapter.",
+   "quote": "[2] 12/2 wires fit in ½” plastic adapter.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "For exterior GFCI boxes, butyl tape is a waterproof addition to vinyl; leave the bottom knockout loose so water can drain and drill weepholes in the bottom plug. The only way to do it right is a threaded nipple through the wall, and this cannot be fixed if it is not set up at the rough-in stage.",
+   "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain. Drill weepholes in bottom plug. Only way to do this right is a threaded nipple through wall for water tight connection on back. No way to fix this if this is not set up at the rough-in stage.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "What is the order for installing a receptacle: the termination steps, how it is oriented, and what is tested before the cover goes on?",
-  "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps."
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "What is the order for installing a receptacle: the termination steps, how it is oriented, and what is tested before the cover goes on?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "If an exterior GFCI test trip shows open neutral, what is the fix?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

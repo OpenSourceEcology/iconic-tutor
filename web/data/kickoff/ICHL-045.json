@@ -4,7 +4,7 @@
  "wiki_page": "Electrical Wiring Ergonomics",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Work-method / human-factors process. Scope: Defines body positioning, routing strategy, tool placement, and sequence choices that make electrical wiring faster and safer. Boundary: excludes electrical-code requirements and circuit design except where they constrain the work method.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,164 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page links a concept for reducing 27 steps into 3.",
+   "quote": "Concept for reducing '''27 steps into 3'''",
    "source": {
     "title": "Electrical Wiring Ergonomics",
     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "A box plus pigtail is stapled and coiled into the module, with the wire attached to the box but not through the built-in circuit clamps.",
+   "quote": "Key to this is a box+pigtail combo stapled and coiled into module. Wire attached to box, but not through built-in circuit clamps",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The jig needs setting up specifically for clockwise or counterclockwise pull-off; for bidirectional pulling, measure to each end and place the spool near the wall hole.",
+   "quote": "Need to set up specifically for clockwise vs counterclockwise pullof For bidirectional pulling - use 2 measurements - one to each end. Place spool near wall hole.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Horizontal cable runs are stapled every 4.5 feet, and within 12 inches of a box.",
+   "quote": "Stapling horizontal runs is every 4.5 feet, and 12” within boxes",
    "source": {
     "title": "SEH 4 Electrical Build",
-    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "At module build the steps are: dispense, measure, cut, strip, label, locate, drill holes, route, staple, partly terminate, circuit test, and fix mounting blocking.",
+   "quote": "Dispense, measure, Cut, strip, label, locate, drill holes, route wire, staple, partially terminate, circuit test, fix mounting blocking - at the module build stege",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member.",
+   "quote": "Use protector plates when wire is 1.25” or less from edge of framing member.",
    "source": {
     "title": "Electrical Design Guide",
-    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Integrated design-build calls for reducing the 27 steps to 3, module step, interconnect and finish wire, with the design and module build stage doing most of the work up to stripping wires.",
+   "quote": "Integrated design-build calls for reducing the 27 steps to 3: module step + interconnect + finish wire Design + module build stage addresses most of the work up to stripping wires, ready for device wiring",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Fast wiring uses Wago lever nuts and Leviton quick-wire receptacles.",
+   "quote": "Fast wiring - wago lever nuts + Leviton quick-wire receptacles",
+   "source": {
+    "title": "Electrical Wiring Ergonomics",
+    "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The spooling strategy should be documented before the build; it can save 2-5x the wire pulling time.",
+   "quote": "The spooling strategy should be documented prior to build, can save 2-5x the wire pulling time",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Wire length for bottom boxes is the horizontal distance plus 5 feet, including the rise at both sides.",
+   "quote": "Thus the formula (including rise at 2 sides) for bottom boxes is horizontal distance + 5’",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Cutouts in drywall are made with a multitool and a reciprocating tool, located magnetically.",
+   "quote": "Cutouts are done using multitool in drywall with reciprocating tool and magnetic location",
+   "source": {
+    "title": "Electrical Wiring Ergonomics",
+    "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Round boxes are useless where protrusions prevent locking the round box in.",
+   "quote": "Understand useless round boxes where protrusions prevent ability to lock round box in",
+   "source": {
+    "title": "Electrical Wiring Ergonomics",
+    "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The wire pulling jig has a stud-mounting bracket and should be able to pull right through a stud-mounted dispenser and a 1 inch hole.",
+   "quote": "Wire pulling jig: Has stud-mounting bracket Should be able to pull right through a stud-mounted dispenser and through a 1” hole.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "The wire pulling jig needs setting up for clockwise or counterclockwise pull-off. How do you decide which?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
- ],
- "open_count": 8
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "The wire pulling jig needs setting up for clockwise or counterclockwise pull-off. How do you decide which?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

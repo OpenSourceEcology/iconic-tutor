@@ -4,7 +4,7 @@
  "wiki_page": "Main Stack Vent",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "DWV vent assembly. Scope: Defines main soil/waste stack and vent path through the building/roof, including branches and penetration interface. Boundary: excludes fixture-level branches except where they connect to the stack.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,210 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page says the final design is screwed in, including blocking into the decorative band.",
+   "quote": "Final designed - screwed in including blocking into decorative band",
    "source": {
     "title": "Main Stack Vent",
     "url": "https://wiki.opensourceecology.org/wiki/Main_Stack_Vent"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The final plumbing review calls for a 3 inch single stack vent that ends up 6 inches above the roof.",
+   "quote": "Plumbing Review Final: Single Stack Vent 3” Single Stack Vent Ends up 6” above roof",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "For the stack vent, drill a 4 inch hole for the coupler from inside, mid double wall cavity right against the top stud, 68.25 inches from the North wall framing, going through 3 layers: OSB, house wrap and vinyl.",
+   "quote": "Procedure - Stack Vent Prep assembly with a square 2x6 mount block, 14.5” long Drill 4” hole for coupler from inside, using the block as template mid double wall cavity, right against top stud Hole is 68.25” from North wall framing Go through 3 layers - OSB, house wrap, vinyl",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Caulk the penetration through the vinyl, where the vinyl hole is 3.5 inches, the same as the pipe's outside diameter, and caulk on the inside while everything is easily accessible, before the interior wall.",
+   "quote": "Caulk penetration through vinyl. Similar to heat pump, BUT can’t slope the hole down easily. Vinyl hole is 3.5”, same as OD of pipe. Water penetration - caulk on inside, while everything is accessible easily (prior to interior wall)",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Mount the vent on the house fitting into the hole with the stub, secure it temporarily with a pipe strap to the trellis, mount a threaded bolt into a 6 inch treated block, then take off the stub and mount the actual vent after the interior walls are installed.",
+   "quote": "Mount on house, fitting into hole with the stub Secure temporarily with pipe strap to trellis Mount threaded bolt Use 6” treated block, pilot drill, then pilot drill with probe to the top collar Done. Then, take off the stub and mount the actual vent after interior walls are installed",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "A drip ring would stop outside water coming in from the direction the slide's arrow shows, but not water that flows behind the trellis.",
+   "quote": "Drip ring would prevent outside water penetration from arrow, but not water that flows behind trellis",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "quote": "Entire Rough Plumbings Consists of 14 PVC Subassemblies, Prepared in 2-4 Hours from Detail Blueprints",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Sealant on the tub drain shoe gasket makes the gasket slide and slip out instead of compressing, so the seal is a gasket between shoe and tub only.",
+   "quote": "Beware about sealant with drain shoe gasket. Sealant will make gasket slide and slip out instead of compressing. This is how it’s done: gasket between shoe and tub - only that is required.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The vacuum strategy uses a common shop vac and avoids water; a water column test may be problematic when water is not connected yet, in winter, with tough inspectors, or if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent), mess if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "In the Build 3 main assembly (Plumbing Assy 2+3), a 10 foot stick is connected to the double fixture wye.",
+   "quote": "Plumbing Assy 2+3: Main Assy Instructions: Use a stick of 10’ and connect to double fixture wye",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "When creating plumbing assemblies in CAD, define their boundaries clearly (scope and location) and call out pipe length and type.",
+   "quote": "Create Plumbing Assemblies - CAD Define their boundaries clearly: scope and location Pipe - length and type callouts",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "The stack starts between the first and second floors, where it is vented only above the double fixture fitting.",
+   "quote": "Here is where it starts - between floor 1 and 2 - where it is vented only above the double fixture fitting.",
+   "source": {
+    "title": "Main Stack Vent",
+    "url": "https://wiki.opensourceecology.org/wiki/Main_Stack_Vent"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The PVC collar is a slice of a 3 inch coupler.",
+   "quote": "PVC collar is a slice of a 3” coupler",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Make the vent stick out 8 inches above the roof, allowing 2 inches of vertical locating tolerance for the collar.",
+   "quote": "Make vent stick out 8”above roof, allowing 2” vertical locating tolerance for the collar",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "For the main stack vent, a 2x6 lumber square with a 3.625 inch hole holds the vent pipe, and a 26.5 inch PVC stub is installed.",
+   "quote": "Main stack vent - includes stack vent termination. 68.25” from back - at top. 4” hole. 2x6 lumber square with 3.625” hole is used to hold the vent pipe. 26.5” PVC stub is installed.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The double cavity hole is 5 inches wide and the pipe is 3.5 inches, which gives plus or minus 0.75 inch to drill the hole.",
+   "quote": "Double cavity hole is 5” wide, and pipe is 3.5”, leaving +- 0.75” tolerance for drilling the hole",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The vertical height of the vent hole on the inside wall can be located easily to plus or minus 0.5 inch, making vertical fit to the first floor modules easy.",
+   "quote": "Vertical height of stack on inside wall: we can locate the vertical height of vent hole easily to +-0.5”, making vertical fit easy to 1st floor modules",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   }
  ],
  "open": [
-  "The final plumbing review says the stack vent ends up 6 inches above the roof; the vent build slides say make it stick out 8 inches, allowing 2 inches of tolerance for the collar. Which should new builds use?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "One procedure drills a 4 inch hole through the OSB, house wrap and vinyl; another slide says the vinyl hole is 3.5 inches, the same as the pipe. What size do we drill through each layer?",
-  "The vent is held with a threaded bolt into a 6 inch treated block. What size is the bolt, and how is the block fastened?",
-  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 9
+  {
+   "field": "dimensions",
+   "text": "The final plumbing review says the stack vent ends up 6 inches above the roof; the vent build slides say make it stick out 8 inches, allowing 2 inches of tolerance for the collar. Which should new builds use?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "One procedure drills a 4 inch hole through the OSB, house wrap and vinyl; another slide says the vinyl hole is 3.5 inches, the same as the pipe. What size do we drill through each layer?"
+  },
+  {
+   "field": "joints",
+   "text": "The vent is held with a threaded bolt into a 6 inch treated block. What size is the bolt, and how is the block fastened?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

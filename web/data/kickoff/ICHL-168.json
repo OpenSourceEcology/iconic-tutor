@@ -4,15 +4,16 @@
  "wiki_page": "Pervious Pavement",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "Permeable paving is ground paving that lets water pass through, reducing or removing the need for rainwater runoff management.",
+   "quote": "Methods of paving ground that allow for water to pass through thus reducing and/or eliminating the need for rainwater runoff management",
    "source": {
     "title": "Permeable Paving",
     "url": "https://wiki.opensourceecology.org/wiki/Permeable_Paving"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Permeable hardscape assembly. Scope: Defines pervious walking/driving surface and supporting base that allows infiltration. Boundary: excludes impervious pavement, subsurface stormwater systems, and unrelated landscaping.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,60 +21,171 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The page's work doc link covers the types of products available.",
+   "quote": "Types of products available",
    "source": {
     "title": "Pervious Pavement",
     "url": "https://wiki.opensourceecology.org/wiki/Pervious_Pavement"
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "Gravel is the simplest method, yet not durable, and tends to spread over time.",
+   "quote": "==Gravel== *The simplest yet also not durable, and tends to spread over time",
    "source": {
     "title": "Permeable Paving",
     "url": "https://wiki.opensourceecology.org/wiki/Permeable_Paving"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The driveway to road interface (labeled DIY pervious concrete): geogrid 2 inches high, a 1.5 inch screed layer on top of 1 inch steel pipe, a 1.5 inch base correction, and a 4 inch open-grade drain base.",
+   "quote": "Driveway to Road Interface DIY Pervious concrete Geogrid 2” height Screed layer 1.5” on top of 1” steel pipe Base correction (1.5”) Drain (open grade) base 4”)",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A Retaining Wall slide gives a design of 30 feet of wall, 40 inches tall, 12 blocks high and 32 blocks long, $510 and 6720 lb.",
+   "quote": "Retaining Wall 68c $1.33 3.5x11.5 Design: 30’ of wall. 40” tall 12 block high, 32 block long=$510 + 6720 lb",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Driveway technique: excavate 10 inches with a wide bucket or Bobcat, add 7 inches of road base, add sand for easy screeding, pavers are 3 inches, compact it.",
+   "quote": "Driveway with PP Driveway 20-24’ wide 20x20+ 30*10 = 700 sf Apron and driveway size: Technique: Excavate 10” -with wide bucket or Bobcat Add 7” road base A Add sand for easy scree Pavers are 3” Compact it",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "Hardscape concept for the driveway: make curves, not straight lines, and use geogrid plus a sound edge strategy.",
+   "quote": "Hardscape Concept Driveway Design rationale: make curves, not straight Use Geogrid + sound edge strategy",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "In the hardscape concept for the driveway, the design rationale is to make curves, not straight lines.",
+   "quote": "Hardscape Concept Driveway Design rationale: make curves, not straight",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A permeable base is advised under nonpermeable pavers.",
+   "quote": "Permeable base is advised for nonpermeable pavers",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The Steele mixer takes 1:30 minutes per 60 lb bag.",
+   "quote": "Steele Mixer takes 1:30 min per 60 lb bag.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Compact and smooth is, once again, the hard part.",
+   "quote": "Compact and Smooth: once again the hard part.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Pervious concrete has little to no fine aggregate, which leaves gaps that give it permeability.",
+   "quote": "==Pervious Concrete== * [[Pervious Concrete]] *Essentially little to no fine aggregate, thus lots of gaps, thus lots of permeability",
+   "source": {
+    "title": "Permeable Paving",
+    "url": "https://wiki.opensourceecology.org/wiki/Permeable_Paving"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A TrueGrid quote was $10/sf.",
+   "quote": "Truegrid quote $10/sf",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Any paver can be used to make pervious pavement, with a 1/4 inch gap Gator Spacer.",
+   "quote": "Any paver can be used to make pervious? Yes - ¼” gap Gator Spacer.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A honeycomb driveway plastic grid is listed at $5/SF with 60000 PDF strength when empty.",
+   "quote": "$5/SF with 60000 PDF strength when empty [https://www.longviewsupply.com/products/honeycomb-driveway-plastic-grid",
+   "source": {
+    "title": "Pervious Pavement",
+    "url": "https://wiki.opensourceecology.org/wiki/Pervious_Pavement"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Concrete block (Turfstone) at $1.25/SF is listed and marked NOT.",
+   "quote": "$1.25/SF for concrete block + [https://www.valleymason.com/product/cst-turfstonegray159-00-per-pallet672-sf-available/?gQT=1]. NOT.",
+   "source": {
+    "title": "Pervious Pavement",
+    "url": "https://wiki.opensourceecology.org/wiki/Pervious_Pavement"
    }
   }
  ],
  "open": [
-  "Which surface do we build at the house: gravel in geogrid, pavers with gap spacers, or pervious concrete? The driveway to road detail is labeled pervious concrete but shows geogrid.",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "What does this touch or connect to? For each neighbor, what has to line up?",
-  "Is the TrueGrid price of $10/sf still current, and what does '60000 PDF strength' mean on the $5/SF grid?",
-  "What about this module is still undecided or untested?"
- ],
- "open_count": 5
+  {
+   "field": "variants",
+   "text": "Which surface do we build at the house: gravel in geogrid, pavers with gap spacers, or pervious concrete? The driveway to road detail is labeled pervious concrete but shows geogrid."
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "materials",
+   "text": "Is the TrueGrid price of $10/sf still current, and what does '60000 PDF strength' mean on the $5/SF grid?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

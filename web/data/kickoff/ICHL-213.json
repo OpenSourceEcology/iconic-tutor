@@ -4,7 +4,7 @@
  "wiki_page": "Smoke Alarms",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Life-safety device assembly. Scope: Defines smoke-alarm device location, mounting, power/interconnect interfaces, and clearance. Boundary: excludes general fire protection beyond the alarm function and upstream branch-circuit design.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,61 +12,110 @@
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "For high boxes, smoke alarms are 8 inches from top (lights 12 inches from top).",
+   "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "quote": "the Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots. For this, a ferrule is needed.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "quote": "Cost elimination for kinetic switching is $40-60/box, or $20-40 savings per box.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "quote": "Premap all kinetic switches. Set up a pairing station. Use a power strip + ga 10 wires. Saves you from walking up and down the ladder to pair",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What it meets",
+   "field": "neighbors",
    "text": "2 smoke alarms are fed by 12/2 to B12.",
+   "quote": "2 smoke alarms fed by 12/2 to B12",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What it meets",
+   "field": "neighbors",
    "text": "A smoke alarm, marked L9 with a question mark, is listed among the boxes of the living room and garage circuit.",
+   "quote": "Living Room Circuit + Garage Circuit Boxes: 2 GFCI exterior outlets (front and back of house) 6 Garage Garage Door opener Garage Light 2 Front Exterior Lights (L18-L19) 2 GFCI Canopy light Smoke alarm (L9?)",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which smoke alarm model do we use and is it hardwired with battery backup?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 11
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "Which smoke alarm model do we use and is it hardwired with battery backup?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "How many smoke alarms does the house have, and are they interconnected?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

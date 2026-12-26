@@ -4,7 +4,7 @@
  "wiki_page": "Kitchen Sink Plumbing",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Fixture plumbing integration assembly. Scope: Defines water and drain connections immediately serving the kitchen sink within cabinet/counter geometry. Boundary: excludes upstream rough-water/DWV systems and the sink/cabinet geometry except interfaces.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,137 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "A materials list gives silicone for sinks (any) or for the kitchen sink (clear), with an undermount nozzle.",
+   "quote": "Silicone for sink (any) or kitchen sink (clear). Undermount nozzle.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Pipe strap and blocks support the pipes so no pipe is unsupported, and runs must be supported every 3 feet.",
+   "quote": "Use pipe strap and blocks to support pipes - no pipe is unsupported. Runs must be supported every 3 feet.",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "In kitchen finalization, the faucet is attached, then the sink is mounted from the underside with caulk.",
+   "quote": "Kitchen Finalization Sink. Attach faucet. (move to dishwasher) Mount sink from underside, use caulk",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "For the second floor tub drain, the goal is solid fittings, as code requires solid PVC when the drain is concealed.",
+   "quote": "Goal is to use solid fittings as code requires solid pvc when drain is concealed",
    "source": {
     "title": "Second Floor Bath Tub Drain",
     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "quote": "Entire Rough Plumbings Consists of 14 PVC Subassemblies, Prepared in 2-4 Hours from Detail Blueprints",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "For the dishwasher drain, the extension is already included inside the dishwasher, and the hose gets a high loop behind the sink.",
+   "quote": "Solution Extension is already included, peek inside dishwasher Do high loop behind sink",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "The vacuum strategy uses a common shop vac and avoids water; a water column test may be problematic when water is not connected yet, in winter, with tough inspectors, or if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent), mess if a test cap blows. The only big extra is a $10 pressure gauge.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "In the Build 3 main assembly (Plumbing Assy 2+3), a 10 foot stick is connected to the double fixture wye.",
+   "quote": "Plumbing Assy 2+3: Main Assy Instructions: Use a stick of 10’ and connect to double fixture wye",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "When creating plumbing assemblies in CAD, define their boundaries clearly (scope and location) and call out pipe length and type.",
+   "quote": "Create Plumbing Assemblies - CAD Define their boundaries clearly: scope and location Pipe - length and type callouts",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The dishwasher power cord, water source and drain are connected.",
+   "quote": "Connect dishwasher power cord, water source, drain",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Where do the kitchen sink hot and cold supply stubs and shutoff valves sit relative to the cabinet back and the sink drain?",
-  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 8
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Where do the kitchen sink hot and cold supply stubs and shutoff valves sit relative to the cabinet back and the sink drain?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

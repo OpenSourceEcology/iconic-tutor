@@ -4,7 +4,7 @@
  "wiki_page": "Hurricane Ties",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Structural connector hardware. Scope: Defines metal ties connecting roof/floor framing to supporting walls against uplift/lateral loads, including fastener pattern. Boundary: excludes general framing geometry and unrelated straps/anchors.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,130 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "Under Sourcing, the Hurricane Tie page links a 6.5 inch long version.",
+   "quote": "=Sourcing= *6.5\" long version - [https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg/edit#slide=id.g20250b0ab0a_1_14]",
    "source": {
     "title": "Hurricane Tie",
     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Tie"
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "The deck notes the Simpson equivalent is 6 inches long.",
+   "quote": "Note Simpson equiv is 6” long",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "A PV mounting slide lists hurricane ties of 6.5 inch and 4.5 inch among its solutions.",
+   "quote": "PV Mounting Issues Treated lumber to aluminum - no good Solutions Plastidip on treated Butyl tape on treated Paint on treated Engineered lumber PVC trim lumber Galvanized bracket + treated PVC pipe flattened around 2x4 3” PVC - $25 - 9.55” inner diameter 2x4 - 10” outer edge 2x4 plastic lumber $33 4x4 plastic lumber $40 Hurricane tie 6.5” - and 4.5”",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "When mounting the garage front wall module frames, attach the hurricane tie to the modules only.",
+   "quote": "Mount front wall module frames on Garage Pinch at bottom - screw at bottom Pinch at top - screw at top next to corner Screw base down Attach hurricane tie - to modules only.",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "For 27 PV panels, the deck lists 108 hurricane ties at 45 cents, $50 usage, on Amazon.",
+   "quote": "Total for 27 panels: [14] runners $15 - usage cost - $210 [56] triple zinc 12” straps @$1.38 Triple zinc - 2 more 36” long, cut into 1’ lengths [560] 10D nails. 1.5”, 3300 nails per bucket $80, $14 usage [594] 1.25” screws - [1] 5 lb box @$20 usage cost [216] 2.5” screws - [1] 25 lb box @ $9 usage cost [108] hurricane ties @45cents and $50 usage on Amazon",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Triple hurricane straps on the garage are nailed off with a palm nailer.",
+   "quote": "Nail off triple hurricane straps on garage with palm nailer.",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "8 hangers were used and the 4 outside ones could not be nailed into the wall modules; the next day a nailing board was added for hurricane straps.",
+   "quote": "8 hangers used, 4 outside ones - no way to nail them in to wall modules.Next day - added nailing board for hurricane straps",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Simpson H2.5A comes single-sided, while other ties come in right- and left-hand versions.",
+   "quote": "Note Simpson H2.5A comes in single-sided form, while other ties come in right- and left-hand side versions",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The Hurricane Ties page lists an H3 size at 48 cents.",
+   "quote": "*H3 size - 48 cents",
+   "source": {
+    "title": "Hurricane Ties",
+    "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Ties"
    }
   }
  ],
  "open": [
-  "The deck lists 6.5 inch and 4.5 inch ties and a 6 inch Simpson equivalent, and the wiki lists an H3 size. Which tie do we use for roof-to-wall connections?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "To tie roof or floor framing to the walls, which tie do you use, how many per joist or rafter, and what nail pattern?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 9
+  {
+   "field": "variants",
+   "text": "The deck lists 6.5 inch and 4.5 inch ties and a 6 inch Simpson equivalent, and the wiki lists an H3 size. Which tie do we use for roof-to-wall connections?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "To tie roof or floor framing to the walls, which tie do you use, how many per joist or rafter, and what nail pattern?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

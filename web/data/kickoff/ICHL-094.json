@@ -4,7 +4,7 @@
  "wiki_page": "18 Power Center",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical power-center system. Scope: Defines the integrated metering, main-disconnect/breaker, transfer, subpanel/inverter-related power-center architecture as applicable. Boundary: excludes individual downstream loads and branch-device installation.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,213 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Build 5 lists Power Meter, Power Center and Transfer Switch among the submodules for exterior penetrations.",
+   "quote": "Submodules for Exterior Penetrations: Power Meter Power Center Transfer Switch",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "quote": "Strip (both sides) + Connect main wires Hold neutral with channel locks Use antioxidant conductive paste. NEC does not require it, but it makes better contact.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The DC disconnect box is mounted after beadboard, so the build order is blocking, apertures, preassembly, beadboard, then box mounting.",
+   "quote": "Power Center Pre-assemblies: DC Disconnect Notes: ½” LFMC feeds the box from the back Challenge: pre-wiring and fitting, such that box is mounted in minutes to a predesigned, pre-blocked, pre-apertured location Box mounted after beadboard - so build order is blocking/apertures/preassembly/beadboard/box mounting.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "quote": "Conclusion: some utilities run a ground wire from meter base to main power center. Ameren does not allow this below. They require a ground at the meter base.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The main panel disconnects service to the house, while PV can still provide solar power even if the main panel is switched off or the grid goes down in the daytime.",
+   "quote": "Main panel disconnects service to house, while PV can still provide solar power even if main panel is switched off or grid goes down in the daytime",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Everything downstream of the transfer switch is protected, but shorts between the transfer switch or inverter and the mains are not.",
+   "quote": "Everything downstream of Transfer switch is protected, but any shorts between transfer switch or inverter and mains is not protected.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "quote": "Mount main panel + meter box - 15 min",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In normal operation the inverter should draw no grid power when solar exceeds demand; the QC check is to measure standby load and verify it is zero when loads are less than available solar power.",
+   "quote": "Under normal operation, inverter should draw no power from the grid if available solar power exceeds power demand QC: measure standby load, verify if it is zero when loads are less than available solar power",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The main breaker has a 100A breaker to the subpanel in SH4.",
+   "quote": "Main breaker has a 100A breaker to subpanel in SH4",
+   "source": {
+    "title": "18 Power Center",
+    "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The bell end goes over the spigot; spigots never go inside pipe.",
+   "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "The wiki defines the power center as the indoor part of the service after the service entrance.",
+   "quote": "Defined as the indoor part of the electrical service after the service entrance.",
+   "source": {
+    "title": "18 Power Center",
+    "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Build 3 lists a Sungold 6kW inverter with manual; it has islanding protection.",
+   "quote": "Sungold 6kW Inverter + Manual. Has islanding protection.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "function",
+   "text": "The transfer switch selects between grid and solar.",
+   "quote": "Transfer switch is used to select between grid and solar",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The on-demand water heater connects directly to the exterior main breaker panel.",
+   "quote": "On-demand water heater is connected directly to exterior main breaker panel",
+   "source": {
+    "title": "18 Power Center",
+    "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "Build 3 shows the main breaker panel and disconnect outside, next to the meter base.",
+   "quote": "Exterior Main breaker panel/disconnect (next to meter base)",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Build 4 lists a TP6048 inverter.",
+   "quote": "Inverter - TP6048",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "function",
+   "text": "The transfer switch controls only the inverter output, not the inverter's AC disconnect.",
+   "quote": "Note that transfer switch does not have anything to do with AC disconnect for the inverter. The transfer switch controls only the output of the inverter.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "Build 3 lists a Sungold 6kW inverter and Build 4 lists a TP6048. Which should new builds use?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "How many inches of water heater wire should be left sticking out through the transfer switch wall hole?",
-  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
- ],
- "open_count": 10
+  {
+   "field": "parts",
+   "text": "Build 3 lists a Sungold 6kW inverter and Build 4 lists a TP6048. Which should new builds use?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "How many inches of water heater wire should be left sticking out through the transfer switch wall hole?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+  },
+  {
+   "field": "boundary",
+   "text": "The wiki calls the power center the indoor part after the service entrance, and Build 3 puts the main breaker panel and disconnect outside next to the meter base. Is that outdoor main panel part of the power center or of the service entrance?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

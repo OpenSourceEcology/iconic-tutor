@@ -4,7 +4,7 @@
  "wiki_page": "Washer",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Appliance. Scope: Defines clothes-washer envelope, placement, leveling, water/drain/power interfaces, service clearances, and restraint if needed. Boundary: excludes rough utility-system design and appliance internal mechanisms.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,122 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "A Build 7 note says the dishwasher and washer are on 12/2/2.",
+   "quote": "Dishwasher + washer is on 12/2/2",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A Build 4 note under Washer says the trailing edge is inset 1.25 inches from the module edge.",
+   "quote": "Washer Trailing edge 1.25” inset from module edge",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Hardwiring can be done with plastic boxes if NM cable is used; this is rare, as hardwiring is often in metallic cable, which needs a metal box for ground.",
+   "quote": "Hardwiring can be done with plastic boxes if NM cable is used. This is rare, as hardwiring is often in metallic cable, which needs metal box for ground.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "quote": "Why aren’t plastic wall boxes used for hardwired devices? Because of coordination issues. Metal is extra work, and they don’t make plastic covers with knockouts.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Move the washer forward far enough that the first shelf does not hide its dials.",
+   "quote": "Move washer forward enough so that its dials are not hidden by first shelf.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "The washer outlet uses a GFCI even though codes don't require it for a washer; a GFCI is used if the outlet serves the washer area, not just the washer.",
+   "quote": "Washer outlet- use a GFCI even through codes don’t require it for a washer. GFCI is used if outlet is used to service washer area, not just washer.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What it meets",
+   "field": "neighbors",
    "text": "The standpipe runs from the trap to a washer box in the washer closet framing, and the washer box has Sharkbites ready for interconnection.",
+   "quote": "Standpipe assembly from trap to washer box i sin the washer closet framing. Washer box has sharkbites ready for interconnection.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The bottom shelf clears the washer water supply and power outlet.",
+   "quote": "Bottom shelf clears the washer water supply and power outlet.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "What washer do we plan for, and what are its width, depth and height with hoses?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 9
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "What washer do we plan for, and what are its width, depth and height with hoses?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "A Build 7 note says the dishwasher and washer are on 12/2/2. Do they share one circuit, or does the washer get its own?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

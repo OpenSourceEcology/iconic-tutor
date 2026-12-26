@@ -4,7 +4,7 @@
  "wiki_page": "sanding",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Surface-preparation process. Scope: Defines abrasion/smoothing of designated surfaces to the condition required for finish. Boundary: excludes material removal that changes design geometry and the coating/finish application itself.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,145 @@
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Sand after priming, not before.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Nail holes are plugged with spackle and larger holes with wood filler; one option is light, weak, fast drying, easily sandable and immediately paintable, but needs priming before paint.",
+   "quote": "Plug up nail holes with spackle Larger holes with wood filler Structural damage - correct with Bondo? 1 2 Light, weak, fast drying, easily sandable, immediately paintable. Need to prime before paint.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Devices are installed before painting, so any mistakes are caught without taking panels off and repainting.",
+   "quote": "Install devices prior to painting. This assures any mistakes are caught without need to take panels off and repaint.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "The cleanup list includes sanding walls and ceilings, and fine grit (200) sandpaper.",
+   "quote": "Cleanup Brush, blow, sand walls and ceilings Caulk - clean if needed Denatured alcohol Fine grit (200) sand paper",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A pole sander works best for sanding.",
+   "quote": "Pole sander works best for sanding.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Alcohol in BIN shellac loosens and releases latex from inside the system; the slide asks whether to run ammonia if it clogs.",
+   "quote": "Alcohol in BIN shellac will gunk out latex (loosens and releases) from inside system - careful. If clog - run ammonia?",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "On drywall, use a drywall primer.",
+   "quote": "About primer. Drywall - use drywall primer.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "field_sheet",
+   "text": "Take masking tape off by cutting the paint line, not by pulling the paint.",
+   "quote": "Take off masking tape by cutting paint, not pulling paint.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Primer runs and overspray on trim, from spraying without a mask, are scraped and sanded by hand with 220+ grit, then painted white, or just covered with white paint.",
+   "quote": "Primer runs on top trim, floor 1, and other primer overspray as no mask was used. Scrape, Sand paper, by hand. 220+ grit, manual - followed by white paint - or just white paint to cover it all.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Two-handed sanding worked great: 100 feet of wall at hand level, 4 feet or so tall, in 40 minutes.",
+   "quote": "2 Handed Sanding Shopping: Works great 100’ of wall at hand level (4’ or so tall, about half of top floor - bed 1, 2, bath, hall - still need stairs, big bedroom) in 40 minutes",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Surface preparation, filling, sanding, caulking, masking, painting, touch-up and cleanup: shared consumables and the same quality checks.",
-  "One slide says to sand after priming, not before, and a cleanup list includes sanding walls and ceilings. Is that cleanup sanding done after priming too?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Surface preparation, filling, sanding, caulking, masking, painting, touch-up and cleanup: shared consumables and the same quality checks."
+  },
+  {
+   "field": "sequence",
+   "text": "One slide says to sand after priming, not before, and a cleanup list includes sanding walls and ceilings. Is that cleanup sanding done after priming too?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "tools",
+   "text": "What grit do we use with the pole sander, and on which surfaces?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Gutter Downspout",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Rainwater component. Scope: Defines vertical conveyance from gutter outlet to the designated discharge/connection point. Boundary: excludes the gutter trough, site drainage system, and roof membrane.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,142 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "The downspout has two pathways, one of them a ground drain connected to a pond.",
+   "quote": "2 pathways - one is to ground drain connected to a pond",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The gutter drop is made of 3 pieces that are not glued.",
+   "quote": "Gutter drop is 3 pieces; not glued",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A gutter schema prompt gives the downspout a 7.3 inch wide hole, with a PVC coupler of 7.3 inch OD, 6.6 inch ID and 6 inches long as the gutter drop.",
+   "quote": "For the downspout, we have a hole 7.3” wide, with a pvc coupler of 7.3” OD and 6.6” ID and 6” long as the gutter drop.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The downspout table gives 160 sq ft of roof per square inch of downspout; a 2.5 inch square downspout handles 1000 sf of roof.",
+   "quote": "Downspout Table: 160 sq ft of roof /sq in of downspout. 2.5” square downspout handles 1000 sf of roof",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "A 6 inch pipe is acceptable: it gives 200 gpm flow rate, 1.9 inches/hr capacity vs 2.3 inches/hr if not occluded, capacity from a 10000 sf roof.",
+   "quote": "6” pipe Acceptable - gives 200 gpm flow rate. 1.9”/hr capacity vs 2.3”/hr if not occluded -capacity from 10000 sf roof.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "What it meets",
+   "field": "neighbors",
    "text": "The trellis is cut out for the gutter, and the trellis module should have the cutout already.",
+   "quote": "Cut out trellis for gutter (trellis module should have cutout already)",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What the drawing must show",
+   "field": "drawing",
    "text": "A drawing of the Hangar roof edge, showing how the TPO fits into it and how the gutter attaches, is to be made before the crew starts the roof edge.",
+   "quote": "Marcin will draw the Hangar roof edge, showing how the TPO fits into it and how the gutter attaches, before the crew starts that work.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A materials list for vinyl gutter includes 2 10 ft sticks of u-style vinyl gutter, 1 joint connector, 1 drop outlet, 2 end caps, a downspout, a downspout holder, an outlet and PVC cement.",
+   "quote": "So we'll also need (2) 10 ft sticks of u-style vinyl gutter + 1 joint connector + 1 drop outlet + 2 end caps + downspout + downspout holder + outlet + PVC cement",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Gutter Downspout schema slide labels an 8 inch hole and a 6.5 inch hole, both jigsawed, beside the 9.25 inch (2x10 lumber) gutter.",
+   "quote": "Gutter Downspout - Schema 2 pathways - one is to ground drain connected to a pond gutter gutter 9.25” (2x10 lumber) 8” hole (jigsawed) 6.5” hole (jigsawed)",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "function",
+   "text": "Asked how many gallons per minute a perfectly flat gutter 5.5 inches tall and 6.25 inches wide, 160 feet long with a 6 inch drain hole in the middle, could collect without overflowing, the slide answers 300 GPM.",
+   "quote": "If I have a gutter with dimensions of 5.5 inches tall and 6.25 inches wide, and assuming this gutter is perfectly flat, how many gallons per minute could this gutter collect without overflowing if the gutter is 160 feet and there is a 6-inch diameter drain hole in the middle? 300 GPM",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   }
  ],
  "open": [
-  "A gutter schema prompt cuts a 7.3 inch hole for a PVC coupler, while the downspout schema slide labels 8 inch and 6.5 inch jigsawed holes. Which hole should new gutters use?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "The downspout has two pathways and only the ground drain to a pond is named. Where does the other one go?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building.",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 9
+  {
+   "field": "dimensions",
+   "text": "A gutter schema prompt cuts a 7.3 inch hole for a PVC coupler, while the downspout schema slide labels 8 inch and 6.5 inch jigsawed holes. Which hole should new gutters use?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "The downspout has two pathways and only the ground drain to a pond is named. Where does the other one go?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

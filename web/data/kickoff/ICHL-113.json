@@ -4,7 +4,7 @@
  "wiki_page": "Expansion Tank Assembly",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Domestic-water equipment assembly. Scope: Defines thermal expansion tank, support, connection point, orientation, and clearance. Boundary: excludes water-heater internals and general distribution piping.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,133 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The parts list has PEX pipe in 1/2 inch and 3/4 inch, and PEX hanger clamps in 1/2 inch and 3/4 inch.",
+   "quote": "PEX pipe, ½”&¾” PEX hanger clamps, ½” & ¾”",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The expansion tank connection is 24 inches plus or minus 4 inches from the wall, 8 inches high.",
+   "quote": "Connect Expansion tank, 24” +/- 4” f wall, 8” high",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Leave 1/2 inch between a suspension clamp and a push-fit fitting.",
+   "quote": "Leave 1/2“ space between suspension clamp and push-fit fitting",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The tank adapter is connected to the tank in a vise with thread tape.",
+   "quote": "Connect tank adapter to tank in vise with thread tape",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "In the tankless heater notes, PEX can't be within 18 inches of the heater: IRC is silent on PEX to heaters, UPC doesn't allow it and needs the 18 inches.",
+   "quote": "P relief not needed in tankless. PEX can’t be within 18” of heater. IRC is silent on PEX to heaters, UPC doesn’t allow, needs the 18”.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The Bosch 3000T minitank needs an expansion tank, a 1/2 gallon on the cold side.",
+   "quote": "Bosch 3000T minitank actually requires expansion tank. Use ½ gal on cold side.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "A module that provides water to the outside hose, kitchen and bathroom is required to use Sharkbite quick connect for rapid assembly and PEX tubing for flexibility.",
+   "quote": "Provides water source to the outside water hose, kitchen, and bathroom Requirements: Uses Sharkbite quick connect for rapid assembly, and PEX tubing for flexibility",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
+  },
+  {
+   "field": "tools",
+   "text": "Build PEX assemblies: 1 hr from cheatsheets and parts, done while picking parts.",
+   "quote": "Build PEX assemblies. 1 hr from cheatsheets + parts. Do while picking parts.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Expansion tank life is 5 to 10 years.",
+   "quote": "Expansion Tank life is 5-10 years.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "function",
+   "text": "In the on-demand heater install notes: expansion tank not needed, but it is recommended for the minitank.",
+   "quote": "On-Demand Heater Install 6/2 wire Ground it - has 2 hots for 240V and 1 ground wire in 6/2 wire Expansion tank not needed, but it is recommended for the minitank.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test.",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "The expansion tank connects 24 inches, plus or minus 4, from the wall at 8 inches high. Which wall is that measured from, and what holds the tank?"
- ],
- "open_count": 7
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "The expansion tank connects 24 inches, plus or minus 4, from the wall at 8 inches high. Which wall is that measured from, and what holds the tank?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "33 Garage Door",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Large opening assembly. Scope: Defines garage-door panels/tracks/springs or mounting envelope, rough opening, clearances, and structural interfaces. Boundary: excludes garage-door opener electronics and surrounding wall framing beyond required support.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,173 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Garage Door page's build doc folder links slides on mounting garage doors.",
+   "quote": "Mounting garage doors",
    "source": {
     "title": "33 Garage Door",
     "url": "https://wiki.opensourceecology.org/wiki/33_Garage_Door"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The three upper sections are identical; only the bottom section has the weather strip.",
+   "quote": "3 upper sections are identical. Only bottom has weather strip.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The garage door is nominally the same size as the rough opening, hence the stop molding.",
+   "quote": "Garage Door Working Doc 5 - Ref Doc 3 Size of door is nominally same as rough opening. Hence ‘stop molding’.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The flag bracket takes 3 lag bolts into 2x material, predrilled 3/16 inch for 5/16 inch lags.",
+   "quote": "Fasten flag bracket with 3 lag bolts for 2x material (4). Predrill 3/16” for 5/16” lags.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The door weighs about 200 lb.",
+   "quote": "Door is about 200 lb.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Trim piece 2 is installed before piece 1 for tolerancing, so 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "quote": "Install 2 before 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 - and thus you don’t need to shim 1 to the door frame. This is part of the Trim-for-Shim Doctrine.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "The door installation work doc names Model 5ST instructions and says to use the door reinforcement bracket.",
+   "quote": "Door Installation work doc. Model 5ST Instructions. Door reinforcement bracket. Use it.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A door materials and supplies list includes string, caulk and caulk gun, 4 flashing corners, Vycor for the base, Future Flash for a flex sill pan, shims, a 4 foot level and a stapler for string.",
+   "quote": "Materials and Supplies: String Caulk + caulk gun 4 Flashing corners Vycor for base Future Flash for flex sill pan, ¾” Shims Level - 4’ Stapler for string",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "QC: the edge of the door is 1/2 inch from the track and the bottom of the track is 1/2 inch off the floor; make sure the track is not so high that rollers can fall out in the bottom-most position.",
+   "quote": "QC: edge of door is ½” from track (2), and bottom of track is off the floor (½”) as in (3). Make sure track is not so high that rollers can fall out in bottom-most position.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The hanger bracket attaches flat against a surface, and the installation instructions say 2x6 frame around the door for all hardware.",
+   "quote": "Installation Instructions Rear Track Hanger not included. Doesn’t need blocking, as it can be arranged to span 2 joists. Hanger bracket attached flat against a surface. They say 2x6 frame around door for all hardware",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The kit had 4 long brackets and no short ones, and long ones were used on the bottom.",
+   "quote": "There were 4 long brackets in kit, no short brackets. Used long on bottom.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A 2 inch protrusion into the garage was no good; a flat mounting surface (2x6) is needed for the garage door frame and flush hardware mounting.",
+   "quote": "2” protrusion into garage. No good, need flat mounting surface (2x6) for garage door frame and flush hardware mounting.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The suggested solution is 1x8 trim, either cut down to 6.75 inches or made to stick out the front of the house.",
+   "quote": "Solution suggestion: use 1x8 trim. Either cut it down to 6.75” or make it stick out the front of the house.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A slide asks whether the 1x10 of the garage door frame will make it more difficult to mount the garage door.",
+   "quote": "Will 1x10 of garage door frame make it more difficult to mount garage door??",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is the spring tension set with the door up or down?",
-  "Is this right? Prehung or purchased doors, windows and garage doors set into framed openings, shimmed, fastened and sealed, with their hardware.",
-  "The install used Model 5ST instructions. What width and height is the door we build?",
-  "What goes wrong most often on this, and what is the trick that prevents it?",
-  "The door instructions want a 2x6 frame around the door for all hardware, and the build notes suggest 1x8 trim cut to 6.75 inches. What frame should new builds use?"
- ],
- "open_count": 7
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "sequence",
+   "text": "Is the spring tension set with the door up or down?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Prehung or purchased doors, windows and garage doors set into framed openings, shimmed, fastened and sealed, with their hardware."
+  },
+  {
+   "field": "dimensions",
+   "text": "The install used Model 5ST instructions. What width and height is the door we build?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "neighbors",
+   "text": "The door instructions want a 2x6 frame around the door for all hardware, and the build notes suggest 1x8 trim cut to 6.75 inches. What frame should new builds use?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

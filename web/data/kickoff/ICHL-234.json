@@ -4,7 +4,7 @@
  "wiki_page": "Range Hood",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Kitchen ventilation appliance. Scope: Defines range-hood envelope, mounting, duct/discharge or recirculation interface, power, and relationship to cooktop/cabinet. Boundary: excludes general HVAC system and cabinetry beyond mounting/interface requirements.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,126 @@
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "One install slide says to install a 4.25 inch hole for 4 inch.",
+   "quote": "Install 4.25” hole for 4”",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Slide the vent back over the wire using the rear knockout, and use a button connector for ease of connection; the wire is 14/2.",
+   "quote": "Slide vent back over wire using rear knockout, use button connector for ease of connection. 14/2 wire.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The minimum duct size for a range hood is 4 inches, ideal for hoods 400 CFM and under; at 600 CFM the minimum duct size is 6 inches.",
+   "quote": "The minimum duct size for a range hood is 4”, which is ideal for range hoods 400 CFM and under. The higher the cubic feet per minute, the larger the duct you'll need. At 600 CFM, the minimum duct size is 6”.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "A range hood BOM slide lists 450 cfm, and its calculation says 250 CFM is needed for 15 air exchanges per hour in a 1000 cf kitchen.",
+   "quote": "450 cfm Calculations CFM for kitchen - for 15 exchanges per hour. Kitchen is 1000 cf. Each hour - 100 cfm gets us 6000 cf. Thus, need 250 CFM based on air exchange.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "quote": "Why aren’t plastic wall boxes used for hardwired devices? Because of coordination issues. Metal is extra work, and they don’t make plastic covers with knockouts.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Vinyl goes above the top of the hood to drain water, and the bottom flange of the hood is above the vinyl so there is no infiltration around the hood.",
+   "quote": "Vinyl goes above top of hood to drain water, and bottom flange of hood is above vinyl so there is no infiltration around hood.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Another slide gives a 6 inch hole, just to the right of a stud, at 80 inches high to center.",
+   "quote": "6” hole, just to right of stud @80” high to center",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The hood fan holder frame holds the vent hood, so its connection must be solid.",
+   "quote": "Hood Fan Holder Frame This holds vent hood, so connection must be solid",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   }
  ],
  "open": [
-  "One install slide cuts a 4.25 inch hole for 4 inch, and another gives a 6 inch hole. Which should new builds use, or do the two go with different duct sizes?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "One BOM lists a 450 cfm hood, which is over the 400 CFM a 4 inch duct suits. Do we keep a 4 inch duct?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
- ],
- "open_count": 10
+  {
+   "field": "dimensions",
+   "text": "One install slide cuts a 4.25 inch hole for 4 inch, and another gives a 6 inch hole. Which should new builds use, or do the two go with different duct sizes?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "One BOM lists a 450 cfm hood, which is over the 400 CFM a 4 inch duct suits. Do we keep a 4 inch duct?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

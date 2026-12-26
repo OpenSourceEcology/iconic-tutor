@@ -4,7 +4,7 @@
  "wiki_page": "Inverter AC Disconnect",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "PV AC safety/disconnect component. Scope: Defines accessible AC disconnect equipment between inverter output and downstream electrical system. Boundary: excludes inverter internals and branch/service equipment beyond terminals.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,156 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page links a build cheatsheet.",
+   "quote": "*Build cheatsheet",
    "source": {
     "title": "Inverter AC Disconnect",
     "url": "https://wiki.opensourceecology.org/wiki/Inverter_AC_Disconnect"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The AC disconnect cheatsheet says to cut 62 inches of 10/3 wire to the transfer switch, with a blank to write the actual length.",
+   "quote": "Cut 62” of 10/3 wire to the transfer switch. ______________________ actual",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The AC disconnect is mounted to the wall with 2 inch deck screws, its bottom lining up with the inverter.",
+   "quote": "Mount AC disconnect to wall with 2” deck screws, bottom lining up with inverter",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The input knockout is on the bottom left and the output knockout on the bottom right, each fitted with an LFNC fitting.",
+   "quote": "Knock out the input wire knockout on the bottom left, and the output wire knockout at the bottom right side. Add the LFNC fittings.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "quote": "Run panels E-W lenghtwise to minimize the runner lengths",
    "source": {
     "title": "PV Array Design Guide",
     "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "quote": "Metallic conduit is required for PV on rooftop and inside walls",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "quote": "Crimper for PV wire",
    "source": {
     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
-    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Through the entire start-up procedure, polarity is checked on wire pairs, and continuity at both ends of all feed wires is checked so wires do not cross.",
+   "quote": "Through entire procedure - check polarity on wire pairs, and check that wires do not cross by checking continuity at both ends of all feed wires",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A wiring diagram notes neutral feed-through, but spliced, with hots to the breaker and a ground bar.",
+   "quote": "Neutral Feed-Through, but spliced, hots to breaker. Has ground bar.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "quote": "To Do: Get PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Cut 13 inches of LFNC to the transfer switch.",
+   "quote": "Cut 13” LFNC to the transfer switch",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A diagram names a Square D QO 30A interior disconnect for usability, followed by a note asking 40A.",
+   "quote": "Square D QO 30AQO2L30SCP30A interior disconnect for usability. Tech draw. 40A?",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "The cheatsheet says 62 inches of 10/3 wire to the transfer switch and leaves a blank for the actual length. What length should go on the drawing?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
-  "A diagram names a Square D QO 30A interior disconnect, with a note asking 40A. Is the AC disconnect 30A or 40A?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 8
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "The cheatsheet says 62 inches of 10/3 wire to the transfer switch and leaves a blank for the actual length. What length should go on the drawing?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit."
+  },
+  {
+   "field": "parts",
+   "text": "A diagram names a Square D QO 30A interior disconnect, with a note asking 40A. Is the AC disconnect 30A or 40A?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  }
+ ]
 }

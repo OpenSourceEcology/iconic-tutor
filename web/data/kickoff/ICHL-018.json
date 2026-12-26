@@ -4,7 +4,7 @@
  "wiki_page": "Terrace Framing",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the terrace, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,230 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The railing is sheathed with ½ inch OSB on the outside and T1-11 on the inside.",
+   "quote": "Railing Tech Drawing Railing Notes Sheathing is T1-11 on the inside Sheathing is ½” OSB on the outside",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The railing assembly including sides is 228 inches (19 feet).",
+   "quote": "Railing Assembly with Sides is 228” (19’)",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Hurricane ties are attached to modules only.",
+   "quote": "Attach hurricane tie - to modules only.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Build the 3 posts first, then fit in blocking for the OSB.",
+   "quote": "Build 3 posts first, then fit in blocking for OSB",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "quote": "The Wall and Truss Module 4 ft × 8 ft wall Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "quote": "for light frame construction, structure in our system is simply 2x lumber and structural sheathing (OSB, plywood). The entire structure can be understood as components made of framing and trusses.",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Mounting the three railing posts takes a 1.25 inch hole saw.",
+   "quote": "Prep + Mount 3 railing posts. 1.25” hole saw.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side.",
+   "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat) This means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "The truss drawing shows front, side and top views, with a break line so it fits on one page.",
+   "quote": "Include the front, side, and top view Include a break line to make drawing fit on one page",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs.txt"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "Each parametric icon represents a family of parts, and its labels say which variant to use.",
+   "quote": "A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The railing parts list has three 4x4 posts, 40 inches long.",
+   "quote": "Railing BOM Railing Itemized [3] railing post kits [8] T1-11 sheets - inside of railing [13] hurricane ties (front railing to garage deck) [5.5] sheets of ½” OSB [6] 2x4x20 - ideally. Can do 2x4x16 and rest to fit Note the length is 19’ (fits between front and back walls of garage [3] 4x4 posts, 40” long [10’ total]",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The sheathing is 38 inches wide, allowing connection to the 2x8 top plate.",
+   "quote": "Sheathing is 38” wide, allowing connection to top plate (2x8)",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "EPDM goes under the post bases.",
+   "quote": "EPDM goes under the post bases",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Front OSB, railing OSB and railing T1-11 actually took 3 hours 45 minutes for 15 sheets, 15 minutes per sheet, not counting the small band below the gutter.",
+   "quote": "Actual: 3:45 to do front OSB, railing OSB, and railing T1-11. Does not include small band below gutter. 15 sheets. 15 minutes per sheet.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Top plate is a 2x8 on the right side and 2x6 on front and back.",
+   "quote": "2x8 top plate on right side 2x6 top plate on front and back",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The railing drawing shows a 3.5 inch water drainage gap.",
+   "quote": "Blocking is fit to place for edges of exterior and interior sheathing of railing 3.5” water drainage gap",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The top plate is a 2x8 that goes over the front and back walls.",
+   "quote": "Top plate is 2x8. It goes over the front and back walls",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The OSB extends 1.5 inches above the railing to the railing top plate, 38 inches total.",
+   "quote": "OSB extends 1.5” above the railing - to the top plate of railing (38” total)",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   }
  ],
  "open": [
-  "One slide says a 2x8 top plate on the right side and 2x6 on front and back. Another says the top plate is 2x8 and goes over the front and back walls. Is it 2x8 all round, or only on the right side?",
-  "The sources describe only the terrace railing and its posts. Does terrace framing also include the deck framing under it?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "The slides say to attach hurricane ties to modules only. How many hurricane ties go on a terrace, and what do they connect?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 11
+  {
+   "field": "parts",
+   "text": "One slide says a 2x8 top plate on the right side and 2x6 on front and back. Another says the top plate is 2x8 and goes over the front and back walls. Is it 2x8 all round, or only on the right side?"
+  },
+  {
+   "field": "what",
+   "text": "The sources describe only the terrace railing and its posts. Does terrace framing also include the deck framing under it?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "joints",
+   "text": "The slides say to attach hurricane ties to modules only. How many hurricane ties go on a terrace, and what do they connect?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

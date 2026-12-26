@@ -4,7 +4,7 @@
  "wiki_page": "Final Touchup List",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Quality-control process / punch-list artifact. Scope: Defines final inspection items, cosmetic/functional corrections, and closeout checks before occupancy or handoff. Boundary: excludes major redesign or incomplete primary construction that should have been resolved earlier.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,138 @@
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Baseboards are touched up before they are reinstalled.",
+   "quote": "Baseboard - touch it up prior to reinstall",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Nail holes are plugged with spackle and larger holes with wood filler; one option is light, weak, fast drying, easily sandable and immediately paintable, but needs priming before paint.",
+   "quote": "Plug up nail holes with spackle Larger holes with wood filler Structural damage - correct with Bondo? 1 2 Light, weak, fast drying, easily sandable, immediately paintable. Need to prime before paint.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Devices are installed before painting, so any mistakes are caught without taking panels off and repainting.",
+   "quote": "Install devices prior to painting. This assures any mistakes are caught without need to take panels off and repaint.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A spray painting note lists a 515 with a 40 inch extension, and an 18 inch backroller.",
+   "quote": "515 amd 40” extension, and 18” backroller",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Stains on the front door are remedied with 1000 grit and solvent, and 1000 grit rids it of primer mist.",
+   "quote": "Front door - some stains. Remedy: 1000 grit + solvent Front door - 1000 grit rids of primer mist",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "Paint and drywall items on the punch list: touch up interior and exterior paint, repair drywall dings and nail pops, caulk gaps at trim and countertops, repaint patched areas, remove paint drips, clean overspray.",
+   "quote": "=== Paint & Drywall === * [[Touch Up Interior Paint]] * [[Touch Up Exterior Paint]] * [[Repair Drywall Dings]] * [[Repair Nail Pops]] * [[Caulk Gaps at Trim]] * [[Caulk Countertops]] * [[Repaint Patched Areas]] * [[Remove Paint Drips]] * [[Clean Overspray]]",
    "source": {
     "title": "Final Touchup List",
     "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
    }
   },
   {
-   "label": "One page on site",
+   "field": "field_sheet",
    "text": "Take masking tape off by cutting the paint line, not by pulling the paint.",
+   "quote": "Take off masking tape by cutting paint, not pulling paint.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Masking defects are sanded with 1000 grit and feathered out with a little more stain.",
+   "quote": "Masking defects. Remedy: sand with 1000 grit, feather it out with a little bit of additional stain.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The final walkthrough section starts by verifying all punch list items are complete, no cosmetic damage and no water leaks.",
+   "quote": "=== Final Walkthrough === * [[Verify All Punch List Items Complete]] * [[Verify No Cosmetic Damage]] * [[Verify No Water Leaks]]",
+   "source": {
+    "title": "Final Touchup List",
+    "url": "https://wiki.opensourceecology.org/wiki/Final_Touchup_List"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Surface preparation, filling, sanding, caulking, masking, painting, touch-up and cleanup: shared consumables and the same quality checks.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 11
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Surface preparation, filling, sanding, caulking, masking, painting, touch-up and cleanup: shared consumables and the same quality checks."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "Who signs off the final punch list before handoff?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "checks",
+   "text": "The wiki's final punch list has paint, drywall and walkthrough items like any new house. Which of its items apply to our houses?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "16 Roof Gravel",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Roof ballast / finish layer. Scope: Defines gravel coverage, depth, retention, and loading area over the roof system. Boundary: excludes structural roof framing and membrane design except for protection/interface requirements.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,154 @@
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "At the front, use water stop, install the termination bar pinching the EPDM under it, and trim the excess EPDM off.",
+   "quote": "Use water stop at the front. Install the termination bar on the front, pinching the EPDM under it. Trim the excess EPDM off.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "In the task list, pea gravel is hoisted and spread after the top band mount and gravel mesh, top band, rubber caulk and membrane puncture fixes, and before the PV runners and band mount are stained.",
+   "quote": "Install Top Band mount + Gravel Mesh Install Top Band except 1 piece Rubber caulk top band (3 sides) Fix any Roofing Membrane punctures Hoist and Spread Pea Gravel Stain PV runners + Band Mount",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Drip cap comes in two SKUs; the generic one is half the price and not special order.",
+   "quote": "Drip Cap. Specs. Note that there are 2 SKUs - 2 different products. The generic one is ½ the price, and not special order.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "No direct UV falls onto the EPDM; the roof trim shades it.",
+   "quote": "No direct UV falls onto EPDM (roof trim shades it)",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "Bulk river gravel was priced at $40 per ton in 2022.",
+   "quote": "=Bulk= https://hollidaysand.com/product/river-gravel/ $40/ton in 2022",
    "source": {
     "title": "Pea Gravel Sourcing",
     "url": "https://wiki.opensourceecology.org/wiki/Pea_Gravel_Sourcing"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The top band is nailed with a framing nailer.",
+   "quote": "Install top band on all 4 sides, nail with framing nailer",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Top trim installed too early blocks moving PV materials onto the roof.",
+   "quote": "Top trim can’t be installed prior to moving all the PV materials to the roof - otherwise the trim is in the way.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "If a strip of EPDM cutoff about 5 ft wide from 20x50 ft stock (44 ft long roof) is used, the T1-11 can be cut at the 6.5 inch mark.",
+   "quote": "Thus, if we are using a strip of EPDM cutoff of about 5’ wide from 20x50’ stock (44’ long roof) - we can cut the T1-11 at the 6.5” mark.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Gravel is hoisted and spread roughly to keep half fill at the runners for staining, with gravel against the top band to protect the rubber caulk.",
+   "quote": "Gravel. hoist and spread roughly to maintain half fill at the runners for staining. Gravel against the top band to protect the rubber caulk.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "On pallets, pea gravel comes 64 bags of 50 lb per pallet.",
+   "quote": "=Pallets= *64 bags of 50 lb per pallet.",
+   "source": {
+    "title": "Pea Gravel Sourcing",
+    "url": "https://wiki.opensourceecology.org/wiki/Pea_Gravel_Sourcing"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "With the gravel in place, the joists and roof edge 2x6 are spray-stained, then the gravel is smoothed to the top of the runners.",
+   "quote": "Stain. With gravel in place - spray-stain the joists + roof edge 2x6 Smooth gravel, take it to the top of runners.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "The gravel is smoothed to the top of the runners. How deep does that make the gravel layer?",
-  "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "The gravel is smoothed to the top of the runners. How deep does that make the gravel layer?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "The sourcing page lists bulk river gravel and 50 pound bags on pallets. Which goes on the roof, and what size of gravel?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

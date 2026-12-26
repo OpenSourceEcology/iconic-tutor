@@ -4,7 +4,7 @@
  "wiki_page": "marking",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Construction process. Scope: Defines reference-mark creation for cuts, holes, locations, and assembly alignment. Boundary: excludes the downstream cutting/fastening operation and design dimensions that originate elsewhere.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,127 @@
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Mark the interior sill plate and top plate; it helps locate everything and takes 2 hours once the blueprint is available.",
+   "quote": "Mark sill plate and top plate - interior. Helps locate everything. 2 hrs once blueprint available.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The electrical box jig is measureless, and its templates are modular and interchangeable, located with 2 pins.",
+   "quote": "Electrical Box Jig boxjig.fcstd Design Rationale: Jig is immediately (3 seconds) removable with 2 toggle clamps Jig bottoms out with edge of workpiece 2 toggle clamps hold jig securely to beadboard for routing Jig is measureless Centering done via telescoping guide Templates are modular/interchangeable. Located with 2 pins",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "One build note says to use non-measurement (landmarks) as much as possible, for example setting the stair wall sill plate from the top of the door cutout without measuring.",
+   "quote": "Uses non-measurement (landmarks) as much as possible. For example, door cutout - we can set the stair wall sill plate from the top, without measuring.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A note on the Marking page says to find a way to hold a marker with ready access, whether attached, in a pocket or otherwise.",
+   "quote": "Find a way to hold a marker with ready access, whether attached, pocket, etc.",
    "source": {
     "title": "Marking",
     "url": "https://wiki.opensourceecology.org/wiki/Marking"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "For window outside trim, cut multiple pieces at a time: mark the length, then stagger them at an angle to cut at once, using a clamp and cordless saw.",
+   "quote": "Window Outside Trim See Window Trim. See CAD. Notes: Use ⅜” spacer, shoot upside down Cut multiple at a time Mark length. Then stagger at an angle to cut at once. Use clamp + cordless saw.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The marking phase is when bottom and top plates and the remaining penetrations through the double wall floor are done.",
+   "quote": "The marking phase is when bottom and top plates, and outstanding penetrations through the double wall floor are done",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "When installing panels in the house, mark all 46 joist locations on the vertical walls for nailing, as they will be hidden.",
+   "quote": "Installation in House: Move materials to 2nd floor - stand panels on bed of pickup Mark all joist locations (46) on the vertical walls for nailing (as they will be hidden)",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Shop aids and methods reused across modules: jigs, saw guides, sprayer, tool holders, marking and cutting.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 13
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Shop aids and methods reused across modules: jigs, saw guides, sprayer, tool holders, marking and cutting."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "Do we mark with a marker or a pencil?"
+  },
+  {
+   "field": "tools",
+   "text": "How do we hold a marker so it can be grabbed and put back in seconds, and does the Velcro attachment do that?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

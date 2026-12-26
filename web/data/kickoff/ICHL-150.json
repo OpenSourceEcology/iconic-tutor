@@ -4,7 +4,7 @@
  "wiki_page": "PV Mounting",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "PV mechanical mounting system. Scope: Defines brackets/rails/fasteners and attachment geometry securing PV modules to the supporting roof/structure. Boundary: excludes PV electrical wiring and module internals.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,252 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The crash course build instructions take 25 feet of treated 2x6, cut a slot for the front PV mounts, and cut it into 54 segments of 5.5 inches.",
+   "quote": "Build Instructions Take 25’ of 2x6 treated, cut slot for Front PV Mounts Cut into [54] 5.5” segments",
    "source": {
     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
-    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The Build 3 notes give 39.5 inches outer distance between mounts, to be verified exactly with a test and single screw mount.",
+   "quote": "39.5” outer distance between mounts (verify exactly with test and single screw mount)",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Front mounts take 2.5 inch deck screws, 2 per mount; back mounts take 3 inch deck screws, 1 per mount.",
+   "quote": "Install Front PV Mounts with 2.5” deck screws, 2 screws per mount Install back PV Mounts with 3” deck screws, 1 per mount",
    "source": {
     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
-    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "A string line locates the PV panel back for the whole row; then the support block comes out and the other rear support is mounted using the string line as guide.",
+   "quote": "Run a string line to locate the PV panel back for the whole row Take out the support block, mount the other rear support using string line as guide.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "quote": "Run panels E-W lenghtwise to minimize the runner lengths",
    "source": {
     "title": "PV Array Design Guide",
     "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The SEH 4 build doc's PV screw schedule is 800 lb uplift, 400 lb shear.",
+   "quote": "PV Screw Schedule - 800 lb uplift, 400 lb shear",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "quote": "Metallic conduit is required for PV on rooftop and inside walls",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "quote": "Crimper for PV wire",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Next to its link on block and joist hangers, the PV Mounting page notes that in real life, panels were screwed directly to mounts.",
+   "quote": "Block and joist hangers. In real life, panels were screwed directly to mounts",
+   "source": {
+    "title": "PV Mounting",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Mounting"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Through the entire start-up procedure, polarity is checked on wire pairs, and continuity at both ends of all feed wires is checked so wires do not cross.",
+   "quote": "Through entire procedure - check polarity on wire pairs, and check that wires do not cross by checking continuity at both ends of all feed wires",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "quote": "To Do: Get PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The same instructions take 54 feet of treated 2x4, cut it into 12 inch sections, and cut the front mount slot in 54 sections, a bunch at a time held by a clamp.",
+   "quote": "Take 54’ of 2x4 treated, cut into 12” sections Cut slot Front Mount slot in [54] sections, with a bunch at a time held by a clamp",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The mounts are mounted 1/2 inch above the EPDM for moisture mitigation and so as not to puncture the EPDM.",
+   "quote": "Mount the mounts ½” above the EPDM for moisture mitigation and not to puncture EPDM",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The SEH 4 build doc gives 8 screws total through the panel for a minimum of 800 lb uplift.",
+   "quote": "8 screws total through panel - min 800 lb uplift",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "function",
+   "text": "The Hangar + RLF cheatsheet deck says to design for 3000 lb lift loads per string and up to 1000 lb uplift per panel for fastener considerations.",
+   "quote": "Design for 3000 lb lift loads per string and up to 1000 lb uplift per panel for fastener considerations.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The SEH 4 build doc lists 63 feet of LP Smartside, or 4 sticks, as 54 pieces of 10 inch and 54 of 4 inch.",
+   "quote": "[63’] LP Smartside - or 4 sticks $$22 54 pieces of 10” and 54 of 4”",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The SEH 4 cut list gives 54 pieces of 10 inch LP and 54 of 4 inch, each with a 10 degree angle.",
+   "quote": "Cut list: [54] 10” LP with 10° angle [54] 4” with 10 degree angle",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A list of PV mounting issues in the SEH 4 build doc includes a simple interface to mounting rails with 12 screws per panel.",
+   "quote": "PV Mounting Issues Prior Art with Components Location of PV panels, number for 6kW inverter Voltage of strings Feed to Inverter pictures and manual Simple interface to mounting rails - 12 screws per panel",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The SEH 4 build doc uses 4 hurricane ties per panel.",
+   "quote": "4 hurricane ties per panel",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The SEH 4 build doc gives the solar panel angle as 12 degrees, 5 degrees off the optimal summer angle.",
+   "quote": "Our solar panel angle is 12 deg - or 5 deg off the optimal summer angle.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In the crash course instructions, the panel fits into the front mount and a single 2 inch deck screw goes through the panel frame into it, and the same at the back mount.",
+   "quote": "Fit PV panel into front mount Screw in a single 2” deck screw through panel frame into front mount Fit PV panel into back mount Screw in a single 2” deck screw through panel frame into back mount",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Build 3 panel mount drawing slits a 2x4 board and cuts it into 5.5 inch segments, which eliminates the need for a hurricane tie at the front of the panel.",
+   "quote": "Slit 2x4 board, then cut into 5.5” long segments Need 54 of these - or 3 sticks of 8’ if use 10-⅝” per pair. (5.25” pieces) Eliminates need for hurricane tie at front of panel!",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   }
  ],
  "open": [
-  "SEH 4 cut LP Smartside pieces, Build 3 used slit 2x4 that needs no front tie, and the crash course procedure cuts slotted treated 2x6 and 2x4. Which mount should new builds use?",
-  "The crash course procedure puts one 2 inch screw through the frame into each front and back mount, and the SEH 4 build doc says 8 screws through each panel. Which should new builds use?",
-  "The SEH 4 screw schedule is 800 lb uplift, and the Hangar and RLF cheatsheet designs for up to 1000 lb uplift per panel. Which should new houses use, or does each fit its own building?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 7
+  {
+   "field": "variants",
+   "text": "SEH 4 cut LP Smartside pieces, Build 3 used slit 2x4 that needs no front tie, and the crash course procedure cuts slotted treated 2x6 and 2x4. Which mount should new builds use?"
+  },
+  {
+   "field": "joints",
+   "text": "The crash course procedure puts one 2 inch screw through the frame into each front and back mount, and the SEH 4 build doc says 8 screws through each panel. Which should new builds use?"
+  },
+  {
+   "field": "function",
+   "text": "The SEH 4 screw schedule is 800 lb uplift, and the Hangar and RLF cheatsheet designs for up to 1000 lb uplift per panel. Which should new houses use, or does each fit its own building?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  }
+ ]
 }

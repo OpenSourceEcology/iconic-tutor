@@ -4,7 +4,7 @@
  "wiki_page": "Fire Protection",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Code / safety system — needs OSE-specific confirmation. Scope: Defines building fire-resistance, separation, detection, or protection provisions represented in the housing library. Boundary: excludes generic fire-safety practice not documented or adopted for the specific OSE design.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,167 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Fire proof doors are 16 gauge steel and fire resistant doors are 24 gauge.",
+   "quote": "Fire proof doors are 16 ga steel. Fire resistant is 24 ga.",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "For high boxes, lights are 12 inches from the top and smoke alarms 8 inches from the top.",
+   "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The 100A SER cable runs directly through a 1.5 inch hole in the studs and above the door, with 1/2 inch drywall for fire rating.",
+   "quote": "100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door. ½” drywall for fire rating",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Wiring and other conduits go in after penetrations and before sheathing, blocking also goes in before sheathing, and the sheathing includes the firestop.",
+   "quote": "Penetrations - can’t close up access prior to all wire runs or other conduit, etc. Wiring and other conduits - need to install prior to sheathing, but after penetrations. Blocking - need specific locations of mounts, prior to sheathing Sheathing - firestop included",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "In the fire code notes on garages, the wall must have 1/2 inch drywall or some fire proofing; the note then asks whether to just use steel roofing, and says Code.",
+   "quote": "Steel door or some form of fire-protective door must be used for garages, and walls should be flame resistant as a good practice. Read more about myths and realities of this. Wall must have ½” drywall or some fire proofing. Just use steel roofing? Code",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Under the stairs there is drywall and beadboard; 3/4 inch is routed through the beadboard to close the fire pathway by inserting drywall into the routed gap.",
+   "quote": "Under stairs there is drywall and beadboard We route ¾” through beadboard to close fire pathway by inserting drywall into routed gap",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What it meets",
+   "field": "neighbors",
    "text": "A wall noted with a power meter and a GFCI outlet on the other side needs drywall as a firewall.",
+   "quote": "Needs drywall as firewall Power Meter GFCI outlet on other side Wiring for 2 lights",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The subpanel wiring slide notes a 20 minute fire rated door, with the wire routed on top.",
+   "quote": "Subpanel Wiring 50’ wire to on-demand water heater LP212 manual. Marey 14.5kW vBOM 100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door. ½” drywall for fire rating 20 minute fire rated door. Wire routed on top.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "function",
+   "text": "Garages need a steel or other fire-protective door, and walls should be flame resistant as good practice.",
+   "quote": "Steel door or some form of fire-protective door must be used for garages, and walls should be flame resistant as a good practice.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The routed line under the stairs is too difficult to route, and the drywall would be impossible to insert unless the beadboard is taken off the sides, as it would be 3/4 inch wider than the available space.",
+   "quote": "Line is too difficult to route. Only feasible way would be to slit with circular saw. Ideally, a 2 blade circular saw. Otherwise, it’s a small detail. And- it would be impossible to insert the drywall in there, unless beadboard is taken off the sides! Drywall would be ¾” wider than available space",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "In a sentence or two, what is this module and what job does it do in the building?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "One slide has a 20 minute fire rated door; the design guide says fire proof doors are 16 gauge steel and fire resistant ones 24 gauge. Which door do we specify for the garage?",
-  "What may a designer change on this, and within what limits? What must never change?",
-  "Apart from the garage wall and the drywall under the stairs, which other fire measures does the house have, such as firestops at penetrations or detector layout?"
- ],
- "open_count": 16
+  {
+   "field": "what",
+   "text": "In a sentence or two, what is this module and what job does it do in the building?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "One slide has a 20 minute fire rated door; the design guide says fire proof doors are 16 gauge steel and fire resistant ones 24 gauge. Which door do we specify for the garage?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "Apart from the garage wall and the drywall under the stairs, which other fire measures does the house have, such as firestops at penetrations or detector layout?"
+  },
+  {
+   "field": "why",
+   "text": "Why do we build it this way and not the usual way? What did earlier builds teach?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "What tools does it take, how many people, and how long for a first-timer compared with a practiced crew?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "function",
+   "text": "Is half-inch drywall plus a steel garage door the adopted fire standard for the garage wall, or is it still marked as a code check?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

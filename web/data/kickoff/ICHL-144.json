@@ -4,15 +4,16 @@
  "wiki_page": "PV DC Disconnect",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "The DC disconnect disconnects rooftop PV from the inverter and is located inside, at the power center next to the inverter.",
+   "quote": "where DC disconnect disconnects rooftop PV from inverter, and is located inside - at the power center next to inverter.",
    "source": {
     "title": "PV DC Disconnect",
     "url": "https://wiki.opensourceecology.org/wiki/PV_DC_Disconnect"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "PV DC safety/disconnect component. Scope: Defines DC disconnect equipment between array/combiner and inverter, including mounting and conductor interfaces. Boundary: excludes PV modules, inverter internals, and AC-side equipment.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +21,177 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Preparing the DC disconnect module includes installing a 63A DC breaker and a 1A ground fault protection breaker with a 1A fuse.",
+   "quote": "Prepare the DC disconnect module Drill mounting holes Premount the breakers to determine adapter locations Drill out the hole for the power feed wire in the back, and power output hole in the side Connect LFMC adapters on these holes Install 63A DC breaker and 1A ground fault protection breaker with 1A fuse installed",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The DC disconnect is mounted next to the inverter with the bottoms of both lined up.",
+   "quote": "Mount the DC disconnect next to inverter such that the bottom of inverter and DC disconnect line up",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "For the DC disconnect pre-assembly, the box is mounted after beadboard, so the build order is blocking, apertures, preassembly, beadboard, then box mounting.",
+   "quote": "Power Center Pre-assemblies: DC Disconnect Notes: ½” LFMC feeds the box from the back Challenge: pre-wiring and fitting, such that box is mounted in minutes to a predesigned, pre-blocked, pre-apertured location Box mounted after beadboard - so build order is blocking/apertures/preassembly/beadboard/box mounting.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "One ground fault protection slide gives a 1000V rating on fuse, holder and breaker, and 600V on the Wago.",
+   "quote": "1000V rating on fuse, holder, breaker, 600V Wago",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The PV DC Disconnect page says it also has a ground fault protection system for the PV panels.",
+   "quote": "It also has a ground fault protection system for the PV panels",
    "source": {
     "title": "PV DC Disconnect",
     "url": "https://wiki.opensourceecology.org/wiki/PV_DC_Disconnect"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "quote": "Metallic conduit is required for PV on rooftop and inside walls",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "quote": "Crimper for PV wire",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In a ground fault the ground reference of the DC negative is broken and the inverter turns off; this can be tested by removing the 1A ground fault protection fuse, which simulates a ground fault.",
+   "quote": "DC Disconnect Ground Fault protection: in case of ground fault, ground reference of - DC is broken and inverter turns off. We can test tnis by removing the 1A ground fault protection fuse (simulates a ground fault)",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "quote": "To Do: Get PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A PV Ground Fault Protection Detail slide says a 15A fuse is required, and that the fuse connects between the negative of the PV and earth ground.",
+   "quote": "PV Ground Fault Protection Detail 15A fuse required Solid (effective) ground Fuse connects between negative of PV and earth ground",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The build cheatsheet says to connect the DC feed wire to the breaker, and that polarity does not matter.",
+   "quote": "Connect the DC feed wire to the breaker, polarity doesn’t matter.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "parameters",
+   "text": "Another ground fault protection slide lists both 1000V on fuse, holder and breaker with 600V on the Wago, and 1000V on fuse, holder and lightning arrestor with 500V on the breaker.",
+   "quote": "1000V rating on fuse, holder, breaker, 600V Wago 1000V rating on fuse, holder + lightning arrestor, 500V on breaker",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "function",
+   "text": "In normal function the negative of the PV panels is connected to ground, draining small induced voltages from frames; shorts into frames pop the fuse, and the inverter should shut down from undervoltage.",
+   "quote": "Normal Function: negative of PV panels is connected to ground. Drains small induced voltages from frames, but not shorts into frames. Shorts into frames pop the fuse, and inverter should shut down from undervoltage.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In the power-on checks, the DC disconnect feed is 270VDC and polarity matters; the output is 0, then 270VDC when the breaker is turned on.",
+   "quote": "DC disconnect - feed 270VDC - polarity matters. Output 0, then 270VDC upon turning breaker on.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "The cheatsheet installs a 1A ground fault protection breaker with a 1A fuse, but a ground fault protection detail slide says a 15A fuse is required. Which fuse goes in?",
-  "The build cheatsheet says polarity does not matter when connecting the DC feed to the breaker, and the power-on checks say polarity matters at the DC disconnect feed. Which should the field sheet say?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 8
+  {
+   "field": "parts",
+   "text": "The cheatsheet installs a 1A ground fault protection breaker with a 1A fuse, but a ground fault protection detail slide says a 15A fuse is required. Which fuse goes in?"
+  },
+  {
+   "field": "joints",
+   "text": "The build cheatsheet says polarity does not matter when connecting the DC feed to the breaker, and the power-on checks say polarity matters at the DC disconnect feed. Which should the field sheet say?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  }
+ ]
 }

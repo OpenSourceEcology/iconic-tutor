@@ -4,7 +4,7 @@
  "wiki_page": "34 Kitchen Cabinets",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Millwork assembly. Scope: Defines kitchen cabinet boxes, doors/drawers, mounting, layout, and immediate countertop/appliance interfaces. Boundary: excludes countertop material fabrication, appliance internals, and plumbing/electrical rough-in except at connection points.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,182 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page links a Cabinet Build Cheatsheet.",
+   "quote": "Cabinet Build Cheatsheet",
    "source": {
     "title": "34 Kitchen Cabinets",
     "url": "https://wiki.opensourceecology.org/wiki/34_Kitchen_Cabinets"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Spacer 1 is a 3/4 inch flat 1x2 on cabinet 1, predrilled and countersunk.",
+   "quote": "Add spacer 1 (¾” flat on cabinet 1) to first cabinet (1x2). Predrill screws and countersink.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Cabinet alignment starts by measuring the cabinets to verify 34.5 inches.",
+   "quote": "Measure cabinets, verify 34.5”",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Cabinet 4 is clamped to cabinet 3, predrilled from inside, and joined with 1-5/8 inch screws.",
+   "quote": "Clamb cabinet 4 to 3, predrill 3 from inside, and connect 4 to 3 with 1-⅝” screws",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The wiki says to start with wall cabinets so floor cabinets are not damaged.",
+   "quote": "Procedure - start with wall cabinets, so you don't damage floor cabinets if you build floor cabinets first,",
    "source": {
     "title": "34 Kitchen Cabinets",
     "url": "https://wiki.opensourceecology.org/wiki/34_Kitchen_Cabinets"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Install piece 2 before piece 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "quote": "Install 2 before 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 - and thus you don’t need to shim 1 to the door frame. This is part of the Trim-for-Shim Doctrine.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A laser is used to align the tops of cabinets.",
+   "quote": "Use vertical alignment, with laser to align top of cabinets",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Cabinets 2 and 5 have their backs ripped out and cabinet 3 needs a hole for the expansion tank line.",
+   "quote": "Rip out back of cabinet 2 and 5. Cut hole for expansion tank line in cabinet 3.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Shoot a laser around at 34.5 inches plus whatever the floor unevenness is, then place shims at cabinet bottom locations so there is 34.5 inches above the shims everywhere.",
+   "quote": "Shoot laser around 34.5”+ whatever unevenness of floor is: ________-___ Measure everywhere the laser shoots, next to wall and front, to verify that lowest height to floor is 34.5” Place shims at cabinet bottom locations as needed everywhere so that there is 34.5” above shims everywhere",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Between getting space 5 and space 6 correct, the dishwasher is dry fitted.",
+   "quote": "Get space 5 correct Dry fit dish-washer Get space 6 correct",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Use tape or a track saw so as not to chip the edges.",
+   "quote": "Use tape or track saw to not chip edges.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Leave a 24 inch gap, plus or minus 1/8 inch, between spacer 1 and cabinet 2.",
+   "quote": "Leave 24” +/- 1/8” space between spacer 1 and cabinet 2. (verify 24”)",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Attach 8 corner brackets from the cabinets to the butcher block.",
+   "quote": "Attach 8 corner brackets of cabinets to butcher block.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In one procedure the countertop is attached, finished, sanded and oiled before the cabinets above the sink and stove are done.",
+   "quote": "Attach countertop Finish other cabinet. Fine Finish the countertops Sand Butcher block oil Do cabinet above sink. Do cabinet above stove.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The front face joining cabinets 4 and 5 must span at least 36.25 inches.",
+   "quote": "Install front face, connecting cabinets 4-5. Space is 36.25” - make sure front face is this or more.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   }
  ],
  "open": [
-  "The wiki says to start with wall cabinets so you don't damage the floor cabinets, but one procedure finishes the countertop first and does the cabinets above the sink and stove after. Which order do we teach?",
-  "Besides the numbered kitchen cabinet run in the cheatsheet, which other cabinet layouts need documenting?",
-  "Are the cabinet boxes bought or built, and if built, from what stock?",
-  "Is this right? Finish carpentry: cut-to-fit trim and cabinet, countertop and shelf assemblies fastened with finish nails and screws.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 7
+  {
+   "field": "sequence",
+   "text": "The wiki says to start with wall cabinets so you don't damage the floor cabinets, but one procedure finishes the countertop first and does the cabinets above the sink and stove after. Which order do we teach?"
+  },
+  {
+   "field": "variants",
+   "text": "Besides the numbered kitchen cabinet run in the cheatsheet, which other cabinet layouts need documenting?"
+  },
+  {
+   "field": "parts",
+   "text": "Are the cabinet boxes bought or built, and if built, from what stock?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Finish carpentry: cut-to-fit trim and cabinet, countertop and shelf assemblies fastened with finish nails and screws."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Repairing Scratched Metal",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Finish repair process. Scope: Defines localized repair/touch-up of scratched factory-finished or coated metal. Boundary: excludes structural metal repair and wholesale repainting of intact surfaces.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,131 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page says to use Bondo on scratched metal: apply, fine sand, then paint.",
+   "quote": "Use Bondo - apply, fine sand, then paint",
    "source": {
     "title": "Repairing Scratched Metal",
     "url": "https://wiki.opensourceecology.org/wiki/Repairing_Scratched_Metal"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "For Bondo, put a thin line of hardener across a wad of paste and use a spreader.",
+   "quote": "Bondo Paste + hardener Thin line of hardener across wad of paste - like this cut Use a spreader",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Nail holes are plugged with spackle and larger holes with wood filler; one option is light, weak, fast drying, easily sandable and immediately paintable, but needs priming before paint.",
+   "quote": "Plug up nail holes with spackle Larger holes with wood filler Structural damage - correct with Bondo? 1 2 Light, weak, fast drying, easily sandable, immediately paintable. Need to prime before paint.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Devices are installed before painting, so any mistakes are caught without taking panels off and repainting.",
+   "quote": "Install devices prior to painting. This assures any mistakes are caught without need to take panels off and repaint.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "Bondo comes as a paste and a hardener.",
+   "quote": "Bondo Paste + hardener",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A spray painting note lists a 515 with a 40 inch extension, and an 18 inch backroller.",
+   "quote": "515 amd 40” extension, and 18” backroller",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Alcohol in BIN shellac loosens and releases latex from inside the system; the slide asks whether to run ammonia if it clogs.",
+   "quote": "Alcohol in BIN shellac will gunk out latex (loosens and releases) from inside system - careful. If clog - run ammonia?",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "On drywall, use a drywall primer.",
+   "quote": "About primer. Drywall - use drywall primer.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "field_sheet",
+   "text": "Take masking tape off by cutting the paint line, not by pulling the paint.",
+   "quote": "Take off masking tape by cutting paint, not pulling paint.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Which scratched metal items get this repair, and what grit sands the Bondo before paint?",
-  "Is this right? Surface preparation, filling, sanding, caulking, masking, painting, touch-up and cleanup: shared consumables and the same quality checks.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 9
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "Which scratched metal items get this repair, and what grit sands the Bondo before paint?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Surface preparation, filling, sanding, caulking, masking, painting, touch-up and cleanup: shared consumables and the same quality checks."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What primer and paint go over the Bondo on metal, and how long does it take to cure?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

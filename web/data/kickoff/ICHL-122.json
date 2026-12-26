@@ -4,7 +4,7 @@
  "wiki_page": "21 Sewer Hookup",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Sewer service interface. Scope: Defines the house-to-external sewer connection, including lateral pipe, slope, transition, and accessible connection point. Boundary: excludes interior branch drains and municipal sewer beyond the property/connection boundary.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,178 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page links a build procedure for water and sewer.",
+   "quote": "*Build procedure for water and sewer",
    "source": {
     "title": "21 Sewer Hookup",
     "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The wiki notes that sewer depth calculations are critical for slope: over 100 feet at 1/4 inch per foot drop, the overall drop is 24 inches.",
+   "quote": "*Sewer depth calculations - critical for slope. Note that over 100 feet - at 1/4\" per foot drop - the overall drop is 24 inches.",
    "source": {
     "title": "21 Sewer Hookup",
     "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Glue long pipe runs with the bell uphill for sewer.",
+   "quote": "Glue long pipe runs - Bell uphill for sewer",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Before the backhoe arrives, the cleanout is prepared: cut the drain to size, glue the riser, add the 45 degree bend and 90 degree drop.",
+   "quote": "Prepare cleanout prior to backhoe work - cut drain to size, glue the riser, add the 45 degree bend, 90 degree drop",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Slope for 4 inch sewer pipe is 1/4 to 1/2 inch per foot, and gravel is used to get the pipe level.",
+   "quote": "Gravel required for sewer to get the sewer level. Slope for 4” pipe is ¼”-½” per foot",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Tracer wire should be used for the sewer line.",
+   "quote": "Tracer wire for sewer line - Yes, should be used.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Use a plane or rotary laser, not a transit; a transit requires 2 people.",
+   "quote": "Use plane or rotary laser, not transit as here. Transit requires 2 people.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Sewer lines are typically deep; if so, dig a large pit and step down to the bottom so it does not cave in on you, or use trench boxes or shoring.",
+   "quote": "Typically, sewer lines are deep. If they are deep, you need to dig a large pit and you need to step down to the bottom so that it doesn't cave in on you, or use trench boxes or shoring .",
+   "source": {
+    "title": "21 Sewer Hookup",
+    "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Run a string line from beginning to end and mark the exact level near the inside bottom of the trench with white spray paint; smooth and tamp gravel against the string line, then install and glue the pipe.",
+   "quote": "Run a string line from beginning to end, and Mark exact level near inside bottom of trench with white spray paint Work against string line to smooth + tamp gravel with backhoe bucket Once gravel is tamped for final gravel level - install pipe and glue",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "At the 1005 Sycamore hookup, the 4 inch sewer line drops 5 feet into the 8 inch sewer main.",
+   "quote": "1005 Sycamore Sewer Hookup Sewer main depth is 9.5’. 4” sewer line drops 5’ into the 8” sewer main.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Plan to dig the water trench and install the water pipe before the sewer, as it likely needs to go deeper and the two are next to each other (you cannot dig under the cleanout once it is installed).",
+   "quote": "Plan to dig water trench and install water pipe prior to sewer, as it likely needs to go deeper and both are next to each other (can’t dig under cleanout once installed)",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Use rock and compact it properly so the sewer connection does not break off where it transitions from horizontal to vertical.",
+   "quote": "So make sure that you use rock and compact it properly so that the sewer connection does not break off at the point where it transitions from horizontal to the vertical of the sewer.",
+   "source": {
+    "title": "21 Sewer Hookup",
+    "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The sewer and water prep work says to mark depths of 64, 28 and 45 inches at the house, the dip and the sewer.",
+   "quote": "Overall Sewer + Water Build Procedure - Prep Work Work Planning: Mount the meter base - Blocking + thru-hole - Meter Base + Main Panel Mark Lines - sewer and water Use white spray paint Run string line Mark water pit, sewer tap hole, water tap hole Mark depths - 64, 28, 45” - at house, dip, and sewer",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Sewer line detail: dig 4 feet deep starting at the house, in a straight line, so you end up 3 feet deep at the lower spot; drop the 30 inches after the cleanout and add 6 inches for gravel.",
+   "quote": "Sewer Line Procedure Detail: Dig 4’ deep starting at house, straight line, so that you end up 3’ deep at the lower spot Drop the 30” after the cleanout, add 6” for gravel",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "The sewer line detail says dig 4 feet deep at the house, ending 3 feet deep at the lower spot, but the prep work marks 64 inches at the house, 28 at the dip and 45 at the sewer. Which depths are right, or do they measure from different points?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Is this right? The building sewer from the house exit to the city main: pipe, cleanout, pump vault and the tap, built with the same PVC solvent-weld and slope rules.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 9
+  {
+   "field": "dimensions",
+   "text": "The sewer line detail says dig 4 feet deep at the house, ending 3 feet deep at the lower spot, but the prep work marks 64 inches at the house, 28 at the dip and 45 at the sewer. Which depths are right, or do they measure from different points?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "what",
+   "text": "Is this right? The building sewer from the house exit to the city main: pipe, cleanout, pump vault and the tap, built with the same PVC solvent-weld and slope rules."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "How many feet of rock backfill and how many passes of compaction are needed at the horizontal-to-vertical turn?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

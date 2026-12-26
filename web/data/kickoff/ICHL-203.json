@@ -4,7 +4,7 @@
  "wiki_page": "Exterior Door Termination Strip",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Flooring transition component. Scope: Defines exterior door termination strip profile, location, anchorage, and joint between adjacent floor/door/stair finish conditions. Boundary: excludes the finish-floor fields and underlying structural floor.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,134 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Outside doors get a vinyl flooring end cap.",
+   "quote": "Install endcaps to outside doors. Vinyl flooring end cap.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "A transition strip into concrete is fixed with deck screws into the concrete.",
+   "quote": "Transition strip into concrete - deck screws into concrete",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "In one procedure, base trim goes on lightly, then paint, devices, cover plates, fixtures and K&B; then base trim comes off on 3 sides (not the starting side) and the floor is done as the last step.",
+   "quote": "Install base trim lightly. Paint. Install devices, cover plates, fixtures. Install K&B. Take off base trim on 3 sides to do the floor - do not take off the starting side. Do floor as last step.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "For the fridge nook, keep a 3/8 inch spacer above the floor for future flooring, and add all baseboards now, attached lightly to paint in place before floor installation.",
+   "quote": "Fridge Nook Keep ⅜” spacer above floor for future flooring Add all baseboards now, attach lightly to paint in place prior to floor installation",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The conclusion compares 90 vs 190 cuts at half a minute each, 100 minutes of extra cutting; floor protection would take about as long, so no time is saved, and it saves walking on eggshells during the rest of finishing.",
+   "quote": "Conclusion: 90 vs 190 cuts of floor, with each cut ½ min - means 100 minutes or under 2 hours for the extra cutting time. 2 hours saved would have to be significantly more than laying down and taping floor protection. Floor protection would take about this much time, thus, no time is saved, and saves walking on eggshells during rest of finishing.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "For ergonomics, keep shears close by, carry the hammer, block, puller and pen by ear, and keep a blower on the tool belt.",
+   "quote": "Ergonomics: Shears closeby. Carry hammer, block, puller, pen by ear. Blower on tool belt.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "The install notes give the minimum cut end and stagger as 6 inches, followed by '2 inch stagger minimum'.",
+   "quote": "Can’t see repeat of pattern if stagger 6 rows. 4 minimum. Precut only if needed. Minimum cut end and stagger is 6”. 2” stagger minimum.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A list of flooring items includes one line reading stair transition, door termination.",
+   "quote": "Stair transition, door termination",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "The notes call for a vinyl flooring end cap at outside doors and list a door termination. What product and profile is that strip?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Finish floor layers and their transitions, from vinyl and tile to sealed, polished or self-leveled concrete.",
-  "One slide says a transition strip into concrete gets deck screws into the concrete. Is that how we fasten the strip at an exterior door?"
- ],
- "open_count": 12
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "The notes call for a vinyl flooring end cap at outside doors and list a door termination. What product and profile is that strip?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Finish floor layers and their transitions, from vinyl and tile to sealed, polished or self-leveled concrete."
+  },
+  {
+   "field": "joints",
+   "text": "One slide says a transition strip into concrete gets deck screws into the concrete. Is that how we fasten the strip at an exterior door?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

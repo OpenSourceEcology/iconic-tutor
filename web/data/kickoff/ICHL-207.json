@@ -4,7 +4,7 @@
  "wiki_page": "Garage Door Upper Rail",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Garage-door track/support component. Scope: Defines upper rail/track geometry, suspension/support, alignment, and door/opener interfaces. Boundary: excludes garage-door panels and opener motor internals.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,151 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page says the ceiling rails are installed after doors and painting.",
+   "quote": "After doors and painting, ceiling rails are installed",
    "source": {
     "title": "Garage Door Upper Rail",
     "url": "https://wiki.opensourceecology.org/wiki/Garage_Door_Upper_Rail"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Attach the curved track to the vertical track with 2 track bolts, 1/4 x 1/2, heads inside the track.",
+   "quote": "Attach curved track to vertical track (7) with [2] ¼”x ½” track bolts, head inside track.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Fasten the horizontal angle to the horizontal track with 4 screws in the mid holes, heads inside the track.",
+   "quote": "Fasten horizontal angle to horizontal track. Use 4 screws in mid holes (6), with heads inside track.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Trim piece 2 is installed before piece 1 for tolerancing, so 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "quote": "Install 2 before 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 - and thus you don’t need to shim 1 to the door frame. This is part of the Trim-for-Shim Doctrine.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A door materials and supplies list includes string, caulk and caulk gun, 4 flashing corners, Vycor for the base, Future Flash for a flex sill pan, shims, a 4 foot level and a stapler for string.",
+   "quote": "Materials and Supplies: String Caulk + caulk gun 4 Flashing corners Vycor for base Future Flash for flex sill pan, ¾” Shims Level - 4’ Stapler for string",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "If the rails diverge the door can fall out of the rails; if they converge the door jams.",
+   "quote": "QC: PARALLEL IS CRITICAL. IF THE rails diverge, the door can fall out of the rails and crash to the floor. If the rails converge, the door will jam.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "Both diagonals must agree within 1/2 inch, and a and a' within 1/2 inch.",
+   "quote": "Re-measure both diagonals to verify that they are within ½” of each other. A and a’ must also be within ½” of each other.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The track hanger takes one 3/8 inch bolt at each joint, 4 in total.",
+   "quote": "Attach track hanger, one ⅜” bolt at each joint, 4 total.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "To square the horizontal track, measure a; measure b, from the wall where the angle bracket is attached to the very end of the horizontal track; calculate c as the square root of a squared plus b squared; then measure c and set it to the calculated value to set the angle of b.",
+   "quote": "Measure a to begin process of triangulation. Measure B, the distance between the wall where angle bracket is attached, and the very end of the horizontal track. Horizontal track is suspended from ceiling or propped with ladder etc. Calculate the square root of a2+b2 to obtain ccalc. Mesure c and set c=ccalc to determine the angle of b.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The rail hanger mount must be perpendicular to the rail so the rails do not wobble sideways.",
+   "quote": "QC: The rail hanger mount must be perpendicular to the rail for the rails not do wobble sideways.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Take a picture of the tape measure at both diagonals, with one person, using a smart attachment point at the flag bracket.",
+   "quote": "QC: Take a picture of tape measure at both diagonals. Do this with one person - using a smart attachment point at flag bracket.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Prehung or purchased doors, windows and garage doors set into framed openings, shimmed, fastened and sealed, with their hardware.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 9
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Prehung or purchased doors, windows and garage doors set into framed openings, shimmed, fastened and sealed, with their hardware."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "Does the rail squaring really need only one person, and how long does it take to square both rails?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

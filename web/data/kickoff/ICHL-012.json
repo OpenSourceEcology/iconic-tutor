@@ -4,15 +4,16 @@
  "wiki_page": "Ufer Ground",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "A Ufer ground clamps the ground wire to foundation-embedded concrete, and is the simplest grounding if the foundation has rebar.",
+   "quote": "Ufer ground is when you clamp the ground wire to foundation-embedded concrete - the simplest way to achieve grounding if you have a foundation with rebar.",
    "source": {
     "title": "Ufer Ground",
     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical grounding component. Scope: Defines the concrete-encased grounding electrode and its connection point to the electrical grounding system. Boundary: excludes the complete grounding electrode system, panel bonding, branch-circuit grounding, and lightning protection.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,48 +21,112 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "A note on the linked video calls its system overkill and wasteful in effort from the OSE perspective, and points to the minimum-requirements page.",
+   "quote": "Video - [https://www.youtube.com/watch?v=86yXhacaM7M]. MJ notes - system is overkill and from OSE perspective wasteful in effort. See [[Minimum Ufer Ground Requirements]]",
    "source": {
     "title": "Ufer Ground",
     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "quote": "Strip (both sides) + Connect main wires Hold neutral with channel locks Use antioxidant conductive paste. NEC does not require it, but it makes better contact.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The simple build is a stick of rebar left hanging out, stubbed through the concrete during the pour, located under the sill plate inside the house.",
+   "quote": "the simple implementation would be to leave a stick of rebar hanging out, stubbed through the concrete during the pour, and this would be located under the sill plate inside the house.",
    "source": {
     "title": "Ufer Ground",
     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "quote": "Conclusion: some utilities run a ground wire from meter base to main power center. Ameren does not allow this below. They require a ground at the meter base.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "Minimum requirements are 20 ft of rebar in concrete, concrete in contact with earth, and a rated rebar clamp.",
+   "quote": "20' rebar in concrete #Concrete in contact with earth #Rated rebar clamp.",
    "source": {
     "title": "Minimum Ufer Ground Requirements",
     "url": "https://wiki.opensourceecology.org/wiki/Minimum_Ufer_Ground_Requirements"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "With a rebar foundation the Ufer ground avoids driving a dedicated ground rod.",
+   "quote": "If you are doing a foundation with rebar, this allows you to avoid using a dedicated ground rod - which is a whole operation in terms of knocking a ground rod into the ground.",
+   "source": {
+    "title": "Ufer Ground",
+    "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Menards has a rebar clamp.",
+   "quote": "Menards has a rebar clamp",
+   "source": {
+    "title": "Ufer Ground",
+    "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "quote": "Mount main panel + meter box - 15 min",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The only downside listed is that lightning can flash water around the rebar into steam and bust the foundation.",
+   "quote": "with the only dis being that lighting can flash water around rebar into steam and bust your foundation",
+   "source": {
+    "title": "Ufer Ground",
+    "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The power company may require a separate ground for the power meter.",
+   "quote": "Note that power company may require a separate ground for the power meter.",
+   "source": {
+    "title": "Ufer Ground",
+    "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The bell end goes over the spigot; spigots never go inside pipe.",
+   "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "A forum thread finds it confusing: some places seem to require it for stick framing and others not, and whether steel construction differs is an open question.",
+   "quote": "Forum thread - appears to be a confusing topic. Some places require it for stick, others not? Is steel construction different?",
    "source": {
     "title": "Ufer Ground",
     "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
@@ -69,12 +134,29 @@
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "The rebar stub sits under the sill plate. How far does it stick out, and what clamp size fits it?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "Is the three-line minimum (20 feet of rebar in concrete, concrete touching earth, rated clamp) the Ufer we actually build?",
-  "The Ufer saves driving a dedicated ground rod, but the power company may want a separate ground for the meter. Do we still drive a rod at the meter?"
- ],
- "open_count": 6
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "The rebar stub sits under the sill plate. How far does it stick out, and what clamp size fits it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "function",
+   "text": "Is the three-line minimum (20 feet of rebar in concrete, concrete touching earth, rated clamp) the Ufer we actually build?"
+  },
+  {
+   "field": "neighbors",
+   "text": "The Ufer saves driving a dedicated ground rod, but the power company may want a separate ground for the meter. Do we still drive a rod at the meter?"
+  }
+ ]
 }

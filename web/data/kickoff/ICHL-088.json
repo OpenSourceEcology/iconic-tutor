@@ -4,7 +4,7 @@
  "wiki_page": "Canopy Finish",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Exterior finish assembly. Scope: Defines exposed finish/closure layers of the canopy after framing. Boundary: excludes canopy primary framing and unrelated roof systems.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,163 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Canopy Finish page links a build slide on canopy finish with drip cap and metal top.",
+   "quote": "Canopy finish with drip cap and metal top",
    "source": {
     "title": "Canopy Finish",
     "url": "https://wiki.opensourceecology.org/wiki/Canopy_Finish"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The Canopy Frame + Trim cut list includes steel roofing, 21 inches long, 3 pieces.",
+   "quote": "Canopy Frame + Trim MJ Tech Drawing CM CAD source Cut List [2] 2x6 treated 109” (mid 54.5) [8] 2x6 treated 16” [5] 1x4 treated, 8’ [1] 109” 1x6 treated Steel Roofing- 21” long, 3 pcs",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The drip cap and J-channel are the same length as the slit.",
+   "quote": "Drip cap is same length as slit J-channel is same length as slit",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Cut all lengths, paint the edges, and install with a framing nailer.",
+   "quote": "Cut all lengths, paint edges, and install with framing nailer.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The canopy sits above the existing drip cap, so a drip cap is added to keep the canopy level with the siding.",
+   "quote": "Need to add drip cap because canopy is above existing drip cap in order to keep canopy level with siding as opposed to keeping canopy level with j-channel",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "All trim is stained in place before the white trim is installed, so there is no need for a separate staining step.",
+   "quote": "Stain all trim in place prior to installing white trim so there is no need for separate staining step.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Trim paint: lay the trim out on the floor and paint standing up with a 3/4 inch nap roller on an extender handle, using a tray and tray liner.",
+   "quote": "Trim Paint Lay out on floor. Paint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A hint says overlap at least an inch, and add 3/8 inch if installing on a hot day.",
+   "quote": "Overlap at least an inch, and add ⅜” if installing on a hot day (hint 9)",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Trim strategy: collect data on the actual lengths required, cut all at once, and seal the edges on the ground with paint.",
+   "quote": "Trim Strategy Collect data on actual lengths required. Cut all at once. Seal edges on the ground with paint.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "On the canopy drawing, the front trim is labelled 1x4 PVC trim.",
+   "quote": "Canopy MJ Tech Drawing Frame Front Trim 1x4 PVC trim",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The vinyl is slit above the metal roofing to the end of the canopy; the cut is hidden by the J-channel.",
+   "quote": "Slit vinyl siding above metal roofing all the way to the end of the canopy. Cut does not need to be aesthetic, as it is covered by j-channel.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Drip cap and J-channel are installed with the vinyl pulled up to expose the nailing surface.",
+   "quote": "Install drip cap, pulling vinyl up to expose nailing surface. Install j-channel, pulling up vinyl to expose nailing surface",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Roof metal is added, cut and screwed down (30 minutes), then microtrim is added and glued down (15 minutes).",
+   "quote": "Add roof metal (30 min) Cut and screw down Add microtrim (15 min) Glue down",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "What does this touch or connect to? For each neighbor, what has to line up?"
- ],
- "open_count": 7
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

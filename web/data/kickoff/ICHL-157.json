@@ -4,7 +4,7 @@
  "wiki_page": "Heat Pump Exterior Disconnect",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "HVAC electrical safety component. Scope: Defines exterior disconnect serving heat-pump equipment, including mounting, rating, access, and wiring interfaces. Boundary: excludes heat-pump internals and upstream panel/circuit except at terminals.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,245 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The heat pump disconnect is unfusible.",
+   "quote": "Heat pump disconnect, unfusible",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The hole for the 1/2 inch conduit is 1/2 inch from the edge of the 13.75 inch blocking.",
+   "quote": "Hole for ½” conduit ½” from edge of 13.75” blocking",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Mount the disconnect through these 3 holes, with washers inside.",
+   "quote": "Disconnnect Use these 3 holes for mounting, use washers inside",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The disconnect is wired with pass-through neutral and ground connected to the box.",
+   "quote": "Wire the disconnect, with pass-through neutral and ground connected to box",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The outdoor unit may sit higher or lower than the indoor unit.",
+   "quote": "Outdoor unit may be higher or lower than indoor unit",
    "source": {
     "title": "Heat Pump Installation",
     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate.",
+   "quote": "Usual workflow requires using a template on a wall, and then attaching the heat pump mount, and then making the penetration through the wall. However, the OSE case does the penetration first. Meassure penetration location and module build phase, then penetration is installed. This is done prior to interior sheathing. Heat pump is mounted on an interface pladte.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "To connect tubing, use Nylog and 11/16 and 15/16 crowfeet at 90+ degrees so the pivot point distance is the same.",
+   "quote": "Connect tubing - Use Nylog, 11/16, 15/16 crowfeet at 90+ deg so pivot point distance is same",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "There is no way to seal a heat pump disconnect from the elements with 3/4 inch dutch lap siding; the gap is too big for caulk.",
+   "quote": "There is no way to seal a heat pump disconnect from the elements when using ¾” dutch lap siding Gap too big for caulk",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "A slide asks whether the line set can be precut to length from the CAD or the tolerance is too tight, and says to try it with the formula 33 inches plus the length to the indoor unit joint.",
+   "quote": "Is it possible to precut length from the CAD, or is tolerance too tight? Try it, formula is 33” + length to indoor unit joint.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Cut 20 ft of 10/2 home run, feed it through the rear knockout with a conduit connector, and route and staple it into the subpanel (or to the heater wire in winter).",
+   "quote": "Cut 20’ of 10/2 home run. Feed through rear knockout with conduit connector Route and staple home run routing it into the subpanel (or to heater wire in winter)",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "1.25 inches sticks out, so the overall conduit length is 3.5 inches.",
+   "quote": "1.25” sticks out. Thus, OAL is 3.5” for conduit.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "PVC glue the fitting to the conduit, then lay a bead outside to shed water, attaching more to the vinyl to create a hood.",
+   "quote": "PVC glue the fitting to the conduit. 1.1” Lay a bead outside to shed water, attaching more to vinyl to create a hood.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Do not end the hole up on a siding ridge, as drilling through a ridge adds complication.",
+   "quote": "Do not end hole up on a ridge, as drilling through ridge adds complication",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Cut 56 inches of 10 ga to the heat pump: 3 wires, label the hots, and ground.",
+   "quote": "Cut 56” 10 ga to heat pump - 3 wires, label hots, and ground",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Make the disconnect assembly: 50.5 inches and 1 inch, 2nd module from the corner looking from inside, measured from inside of the 2x.",
+   "quote": "Make disconnect assembly: 50.5” 1” 2nd module from corner looking from inside, measure from inside of 2x",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "In cold weather, drill vinyl in reverse to avoid cracking it.",
+   "quote": "drill through vinyl in reverse if cold weather (risk of cracking vinyl)",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Cut 40 inches of 1/2 inch LFNC, terminate one end with an LFNC connector, and connect it to the bottom knockout.",
+   "quote": "Cut 40” of ½” LFNC and terminate with an LFNC connector on one end. Connect to bottom knockout",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "One set of wire ends (3 of them) gets 10 ga ferrules (6 mm2); the other end of the wire gets spade terminals.",
+   "quote": "Terminate one set of wire ends (3 of them) with ga 10 ferrule (6 mm2) Terminate other end of wire with spade terminal.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "An outdoor safety disconnect is required for the unit; the slide lists a 240V 20A double breaker.",
+   "quote": "Outdoor safety disconnect is required for unit 240V 20A double breaker",
+   "source": {
+    "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+    "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The circuit list gives the heat pump one 30A 240V 10/2 circuit.",
+   "quote": "Heat Pump 1 30A 240 10/2 heat pump",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "The disconnect assembly slide shows 50.5 inches and 1 inch. What is the 50.5 measured from and to?",
-  "Is this right? Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "The disconnect assembly slide shows 50.5 inches and 1 inch. What is the 50.5 measured from and to?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "mistakes",
+   "text": "One slide says caulk cannot seal the disconnect against 3/4 inch dutch lap siding; another glues the fitting and lays a bead to make a hood on the vinyl. Is the hood method the current one?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

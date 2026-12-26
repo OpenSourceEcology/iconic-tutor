@@ -4,7 +4,7 @@
  "wiki_page": "Washer Drain",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Fixture DWV branch. Scope: Defines standpipe/trap/drain route and connection serving the clothes washer. Boundary: excludes washer supply hoses, appliance internals, and main stack beyond the branch connection.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,153 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Washer Drain page links a slide with the vBOM and pictures.",
+   "quote": "vBOM + pictures -",
    "source": {
     "title": "Washer Drain",
     "url": "https://wiki.opensourceecology.org/wiki/Washer_Drain"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The final plumbing review shows a 2 inch washer standpipe, 30 inches tall.",
+   "quote": "Plumbing Review Final: Single Stack Vent 3” Single Stack Vent Ends up 6” above roof 2” sink drain Air Admittance Valve Serves Lavatory 2” Washer Standpipe 30” tall",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A note says the washer drain needs to empty into the 3 inch drain, and asks whether the maximum run is set by the vent location; if so, the pipe should be 3 inch.",
+   "quote": "Washer drain needs to ‘empty’ into 3” drain. But what is maximum ‘run’ allowed before it empties? Is that determined by location of vent? If so, this pipe should be 3”.",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "On the laundry utility module a protector plate goes over the trap area, and the stub out of the trap slips into the utility wall on install.",
+   "quote": "Laundry utility module - put protector plate over trap area; stub out of the trap slips into Utility Wall upon install.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "A condensing, ventless washer/dryer is used.",
+   "quote": "Condensing washer/dryer is used (ventless)",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The washer can share an air admittance valve with the bathroom sink.",
+   "quote": "Get rid of this air admittance valve (AAV) - washer can share AAV with bathroom sink",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "quote": "Entire Rough Plumbings Consists of 14 PVC Subassemblies, Prepared in 2-4 Hours from Detail Blueprints",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Sealant on the tub drain shoe gasket makes the gasket slide and slip out instead of compressing, so the seal is a gasket between shoe and tub only.",
+   "quote": "Beware about sealant with drain shoe gasket. Sealant will make gasket slide and slip out instead of compressing. This is how it’s done: gasket between shoe and tub - only that is required.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In the vacuum test setup a 2 inch balloon is used for the washer, 40 PSI for 2 inch.",
+   "quote": "Connect Vacuum Gauge to heater drain overflow Use 2” balloon for washer 40 PSI for 2”",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "In the Build 3 main assembly (Plumbing Assy 2+3), a 10 foot stick is connected to the double fixture wye.",
+   "quote": "Plumbing Assy 2+3: Main Assy Instructions: Use a stick of 10’ and connect to double fixture wye",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "When creating plumbing assemblies in CAD, define their boundaries clearly (scope and location) and call out pipe length and type.",
+   "quote": "Create Plumbing Assemblies - CAD Define their boundaries clearly: scope and location Pipe - length and type callouts",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The standpipe assembly runs from the trap to the washer box in the washer closet framing, and the washer box has Sharkbites ready for interconnection.",
+   "quote": "Standpipe assembly from trap to washer box i sin the washer closet framing. Washer box has sharkbites ready for interconnection.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "How far can the washer drain run before it empties into the 3 inch drain, and does that make it a 3 inch pipe?",
-  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
-  "Is this right? Several drain assembly instructions dry fit parts before the final glue-up.",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What does this touch or connect to? For each neighbor, what has to line up?"
- ],
- "open_count": 7
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "How far can the washer drain run before it empties into the 3 inch drain, and does that make it a 3 inch pipe?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test."
+  },
+  {
+   "field": "sequence",
+   "text": "Is this right? Several drain assembly instructions dry fit parts before the final glue-up."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

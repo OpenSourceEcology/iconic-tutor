@@ -4,7 +4,7 @@
  "wiki_page": "15 PV",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "PV system / module collection. Scope: Defines the photovoltaic array as an organized set of PV modules and their array-level arrangement. Boundary: excludes individual module internals, inverter/battery equipment, and non-PV roof construction.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,159 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The 'balanced missing panel' layout has 27 panels in 3 strings (24A short circuit, 335V, 6210W); the slide asks whether to put the missing panel off the corner.",
+   "quote": "Balanced Missing Panel 3 strings - 27 panels - are 24A SC and 335V - 6210W Make missing panel not on the corner?",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Panel spacing: a 17 inch walkway through the middle for servicing.",
+   "quote": "Panel Spacing 17” Walkway through middle for servicing",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The Build 6 procedure prepares the PV combiner submodule, feeds the PV conduit and wire to the combiner and mounts it, then installs the transfer switch, subpanel, DC disconnect with ground fault protection, AC disconnect, and inverter, in that order.",
+   "quote": "Prepare the PV Combiner submodule - cheatsheet Feed PV conduit/wire to combiner and mount combiner- cheatsheet Install transfer switch - cheatsheet Install subpanel - cheatsheet Install DC disconnect with Ground Fault Protection - cheatsheet Install AC disconnect - extra wire length if needed - cheatsheet Install inverter - cheatsheet",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "quote": "Run panels E-W lenghtwise to minimize the runner lengths",
    "source": {
     "title": "PV Array Design Guide",
     "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "Design optimization: 12 degree angle stands, with 8.2 MWhr expected per year.",
+   "quote": "Design Optimization 12 degree angle stands - 8.2 MWhr expected per year.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "quote": "Metallic conduit is required for PV on rooftop and inside walls",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "quote": "Crimper for PV wire",
    "source": {
     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
-    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Through the entire start-up procedure, polarity is checked on wire pairs, and continuity at both ends of all feed wires is checked so wires do not cross.",
+   "quote": "Through entire procedure - check polarity on wire pairs, and check that wires do not cross by checking continuity at both ends of all feed wires",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Verify a 24 inch distance from the panels to the roof trim.",
+   "quote": "Verify 24” distance of panels to roof trim",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "quote": "To Do: Get PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Panel spacing: 4 inches between panels.",
+   "quote": "Panel Spacing 17” Walkway through middle for servicing Away from roof edge for safety 4” spacing between panels",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A 27-panel layout: 6 inch spacing everywhere left to right and 9 inch spacing north-south, with no space at the north and south roof edge.",
+   "quote": "PV - 27 Panels 6” spacing everywhere left to right 9” spacing N-S, no space at N+S roof edge",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A layout of two 8 by 8 arrays (128 panels), one on each side of the aisle, spaces panels 10 inches between columns and 5 inches between rows.",
+   "quote": "Two 8 × 8 arrays, one on each side of the aisle Panel size 1,640 × 992 × 38 mm 10″ between columns, 5″ between rows 18.7″ at east and west edges 13″ at north and south edges (approx.) 128 panels total = 29440W",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   }
  ],
  "open": [
-  "One deck spaces panels 4 inches apart; a 27-panel layout in another uses 6 inches left to right and 9 north-south. If these are different builds, which spacing should new work follow?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "One layout leaves a panel missing and asks whether it should be off the corner. Is a missing panel standard, and where does it go?",
-  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What goes wrong most often on this, and what is the trick that prevents it?"
- ],
- "open_count": 6
+  {
+   "field": "dimensions",
+   "text": "One deck spaces panels 4 inches apart; a 27-panel layout in another uses 6 inches left to right and 9 north-south. If these are different builds, which spacing should new work follow?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "One layout leaves a panel missing and asks whether it should be off the corner. Is a missing panel standard, and where does it go?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  }
+ ]
 }

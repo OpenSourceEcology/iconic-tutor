@@ -4,7 +4,7 @@
  "wiki_page": "cabinet hinges",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Hardware / part family. Scope: Defines cabinet hinge hardware and the mounting/adjustment interface between cabinet box and door. Boundary: excludes cabinet-box geometry beyond hinge mounting and non-cabinet door hardware.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,48 +12,57 @@
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "2x height is 5.5 inches standard, with a range of 1.5 to 11.25 inches.",
+   "quote": "2x Height - 5.5” standard , range 1.5”-11.25”",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "On the sheet icon slide, thickness is listed as 1/4, 7/16, 1/2, 3/4, 1, 1.5 and 2 inches, and platform size compiles to the best pattern for materials usage, based on the 4x8 foot sheet standard.",
+   "quote": "Thickness - ¼” 7/16”, 1/2:”, ¾”. 1”, 1.5”, 2”. Simplified visual of the icon 1 Notes: Include ⅛” gap between sheets or use tongue and groove material Size of platform compiles correctly to best pattern for materials usage - based on 4x8’ sheet standard.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "One page on site",
+   "field": "field_sheet",
    "text": "An annotated template slide calls for a template diagram with numbers corresponding to the build steps, and icons or pictures of the tools used.",
+   "quote": "TEMPLATE DIAGRAM with numbers corresponding to steps 4 BUILD STEPS: Correspond to green numbers in diagram 5 - Icons or pictures of tools used",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Icon",
+   "field": "icon",
    "text": "The protocol's howto says to create an SVG icon for parts, with text overlay for the parameters using standard formatting.",
+   "quote": "Create an SVG icon for parts, with text overlay for the parameters using standard formatting",
    "source": {
     "title": "Iconic Part Icon Protocol",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Part_Icon_Protocol"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "In the part list, hinges are listed under cabinet hardware, with knobs, pulls, slides, catches and shelf pins.",
+   "quote": "'''Cabinet hardware:''' knobs, pulls, hinges, slides, catches, shelf pins.",
    "source": {
     "title": "Master Part List",
     "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "The part list's door hardware line also lists hinges.",
+   "quote": "'''Door hardware:''' hinges, knobs, levers, deadbolts, handlesets, closers, kick plates, viewers, knockers.",
    "source": {
     "title": "Master Part List",
     "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
@@ -61,12 +70,57 @@
   }
  ],
  "open": [
-  "Hinges are listed under both cabinet hardware and door hardware. Do cabinet hinges get their own entry, or share one hinge entry with door hinges?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Walk through building one, in order. What has to be finished before you can start?"
- ],
- "open_count": 13
+  {
+   "field": "boundary",
+   "text": "Hinges are listed under both cabinet hardware and door hardware. Do cabinet hinges get their own entry, or share one hinge entry with door hinges?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

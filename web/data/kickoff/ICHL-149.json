@@ -4,7 +4,7 @@
  "wiki_page": "Iconic PV Panels",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "PV module component family. Scope: Defines photovoltaic panel/module geometry, electrical connectors, ratings, and mounting interfaces. Boundary: excludes array-level electrical stringing and roof attachment hardware.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,214 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Panels have 3 substrings of 20 cells each, running lengthwise.",
+   "quote": "Panels have 3 substrings - 3 sets of 20 cells - each set runs lengthwise",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A PV mounting slide lists the panel as 1640x992x38 mm (65.6x39.7x1.5 in), with a note that 992 is wrong and it is 39 inches flat.",
+   "quote": "Simple interface to mounting rails - 12 screws per panel 1640x992x38 mm 65.6x39.7x1.5 in 992 is wrong. It is 39” flat.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Panel frames should be grounded; 10 or 12 ga is OK.",
+   "quote": "Panel frames should be grounded. 10 or 12 ga ok.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The Build 6 procedure prepares the PV combiner submodule, feeds the PV conduit and wire to the combiner and mounts it, then installs the transfer switch, subpanel, DC disconnect with ground fault protection, AC disconnect, and inverter, in that order.",
+   "quote": "Prepare the PV Combiner submodule - cheatsheet Feed PV conduit/wire to combiner and mount combiner- cheatsheet Install transfer switch - cheatsheet Install subpanel - cheatsheet Install DC disconnect with Ground Fault Protection - cheatsheet Install AC disconnect - extra wire length if needed - cheatsheet Install inverter - cheatsheet",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The string design slide gives, for our case, 8.0A short circuit, 37.3V open circuit and Vmpp 31 VDC.",
+   "quote": "Our case: 8.0A SC, 37.3V OC, Vmpp 31 VDC",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "quote": "Metallic conduit is required for PV on rooftop and inside walls",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "quote": "Crimper for PV wire",
    "source": {
     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
-    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Treated lumber to aluminum is no good; the listed solutions are plastidip, butyl tape or paint on the treated lumber, or engineered lumber.",
+   "quote": "Treated lumber to aluminum - no good Solutions Plastidip on treated Butyl tape on treated Paint on treated Engineered lumber",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Through the entire start-up procedure, polarity is checked on wire pairs, and continuity at both ends of all feed wires is checked so wires do not cross.",
+   "quote": "Through entire procedure - check polarity on wire pairs, and check that wires do not cross by checking continuity at both ends of all feed wires",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "quote": "To Do: Get PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "On the panel arrangement, red lines are cables about 8 feet long that need extension of the PV cables; green lines are the 39 inch cables included with the PV, going to the combiner.",
+   "quote": "Red means cable about 8’ long - needs extension of PV cables. Green means 39” cables included with PV going to combiner.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A roof runners slide lists Adani panels at 39.4 by 78.7 inches.",
+   "quote": "Adani Panels: 39.4″ × 78.7″",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "One listed option is wire plus screw, the minimalist version, 2 per panel: cheapest and easiest; clean with a stainless wire brush and twist the wire around the screw.",
+   "quote": "Wire + screw - minimalist version. 2 per panel. 18 cents per panel, total of $11 for entire job. Cheapest Easiest to do. Clean with stainless wire brush. Twist wire around screw.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A note says the PV panel connectors are not MC4.",
+   "quote": "PV panel connectors are not MC4",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A roof runner layout lists panels at 2,000 by 1,010 mm.",
+   "quote": "Panels: 2,000 × 1,010 mm",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Tin-plated copper with SS set screws is the industry standard for PV panel ground lugs.",
+   "quote": "Tin-plated copper is industry standard for pv panel ground lugs with SS set screws",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The final PV hookup says to make MC4 extension cables and connect them to the panel side only.",
+   "quote": "Final PV Hookup Procedure: PV Panels Connect ground wires. Connect rows at far end to minimize worker tripping Make MC4 extension cables, connect to panel side only.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A note says 6 ga exposed on the roof for grounding frames.",
+   "quote": "6 ga exposed on roof for grounding frames",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "One note says the PV panel connectors are not MC4, but the final hookup says to make MC4 extension cables and connect them to the panel side. Which connector does the panel have?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 7
+  {
+   "field": "parts",
+   "text": "One note says the PV panel connectors are not MC4, but the final hookup says to make MC4 extension cables and connect them to the panel side. Which connector does the panel have?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Materials Handling",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Logistics / construction process. Scope: Defines movement, staging, batching, and point-of-use delivery of materials during the build. Boundary: excludes material design/specification and off-site supply-chain management.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,135 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Materials Handling page links a slide on how to use straps for beadboard and heavy boxes.",
+   "quote": "*How to use straps for beadboard and heavy boxes",
    "source": {
     "title": "Materials Handling",
     "url": "https://wiki.opensourceecology.org/wiki/Materials_Handling"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Unloading at site: park closest to the door with the space in front clear; for the second floor, stand a pile of sheets vertical on the truck bed rim, already at 6 feet, and lift from the terrace.",
+   "quote": "Unload at site - Park closest to door. Space in front must be clear. Second floor - stand up a pile of sheets vertical on truck bed rim, which is already at 6’. Lift from terrace.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "After the sill plates are set by measurement and survey, the as-built space is measured and module sizes are modified as needed.",
+   "quote": "After sill plates are done via measurement and survey, we take data on as-build space and modify any module sizes as needed.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Tolerancing is handled by starting from critical dimensions and spilling over to extra space, and landmarks are used instead of measuring as much as possible.",
+   "quote": "Design for tolerancing - addressed by starting from critical dimensions, spilling over to extra space Uses non-measurement (landmarks) as much as possible.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "Bulk materials are ideally delivered from store to site; a yard item cannot be pulled.",
+   "quote": "Bulk materials transport - ideally delivered from store to site. Yard item cannot be pulled. Fork + truck.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Panel carrying options listed include a carrier, top-lift clamp, belt, panel cart, plywood dolly, furniture moving straps and a drywall jack.",
+   "quote": "Panel Carrying - carrier, top-lift clamp, belt, panel cart, string on 2 corners, self-made hook, 6.5x15 self-made carrier, forearm carrying straps (no wrists), plywood dolly, furniture moving straps, drywall jack.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Move the pallet of 2x4x9 precut into the workshop next to the work table, by tractor and then precisely with a pallet jack.",
+   "quote": "Move pallet of 2x4x9 precut into the workshop next to work table, tractor then precise with pallet jack",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The leg lifter is a furniture moving strap worn by one person with a hook on the bottom, so the panel is lifted with the legs and no hands.",
+   "quote": "Leg Lifter: furniture moving strap worn by 1 person, with hook on bottom, lift with legs lifts panel, no hands.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Pallets slide from the work table via hoist, and modules go by overhead hoist to forks to the trailer, so there is zero lifting of modules during build and loading.",
+   "quote": "Slide pallets from work table via hoist Parts Lumber Work table Overhead hoist to forks to trailer Hoist + Forks = Zero lifting of modules during build and loading",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Lifting prefabricated panels into place, clamping, plumbing and squaring them, then nailing them off, using the same lift equipment and fastening schedule each time.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "How do you strap a heavy box or a beadboard sheet so it lifts safely, and what goes wrong if it is done badly?"
- ],
- "open_count": 10
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Lifting prefabricated panels into place, clamping, plumbing and squaring them, then nailing them off, using the same lift equipment and fastening schedule each time."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "mistakes",
+   "text": "How do you strap a heavy box or a beadboard sheet so it lifts safely, and what goes wrong if it is done badly?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "tools",
+   "text": "Of the panel carrying methods listed (carrier, belt, dolly, drywall jack, furniture straps, leg lifter), which one do you actually use now?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Window Trim Assemblies",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Opening trim assembly. Scope: Defines exterior window trim pieces, joints, clearances, and interfaces to window and cladding. Boundary: excludes window unit/frame and general siding field.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,198 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "First floor windows with integrated J-channel get their trim after the siding.",
+   "quote": "First floor window trim for windows with integrated j-channel - installed after siding",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "In the trim assembly, 1x4 is screwed to the underlying 1x1.5, and J-channel is added on 3 sides, not the bottom, with 1.5 inch screws into the treated lumber.",
+   "quote": "Screw 1x4 to underlying 1x1.5. If needed use trim screws to connect Caulk the holes and cover with sealer Add j-channel on 3 sides, not the bottom. Use 1.5” screws into the treated lumber, towards front of J-channel away from water",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "On the 1st floor Bottom Window Trim slide, the circled dimensions are undersized by 1/4 inch because they are nominal window dimensions and the actual size is 1/2 inch less; this leaves a 1/8 inch tolerance.",
+   "quote": "Bottom Window Trim 1st Floor Overview Installed after siding (for j-channel-integrated windows). Build frame. Build window box, paint it. Undersize circled dimensions by ¼”, as those are nominal window dimensions and actual size is ½” less. This leaves a ⅛” tolerance.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The window box attaches to framing with deck screws for a 200 lb design load: 4 deck screws and 4 framing nails, with the holes caulked.",
+   "quote": "Attach window box to framing using deck screws for 200 lb design load. Caulk holes. 4 deck screws, 4 framing nails.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The Build 4 window outside trim procedure covers 10 windows, 40 pieces.",
+   "quote": "Window Outside Trim See Window Trim. See CAD. Build Procedure (10 windows, 40 pieces):",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "All trim is stained in place before the white trim is installed, so there is no need for a separate staining step.",
+   "quote": "Stain all trim in place prior to installing white trim so there is no need for separate staining step.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Trim paint: lay the trim out on the floor and paint standing up with a 3/4 inch nap roller on an extender handle, using a tray and tray liner.",
+   "quote": "Trim Paint Lay out on floor. Paint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A hint says overlap at least an inch, and add 3/8 inch if installing on a hot day.",
+   "quote": "Overlap at least an inch, and add ⅜” if installing on a hot day (hint 9)",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "QC: the plane should be stable but can parallelogram; when attaching the front layer, measure cross diagonals to 1/8 inch.",
+   "quote": "QC - plane should be stable, but can parallelogram. When attaching front layer, measure cross diagonals to ⅛”",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Trim strategy: collect data on the actual lengths required, cut all at once, and seal the edges on the ground with paint.",
+   "quote": "Trim Strategy Collect data on actual lengths required. Cut all at once. Seal edges on the ground with paint.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Second floor flange-only windows get a trim assembly with built-in J-channel installed before the siding.",
+   "quote": "Second floor window trim assembly for flange-only windows - installed prior to siding, as assembly has j-channel",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A Build 4 trim note reads: actual 42 inches wide, with a 1/2 inch inset on each side to hide the window frame.",
+   "quote": "Actual: 42” wide - ½” inset on each side to hide window frame frames",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The frame pieces are joined with pocket holes and screws, then J-channel is attached with 1 inch deck screws or pole barn screws and water sealed with caulk.",
+   "quote": "Drill pocket holes, 1 at outer edge. Screw together. Caulk the holes and cover with sealer. Add the J-Channel. Attach with 1” deck screws or pole barn screws, water seal with caulk",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A calculation note for 12.5 gallon window boxes says they weigh about 10 lb per gallon and to plan for 200 lb planter weight when full.",
+   "quote": "12.5 gallon window boxes Weight about 10 lb per gallon. Plan for 200 lb planter weight when full",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "For windows in 1x4 trim, 10 top pieces are listed at 43 inches for all windows, with a blank left to record the real length.",
+   "quote": "Windows (1x4 trim): [10] 43” - All windows - Top. Real:_______________________________________________. Seal edges",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Build 4 procedure says to measure 68-1/4 inches for the height and 43-1/2 inches for the width on the stained trim pieces.",
+   "quote": "Now measure the 68-1/4” for the height and 43-½” for the width on the stained trim pieces",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "One trim cut list gives 43 inch tops in 1x4 trim, with a blank for the real length, while Build 4 measures 43-1/2 inches for the width on its stained trim. Which should new builds use, or do both stand for different trim types?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules.",
-  "First floor windows with integrated J-channel get their trim after siding, and second floor flange-only windows get a trim assembly with J-channel before siding. Is that still the rule?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 8
+  {
+   "field": "dimensions",
+   "text": "One trim cut list gives 43 inch tops in 1x4 trim, with a blank for the real length, while Build 4 measures 43-1/2 inches for the width on its stained trim. Which should new builds use, or do both stand for different trim types?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules."
+  },
+  {
+   "field": "variants",
+   "text": "First floor windows with integrated J-channel get their trim after siding, and second floor flange-only windows get a trim assembly with J-channel before siding. Is that still the rule?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

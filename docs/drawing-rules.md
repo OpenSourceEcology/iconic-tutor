@@ -13,7 +13,7 @@ This one draws the height from the bottom of the frame to the bottom of every ro
 
 | Field | Values |
 | --- | --- |
-| `kind` | `size` of a piece, `gaps` between neighbours, `distance` between two edges, or `callout` |
+| `kind` | `size` of a piece, `gaps` between neighbours, `distance` between two edges, `callout`, or one of the two rules that take something off: `skip` and `once` |
 | `view` | `front`, `side` or `rear` |
 | `axis` | `x` along the wall, `y` through it, `z` up |
 | `side` | where the dimension stands: `above`, `below`, `left`, `right` or `inside` |
@@ -24,6 +24,27 @@ This one draws the height from the bottom of the frame to the bottom of every ro
 Callout words can use `{count}`, `{name}`, `{stock}`, `{length}`, `{lengths}`, `{width}`, `{thickness}`, `{up}` and `{side}`. `{side}` reads "this side" or "far side" for the person looking at that view. A `|` separates pieces of text, and a piece with nothing to say is left out.
 
 When a rule finds nothing on a panel, the page says why. A callout with a size typed into its words is refused, because it would be wrong on the next panel.
+
+## Add a rule
+
+1. Open [Mark up a drawing](https://opensourceecology.github.io/iconic-tutor/markup.html) and pick a panel.
+2. Choose **Dimension** and click two edges, or choose **Label** and click a piece. The page offers rules that fit the click and says how many other panels each one reaches.
+3. Look at the other panels at the bottom of the page. They redraw with the new rule.
+4. Open **Put these rules on the wiki**. It saves the file under OSE's naming convention, opens the upload page and writes the text for the Fabrication Drawing Rules page.
+
+To change the starter set for everyone, edit `web/data/annotations/wall-panel.json` and run `node tests/drawing_rules.mjs`.
+
+## Rules that take something off
+
+```json
+{"id": "label-once", "kind": "once", "what": "callout"}
+{"id": "no-block-labels", "kind": "skip", "what": "callout", "view": "rear", "of": {"roles": ["block"]}}
+```
+
+- `once` with `callout` labels each piece in one place. The label stays in the view that looks straight at the piece's face. When no view does, the first rule in the list keeps it. With `dimension`, a size given in one view is not repeated in another. The starter set labels once.
+- `skip` leaves the named pieces without a label or a dimension. Leave out `view` to skip them in every view. A dimension goes when everything at one of its ends is skipped.
+
+They apply after every other rule, wherever they stand in the list. The page shows how many labels or dimensions each one took off.
 
 ## What is checked
 

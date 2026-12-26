@@ -4,7 +4,7 @@
  "wiki_page": "3.5 Foundation Base Cover",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Foundation-envelope component. Scope: Defines protection of the exposed foundation base and moisture management at the transition to the bottom of the exterior wall. Includes details for both stabilized subgrade and slab foundations; these differ by foundation type but are grouped here because they serve similar functions. The intended design uses the same cladding for foundation-base protection as for the exterior …",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,146 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Foundation Base Cover page points to the Seed Eco-Home 4 Build Instructions as its build doc.",
+   "quote": "=Build Doc folder= https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Instructions",
    "source": {
     "title": "3.5 Foundation Base Cover",
     "url": "https://wiki.opensourceecology.org/wiki/3.5_Foundation_Base_Cover"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The foundation flashing plan uses 16 foot lengths, for convenience, with 6 inch overlaps.",
+   "quote": "Foundation Flashing Plan Perimeter outside of doors: 168’-16’ garage - 6’ front door = 146’ required 16 foot lengths for convenience 6” overlap",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The slab foundation specifications give 3.5 inches thick for the body of the foundation.",
+   "quote": "Iconic Foundation: Slab Foundation Specifications 3000 PSI concrete 3.5” thick for body of foundation",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Foundation flashing is Ramset every 4 feet into the foundation, 1 inch up from the bottom edge of the vinyl; a 3 by 3 inch washer is queried. This holds insulation and vinyl against the foundation.",
+   "quote": "Foundation Flashing Technique [10] pieces of 16’ flashing Riveter at corners Riveter tool and rivets Ramset every 4 feet into foundation into a 3”x3” washer? 146 feet means 37 nails Ramset 1” up from the bottom edge of vinyl. Slip extra vinyl in if needed. This holds insulation and vinyl firmly against foundation",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Foundation base insulation, vinyl flashing and starter strip get the house ready for vinyl.",
+   "quote": "Foundation Base - insulation, vinyl flashing, starter strip - gets us ready for vinyl.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The slab foundation specifications call for 3000 PSI concrete.",
+   "quote": "Iconic Foundation: Slab Foundation Specifications 3000 PSI concrete",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Forms are built with adjustable 24 inch sections and include the insulation.",
+   "quote": "Build forms - include insulation - use adjustable 24” sections like here",
    "source": {
     "title": "Maysville SH4 Working Doc",
-    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The base cover page's pictures folder warns not to repeat the SH4 approach it shows.",
+   "quote": "=Pictures Folder= This is super lame - do not do this as in SH4 again",
+   "source": {
+    "title": "3.5 Foundation Base Cover",
+    "url": "https://wiki.opensourceecology.org/wiki/3.5_Foundation_Base_Cover"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The starter strip requires plus or minus 1/8 inch on the foundation level, obtainable by grinding the sill plate.",
+   "quote": "Starter Strip integrated with exterior wall modules Requires +/- ⅛” on the foundation level. Obtainable via sill plate grinding",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "For forms, use 2x4 cutoffs plus forming stakes; according to the CAD, a 2x8 is the form and a 2x4 the support.",
+   "quote": "Do forms. Use 2x4 cutoffs + forming stakes According to this CAD, we use a 2x8 for the form, and 2x4 for the support.",
+   "source": {
+    "title": "Maysville SH4 Working Doc",
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The plan totals 10 pieces of 16 feet; the last one is 10 feet long.",
+   "quote": "Totals: need [10] 16’ pieces. Last one is 10’ long.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "How is the foundation base covered on a slab foundation?",
-  "The build notes detail vinyl flashing Ramset to the foundation in 16 foot lengths. Is that still the detail new builds should follow?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What was the SH4 base cover approach the wiki calls 'super lame', and what should be done instead?"
- ],
- "open_count": 8
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "How is the foundation base covered on a slab foundation?"
+  },
+  {
+   "field": "what",
+   "text": "The build notes detail vinyl flashing Ramset to the foundation in 16 foot lengths. Is that still the detail new builds should follow?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What was the SH4 base cover approach the wiki calls 'super lame', and what should be done instead?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

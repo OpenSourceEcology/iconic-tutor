@@ -4,12 +4,89 @@
  "wiki_page": "Drywall Trim",
  "known": [],
  "open": [
-  "In a sentence or two, what is this module and what job does it do in the building?",
-  "Where does this module start and stop? Name what is included, and the nearest things that are not part of it.",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?"
- ],
- "open_count": 21
+  {
+   "field": "what",
+   "text": "In a sentence or two, what is this module and what job does it do in the building?"
+  },
+  {
+   "field": "boundary",
+   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "What gets fastened to what, with which fastener, how many, and in what pattern?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "why",
+   "text": "Why do we build it this way and not the usual way? What did earlier builds teach?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "What tools does it take, how many people, and how long for a first-timer compared with a practiced crew?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

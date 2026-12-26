@@ -4,7 +4,7 @@
  "wiki_page": "Bathroom Sink Rough Water Supply",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,115 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The Bathroom 2 vanity supply is 2 caps and 2 pipes.",
+   "quote": "Bathroom 2 Vanity Supply (2 cap + 2 pipe)",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Leave 1/2 inch between a suspension clamp and a push-fit fitting.",
+   "quote": "Leave 1/2“ space between suspension clamp and push-fit fitting",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "In the tankless heater notes, PEX can't be within 18 inches of the heater: IRC is silent on PEX to heaters, UPC doesn't allow it and needs the 18 inches.",
+   "quote": "P relief not needed in tankless. PEX can’t be within 18” of heater. IRC is silent on PEX to heaters, UPC doesn’t allow, needs the 18”.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "A module that provides water to the outside hose, kitchen and bathroom is required to use Sharkbite quick connect for rapid assembly and PEX tubing for flexibility.",
+   "quote": "Provides water source to the outside water hose, kitchen, and bathroom Requirements: Uses Sharkbite quick connect for rapid assembly, and PEX tubing for flexibility",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Build PEX assemblies: 1 hr from cheatsheets and parts, done while picking parts.",
+   "quote": "Build PEX assemblies. 1 hr from cheatsheets + parts. Do while picking parts.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "At the shower, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "quote": "Shower: straight + elbow Escutcheons work with push-fit fittings Gentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Toilet 1 and the vanity share one supply assembly, listed as 2X, 3T and 1 reducer.",
+   "quote": "Toilet 1 + Vanity Supply assembly (2X, 3T, 1 reducer)",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

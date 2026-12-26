@@ -4,7 +4,7 @@
  "wiki_page": "Trellis Corner Finish",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Exterior trim detail. Scope: Defines finish/closure at trellis corners, including joins and interface to primary trellis members. Boundary: excludes trellis structural framing and unrelated facade trim.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,146 @@
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Notch the trellis at the location of the corner trim, about 1/4 inch, to clear the trim.",
+   "quote": "Notch the trellis at the location of corner trim - about ¼” to clear trim",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Cut all lengths, paint the edges, and install with a framing nailer.",
+   "quote": "Cut all lengths, paint edges, and install with framing nailer.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "After the second coat of paint on the trim band, touch up all main trellis corners if needed.",
+   "quote": "Paint 2nd Coat. Do second coat of paint on trim band, do not mount the last piece of the top trim band yet. Touch up all of main trellis corners if needed.",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "All trim is stained in place before the white trim is installed, so there is no need for a separate staining step.",
+   "quote": "Stain all trim in place prior to installing white trim so there is no need for separate staining step.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Trim paint: lay the trim out on the floor and paint standing up with a 3/4 inch nap roller on an extender handle, using a tray and tray liner.",
+   "quote": "Trim Paint Lay out on floor. Paint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "A hint says overlap at least an inch, and add 3/8 inch if installing on a hot day.",
+   "quote": "Overlap at least an inch, and add ⅜” if installing on a hot day (hint 9)",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "Trim strategy: collect data on the actual lengths required, cut all at once, and seal the edges on the ground with paint.",
+   "quote": "Trim Strategy Collect data on actual lengths required. Cut all at once. Seal edges on the ground with paint.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Shave 1/4 inch off the front and back trellis by 10 inches on each side to clear the edge trim.",
+   "quote": "Shave off ¼” from front + back trellis by 10” on each side to clear edge trim",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Shave 1/4 inch off the side trellises, marked 15.5 inches from the end and 8.5 inches, to fit around the edge trim.",
+   "quote": "Shave off ¼” from side trellises - 15.5” from end - 8.5” - to fit around edge trim",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Shorten the front and back trellis by 1/2 inch on each side to assure fit, and the trim by 12 inches on each side.",
+   "quote": "Shorten front + back trellis by 1/2” on each side to assure fit. Shorten trim by 12” on each side. Keep plywood even with frame.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules.",
-  "Are these notch, shave and shorten sizes still current for the trellis corners?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules."
+  },
+  {
+   "field": "dimensions",
+   "text": "Are these notch, shave and shorten sizes still current for the trellis corners?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

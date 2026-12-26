@@ -4,7 +4,7 @@
  "wiki_page": "Subpanel",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical distribution equipment. Scope: Defines downstream distribution panel enclosure, bus/breaker capacity, mounting, feeds, and branch-circuit interface. Boundary: excludes main service equipment and the detailed branch loads themselves.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,180 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The subpanel module is prepared with 2 knockouts, 2 adapters, blocking and screws, and breakers installed in order.",
+   "quote": "Prepare the subpanel module - 2 knockouts, 2 adapters, blocking, screws, install breakers in order below.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The box mounts on the 2 mid studs of the corner panel.",
+   "quote": "Mount box on the 2 mid studs of corner panel",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The Build 5 deck mounts the subpanel with 4 heavy wood mounting screws or deck screws with washers, and says no blocking is needed as the screws go into 1-3/8 inch total of beadboard, drywall and OSB.",
+   "quote": "Subpanel consists of 2” clamp connector, breakers, and heavy wood mounting screws (4) or deck screws with washer - no blocking needed as we are going into 1-⅜” total of material (beadboard, drywall, OSB)",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "quote": "Conclusion: some utilities run a ground wire from meter base to main power center. Ameren does not allow this below. They require a ground at the meter base.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The subpanel needs neutral and ground separated.",
+   "quote": "Subpanel requires separation of neutral and ground",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "quote": "Mount main panel + meter box - 15 min",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "Circuits are tested at the last box in each series with the breaker on and voltage measured.",
+   "quote": "Test circuits at last box in series by turning breaker on and measuring voltage at.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The bell end goes over the spigot; spigots never go inside pipe.",
+   "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "On the Build 3 subpanel wiring slide, 100A SER cable (1.06 inch diameter) runs directly through 1.5 inch holes in the studs and above the door.",
+   "quote": "Subpanel Wiring 50’ wire to on-demand water heater LP212 manual. Marey 14.5kW vBOM 100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The adapter hole is 2.5 inches, 4 inches from the left in the mid bay.",
+   "quote": "2.5” hole for adapter, 4” from left in mid bay",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "A Build 3 deck slide concludes on one 2x6 blocking, 6.6 feet to the bottom of the blocking, so the circuit breakers are lower than this by design.",
+   "quote": "Conclusion: one 2x6 blocking, 6.6’ to bottom of blocking, which means circuit breakers will be lower than this by design.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The subpanel's main wire bundle aperture is made with a template block, to +/- 1 inch.",
+   "quote": "Subpanel: template block for main wire bundle aperture. +/- 1”",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The Build 6 deck says to add 4 blocking at mid and top.",
+   "quote": "Add [4] blocking at mid + top",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   }
  ],
  "open": [
-  "Build 3 used one 2x6 blocking behind the subpanel, Build 5 used none and screwed through the sheathing, and Build 6 added 4 blocking at mid and top. Which should new builds follow?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "On the subpanel, is the garage circuit a regular 20 amp breaker or a GFCI breaker?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
- ],
- "open_count": 11
+  {
+   "field": "joints",
+   "text": "Build 3 used one 2x6 blocking behind the subpanel, Build 5 used none and screwed through the sheathing, and Build 6 added 4 blocking at mid and top. Which should new builds follow?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "On the subpanel, is the garage circuit a regular 20 amp breaker or a GFCI breaker?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -25,7 +25,7 @@ See [attribution and source records](NOTICE.md) and [AGPL-3.0](LICENSE).
 
 ## Add to the wiki with a chatbot
 
-`web/kickoff.html` gives a newcomer a prompt for any chatbot, then checks the draft it writes and makes wiki text. It starts with three parts: an electrical box, a 2 inch elbow, and the drill and driver. See [docs/kickoff.md](docs/kickoff.md).
+`web/kickoff.html` gives a newcomer a prompt for each of the eleven Iconic CAD schemas to use in any chatbot, collects the drafts into one schema file, and guides them through putting it on the wiki. It starts with three parts: an electrical box, a 2 inch elbow, and the drill and driver. See [docs/kickoff.md](docs/kickoff.md).
 
 ## Document a part
 

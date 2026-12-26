@@ -4,7 +4,7 @@
  "wiki_page": "10 Siding Penetrations",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Exterior-cladding interface detail. Scope: Defines how penetrations through siding are cut, flashed/trimmed, supported, and sealed. Boundary: excludes the penetrating device/system and the general siding field.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,174 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "With metal siding the siding goes on first and the holes are cut afterward.",
+   "quote": "If metal siding - install siding and then cut",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Bushings sized to fit tightly in the blocking and exterior sheathing allow caulking against the wall for a watertight seal under the vinyl.",
+   "quote": "Use bushings with hole size that fits tightly into the blocking and exterior sheathing. This allows for caulking against the wall for watertight sealing under vinyl siding",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Aligning some exterior devices so their penetrations do not go through the ribs of vinyl siding, to minimize water intrusion, is a complication.",
+   "quote": "There is a complication in terms of alignment of some exterior devices so that penetrations do not go through the ribs of vinyl siding to minimize water intrusion.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Cut all lengths, paint the edges, and install with a framing nailer.",
+   "quote": "Cut all lengths, paint edges, and install with framing nailer.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Siding penetrations should be done at the framing stage to simplify downstream finishing.",
+   "quote": "There is a number of siding penetrations, and these should be done at the framing stage to simplify downstream finishing",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "Vinyl mounting blocks need only a simple hole with a plastic plug cable clamp, with no waterproofing caulk.",
+   "quote": "Vinyl Siding Mounting Blocks: unique case, as they do not require waterproofing caulking like the exterior surface-mounted electrical devices. Simple hole will do, with plastic plug cable clamp.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "All trim is stained in place before the white trim is installed, so there is no need for a separate staining step.",
+   "quote": "Stain all trim in place prior to installing white trim so there is no need for separate staining step.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Trim paint: lay the trim out on the floor and paint standing up with a 3/4 inch nap roller on an extender handle, using a tray and tray liner.",
+   "quote": "Trim Paint Lay out on floor. Paint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "On Dutch Lap siding, do not end a hole up on a ridge, as drilling through the ridge adds complication.",
+   "quote": "Dutch Lap siding Use this + conduit with sealant. Do not end hole up on a ridge, as drilling through ridge adds complication",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The light base rests on a wood block, not on the vinyl mounting block.",
+   "quote": "Light base rests on wood block, not on vinyl mounting block",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Trim strategy: collect data on the actual lengths required, cut all at once, and seal the edges on the ground with paint.",
+   "quote": "Trim Strategy Collect data on actual lengths required. Cut all at once. Seal edges on the ground with paint.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Items poking through the vinyl: main breaker, heat pump MEP hole, PV power, hose bib, exterior outlets, disconnect, stack vent, bath fan vents, hood vent.",
+   "quote": "Vinyl poke-through: main breaker, Heat Pump MEP hole, PV power, hose bib, ext. outlets, disco, stack vent, bath fan vents, hood vent",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "In cold weather, drill through the vinyl in reverse to avoid cracking it.",
+   "quote": "When drilling - drill through vinyl in reverse if cold weather (risk of cracking vinyl)",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "At the range hood, vinyl goes above the top of the hood to drain water, and the hood's bottom flange is above the vinyl so there is no infiltration around the hood.",
+   "quote": "Range Hood Installation Instructions We have a flat-bottom cabinet Vinyl goes above top of hood to drain water, and bottom flange of hood is above vinyl so there is no infiltration around hood.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "How do we seal the heat pump disconnect penetration through the siding, and with which parts?",
-  "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules.",
-  "The slides say siding penetrations should be done at the framing stage, but with metal siding the siding goes on first and is then cut. Is that still how we do it?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
- ],
- "open_count": 7
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "joints",
+   "text": "How do we seal the heat pump disconnect penetration through the siding, and with which parts?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules."
+  },
+  {
+   "field": "sequence",
+   "text": "The slides say siding penetrations should be done at the framing stage, but with metal siding the siding goes on first and is then cut. Is that still how we do it?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

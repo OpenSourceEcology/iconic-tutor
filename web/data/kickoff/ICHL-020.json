@@ -4,7 +4,7 @@
  "wiki_page": "Canopy Framing",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the canopy, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,217 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki Canopy Framing page lists a Canopy framing slide as its build doc.",
+   "quote": "=Build Docs= *Canopy framing - [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g1e3bc2de53e_2_41",
    "source": {
     "title": "Canopy Framing",
     "url": "https://wiki.opensourceecology.org/wiki/Canopy_Framing"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The terrace microcanopy cut list has two 1x6 white trim pieces 87.5 inches long.",
+   "quote": "Terrace microcanopy Tech Drawing Procedure: Cut all trim (6 pcs) Cut the 2 tapers (full to 2”) Use truss plates to assemble the LP smartside. Dry fit to verify. Screw in the white trim, predrilling from back. Use 2” deck screws. Reinforce from the top Use small truss plate (about 2”x2”) Cut List: [2] 1x6 white trim 87.5” long",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "In the truss schema, trusses are placed truly 2 ft on center so the last truss ends at a multiple of 2 ft and the roof size is an exact multiple of 2 ft, so standard plywood fits on top.",
+   "quote": "Such that the end of the last truss ends at a multiple of 2'. This way, the roof size is exactly a multiple of 2' so that standard plywood can be attached to the top, where plywood is in multiples of 2'.",
    "source": {
     "title": "Truss Schema",
     "url": "https://wiki.opensourceecology.org/wiki/Truss_Schema"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The LP Smartside is assembled with truss plates and dry fit to verify.",
+   "quote": "Use truss plates to assemble the LP smartside. Dry fit to verify.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Terrace microcanopy procedure: cut all trim (6 pieces), then cut the 2 tapers (full to 2 inches).",
+   "quote": "Terrace microcanopy Tech Drawing Procedure: Cut all trim (6 pcs) Cut the 2 tapers (full to 2”)",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "quote": "The Wall and Truss Module 4 ft × 8 ft wall Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "quote": "for light frame construction, structure in our system is simply 2x lumber and structural sheathing (OSB, plywood). The entire structure can be understood as components made of framing and trusses.",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples. This saves time so you have all guns available, never needing to connect and disconnect tools.",
+   "source": {
+    "title": "Detailed 24' Truss Production Instructions",
+    "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A slide note asks about a beehive inside the canopy and says to plug it up.",
+   "quote": "Beehive inside canopy? Plug it up",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Because the canopy is above the existing drip cap, a drip cap must be added, to keep the canopy level with the siding rather than with the j-channel.",
+   "quote": "Need to add drip cap because canopy is above existing drip cap in order to keep canopy level with siding as opposed to keeping canopy level with j-channel",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side.",
+   "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat) This means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "The truss drawing shows front, side and top views, with a break line so it fits on one page.",
+   "quote": "Include the front, side, and top view Include a break line to make drawing fit on one page",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs.txt"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "Each parametric icon represents a family of parts, and its labels say which variant to use.",
+   "quote": "A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The front door microcanopy, marked older design, has two 1x6 white trim pieces 80.75 inches long in its cut list.",
+   "quote": "Front Door Microcanopy Tech Drawing Older design Procedure: Cut all trim (6 pcs) Cut the 2 tapers (full to 2”) Use truss plates to assemble the LP smartside. Dry fit to verify. Screw in the white trim, predrilling from back. Use 2” deck screws. Reinforce from the top Use small truss plate (about 2”x2”) Cut List: [2] 1x6 white trim 80.75” long",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "White trim is screwed on with 2 inch deck screws, predrilled from the back, and reinforced from the top.",
+   "quote": "Screw in the white trim, predrilling from back. Use 2” deck screws. Reinforce from the top",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Vinyl siding above the metal roofing is slit all the way to the end of the canopy; the cut is hidden by the j-channel.",
+   "quote": "Slit vinyl siding above metal roofing all the way to the end of the canopy. Cut does not need to be aesthetic, as it is covered by j-channel.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The canopy front trim is 1x4 PVC trim and 1x2 trim.",
+   "quote": "Canopy MJ Tech Drawing Frame Front Trim 1x4 PVC trim 1x2 trim",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "J-channel diverts water to the sides and into the drip cap.",
+   "quote": "J-channel diverts water to sides and into drip cap.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Perforate the j-channel at the bottom so water can leak out to the drip cap; otherwise water goes to the end of the j-channel, where it can get into the house.",
+   "quote": "Not! Just perforate j-chan at bottom so water could leak out to drip cap, otherwise water goes to end of j-chan where it can infiltrate into house.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   }
  ],
  "open": [
-  "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
-  "The front door microcanopy drawing is marked as an older design, while the terrace microcanopy has different lengths. Which microcanopy design is current, and do we build both sizes?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "What about this module is still undecided or untested?"
- ],
- "open_count": 6
+  {
+   "field": "what",
+   "text": "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters."
+  },
+  {
+   "field": "variants",
+   "text": "The front door microcanopy drawing is marked as an older design, while the terrace microcanopy has different lengths. Which microcanopy design is current, and do we build both sizes?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Stair Stringers",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Stair structural component. Scope: Defines inclined structural members supporting stair treads/risers, including rise/run cuts, bearing, and attachment. Boundary: excludes tread finish, handrail, and landings except at connections.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,115 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Label the stringers top left, mid and right, and screw the 3 stringer source boards together.",
+   "quote": "Stair Stringers Label Top Left, Mid, Right stringers. Screw 3 stringer source boards together.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Mark the top stringer with the stair pattern and cut to 1-3/4 inch depth to transfer the pattern to the next stringer.",
+   "quote": "Mark top stringer with stair pattern. Cut to 1-¾” depth to transfer cut the pattern to the next stringer",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Risers are brad nailed bottom, mid and top at the left, then 2 into the mid stringer and 2 into the right stringer, while using glue on the stringers.",
+   "quote": "Brad nail bottom-mid-top of risers at left, then 2 into mid stringer and 2 into right stringer. While using glue on stringers.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "After the transfer cut, unscrew the top stringer and cut the second, then repeat for the third.",
+   "quote": "Cut to 1-¾” depth to transfer cut the pattern to the next stringer Unscrew top stringer and cut the second, then repeat for the 3rd",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A stair tread gauge is used to measure the width of the stair tread.",
+   "quote": "Stair tread gauge is used for measuring tread width",
    "source": {
     "title": "Stair Finish",
     "url": "https://wiki.opensourceecology.org/wiki/Stair_Finish"
    }
   },
   {
-   "label": "What it meets",
+   "field": "neighbors",
    "text": "The last step has two risers, so the last stringer horizontal is slightly longer.",
+   "quote": "Last step - has 2 risers. That means last stringer horizontal is slightly longer.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "The top stringer is marked with the stair pattern and cut to 1-3/4 inch depth to transfer the pattern to the next stringer; then the top stringer is unscrewed, the second cut, and the same repeated for the 3rd.",
+   "quote": "Mark top stringer with stair pattern. Cut to 1-¾” depth to transfer cut the pattern to the next stringer Unscrew top stringer and cut the second, then repeat for the 3rd",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "What lumber size are the stringer source boards?",
-  "Is this right? Stringers, treads, landings and rails laid out from the same rise/run rules and cut from dimensional lumber.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "What lumber size are the stringer source boards?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Stringers, treads, landings and rails laid out from the same rise/run rules and cut from dimensional lumber."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "How do the stringers bear and attach at the top and at the bottom?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

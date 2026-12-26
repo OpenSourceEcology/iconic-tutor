@@ -4,7 +4,7 @@
  "wiki_page": "Heat Pump Interior Unit",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "HVAC equipment submodule. Scope: Defines indoor heat-pump unit geometry, mounting, service clearance, condensate/refrigerant/power interfaces. Boundary: excludes outdoor unit and building envelope except at penetrations.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,208 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Heat Pump Interior Unit page links an interface plate cheatsheet.",
+   "quote": "*Interface plate cheatsheet [https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
    "source": {
     "title": "Heat Pump Interior Unit",
     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Interior_Unit"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "For the interface plate, the top horizontal is select pine, all else is standard pine, and the 1x2 can be MDF.",
+   "quote": "Interface Plate + Mounting Plate + Indoor Unit Top horizontal is select pine. All else is standard pine. 1x2 can be MDF.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Measure the indoor unit and verify it is 47 inches long and 13.5 tall on the back face, then build the interface to exactly the verified dimensions, starting with the top horizontal.",
+   "quote": "Verify: measure indoor unit, verify it is 47” long and 13.5 tall on the back face Build the Interface below to exactly the verified dimensions. Start with Top Horizontal.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "To hang the assembled unit on the wall, insert the plumbing bundle through the wall hole and attach with 4 deck screws, 3 inch, at the exposed part of the top horizontal.",
+   "quote": "Unit is now ready for hanging on the wall. To hang, insert plumbing bundle through hole in wall, and attach with [4] 3” deck screws (red) at the exposed part of the Top Horizontal.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Build the interface, match it to the indoor unit and mark the mounting plate location, then attach the mounting plate to the interface, making a sandwich of indoor unit, factory mounting plate and interface plate.",
+   "quote": "Build the Interface below to exactly the verified dimensions. Start with Top Horizontal. Match the above Interface to the Indoor Unit, and mark the exact mounting location of the Mounting Plate for attaching the Interface Attach the Mounting Plate to the Interface. Now we have a sandwich: Indoor Unit Factory Mounting Plate Interface Plate",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The outdoor unit may sit higher or lower than the indoor unit.",
+   "quote": "Outdoor unit may be higher or lower than indoor unit",
    "source": {
     "title": "Heat Pump Installation",
     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate.",
+   "quote": "Usual workflow requires using a template on a wall, and then attaching the heat pump mount, and then making the penetration through the wall. However, the OSE case does the penetration first. Meassure penetration location and module build phase, then penetration is installed. This is done prior to interior sheathing. Heat pump is mounted on an interface pladte.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "To connect tubing, use Nylog and 11/16 and 15/16 crowfeet at 90+ degrees so the pivot point distance is the same.",
+   "quote": "Connect tubing - Use Nylog, 11/16, 15/16 crowfeet at 90+ deg so pivot point distance is same",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "If the bottom of the unit is not flush, trim screws are used to suck it in.",
+   "quote": "If bottom is not flush, use trim screws to suck in the bottom",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The wall through-hole must slope down slightly to the outside to help drainage.",
+   "quote": "Wall through-hole must slope down slighly to the outside to facilitate drainage",
+   "source": {
+    "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+    "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "A slide asks whether the line set can be precut to length from the CAD or the tolerance is too tight, and says to try it with the formula 33 inches plus the length to the indoor unit joint.",
+   "quote": "Is it possible to precut length from the CAD, or is tolerance too tight? Try it, formula is 33” + length to indoor unit joint.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The interface plate drawing labels the top horizontal as a 1x4, centered on the factory mount, with 1x2 trim on edge.",
+   "quote": "Interface Plate + Mounting Plate + Indoor Unit Top horizontal is select pine. All else is standard pine. 1x2 can be MDF. 1x2 trim on edge 1x4 centered on factory mount Top Horizontal 1x4",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Senville installation notes say to install the indoor unit 91 inches or higher from the floor.",
+   "quote": "Install indoor unit 91” or higher from floor",
+   "source": {
+    "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+    "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The mounting bracket must be attached to studs or other sufficient structure.",
+   "quote": "Mounting bracket must be attached to studs or otherwise sufficient structure",
+   "source": {
+    "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+    "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The tubing bundle is bent straight out the back, combined with the wire, wrapped with tape, with the drain on the bottom.",
+   "quote": "Bend tubing bundle straight out the back combining the wire (4 items). Wrap with the tape provided and electrical tape. Place the drain on the bottom.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The interface plate adds about 14 lb with 1x6 (1 lb per foot), or 9 lb with 1x4.",
+   "quote": "Interface plate adds about 14 lb (1 lb/ft for 1x6) Or 9 lb for 1x4",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A Build 4 slide places the indoor unit 8 inches from the ceiling.",
+   "quote": "Indoor unit 8” from ceiling",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The double stud starts 6.5 inches from the edge of the indoor unit on the hole side.",
+   "quote": "double stud should start 6.5” from edge of indoor unit on the hole side",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "What about this module is still undecided or untested?"
- ],
- "open_count": 6
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

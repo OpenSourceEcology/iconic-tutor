@@ -19,7 +19,7 @@ async function edge(page, part, side, along = .5) {
 
 async function markup() {
   const page = await open('markup.html?panel=Wall%20W16');
-  assert.equal(await rules(page).count(), 26);
+  assert.equal(await rules(page).count(), 27);
   if (shots) await page.screenshot({path: `${shots}/page.png`, fullPage: true});
   await page.getByRole('button', {name: 'Remove all rules'}).click();
   assert.equal(await rules(page).count(), 0);
@@ -45,13 +45,24 @@ async function markup() {
   await page.getByRole('button', {name: 'Undo'}).click(); assert.equal(await rules(page).count(), 2);
   const label = page.locator('#rules input'); await label.fill('Block 14″'); await label.press('Enter'); assert.match(await status(page), /holds a size/);
   await label.fill('Backing for siding, {stock}'); await label.press('Enter'); assert.ok((await texts(page)).some(t => t.startsWith('Backing for siding')));
+  // do not label the blocks, then take that back
+  const circles = () => page.locator('#sheets circle').count(), before = await circles();
+  await page.getByRole('button', {name: 'Label', exact: true}).click(); await page.locator(`#sheets [data-part="${block}"]`).click();
+  await page.locator('#choices button', {hasText: 'Do not label blocks'}).click();
+  assert.equal(await circles(), 0); assert.ok(before > 0); assert.match(await page.locator('#rules li').last().innerText(), /Took off \d+ here/);
+  await page.getByRole('button', {name: 'Undo'}).click(); assert.equal(await circles(), before);
+  // the wiki steps
+  await page.getByText('Put these rules on the wiki').click(); assert.ok(await page.locator('#wiki-save').isDisabled()); await page.locator('#wiki-by').fill('Sam');
+  assert.match(await page.locator('#wiki-text').inputValue(), /\[\[Media:ICHL_wall_panel_fab_drawing_schema_sam_\d{6}\.json\]\][\s\S]*Bottom of the whole frame to bottom of every block/);
+  const [rulesFile] = await Promise.all([page.waitForEvent('download'), page.locator('#wiki-save').click()]); assert.equal(JSON.parse(readFileSync(await rulesFile.path())).rules.length, 2);
+  if (shots) await page.screenshot({path: `${shots}/wiki.png`, fullPage: true});
   // save, reload, reopen
   const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', {name: 'Save rules'}).click()]), saved = JSON.parse(readFileSync(await file.path()));
   assert.equal(saved.schema, 'ose.drawing-rules/1'); assert.equal(saved.rules.length, 2); assert.ok(!/\d+\.\d+/.test(JSON.stringify(saved.rules)));
   await page.reload(); await page.locator('#others button').nth(5).waitFor(); assert.equal(await rules(page).count(), 2);
   await page.locator('#file').setInputFiles({name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from('{"schema":"other"}')});
   await page.locator('#status.bad').waitFor(); assert.match(await status(page), /have not changed/); assert.equal(await rules(page).count(), 2);
-  await page.getByRole('button', {name: 'Go back to the starter rules'}).click(); assert.equal(await rules(page).count(), 26);
+  await page.getByRole('button', {name: 'Go back to the starter rules'}).click(); assert.equal(await rules(page).count(), 27);
 }
 async function example() {
   const page = await open('markup.html');

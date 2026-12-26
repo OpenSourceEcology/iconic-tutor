@@ -4,7 +4,7 @@
  "wiki_page": "Electrical Boxes",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical component family. Scope: Defines outlet/switch/junction box types, sizes, mounting, and wall-depth interfaces. Boundary: excludes device internals and the complete circuit wiring.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,238 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page says the next step is 3D printing, so that routing is facilitated with the smoothest geometry for magnetically-located boxes.",
+   "quote": "Next step is 3D printing so that routing is facilitated with the smoothest geometry for magnetically-located boxes.",
    "source": {
     "title": "Electrical Boxes",
     "url": "https://wiki.opensourceecology.org/wiki/Electrical_Boxes"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The first box of 12 ga multiwire is always a double (20.25 ci); for 14 ga it is 18.25 ci.",
+   "quote": "First box of 12 ga multiwire is always double (20.25 ci), or 14 ga is 18.25 ci.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A standard 18 cu in box is 2.85 inches deep.",
+   "quote": "Standard 18 cu in box is 2.85” deep",
    "source": {
     "title": "Electrical Design Guide",
-    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "By default the box is attached on the right side of the second stud from the left.",
+   "quote": "As a default, use the stud second from left to attach the box on the right hand side of the stud",
    "source": {
     "title": "Electrical Design Guide",
-    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member.",
+   "quote": "Use protector plates when wire is 1.25” or less from edge of framing member.",
    "source": {
     "title": "Electrical Design Guide",
-    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "New work is preferred; new work boxes are simplest.",
+   "quote": "New work Preferred. New work boxes are simplest.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "For wire hold and location, a 1.5 inch hole would work and allow a surface mounted box; drilling it is fast, location is possible with a magnet, and it is enough to take out wire and small enough to cover with a blank plate.",
+   "quote": "Wire hold and location - 1.5” hole would work, and allow for surface mounted box. Drilling 1.5” is fast Location possible with magnet 1.5” sufficient to take out wire, small enough to cover with blank plate.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "An old work lever failed because horizontal blocking was in the way; brad nails are a good solution, but they can break the box if no backing exists.",
+   "quote": "Old work lever failure - this failed because horizontal blocking was in the way. Good solution is brad nails, but they can break the box if no backing exists.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Wire length for bottom boxes is the horizontal distance plus 5 feet, including the rise at both sides.",
+   "quote": "Thus the formula (including rise at 2 sides) for bottom boxes is horizontal distance + 5’",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A smoke alarm round box needs 18 ci.",
+   "quote": "Round box - smoke alarm - needs 18 ci",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "If beadboard is used, the box must stick out 3/8 inch to match the face of the beadboard.",
+   "quote": "If we use beadboard, box must stick out ⅜” to match the face of the beadboard",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Design-for-tolerancing, cutting the beadboard and locating the box independently, uses old work boxes with built-in circuit clamps.",
+   "quote": "Design-for-tolerancing (independent cut of beadboard and box locating) uses old work boxes with built-in circuit clamps",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "For exterior GFCI boxes, butyl tape is a waterproof addition to vinyl; leave the bottom knockout loose so water can drain, and drill weepholes in the bottom plug.",
+   "quote": "Butyl tape - waterproof addition to vinyl for exterior GFCI boxes. Leave bottom knockout loose so water can drain. Drill weepholes in bottom plug.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The bottom of the beadboard cutout is 4 inches above the bottom edge of the beadboard.",
+   "quote": "Bottom of beadboard cutout is 4 inches above the bottom edge of the beadboard",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The Design Guide says don't for pre-marking box locations: transfer marking needs the panel lifted twice, so mark the panel before it goes on the wall by designing box locations for that.",
+   "quote": "Pre-Marking Box Locations: Don’t Transfer marking appears great. Except you need to lift the panel - twice. That works, but why not do better? Mark a panel prior to putting it on the wall - by designing box locations with such efficiency in mind.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "High boxes put lights 12 inches from the top and smoke alarms 8 inches from the top.",
+   "quote": "High Boxes - Lights 12” from top, smoke alarms 8” from top",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Magnetic marking reduces the marking requirement 50%, because the mark is transferred automatically.",
+   "quote": "Automation of marking - magnetic marking reduces marking requirement 50% - mark is ‘transferred’ automatically",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Under heights, the Design Guide gives a wall switch as 48 inches to the bottom of the switch.",
+   "quote": "Heights: Wall switch - 48” to bottom of switch",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The wiki lists 48 inches to the top of a box, marked with a question mark.",
+   "quote": "48\" to top of box ?",
+   "source": {
+    "title": "Electrical Boxes",
+    "url": "https://wiki.opensourceecology.org/wiki/Electrical_Boxes"
    }
   }
  ],
  "open": [
-  "One deck prefers new work boxes as simplest; another says design-for-tolerancing uses old work boxes with built-in clamps. Which should new builds use, or does each fit a different case?",
-  "The Design Guide rejects transfer marking because the panel is lifted twice, and the box deck uses magnetic marking that transfers the mark automatically. Which marking method should new builds use?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "The wiki lists 48 inches to the top of a box, with a question mark. What is the final box height?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules."
- ],
- "open_count": 11
+  {
+   "field": "why",
+   "text": "One deck prefers new work boxes as simplest; another says design-for-tolerancing uses old work boxes with built-in clamps. Which should new builds use, or does each fit a different case?"
+  },
+  {
+   "field": "why",
+   "text": "The Design Guide rejects transfer marking because the panel is lifted twice, and the box deck uses magnetic marking that transfers the mark automatically. Which marking method should new builds use?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "The wiki lists 48 inches to the top of a box, with a question mark. What is the final box height?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Window Framing",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the window, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,218 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The 4 Framing page lists, under Build Docs, a Windows link to the slide deck that documents window framing.",
+   "quote": "=Build Docs= *Walls - [https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8/edit?slide=id.g3d147f3ed58_0_59#slide=id.g3d147f3ed58_0_59] *Windows - [https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8/edit?slide=id.g3da6a598bf7_0_0",
    "source": {
     "title": "4 Framing",
     "url": "https://wiki.opensourceecology.org/wiki/4_Framing"
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "Use 4 foot wide modules, with a height of 8, 9 or 10 feet.",
+   "quote": "Use 4’ wide modules, with height of 8, 9, 10’",
    "source": {
     "title": "Iconic CAD Protocol",
-    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The window opening has a header directly above the rough opening, with cripples above the header.",
+   "quote": "Window has a header directly above rough opening Cripples are above header.",
    "source": {
     "title": "Iconic CAD Protocol",
-    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Minimum window sill height is 2 feet, so small children cannot fall out.",
+   "quote": "Minimum height of window sill is 2’ (so babies don’t fall out)",
    "source": {
     "title": "Iconic CAD Protocol",
-    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Use a double top plate and ignore advanced framing, because advanced framing requires more explaining to code officials.",
+   "quote": "Use double top plate - ignore advanced framing because this requires more explaining to code officials.",
    "source": {
     "title": "Iconic CAD Protocol",
-    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "quote": "The Wall and Truss Module 4 ft × 8 ft wall Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "quote": "for light frame construction, structure in our system is simply 2x lumber and structural sheathing (OSB, plywood). The entire structure can be understood as components made of framing and trusses.",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples. This saves time so you have all guns available, never needing to connect and disconnect tools.",
+   "source": {
+    "title": "Detailed 24' Truss Production Instructions",
+    "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side.",
+   "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat) This means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "The truss drawing shows front, side and top views, with a break line so it fits on one page.",
+   "quote": "Include the front, side, and top view Include a break line to make drawing fit on one page",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs.txt"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "Each parametric icon represents a family of parts, and its labels say which variant to use.",
+   "quote": "A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The header is a single or double member, sized from a header span table.",
+   "quote": "Use Header Span Table for the header size (single or double)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "A single 2x6 header in a 24 foot wide single story building can span 2 feet 7 inches, enough for a 30 inch window.",
+   "quote": "For example, a single 2x6 header in a 24’ wide single story building can span 2’7” (good for a 30” window)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Blocking goes in every 2 feet starting from the subheader.",
+   "quote": "Blocking every 2’ starting from subheader",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A horizontal header nailer is used because it gives a required fastening surface and acts as a '2x7'.",
+   "quote": "Use a horizontal header nailer - as it provides a required surface for fastening, and functions as a ‘2x7’",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Use precut studs, but the actual height is then 3/8 inch lower; with full length studs the height is full.",
+   "quote": "Use precut studs, but, actual height is ⅜” lower If full length studs are used, height is full and not ⅜” lower",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "One or two jack studs may be needed, read from the header span table.",
+   "quote": "You may need one or 2 jack studs (NJ in Header Span Table)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
    }
   }
  ],
  "open": [
-  "The slide says to read header size and jack studs from a header span table but does not give the table. What header and how many jack studs does each of our window widths get?",
-  "How much bigger than the window is the rough opening, in width and height?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
-  "The header example is a single 2x6 in a 24 foot wide, single story building. Is the header sized differently for a two-story building?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 11
+  {
+   "field": "parts",
+   "text": "The slide says to read header size and jack studs from a header span table but does not give the table. What header and how many jack studs does each of our window widths get?"
+  },
+  {
+   "field": "dimensions",
+   "text": "How much bigger than the window is the rough opening, in width and height?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters."
+  },
+  {
+   "field": "parts",
+   "text": "The header example is a single 2x6 in a 24 foot wide, single story building. Is the header sized differently for a two-story building?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

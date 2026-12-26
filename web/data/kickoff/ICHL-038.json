@@ -4,7 +4,7 @@
  "wiki_page": "Build Workflows",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Development / construction process. Scope: Defines build sequences, dependencies, parallelizable work, handoffs, and completion gates. Boundary: excludes the physical geometry of the resulting modules except where sequence depends on it.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,199 @@
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The breakdown into 241 modules does not reflect specific sequencing; swarm builds parallelize build steps on a large scale, limited only by the number of participants.",
+   "quote": "The further breakdown into 241 modules does not reflect specific sequencing. The art of modular, swarm builds involves large-scale parallelizing of build steps - limited only by the number of participants.",
    "source": {
     "title": "Iconic CAD Housing Library",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The scope of each subassembly is set to maximize the work done during the benchtop prep phase; ideally no problem-solving is done on site, because all considerations are made in the design and documentation phase.",
+   "quote": "Scope of each subassembly is determined in a way that we can maximize the work done during the benchtop prep phase Ideally, no problem-solving has to be done on site, as all considerations are made in the design/documentation phase of subassemblies",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "In an ideal situation with around 200 non-expert participants, all the modules could be prepared in one day while the foundation is prepared, installed on the second, finished on the third, with a final punch list on the fourth day.",
+   "quote": "In an ideal situation with a large number of non-expert participants such as around 200, all the modules could be prepared in a single day as the foundation is prepared, and installed on the second, with finishing on the third, and final punch list on the fourth day.",
    "source": {
     "title": "Iconic CAD Housing Library",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "After beadboard is installed on the first side of a double wall, and before closing up the wall cavity, verify that the water heater inlet PEX and any other PEX is not nailed through.",
+   "quote": "Careful to verify that Water Heater Inlet PEX and any other PEX is not nailed through after BB is installed on the first side of double wall, prior to closing up the wall cavity.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "A task list puts a complete rough electrical test, a water system pressure test and a rough plumbing test after the second story interior walls are installed and MEP is interconnected, and before beadboard and interior insulation.",
+   "quote": "Install Second Story Interior Walls + Stair Pony Wall Interconnect MEP Do Complete Rough Electrical Test Do Water System Pressure Test Do rough Plumbing Test 2nd Floor Interior Walls Beadboard Install all interior Insulation inc. exterior door frames",
    "source": {
     "title": "Task Breakdown",
-    "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
+    "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The exterior workflow lists, in this order: foundation, sill plate, structure modules build, first floor platform, skin, exterior assemblies, roof.",
+   "quote": "Exterior Workflow Foundation Sill Plate Structure Modules Build First Floor Platform Skin Exterior Assemblies Roof",
    "source": {
     "title": "Task Breakdown",
-    "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
+    "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A 5 day build method for a trained crew of 24 is under development.",
+   "quote": "We are developing a 5 day build method for a trained crew of 24.",
    "source": {
     "title": "Iconic CAD Housing Library",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In the build cheatsheet, the Definition of Done describes what happens after self quality control, such as 'move to storage area X'.",
+   "quote": "Build cheatsheet schema. This is more of the build cheatsheet. Definition of Done: describe what happens after self-quality control, such as ‘move to storage area X’.",
+   "source": {
+    "title": "Iconic CAD House",
+    "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "An electrical build procedure slide says access cannot be closed up before all wire runs and conduit are in, wiring and conduit go in after penetrations but before sheathing, and blocking needs specific mount locations before sheathing.",
+   "quote": "Penetrations - can’t close up access prior to all wire runs or other conduit, etc. Wiring and other conduits - need to install prior to sheathing, but after penetrations. Blocking - need specific locations of mounts, prior to sheathing",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A financing slide lists an OSE flat fee covering management, a 12 person crew, 5 days plus a swarm.",
+   "quote": "OSE flat $50k fee - management, 12 person crew, 5 days + swarm.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "One task list says to install interior doors and mask the hinges, then paint everything after installing casing.",
+   "quote": "Install interior doors, mask the hinges Paint everything after installing casing",
+   "source": {
+    "title": "Task Breakdown",
+    "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "A housing module category list says not to mask interior door hinges, but to take them off at the end and clean them in hot water.",
+   "quote": "Interior Doors - do not mask hinges. Take off at end and clean in hot water.",
+   "source": {
+    "title": "Iconic CAD House",
+    "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE.txt"
    }
   }
  ],
  "open": [
-  "One source says to mask the interior door hinges before painting, the other says do not mask them and instead take the doors off at the end and clean the hinges in hot water. Which do we do?",
-  "In a sentence or two, what is this module and what job does it do in the building?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?"
- ],
- "open_count": 19
+  {
+   "field": "sequence",
+   "text": "One source says to mask the interior door hinges before painting, the other says do not mask them and instead take the doors off at the end and clean the hinges in hot water. Which do we do?"
+  },
+  {
+   "field": "what",
+   "text": "In a sentence or two, what is this module and what job does it do in the building?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "What gets fastened to what, with which fastener, how many, and in what pattern?"
+  },
+  {
+   "field": "sequence",
+   "text": "What order do stain, primer and paint go in, for walls, trim, deck and ceiling?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "Which checks must pass before a wall cavity is closed up? The sources list rough tests and a PEX check but no single list."
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "tools",
+   "text": "The library page plans a 5 day build with a trained crew of 24, and a financing slide plans a 12 person crew for 5 days plus a swarm. Which crew size is the target now?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

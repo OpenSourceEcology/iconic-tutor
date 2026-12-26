@@ -4,7 +4,7 @@
  "wiki_page": "Roof Membrane Termination Bar",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Roof waterproofing termination component. Scope: Defines mechanical termination bar fixing roof membrane at vertical/edge terminations, including fasteners and sealant interface. Boundary: excludes membrane field and supporting wall/curb structure.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,138 @@
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Termination bar starts 5 inches below the EPDM.",
+   "quote": "termination bar starts at 5” below EPDM",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Install the termination bar on the front, pinching the EPDM under it; on the sides use a temporary termination bar or cap staples to hold the EPDM in its stretched position.",
+   "quote": "Use water stop at the front. Install the termination bar on the front, pinching the EPDM under it. Trim the excess EPDM off. Use temporary termination bar or cap staples to hold EPDM on the sides, in its stretched position.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The work flow asks whether the roof is priority before the sides and says it should be: insulation screwed in with 6 inch screws and taped, then EPDM with termination bar and water stop behind.",
+   "quote": "Roof is priority before sides? It should be: Insulation - screwed in with 6” screws and taped with red tape. EPDM - with termination bar and water stop behind",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Drip cap comes in two SKUs; the generic one is half the price and not special order.",
+   "quote": "Drip Cap. Specs. Note that there are 2 SKUs - 2 different products. The generic one is ½ the price, and not special order.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "No direct UV falls onto the EPDM; the roof trim shades it.",
+   "quote": "No direct UV falls onto EPDM (roof trim shades it)",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "A materials note says you'll need 20 ft total of termination bar and 8 u-type gutter hangers.",
+   "quote": "In the meantime, in terms of materials, you'll need: 20 ft total of termination bar and (8) u-type gutter hangers.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The top band is nailed with a framing nailer.",
+   "quote": "Install top band on all 4 sides, nail with framing nailer",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Use the termination bar temporarily until the side trim is installed; water stop will go over the area punctured by the temporary bar, but not until final installation of trim.",
+   "quote": "Use termination bar here temporarily until side trim is installed. Water stop will go over area punctured with temporary termination bar. Do not use water stop until final installation of trim.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "If a strip of EPDM cutoff about 5 ft wide from 20x50 ft stock (44 ft long roof) is used, the T1-11 can be cut at the 6.5 inch mark.",
+   "quote": "Thus, if we are using a strip of EPDM cutoff of about 5’ wide from 20x50’ stock (44’ long roof) - we can cut the T1-11 at the 6.5” mark.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The termination bar is lower on the front because the blocking for the top band goes above it; otherwise keep it as close to the top as possible so no EPDM is exposed.",
+   "quote": "Why is termination bar lower on the front? Because blocking for top band goes above it. Otherwise, keep termination bar as close to top as possible so no EPDM is exposed.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "What termination bar do we buy and what fastener and spacing hold it?",
-  "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
- ],
- "open_count": 8
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "What termination bar do we buy and what fastener and spacing hold it?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "29 Tub/Shower",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Bathroom fixture assembly / installation context. Scope: Defines final tub/shower fixture/enclosure installation and connections in the bathroom-finish phase. Boundary: excludes rough plumbing system beyond the fixture connections; same canonical target as ICHL-128. Registry flag: Same canonical target also appears at ICHL-128. Confirm whether rough-plumbing and fixture-installation contexts need separate objects or …",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,61 +12,97 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Tub/Shower wiki page's build docs begin with install trim and water supply.",
+   "quote": "=Build Doc folder= *Install trim and water supply - [",
    "source": {
     "title": "29 Tub/Shower",
     "url": "https://wiki.opensourceecology.org/wiki/29_Tub/Shower"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Frame for the tub flange; the tub is 75-¾ inches to the flange, 77-¼ inches with the flange.",
+   "quote": "Frame for tub flange. Tub is 75-¾” to flange. 77-¼” with flange.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Add 2x blocking for flush mount boxes and for features such as mirror mounting or any other device that needs wall mount structure.",
+   "quote": "Add 2x blocking - blocking added flush mount boxes and other features such as mirror mounting or any other device that requires wall mount structures.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Drill 1-3/4 inch, then remove the faucet, send the eccentrics through the tub, and mount the escutcheons.",
+   "quote": "Drill 1-3/4 inch 8 Remove faucet, send eccentrics through tub, Mount escutcheons.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "On the shower water supply, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "quote": "Shower: straight + elbow Escutcheons work with push-fit fittings Gentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "The top gasket works with no leaks when the tub is full; verify by leaving the tub full overnight.",
+   "quote": "Top gasket works. No leaks when tub is full. Verify by leaving tub full overnight.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Are the tub-shower rough plumbing and the final tub-shower install one module, or two?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What goes wrong most often on this, and what is the trick that prevents it?"
- ],
- "open_count": 8
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "what",
+   "text": "Are the tub-shower rough plumbing and the final tub-shower install one module, or two?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

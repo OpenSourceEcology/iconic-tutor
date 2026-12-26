@@ -4,7 +4,7 @@
  "wiki_page": "Iconic Power Meter Submodule",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical metering submodule. Scope: Defines meter socket/meter-related hardware, mounting, service conductor interfaces, and access clearances. Boundary: excludes utility-side distribution and downstream breaker/panel functions.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,197 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Power Meter Submodule page links the main vBOM and build instruction.",
+   "quote": "Main vBOM + build instruction",
    "source": {
     "title": "Iconic Power Meter Submodule",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Power_Meter_Submodule"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The 3 inch feed enters through the bottom-left knockout, on the left side not the center.",
+   "quote": "Take out bottom left (wire enters left side, not center) 3” knockout for feed",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The 3 inch conduit clamp goes 14 inches below the meter base, level with the other clamps.",
+   "quote": "Clamp. Add the 3” conduit clamp 14” below meter base, same height as other clamps.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The build instruction assembles an expansion coupling with locknut and bushing for the power feed.",
+   "quote": "For power feed, assemble expansion coupling + locknut + insulating bushing",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The main panel is mounted first and the meter base after it.",
+   "quote": "Main panel is mounted first. Meter base is put into place afterwards.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "quote": "Conclusion: some utilities run a ground wire from meter base to main power center. Ameren does not allow this below. They require a ground at the meter base.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "Once installed the meter base is always powered.",
+   "quote": "Once installed, meter base is always powered",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The Main Breaker Panel page says the expansion coupling prevents pipe breakage from frost heave.",
+   "quote": "Expansion coupling prevents pipe breakage from frost heave",
+   "source": {
+    "title": "Main Breaker Panel Submodule",
+    "url": "https://wiki.opensourceecology.org/wiki/Main_Breaker_Panel_Submodule"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "quote": "Mount main panel + meter box - 15 min",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "At QC the meter base is ready for mounting through 4 punched out hanging holes, with the ground wire dangling and the slip meter riser attached.",
+   "quote": "QC - meter base ready for mounting through 4 punched out hanging holes, with ground wire dangling and slip meter riser attached.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Ameren requires a 3-wire meter base plus an equipment ground just for the meter base.",
+   "quote": "Meter base is 3 wire + equipment grounding conductor just for the meter base (Ameren requirement)",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The bell end goes over the spigot; spigots never go inside pipe.",
+   "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The page also links a slide on conduit and trenching to the meter base.",
+   "quote": "Conduit and trenching to meter base",
+   "source": {
+    "title": "Iconic Power Meter Submodule",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Power_Meter_Submodule"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The right-side 2 inch knockout feeds the main breaker panel.",
+   "quote": "Take out right side 2” knockout for feed to main breaker panel",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Another slide says not to use an expansion coupling but a slip meter riser, which is threaded and requires fewer parts.",
+   "quote": "Do not use expansion coupling. Use a slip meter riser. The latter is threaded, requires fewer parts.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The bottom 1/2 inch knockout is drilled out to 3/4 inch for the ground conduit adapter.",
+   "quote": "Take out ½” bottom knockout for ground wire - drill it out to 3/4” for the ¾” sch 80 conduit adapter.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A 5 ft ground wire is attached and coiled after it leaves through the 1/2 inch fitting.",
+   "quote": "For ground, attach 5’ of ground wire, coil up after it leaves the box through the ½” fitting",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "The meter base build steps assemble an expansion coupling, another slide says use a threaded slip meter riser instead, and the breaker panel page says the coupling prevents frost-heave breakage. Which should new builds use?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code.",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What goes wrong most often on this, and what is the trick that prevents it?",
-  "What about this module is still undecided or untested?"
- ],
- "open_count": 6
+  {
+   "field": "joints",
+   "text": "The meter base build steps assemble an expansion coupling, another slide says use a threaded slip meter riser instead, and the breaker panel page says the coupling prevents frost-heave breakage. Which should new builds use?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

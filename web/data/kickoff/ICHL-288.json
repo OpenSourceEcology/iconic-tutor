@@ -4,7 +4,7 @@
  "wiki_page": "Gravel Retention Mesh",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Roof ballast-retention component. Scope: Defines mesh/screen geometry that retains roof gravel while allowing drainage at edges/outlets. Boundary: excludes the gravel layer itself, gutter, and waterproofing membrane.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,156 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Gravel holder is hardware cloth with a 1 inch fender washer.",
+   "quote": "Gravel holder hardware cloth with 1” fender washer",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A spacer screw with ferrule makes the unsupported gutter mesh distance 10 inches.",
+   "quote": "Spacer screw with ferrule so unsupported gutter mesh distance is 10” inches",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "At the front, use water stop, install the termination bar pinching the EPDM under it, and trim the excess EPDM off.",
+   "quote": "Use water stop at the front. Install the termination bar on the front, pinching the EPDM under it. Trim the excess EPDM off.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "In the task list, installing the top band mount and gravel mesh comes before hoisting and spreading the pea gravel.",
+   "quote": "Install Top Band mount + Gravel Mesh Install Top Band except 1 piece Rubber caulk top band (3 sides) Fix any Roofing Membrane punctures Hoist and Spread Pea Gravel",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Drip cap comes in two SKUs; the generic one is half the price and not special order.",
+   "quote": "Drip Cap. Specs. Note that there are 2 SKUs - 2 different products. The generic one is ½ the price, and not special order.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "No direct UV falls onto the EPDM; the roof trim shades it.",
+   "quote": "No direct UV falls onto EPDM (roof trim shades it)",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The top band is nailed with a framing nailer.",
+   "quote": "Install top band on all 4 sides, nail with framing nailer",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Top trim installed too early blocks moving PV materials onto the roof.",
+   "quote": "Top trim can’t be installed prior to moving all the PV materials to the roof - otherwise the trim is in the way.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "If a strip of EPDM cutoff about 5 ft wide from 20x50 ft stock (44 ft long roof) is used, the T1-11 can be cut at the 6.5 inch mark.",
+   "quote": "Thus, if we are using a strip of EPDM cutoff of about 5’ wide from 20x50’ stock (44’ long roof) - we can cut the T1-11 at the 6.5” mark.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The pea gravel ballast guard detail shows 2x4 vertical supports and gutter mesh, or hardware cloth bent for right angle reinforcement.",
+   "quote": "Pea Gravel Ballast Guard Detail - Top View Top 12” band 2x4 vertical supports Gutter mesh. Or hardware cloth bent at 90” for right angle reinforcement",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Before: a 2x6 board with no verticals, and a window screen gravel block underneath the 2x6 board, stapled under the white band.",
+   "quote": "Before: 2x6 board, no verticals Window screen gravel block underneath 2x6 board, stapled under white band",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "What is the hardware cloth opening size, and how high does it stand above the roof?",
-  "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details.",
-  "Is hardware cloth with fender washers the current mesh, replacing the earlier window screen?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "What is the hardware cloth opening size, and how high does it stand above the roof?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details."
+  },
+  {
+   "field": "parts",
+   "text": "Is hardware cloth with fender washers the current mesh, replacing the earlier window screen?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

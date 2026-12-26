@@ -4,7 +4,7 @@
  "wiki_page": "J-Channel",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Exterior cladding trim component. Scope: Defines J-channel profiles around openings/terminations, including cuts, laps, fastening, and siding engagement. Boundary: excludes window/door units and siding field away from the termination.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,158 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "J-channel is not needed under the sill on the second floor.",
+   "quote": "J-channel not required under the sill on 2nd floor",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "A wider lineal J-channel, about 3.5 inches like the trim, was priced at $1 per foot at Menards.",
+   "quote": "Lineal - is wider J-channel. Such as 3.5” like our trim. $1/ft at Menards.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "J-channel sizing is not settled: a forum says 3/4 inch is good for 1/2 inch siding, or same nominal, but with a definite 1/8 inch gap the ideal may be 5/8 inch for 1/2 inch siding.",
+   "quote": "J-channel sizing. Quora sez - ¾” good for ½” siding, or same nominal, but definitely ⅛” gap so ideal is ⅝” for ½” siding?",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "In one trim frame build sequence, the J-channel is attached with 1 inch deck screws or pole barn screws and water sealed with caulk.",
+   "quote": "Add the J-Channel. Attach with 1” deck screws or pole barn screws, water seal with caulk",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The bottom of the J-channel is cut before hanging.",
+   "quote": "Do the cut on the bottom of the j-channel before hanging",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "All trim is stained in place before the white trim is installed, so there is no need for a separate staining step.",
+   "quote": "Stain all trim in place prior to installing white trim so there is no need for separate staining step.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Trim paint: lay the trim out on the floor and paint standing up with a 3/4 inch nap roller on an extender handle, using a tray and tray liner.",
+   "quote": "Trim Paint Lay out on floor. Paint standing up with ¾” nap roller and extender handle. Use tray and tray liner. Let dry.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "One of the J-channel overlaps shown is a leak point for any water that gets behind the siding and runs down the back of the J-channel.",
+   "quote": "If overlap like this: If overlap like this: This is a leak point for any water that gets behind the siding and runs down the back of the j -channel.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "At the canopy, rather than relying on the J-channel to divert water to the sides, the J-channel is just perforated at the bottom so water can leak out to the drip cap; otherwise water goes to the end of the J-channel where it can infiltrate the house.",
+   "quote": "Roof metal on canopy J-channel diverts water to sides and into drip cap. J-chan is used to hold vinyl and leak water from the bottom onto the drip cap! Drip Cap Not! Just perforate j-chan at bottom so water could leak out to drip cap, otherwise water goes to end of j-chan where it can infiltrate into house.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Trim strategy: collect data on the actual lengths required, cut all at once, and seal the edges on the ground with paint.",
+   "quote": "Trim Strategy Collect data on actual lengths required. Cut all at once. Seal edges on the ground with paint.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "On the integrated trim assembly, J-channel goes on 3 sides, not the bottom, with 1.5 inch screws into the treated lumber, toward the front of the J-channel away from water.",
+   "quote": "Integrated Trim Assembly Build Sequence: Cut [1] 36”, [2] 63.5”, [1] 43” from 1x4 Cut [1] 36”, [2] 61.5”, [1] 39” from treated Connect 1x1.5 together Screw 1x4 to underlying 1x1.5. If needed use trim screws to connect Caulk the holes and cover with sealer Add j-channel on 3 sides, not the bottom. Use 1.5” screws into the treated lumber, towards front of J-channel away from water",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The slide's author cut only the front of the J-channel, not the back; it works if hidden, but a bulge forms on the back, and he questions the official method.",
+   "quote": "Ideal would be to not cut the back of the j-chan, only front. I did that. Works if hidden. A bulge is on the back, but it it not seen thus I question this official method.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "What J-channel size do we use for the siding we install?",
-  "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
- ],
- "open_count": 8
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "dimensions",
+   "text": "What J-channel size do we use for the siding we install?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "mistakes",
+   "text": "The slide's author cut only the front of the J-channel, not the back, and questions the official method. Which method do we teach?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Large Gutter",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Rainwater assembly. Scope: Defines the large gutter trough geometry, slope, supports, outlets, and roof-edge connection. Boundary: excludes downstream site drainage and the roof's primary waterproofing layer.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,210 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "Version 1 of the schema had the drop facing up, a 2x6 front vertical, no slope, and 18 feet instead of 160 feet.",
+   "quote": "V1 - drop faced up, front vertical was a 2x6, no slope in gutter, 18 feet instead of 160 feet.",
    "source": {
     "title": "Large Gutter Schema",
     "url": "https://wiki.opensourceecology.org/wiki/Large_Gutter_Schema"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The gutter is a 2x10 board attached to the front face of the trusses.",
+   "quote": "The gutter is a 2x10 board attached to the front face of the trusses",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The top face of the gutter 2x10 is level with the OSB on the top of the roof.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The gutter is screwed in from the back every 12 inches; the slide notes 18 inches was done, ok if standing seams are also used for hold-down.",
+   "quote": "Gutter screwed in from back, every 12”. 18” done, ok if standing seams are also used for hold-down",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The gutter is made in 32 foot sections (5 sets for a 160 foot structure), lifted with a telehandler and attached as 3-piece sections.",
+   "quote": "Gutter - make it in 32’ sections - 5 sets for 160’ structure. Lifted in 32’ sections with telehandler as norm. Attachment as 3-piece gutter sections.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The downspout table gives 160 sq ft of roof per square inch of downspout; a 2.5 inch square downspout handles 1000 sf of roof.",
+   "quote": "Downspout Table: 160 sq ft of roof /sq in of downspout. 2.5” square downspout handles 1000 sf of roof",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "Where the membrane covers wood, the concealed fascia and treated gutter bottom are left bare, and the lumber end tag is checked against the roofing maker's list of compatible preservatives.",
+   "quote": "Where the membrane covers wood Leave the concealed fascia and treated gutter bottom bare. Check the lumber end tag against the roofing maker’s list of compatible preservatives.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The roof membrane stays continuous into the gutter, and trim goes on after the waterproofing is secure.",
+   "quote": "Keep the membrane continuous into the gutter. Use the roof system’s specified flashing and perimeter attachment. Fit the trim after the waterproofing is secure.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The gutter is made of 16 foot lumber; sections start at each end and the last one is cut where the two opposite slopes meet.",
+   "quote": "The gutter is made of lumber 16’ long. Gutter sections start at either end, and the last gutter section is cut to size where the 2 opposite gutter slopes meet.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "A drawing of the Hangar roof edge, showing how the TPO fits into it and how the gutter attaches, is to be made before the crew starts the roof edge.",
+   "quote": "Marcin will draw the Hangar roof edge, showing how the TPO fits into it and how the gutter attaches, before the crew starts that work.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "A slide titled Gutter Design 2.0 shows 2x6 lumber and a half pipe at a 2% angle.",
+   "quote": "Gutter Design 2.0 2x6 lumber 2x6 lumber 6” slit in 2 $1.3 2x6 truss osb 2x6 $1.3 Half pipe at 2% angle",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The gutter base is a 2x6 (standard, though other sizes may be used), attached at a right angle and sloped at 0.2% down to the exit.",
+   "quote": "continues with a 2x6 piece of lumber (standard though other sizes may be used) - which is the Gutter Base.. This 2x6 is attached at a right angle, and it slopes at 0.2% down to the exit.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The sloped 2x6 starts 2 inches below the top of the 2x10, giving a minimum depth of 2 inches at the end of the building.",
+   "quote": "This 2x6 starts at 2” below the top part of the 2x10s - for a minimum depth of 2” at the end of the building.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "In the gutter schema, the first gutter piece is a 2x10, but an instance may use a 2x8 or a 2x6 depending on the roof size.",
+   "quote": "This, the first piece of the gutter is a 2x10, though in the instance we can make it different lumber such as 2x8 or even 2x6, depending on the roof size.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "On the RLF roof edge slide, the gutter is a 2x8 (allows slope), with 2x8 fascia supports on 2 foot centers and a 2x8 treated gutter bottom.",
+   "quote": "RLF walls Fascia: ¾” treated Plywood edge board+Gutter+Runner Holder. White trim coil covers it. Must be monolithic up to bottom edge second section OSB Sheathing on roof Gutter 2x8 (allows slope) ¼” hardware cloth + insect screen Soffit Airflow Water Flow R40 Fiberglass insulation 2x8 - 8” long - on 2’ centers as fascia support 2x8 treated gutter bottom",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The gutter exit and downspout are mid-way along the building so water is collected at one point, with each side of the building sloped toward the exit.",
+   "quote": "The exit of the gutter is mid-way in the building to allow for water collection at one point. Thus, the downspout is in the middle, with each side of the building sloped towards the exit.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "On the Hangar roof edge slide, the gutter is a 2x6, with 2x10 fascia supports on 2 foot centers and a 2x10 treated gutter bottom.",
+   "quote": "Hangar walls Fascia: ¾” treated Plywood edge board+Gutter+Runner Holder. White trim coil covers it Soffit Material Options: Ply $1.2 Alu $2/sf Plastic $1.3 Vinyl Siding $1 Barn siding $1 OSB Sheathing on roof Gutter 2x6 Mesh (for bugs and rodents) Soffit Airflow Water Flow R40 Fiberglass insulation 2x10 on 2’ centers as fascia support 2x10 treated gutter bottom",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Is this right? Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building.",
-  "The gutter schema has a 2x6 base, the RLF roof edge slide a 2x8 gutter bottom, and the Hangar slide a 2x10 gutter bottom. Which should a new large gutter use, or does it depend on the building?",
-  "The gutter schema slopes the base at 0.2%, while a slide titled Gutter Design 2.0 shows a half pipe at 2%. Which design should new builds follow?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What goes wrong most often on this, and what is the trick that prevents it?"
- ],
- "open_count": 9
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building."
+  },
+  {
+   "field": "parts",
+   "text": "The gutter schema has a 2x6 base, the RLF roof edge slide a 2x8 gutter bottom, and the Hangar slide a 2x10 gutter bottom. Which should a new large gutter use, or does it depend on the building?"
+  },
+  {
+   "field": "dimensions",
+   "text": "The gutter schema slopes the base at 0.2%, while a slide titled Gutter Design 2.0 shows a half pipe at 2%. Which design should new builds follow?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "drawing",
+   "text": "Where does the large gutter sit against a TPO roof edge, and how is it attached there?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

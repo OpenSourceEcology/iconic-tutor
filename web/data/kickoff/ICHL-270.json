@@ -4,15 +4,17 @@
  "wiki_page": "Insulation Box",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "The Seed Eco-Home 4 roof EPDM drawing labels an Insulation Box of 5 inches, alongside ceiling, fiber insulation, EPDM, termination bar, PV mount runners, gutter and OSB.",
+   "quote": "Seed Eco-Home 4 - Roof EPDM Ceiling Fiber Insulation EPDM Termination Bar PV Mount Runners Gutter Insulation Box - 5” OSB",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Thermal-envelope subassembly. Scope: Defines boxed enclosure/retainer geometry used to contain or preserve insulation thickness/clearance at a local condition. Boundary: excludes general insulation field and unrelated framing.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,29 +22,74 @@
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "In the roof workflow, insulation is screwed in with 6 inch screws and taped with red tape.",
+   "quote": "Roof is priority before sides? It should be: Insulation - screwed in with 6” screws and taped with red tape.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "After the OSB, house wrap is installed using a cap nailer; the house wrap is hung on a hanger.",
+   "quote": "Post-OSB - install house wrap using cap nailer. House wrap hung on a hanger.",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   }
  ],
  "open": [
-  "What is the Insulation Box: a frame that holds the rigid roof insulation, or part of the tapered rafter box? What are its members and sizes?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Walk through building one, in order. What has to be finished before you can start?"
- ],
- "open_count": 12
+  {
+   "field": "what",
+   "text": "What is the Insulation Box: a frame that holds the rigid roof insulation, or part of the tapered rafter box? What are its members and sizes?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

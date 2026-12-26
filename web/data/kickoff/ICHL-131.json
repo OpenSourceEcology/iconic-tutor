@@ -4,7 +4,7 @@
  "wiki_page": "Minitank Heater Overflow",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Equipment drain/safety discharge. Scope: Defines overflow/drain path from minitank water heater to an approved receptor or drain point. Boundary: excludes water-heater supply/power and general DWV routing beyond the discharge connection.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,141 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Drain pan requirements: plastic 0.04 inch, metal 0.02 inch.",
+   "quote": "Drain pan requirements - plastic 0.04”, metal 0.02”",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The discharge pipe regulations listed: pipe the same size as the outlet (3/4 inch for us), and an air gap of 1.5 to 6 inches if above the pan.",
+   "quote": "Regulations for discharge pipe: Pipe same size as outlet (¾” for us) Must have air gap - 1.5-6” if above pan",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Here the discharge drains into the drain pan, though it could be drained elsewhere; that way the discharge pipe and drain pan have the same final exit, down the house drain into the sewer.",
+   "quote": "Here we drain discharge into drain pan - it could be drained elsewhere. By draining into drain pan, the final exit of discharge pipe and drain pan is the same - it is down the house drain into sewer.",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "Under the regulations for the water heater discharge pipe, it must not be connected directly to the drainage system; an air gap addresses this.",
+   "quote": "Regulations for discharge pipe: Pipe same size as outlet (¾” for us) Must have air gap - 1.5-6” if above pan CPVC, copper, or galvanized pipe allowed Can drain into drain pan of water heater Discharge must be visible Must not be connected directly to drainage system. Air gap addresses this.",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "For the second floor tub drain, the goal is solid fittings, as code requires solid PVC when the drain is concealed.",
+   "quote": "Goal is to use solid fittings as code requires solid pvc when drain is concealed",
    "source": {
     "title": "Second Floor Bath Tub Drain",
     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "quote": "Entire Rough Plumbings Consists of 14 PVC Subassemblies, Prepared in 2-4 Hours from Detail Blueprints",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Draining to the drain system of the house requires a trap for sewer gases.",
+   "quote": "How to Drain to drain system of house - must have a trap for sewer gases",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "One slide says to connect a vacuum gauge to the heater drain overflow.",
+   "quote": "Connect Vacuum Gauge to heater drain overflow",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "In the Build 3 main assembly (Plumbing Assy 2+3), a 10 foot stick is connected to the double fixture wye.",
+   "quote": "Plumbing Assy 2+3: Main Assy Instructions: Use a stick of 10’ and connect to double fixture wye",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "When creating plumbing assemblies in CAD, define their boundaries clearly (scope and location) and call out pipe length and type.",
+   "quote": "Create Plumbing Assemblies - CAD Define their boundaries clearly: scope and location Pipe - length and type callouts",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   }
  ],
  "open": [
-  "Does the heater discharge drain into the pan and then to the house drain through a trap, or somewhere else, in the version we build now?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "What pipe size and material runs from the drain pan to the house drain?",
-  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
-  "Is this right? Several drain assembly instructions dry fit parts before the final glue-up."
- ],
- "open_count": 9
+  {
+   "field": "boundary",
+   "text": "Does the heater discharge drain into the pan and then to the house drain through a trap, or somewhere else, in the version we build now?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "What pipe size and material runs from the drain pan to the house drain?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test."
+  },
+  {
+   "field": "sequence",
+   "text": "Is this right? Several drain assembly instructions dry fit parts before the final glue-up."
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

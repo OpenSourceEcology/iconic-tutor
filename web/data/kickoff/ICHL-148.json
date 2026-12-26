@@ -4,7 +4,7 @@
  "wiki_page": "PV Run from Roof",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "PV cable/raceway routing assembly. Scope: Defines DC conductor/raceway path from roof array to downstream PV equipment, including penetrations and support. Boundary: excludes array layout and inverter/combiner internals.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,205 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page describes the interior terminus of the PV run as a 30A 10 ga line at 300V.",
+   "quote": "Interior terminus of PV run - 30A 10 ga line at 300V",
    "source": {
     "title": "PV Run from Roof",
     "url": "https://wiki.opensourceecology.org/wiki/PV_Run_from_Roof"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Cut 23 feet of LFMC to reach the pull junction, terminated with the screw-in metal insert on each end, and 20 feet of LFMC from the pull junction to the DC disconnect.",
+   "quote": "Cut 23’ feet of LFMC so it reaches the pull junction, terminate LFMC with the screw-in metal insert on each end Cut 20’ feet of LFMC from pull junction to DC disconnect",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Drill 7/8 inch in the blocking, match drill through the wall, and send the conduit through the wall hole using a drip loop.",
+   "quote": "Drill ⅞” in blocking, match drill through wall, send conduit through wall hole (using drip loop)",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The roof wire routing steps run the conduit to the back right edge of the house, screw it down with 4 clamps, take it inside through a hole in the top band and a hole entering the house, and run it to the inverter, with the length to the DC disconnect left blank.",
+   "quote": "Run conduit to back right edge of house Screw down conduit with 4 clamps Run conduit to the inside of the house Make conduit body assembly with ________” of conduit Make hole through top band Make hole entering house Run conduit to Inverter Cut conduit length of ________” to DC disconnect and thread through walls",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "quote": "Run panels E-W lenghtwise to minimize the runner lengths",
    "source": {
     "title": "PV Array Design Guide",
     "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "LFNC should not be used on the roof.",
+   "quote": "LFNC should not be used on roof.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "quote": "Crimper for PV wire",
    "source": {
     "title": "Builder Crash Course Sep 2025 - Cheatsheets",
-    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Make sure the penetration is not on a vinyl joint outside, which is bad for leakage; move up or down if too near a seam.",
+   "quote": "Make sure you are not on a vinyl joint outside, which is bad for leakage. Move up or down if too near a seam.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Through the entire start-up procedure, polarity is checked on wire pairs, and continuity at both ends of all feed wires is checked so wires do not cross.",
+   "quote": "Through entire procedure - check polarity on wire pairs, and check that wires do not cross by checking continuity at both ends of all feed wires",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "quote": "To Do: Get PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "In the wire feed to the roof, measure and cut 23 feet of conduit and thread 10 ga wire through it, 3 strands.",
+   "quote": "Verify length, measure and cut 23’ of conduit Thread 10 ga wire through it (3 strands)",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The final design was a drip loop, shown in pictures of the LFMC from the roof.",
+   "quote": "Note - final design was a Drip Loop see pictures of LFMC from roof",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A routing slide warns of a leak point, with the solution to caulk from inside.",
+   "quote": "Warning: leak point Solution: caulk from inside",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The wire is cut in three sections and marked red, black and green.",
+   "quote": "Cut wire - 3 sections - and mark red, black, green",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Run 1/2 inch LFMC with connectors to the inverter feed with 10 ga THHN wire.",
+   "quote": "Run 1/2” LFMC with connectors to inverter feed with 10 ga THHN wire",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "THWN-2 is preferred after the combiner.",
+   "quote": "THWN-2 is preferred after combiner.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Roof wire can be UF.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "One slide runs the LFMC to the inverter feed with 10 ga THHN wire, and another says THWN-2 is preferred after the combiner. Which wire should new builds use after the combiner?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "The roof wire routing steps leave the conduit length to the DC disconnect blank. What length goes on the drawing?",
-  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
-  "The routing steps cut 23 feet and 20 feet of LFMC. Do those lengths hold for other houses, or does each layout set its own?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 8
+  {
+   "field": "parts",
+   "text": "One slide runs the LFMC to the inverter feed with 10 ga THHN wire, and another says THWN-2 is preferred after the combiner. Which wire should new builds use after the combiner?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "The roof wire routing steps leave the conduit length to the DC disconnect blank. What length goes on the drawing?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit."
+  },
+  {
+   "field": "parts",
+   "text": "The routing steps cut 23 feet and 20 feet of LFMC. Do those lengths hold for other houses, or does each layout set its own?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  }
+ ]
 }

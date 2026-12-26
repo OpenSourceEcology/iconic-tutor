@@ -4,7 +4,7 @@
  "wiki_page": "Appliance Connections",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Cross-appliance interface / connection set. Scope: Defines standardized utility and mounting connection requirements shared by appliances. Boundary: excludes the internal appliance design and upstream utility-system design beyond each connection point.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,61 +12,101 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Appliance Connections page links a Build 8 slide on appliance connections at the cabinet phase.",
+   "quote": "*Appliance connections at cabinet phase",
    "source": {
     "title": "Appliance Connections",
     "url": "https://wiki.opensourceecology.org/wiki/Appliance_Connections"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Hardwiring can be done with plastic boxes if NM cable is used; this is rare, as hardwiring is often in metallic cable, which needs a metal box for ground.",
+   "quote": "Hardwiring can be done with plastic boxes if NM cable is used. This is rare, as hardwiring is often in metallic cable, which needs metal box for ground.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The backs of 2 cabinets are cut out, the sink cabinet is notched for the drain, the dishwasher drain is notched, and holes are made for dishwasher, oven and induction stove power, the cooktop vent fan, and the water source to the on-demand.",
+   "quote": "Cut out back of 2 cabinets. Notch drain in sink cabinet. Notch dishwasher drain. Hole for dishwasher power. Hole for oven power Hole for induction stove power Hole for cooktop vent fan Water source hole to on-demand",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "quote": "Why aren’t plastic wall boxes used for hardwired devices? Because of coordination issues. Metal is extra work, and they don’t make plastic covers with knockouts.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "A QC item asks whether the conductors in a multiwire circuit are wired to separate phases.",
+   "quote": "QC: are conductors wired to separate phases in multiwire circuit?",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "In a Build 7 test note, 2 orange lights is the proper result; a red light is incorrect and has no code, which happens with accidental wiring at 240.",
+   "quote": "Proper test is 2 orange lights on. Incorrect - red light is on. No code exists for this, which happens with accidental wiring at 240.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which connections are common to all appliances: valve type, outlet type, hole sizes?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 9
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "Which connections are common to all appliances: valve type, outlet type, hole sizes?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

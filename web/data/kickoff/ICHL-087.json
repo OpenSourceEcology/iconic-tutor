@@ -4,7 +4,7 @@
  "wiki_page": "Terrace Finishing",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Exterior finish assembly. Scope: Defines finish layers and terminations that complete the terrace after structural framing. Boundary: excludes terrace primary structure and unrelated railings/furnishings.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,113 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "Among pervious pavements, the geogrid type is described as advanced gravel.",
+   "quote": "Pervious pavement: Geogrid-type = advanced gravel",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "In the terrace trim list, the ledge top is treated 1x10, totaling 65'3\".",
+   "quote": "Terrace [1] LP 1x8 -16’ + 3’8-¾” [1] 1x2 treated 31-⅜” (treated) [1] ledge verticals - 1x8 treated - 48” + 144”+ 104 +144 + 97+ 144 + 96 = 64’8” [1] ledge top - 1x10 treated- 48¾” + 144 + 105.5” + 144 + 100 + 96.75 + 144 = 65’3”",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A Retaining Wall slide gives a design of 30 feet of wall, 40 inches tall, 12 blocks high and 32 blocks long, $510 and 6720 lb.",
+   "quote": "Retaining Wall 68c $1.33 3.5x11.5 Design: 30’ of wall. 40” tall 12 block high, 32 block long=$510 + 6720 lb",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Level using pipes as screed rails, then compact the base of 3/4 inch clean gravel.",
+   "quote": "Level using pipes as screed rails. 7 Compact this base - ¾” clean gravel",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In the hardscape concept for the driveway, the design rationale is to make curves, not straight lines.",
+   "quote": "Hardscape Concept Driveway Design rationale: make curves, not straight",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "A honeycomb plastic driveway grid is listed at $5/SF, with '60000 PDF' strength when empty.",
+   "quote": "$5/SF with 60000 PDF strength when empty [https://www.longviewsupply.com/products/honeycomb-driveway-plastic-grid",
    "source": {
     "title": "Pervious Pavement",
     "url": "https://wiki.opensourceecology.org/wiki/Pervious_Pavement"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The Steele mixer takes 1:30 minutes per 60 lb bag.",
+   "quote": "Steele Mixer takes 1:30 min per 60 lb bag.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The base is treated 1x4, totaling 42'4-1/2\".",
+   "quote": "Base 1x4 treated- 40.75+144+89.5+144+90.25=508.5”= 42’4-½”",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   }
  ],
  "open": [
-  "What are the finish layers on the terrace surface, and how is the terrace edge finished off?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What goes wrong most often on this, and what is the trick that prevents it?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "What does this touch or connect to? For each neighbor, what has to line up?"
- ],
- "open_count": 7
+  {
+   "field": "what",
+   "text": "What are the finish layers on the terrace surface, and how is the terrace edge finished off?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

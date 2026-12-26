@@ -4,7 +4,7 @@
  "wiki_page": "Kitchen Sink Drain Finish",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Fixture drain finish connection. Scope: Defines final visible/accessible drain connection from the kitchen sink to the previously roughed DWV point, including trap and alignment as applicable. Boundary: excludes upstream fixture geometry and concealed DWV beyond the rough-in.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,191 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The vertical expansion requirement for a flexible tailpiece is 4 inches, so the tee should be right above the elbow, no higher.",
+   "quote": "Vertical expansion requirement for flexible tailpiece - 4”. Easy extension. Thus, Tee should be right above elbow, no higher.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Kitchen drains are 1.5 inch.",
+   "quote": "Kitchen drains are 1.5”, bath are 1.25”",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Pipe strap and blocks support the pipes so no pipe is unsupported, and runs must be supported every 3 feet.",
+   "quote": "Use pipe strap and blocks to support pipes - no pipe is unsupported. Runs must be supported every 3 feet.",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "On the bathroom 2 double sink assembly, easy adjustment with flexible traps allows complete pre-build from the street elbow on, with about 2 inches of tolerance in each direction.",
+   "quote": "Plumbing Assy 6: Double Sink (Bathroom 2) Notes: Minimum stub comes out of wall Street elbow to double sanitary tee for minimum vertical height 33” drain separation required Height of outlet is 8”, but that will be more like 9” due to rise Easy adjustment with flexible traps allows for complete pre-build from street elbow on: about 2” tolerance in each direction.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "For the second floor tub drain, the goal is solid fittings, as code requires solid PVC when the drain is concealed.",
+   "quote": "Goal is to use solid fittings as code requires solid pvc when drain is concealed",
    "source": {
     "title": "Second Floor Bath Tub Drain",
     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "quote": "Entire Rough Plumbings Consists of 14 PVC Subassemblies, Prepared in 2-4 Hours from Detail Blueprints",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Sealant on the tub drain shoe gasket makes the gasket slide and slip out instead of compressing, so the seal is a gasket between shoe and tub only.",
+   "quote": "Beware about sealant with drain shoe gasket. Sealant will make gasket slide and slip out instead of compressing. This is how it’s done: gasket between shoe and tub - only that is required.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The vacuum strategy uses a common shop vac and avoids water; a water column test may be problematic when water is not connected yet, in winter, with tough inspectors, or if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent), mess if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "In the Build 3 main assembly (Plumbing Assy 2+3), a 10 foot stick is connected to the double fixture wye.",
+   "quote": "Plumbing Assy 2+3: Main Assy Instructions: Use a stick of 10’ and connect to double fixture wye",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "When creating plumbing assemblies in CAD, define their boundaries clearly (scope and location) and call out pipe length and type.",
+   "quote": "Create Plumbing Assemblies - CAD Define their boundaries clearly: scope and location Pipe - length and type callouts",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Standard cabinets are 24 inches deep, countertops 25 inches and sinks 22 inches.",
+   "quote": "Standard cabinets are 24”, countertops are 25”, and sinks are 22” deep",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Design for 8 inches minimum under the sink outlet for the tailpiece and extension, that is, the drop to the horizontal.",
+   "quote": "Design for 8” minimum under sink outlet for tailpiece + extension - ie, the drop to the horizontal",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The drain is about 10 inches or 15 inches from the back wall.",
+   "quote": "Our drain is about 10” or 15” from back wall",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On the sinks with street elbow slide, if the rough plumbing stub is 2 inches from the wall, the elbow is 4 inches away and the slip joint at 6 inches.",
+   "quote": "Plumbing Assy 6: Sinks With Street Elbow Notes: Kitchen, Bath 1, Bath 2 are similar Kitchen drains are 1.5”, bath are 1.25” Standard cabinets are 24”, countertops are 25”, and sinks are 22” deep Our drain is about 10” or 15” from back wall If rough plumbing stub is 2” from wall, elbow at 4” away, and slip joint at 6”",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "On another sinks slide, if the rough plumbing stub is 5 inches from the wall, the elbow is 7 inches away and the slip joint at 9 inches.",
+   "quote": "Plumbing Assy 6: Sinks Notes: Kitchen, Bath 1, Bath 2 are similar Kitchen drains are 1.5”, bath are 1.25” Standard cabinets are 24”, countertops are 25”, and sinks are 22” deep Our drain is about 10” or 15” from back wall If rough plumbing stub is 5” from wall, elbow at 7” away, and slip joint at 9”",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "The sinks with street elbow slide puts the rough stub 2 inches from the wall, and another sinks slide puts it 5 inches. These look like two versions; which should new kitchen builds use?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Is the kitchen trap the flexible bellows trap or a rigid p-trap, and what brand and part number?",
-  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
-  "Is this right? Several drain assembly instructions dry fit parts before the final glue-up.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 9
+  {
+   "field": "variants",
+   "text": "The sinks with street elbow slide puts the rough stub 2 inches from the wall, and another sinks slide puts it 5 inches. These look like two versions; which should new kitchen builds use?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "parts",
+   "text": "Is the kitchen trap the flexible bellows trap or a rigid p-trap, and what brand and part number?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test."
+  },
+  {
+   "field": "sequence",
+   "text": "Is this right? Several drain assembly instructions dry fit parts before the final glue-up."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

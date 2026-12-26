@@ -4,7 +4,7 @@
  "wiki_page": "build rate specifications",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Performance requirement / metric set. Scope: Defines target production rates or time-per-task expectations used to plan and validate build workflows. Boundary: excludes quality criteria, geometry, and crew policy except where they affect measured rate.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,182 @@
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "One slide sets as requirements 1 minute to install a module from next to the wall and 2 minutes to carry it from the trailer.",
+   "quote": "Requirements: 1 minute install from next to wall, 2 minutes to carry from trailer",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The same slide gives a 5 minute build for a simple module and 5.75 hours for all interior modules.",
+   "quote": "5 minute build for simple module. 5.75 hr build of all interior modules",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A later slide, headed Module Build Rate Achievement, sets as requirements 3 minutes to install next to the wall and 4.5 minutes including carry from the trailer.",
+   "quote": "Module Build Rate Achievement Requirements: 3 minute install from next to wall,4.5 minutes including carry from trailer",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The later slide gives a 5 minute simple module build and 3 hours for all interior modules, 8 minutes for a build with electrical, 11 minutes for a build with plumbing and 15 minutes for a build with water.",
+   "quote": "5 minute build for simple module. 3 hr build of all interior modules. 8 minute for build with electrical including cutting/stripping 11 minute for build with plumbing 15 minutes for build with water",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The earlier slide gives 8 minutes for a build with electrical including cutting and stripping (120 minutes), +5 minutes for a build with plumbing (x9, 90 minutes) and 15 minutes for a build with water (x4, 60 minutes).",
+   "quote": "8 minute for build w/ electrical including cutting/stripping=120 min +5 minute for build with plumbing - x9= 90 min 15 minutes for build with water - x4=60 min.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Maybe 20 seconds per cavity plus half a minute per cut and feature, so about 1.5 minutes for a typical cavity and 1.5 to 6 minutes for complex ones; 2 minutes may be right on average.",
+   "quote": "20 seconds per cavity. Maybe call it 20 sec per cavity, and ½ minute per each cut and feature: 1.5 min above thus makes sense for a typical cavity. 1.5 min to 6 min for complex ones. Most are typical, add 50% complex, so 2 min may be correct on average.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Total predicted dig time was 8 hours if no pipes were in the way; it was derailed by unmapped crossing pipes.",
+   "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A 5 day build method for a trained crew of 24 is under development.",
+   "quote": "We are developing a 5 day build method for a trained crew of 24.",
+   "source": {
+    "title": "Iconic CAD Housing Library",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The page's summary is 2 man years per house, 6 men for 4 months, for an assumed average of 2333 square feet, or 2 man hours per square foot on average.",
+   "quote": "2 man years per house - 6 men 4 mos. Size is assumed average of 2333 sf [https://www.google.com/search?q=average+size+of+new+hime&oq=average+size+of+new+hime&aqs=chrome..69i57.5934j0j4&client=ms-android-verizon&sourceid=chrome-mobile&ie=UTF-8] *Or 2 man hours per sf average.",
+   "source": {
+    "title": "Time to Build a House",
+    "url": "https://wiki.opensourceecology.org/wiki/Time_to_Build_a_House"
    }
   }
  ],
  "open": [
-  "An earlier slide sets 1 minute to install a module and 5.75 hours to build all interior modules; the later Module Build Rate Achievement slide says 3 minutes and 3 hours. Which should new plans use?",
-  "In a sentence or two, what is this module and what job does it do in the building?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?"
- ],
- "open_count": 22
+  {
+   "field": "tools",
+   "text": "An earlier slide sets 1 minute to install a module and 5.75 hours to build all interior modules; the later Module Build Rate Achievement slide says 3 minutes and 3 hours. Which should new plans use?"
+  },
+  {
+   "field": "what",
+   "text": "In a sentence or two, what is this module and what job does it do in the building?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "What gets fastened to what, with which fastener, how many, and in what pattern?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "why",
+   "text": "Why do we build it this way and not the usual way? What did earlier builds teach?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "A 5 day build method for a trained crew of 24 is being developed. For what house size is that target set?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "tools",
+   "text": "The earlier slide gives plus 5 minutes for a module with plumbing, and the later slide gives 11 minutes. Which should new plans use?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

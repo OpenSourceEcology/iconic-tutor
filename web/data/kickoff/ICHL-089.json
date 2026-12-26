@@ -4,7 +4,7 @@
  "wiki_page": "Electrical Service Entrance",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical service assembly. Scope: Defines the house-side electrical service entry from utility/service boundary into metering and service equipment. Boundary: excludes upstream utility distribution and downstream branch wiring.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,208 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Service Entrance page links a cheatsheet for the build, for use after the meter base and main breaker submodules are complete.",
+   "quote": "Cheatsheet for build, after meter base and main breaker submodules are complete",
    "source": {
     "title": "Service Entrance",
     "url": "https://wiki.opensourceecology.org/wiki/Service_Entrance"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The April 2023 proposed electric hookup names a MILB U9551-RXL-QG-AMS 200A 5T HD BY.",
+   "quote": "Proposed Electric Hookup - April 2023 See Design MILB U9551-RXL-QG-AMS 200A 5T HD BY",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The natural ground line to the top of the conduit must be 24 inches minimum.",
+   "quote": "Natural ground line to the top of the conduit must be 24\" min",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "quote": "Strip (both sides) + Connect main wires Hold neutral with channel locks Use antioxidant conductive paste. NEC does not require it, but it makes better contact.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Bury the trench, with warning tape buried at least 12 inches up from the line.",
+   "quote": "Bury trench and bury warning tape 12” min up from line",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "quote": "Conclusion: some utilities run a ground wire from meter base to main power center. Ameren does not allow this below. They require a ground at the meter base.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "From here to the meter base, use 3 inch conduit, because Schedule 80 2.5 inch conduit, required for the meter riser, is not easy to find.",
+   "quote": "Point of going to 3”: not easy to find sch 80 2.5” conduit, which is required for meter riser. From here to meter base, use 3”",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "For the MILB U9551-RXL-QG-AMS, the proposal says to see p.45 of the Ameren Approved Equipment List.",
+   "quote": "MILB U9551-RXL-QG-AMS 200A 5T HD BY See p.45 of Ameren Approved Equipment List",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "quote": "Mount main panel + meter box - 15 min",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Bury everything; in case of rain, conduit will float up.",
+   "quote": "Bury everything. Note in case of rain, conduit will float up.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "After trenching, verify 27 inches minimum everywhere.",
+   "quote": "QC - After trenching, verify 27” min everywhere",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The bell end goes over the spigot; spigots never go inside pipe.",
+   "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "The service entrance is the exterior part of the electrical service; the power center is the indoor part after it.",
+   "quote": "Defined as the indoor part of the electrical service after the service entrance. Electrical service entrance is the exterior part.",
+   "source": {
+    "title": "18 Power Center",
+    "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Utility Pole Connection Review shows 2.5 inch conduit, no bends.",
+   "quote": "Utility Pole Connection Review Utility Connection Grounding Rod Meter Base Exterior Disconnect Main Breaker Panel Inside Interior Exterior 2.5” conduit, no bends",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Trench 34 inches deep from the pole towards the house, as far as possible towards the meter base expansion coupling, and 30 inches deep from the house towards the pole, starting under the expansion coupling.",
+   "quote": "Trencher. Min 24” requirement to top of PVC. From Pole to House - 34” Deep: as far as possible towards expansion coupling of meter base - or Delta=4”. Start 4-6” from pole From House to Pole - 30”Deep: Start under expansion coupling.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Glue the pipe before trenching; it is easy to do on straight ground.",
+   "quote": "Glue Pipe. Easy to do it on straight ground prior to trenching",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "In the power pole to meter base conduit installation, a 6 inch stub is glued to the last elbow at the pole.",
+   "quote": "Power Pole to Meter Base Conduit Installation 1 Steps: Glue Pipe. Easy to do it on straight ground prior to trenching - and length is easy to obtain as a straight line Glue 6” stub to last elbow at pole",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "After burying everything, call the power company for inspection.",
+   "quote": "Bury everything. Note in case of rain, conduit will float up. Call power company for inspection.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code.",
-  "One build trenched 34 inches deep from the pole and 30 inches from the house, for a 24 inch minimum to the top of the conduit. Are those still the depths to use?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What does this touch or connect to? For each neighbor, what has to line up?",
-  "What about this module is still undecided or untested?"
- ],
- "open_count": 6
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+  },
+  {
+   "field": "dimensions",
+   "text": "One build trenched 34 inches deep from the pole and 30 inches from the house, for a 24 inch minimum to the top of the conduit. Are those still the depths to use?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

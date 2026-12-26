@@ -1,7 +1,7 @@
 {
   "schema": "ose.drawing-rules/1",
   "name": "Wall panel",
-  "source": "Dimensions follow Interiorwall4.png and Exteriorwall24.png on the OSE wiki. Callouts for pieces and sheet side added at Marcin Jakubowski's request.",
+  "source": "Dimensions follow Interiorwall4.png and Exteriorwall24.png on the OSE wiki. Callouts for pieces and sheet side and the label-once rule added at Marcin Jakubowski's request.",
   "rules": [
     {"id": "frame-width", "kind": "size", "view": "front", "axis": "x", "side": "below", "of": {"group": "frame"}},
     {"id": "frame-height", "kind": "size", "view": "front", "axis": "z", "side": "left", "of": {"group": "frame"}},
@@ -27,7 +27,8 @@
     {"id": "label-studs", "kind": "callout", "view": "front", "of": {"roles": ["stud", "side_stud", "window_side", "short_stud", "filler"]}, "text": "{count} × {name}|{stock}|{length}"},
     {"id": "label-opening", "kind": "callout", "view": "front", "of": {"roles": ["header", "head", "sill"]}, "text": "{count} × {name}|{stock}|{length}"},
     {"id": "label-blocks", "kind": "callout", "view": "front", "of": {"roles": ["block"]}, "text": "{count} × {name}|{stock}|{up} up|{side}|cut {lengths}"},
-    {"id": "label-sheet-front", "kind": "callout", "view": "front", "of": {"group": "cover"}, "text": "{name}|on {side}"},
-    {"id": "label-sheet-rear", "kind": "callout", "view": "rear", "of": {"group": "cover"}, "text": "{name}|{width} × {length}|on {side}"}
+    {"id": "label-sheet-front", "kind": "callout", "view": "front", "of": {"group": "cover"}, "text": "{name}|{width} × {length}|on {side}"},
+    {"id": "label-sheet-rear", "kind": "callout", "view": "rear", "of": {"group": "cover"}, "text": "{name}|{width} × {length}|on {side}"},
+    {"id": "label-once", "kind": "once", "what": "callout"}
   ]
 }

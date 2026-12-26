@@ -1,15 +1,16 @@
 // Pick a part or a house module, talk it through with any chatbot, and check the draft it writes.
-import {boxPart, inches, promptFor, readDraft, talkURL, wikitext} from './kickoff-core.js';
+import {boxPart, collect, hasWork, inches, promptFor, readDraft, schemaFile, schemaOf, schemaWork, talkURL, wikitext} from './kickoff-core.js';
 import {validatePart} from './part-model.js';
 import {safeLink} from './part-file.js';
+import {saveFile, schemaFileName, uploadURL} from './wiki-file.js';
 
 const $ = id => document.getElementById(id), make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const say = (text, bad = false) => { $('status').textContent = text; $('status').classList.toggle('bad', bad); clearTimeout(say.timer); if (text && !bad) say.timer = setTimeout(() => say(''), 5000); };
 const get = async name => { const r = await fetch(`data/kickoff/${name}.json`); if (!r.ok) throw Error(name); return r.json(); };
-let item, measured = {}, part = null, turn = 0;
+let item, measured = {}, drafts = {}, chosen = '', part = null, turn = 0;
 
 const key = () => 'ose.kickoff.' + item.id;
-const remember = () => { try { localStorage.setItem(key(), JSON.stringify({measured, draft: $('draft').value})); } catch { /* the page still works without it */ } };
+const remember = () => { try { localStorage.setItem(key(), JSON.stringify({measured, drafts, chosen})); } catch { /* the page still works without it */ } };
 const recall = () => { try { return JSON.parse(localStorage.getItem(key())) || {}; } catch { return {}; } };
 
 // Letters match the size list. The picture is not to scale.
@@ -26,7 +27,7 @@ function check() {
     const wrong = input.value.trim() !== '' && inches(input.value) === null;
     input.setAttribute('aria-invalid', wrong); if (wrong) bad.push(input);
   }
-  $('prompt').value = promptFor(item, measured);
+  if (chosen) writePrompt();
   part = null;
   let text = bad.length ? 'Type sizes in inches, like 3 5/8 or 3.625.' : '';
   if (item.label_volume && !bad.length) {
@@ -46,14 +47,41 @@ function check() {
   $('save-part').hidden = $('bench').hidden = !part;
 }
 
+const read = id => readDraft(drafts[id], schemas, id), finished = () => collect(Object.keys(drafts).filter(id => drafts[id].trim()).map(read));
+const titleOf = id => id === 'all' ? 'The whole module' : schemas.find(s => s.id === id).title, some = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+const addedTo = (rows, id) => rows.filter(r => id === 'all' || schemaOf(schemas, r.field).id === id);
+
+function writePrompt() { $('prompt').value = promptFor(item, schemas, chosen, {measured, added: addedTo(finished().rows, chosen)}); }
+
+// The page remembers what each chat brought back, so every chat can start small.
+function listSchemas() {
+  const {rows} = finished();
+  $('schemas').replaceChildren(...[...schemas.map(s => s.id).filter(id => hasWork(item, schemas, id)), 'all'].map(id => {
+    const {known, open} = schemaWork(item, schemas, id), mine = addedTo(rows, id).length;
+    const b = make('button', {type: 'button', onclick: () => { choose(id); $('schemas').querySelector(`[data-id="${id}"]`).focus(); }}, make('strong', {textContent: titleOf(id)}), id === 'all' ? 'One long chat for everything. The short ones go better.' : `OSE has ${some(known.length, 'fact')}. ${some(open.length, 'question')}.`, ...(mine && id !== 'all' ? [make('b', {textContent: `${mine} added`})] : []));
+    b.dataset.id = id; b.setAttribute('aria-pressed', id === chosen); return b;
+  }));
+}
+function choose(id) {
+  chosen = id; $('draft').value = drafts[id] ?? '';
+  $('chat-name').textContent = $('draft-name').textContent = titleOf(id);
+  $('asks').replaceChildren(...schemaWork(item, schemas, id).open.slice(0, 5).map(q => make('li', {textContent: q.text})));
+  remember(); review();
+}
+
 function review() {
   const text = $('draft').value;
-  $('problems').replaceChildren(); $('ready').hidden = true;
-  if (!text.trim()) return;
-  const draft = readDraft(text);
-  $('problems').append(...draft.problems.map(t => make('li', {className: 'bad', textContent: t})), ...draft.warnings.map(t => make('li', {textContent: t})));
-  if (draft.problems.length) return;
-  $('wiki').value = wikitext(item, draft); $('talk').href = talkURL(item); $('ready').hidden = false;
+  $('problems').replaceChildren(); writePrompt(); listSchemas();
+  if (text.trim()) {
+    const draft = read(chosen);
+    $('problems').append(...draft.problems.map(t => make('li', {className: 'bad', textContent: t})), ...draft.warnings.map(t => make('li', {textContent: t})),
+      ...(draft.problems.length ? [] : [make('li', {className: 'good', textContent: `${some(draft.rows.length, 'line')} added to the schema file. Pick another schema in step 3, or go on to step 5.`})]));
+  }
+  const all = finished(); $('ready').hidden = !all.rows.length; $('not-ready').hidden = !!all.rows.length;
+  if (!all.rows.length) return;
+  const name = schemaFileName(item.name, all.by);
+  $('file-name').textContent = name; $('upload').href = uploadURL(name);
+  $('wiki').value = wikitext(item, schemas, all, name); $('talk').href = talkURL(item);
 }
 
 function show(next) {
@@ -61,23 +89,29 @@ function show(next) {
   const kept = recall();
   measured = kept.measured && typeof kept.measured === 'object' ? kept.measured : {};
   $('name').textContent = item.name; $('about').textContent = item.about || ''; $('job').textContent = item.job || '';
-  $('known').replaceChildren(...item.known.map(k => {
+  $('known').replaceChildren(...item.known.slice(0, 8).map(k => {
     const link = safeLink(k.source.url);
     return make('li', {textContent: k.text}, make('small', {}, link ? make('a', {href: link, target: '_blank', rel: 'noopener noreferrer', textContent: k.source.title}) : k.source.title));
   }));
   if (!item.known.length) $('known').append(make('li', {textContent: 'Nothing with a source yet. Anything you know is new.'}));
-  const more = (item.open_count || 0) - item.open.length;
-  $('open').replaceChildren(...item.open.map(t => make('li', {textContent: t})), ...(more > 0 ? [make('li', {textContent: `${more} more questions after these.`})] : []));
+  const more = item.open.length - 6, moreKnown = item.known.length - 8;
+  if (moreKnown > 0) $('known').append(make('li', {textContent: `${some(moreKnown, 'more fact')} in the prompts below.`}));
+  $('open').replaceChildren(...item.open.slice(0, 6).map(q => make('li', {textContent: q.text})), ...(more > 0 ? [make('li', {textContent: `${more} more questions after these.`})] : []));
   $('download').replaceChildren(...(item.download ? [make('a', {href: item.download.url, download: '', textContent: item.download.label}), '. ' + item.download.note] : []));
   $('measure').hidden = !item.measure;
   $('picture').innerHTML = item.label_volume ? BOX : '';
   $('sizes').replaceChildren(...(item.measure || []).map(m => make('label', {}, make('b', {textContent: m.letter || ''}), make('span', {textContent: m.label}), make('small', {textContent: m.how}),
     make('input', {type: 'text', value: String(measured[m.id] ?? ''), oninput: e => { measured[m.id] = e.target.value.slice(0, 20); remember(); check(); }}))));
-  $('draft').value = typeof kept.draft === 'string' ? kept.draft : '';
+  const ids = [...schemas.map(x => x.id), 'all'], old = typeof kept.draft === 'string' ? {all: kept.draft} : {};
+  drafts = Object.fromEntries(Object.entries(kept.drafts && typeof kept.drafts === 'object' ? kept.drafts : old).filter(([id, t]) => ids.includes(id) && typeof t === 'string'));
+  // Start with the schema that holds the most important open question.
+  const first = item.measure ? 'geometry' : schemaOf(schemas, (item.open.find(q => schemaOf(schemas, q.field).id !== 'module') ?? {field: 'parts'}).field).id;
+  const start = ids.includes(kept.chosen) && (kept.chosen === 'all' || hasWork(item, schemas, kept.chosen)) ? kept.chosen : first;
+  chosen = '';
   for (const b of $('parts').children) b.setAttribute('aria-pressed', b.dataset.id === item.id);
   $('chosen').hidden = false;
   history.replaceState(null, '', '?about=' + item.id);
-  check(); review(); say('');
+  check(); choose(start); say('');
 }
 
 async function pick(id) {
@@ -91,7 +125,7 @@ async function copy(box, what) {
   catch { const d = box.closest('details'); if (d) d.open = true; box.focus(); box.select(); say('This browser would not copy it. The text is selected, so copy it yourself.', true); }
 }
 
-const [{parts}, modules] = await Promise.all([get('parts'), get('modules')]).catch(e => { say('The list could not be loaded. Reload the page.', true); throw e; });
+const [{parts}, modules, schemas] = await Promise.all([get('parts'), get('modules'), get('schemas')]).catch(e => { say('The list could not be loaded. Reload the page.', true); throw e; });
 $('parts').append(...parts.map(p => { const b = make('button', {type: 'button', onclick: async () => { if (await pick(p.id)) $('see-h').scrollIntoView(); }}, make('strong', {textContent: p.name}), p.job); b.dataset.id = p.id; b.setAttribute('aria-pressed', 'false'); return b; }));
 $('modules').append(...modules.map(m => make('option', {value: `${m.name} (${m.id})`})));
 $('find').onsubmit = async e => {
@@ -102,12 +136,12 @@ $('find').onsubmit = async e => {
   if (await pick(found.id)) $('see-h').scrollIntoView();
 };
 $('measure').onsubmit = e => e.preventDefault();
-$('draft').oninput = () => { remember(); review(); };
+$('draft').oninput = () => { drafts[chosen] = $('draft').value; remember(); review(); };
 $('copy-prompt').onclick = () => copy($('prompt'), 'Prompt');
 $('copy-wiki').onclick = () => copy($('wiki'), 'Wiki text');
+$('save-schemas').onclick = () => { const all = finished(), name = schemaFileName(item.name, all.by); saveFile(name, schemaFile(item, schemas, all)); say(`Saved ${name}.`); };
 $('save-part').onclick = () => {
-  const a = make('a', {href: URL.createObjectURL(new Blob([JSON.stringify(part, null, 2)], {type: 'application/json'})), download: part.id + '.json'});
-  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); say('Part file saved. Open it in Make a part to draw it and send it to FreeCAD.');
+  saveFile(part.id + '.json', part); say('Part file saved. Open it in Make a part to draw it and send it to FreeCAD.');
 };
 $('bench').onclick = event => {
   if (!part) return;

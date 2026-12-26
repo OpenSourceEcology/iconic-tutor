@@ -4,7 +4,7 @@
  "wiki_page": "Iconic Minitank Water Heater",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Water-heating equipment. Scope: Defines minitank water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,140 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Minitank Water Heater page links a Draining slide in the Build 8 deck.",
+   "quote": "=Build Docs= *Draining [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
    "source": {
     "title": "Iconic Minitank Water Heater",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Minitank_Water_Heater"
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "The Tankless Electric Water Heater page lists the Bosch 7 gallon Mini-Tank Tronic 3000 ES8 at $209.",
+   "quote": "*Bosch 7 gal - $209 - [https://www.amazon.com/Bosch-Mini-Tank-Tronic-3000-ES8",
    "source": {
     "title": "Tankless Electric Water Heater",
     "url": "https://wiki.opensourceecology.org/wiki/Tankless_Electric_Water_Heater"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The on-demand heater install slide says an expansion tank is not needed, but recommended for the minitank.",
+   "quote": "On-Demand Heater Install 6/2 wire Ground it - has 2 hots for 240V and 1 ground wire in 6/2 wire Expansion tank not needed, but it is recommended for the minitank.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "A Build 6 link label says the ES8 manual requires hardwiring.",
+   "quote": "ES8 Manual - req. hardwire",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "To blow the heater out, blow in through the hot side, which works with gravity; the cold side drains, with a cold faucet cracked open.",
+   "quote": "Blow in the reverse direction because that works with gravity: blow in through the hot side The cold side drains. Crack open a cold faucet, such as cold on the tub.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "quote": "Why aren’t plastic wall boxes used for hardwired devices? Because of coordination issues. Metal is extra work, and they don’t make plastic covers with knockouts.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Draining the minitank leaves 1.5 quarts at bottom bung level, which is a freeze hazard; tilting down solves this.",
+   "quote": "draining minitank heater results in 1.5 quarts remaining at bottom bung level. Freeze hazard. Tilting down solves this.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "IPC does not require an expansion tank for tankless heaters, but the Bosch 3000T minitank install instructions require one: use 1/2 gallon on the cold side.",
+   "quote": "IPC does not require tankless heaters to have an expansion tank. But minitank install has special instructions: Bosch 3000T minitank actually requires expansion tank. Use ½ gal on cold side.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In Build 4, minitank heater H1 is on 12/2 wire to a GFCI outlet, with an LED strip plugged into the second outlet.",
+   "quote": "Minitank + LED light plug H1 -12/2 wire. GFCI outlet. LED Strip plugged in to second outlet",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Leave the bottom bung pointing down so the tank drains more fully.",
+   "quote": "Leave bottom bung of heater pointing down, so that it can drain more fully",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   }
  ],
  "open": [
-  "In Build 4 the minitank was plugged into a GFCI outlet, but the ES8 manual note says hardwire. Which should new builds do?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
-  "Is the minitank we build with the 7 gallon Bosch Tronic 3000 ES8 listed on the wiki?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 9
+  {
+   "field": "joints",
+   "text": "In Build 4 the minitank was plugged into a GFCI outlet, but the ES8 manual note says hardwire. Which should new builds do?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
+  },
+  {
+   "field": "variants",
+   "text": "Is the minitank we build with the 7 gallon Bosch Tronic 3000 ES8 listed on the wiki?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

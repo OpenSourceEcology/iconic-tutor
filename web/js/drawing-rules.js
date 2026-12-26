@@ -2,6 +2,7 @@
 // A rule never holds a measurement. It says which pieces to find and what to measure between them.
 // The format is in docs/drawing-rules.md.
 import {bounds, cutSize} from './assembly-model.js';
+import {literal} from './contribute-core.js';
 
 export const SCHEMA = 'ose.drawing-rules/1';
 const AXES = ['x', 'y', 'z'], T = .02;
@@ -44,41 +45,79 @@ function gaps(parts, i, across) { // clear space from each piece to the next one
   const out = [], beside = (p, q) => p.b.min[across] < q.b.max[across] - T && q.b.min[across] < p.b.max[across] - T;
   for (const p of parts) {
     const next = parts.filter(q => q !== p && q.b.min[i] > p.b.min[i] + T && beside(p, q)).sort((a, b) => a.b.min[i] - b.b.min[i])[0];
-    if (next && next.b.min[i] - p.b.max[i] > T) out.push({a: p.b.max[i], b: next.b.min[i], parts: [p, next]});
+    if (next && next.b.min[i] - p.b.max[i] > T) out.push({a: p.b.max[i], b: next.b.min[i], parts: [p, next], ends: [[p], [next]]});
   }
   return out;
+}
+
+// ---- rules that take something off -------------------------------------------
+// skip: leave these pieces without a label or a dimension, in one view or in all of them.
+// once: a piece labeled in one place, or a size given in one view, is not repeated.
+export const isLimit = rule => rule.kind === 'skip' || rule.kind === 'once';
+const LIMITS = ['callout', 'dimension'];
+const skipOf = (set, all, what, view, p) => set.rules.find(r => r.kind === 'skip' && r.what === what && (!r.view || r.view === view) && find(all, r.of).includes(p));
+const labels = (rule, all) => choose(find(all, rule.of), {pick: 'each', ...rule.of}, VIEWS[rule.view].v).flatMap(place => place.parts);
+// The one label a piece keeps: the view that looks straight at its face, or the first rule in the list.
+function labelOwners(set, all) {
+  const owners = new Map();
+  for (const rule of set.rules.filter(r => r.kind === 'callout')) for (const p of labels(rule, all)) {
+    if (skipOf(set, all, 'callout', rule.view, p)) continue;
+    const eye = VIEWS[rule.view], near = eye.h !== 1 && faceOf(p, all, eye) === 'this side', has = owners.get(p);
+    if (!has || (near && !has.near)) owners.set(p, {rule: rule.id, near});
+  }
+  return owners;
 }
 
 const namesOf = (of, all) => of.roles ? of.roles.map(r => all.find(p => p.m.role === r)?.m.name ?? r.replaceAll('_', ' ')) : [of.group];
 
 // ---- applying rules to one panel -------------------------------------------
-// Returns {dims, callouts, absent, unlabeled}. absent: rules with nothing to measure here, and why.
+// Returns {dims, callouts, absent, unlabeled, held}. absent: rules with nothing to measure here, and why.
+// held: how many labels or dimensions each skip or once rule took off, by rule id.
 export function applyRules(set, assembly) {
-  const all = boxes(assembly), dims = [], callouts = [], absent = [];
+  const all = boxes(assembly), dims = [], callouts = [], absent = [], held = {}, hold = id => { held[id] = (held[id] ?? 0) + 1; };
+  const once = what => set.rules.find(r => r.kind === 'once' && r.what === what), oneLabel = once('callout'), oneSize = once('dimension'), owners = oneLabel && labelOwners(set, all);
   for (const rule of set.rules) {
+    if (isLimit(rule)) continue;
     const eye = VIEWS[rule.view], miss = why => absent.push({rule: rule.id, why});
-    if (rule.kind === 'callout') { const made = callout(rule, all, eye); made.length ? callouts.push(...made) : miss(`no ${list(namesOf(rule.of, all).map(lower))}`); continue; }
+    if (rule.kind === 'callout') {
+      let why = `no ${list(namesOf(rule.of, all).map(lower))}`;
+      const made = callout(rule, all, eye, p => {
+        const skip = skipOf(set, all, 'callout', rule.view, p);
+        if (skip) { hold(skip.id); why = 'another rule leaves these without a label'; return false; }
+        if (owners && owners.get(p).rule !== rule.id) { hold(oneLabel.id); why = 'already labeled in another place'; return false; }
+        return true;
+      });
+      made.length ? callouts.push(...made) : miss(why); continue;
+    }
     const i = AXES.indexOf(rule.axis), across = i === eye.h ? eye.v : eye.h, found = [];
     const lacking = [rule.of, rule.from, rule.to].filter(Boolean).find(of => !find(all, of).length);
     if (lacking) { miss(`no ${list(namesOf(lacking, all).map(lower))}`); continue; }
-    if (rule.kind === 'size') found.push(...choose(find(all, rule.of), rule.of, i).map(s => ({a: s.min, b: s.max, parts: s.parts})));
+    if (rule.kind === 'size') found.push(...choose(find(all, rule.of), rule.of, i).map(s => ({a: s.min, b: s.max, parts: s.parts, ends: [s.parts]})));
     if (rule.kind === 'gaps') found.push(...gaps(find(all, rule.of), i, across));
     if (rule.kind === 'distance') {
       const from = choose(find(all, rule.from), rule.from, i), to = choose(find(all, rule.to), rule.to, i);
       if (!from.length || !to.length) { miss('fewer pieces than the rule counts to'); continue; }
-      for (const f of from) for (const t of to) { const [a, b] = [f[rule.from.edge], t[rule.to.edge]]; found.push({a: Math.min(a, b), b: Math.max(a, b), parts: [...f.parts, ...t.parts]}); }
+      for (const f of from) for (const t of to) { const [a, b] = [f[rule.from.edge], t[rule.to.edge]]; found.push({a: Math.min(a, b), b: Math.max(a, b), parts: [...f.parts, ...t.parts], ends: [f.parts, t.parts]}); }
     }
     const real = found.filter(d => d.b - d.a > T);
     if (!real.length) { miss(rule.kind === 'gaps' ? 'no clear space between them' : 'the edges line up'); continue; }
+    let off = '';
     for (const d of real) {
+      // A dimension goes when everything at one of its ends is skipped.
+      const skips = d.ends.map(end => end.map(p => skipOf(set, all, 'dimension', rule.view, p))).find(end => end.every(Boolean));
+      if (skips) { hold(skips[0].id); off = 'another rule leaves these without a dimension'; continue; }
       const twin = dims.find(o => o.view === rule.view && o.axis === rule.axis && same(o.a, d.a) && same(o.b, d.b));
       if (twin) { if (!twin.rules.includes(rule.id)) twin.rules.push(rule.id); continue; }
+      const ids = d.parts.map(p => p.m.id).sort().join(' ');
+      if (oneSize && dims.some(o => o.view !== rule.view && o.axis === rule.axis && same(o.a, d.a) && same(o.b, d.b) && [...o.parts].sort().join(' ') === ids)) { hold(oneSize.id); off = 'already given in another view'; continue; }
       const reach = d.parts.map(p => [p.b.min[across], p.b.max[across]]), low = Math.max(...reach.map(r => r[0])), high = Math.min(...reach.map(r => r[1]));
       dims.push({rules: [rule.id], view: rule.view, axis: rule.axis, a: d.a, b: d.b, side: rule.side, beside: low < high ? [low, high] : null, parts: d.parts.map(p => p.m.id)});
     }
+    if (off && !dims.some(d => d.rules.includes(rule.id))) miss(off);
   }
   const named = new Set(callouts.flatMap(c => c.parts));
-  return {dims, callouts, absent, unlabeled: [...new Set(assembly.members.filter(m => !named.has(m.id)).map(m => m.name))]};
+  const meant = p => Object.keys(VIEWS).every(view => skipOf(set, all, 'callout', view, p)); // left without a label on purpose
+  return {dims, callouts, absent, held, unlabeled: [...new Set(all.filter(p => !named.has(p.m.id) && !meant(p)).map(p => p.m.name))]};
 }
 
 // Which face a piece is on, for someone looking at this view.
@@ -93,9 +132,9 @@ function pieceSize(m, size) {
   const sorted = [...size].sort((a, b) => b - a), cut = cutSize(m.stock, size);
   return [cut.at(-1) ?? sorted[0], cut.length > 1 ? cut[0] : sorted[1], sorted[2]];
 }
-function callout(rule, all, eye) {
+function callout(rule, all, eye, keep) {
   const out = [], bottom = span(all.filter(p => !isCover(p.m)).length ? all.filter(p => !isCover(p.m)) : all, 2)[0];
-  for (const place of choose(find(all, rule.of), {pick: 'each', ...rule.of}, eye.v)) for (const p of place.parts) {
+  for (const place of choose(find(all, rule.of), {pick: 'each', ...rule.of}, eye.v)) for (const p of place.parts.filter(keep)) {
     const s = p.b.max.map((v, i) => v - p.b.min[i]), side = eye.h === 1 ? '' : faceOf(p, all, eye), sorted = pieceSize(p.m, s);
     const values = {name: p.m.name, stock: p.m.stock, side, length: sorted[0], width: sorted[1], thickness: sorted[2], up: p.b.min[2] - bottom};
     const key = JSON.stringify([rule.text.includes('{side}') ? side : '', p.m.name, p.m.stock, ...(rule.text.match(/\{(length|width|thickness|up)\}/g) ?? []).map(t => Math.round(values[t.slice(1, -1)] * 16)), rule.apart ? p.m.id : '']);
@@ -153,8 +192,10 @@ export function suggestCallout(assembly, view, part) {
   return [{...base, text: isCover(m) ? '{name}|{width} × {length}|on {side}' : m.role === 'block' ? '{count} × {name}|{stock}|{up} up|{side}|cut {lengths}' : '{count} × {name}|{stock}|{length} long|{side}'}, {...base, text: '{name}|{stock}'}];
 }
 
+export const suggestSkip = (assembly, view, part) => ({kind: 'skip', what: 'callout', view, of: {roles: [assembly.members.find(m => m.id === part).role]}});
+
 export function withId(rule, set) {
-  const word = rule.kind === 'callout' ? `label ${rule.of.roles?.[0] ?? rule.of.group}` : [rule.kind, rule.axis, ...[rule.of, rule.from, rule.to].filter(Boolean).map(o => o.roles?.join(' ') ?? o.group)].join(' ');
+  const word = rule.kind === 'once' ? `${rule.what} once` : rule.kind === 'skip' ? `no ${rule.what} ${rule.of.roles?.join(' ') ?? rule.of.group}` : rule.kind === 'callout' ? `label ${rule.of.roles?.[0] ?? rule.of.group}` : [rule.kind, rule.axis, ...[rule.of, rule.from, rule.to].filter(Boolean).map(o => o.roles?.join(' ') ?? o.group)].join(' ');
   const stem = word.replace(/[^a-z0-9]+/gi, '-').toLowerCase(), used = new Set(set.rules.map(r => r.id));
   let id = stem; for (let n = 2; used.has(id); n++) id = `${stem}-${n}`;
   return {id, ...rule};
@@ -173,11 +214,21 @@ export function ruleWords(rule, assembly) {
     const from = rule.axis === 'z' ? ' from the bottom' : rule.axis === 'x' ? ' from the left' : '';
     return pick === 'each' ? `every ${list(names)}` : pick === 'whole' ? `all ${list(names.map(plural))} together` : pick === 'last' ? `the last ${list(names)}${from}` : `the ${pick === 'first' ? 'first' : NTH[pick] ?? `number ${pick}`} ${list(names)}${from}`;
   };
+  if (rule.kind === 'once') return rule.what === 'callout' ? 'Label each piece in one place only' : 'Give each size in one view only';
+  if (rule.kind === 'skip') return `Do not ${rule.what === 'callout' ? 'label' : 'dimension'} ${rule.of.group ? who(rule.of) : who(rule.of, true)}`;
   if (rule.kind === 'callout') return `Label ${rule.of.group ? who(rule.of) : who({...rule.of, pick: 'each'})}`;
   if (rule.kind === 'size') return `${SIZE[rule.axis]} of ${who(rule.of)}`;
   if (rule.kind === 'gaps') return `Clear space between ${who(rule.of, true)}`;
   const e = EDGE[rule.axis];
   return `${e[rule.from.edge][0].toUpperCase()}${e[rule.from.edge].slice(1)} of ${who(rule.from)} to ${e[rule.to.edge]} of ${who(rule.to)}`;
+}
+
+// The rules as a section of a wiki page: the file, then every rule in words.
+export function rulesWikitext(set, by, file, assembly) {
+  const view = r => r.view ? {front: 'front', side: 'side', rear: 'back'}[r.view] : 'every view', row = r => `* ${literal(ruleWords(r, assembly))} (${view(r)})${r.kind === 'callout' ? `: ${literal(r.text)}` : ''}`;
+  const part = (title, rules) => rules.length ? ['', `'''${title}'''`, ...rules.map(row)] : [];
+  return [`== ${literal(`${set.name} fabrication drawing rules`)} ==`, `'''File''' [[Media:${file}]], format ${set.schema}. '''From''' ${literal(by)}. Open the file with "Open rules" at [https://opensourceecology.github.io/iconic-tutor/markup.html Mark up a drawing] to draw every wall panel with these rules.`,
+    ...part('Dimensions', set.rules.filter(r => !isLimit(r) && r.kind !== 'callout')), ...part('Labels', set.rules.filter(r => r.kind === 'callout')), ...part('Leave out', set.rules.filter(isLimit)), '', '~~~~'].join('\n');
 }
 
 // ---- checking a file ----------------------------------------------------------
@@ -196,6 +247,12 @@ export function rulesProblems(set) {
   for (const r of set.rules) {
     if (!r || typeof r.id !== 'string' || !/^[\w-]{1,120}$/.test(r.id) || ids.has(r.id)) { bad(r, 'needs its own id of letters, numbers and dashes.'); continue; }
     ids.add(r.id);
+    if (isLimit(r)) {
+      if (!LIMITS.includes(r.what)) bad(r, 'what must be callout or dimension.');
+      if (r.kind === 'skip') selector(r, r.of);
+      if (r.kind === 'skip' && r.view !== undefined && !Object.hasOwn(VIEWS, r.view)) bad(r, 'view must be front, side or rear, or left out for all three.');
+      continue;
+    }
     const eye = Object.hasOwn(VIEWS, r.view) ? VIEWS[r.view] : null;
     if (!eye) { bad(r, 'view must be front, side or rear.'); continue; }
     if (r.kind === 'callout') { selector(r, r.of); if (typeof r.text !== 'string' || !r.text.trim() || r.text.length > 300) bad(r, 'needs words.'); if (/\d+(\.\d+)?\s*(″|"|in\b)/.test(r.text)) bad(r, 'holds a size. Use {length}, {lengths}, {width}, {thickness} or {up} so it follows the piece.'); continue; }
@@ -204,7 +261,7 @@ export function rulesProblems(set) {
     else if (!(i === eye.h ? ['above', 'below', 'inside'] : ['left', 'right', 'inside']).includes(r.side)) bad(r, 'is on a side that does not suit its axis.');
     if (r.kind === 'distance') { selector(r, r.from, true); selector(r, r.to, true); }
     else if (r.kind === 'size' || r.kind === 'gaps') selector(r, r.of);
-    else bad(r, 'kind must be size, gaps, distance or callout.');
+    else bad(r, 'kind must be size, gaps, distance, callout, skip or once.');
   }
   return out;
 }

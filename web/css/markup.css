@@ -47,3 +47,6 @@
   #sheets svg:last-child{break-after:auto}
   #sheets .overlay{display:none}
 }
+
+#wiki{margin-top:1rem}#wiki summary{cursor:pointer}#wiki ol{padding-left:1.2rem}#wiki li{margin:.5rem 0}#wiki small{display:block;overflow-wrap:anywhere}#wiki textarea{width:100%;font-size:.85rem}.markup .quiet{color:var(--muted);font-size:.92rem}
+@media print{#wiki{display:none}}

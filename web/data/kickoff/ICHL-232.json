@@ -4,7 +4,7 @@
  "wiki_page": "Iconic Dishwasher",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Kitchen appliance. Scope: Defines dishwasher envelope, cabinet opening, leveling/anchorage, water/drain/power interfaces, and service clearance. Boundary: excludes cabinet system and rough utilities beyond connection points.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,125 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Dishwasher page links a Drain slide in the Build 8 deck.",
+   "quote": "=Build Docs= *Drain [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
    "source": {
     "title": "Iconic Dishwasher",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Dishwasher"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The dishwasher drain solution is a high loop behind the sink.",
+   "quote": "Solution Extension is already included, peek inside dishwasher Do high loop behind sink",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "For the dishwasher, drill the power cord and drain hole at the top and the water supply hole at the bottom.",
+   "quote": "Dishwasher Connect dishwasher power cord, water source, drain Drill hole for power cord/drain at top, and drill hole for water supply at bottom",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "quote": "Why aren’t plastic wall boxes used for hardwired devices? Because of coordination issues. Metal is extra work, and they don’t make plastic covers with knockouts.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What it meets",
+   "field": "neighbors",
    "text": "Whether a dishwasher air gap is needed depends on the jurisdiction.",
+   "quote": "About dishwasher air gap - depends on juristiction",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The Amana manual gives a 12 foot extension drain; the extension is already included inside the dishwasher.",
+   "quote": "Amana manual. 12’ extension drain. Vid 1 12’ High Loop Drain Hose Why is there a loop on side of machine? This is different than high loop. There is one to apparently keep hot water in? About dishwasher air gap - depends on juristiction Solution Extension is already included, peek inside dishwasher",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Prep the dishwasher by attaching power cord, drain tube and water supply hose; dry fit cabinet 2, push the dishwasher into place with its lines through the hole, install it, then fix cabinet 2 to the back wall studs with screws.",
+   "quote": "Prep the Dishwasher. Attach power cord, drain tube, and watter supply hose. Dry fit Cabinet 2. Push dishwasher into place, with its electrical, water, drain lines routed through hole. Install dishwasher Fix Cabinet 2 to back wall studs with screws.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The dishwasher box takes 12/3 to the dishwasher and 12/2 to the washer, needs 20.25 ci, requires a GFCI outlet, and sits on the left side of the mid bay to fit under the cabinet.",
+   "quote": "DW - 12/3 to DW and 12/2 to Washer. 20.25 ci needed. GFCI outlet required. Location on left side of mid bay to fit under cabinet.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "What are the dishwasher opening width, height and depth?",
-  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 10
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "What are the dishwasher opening width, height and depth?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "Do we require an air gap on the dishwasher drain, or is the high loop enough?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

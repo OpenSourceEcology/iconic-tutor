@@ -4,7 +4,7 @@
  "wiki_page": "Panel Lift",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Construction tool / equipment. Scope: Defines use and relevant configuration of the panel lift for ICHL construction. Boundary: excludes the building component being acted on and unrelated equipment capabilities.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,126 @@
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "In the Build 4 task list, the sill plate and top plate are installed, wall modules are made with boxes, pigtails, plumbing and PEX assemblies, and then the wall modules are installed.",
+   "quote": "Install sill plate. 1 hr from marked location. Install top plate. 1 hr from marked location. Make wall modules with boxes, pigtails, plumbing, PEX assemblies, others. Install wall modules",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "After the sill plates are set by measurement and survey, the as-built space is measured and module sizes are modified as needed.",
+   "quote": "After sill plates are done via measurement and survey, we take data on as-build space and modify any module sizes as needed.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Tolerancing is handled by starting from critical dimensions and spilling over to extra space, and landmarks are used instead of measuring as much as possible.",
+   "quote": "Design for tolerancing - addressed by starting from critical dimensions, spilling over to extra space Uses non-measurement (landmarks) as much as possible.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The electric panel lift has no remote, so ergonomics are poor when the panel blocks the operator from the control switch.",
+   "quote": "No remote, meaning ergonomics are poor when the panel blocks operator access to control switch",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "In nailing off ceiling sheets, the limiting factor is knowing where to nail.",
+   "quote": "Limiting factor is knowing where to nail",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The electric panel lift is only $3k compared to $160.",
+   "quote": "Only $3k compared to $160.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Mounting a sheet on the lift and lifting it into position took under 2 minutes in the video.",
+   "quote": "Mounting sheet on lift +Lifting a sheet into position - under 2 minutes in video",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "On the drywall jack, releases let the base and the drive wheel fold up; the head lifts off the trunk with no head lock (slip fit plus gravity), and the trunk lifts off the base, also a gravity fit with notches.",
+   "quote": "3. Release on base allows base to fold up 3. Release on drive wheel lets drive wheel fold up No need to take apart head - knob sticks right in and spins freely, just gravity attachment Disassembly: Lift head off the trunk. There is no head lock, it is slip fit + gravity Lift trunk off base. No lock either, just gravity fit with notches",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "What is the lift capacity and the maximum lift height of the panel lift, and does it handle a full wall module?",
-  "Is this right? Lifting prefabricated panels into place, clamping, plumbing and squaring them, then nailing them off, using the same lift equipment and fastening schedule each time.",
-  "A slide says the electric panel lift is only $3k compared to $160. What is the $160 item, and which one do we use?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "What is the lift capacity and the maximum lift height of the panel lift, and does it handle a full wall module?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Lifting prefabricated panels into place, clamping, plumbing and squaring them, then nailing them off, using the same lift equipment and fastening schedule each time."
+  },
+  {
+   "field": "variants",
+   "text": "A slide says the electric panel lift is only $3k compared to $160. What is the $160 item, and which one do we use?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

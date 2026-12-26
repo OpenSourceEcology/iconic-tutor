@@ -4,7 +4,7 @@
  "wiki_page": "Second Floor Platform",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Floor structural platform assembly. Scope: Defines the second-floor load-bearing platform, datum, perimeter, and connection geometry. Boundary: excludes finished flooring, ceiling finish below, and unrelated wall/roof framing.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,179 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "At the first floor ceiling, joist slots are made with 2x12 blocking 4 inches long attached to the rim joist.",
+   "quote": "1st Floor Ceiling - Joist ‘Slots’ Use blocking (1&2)to localize joints - 2x12, 4” long Attach blocking 1&2 to rim joist (5) - to make a ‘slot’",
    "source": {
     "title": "Wall Module Templates",
-    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Mark every 24 inches first as the middle of each joist, then mark each slot 0.75 inch to each side.",
+   "quote": "Mark every 24” first as mid of every joist Mark Slot location - 0.75” to each side",
    "source": {
     "title": "Wall Module Templates",
-    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "A hurricane strap is attached to the joist and the top plate before the cavity is closed.",
+   "quote": "Attach a hurricane strap (7) to to joist and top plate prior to cavity closure.",
    "source": {
     "title": "Wall Module Templates",
-    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Site installation tasks include preparing the joists: staple, sill gasket and cut to length.",
+   "quote": "Bottleneck avoidance: site installation has many tasks: Top plate Mark the edge joists + make slots Prep joists - staple + sill gasket + cut to length",
    "source": {
     "title": "Wall Module Templates",
-    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "quote": "The Wall and Truss Module 4 ft × 8 ft wall Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "quote": "for light frame construction, structure in our system is simply 2x lumber and structural sheathing (OSB, plywood). The entire structure can be understood as components made of framing and trusses.",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples. This saves time so you have all guns available, never needing to connect and disconnect tools.",
    "source": {
     "title": "Detailed 24' Truss Production Instructions",
     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
    }
+  },
+  {
+   "field": "cuts",
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side.",
+   "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat) This means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "The truss drawing shows front, side and top views, with a break line so it fits on one page.",
+   "quote": "Include the front, side, and top view Include a break line to make drawing fit on one page",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs.txt"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "Each parametric icon represents a family of parts, and its labels say which variant to use.",
+   "quote": "A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "boundary",
+   "text": "A modules list in the deck names the rim joist, the 2nd story platform and the subfloor as separate items.",
+   "quote": "Rim Joist 2nd Story Platform Subfloor",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Spacers for the rim joists are 4 inches.",
+   "quote": "Spacers for Rim Joists - 4”",
+   "source": {
+    "title": "Wall Module Templates",
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The nailing schedule has an entry for the 3/4 inch OSB subfloor to the joists.",
+   "quote": "Nailing Schedule (3:4) SUBFLOOR (¾” OSB) TO JOISTS",
+   "source": {
+    "title": "Wall Module Templates",
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI.txt"
+   }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "What stock size are the second floor joists, and are they 24 inches on center as the slot marks suggest?",
-  "What is the nailing schedule for the 3/4 inch OSB subfloor to the joists: which fastener, and what spacing?",
-  "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 11
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "What stock size are the second floor joists, and are they 24 inches on center as the slot marks suggest?"
+  },
+  {
+   "field": "joints",
+   "text": "What is the nailing schedule for the 3/4 inch OSB subfloor to the joists: which fastener, and what spacing?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

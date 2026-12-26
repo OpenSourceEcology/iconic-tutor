@@ -4,15 +4,16 @@
  "wiki_page": "cutting",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "The Cutting page compares cutting tools by material, speed, precision, blade cost, blade duration and practicality.",
+   "quote": "This page explores what tools are useful for various cuts - based on material, speed (IPM, CPM), precision, blade cost, blade duration, and practicality.",
    "source": {
     "title": "Cutting",
     "url": "https://wiki.opensourceecology.org/wiki/Cutting"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Fabrication process. Scope: Defines methods and execution boundaries for cutting building materials to documented dimensions. Boundary: excludes measurement/design definition and downstream assembly/fastening.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +21,173 @@
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The electrical box jig is measureless, and its templates are modular and interchangeable, located with 2 pins.",
+   "quote": "Electrical Box Jig boxjig.fcstd Design Rationale: Jig is immediately (3 seconds) removable with 2 toggle clamps Jig bottoms out with edge of workpiece 2 toggle clamps hold jig securely to beadboard for routing Jig is measureless Centering done via telescoping guide Templates are modular/interchangeable. Located with 2 pins",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The page concludes that if a minimum complete set is the priority, or one tool must be chosen, oxyfuel wins and the plasma cutter does not belong in the GVCS.",
+   "quote": "If minimum complete set requirement is prioritized - or if we were to choose one over another - then oxyfuel is a clear winner and then the plasma cutter does not belong in the GVCS",
    "source": {
     "title": "Plasma vs Oxy-fuel Cutting",
     "url": "https://wiki.opensourceecology.org/wiki/Plasma_vs_Oxy-fuel_Cutting"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Insulation is cut with a carving knife.",
+   "quote": "Carving knife for insulation",
    "source": {
     "title": "Cutting",
     "url": "https://wiki.opensourceecology.org/wiki/Cutting"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "For window outside trim, cut multiple pieces at a time: mark the length, then stagger them at an angle to cut at once, using a clamp and cordless saw.",
+   "quote": "Window Outside Trim See Window Trim. See CAD. Notes: Use ⅜” spacer, shoot upside down Cut multiple at a time Mark length. Then stagger at an angle to cut at once. Use clamp + cordless saw.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A regular hole saw is used for wood.",
+   "quote": "=Hole Saw= *Regular for wood",
    "source": {
     "title": "Cutting",
     "url": "https://wiki.opensourceecology.org/wiki/Cutting"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A carbide grit hole saw cuts wood, tile and block.",
+   "quote": "HF - for wood, tile, block, etc.",
    "source": {
     "title": "Carbide Grit Hole Saw",
     "url": "https://wiki.opensourceecology.org/wiki/Carbide_Grit_Hole_Saw"
    }
+  },
+  {
+   "field": "tools",
+   "text": "A reciprocating saw cuts wood and metal, and there are blades for concrete and brick.",
+   "quote": "=Reciprocating Saw= *Wood, metal. *There are blades for concrete and brick",
+   "source": {
+    "title": "Cutting",
+    "url": "https://wiki.opensourceecology.org/wiki/Cutting"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "An open source waterjet cutter made by hacking a pressure washer to 3300 PSI cut 1/8 inch aluminum at 1 IPM, and 3/8 inch hardwood.",
+   "quote": "The [[Open Source Water Jet Cutter]] emerges as a possibility for the GVCS, due to an open source version that has been demonstrated by hacking a pressure washer to 3300 PSI. This example demonstrates 1/8\" aluminum cutting at 1 IPM, and 3/8\" hardwood cutting.",
+   "source": {
+    "title": "Cutting",
+    "url": "https://wiki.opensourceecology.org/wiki/Cutting"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "An oxy-fuel torch can do thicker cuts than plasma, up to 24 inches compared to about 2 inches.",
+   "quote": "Torch can do thicker cuts than plasma - up to 24\" compared to 2\" or so",
+   "source": {
+    "title": "Plasma vs Oxy-fuel Cutting",
+    "url": "https://wiki.opensourceecology.org/wiki/Plasma_vs_Oxy-fuel_Cutting"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Waterjet cost is as low as $20/hr for 30 hp with a 0.01 orifice.",
+   "quote": "As low as $20/hr for 30 hp 0.01 orifice",
+   "source": {
+    "title": "Open Source Waterjet Cutter",
+    "url": "https://wiki.opensourceecology.org/wiki/Open_Source_Waterjet_Cutter"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "At 30 hp a waterjet cuts 1/2 inch mild steel at 7 ipm with a total operating cost of $12/hr.",
+   "quote": "Cut rate - 7 ipm for 1/2\" mild steel with 30 hp, total operating cost $12/hr.",
+   "source": {
+    "title": "Open Source Waterjet Cutter",
+    "url": "https://wiki.opensourceecology.org/wiki/Open_Source_Waterjet_Cutter"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "To enlarge a hole saw hole, double mount a larger hole saw on the same holder with a smaller saw as the guide.",
+   "quote": "If you want to enlarge a hole saw hole - double mount a hole saw on the same holder! [https://youtu.be/dP7r_CJ51xI?t=22]. '''Problem''' - larger hole saw has nothing to hold to. '''Solution''' - smaller hole saw used as a guide.",
+   "source": {
+    "title": "Workshop Tips and Tricks",
+    "url": "https://wiki.opensourceecology.org/wiki/Workshop_Tips_and_Tricks"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Rasps are faster than files.",
+   "quote": "Rasps are faster than files",
+   "source": {
+    "title": "Workshop Tips and Tricks",
+    "url": "https://wiki.opensourceecology.org/wiki/Workshop_Tips_and_Tricks"
+   }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 12
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "tools",
+   "text": "The plasma page says that if one tool must be chosen, oxyfuel wins and plasma does not belong in the GVCS. Does that hold for cutting on the housing build?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

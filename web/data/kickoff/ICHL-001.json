@@ -4,15 +4,16 @@
  "wiki_page": "Iconic Site Plan",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "Iconic CAD includes fully automated site plan design; the inputs are lot or land dimensions and a floor plan extracted from the framing designer.",
+   "quote": "Iconic CAD includes fully automated site plan design. The inputs are lot or land dimensions, and a building floor plan is extracted from the framing designer.",
    "source": {
     "title": "Iconic Site Plan",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Plan / reference artifact. Scope: Defines house placement, footprint, orientation, major access and utility connection reference points on the site. Includes landscape trees and plantings, hardscape, waterscape if any. Boundary: excludes detailed grading, trench, landscape, foundation, or building-component geometry.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +21,117 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The site plan part library covers floor plan, trees, driveway, sewer, water, power and internet lines.",
+   "quote": "Part Library Created: library contains floor plan, landscape trees, driveway, sewer line, water line, power line, internet line.",
    "source": {
     "title": "Iconic Site Plan",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "On one site plan the meter base is 20 feet from the NE corner of the house, between the garage and the house proper.",
+   "quote": "Meter base is 20’ from NE corner of house between garage and house proper",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The bell end goes over the spigot; spigots never go inside the pipe.",
+   "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Site plans are made with OSE's Site Plan Inkscape Icons template and overlaid on a digital image of the site, or a survey, to get property boundaries at proper scale.",
+   "quote": "#Use OSE's [[Site Plan Inkscape Icons]] template for generating site plans. These include trees, ponds, shrubs, plants, homes, roads, boundaries, utility poles, gas lines, architecture-style text, styling, title block, '''textures,''' etc. #Overlay on any digital image of the site, or survey, to get property boundaries at proper scale.",
    "source": {
     "title": "Site Plan",
     "url": "https://wiki.opensourceecology.org/wiki/Site_Plan"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip.",
+   "quote": "We need to bury right after trenching, otherwise we need to make another equipment rental trip.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Use a plane or rotary laser, not a transit, which requires 2 people; set the laser down at the house corner as reference on a solid block.",
+   "quote": "Use plane or rotary laser, not transit as here. Transit requires 2 people. Set laser down. At house corner as reference on a solid block.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The predicted 8 hour dig time was derailed by unmapped crossing pipes.",
+   "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Scope the final grade and verify no water pools anywhere.",
+   "quote": "Scope final grade - verify no water pools anywhere.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The house compiler for walls produces the floor plan file that feeds the site plan.",
+   "quote": "the house compiler for walls extracts a floor plan file, which is fed into this schema.",
+   "source": {
+    "title": "Iconic Site Plan",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which items does the building department actually require on a site plan for one of our houses?",
-  "The Site Plan page says to draw site plans in Inkscape from our icon template, and the Iconic page says site plan design is fully automated. Which should a newcomer follow now?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What about this module is still undecided or untested?"
- ],
- "open_count": 6
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "Which items does the building department actually require on a site plan for one of our houses?"
+  },
+  {
+   "field": "best_source",
+   "text": "The Site Plan page says to draw site plans in Inkscape from our icon template, and the Iconic page says site plan design is fully automated. Which should a newcomer follow now?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

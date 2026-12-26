@@ -4,7 +4,7 @@
  "wiki_page": "3 Foundation (Slab or Portable)",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Concrete foundation pour / finishing process. Scope: Defines how the slab foundation concrete pour is carried out, including an attached garage slab where present. Includes concrete-truck access and placement arrangements, or accommodations for mixing concrete on site; concrete placement, screeding, floating, and troweling; and post-processing such as polishing, relief cuts, concrete sealer, or other coatings. …",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,149 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Build Docs section of the Foundation page lists 2 slab types, slab and stabilized subgrade.",
+   "quote": "=Build Docs= *2 slab types, slab and stabilized subgrade",
    "source": {
     "title": "3 Foundation (Slab or Portable)",
     "url": "https://wiki.opensourceecology.org/wiki/3_Foundation_(Slab_or_Portable)"
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "The 1300 sf version has a full garage and is the as-built for 1005 Sycamore Dr, Mayville, Missouri.",
+   "quote": "The 1300 sf version has full garage, and is the as-built for the Mayville 1005 Sycamore Dr, Missouri.",
    "source": {
     "title": "3 Foundation (Slab or Portable)",
     "url": "https://wiki.opensourceecology.org/wiki/3_Foundation_(Slab_or_Portable)"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The slab foundation specifications give 3.5 inches thick for the body of the foundation.",
+   "quote": "Iconic Foundation: Slab Foundation Specifications 3000 PSI concrete 3.5” thick for body of foundation",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Screw anchors into the slab use a 1/2 inch masonry bit for 5/8 inch anchors and a 3/8 inch bit for 1/2 inch anchors, with a hammer drill.",
+   "quote": "Build Procedure - Slab Page 18 - SH2 forms and digging. SH4 - P5. P1 - squaring. For squaring a non-square of SH4 - P3 P28 - rough plumbing P9 - Frost Protected Shallow Foundation P2 - Horizontal Insulation Skirt Use ½” masonry bitwith hammer drill for ⅝” screw anchor, and ⅜” bit for ½” screw anchor.",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The slab foundation specifications call for 3000 PSI concrete.",
+   "quote": "Iconic Foundation: Slab Foundation Specifications 3000 PSI concrete",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The floor design guide says to use polished concrete; the shine comes from smoothness, not sealer.",
+   "quote": "Floor Design Guide Use polished concrete - the shine comes from smoothness, not sealer.",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "The foundation itself is about 40k lb of concrete, 10 yards at 4k lb per yard.",
+   "quote": "Foundation itself is about 40k lb of concrete, 10 yd at 4klb/yd.",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Forms are built with adjustable 24 inch sections and include the insulation.",
+   "quote": "Build forms - include insulation - use adjustable 24” sections like here",
+   "source": {
+    "title": "Maysville SH4 Working Doc",
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The cited American Concrete Institute figure is 1/2 inch accuracy over 10 feet; OSE's preferred standard is half of that for polished floors, or plus or minus 3/8 inch over the entire foundation from the mid point.",
+   "quote": "½” accuracy over 10’ (p28, American Concrete Institute). OSE standards preferred: ½ of this for polished floors, or +/- ⅜” over entire foundation from mid point.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "When the slab foundation is used for an attached garage, it goes out exactly 4 feet in front of the house, which makes the garage wall a regular size, 4 feet wide.",
+   "quote": "When we use the slab foundation for the garage, the foundation goes out exactly 4’ in front of the house for an attached garage. This makes the garage wall a regular size - 4’ wide.",
+   "source": {
+    "title": "SH4 Interface Design",
+    "url": "https://docs.google.com/presentation/d/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "For forms, use 2x4 cutoffs plus forming stakes; according to the CAD, a 2x8 is the form and a 2x4 the support.",
+   "quote": "Do forms. Use 2x4 cutoffs + forming stakes According to this CAD, we use a 2x8 for the form, and 2x4 for the support.",
+   "source": {
+    "title": "Maysville SH4 Working Doc",
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The garage can be on the east or west side, and the default is a south-facing front.",
+   "quote": "House Orientation - the default is that the front of the house is South-facing. Garage side - can be on the East or West side of house.",
+   "source": {
+    "title": "SH4 Interface Design",
+    "url": "https://docs.google.com/presentation/d/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1JXni5c02x2F4t8tqKciZbFjSXzdgnOHXw85EQLO9t08.txt"
    }
   }
  ],
  "open": [
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Walk us through the pour day: truck or on-site mixing, who is on the crew, and the order of screed, float, trowel and polish.",
-  "Is this right? Forms, subgrade, frost-protected footer, insulation, pour, finishing, relief cuts and form removal for the slab, sharing concrete mixing, placement and layout methods.",
-  "What goes wrong most often on this, and what is the trick that prevents it?",
-  "Where do the relief cuts go, how deep, and when after the pour?",
-  "An older design guide puts the foundation at about 10 yards, 40 thousand pounds of concrete. Is that still right for the 1300 square foot version?"
- ],
- "open_count": 7
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "sequence",
+   "text": "Walk us through the pour day: truck or on-site mixing, who is on the crew, and the order of screed, float, trowel and polish."
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Forms, subgrade, frost-protected footer, insulation, pour, finishing, relief cuts and form removal for the slab, sharing concrete mixing, placement and layout methods."
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "Where do the relief cuts go, how deep, and when after the pour?"
+  },
+  {
+   "field": "materials",
+   "text": "An older design guide puts the foundation at about 10 yards, 40 thousand pounds of concrete. Is that still right for the 1300 square foot version?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

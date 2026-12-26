@@ -4,7 +4,7 @@
  "wiki_page": "Sill Plate Layout",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Structural layout process. Scope: Defines marking/locating sill plates and anchor positions from foundation datums before fastening. Boundary: excludes sill material fabrication and permanent anchoring.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,102 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "Under Sourcing, the Hurricane Tie page links a build deck slide for a 6.5 inch long version.",
+   "quote": "=Sourcing= *6.5\" long version - [https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
    "source": {
     "title": "Hurricane Tie",
     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Tie"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "A parts note lists hurricane ties of 6.5 inch and 4.5 inch; the Simpson equivalent is 6 inches long, and the Simpson H2.5A comes single-sided while other ties come in right- and left-hand versions.",
+   "quote": "Hurricane tie 6.5” - and 4.5” Note Simpson equiv is 6” long Note Simpson H2.5A comes in single-sided form, while other ties come in right- and left-hand side versions",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The back mount can be on any side of the runner, but universal hurricane ties must be on one side only (not left- or right-hand sided).",
+   "quote": "Back mount can be any side of runner, but universal hurricane ties must be on one side only (not left- or right-hand sided)",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Sill plate and top plate are marked on the interior; this helps locate everything and takes 2 hours once the blueprint is available.",
+   "quote": "Mark sill plate and top plate - interior. Helps locate everything. 2 hrs once blueprint available.",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "The Hurricane Ties page lists the H3 size at 48 cents.",
+   "quote": "H3 size - 48 cents",
    "source": {
     "title": "Hurricane Ties",
     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Ties"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The sill and ceiling plate steps include measure and mark, and use string for alignment.",
+   "quote": "Attach sill plate and ceiling plates. Sill plate organized around shower - bottom and top Measure and mark If beadboard lines are off, they can’t be off too bad, such as ½” No gap exists on top - if module doesn’t fit, shave it off. Top plate Fill in walls Second floor - sill plate is marked only, top plate is a 1x, and ⅜” gap exists on top? Use string for alignment",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "If beadboard lines are off, they can't be off too badly, such as 1/2 inch.",
+   "quote": "If beadboard lines are off, they can’t be off too bad, such as ½”",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "From which datum are sill plate and anchor positions marked: the foundation edge, the exterior face, or a layout line?",
-  "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What goes wrong most often on this, and what is the trick that prevents it?",
-  "What does this touch or connect to? For each neighbor, what has to line up?"
- ],
- "open_count": 7
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "From which datum are sill plate and anchor positions marked: the foundation edge, the exterior face, or a layout line?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

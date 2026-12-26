@@ -4,7 +4,7 @@
  "wiki_page": "Tub Shower Water Supply",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Fixture water-supply rough-in. Scope: Defines hot/cold supply branch(es), stub-outs, valves/supports, and endpoint geometry serving the tub shower. Boundary: excludes the fixture body/trim, drain system, and upstream distribution trunk.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,141 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The page's build docs link an SH4 supply slide labelled 'use sharkbites'.",
+   "quote": "=Build Docs= *SH4 supply - use sharkbites",
    "source": {
     "title": "Tub Shower Water Supply",
     "url": "https://wiki.opensourceecology.org/wiki/Tub_Shower_Water_Supply"
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "The first floor tub supply used drop ears and the second floor used Sharkbites, with more tolerance; the page asks whether the Sharkbite route should be preferred.",
+   "quote": "Note that first floor used drop ears, but second floor used sharkbites - with more tolerance. Would not the sharkbite route be preferred?",
    "source": {
     "title": "Tub Shower Water Supply",
     "url": "https://wiki.opensourceecology.org/wiki/Tub_Shower_Water_Supply"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Shower trim 1 uses 2 drop ears.",
+   "quote": "Shower trim 1 (2 dropears)",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "80 inches from the tub bottom to the shower head locates the drop ears.",
+   "quote": "80” from tub bottom to shower head locates dropears",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "A wood block is attached to the tub framing.",
+   "quote": "Wood block attached to tub framing",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "In the tankless heater notes, PEX can't be within 18 inches of the heater: IRC is silent on PEX to heaters, UPC doesn't allow it and needs the 18 inches.",
+   "quote": "P relief not needed in tankless. PEX can’t be within 18” of heater. IRC is silent on PEX to heaters, UPC doesn’t allow, needs the 18”.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "A module that provides water to the outside hose, kitchen and bathroom is required to use Sharkbite quick connect for rapid assembly and PEX tubing for flexibility.",
+   "quote": "Provides water source to the outside water hose, kitchen, and bathroom Requirements: Uses Sharkbite quick connect for rapid assembly, and PEX tubing for flexibility",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
+  },
+  {
+   "field": "tools",
+   "text": "Build PEX assemblies: 1 hr from cheatsheets and parts, done while picking parts.",
+   "quote": "Build PEX assemblies. 1 hr from cheatsheets + parts. Do while picking parts.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "At the shower, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "quote": "Shower: straight + elbow Escutcheons work with push-fit fittings Gentle wrenching required, while 1 of 4 was done just by hand. Protected the brass finish with electrical tape.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Escutcheons work with push-fit fittings.",
+   "quote": "Escutcheons work with push-fit fittings",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "3 inches of flex is left exposed for tolerancing the shower handles.",
+   "quote": "3” of flex exposed for tolerancing shower handles",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
   }
  ],
  "open": [
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test.",
-  "The first floor tub used drop ears and the second floor used Sharkbites, which gave more tolerance. Should new builds use Sharkbites?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
- ],
- "open_count": 7
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test."
+  },
+  {
+   "field": "variants",
+   "text": "The first floor tub used drop ears and the second floor used Sharkbites, which gave more tolerance. Should new builds use Sharkbites?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

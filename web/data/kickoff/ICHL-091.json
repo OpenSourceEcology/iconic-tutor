@@ -4,15 +4,16 @@
  "wiki_page": "Trenching and Conduit",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "Trenching and Conduit is a part of the Electrical Service Entrance.",
+   "quote": "Part of [[Electrical Service Entrance]]",
    "source": {
     "title": "Trenching and Conduit",
     "url": "https://wiki.opensourceecology.org/wiki/Trenching_and_Conduit"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical site raceway assembly. Scope: Defines below-grade/ exterior conduit routing from service/source to building equipment, including trench relationship and entries. Boundary: excludes conductors/devices beyond what is needed to size/rout the raceway and non-electrical trenches.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,59 +21,141 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Service Entrance page lists a cheatsheet for the build after the meter base and main breaker submodules are complete.",
+   "quote": "Cheatsheet for build, after meter base and main breaker submodules are complete",
    "source": {
     "title": "Service Entrance",
     "url": "https://wiki.opensourceecology.org/wiki/Service_Entrance"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The 3 inch Schedule 80 meter riser is 46 inches, or a length such that the expander is 3 inches underground.",
+   "quote": "46” - or length such that Expander is 3” underground. 3” Schedule 80 Meter Riser",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The 3 inch conduit clamp goes 14 inches below the meter base, at the same height as the other clamps.",
+   "quote": "Add the 3” conduit clamp 14” below meter base, same height as other clamps.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "A fish tape is sent through the meter base to the pole end and left in the meter base enclosure, with duct tape on the other end so it doesn't get clogged.",
+   "quote": "Fish Tape. Send fish tape through the meter base, ending it at pole end. Leave the fish tape in the meter base enclosure, and put duct tape on other end so end doesn’t get clogged.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The Ameren spec calls for 2-1/2 inch conduit, and Ameren will pull in 3/0-1/0-3/0 underground service cable.",
+   "quote": "Ameren specs calls for 2-1/2\" conduit. Ameren will pull in 3/0-1/0-3/0 UG Service cable",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip.",
+   "quote": "We need to bury right after trenching, otherwise we need to make another equipment rental trip.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "The 3 inch system can be sourced locally in big box stores, and the 2.5 inch system cannot.",
+   "quote": "3” system can be sourced locally in big box stores, 2.5” system cannot",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Use a plane or rotary laser, not a transit, which requires 2 people; set the laser down at the house corner as reference on a solid block.",
+   "quote": "Use plane or rotary laser, not transit as here. Transit requires 2 people. Set laser down. At house corner as reference on a solid block.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The predicted 8 hour dig time was derailed by unmapped crossing pipes.",
+   "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Scope the final grade and verify no water pools anywhere.",
+   "quote": "Scope final grade - verify no water pools anywhere.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A 6 inch stub is glued to the last elbow at the pole.",
+   "quote": "Glue 6” stub to last elbow at pole",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The ground wire is sent through 50 inches of conduit, glued at the fitting, with a mounting clamp 14 inches below the meter base.",
+   "quote": "Straighten ground wire, send through 50” of conduit, glue conduit at fitting, attach conduit mounting clamp at 14” below meter base",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "A 6 inch stub is glued to the last elbow at the pole. How high above ground should the conduit end at the pole?",
-  "What does this touch or connect to? For each neighbor, what has to line up?",
-  "What about this module is still undecided or untested?"
- ],
- "open_count": 4
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "A 6 inch stub is glued to the last elbow at the pole. How high above ground should the conduit end at the pole?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

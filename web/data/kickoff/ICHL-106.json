@@ -4,7 +4,7 @@
  "wiki_page": "20 Water Hookup",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Domestic-water service interface. Scope: Defines the connection from external potable-water service to the house, including transition fittings/valves and entry location. Boundary: excludes upstream utility network and downstream branch distribution.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,125 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Water Hookup page links a slide on the water connection and how to make a water connection into a live water pipe.",
+   "quote": "*Water connection, and how to make a water connection into a live water pipe",
    "source": {
     "title": "20 Water Hookup",
     "url": "https://wiki.opensourceecology.org/wiki/20_Water_Hookup"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "In meter setter installation, the connection is made by inserting the copper, screwing down 1.5 turns, and tightening the clamp screw.",
+   "quote": "Meter Setter installation: Gravel on bottom for meter pit, so it doesn’t settle Connect - insert copper, screw down 1.5 turns, and tighten clamp screw",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Plan to dig the water trench and install the water pipe before the sewer, as it likely needs to go deeper and both are next to each other; you can't dig under the cleanout once it is installed.",
+   "quote": "Plan to dig water trench and install water pipe prior to sewer, as it likely needs to go deeper and both are next to each other (can’t dig under cleanout once installed)",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A to-do says to verify the water location with Jeff, 40 inches deep, and reconcile the as-builts.",
+   "quote": "Verify water location with Jeff - 40” deep. Reconcile As-Builts",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The dig plan lists renting a Terex TLB840R with a 16.4 foot dig, at $420 plus an 8% damage waiver.",
+   "quote": "Rent Terex TLB840R 16.4’ dig. 16.8klb, 72 hp, 7.5’ wall dig. $420+8% damage waiver",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "The predicted dig time of 8 hours was derailed by unmapped crossing pipes.",
+   "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "Verify on sewer and water that we can turn the water on ourselves at the pit, so the interior can be finished as needed.",
+   "quote": "Verify on sewer/water: that we can turn the water on ourselves at the pit. So we finish interior as needed",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "For the 11x10 cabin, the order of build starts with trenching water, then connecting to the water supply, which is 1 inch poly.",
+   "quote": "11x10 cabin 80’ 250’ Water + Sewer Order of build Trench water Connect to water supply - which is 1” poly",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "What are the steps to make a water connection into a live water pipe, and who has to be present?",
-  "Is this right? City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements.",
-  "The order of build for the 11 by 10 cabin connects to a 1 inch poly supply. Does that order and supply apply to the house?"
- ],
- "open_count": 10
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "What are the steps to make a water connection into a live water pipe, and who has to be present?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements."
+  },
+  {
+   "field": "sequence",
+   "text": "The order of build for the 11 by 10 cabin connects to a 1 inch poly supply. Does that order and supply apply to the house?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

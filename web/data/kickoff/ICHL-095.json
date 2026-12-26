@@ -4,7 +4,7 @@
  "wiki_page": "30 Rough Electrical",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical installation phase / system. Scope: Defines concealed boxes, raceways/cables, routing, supports, and rough-in before finish devices are installed. Boundary: excludes finish devices/fixtures and service-side equipment when separately modeled.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,188 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "A non-quad build may sometimes be necessary in the absence of skill or prep.",
+   "quote": "Sometimes non-quad build may be necessary in absence of skill or prep.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Leave 8 inches of wire hanging from the clamp location.",
+   "quote": "Leave 8” of wire hanging from clamp location",
    "source": {
     "title": "SEH 4 Electrical Build",
-    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Horizontal cable runs are stapled every 4.5 feet, and within 12 inches of a box.",
+   "quote": "Stapling horizontal runs is every 4.5 feet, and 12” within boxes",
    "source": {
     "title": "SEH 4 Electrical Build",
-    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Boxes are located by reading their location from the blueprints, then adding the card stock and magnet.",
+   "quote": "Add boxes = Locate Boxes - reading location from blueprints, add the card stock + magnet.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member.",
+   "quote": "Use protector plates when wire is 1.25” or less from edge of framing member.",
    "source": {
     "title": "Electrical Design Guide",
-    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Integrated design-build calls for reducing the 27 steps to 3, module step, interconnect and finish wire, with the design and module build stage doing most of the work up to stripping wires.",
+   "quote": "Integrated design-build calls for reducing the 27 steps to 3: module step + interconnect + finish wire Design + module build stage addresses most of the work up to stripping wires, ready for device wiring",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "For wire hold and location, a 1.5 inch hole would work and allow a surface mounted box; drilling it is fast, location is possible with a magnet, and it is enough to take out wire and small enough to cover with a blank plate.",
+   "quote": "Wire hold and location - 1.5” hole would work, and allow for surface mounted box. Drilling 1.5” is fast Location possible with magnet 1.5” sufficient to take out wire, small enough to cover with blank plate.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The non-quad path becomes complicated because modules are not self-contained and access is difficult if all framing is done at once, so only one side can be worked at a time, a bottleneck.",
+   "quote": "Non-quad path actually becomes quite complicated, because modules are not self-contained and access is difficult if all framing is done at once - so only one side can be worked at a time. Bottleneck.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Circuits are checked at the common wiring point before the wiring is closed off.",
+   "quote": "Check electrical circuits at Common Wiring Point - prior to closing off wiring",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Wire length for bottom boxes is the horizontal distance plus 5 feet, including the rise at both sides.",
+   "quote": "Thus the formula (including rise at 2 sides) for bottom boxes is horizontal distance + 5’",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "The quad module route is build module, install, insulate, beadboard.",
+   "quote": "In the quad module route - (1) module build, (2) installation, (3) insulation, (4) beadboard are the steps.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Wire is run and fastened in location, out of the way of future routing.",
+   "quote": "Run wire + fasten wire in location - out of way of future routing",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Stapling is harder after the second wall of the double wall is added, so all the stapling is done before the second wall is installed.",
+   "quote": "Noe that after the 2nd of the double wall is added - stapling will be harder - thus need to do all the stapling prior to installation of second wall",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Terminal points are tested before the front wall is framed.",
+   "quote": "Test terminal points Frame Front Wall + blocking",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "After the beadboard is added and the boxes routed, the recessed boxes are added, wired together, and the termini tested.",
+   "quote": "Add Beadboard Route boxes Add recessed boxes, wire together and test the termini",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules.",
-  "Is the quad module route the standard now, with the non-quad route only a fallback?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 8
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules."
+  },
+  {
+   "field": "variants",
+   "text": "Is the quad module route the standard now, with the non-quad route only a fallback?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

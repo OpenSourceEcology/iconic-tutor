@@ -4,7 +4,7 @@
  "wiki_page": "Electrical Trenching",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Site utility trench / conduit assembly. Scope: Defines the route, excavation, depth/grade, bedding/backfill, house-entry relationship, and all conduit necessary for the electrical service between the utility service and the power meter at the house. Boundary: extends from the utility pole or ground-mounted transformer at the utility end all the way to the power meter at the house end, including the complete conduit …",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,162 @@
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The trencher must leave at least 24 inches to the top of the PVC.",
+   "quote": "Trencher. Min 24” requirement to top of PVC.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The bell end goes over the spigot; spigots never go inside the pipe.",
+   "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "A small section of conduit toward the pole is buried so the pipe cannot move toward or away from the pole while the house side of the conduit is finished.",
+   "quote": "Bury a small section of conduit towards the pole - so that pipe is immobilized from moving to/away from pole when finishing the house side of conduit.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The 2.5 inch conduit run is straight with no bends and buried at least 24 inches below natural ground.",
+   "quote": "Straight line using 2.5” conduit (no bends) is buried minimum 24” below natural ground",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip.",
+   "quote": "We need to bury right after trenching, otherwise we need to make another equipment rental trip.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Use a plane or rotary laser, not a transit, which requires 2 people; set the laser down at the house corner as reference on a solid block.",
+   "quote": "Use plane or rotary laser, not transit as here. Transit requires 2 people. Set laser down. At house corner as reference on a solid block.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "The deck says to bury everything, and notes that in case of rain the conduit will float up.",
+   "quote": "Bury everything. Note in case of rain, conduit will float up.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "After trenching, verify the trench is at least 27 inches deep everywhere.",
+   "quote": "QC - After trenching, verify 27” min everywhere",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "From pole to house the trench is 34 inches deep, going as far as possible toward the expansion coupling of the meter base, starting 4-6 inches from the pole.",
+   "quote": "From Pole to House - 34” Deep: as far as possible towards expansion coupling of meter base - or Delta=4”. Start 4-6” from pole",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "After the pipe is dropped into the trench, verify 24 inches minimum everywhere.",
+   "quote": "Drop - the pipe into trench. QC - after drop, verify 24” everywhere minimum.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "From house to pole the trench starts at 30 inches deep under the expansion coupling and must end at least 27 inches deep, so there are 24 inches to the top of the PVC.",
+   "quote": "From House to Pole - 30”Deep: Start under expansion coupling. Go as far as needed towards pole so that depth ends up at is a minimum of 27” so we have 24” to top of PVC.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "After burying, the power company is called for inspection; the final check is that the conduit has fish tape in it, is buried, and is connected to the meter base and clamped.",
+   "quote": "Call power company for inspection. Final QC: conduit with fish tape, buried, connected to meter base + clamped.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Is this right? Earthwork laid out from the site plan: grading and utility trenches dug to depth and grade with bedding and backfill, whatever pipe or conduit goes in them.",
-  "The deck digs 34 inches deep on the pole side and 30 on the house side, with at least 24 inches to the top of the pipe. Are those the depths new builds should use?",
-  "If the utility is a different company, who sets the minimum cover and the conduit size?"
- ],
- "open_count": 9
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Earthwork laid out from the site plan: grading and utility trenches dug to depth and grade with bedding and backfill, whatever pipe or conduit goes in them."
+  },
+  {
+   "field": "dimensions",
+   "text": "The deck digs 34 inches deep on the pole side and 30 on the house side, with at least 24 inches to the top of the pipe. Are those the depths new builds should use?"
+  },
+  {
+   "field": "parameters",
+   "text": "If the utility is a different company, who sets the minimum cover and the conduit size?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

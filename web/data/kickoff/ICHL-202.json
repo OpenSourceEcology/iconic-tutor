@@ -4,7 +4,7 @@
  "wiki_page": "36.5 Flooring",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Finish-floor system. Scope: Defines finished floor material field, layout, substrate requirements, joints, and room boundaries. Boundary: excludes structural subfloor/slab and special transitions treated separately.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,172 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "Under Build Doc folder, the Flooring page links slides for the hallway flooring procedure.",
+   "quote": "=Build Doc folder= *Hallway flooring procedure [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk/edit?slide=id.g32c213d823c_0_0",
    "source": {
     "title": "36.5 Flooring",
     "url": "https://wiki.opensourceecology.org/wiki/36.5_Flooring"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The underlayment is 0.8 mm; the slide asks whether a moisture barrier is needed in addition and says it seems the all-in-one underlayment does both.",
+   "quote": "Underlayment is 0.8 mm Is moisture barrier needed in addition to underlayment? Seems that all-in-one underlayment does both.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The Flooring Installation slide, which references the EZ Plank instructions, gives the direction as perpendicular to the front door.",
+   "quote": "Flooring Installation Reference doc. EZ Plank Instructions Make sure that you can tilt up when installing. Transition to garage Direction: perp to front door",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Transition strips can be screwed or glued, and a screw must be countersunk; vinyl must be no more than 0.5 inch from the strip center.",
+   "quote": "Screw vs Plug vs glued Transition Strips Hints Plugged ones - vinyl ends farther from center of transition strip If install rail, can replace with Vinyl must be no more than 0.5” from center Screw or glue. Screw must be countersunk.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "In one procedure, base trim goes on lightly, then paint, devices, cover plates, fixtures and K&B; then base trim comes off on 3 sides (not the starting side) and the floor is done as the last step.",
+   "quote": "Install base trim lightly. Paint. Install devices, cover plates, fixtures. Install K&B. Take off base trim on 3 sides to do the floor - do not take off the starting side. Do floor as last step.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Use a T-molding if the floor is 30 feet in length or width.",
+   "quote": "T-molding if 30’ L or W",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "Concrete subfloors shall be cured at least 90 days before beginning the installation; moisture vapor transmission shall not exceed 3 lbs per 1000 sq ft per 24 hours per the ASTM F 1869 calcium chloride test.",
+   "quote": "Concrete n Concrete subfloors shall be cured for at least 90 days before beginning the installation (Moisture Test: Moisture vapor transmission shall not exceed 3 lbs./1000 sq.ft./24 hours per ASTM F 1869 Calcium Chloride Test).",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "The conclusion compares 90 vs 190 cuts at half a minute each, 100 minutes of extra cutting; floor protection would take about as long, so no time is saved, and it saves walking on eggshells during the rest of finishing.",
+   "quote": "Conclusion: 90 vs 190 cuts of floor, with each cut ½ min - means 100 minutes or under 2 hours for the extra cutting time. 2 hours saved would have to be significantly more than laying down and taping floor protection. Floor protection would take about this much time, thus, no time is saved, and saves walking on eggshells during rest of finishing.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "For ergonomics, keep shears close by, carry the hammer, block, puller and pen by ear, and keep a blower on the tool belt.",
+   "quote": "Ergonomics: Shears closeby. Carry hammer, block, puller, pen by ear. Blower on tool belt.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Do not use wedges; walls are not straight, so use a laser to see where the wall bows and space the planks accordingly.",
+   "quote": "No wedges! Point is - walls will not be straight. Therefore, use a laser to see where the wall bows, and space the plank accordingly",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The install notes give the minimum cut end and stagger as 6 inches, followed by '2 inch stagger minimum'.",
+   "quote": "Can’t see repeat of pattern if stagger 6 rows. 4 minimum. Precut only if needed. Minimum cut end and stagger is 6”. 2” stagger minimum.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The Flooring page's Build Doc folder also links slides of installation hints and a cheatsheet.",
+   "quote": "=Build Doc folder= *Hallway flooring procedure [https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk/edit?slide=id.g32c213d823c_0_0#slide=id.g32c213d823c_0_0] *Installation hints and cheatsheet [",
+   "source": {
+    "title": "36.5 Flooring",
+    "url": "https://wiki.opensourceecology.org/wiki/36.5_Flooring"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A floor detail slide notes from the install instructions: needs a .2 mm (8 mil) poly barrier, 6 mil even if it has a vapor barrier; it then asks what applies if the underlayment has a vapor barrier.",
+   "quote": "Install instrux - Needs .2 mm poly barrier (8 mil). 6 mil even if it has vapor barrier. But if underlayment has vapor barrier?",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Use a moisture barrier on concrete.",
+   "quote": "Use moisture barrier on concrete.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is a separate moisture barrier needed in addition to the underlayment, or does the all-in-one underlayment do both?",
-  "One installation slide references the EZ Plank instructions. What floor product do we install now?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "What does this touch or connect to? For each neighbor, what has to line up?"
- ],
- "open_count": 7
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "Is a separate moisture barrier needed in addition to the underlayment, or does the all-in-one underlayment do both?"
+  },
+  {
+   "field": "what",
+   "text": "One installation slide references the EZ Plank instructions. What floor product do we install now?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

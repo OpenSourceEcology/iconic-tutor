@@ -23,11 +23,22 @@
   <div class="table">
     <section class="instructions" aria-label="Dimensions and labels">
       <details id="lists"><summary>Choose from lists instead</summary><form id="list-form"></form></details>
+      <p class="quiet">Click the drawing to add a rule. To take something off, choose Label, click the piece, then choose “Do not label”.</p>
       <h3>Add a row of blocks</h3>
       <form id="blocks" class="row"><label>Height up <input id="block-height" type="number" min="2" max="110" step="0.0625" value="48" required> in</label><label>Face <select id="block-face"><option value="front">Front</option><option value="back">Back</option></select></label><button type="submit">Add blocks</button><button id="blocks-reset" type="button" hidden>Remove added blocks</button></form>
       <h3 id="rules-heading">Rules</h3>
       <ul id="rules"></ul>
       <p class="row"><button id="starter" type="button">Go back to the starter rules</button><button id="clear" type="button">Remove all rules</button></p>
+      <details id="wiki"><summary>Put these rules on the wiki</summary>
+        <label>Your name on the wiki <input id="wiki-by" autocomplete="nickname" maxlength="60"></label>
+        <ol>
+          <li><button id="wiki-save" type="button" disabled>Save the schema file</button> <small id="wiki-name"></small></li>
+          <li><a id="wiki-upload" target="_blank" rel="noopener noreferrer">Open the wiki upload page ↗</a>, choose that file and upload it.</li>
+          <li><button id="wiki-copy" type="button" disabled>Copy the wiki text</button></li>
+          <li><a id="wiki-page" target="_blank" rel="noopener noreferrer">Open the Fabrication Drawing Rules page ↗</a>, paste the text and save.</li>
+        </ol>
+        <textarea id="wiki-text" readonly rows="6" aria-label="Wiki text"></textarea>
+      </details>
     </section>
     <section aria-label="Drawing"><div class="bar">
       <div class="modes" role="group" aria-label="What to add"><button id="mode-dimension" type="button" aria-pressed="true">Dimension</button><button id="mode-label" type="button" aria-pressed="false">Label</button><button id="undo" type="button" disabled>Undo</button></div>

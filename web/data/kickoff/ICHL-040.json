@@ -4,7 +4,7 @@
  "wiki_page": "Master Part List",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Reference / part registry. Scope: Defines the canonical list of physical parts used across the housing library. Boundary: excludes tools, raw-material quantities, fasteners as a separate registry, and assembled-module geometry.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,56 +12,93 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Part entries are named MPL-#-PartName, where the number is the category number from 1 to 38.",
+   "quote": "Name them MPL-#-PartName - where the number is 1-38 as in categories below.",
    "source": {
     "title": "Master Part List",
     "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "2x height is 5.5 inches standard, with a range of 1.5 to 11.25 inches.",
+   "quote": "2x Height - 5.5” standard , range 1.5”-11.25”",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "On the sheet icon slide, thickness is listed as 1/4, 7/16, 1/2, 3/4, 1, 1.5 and 2 inches, and platform size compiles to the best pattern for materials usage, based on the 4x8 foot sheet standard.",
+   "quote": "Thickness - ¼” 7/16”, 1/2:”, ¾”. 1”, 1.5”, 2”. Simplified visual of the icon 1 Notes: Include ⅛” gap between sheets or use tongue and groove material Size of platform compiles correctly to best pattern for materials usage - based on 4x8’ sheet standard.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "One page on site",
+   "field": "field_sheet",
    "text": "An annotated template slide calls for a template diagram with numbers corresponding to the build steps, and icons or pictures of the tools used.",
+   "quote": "TEMPLATE DIAGRAM with numbers corresponding to steps 4 BUILD STEPS: Correspond to green numbers in diagram 5 - Icons or pictures of tools used",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Icon",
+   "field": "icon",
    "text": "The protocol's howto says to create an SVG icon for parts, with text overlay for the parameters using standard formatting.",
+   "quote": "Create an SVG icon for parts, with text overlay for the parameters using standard formatting",
    "source": {
     "title": "Iconic Part Icon Protocol",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Part_Icon_Protocol"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "As a first step, the Master Part Library is to list items used in builds and actively eliminate parts that are not used.",
+   "quote": "As a first step, create a Master Part Library of items that are used in builds, but actively eliminate parts that are not used",
    "source": {
     "title": "Master Part List",
     "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Engineered lumber in the list is I-joists and the OSE Truss.",
+   "quote": "'''Engineered lumber:''' I-joists, [[OSE Truss]]",
+   "source": {
+    "title": "Master Part List",
+    "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Prefabricated framing in the list is roof trusses, floor trusses and wall panels.",
+   "quote": "'''Prefabricated framing:''' roof trusses, floor trusses, wall panels.",
+   "source": {
+    "title": "Master Part List",
+    "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Category 2, fasteners and general hardware, lists screws: wood, construction, deck, drywall, masonry, sheet-metal, machine and cabinet.",
+   "quote": "= 2. Fasteners and general hardware [https://www.menards.com/main/hardware/c-8693.htm?searchTermToCategory=hardware] = * '''Screws:''' wood, construction, deck, drywall, masonry, sheet-metal, machine, cabinet.",
+   "source": {
+    "title": "Master Part List",
+    "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Category 37, tools, equipment and project supplies, lists hand tools: hammers, screwdrivers, pliers, wrenches, sockets, chisels and hand saws.",
+   "quote": "= 37. Tools, equipment, and project supplies [https://www.menards.com/main/tools-hardware/c-9070.htm] = * '''Hand tools:''' hammers, screwdrivers, pliers, wrenches, sockets, chisels, hand saws.",
    "source": {
     "title": "Master Part List",
     "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
@@ -69,12 +106,53 @@
   }
  ],
  "open": [
-  "The part list has screws in category 2 and hand tools in category 37. Should the part list keep fasteners and tools, or leave them out?",
-  "The part list names the OSE Truss under engineered lumber. Which truss design does that entry mean?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built."
- ],
- "open_count": 12
+  {
+   "field": "boundary",
+   "text": "The part list has screws in category 2 and hand tools in category 37. Should the part list keep fasteners and tools, or leave them out?"
+  },
+  {
+   "field": "best_source",
+   "text": "The part list names the OSE Truss under engineered lumber. Which truss design does that entry mean?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

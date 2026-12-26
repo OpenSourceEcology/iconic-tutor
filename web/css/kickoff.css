@@ -11,6 +11,15 @@
 .cards button{text-align:left;padding:.9rem 1rem;font-weight:400;line-height:1.45}
 .cards strong{display:block;font-size:1.08rem;margin-bottom:.2rem}
 .cards [aria-pressed=true]{border:2px solid var(--dim);background:var(--lime)}
+.schemas{grid-template-columns:repeat(auto-fill,minmax(min(100%,14rem),1fr));gap:.6rem}
+.schemas button{padding:.6rem .8rem;font-size:.92rem}
+.schemas strong{font-size:1rem}
+.schemas b{display:block;color:var(--dim)}
+#asks{padding-left:1.1rem;margin:.3rem 0}
+.steps{padding-left:1.3rem}
+.steps li{margin:.7rem 0}
+.steps small{overflow-wrap:anywhere;color:var(--muted)}
+#problems .good{color:var(--dim);font-weight:600}
 #find{display:flex;flex-wrap:wrap;gap:.6rem;align-items:end;margin-top:1.1rem}
 #find input{min-width:min(100%,19rem);margin-left:.3rem}
 .kickoff #status{position:fixed;z-index:9;left:50%;bottom:1rem;transform:translateX(-50%);width:max-content;max-width:92vw;margin:0;padding:.6rem 1rem;background:var(--ink);color:#fff;border-radius:5px}

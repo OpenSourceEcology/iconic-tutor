@@ -4,15 +4,17 @@
  "wiki_page": "Interior Walls",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "One deck's module map counts 43 interior modules and 79 exterior, 122 modules in all.",
+   "quote": "43 Interior Modules 79 Exterior Total: 122 modules",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Interior partition system. Scope: Defines non-exterior wall framing/partition geometry and its openings/support requirements. Boundary: excludes exterior envelope walls, finishes, and utility contents except at explicit interfaces.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +22,282 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "A linked deck holds interior wall framing for some example modules.",
+   "quote": "Interior walls framing - some example modules",
    "source": {
     "title": "Interior Walls",
     "url": "https://wiki.opensourceecology.org/wiki/Interior_Walls"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "On the jig v1 slide, interior modules have 12 parts each, or 16 for a door module with 4 verticals.",
+   "quote": "Interior Modules - Jig v1 About 33. Number of parts: 12 per module, 16 for door module.with 4 verticals.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "On the Maysville 1.3k 1st story interior walls map, the back of the wall is flush with the stairwell header, with a 3/8 inch gap to accommodate beadboard.",
+   "quote": "Maysville 1.3k - 2023 : build instructions : interior : interior walls map 1st story Left edge of wall flush with left face of joist above Module exactly right of joist at 34 ft Back of wall flush with stairwell header 3/8” gap to accommodate beadboard",
    "source": {
     "title": "Maysville 1.3K - 2023 : BB : Build Instructions : Interior : Interior Walls Map",
-    "url": "https://docs.google.com/presentation/d/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY"
+    "url": "https://docs.google.com/presentation/d/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Fastening is Ramset on the first floor and screws into the joists on the second floor.",
+   "quote": "Ramset on first floor, screw into joists on second floor",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Step 1 is building the wall modules in the module making jig.",
+   "quote": "Step 1 - Build wall modules using Module Making Jig.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "quote": "The Wall and Truss Module 4 ft × 8 ft wall Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "quote": "for light frame construction, structure in our system is simply 2x lumber and structural sheathing (OSB, plywood). The entire structure can be understood as components made of framing and trusses.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The jig v1 is a measureless design: only cutting is required, and 8 cuts take 2 minutes.",
+   "quote": "Prior work - Jig v1 43 modules. Number of parts: 12 per module, 16 for door module.with 4 verticals. Measureless design. Cutting only is required. 8 cuts take 2 minutes.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Marking the sill, top and wall plates aligns for perfect verticals but does not address skew in the modules themselves, which has to be checked for every module.",
+   "quote": "Step 2 - Mark sill plate, top plate, wall plate. Note that this aligns for perfect verticals, but does not address downstream skewness of modules themselves, which has to be checked for every module.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Laser-align the new wall for skew in its face plane, and use shims if the module does not butt up against the wall.",
+   "quote": "Laser align new wall for skewness in its face plane.Use shims if module does not but up against wall.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "On the Maysville 1.3k 1st story interior walls map, the left edge of the wall is flush with the left face of the joist above.",
+   "quote": "interior walls map 1st story Left edge of wall flush with left face of joist above",
+   "source": {
+    "title": "Maysville 1.3K - 2023 : BB : Build Instructions : Interior : Interior Walls Map",
+    "url": "https://docs.google.com/presentation/d/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side.",
+   "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat) This means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "The truss drawing shows front, side and top views, with a break line so it fits on one page.",
+   "quote": "Include the front, side, and top view Include a break line to make drawing fit on one page",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs.txt"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "Each parametric icon represents a family of parts, and its labels say which variant to use.",
+   "quote": "A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "what",
+   "text": "Another deck's module map labels 44 interior modules, but the same slide lists 19 on the 1st floor and 24 on the 2nd (asking if a kitchen divider is missing) and says 43 modules total.",
+   "quote": "44 Interior Modules 79 Exterior Total: 122 modules Ceiling B11-12 19 Modules 1st Floor 24 Modules 2nd Floor (missing kitchen divider?) Keep this numbering for agreement with electrical 43 modules total",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The SH4 interior modules workflow uses 2x4s, 9 ft (or 8 ft).",
+   "quote": "SH4 Interior Modules Workflow 2x4, 9’ (or 8’)",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Bathroom depth was increased by 1.5 inches to fit a 32 inch door and a 22 inch vanity.",
+   "quote": "Note: we added 1.5” to bathroom depth to accommodate 32” door + 22” vanity",
+   "source": {
+    "title": "Maysville 1.3K - 2023 : BB : Build Instructions : Interior : Interior Walls Map",
+    "url": "https://docs.google.com/presentation/d/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Step 3 is installing the top plate, back stops on walls, and back stops for bottom plates.",
+   "quote": "Step 3 - Install top plate, back stops on walls, and back stops for bottom plates",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The goal is 5 minutes per module, with the whole interior of both floors done in 2.5 hours by a team of 3 (2 carriers and 1 installer).",
+   "quote": "5 minutes per module goal - whole interior both floors done in 2.5 hours! With a team of 3 (2 carriers + 1 installer)",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Give a 1/2 inch inset at the start (tub wall) to make sure the tub wall fits.",
+   "quote": "Give ½” inset at start (tub wall) to assure tub wall fit",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "what",
+   "text": "The jig v1 slide gives about 33 interior modules.",
+   "quote": "Interior Modules - Jig v1 About 33.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Step 4 installs modules with a cordless framing nailer: back the module against 2 stops, nail the edges, then press the middle in or out if needed to take out bow, and nail.",
+   "quote": "Step 4 - Install modules using cordless framing nailer. Back module against 2 stops, nail edges. Then press middle in or out if needed to get out bow, and nail.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The jig is to be refined for easy pop-out.",
+   "quote": "Jig is to be refined for easy pop-out",
+   "source": {
+    "title": "Interior Walls",
+    "url": "https://wiki.opensourceecology.org/wiki/Interior_Walls"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "A second floor note, ending in a question mark: the sill plate is marked only, the top plate is a 1x, and a 3/8 inch gap exists on top.",
+   "quote": "Second floor - sill plate is marked only, top plate is a 1x, and ⅜” gap exists on top?",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "After framing interior modules and moving tubs into place, the 2nd floor sill plate is marked 61.5 inches from framing; there is no sill plate on the 2nd floor.",
+   "quote": "Frame interior modules. Move tubs into place, mark 2nd floor sill plate. 61.5” from framing. Wall now 8” wide. Sill plate still 2x4. No sill plate on 2nd floor.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "The jig v1 slide says about 33 interior modules; the module maps say 43, or 44 on a slide that also says 43 total. How many interior modules are there?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "The second floor note ends with a question mark: a 1x top plate and a 3/8 inch gap on top. Is that the final detail?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "The jig is noted as to be refined so modules pop out easily. Has that been done?"
- ],
- "open_count": 7
+  {
+   "field": "what",
+   "text": "The jig v1 slide says about 33 interior modules; the module maps say 43, or 44 on a slide that also says 43 total. How many interior modules are there?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "sequence",
+   "text": "The second floor note ends with a question mark: a 1x top plate and a 3/8 inch gap on top. Is that the final detail?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "The jig is noted as to be refined so modules pop out easily. Has that been done?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Blocking",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Structural framing component. Scope: Defines short framing blocks used for load transfer, edge support, restraint, backing, or attachment at documented locations. Boundary: excludes primary studs/joists and nonstructural spacers.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,176 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "Under Sourcing, the Hurricane Tie page links a build deck slide for a 6.5 inch long version.",
+   "quote": "=Sourcing= *6.5\" long version - [https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
    "source": {
     "title": "Hurricane Tie",
     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Tie"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Ladder blocking defaults to 2x4 lumber in a set of 3 above the utility channel blocking.",
+   "quote": "Ladder Blocking Default: 2x4 lumber, set of 3 above utility chan blocking",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "On the first floor, exterior blocking is at 92.75.",
+   "quote": "First floor - ext blocking is at 92.75",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "In railing build notes, 16 blockings are installed for interior and exterior sheathing as the sheathing goes on, at the end of each sheet.",
+   "quote": "Install sheathing. As you go along, install 16 blockings for interior + exterior sheathing- at end of each sheet Railing Build - v2",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "The Hurricane Ties page lists the H3 size at 48 cents.",
+   "quote": "H3 size - 48 cents",
    "source": {
     "title": "Hurricane Ties",
     "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Ties"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Nail off the triple hurricane straps on the garage with a palm nailer.",
+   "quote": "Nail off triple hurricane straps on garage with palm nailer.",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Blocking is made flat to avoid drilling into wires.",
+   "quote": "Make blocking flat to avoid any wire drilling.",
    "source": {
     "title": "SEH 4 Build Doc",
-    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Blocking for device mounts needs specific mount locations before sheathing goes on.",
+   "quote": "Blocking - need specific locations of mounts, prior to sheathing",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Exterior blocking on the second floor is at 19.75 inches.",
+   "quote": "First floor - ext blocking is at 92.75\". 19.75” for 2nd floor",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Interior bottom blocking is 2x4 with a default height of 9.75 for both floors.",
+   "quote": "Next, 2x4 interior blocking is added at the bottom. The default height is 9.75 for both floors",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Blocking location is set by where the beadboard ends at the bottom.",
+   "quote": "Blocking location is determined by location where beadboard ends up at the bottom",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The blocking mid-point is 11.625 inches from the bottom of the module, for 9 foot wall modules.",
+   "quote": "Beadboad ends 96” from the top. This means exactly 11.625” from the bottom of the module. 11.625 marks the mid-point of the blocking This is the same for any floor with 9’ walls",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Outlet blocking for an exterior outlet is 2x6, 18 inches up the wall.",
+   "quote": "Exterior outlet - 2x6, 18” up wall, so bottom of 2x6 blocking is 15.25-1.5=13.75 if box is centered.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In the door module notes, blocking is added at 19.75 inches, 4 feet and 6 feet; 19.75 inches matches the exterior blocking on the 2nd floor.",
+   "quote": "Jack stud always has a 39” opening Cripples are studs with door cutout Header assy ¾” spacer on RHS Top depends on floor 1 or 2 - measured from bottom Added blocking at 19.75”, 4’, 6’. 19.75” matches exterior blocking on 2nd floor.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg.txt"
    }
   }
  ],
  "open": [
-  "One slide sets interior bottom blocking at a default height of 9.75 for both floors, and another puts the blocking mid-point at 11.625 from the bottom of the module. Is 9.75 the bottom edge of that same blocking, so the two agree?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors.",
-  "Exterior blocking is 92.75 inches on the first floor but 19.75 inches on the second. Are both measured from the bottom of the module?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 8
+  {
+   "field": "dimensions",
+   "text": "One slide sets interior bottom blocking at a default height of 9.75 for both floors, and another puts the blocking mid-point at 11.625 from the bottom of the module. Is 9.75 the bottom edge of that same blocking, so the two agree?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors."
+  },
+  {
+   "field": "dimensions",
+   "text": "Exterior blocking is 92.75 inches on the first floor but 19.75 inches on the second. Are both measured from the bottom of the module?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,15 +4,17 @@
  "wiki_page": "extreme collaboration",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "Because the design is modular, a team of any size can collaborate if the design is broken up clearly.",
+   "quote": "Because we work with modular design, a team of any size can collaborate if the overall design is broken up clearly using the principles of modular design",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Collaboration process. Scope: Defines high-parallelism team coordination, role handoffs, and swarm-build working methods. Boundary: excludes the physical modules being built and formal organizational governance beyond the build process.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +22,136 @@
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "For the designer programs, the notes conclude that a one-person team is easiest with a monolithic approach, while for speed with a large team and short time, do a large redundant swarm of small programs merged into one Designer.",
+   "quote": "Individual small programs merged into folders in one Designer. Conclusion: For a one man team, easiest to do a more monolithic approach (as long as code is stable) Relevant in personnel-scarce situation For speed, do a large redundant swarm. Applicable wherever speed is necessary. Relevant to a large team when time is short.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The goal of the Iconic CAD swarm process is full public engagement for anyone who believes they can design things.",
+   "quote": "Iconic CAD Swarm Process Development Goals Swarms can be translated between all construction Sets, as development process is uniform with slight variations based on the Set in question General Process is to generate a schema from AI assist, prior art, and industry standards. Uses Schema-Compiler-Validator Method Goal is full public engagement for anyone who believes that they can design things.",
    "source": {
     "title": "Iconic CAD Housing Interfaces + Build Order + Validation",
-    "url": "https://docs.google.com/presentation/d/17T0oAaNGr7jpFIz6awD-eabs-Rxf831s9BxTDx549Mw"
+    "url": "https://docs.google.com/presentation/d/17T0oAaNGr7jpFIz6awD-eabs-Rxf831s9BxTDx549Mw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/17T0oAaNGr7jpFIz6awD-eabs-Rxf831s9BxTDx549Mw.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The design guide plans 120 modules with a team of 16 each, in 3 shifts of 8 hours, 6000 people in all, using a tag-team method: learn how to take off from where someone left.",
+   "quote": "120 modules - team of 16 each. 3 shifts of 8 hours - 6000 people participate in all. Tag-team method: learn how to take off from where someone left.",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "The swarmable approach is fast but wastes effort through redundancy and needs a separate coordination step at the end to combine all parts into one file.",
+   "quote": "Pros: Fast. Most modular, can be swarmed to build this code rapidly, without initial coordination. Just requires effective Module Breakdown up front, without getting into much detail. Divide and conquer. Cons: Lots of redundancy - waste of effort. Separate coordination step at the end combines all parts into one file.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What it is",
+   "field": "what",
    "text": "The design guide calls Collaborative Literacy the critical ingredient: understanding how to work with a crew of 2000 so it does not become an out-of-control mess.",
+   "quote": "The critical ingredient to making this work is Collaborative Literacy - understanding how to work with a crew of 2000 so this doesn't become an ugly out of control mess.",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "In the community swarm build route, a swarm of 24 is the minimum, but it is better with 48 people, for an easy finish in 5 days.",
+   "quote": "Nonprofit route - Redevelopment route with Community Swarm, where free materials donated by the community (banks, Re-Store) allow for a low cost build. OSE flat $50k fee - management, 12 person crew, 5 days + swarm. Swarm of 24 minimum, but better with 48 people. Easy finish in 5 days.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "What gets fastened to what, with which fastener, how many, and in what pattern?",
-  "When one person hands a half-finished module to the next shift, what must the handoff note contain so the next person can continue?"
- ],
- "open_count": 18
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "What gets fastened to what, with which fastener, how many, and in what pattern?"
+  },
+  {
+   "field": "sequence",
+   "text": "When one person hands a half-finished module to the next shift, what must the handoff note contain so the next person can continue?"
+  },
+  {
+   "field": "sequence",
+   "text": "On the build site, how do you split a swarm of 24 into roles and lanes so people are not waiting on each other?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "tools",
+   "text": "The design guide plans 120 modules with a team of 16 each, in 3 shifts of 8 hours. Is that still the plan for a design swarm?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

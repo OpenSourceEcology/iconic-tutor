@@ -4,7 +4,7 @@
  "wiki_page": "Garage Drywall Firewall",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Fire-resistance wall/ceiling assembly. Scope: Defines garage separation drywall layers, joints, penetrations, and continuity required for the intended fire-resistance boundary. Boundary: excludes general interior drywall and broader fire-protection systems.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,140 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Garage side sheathing is 3 layers.",
+   "quote": "Garage side sheathing - 3 layers",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The drywall is installed 3/4 inch above the floor, with full sheets everywhere except above the door.",
+   "quote": "Install drywall - ¾” above floor. Note full sheets everywhere but above door",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Beadboard, drywall and OSB are penetrated all at the same time.",
+   "quote": "penetrate beadboard-drywall-OSB all at the same time",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "For the subpanel, only wires can be run at first; penetrations are done only after the garage beadboard is installed, as beadboard, drywall and OSB are penetrated all at the same time.",
+   "quote": "When we do the Subpanel, only wires can be run, and penetrations are done only after garage beadboard is installed (as we penetrate beadboard-drywall-OSB all at the same time)",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The drywall slide lists wall heights: 8 feet standard for the Seed Eco-Home Construction Set, 9 feet for SH4 and the Rapid Learning Facility, 10 feet for SH6, 14 feet for the Hangar.",
+   "quote": "Wall Heights: 8’ standard - for SEHCS (Seed Eco-Home Construction Set) 9’ - SH4, Rapid Learning Facility 10’ - SH6 14’ - Hangar",
    "source": {
     "title": "Iconic Drywall",
-    "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+    "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "A Garage slide notes that it needs drywall as a firewall.",
+   "quote": "Garage Needs Light. Mid Bay (bay with blocking for railing. 3” hole saw cutout. Needs drywall as firewall",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Garage wall beadboard must also have drywall because of fire code.",
+   "quote": "Garage wall beadboard - must also have drywall due to fire code",
    "source": {
     "title": "Beadboard",
     "url": "https://wiki.opensourceecology.org/wiki/Beadboard"
    }
+  },
+  {
+   "field": "materials",
+   "text": "The subpanel wiring slide, which runs 100A SER cable through 1.5 inch holes in studs and above the door, notes 1/2 inch drywall for fire rating.",
+   "quote": "Subpanel Wiring 50’ wire to on-demand water heater LP212 manual. Marey 14.5kW vBOM 100A (D=1.06”)SER cable Directly thru 1.5” hole in studs and above door. ½” drywall for fire rating",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "In the garage beadboard walls procedure, rapid fire nailing uses a cordless 2 inch finish nailer in bump mode.",
+   "quote": "Garage Beadboard Walls Procedure 1 Numbers: Requirements: Align: Place at height Align: Set first leading edge perfectly vertical Rapid fire: cordless 2” finish nailer in bump mode",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "With 10' sheets, blocking can be avoided in 9 and 10 foot walls.",
+   "quote": "Using 10' sheets, blocking can be avoided in 9 and 10 foot walls.",
+   "source": {
+    "title": "31 Drywall + Utility Channel",
+    "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
+   }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? Sheet goods hung on interior framing (drywall, beadboard, firewall board) with the screwed utility-channel closure and drywall trim.",
-  "Does the fire boundary cover the garage ceiling as well as the walls, and what is done at the seams and penetrations to keep it continuous?",
-  "What goes wrong most often on this, and what is the trick that prevents it?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
- ],
- "open_count": 9
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Sheet goods hung on interior framing (drywall, beadboard, firewall board) with the screwed utility-channel closure and drywall trim."
+  },
+  {
+   "field": "function",
+   "text": "Does the fire boundary cover the garage ceiling as well as the walls, and what is done at the seams and penetrations to keep it continuous?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "materials",
+   "text": "One slide says 1/2 inch drywall for fire rating. Is that the thickness and type we use for the whole garage firewall?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

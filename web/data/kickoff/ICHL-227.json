@@ -4,7 +4,7 @@
  "wiki_page": "Iconic On-Demand Water Heater",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Water-heating equipment. Scope: Defines on-demand water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,167 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The On-Demand Water Heater page's build docs link an on-demand install slide.",
+   "quote": "=Build Docs= *On demand install [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
    "source": {
     "title": "Iconic On-Demand Water Heater",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_On-Demand_Water_Heater"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "On-Demand Heater Install: 6/2 wire; ground it, as the 6/2 wire has 2 hots for 240V and 1 ground wire.",
+   "quote": "On-Demand Heater Install 6/2 wire Ground it - has 2 hots for 240V and 1 ground wire in 6/2 wire",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "The listed requirement is continuous hot water at 1.8 gpm; a normal shower head is 2.5 gpm and a low-flow head 1.8 gpm.",
+   "quote": "Requirements: Continuous hot water at 1.8 gpm. Normal shower head is 2.5 gpm. A low-flow head is 1.8 gpm.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "quote": "Why aren’t plastic wall boxes used for hardwired devices? Because of coordination issues. Metal is extra work, and they don’t make plastic covers with knockouts.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "The Tankless Electric Water Heater page lists a 14.6 kW Marey Eco150 at 240V; its manual explicitly says 6 ga wire but a 70A breaker.",
+   "quote": "14.6 kW, with 14.6 at 240V - Marey Eco150 - manual explicitly says '''6 ga wire but 70A breaker'''",
    "source": {
     "title": "Tankless Electric Water Heater",
     "url": "https://wiki.opensourceecology.org/wiki/Tankless_Electric_Water_Heater"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Purge air from the heater on startup, or the heater can burn out.",
+   "quote": "Make sure to purge air upon startup. Or you can burn out the heater.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "Heater testing: with the heater off, test the flow rate of hot water only in shower 1 against a 2.5 gpm minimum requirement.",
+   "quote": "Heater Testing Build Notes Test Flow rates. Heart 1 power on/off only, Heater 2 power off. 1 connected, 2 disconnected. Heater off - Test flow rate (for hot water only) in shower 1 - 2.5 gpm minimum requirement.",
    "source": {
     "title": "Build 8 - Cabinets + Stairs + Floor",
-    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "One slide says the 3/4 inch PEX heater inlet, 0.88 inch OD, is drilled with a 1 inch bit for a fit right through, no escutcheons needed.",
+   "quote": "Heater inlet - ¾” PEX - 0.88” OD, drill with 1“ bit for fit right through, no escutcheons needed",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The wiring was changed to a single box because the on-demand heater must be hard wired by manufacturer instructions.",
+   "quote": "Changed to single box as on-demand heater must be hard wired by mfg instructions",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Angled fittings do not work for tightening to a repeatable angle, and the heater connection would break if overtorqued.",
+   "quote": "Angled fittings do not work for tightening to a replicable angle. Heater connection would break if overtorqued.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Another slide says to drill the 3/4 inch PEX heater inlet with a 7/8 inch bit for a tight fit.",
+   "quote": "Heater inlet - ¾” PEX - 0.88” OD, drill with 7/8“ bit for tight fit",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "Feed a 27 inch stub of 6/2 heater wire through an NM connector to the main panel and 70A breaker.",
+   "quote": "Feed 27” long stub of 6/2 heater wire through NM connector, to main panel and 70A breaker",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A lockout is required at the subpanel for servicing the hard-wired on-demand heater.",
+   "quote": "Lockout is required at subpanel for servicing the on-demand water heater, which is hard-wired",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "The wiki note says that in our case the actual minimum size is 3 gauge aluminum due to the 70A breaker, or the wire can burn out; the manual's 6 ga assumes separate wires, not NM-B.",
+   "quote": "In our case the actual size minimum is 3 gauge aluminum due to the 70A breaker. Otherwise, wire can burn out. **The 6 ga in the manual assumes separate wires, not NM-B.",
+   "source": {
+    "title": "Tankless Electric Water Heater",
+    "url": "https://wiki.opensourceecology.org/wiki/Tankless_Electric_Water_Heater"
    }
   }
  ],
  "open": [
-  "One slide drills the 3/4 inch PEX heater inlet with a 1 inch bit for a fit right through, another with a 7/8 inch bit for a tight fit. Which bit do we use?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
-  "The wiki page lists a 14.6 kW Marey Eco150. Is that the heater new builds should buy?",
-  "What about this module is still undecided or untested?"
- ],
- "open_count": 6
+  {
+   "field": "dimensions",
+   "text": "One slide drills the 3/4 inch PEX heater inlet with a 1 inch bit for a fit right through, another with a 7/8 inch bit for a tight fit. Which bit do we use?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
+  },
+  {
+   "field": "variants",
+   "text": "The wiki page lists a 14.6 kW Marey Eco150. Is that the heater new builds should buy?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

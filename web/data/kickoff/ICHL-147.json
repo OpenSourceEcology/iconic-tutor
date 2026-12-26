@@ -4,15 +4,17 @@
  "wiki_page": "Iconic PV Combiner",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "The done state: combiner with ground terminated, MC4 connectors attached, LFMC attached, mounted to the 2x4 and ready to attach to the runners.",
+   "quote": "DoD: combiner with ground terminated with Wago inside, MC4 connectors attached; LFMC attached, mounted to 2x4, ready for attachment to PV runners",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "PV electrical combining equipment. Scope: Defines combiner enclosure, string inputs, overcurrent/protection components as applicable, output, mounting, and access. Boundary: excludes PV module string geometry and inverter internals.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +22,192 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The combiner build cheatsheet starts by cutting and staining a 9x9 plate from treated 1x10, then screwing the combiner down with 1 inch deck screws.",
+   "quote": "PV Combiner Submodule Build Cheatsheet Procedure Cut and stain a 9x9 plate, treated 1x10 Screw down Combiner with 1” deck screws",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A 3 foot span between PV runners gives 2 feet of adjustment in each direction.",
+   "quote": "3’ span between PV runners gives 2’ of adjustment in each direction",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The ground wire from the panels runs into a Wago 221 connector.",
+   "quote": "Run ground wire from panels into Wago 221 connector",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The Build 6 procedure prepares the PV combiner submodule, feeds the PV conduit and wire to the combiner and mounts it, then installs the transfer switch, subpanel, DC disconnect with ground fault protection, AC disconnect, and inverter, in that order.",
+   "quote": "Prepare the PV Combiner submodule - cheatsheet Feed PV conduit/wire to combiner and mount combiner- cheatsheet Install transfer switch - cheatsheet Install subpanel - cheatsheet Install DC disconnect with Ground Fault Protection - cheatsheet Install AC disconnect - extra wire length if needed - cheatsheet Install inverter - cheatsheet",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Standard combiners go to 250V or 600V depending on the breaker rating; fuses and lightning protection are not the limiter.",
+   "quote": "Standard combiners go to 250V or 600V - pay attention to this. This depends on the breaker rating. Fuses and lightning protection are not the limiter.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "quote": "Metallic conduit is required for PV on rooftop and inside walls",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "One box listed on the Combiner Box page takes 250 VDC max input.",
+   "quote": "250 VDC max input",
+   "source": {
+    "title": "Combiner Box",
+    "url": "https://wiki.opensourceecology.org/wiki/Combiner_Box"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "quote": "Crimper for PV wire",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "In the Build 7 start and QC procedure, the PV panels are plugged into the combiner with its breaker off.",
+   "quote": "Start + QC Procedure manual Plug PV panels into the combiner, with breaker in off position",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A roof combiner is not readily accessible, so it needs an accessible disconnect.",
+   "quote": "On roof means that combiner is not readily accessible, needs accessible disconnect.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "quote": "To Do: Get PV approved by a qualified engineer for a hybrid inverter system. Place design in the Open Sector.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A 40 inch 2x4 is cut and stained, the combiner is mounted to it lightly with 2.5 inch screws, adjusted later, and the 3 inch mounting screws are added to the 2x4.",
+   "quote": "Cut 40” of 2x4, stain it Mount the combiner to the 2x4 lightly, with 2.5” screws - adjusted later Add the 3” mounting screws to the 2x4",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "Another box listed on the Combiner Box page takes only 125 VDC in.",
+   "quote": "Only 125 VDC in.",
+   "source": {
+    "title": "Combiner Box",
+    "url": "https://wiki.opensourceecology.org/wiki/Combiner_Box"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "MC4 extensions of 3 feet and two of 6 feet are needed in the current layout, assuming the combiner sits mid-panel under a PV panel.",
+   "quote": "Measure lengths of MC4 extensions and ground required: 3’ and [2] 6’ in the current layout, assuming mid-panel location of combiner under PV panel",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "Another Build 6 combiner procedure uses a 9 by 9 inch, 3/4 inch treated plywood mount plate.",
+   "quote": "Attach 9”x 9” by 3/4” treated plywood Mount Plate",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "In that procedure the plate goes on the edge of a 12 inch treated 2x4, with 2 deck screws of 3 inches half way in for attaching to the 2x6 leg of the PV panel.",
+   "quote": "to the edge of a 12” treated 2x4, with [2] 3” deck screws half way in for attaching to 2x6 leg of PV panel",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   }
  ],
  "open": [
-  "Two Build 6 combiner procedures differ: one cuts the 9x9 mount plate from treated 1x10, the other uses 3/4 inch treated plywood. Which should new builds use?",
-  "One Build 6 procedure mounts the combiner on a 40 inch 2x4, the other on a 12 inch treated 2x4 screwed to the panel's 2x6 leg. Which should new builds follow?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "The sources list combiner boxes taking 125, 250 or 600 volts, set by the breaker rating. Which combiner and breaker do we buy?"
- ],
- "open_count": 7
+  {
+   "field": "parts",
+   "text": "Two Build 6 combiner procedures differ: one cuts the 9x9 mount plate from treated 1x10, the other uses 3/4 inch treated plywood. Which should new builds use?"
+  },
+  {
+   "field": "parts",
+   "text": "One Build 6 procedure mounts the combiner on a 40 inch 2x4, the other on a 12 inch treated 2x4 screwed to the panel's 2x6 leg. Which should new builds follow?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "The sources list combiner boxes taking 125, 250 or 600 volts, set by the breaker rating. Which combiner and breaker do we buy?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  }
+ ]
 }

@@ -4,15 +4,16 @@
  "wiki_page": "design rationale",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "A strategy item for the library is to define interfaces for all modules in build-sequence order, and also provide a design rationale so the interface design becomes generative, extending the prescription to edge cases.",
+   "quote": "For all modules, define interfaces in build-sequence order and document them with a simple diagram. '''Also provide a design rationale so that the interface design becomes generative - extending the prescription to edge cases.",
    "source": {
     "title": "Iconic CAD Housing Library",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Design rationale / decision knowledge. Scope: Captures why a design or construction choice exists, including tradeoffs and constraints. Boundary: excludes the authoritative geometry or requirement itself; those should live in their respective objects.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +21,158 @@
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The design rationale for the MVP 5 by 8 ft bathroom module says you can build the shower plumbing into the wall panel, so wall modules already contain all the plumbing.",
+   "quote": "MVP Bathroom - 5’x8’ Module Link Design Rationale: From the builder’s perspective, this is the easiest to build: Tub goes right in between walls. Tubs are 5’ standard. You can build the shower plumbing into the wall panel, so wall modules already contain all the plumbing",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Water supply and plumbing are all on one side, which reduces plumbing lengths.",
+   "quote": "Water supply and plumbing is all on one side, reducing plumbing lengths",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "A design rationale slide says separating the interior and exterior aspect is useful for the build.",
+   "quote": "Design Rationale Separating interior and exterior aspect is useful for build",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "A telescoping jig is fixed on one side with a nail, telescoped out and locked, then transferred to a new sheet; this saves significantly on measurement, because measuring is just telescoping out to the correct width, even at angles.",
+   "quote": "Design Rationale: Fix on one side with nail Telescope out and lock (self-locking) Transfer over to a new sheet Point: Saves significantly on measurements - measurement consists of telescoping out to the correct width, even at angles",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Where the landing backs out against the utility channel, a 1/2 inch crack in the beadboard is accepted because the drywall underneath is fireproof and covers it; there is no crack in the drywall, so it works for fire.",
+   "quote": "Landing backs out against bottom of UC, symmetric with exterior wall UC ½” crack. Why? BC underneath is Drywall = fireproof, covering crack. No crack in drywall, crack in beadboard. Works for fire.",
    "source": {
     "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Modularity enables parallel, rapid builds and makes house building more accessible to more people.",
+   "quote": "Modularity Enables parallel, rapid builds and makes house building more accessible to more people",
    "source": {
     "title": "BCC December - House Design Crash Course",
-    "url": "https://docs.google.com/presentation/d/10BDtftOu9pa-JwrsC7xHm-0D1iRY3lHW61kk-oc1TjY"
+    "url": "https://docs.google.com/presentation/d/10BDtftOu9pa-JwrsC7xHm-0D1iRY3lHW61kk-oc1TjY",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/10BDtftOu9pa-JwrsC7xHm-0D1iRY3lHW61kk-oc1TjY.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Driveway design rationale: make curves, not straight lines.",
+   "quote": "Hardscape Concept Driveway Design rationale: make curves, not straight",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "What gets fastened to what, with which fastener, how many, and in what pattern?",
-  "Walk through building one, in order. What has to be finished before you can start?"
- ],
- "open_count": 21
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "What gets fastened to what, with which fastener, how many, and in what pattern?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "why",
+   "text": "The driveway note says make curves, not straight, with no reason given. What is the reason?"
+  },
+  {
+   "field": "why",
+   "text": "What is the reason behind the electrical box heights on the walls?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "What tools does it take, how many people, and how long for a first-timer compared with a practiced crew?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "why",
+   "text": "Is the half-inch beadboard crack still the accepted detail at the landing?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

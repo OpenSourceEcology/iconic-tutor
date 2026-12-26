@@ -4,7 +4,7 @@
  "wiki_page": "foundation squaring",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Layout / validation process. Scope: Defines measurement and adjustment used to establish square foundation geometry from datums/diagonals. Boundary: excludes foundation excavation/pour and above-grade framing.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,135 @@
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The plan sets a corner stake at 64 feet 4 inches and measures a 20 foot 4 inch sweep hung at point 4.",
+   "quote": "Corner stake at 64’4” Measure 20’4” sweep hung at [4]",
    "source": {
     "title": "Maysville SH4 Working Doc",
-    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Screw anchors into the slab use a 1/2 inch masonry bit for 5/8 inch anchors and a 3/8 inch bit for 1/2 inch anchors, with a hammer drill.",
+   "quote": "Build Procedure - Slab Page 18 - SH2 forms and digging. SH4 - P5. P1 - squaring. For squaring a non-square of SH4 - P3 P28 - rough plumbing P9 - Frost Protected Shallow Foundation P2 - Horizontal Insulation Skirt Use ½” masonry bitwith hammer drill for ⅝” screw anchor, and ⅜” bit for ½” screw anchor.",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "To get accurate corners, use diagonals: start with a line between 2 points and draw an arc with a cross line; the right angle length intersects in only 1 point, and that is the corner.",
+   "quote": "To get accurate corners, use diagonals. Start with a line between 2 points. Draw arc with cross line Right angle length will intersect in only 1 point. That is the corner",
    "source": {
     "title": "Maysville SH4 Working Doc",
-    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The slab foundation specifications call for 3000 PSI concrete.",
+   "quote": "Iconic Foundation: Slab Foundation Specifications 3000 PSI concrete",
    "source": {
     "title": "Foundation - Incremental Housing Construction Set",
-    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8"
+    "url": "https://docs.google.com/presentation/d/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1BtlkSB6xYLNKvYQ0Sw9jYmI5AH7KkFnRnfVRAyLIcB8.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A superstring is a string 12 inches outside the foundation on a rebar stake, and the corner stake sits at the outside of the insulation.",
+   "quote": "Superstring = “string 12 inches outside foundation” on rebar stake. Start in constrained location on back of house Corner stake at outside location of insulation",
    "source": {
     "title": "Maysville SH4 Working Doc",
-    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
    }
   },
   {
-   "label": "How you know it is right",
+   "field": "checks",
    "text": "Once at step 11, verify the long diagonal at 9; once at step 15, verify the garage and main house diagonals; correct mistakes by redoing the steps from step 3.",
+   "quote": "Numbers correspond to build process sequence Once we are at [11], verify long diagonal at [9] Once we are at [15], verify garage and main house diagonals. Correct mistakes by redoing steps starting at [3]",
    "source": {
     "title": "Maysville SH4 Working Doc",
-    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "For forms, use 2x4 cutoffs plus forming stakes; according to the CAD, a 2x8 is the form and a 2x4 the support.",
+   "quote": "Do forms. Use 2x4 cutoffs + forming stakes According to this CAD, we use a 2x8 for the form, and 2x4 for the support.",
    "source": {
     "title": "Maysville SH4 Working Doc",
-    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y"
+    "url": "https://docs.google.com/presentation/d/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ZVCPwdtOtT5dV7ECo1cQ4wyAgfGAwYeQH-Aew-mHs3Y.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "In the Foundation + Floor review, staking declares corners 1 and 2, then finds corner 3 by the Pythagorean theorem, 41 feet 2.2 inches, at the intersection of arcs; the review asks to make that diagonal prominent in the cheatsheet.",
+   "quote": "Foundation + Floor Review 3”-1.5” 2:15 for 7 walls, 19 min each Make diagonal prominent in cheatsheet - 41’2.2” Almost had it in 45 minutes. 36 minutes 1 2 3 1. Measure floor modules to verify 2. Stake site - Declare 1 and 2 Pythagorean theorem for 3 - 41.18’ = 41’ 2.2” Intersection of arcs is the 3rd corner",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "Before laying 1st story walls, measure that corners are within 1/2 inch of 16 and 32 feet, the cross within 1/2 inch of 35 feet 9.3 inches, and foundation height within 1/2 inch of 9 feet.",
+   "quote": "1st Story Walls Procedure To lay walls: measure that corners are within ½” of 16’ and 32’ and cross is within ½” of 35’9.3”and foundation height is within ½” of 9’.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Is this right? Forms, subgrade, frost-protected footer, insulation, pour, finishing, relief cuts and form removal for the slab, sharing concrete mixing, placement and layout methods.",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 10
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Forms, subgrade, frost-protected footer, insulation, pour, finishing, relief cuts and form removal for the slab, sharing concrete mixing, placement and layout methods."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "The foundation plan says to verify the long, garage and main house diagonals. What diagonal tolerance do we accept?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

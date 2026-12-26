@@ -10,7 +10,7 @@
 </header>
 <main class="kickoff">
   <h1>Add to the wiki with a chatbot</h1>
-  <p class="lead">Pick something in an OSE house. See what OSE knows and what is missing. A chatbot asks you one question at a time and writes the wiki draft from your answers.</p>
+  <p class="lead">Pick something in an OSE house. See what OSE knows and what is missing. A chatbot reads OSE's documents, asks you what they leave out, and fills in the schemas that make the drawings.</p>
   <p id="status" role="status"></p>
 
   <section aria-labelledby="pick-h"><h2 id="pick-h"><b>1</b> Pick one thing</h2>
@@ -30,21 +30,34 @@
       </form>
     </section>
 
-    <section aria-labelledby="ask-h"><h2 id="ask-h"><b>3</b> Talk it through</h2>
-      <p>Copy this and paste it as your first message in any chatbot. Free ones work.</p>
+    <section aria-labelledby="ask-h"><h2 id="ask-h"><b>3</b> Fill one schema at a time</h2>
+      <p>Iconic CAD describes a module with eleven schemas. Programs turn them into CAD, drawings, cut lists and build instructions. Each schema has its own short chat. This page adds up what the chats bring back.</p>
+      <div id="schemas" class="cards schemas"></div>
+      <h3 id="chat-name"></h3>
+      <ul id="asks"></ul>
+      <p>Copy the prompt and paste it as your first message in any chatbot. Free ones work. It reads OSE's documents first, then asks you only what they leave out.</p>
       <p><button id="copy-prompt" class="main" type="button">Copy the prompt</button></p>
       <details><summary>Read the prompt</summary><textarea id="prompt" readonly rows="16" aria-label="Prompt"></textarea></details>
     </section>
 
     <section aria-labelledby="back-h"><h2 id="back-h"><b>4</b> Bring the draft back</h2>
-      <label for="draft">Paste the chatbot's last message here.</label>
+      <p><label for="draft">Paste the chatbot's last message here. This box is for <strong id="draft-name"></strong>.</label></p>
       <textarea id="draft" rows="9" spellcheck="false"></textarea>
       <ul id="problems"></ul>
+    </section>
+
+    <section aria-labelledby="wiki-h"><h2 id="wiki-h"><b>5</b> Put it on the wiki</h2>
+      <p id="not-ready">When a draft reads cleanly in step 4, your schema file and the wiki text appear here.</p>
       <div id="ready" hidden>
-        <p>Read every line. It goes on a public page, so it should say what you know and nothing more.</p>
+        <p>You need a wiki account. Read every line first. It goes on a public page.</p>
         <textarea id="wiki" readonly rows="12" aria-label="Wiki text"></textarea>
-        <p><button id="copy-wiki" class="main" type="button">Copy the wiki text</button> <a id="talk" target="_blank" rel="noopener noreferrer">Open the wiki discussion page ↗</a></p>
-        <p class="quiet">You need a wiki account. Paste the text into the large box and save the page.</p>
+        <ol class="steps">
+          <li><button id="save-schemas" class="main" type="button">Save the schema file</button> <small id="file-name"></small></li>
+          <li><a id="upload" target="_blank" rel="noopener noreferrer">Open the wiki upload page ↗</a>. Choose the file you just saved, keep its name and press Upload file.</li>
+          <li><button id="copy-wiki" type="button">Copy the wiki text</button></li>
+          <li><a id="talk" target="_blank" rel="noopener noreferrer">Open the discussion page ↗</a>. Paste the text into the large box and save the page.</li>
+        </ol>
+        <p class="quiet">If the wiki does not take the file, save the page anyway. The text holds everything you added.</p>
       </div>
     </section>
   </div>

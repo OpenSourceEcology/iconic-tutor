@@ -4,15 +4,16 @@
  "wiki_page": "Cabins",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "A cabin is the basic 12x12 foot modular unit that Extreme Modularity builds on.",
+   "quote": "This is the basic 12x12 foot modular unit as basis for [[Extreme Modularity]] in construction.",
    "source": {
     "title": "Cabins",
     "url": "https://wiki.opensourceecology.org/wiki/Cabins"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Building-scale structure / reference family. Scope: Represents cabin assemblies and their reusable house-module relationships. Boundary: excludes site infrastructure and details unique to larger production houses unless explicitly reused.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +21,175 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "The current Grove Student Residence uses 8 ft 8 in by 18 ft modules measured outside the framing, with a target of 8 ft clear interior width.",
+   "quote": "The current Grove Student Residence design uses '''8 ft 8 in × 18 ft modules measured outside the framing''', with a target of 8 ft clear interior width.",
    "source": {
     "title": "Village Construction Set",
     "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The 12x12 is a nominal module, specified for stackability using a 6000 lb telehandler.",
+   "quote": "The 12x12 is a nominal module specified for stackability using a 6000 lb telehandler.",
    "source": {
     "title": "Village Construction Set",
     "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The standard cabin module has attachment points on top; four 3/4 inch bolts attach one module to another, and to decks, stairs, balconies, roof or roofless roof modules.",
+   "quote": "Standard cabin module has attachment points on top [4] ¾” bolts attach one module to another, to decks,stairs, balconies to roof or roofless roof modules",
    "source": {
     "title": "Seed Eco-Home Construction Set",
-    "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw"
+    "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw.txt"
    }
   },
   {
-   "label": "What it has to do",
+   "field": "function",
    "text": "For a hypermodular approach, the interfaces must let 12x12 foot units stack up to 4 floors and expand horizontally in 2 dimensions to allow any geometry.",
+   "quote": "For a hypermodular approach, we must create interfaces that allow 12x12 foot units to be stacked up to 4 floors, and expanded horizontally in 2 dimensions to allow any geometry.",
    "source": {
     "title": "Seed Eco-Home Construction Set",
-    "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw"
+    "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In Extreme Modularity, modular design prevents depreciation and contributes to appreciation, as replacement modules or added functionality can be implemented.",
+   "quote": "Paradigm where modular design not only prevents machine or artifact depreciation - but indeed contributes to appreciation - as both replacement modules or added functionality can be implemented.",
    "source": {
     "title": "Extreme Modularity",
     "url": "https://wiki.opensourceecology.org/wiki/Extreme_Modularity"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The overall shell is estimated at 15.25 man hours, 2 people, 1 day.",
+   "quote": "Overall shell - 15.25 man hr - 2 people, 1 day.",
    "source": {
     "title": "Seed Eco-Home Construction Set",
-    "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw"
+    "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A note says the roof must have holes for telehandler forks.",
+   "quote": "Roof must have holes for telehandler forks",
+   "source": {
+    "title": "Seed Eco-Home Construction Set",
+    "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw.txt"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "In Grove, a possible Student Residence design, each floor has six 8 ft 8 in by 18 ft modules: four dorm rooms and two modules forming the central corridor, staircase, bathroom and coffee-bar area.",
+   "quote": "Grove is a possible Student Residence design using this rectangular module approach. Each floor contains six 8 ft 8 in × 18 ft modules: four dorm rooms and two modules forming the central corridor, staircase, bathroom and coffee-bar area.",
+   "source": {
+    "title": "Village Construction Set",
+    "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "OSE has been exploring splitting each cabin into a 13 by 8 ft section and a 13 by 5 ft section, assembled on site into a 13 by 13 ft cabin.",
+   "quote": "We have also been exploring splitting each cabin into two parts: a 13 × 8 ft section and a 13 × 5 ft section, assembled on site into a 13 × 13 ft cabin.",
+   "source": {
+    "title": "Village Construction Set",
+    "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Wall module production is noted as easy at 15 minutes each, so 9 walls take 135 minutes.",
+   "quote": "Wall module production: easy - 15 minutes - 5L + 18F + 56f. f=sheathing fastener, F=lumber fastener Walls - 9 * 15 = 135 minutes",
+   "source": {
+    "title": "Seed Eco-Home Construction Set",
+    "url": "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "A preliminary cabin-lifting study did not support lifting the current cabin shells with forks; suspending them from chains, as for the hangar trusses, is more promising, subject to verifying equipment capacity, rigging and lifting connections.",
+   "quote": "Our preliminary cabin-lifting study did not support lifting the current cabin shells with forks. Suspending them from chains—as we did for the hangar trusses—is a more promising option, subject to verification of the equipment capacity, rigging and lifting connections.",
+   "source": {
+    "title": "Village Construction Set",
+    "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "Four 8 by 8 ft units form a 16 by 16 ft cabin, useful for homes; two 8 by 12 ft units form a 16 by 12 ft cabin, useful for standalone cabins with their own bathroom.",
+   "quote": "Four 8 × 8 ft units form a 16 × 16 ft cabin, useful for homes. * Two 8 × 18 ft units form a 16 × 18 ft space, useful for the dining hall. * Two 8 × 12 ft units form a 16 × 12 ft cabin, useful for standalone cabins with their own bathroom.",
+   "source": {
+    "title": "Village Construction Set",
+    "url": "https://wiki.opensourceecology.org/wiki/Village_Construction_Set"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Grove is described as a possible Student Residence built from 8 ft 8 in by 18 ft modules. Is that rectangular module now the cabin we document, or the 12 by 12?",
-  "What may a designer change on this, and within what limits? What must never change?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 14
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "variants",
+   "text": "Grove is described as a possible Student Residence built from 8 ft 8 in by 18 ft modules. Is that rectangular module now the cabin we document, or the 12 by 12?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "The 12 by 12 was specified for stacking with a telehandler, but a preliminary study did not support lifting current cabin shells with forks and points to chains. Should new cabins get chain lifting points?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

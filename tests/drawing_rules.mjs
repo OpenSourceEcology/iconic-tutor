@@ -18,9 +18,28 @@ const has = (a, list) => { const got = values(a); for (const v of list) assert.o
 has(inside, [48, 7.75, 10.75, 20.625, 104.625, 118.375, 13.75, 14.5, 82.5, 32, 2.25, 3.5, 9.133, 5.25, 11.625, .375]);
 has(outside, [47.25, 96, 22, 5.5, .5, .75, 10.375, 42.5, 107.625, 13.75, 14.5, 8.25, 3.5, 9.75, 19.75]);
 
-// What Interiorwall4 lacks: which face the beadboard is on. The words turn around with the view.
-assert.ok(texts(inside).includes('Beadboard, on far side') && texts(inside).includes('Beadboard, 48″ × 96″, on this side'), texts(inside).join(' | '));
-assert.ok(texts(outside).includes('OSB, on this side'));
+// What Interiorwall4 lacks: which face the beadboard is on. It is labeled once, in the view that looks at it.
+assert.ok(!texts(inside).some(t => /Beadboard.*far side/.test(t)) && texts(inside).includes('Beadboard, 48″ × 96″, on this side'), texts(inside).join(' | '));
+assert.equal(texts(outside).filter(t => /^OSB.*on this side$/.test(t)).length, 1);
+
+// Rules that take something off.
+const plus = (...rules) => ({...set, rules: [...set.rules, ...rules]}), without = id => ({...set, rules: set.rules.filter(r => r.id !== id)});
+for (const a of [inside, outside, ...walls]) { const parts = applyRules(set, a).callouts.flatMap(c => c.parts); assert.equal(new Set(parts).size, parts.length, `${a.id} labels a piece twice`); }
+assert.ok(texts(inside, without('label-once')).some(t => /Beadboard.*far side/.test(t)), 'without the rule both views label the sheet');
+const again = {id: 'again', kind: 'callout', view: 'rear', of: {roles: ['stud']}, text: '{name}'};
+assert.equal(applyRules(plus(again), outside).absent.find(a => a.rule === 'again').why, 'already labeled in another place');
+const noBlocks = {id: 'no-blocks', kind: 'skip', what: 'callout', of: {roles: ['block']}}, bare = applyRules(plus(noBlocks), outside);
+assert.ok(!bare.callouts.some(c => c.rule === 'label-blocks') && bare.held['no-blocks'] > 0 && !bare.unlabeled.length);
+assert.deepEqual(applyRules(plus({...noBlocks, view: 'rear'}), outside).callouts, applyRules(set, outside).callouts, 'a rule for the back leaves the front alone');
+const noDims = applyRules(plus({...noBlocks, what: 'dimension'}), outside), blocks = new Set(outside.members.filter(m => m.role === 'block').map(m => m.id));
+assert.ok(!noDims.dims.some(d => d.rules.some(r => r.startsWith('block'))) && noDims.dims.some(d => d.rules.includes('frame-width')) && noDims.absent.some(a => a.rule === 'block-up'));
+assert.ok(!noDims.dims.some(d => d.parts.every(id => blocks.has(id))));
+const rearWidth = {id: 'rear-width', kind: 'size', view: 'rear', axis: 'x', side: 'below', of: {group: 'frame'}}, sizeOnce = {id: 'size-once', kind: 'once', what: 'dimension'};
+const from = (rules, id) => applyRules(plus(...rules), outside).dims.filter(d => d.rules.includes(id)).length;
+assert.deepEqual([from([rearWidth], 'rear-width'), from([rearWidth, sizeOnce], 'rear-width'), from([rearWidth, sizeOnce], 'frame-width')], [1, 0, 1]);
+assert.equal(ruleWords(noBlocks, outside), 'Do not label blocks'); assert.equal(ruleWords(set.rules.at(-1)), 'Label each piece in one place only');
+assert.deepEqual(rulesProblems(plus(noBlocks, sizeOnce)), []);
+assert.equal(rulesProblems(plus({id: 'a', kind: 'skip', what: 'everything', of: {roles: ['stud']}}, {id: 'b', kind: 'skip', what: 'callout'}, {...noBlocks, view: 'top'})).length, 3);
 
 assert.ok(texts(inside).includes('2 × Block, 2x4, 9.133″ up, this side, cut 7.75″ and 2.25″'), 'a short block keeps its real length');
 assert.ok(texts(wall('W12')).includes('2 × Header board, 2x12, 45″'), 'boards face to face are counted together');

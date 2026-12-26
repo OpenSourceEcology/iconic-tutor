@@ -4,7 +4,7 @@
  "wiki_page": "Wire Runs",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical routing object. Scope: Defines conductor/cable paths between named endpoints, including routing constraints and support/penetration requirements. Boundary: excludes device internals, panel architecture, and generalized circuit requirements.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,170 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki page's build docs begin with interior runs around the front door and garage wire runs.",
+   "quote": "=Build Docs= *Interior runs around front door [https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM/edit?slide=id.g22921d4925a_1_40#slide=id.g22921d4925a_1_40] *Garage wire runs",
    "source": {
     "title": "Wire Runs",
     "url": "https://wiki.opensourceecology.org/wiki/Wire_Runs"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "From the door frame to the outer rail is 4 inches, so all wires should be within a 2x4's width from the frame and 1 inch away from it.",
+   "quote": "From door frame to outer rail - we have 4” - so all wires should be within a 2x4’s width from frame, and 1” away from frame",
    "source": {
     "title": "SEH 4 Electrical Build",
-    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Two circuits are run as a pair and stapled together to cut stapling.",
+   "quote": "Run 1 circuit, and a second circuit - and staple 2 together to minimize the amount of stapling",
    "source": {
     "title": "SEH 4 Electrical Build",
-    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Keep the staple order consistent at the door: start at the top and work down as 4 pairs, with induction the sole single line.",
+   "quote": "Keep staple order consistent at door, start at top and work down as 4 pairs, with induction being the sole single line.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member.",
+   "quote": "Use protector plates when wire is 1.25” or less from edge of framing member.",
    "source": {
     "title": "Electrical Design Guide",
-    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Integrated design-build calls for reducing the 27 steps to 3, module step, interconnect and finish wire, with the design and module build stage doing most of the work up to stripping wires.",
+   "quote": "Integrated design-build calls for reducing the 27 steps to 3: module step + interconnect + finish wire Design + module build stage addresses most of the work up to stripping wires, ready for device wiring",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "For wire hold and location, a 1.5 inch hole would work and allow a surface mounted box; drilling it is fast, location is possible with a magnet, and it is enough to take out wire and small enough to cover with a blank plate.",
+   "quote": "Wire hold and location - 1.5” hole would work, and allow for surface mounted box. Drilling 1.5” is fast Location possible with magnet 1.5” sufficient to take out wire, small enough to cover with blank plate.",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Wire is held 1.5 inches behind the beadboard so the router cannot cut it.",
+   "quote": "Hold wire 1.5” behind beadboard so that router cannot cut it by mistake",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The wiki links a build doc titled: validate continuity at end of each circuit.",
+   "quote": "Validate continuity at end of each circuit",
+   "source": {
+    "title": "Wire Runs",
+    "url": "https://wiki.opensourceecology.org/wiki/Wire_Runs"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "Wire length for bottom boxes is the horizontal distance plus 5 feet, including the rise at both sides.",
+   "quote": "Thus the formula (including rise at 2 sides) for bottom boxes is horizontal distance + 5’",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In the wire length formula, each door crossing adds 13.5 feet, which is 2 rises of 80 inches each.",
+   "quote": "door crossing vertical = 13.5’: horizontal straight-through + Termination + n*13.5’ where n is the number of door crossings. 13.5’ is 2 rises of 80” each.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The Bathrooms 12/2 and Heater/Lights multiwire 12/3 circuits are run together.",
+   "quote": "5-6: Run Bathrooms 12/2 and Heater/Lights Multiwire 12/3 circuits together",
+   "source": {
+    "title": "SEH 4 Electrical Build",
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The last staple is within 12 inches of the hole center.",
+   "quote": "Last staple point within 12” of hole center.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules.",
-  "Is 13.5 feet per door crossing, from two 80 inch rises, still right for the current doors?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 9
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules."
+  },
+  {
+   "field": "dimensions",
+   "text": "Is 13.5 feet per door crossing, from two 80 inch rises, still right for the current doors?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "What does the continuity check use, and how is a pass recorded for each circuit?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

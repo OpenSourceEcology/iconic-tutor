@@ -4,7 +4,7 @@
  "wiki_page": "Retaining Walls",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Site structural element. Scope: Defines small retaining-wall geometry supporting grade changes near the house, including foundation/drainage interfaces. Boundary: excludes building foundation walls and large site/civil retaining systems.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,132 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "Among pervious pavements, the geogrid type is described as advanced gravel.",
+   "quote": "Pervious pavement: Geogrid-type = advanced gravel",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "5.2 oz woven geotextile is stronger and less permeable than nonwoven: strength over drainage.",
+   "quote": "5.2 oz woven (stronger) Less permeable than nonwoven. Strength over drainage.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "For gravel spread for the skirt retaining wall, the time plan says it needs to be done in layers and gives 3.9 yard for a 12 inch space behind.",
+   "quote": "Gravel spread for skirt retaining wall 15 min Needs to do layers 3.9 yard for 12” space behind",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The retaining wall plan starts: dig and cut the shape to 10 inches below the house, compact, and correct the base.",
+   "quote": "Retaining Wall Dig & Cut Shape to 10” below house Compact Correct the base",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In the hardscape concept for the driveway, the design rationale is to make curves, not straight lines.",
+   "quote": "Hardscape Concept Driveway Design rationale: make curves, not straight",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "Woven 5.2 oz geotextile is stronger but less permeable than nonwoven.",
+   "quote": "5.2 oz woven (stronger) Less permeable than nonwoven. Strength over drainage.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Laying the retaining wall block is planned at 4 hours.",
+   "quote": "Lay block for retaining wall 4 hr",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Next in the plan: geotextile up the wall, 2 inch gravel plus 2 inch leveling gravel, first course level, then lay 6 courses, marked 10:10 hr.",
+   "quote": "Geotextile up wall 2” gravel + 2” leveling gravel First course level Lay 6 courses. 10:10 hr.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "After backfill and geotextile, 3 more courses go on, with geotextile separating earth from gravel and reinforcing geotextile under the cap.",
+   "quote": "Backfill + Geotextile Go up 3 more courses Earth-gravel separating geotextile Reinforcing geotextile under Cap",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "The plan lays 6 courses, then 3 more, but gives no block size or finished height. What block size and total wall height do we use?",
-  "Is this right? Site finishes around the house: driveway, walkway, edgers, skirt, retaining walls, planting beds and boxes, and living walls.",
-  "The plan says 'Lay 6 courses. 10:10 hr.' What does 10:10 mean here, and is the 6 then 3 courses split still right?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What goes wrong most often on this, and what is the trick that prevents it?"
- ],
- "open_count": 9
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "dimensions",
+   "text": "The plan lays 6 courses, then 3 more, but gives no block size or finished height. What block size and total wall height do we use?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Site finishes around the house: driveway, walkway, edgers, skirt, retaining walls, planting beds and boxes, and living walls."
+  },
+  {
+   "field": "sequence",
+   "text": "The plan says 'Lay 6 courses. 10:10 hr.' What does 10:10 mean here, and is the 6 then 3 courses split still right?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "How does the wall meet the house foundation and the drainage? Is there a drain pipe in the gravel behind it?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

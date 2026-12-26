@@ -4,7 +4,7 @@
  "wiki_page": "Water Service Entrance",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Domestic-water entry assembly. Scope: Defines the point and hardware where the service line enters the house and transitions to interior distribution. Boundary: excludes the external utility tap and fixture branches.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,177 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Water Service Entrance page says the SH4 design was simplified in a later version to the 5 Minute Design.",
+   "quote": "SH4 - tools used - design was simplified in later version to [[5 Minute Design]].",
    "source": {
     "title": "Water Service Entrance",
     "url": "https://wiki.opensourceecology.org/wiki/Water_Service_Entrance"
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "The Builder Crash Course deck (linked from the page as SH6) has a slide titled Water Source - System in 1 hr - Module i1 that uses a 1 inch pressure reducer going to 3/4 inch.",
+   "quote": "Water Source - System in 1 hr - Module i1 To heater Minitank heater needs one. Based on Water Supply vBOM: 2 1” Pressure Reducer. Go to ¾”",
    "source": {
     "title": "Builder Crash Course",
-    "url": "https://docs.google.com/presentation/d/10tPwEa_B8MqIVGYKhP3-JYvfBJcMC06Ec3X4arX7Cu0"
+    "url": "https://docs.google.com/presentation/d/10tPwEa_B8MqIVGYKhP3-JYvfBJcMC06Ec3X4arX7Cu0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/10tPwEa_B8MqIVGYKhP3-JYvfBJcMC06Ec3X4arX7Cu0.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The SH7 water service entrance uses a 3/4 inch pressure reducer.",
+   "quote": "Water Service Entrance - SH7 Based on Sharkbite Fittings vBOM. See also Water System Design Guide. ¾” Pressure Reducer",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The SH7 build slide marks a gap for the removal tool.",
+   "quote": "Gap for removal tool",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "In meter setter installation, the connection is made by inserting the copper, screwing down 1.5 turns, and tightening the clamp screw.",
+   "quote": "Meter Setter installation: Gravel on bottom for meter pit, so it doesn’t settle Connect - insert copper, screw down 1.5 turns, and tighten clamp screw",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The first build step is to cut and ream PEX stubs: one 1 inch, two 3/4 inch and one 1/2 inch, with 3.5, 3 and 2.5 inches written beside them.",
+   "quote": "Build: Cut and ream PEX stubs, [1] 1” - __________3.5” [2] 3/4” - __________3” [1] 1/2” - ___________2.5”",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A to-do says to verify the water location with Jeff, 40 inches deep, and reconcile the as-builts.",
+   "quote": "Verify water location with Jeff - 40” deep. Reconcile As-Builts",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "The dig plan lists renting a Terex TLB840R with a 16.4 foot dig, at $420 plus an 8% damage waiver.",
+   "quote": "Rent Terex TLB840R 16.4’ dig. 16.8klb, 72 hp, 7.5’ wall dig. $420+8% damage waiver",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The predicted dig time of 8 hours was derailed by unmapped crossing pipes.",
+   "quote": "Total Predicted Dig Time - 8 hr. - would be nice, if no pipes were in the way. Derailed by unmapped crossing pipes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "In the Build 4 penetration notes, water penetrations are the hose bib and the water supply entrance from under the ground.",
+   "quote": "Water - hose bib; water supply entrance from under the ground",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The SH7 water service entrance slide is based on the Sharkbite fittings vBOM.",
+   "quote": "Water Service Entrance - SH7 Based on Sharkbite Fittings vBOM.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "After the 3/4 inch pressure reducer, the SH7 slide lists a 3/4 to 1/2 inch reducer, a 3/4 inch check valve, a Sharkbite hose bib and a cold supply.",
+   "quote": "¾” Pressure Reducer $30 $7 ¾”-½” Reducer $4 ¾” Check Valve” $8 Sharkbite hose bib Cold supply",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "The tank adapter is connected to the tank in a vise with thread tape.",
+   "quote": "Connect tank adapter to tank in vise with thread tape",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Interior device mounting penetrations through the interior sheathing include the water supply and a water shutoff compartment.",
+   "quote": "(3) Interior device mounting penetrations - through interior sheathing - electrical boxes, appliances, heat pump MEP hole, washer, water supply, water shutoff compartment.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "The build step lists PEX stubs with 3.5, 3 and 2.5 inches written beside them. Are those cut lengths, and what are they measured from?",
-  "Is this right? City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements.",
-  "The page says the SH4 design was simplified later. Is the SH7 entrance the current design to copy?",
-  "The SH7 entrance uses a 3/4 inch pressure reducer, and the module i1 water source in the crash course deck uses a 1 inch reducer going to 3/4. Which should new builds follow, or do both stand for different cases?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 8
+  {
+   "field": "dimensions",
+   "text": "The build step lists PEX stubs with 3.5, 3 and 2.5 inches written beside them. Are those cut lengths, and what are they measured from?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements."
+  },
+  {
+   "field": "best_source",
+   "text": "The page says the SH4 design was simplified later. Is the SH7 entrance the current design to copy?"
+  },
+  {
+   "field": "variants",
+   "text": "The SH7 entrance uses a 3/4 inch pressure reducer, and the module i1 water source in the crash course deck uses a 1 inch reducer going to 3/4. Which should new builds follow, or do both stand for different cases?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

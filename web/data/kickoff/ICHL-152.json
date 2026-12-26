@@ -4,15 +4,17 @@
  "wiki_page": "Vents",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "The design-for-cutout list has 8 vent cutouts: 2 bath and 6 registers (3 double-sided), all blind holes.",
+   "quote": "Design-for-Cutout. 74 boxes total. 79 with vents. 74 boxes - all blind holes. Includes several major pains: 2 ceiling in garage, bath 2 light, 8 vent cutouts - 2 bath, 6 registers (3 double-sided) - blind holes",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Air-distribution terminal component. Scope: Defines floor vent/register opening, grille/boot geometry, placement, and connection to airflow path where applicable. Boundary: excludes heat-pump equipment and general floor structure except at the opening.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +22,221 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The wiki's build docs list light channels with vents from SH4.",
+   "quote": "=Build Docs= *Light channels with vents from SH4",
    "source": {
     "title": "Wall Vents",
     "url": "https://wiki.opensourceecology.org/wiki/Wall_Vents"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The ceiling vent design uses a Wallo 7 inch access panel.",
+   "quote": "Ceiling Vents Design - Treat it as an insert that is finish-nailed from exposed studs, 3 piece, assembly bottoms out agains subfloor using correct spacers. Design for tolerancing is via casing trim. Think of it as a u-insert of equal height as stud. Use Wallo 7” access panel",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "Height of the fan framing and closure is 10.875 inches.",
+   "quote": "Height of fan framing and closure is 10.875”",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The closure edge is trimmed with 2.25 inch casing and 18 ga brads.",
+   "quote": "Trim edge with 2.25” casing, fat side to the outside of closure. 18 ga brads",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Grates and fans are installed after the floor.",
+   "quote": "Grates/fans installed after floor",
    "source": {
     "title": "Build 7 - Utility Wall",
-    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "The outdoor unit may sit higher or lower than the indoor unit.",
+   "quote": "Outdoor unit may be higher or lower than indoor unit",
    "source": {
     "title": "Heat Pump Installation",
     "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
    }
+  },
+  {
+   "field": "why",
+   "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate.",
+   "quote": "Usual workflow requires using a template on a wall, and then attaching the heat pump mount, and then making the penetration through the wall. However, the OSE case does the penetration first. Meassure penetration location and module build phase, then penetration is installed. This is done prior to interior sheathing. Heat pump is mounted on an interface pladte.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "To connect tubing, use Nylog and 11/16 and 15/16 crowfeet at 90+ degrees so the pivot point distance is the same.",
+   "quote": "Connect tubing - Use Nylog, 11/16, 15/16 crowfeet at 90+ deg so pivot point distance is same",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "Use a recessed receptacle, mounted under the register, accessible via a round access panel.",
+   "quote": "Use recessed receptacle, mounted under the register, accessible via round access panel",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "A slide asks whether the line set can be precut to length from the CAD or the tolerance is too tight, and says to try it with the formula 33 inches plus the length to the indoor unit joint.",
+   "quote": "Is it possible to precut length from the CAD, or is tolerance too tight? Try it, formula is 33” + length to indoor unit joint.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "best_source",
+   "text": "The wiki also links a build doc on grates and vent sourcing and Wallo access panels.",
+   "quote": "Grates and vent sourcing, Wallo access panels",
+   "source": {
+    "title": "Wall Vents",
+    "url": "https://wiki.opensourceecology.org/wiki/Wall_Vents"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The ceiling vent design uses a 4x10 inch Howeal remote control fan.",
+   "quote": "Ceiling Vents Design - Treat it as an insert that is finish-nailed from exposed studs, 3 piece, assembly bottoms out agains subfloor using correct spacers. Design for tolerancing is via casing trim. Think of it as a u-insert of equal height as stud. Use Wallo 7” access panel Use 4x10” Howeal remote control fan",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The register hole is cut 3 inches from the wall or utility channel, or 4 inches from the wall, or 6 inches from the end of the light channel.",
+   "quote": "Cut register hole 3” away from wall or utility channel or 4” from wall - or 6” from end of the light channel.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "joints",
+   "text": "In the light assembly, nail with 15 ga finish nails, 2 inch.",
+   "quote": "Light Assembly Beadboard to subfloor (insulation closure) 10.875” to bottom of light closure so light closure is flush with joists. Trim edge with 2.25” casing, fat side to the outside of closure. 18 ga brads Nail with 15 ga finish nails, 2”",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "A register is needed on the other side.",
+   "quote": "Register is needed on the other side",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The AC Infinity fan comes in 4x10, 4x12 and 6x10 sizes.",
+   "quote": "AC Infinity Fan comes in 4x10, 4x12, 6x10 sizes.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Other channels: Living 137 inches long, Kitchen 115 inches long, Bath 64 inches long.",
+   "quote": "Other channels Living - 137” long Kitchen - 115” long Bath - 64” long",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Box B3 drawing calls out a round Wallo access panel, a 20 cubic inch outlet, a 4x10 floor grate and a 4x10 fan.",
+   "quote": "Box B3 64” 14/2 wire to Box B2 131” 14/2 wire to Box B4 11.25” should be to bottom of closure beadboard Round Wallo access panel 20 cu in outlet 4x10 floor grate 4x10 fan",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The fan vent box is a standard 20 cubic inch box with outlet and cover plate; the vent power supply plugs into it and a remote control comes with the vent.",
+   "quote": "Fan vent box (12) is standard 20 ci box with outlet + cover plate. Vent power supply plugs into this outlet. A remote control comes with the vent.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What goes wrong most often on this, and what is the trick that prevents it?",
-  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
-  "The notes say a register is needed on the other side. What size and grate go there, and how does it mount?"
- ],
- "open_count": 7
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "The notes say a register is needed on the other side. What size and grate go there, and how does it mount?"
+  },
+  {
+   "field": "undecided",
+   "text": "The wiki page for these is called Wall Vents, one slide calls them ceiling vents, and the module is Floor Vents. Which kind of vent is this module about?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Master Tool List",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Reference / resource registry. Scope: Defines the canonical set of tools required or recommended for ICHL construction tasks. Boundary: excludes parts, fasteners, materials, and task instructions except as references.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,122 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Master Tool List page links a photo album from the SH4 build.",
+   "quote": "Photos from Builds= *SH4 - [https://photos.google.com/share",
    "source": {
     "title": "Master Tool List",
     "url": "https://wiki.opensourceecology.org/wiki/Master_Tool_List"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "2x height is 5.5 inches standard, with a range of 1.5 to 11.25 inches.",
+   "quote": "2x Height - 5.5” standard , range 1.5”-11.25”",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "One build cheat sheet lists its tools as a 1 inch crown stapler with hoses, a 3 inch framing nailer, cordless circular saw, cordless drill, cordless impact, and chalk line with tape measure.",
+   "quote": "Tools: 1” crown stapler + hoses 3” framing nailer Cordless circular saw Cordless drill Cordless impact Chalk line + tape measure",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Stock and cutting",
+   "field": "cuts",
    "text": "On the sheet icon slide, thickness is listed as 1/4, 7/16, 1/2, 3/4, 1, 1.5 and 2 inches, and platform size compiles to the best pattern for materials usage, based on the 4x8 foot sheet standard.",
+   "quote": "Thickness - ¼” 7/16”, 1/2:”, ¾”. 1”, 1.5”, 2”. Simplified visual of the icon 1 Notes: Include ⅛” gap between sheets or use tongue and groove material Size of platform compiles correctly to best pattern for materials usage - based on 4x8’ sheet standard.",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "One page on site",
+   "field": "field_sheet",
    "text": "An annotated template slide calls for a template diagram with numbers corresponding to the build steps, and icons or pictures of the tools used.",
+   "quote": "TEMPLATE DIAGRAM with numbers corresponding to steps 4 BUILD STEPS: Correspond to green numbers in diagram 5 - Icons or pictures of tools used",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   },
   {
-   "label": "Icon",
+   "field": "icon",
    "text": "The protocol's howto says to create an SVG icon for parts, with text overlay for the parameters using standard formatting.",
+   "quote": "Create an SVG icon for parts, with text overlay for the parameters using standard formatting",
    "source": {
     "title": "Iconic Part Icon Protocol",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Part_Icon_Protocol"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "Another build cheat sheet lists its tools as a cordless circular saw, cordless impact, string line and tape measure.",
+   "quote": "Tools: Cordless circular saw Cordless impact String line tape measure",
    "source": {
     "title": "Build Cheatsheets - Hangar + RLF",
-    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
    }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "Is this right? Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built.",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 12
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "Where is the master tool list kept, or should we build it from the tools named on the build cheat sheets?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

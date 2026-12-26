@@ -11,6 +11,7 @@
       "module": "ICHL-098",
       "known": [
         {
+          "field": "materials",
           "text": "OSE's library lists this box as Menards model P005, SKU 3615104, 20 cubic inches, PVC, for old work.",
           "source": {
             "title": "SH4 Electrical Part Library",
@@ -18,6 +19,7 @@
           }
         },
         {
+          "field": "dimensions",
           "text": "A similar box, the Carlon B120R, is 4 1/8 long, 2 15/16 wide and 3 5/8 deep overall, 20 cubic inches. Use it to catch a slip of the tape. It is a different product.",
           "source": {
             "title": "Carlon B120R submittal sheet",
@@ -89,9 +91,18 @@
         }
       ],
       "open": [
-        "Is the Menards P005 still the box OSE buys, or do new walls use a new work box?",
-        "Where are the cable openings, and what size are they?",
-        "How far do the flip-out wings reach when they are open?"
+        {
+          "field": "materials",
+          "text": "Is the Menards P005 still the box OSE buys, or do new walls use a new work box?"
+        },
+        {
+          "field": "dimensions",
+          "text": "Where are the cable openings, and what size are they?"
+        },
+        {
+          "field": "dimensions",
+          "text": "How far do the flip-out wings reach when they are open?"
+        }
       ]
     },
     {
@@ -102,6 +113,7 @@
       "wiki_page": "PVC Pipe and Fittings Library",
       "known": [
         {
+          "field": "best_source",
           "text": "OSE's library already has a 2 inch elbow, File:2\"-elbow.fcstd, and one marked short and nonstandard.",
           "source": {
             "title": "PVC Pipe and Fittings Library",
@@ -109,6 +121,7 @@
           }
         },
         {
+          "field": "dimensions",
           "text": "Charlotte Pipe part 300, 2 inch PVC: 2 5/16 from the center of the bend to the bottom of the socket.",
           "source": {
             "title": "Charlotte Pipe PVC DWV submittal package, page 34",
@@ -116,6 +129,7 @@
           }
         },
         {
+          "field": "dimensions",
           "text": "The 2 inch PVC socket is 2.390 across at the mouth, 2.370 across at the bottom and 0.750 deep, with a 0.156 wall.",
           "source": {
             "title": "Charlotte Pipe DWV catalog, page 10",
@@ -146,8 +160,14 @@
         }
       ],
       "open": [
-        "Which elbow does OSE buy: the regular 1/4 bend, the short one or the long sweep?",
-        "Does OSE's 2 inch elbow file match these sizes?"
+        {
+          "field": "materials",
+          "text": "Which elbow does OSE buy: the regular 1/4 bend, the short one or the long sweep?"
+        },
+        {
+          "field": "dimensions",
+          "text": "Does OSE's 2 inch elbow file match these sizes?"
+        }
       ]
     },
     {
@@ -158,6 +178,7 @@
       "wiki_page": "Master Part List",
       "known": [
         {
+          "field": "dimensions",
           "text": "The DeWalt DCD777 drill is 7.52 inches front to back. OSE's own model is not confirmed.",
           "source": {
             "title": "DeWalt DCD777B",
@@ -198,8 +219,14 @@
         }
       ],
       "open": [
-        "Which DeWalt drill and driver does OSE use? Read the model number on the side.",
-        "Which battery is on them?"
+        {
+          "field": "materials",
+          "text": "Which DeWalt drill and driver does OSE use? Read the model number on the side."
+        },
+        {
+          "field": "materials",
+          "text": "Which battery is on them?"
+        }
       ]
     }
   ]

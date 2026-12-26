@@ -4,7 +4,7 @@
  "wiki_page": "Interior Utility Systems",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Utility-system collection / coordination object. Scope: Defines interior utility subsystems and their spatial/service relationships within the house. Boundary: excludes site utility networks and unrelated architectural finishes.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,149 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Interior Utility Systems page links one main index for electrical, water and plumbing.",
+   "quote": "Main index for electrical, water, plumbing",
    "source": {
     "title": "Interior Utility Systems",
     "url": "https://wiki.opensourceecology.org/wiki/Interior_Utility_Systems"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "From the foundation cheatsheet, the main drain is 72.5 from the foundation or 67 inches from the wall, and 23 inches from the West wall.",
+   "quote": "From foundation cheatsheet - main drain is 72.5 from foundation or 67” from wall - and 23” from West wall.",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "The goal is 5 minutes per interior module, with the whole interior of both floors done in 2.5 hours by a team of 3.",
+   "quote": "5 minutes per module goal - whole interior both floors done in 2.5 hours! With a team of 3 (2 carriers + 1 installer)",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "A tool list includes a cordless circular saw, cordless drill with 1.5 inch deck screws, compressor, framing gun with 3.5 inch nails, tape measure, level, wire stripper, wire stapler, PEX removal tool kit, PEX cutters and PEX deburring tool.",
+   "quote": "Tools: Cordless circular saw Cordless drill, 1.5” deck screws Compressor Framing gun with 3.5” nails Tape Measure Level Wire stripper Wire stapler + staples Pex removal tool kit PEX cutters PEX deburring tool",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Installation blocks listed are incorrect CAD, missing parts such as blocking or special components, and misfit, where parts don't line up and a connection can't be made.",
+   "quote": "Incorrect CAD Solution: review as-built, correct the CAD Missing parts, such as blocking or special components Solution: add them Prevention: verify CAD to LOD 500 Misfit - parts not lining up, connection couldn’t be made",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Data collection is to check whether a 5 minute install time and 5 minute interconnection time are achieved; that would mean 200 plus 200 minutes, under 1 day for installing 40 modules.",
+   "quote": "Data collection - is a 5 minute install time, 5 minute interconnection time achieved? This means 200 minutes + 200 minutes - under 1 day for installing 40 modules",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Missing parts are added, and prevented by verifying the CAD to LOD 500.",
+   "quote": "Missing parts, such as blocking or special components Solution: add them Prevention: verify CAD to LOD 500",
    "source": {
     "title": "SEH 4 Build Doc Part 2",
-    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
+   }
+  },
+  {
+   "field": "sequence",
+   "text": "Water blocking is in the Water file or the Plumbing file.",
+   "quote": "Water blocking in Water file or Plumbing file",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4.txt"
    }
   }
  ],
  "open": [
-  "In a sentence or two, what is this module and what job does it do in the building?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "What gets fastened to what, with which fastener, how many, and in what pattern?",
-  "The foundation cheatsheet puts the main drain 67 inches from the wall and 23 inches from the West wall. Does that still apply to the current house?",
-  "What may a designer change on this, and within what limits? What must never change?"
- ],
- "open_count": 16
+  {
+   "field": "what",
+   "text": "In a sentence or two, what is this module and what job does it do in the building?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "joints",
+   "text": "What gets fastened to what, with which fastener, how many, and in what pattern?"
+  },
+  {
+   "field": "dimensions",
+   "text": "The foundation cheatsheet puts the main drain 67 inches from the wall and 23 inches from the West wall. Does that still apply to the current house?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "why",
+   "text": "Why do we build it this way and not the usual way? What did earlier builds teach?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

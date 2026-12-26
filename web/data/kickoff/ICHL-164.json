@@ -4,7 +4,7 @@
  "wiki_page": "Edgers",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Landscape/hardscape boundary component. Scope: Defines edging pieces separating surfaces or planting zones, including line, elevation, anchorage, and joints. Boundary: excludes the adjacent paving/planting fields themselves.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,141 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Edgers page links a work doc slide of edger example patterns and blocks.",
+   "quote": "Edger example patterns and blocks",
    "source": {
     "title": "Edgers",
     "url": "https://wiki.opensourceecology.org/wiki/Edgers"
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "Among pervious pavements, the geogrid type is described as advanced gravel.",
+   "quote": "Pervious pavement: Geogrid-type = advanced gravel",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "5.2 oz woven geotextile is stronger and less permeable than nonwoven: strength over drainage.",
+   "quote": "5.2 oz woven (stronger) Less permeable than nonwoven. Strength over drainage.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A Retaining Wall slide gives a design of 30 feet of wall, 40 inches tall, 12 blocks high and 32 blocks long, $510 and 6720 lb.",
+   "quote": "Retaining Wall 68c $1.33 3.5x11.5 Design: 30’ of wall. 40” tall 12 block high, 32 block long=$510 + 6720 lb",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "For the driveway and walkway the edger is installed after base correction, geotextile, base and the leveling course.",
+   "quote": "Driveway + Walkway Finish grade slope and curve Base correction Geotextile Base Leveling course Edger install",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In the hardscape concept for the driveway, the design rationale is to make curves, not straight lines.",
+   "quote": "Hardscape Concept Driveway Design rationale: make curves, not straight",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "Concrete goes 1 inch below the paver surface at a steep angle so grass can establish, in a little trench dug 2 to 3 inches below the paver; two 80 lb bags make 20 to 25 feet of edge.",
+   "quote": "Concrete 1” below paver surface at a steep angle so grass can establish. Dig a little trench 2-3” below paver. 2x 80 lb bags get 20-25’ of edge (10-12’ per bag).",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Laying edger block is listed at 4 hours.",
+   "quote": "Lay edger block 4 hr",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "One 60 lb bag of concrete makes 0.45 cu ft and 10 feet of edge.",
+   "quote": "One 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "One planning option lists doing all edging in a day of laying, carrying with a bobcat.",
+   "quote": "Do all edging - day to lay. Carry with bobcat.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "Are the edging and the skirt the same thing, or two separate modules?",
-  "What is the edger actually made of: poured concrete strip, edger blocks, or pavers? What size is each block?",
-  "Is this right? Site finishes around the house: driveway, walkway, edgers, skirt, retaining walls, planting beds and boxes, and living walls.",
-  "Is the edge still set 1 inch below the paver surface with a trench 2 to 3 inches below the paver?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What goes wrong most often on this, and what is the trick that prevents it?"
- ],
- "open_count": 9
+  {
+   "field": "boundary",
+   "text": "Are the edging and the skirt the same thing, or two separate modules?"
+  },
+  {
+   "field": "parts",
+   "text": "What is the edger actually made of: poured concrete strip, edger blocks, or pavers? What size is each block?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Site finishes around the house: driveway, walkway, edgers, skirt, retaining walls, planting beds and boxes, and living walls."
+  },
+  {
+   "field": "dimensions",
+   "text": "Is the edge still set 1 inch below the paver surface with a trench 2 to 3 inches below the paver?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "Is this right? The edger forms the boundary between the geogrid-filled driveway or walkway and the adjoining grass or skirt."
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

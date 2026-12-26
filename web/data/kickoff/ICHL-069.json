@@ -4,15 +4,16 @@
  "wiki_page": "52' Truss Assembly",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "The 52 foot truss assembly is used on the Hangar as a top cover, lifted as 8 foot by 52 foot modules with a 6000 lb telehandler.",
+   "quote": "Used on [[Hangar]] as a top cover, lifted as 8'x52' modules using a 6000 lb [[Telehandler]]",
    "source": {
     "title": "52' Truss Assembly",
     "url": "https://wiki.opensourceecology.org/wiki/52'_Truss_Assembly"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Structural assembly instance / variant. Scope: Defines the 52-foot truss assembly variant, including its span-specific member and connection geometry. Boundary: excludes generic truss theory and unrelated truss sizes.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +21,152 @@
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The supporting trusses are 16 feet long: 2 feet of roof overhang, 8 feet over the side rooms and 6 feet of support in the middle.",
+   "quote": "The supporting trusses are 16' long - 2' overhang of roof - 8' over side rooms - and 6' supporting section in the middle.",
    "source": {
     "title": "Truss Design",
     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The design used for the Hangar achieves a 32 foot clear section in the middle: 20 foot effective span plus 6 feet of support on each side.",
+   "quote": "This is the design we are using for the [[Hangar]] to achieve a 32' clear section in the middle: 20' effective span + 6' support on each side",
    "source": {
     "title": "Truss Design",
     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Five of the 52 foot trusses can be bound together with roof OSB, rim boards and soffit and lifted in 52 by 8 foot modules.",
+   "quote": "5 of the 52' long trusses can be bound together with roof OSB, rim boards, and soffit - and lifted in 52'x8' modules.",
    "source": {
     "title": "Truss Design",
     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "quote": "The Wall and Truss Module 4 ft × 8 ft wall Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "quote": "for light frame construction, structure in our system is simply 2x lumber and structural sheathing (OSB, plywood). The entire structure can be understood as components made of framing and trusses.",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples. This saves time so you have all guns available, never needing to connect and disconnect tools.",
    "source": {
     "title": "Detailed 24' Truss Production Instructions",
     "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
    }
+  },
+  {
+   "field": "checks",
+   "text": "A hurricane tiedown slide calls for a minimum of 1200 lb per truss along an entire 60 foot truss: 12 screws, 24 nails.",
+   "quote": "Minimum for is 1200 lb per truss along entire 60’ truss - 12 screws, 24 nails.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side.",
+   "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat) This means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "The truss drawing shows front, side and top views, with a break line so it fits on one page.",
+   "quote": "Include the front, side, and top view Include a break line to make drawing fit on one page",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs.txt"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "Each parametric icon represents a family of parts, and its labels say which variant to use.",
+   "quote": "A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "The Hangar roof connection assembly shows a 2 foot overlap of trusses.",
+   "quote": "Hangar Roof Connection Master Assembly 5 OSB OSB Top OSB - 5 sheets 2’ overlap of trusses",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs.txt"
+   }
   }
  ],
  "open": [
-  "The page says the Hangar top cover uses 52 foot modules; a tiedown slide counts screws along a 60 foot truss. Is that the same truss, and which length is built?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "In what order are the five trusses, the OSB, the rim boards and the soffit put together on the ground before the lift?",
-  "Is the 52 foot truss made of a 24 foot and two 16 foot sections with 2 foot overlaps?",
-  "What does this have to carry, resist or keep out, and under what conditions?"
- ],
- "open_count": 10
+  {
+   "field": "dimensions",
+   "text": "The page says the Hangar top cover uses 52 foot modules; a tiedown slide counts screws along a 60 foot truss. Is that the same truss, and which length is built?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "sequence",
+   "text": "In what order are the five trusses, the OSB, the rim boards and the soffit put together on the ground before the lift?"
+  },
+  {
+   "field": "parts",
+   "text": "Is the 52 foot truss made of a 24 foot and two 16 foot sections with 2 foot overlaps?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

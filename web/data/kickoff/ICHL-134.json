@@ -4,15 +4,17 @@
  "wiki_page": "Framed Floor Plumbing Unit",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "To make the floor openable, the OSB is cut right next to walls or under walls, as shown, to remove floor OSB panels.",
+   "quote": "Plumbing Build 1 - Make Floor Openable Cut OSB at - right next to walls or under walls as shown to remove floor OSB panels",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Prefabricated plumbing/structure subassembly. Scope: Defines a framed-floor unit that pre-integrates plumbing locations and support geometry for rapid assembly. Boundary: excludes the full floor platform and downstream fixture finish.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +22,142 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Rough Plumbing wiki page links an SH7 slide on in-floor plumbing for a framed floor, a concept with parts.",
+   "quote": "SH7 in-floor plumbing for framed floor - concept with parts -",
    "source": {
     "title": "27 Rough Plumbing",
     "url": "https://wiki.opensourceecology.org/wiki/27_Rough_Plumbing"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "Support blocks about 6 inches long are cut from 2x6 lumber; 72 are inserted as shown, and the OSB is screwed down from the top into each block.",
+   "quote": "Plumbing Build 2 - Add Support Blocks Cut support blocks, about 6” long, from 2x6 lumber Insert 72 support blocks as shown. Screw OSB down from top to the top of each block",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "The required square access panel area in the floor is cut out 4 inches larger than the device in question.",
+   "quote": "Cut out required square access panel area in floor 4” larger than device in question",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "Each support block is marked with spray paint so the other side of the OSB can be screwed down after the plumbing is completed.",
+   "quote": "Mark every block with spray paint, so other side can be screwed down after plumbing is completed",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Plumbing is done by marking the exact location, cutting the access panel area, gluing a plumbing section together, laying it in place, and then assembling and gluing the full assembly.",
+   "quote": "Mark exact location first Cut out required square access panel area in floor 4” larger than device in question Glue together plumbing section Lay in place Assemble and glue full assembly",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "For the second floor tub drain, the goal is solid fittings, as code requires solid PVC when the drain is concealed.",
+   "quote": "Goal is to use solid fittings as code requires solid pvc when drain is concealed",
    "source": {
     "title": "Second Floor Bath Tub Drain",
     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
    }
+  },
+  {
+   "field": "tools",
+   "text": "Holes through the floor joists are drilled with hole saws.",
+   "quote": "Drill through floor joists using hole saws",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Sealant on the tub drain shoe gasket makes the gasket slide and slip out instead of compressing, so the seal is a gasket between shoe and tub only.",
+   "quote": "Beware about sealant with drain shoe gasket. Sealant will make gasket slide and slip out instead of compressing. This is how it’s done: gasket between shoe and tub - only that is required.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The vacuum strategy uses a common shop vac and avoids water; a water column test may be problematic when water is not connected yet, in winter, with tough inspectors, or if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent), mess if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "In the Build 3 main assembly (Plumbing Assy 2+3), a 10 foot stick is connected to the double fixture wye.",
+   "quote": "Plumbing Assy 2+3: Main Assy Instructions: Use a stick of 10’ and connect to double fixture wye",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "When creating plumbing assemblies in CAD, define their boundaries clearly (scope and location) and call out pipe length and type.",
+   "quote": "Create Plumbing Assemblies - CAD Define their boundaries clearly: scope and location Pipe - length and type callouts",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
   }
  ],
  "open": [
-  "Which versions of this do we actually build, and what changes between them?",
-  "One slide inserts 72 support blocks for the whole floor. How many support blocks and access panels does one unit get?",
-  "The slides describe cutting access panels into a framed floor to make it openable. Is the Framed Floor Plumbing Unit this openable-floor method, or a prefabricated floor frame that arrives with the plumbing locations built in?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?",
-  "What does this touch or connect to? For each neighbor, what has to line up?"
- ],
- "open_count": 7
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "One slide inserts 72 support blocks for the whole floor. How many support blocks and access panels does one unit get?"
+  },
+  {
+   "field": "boundary",
+   "text": "The slides describe cutting access panels into a framed floor to make it openable. Is the Framed Floor Plumbing Unit this openable-floor method, or a prefabricated floor frame that arrives with the plumbing locations built in?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

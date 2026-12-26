@@ -4,15 +4,16 @@
  "wiki_page": "material calculations",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "With 100% digital design in a full CAD model, OSE's model has zero waste and every piece of material is accounted for.",
+   "quote": "The key is 100% digital design - a full CAD model - which never happens in practice because the build is left to the contractors and trades. In our model, there is zero waste and every piece of material is accounted for.",
    "source": {
     "title": "Seed Eco-Home Design Guide",
     "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Calculation / engineering process. Scope: Defines methods for deriving material quantities from geometry, BOM assumptions, waste factors, and build scope. Boundary: excludes procurement policy and the physical material itself.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,37 +21,116 @@
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "One 60 lb bag of concrete mix makes 0.45 cu ft and 10 feet of edge.",
+   "quote": "One 60 lb bag makes 0.45 cu ft concrete and 10 feet long of edge.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What it is",
+   "field": "what",
    "text": "A list of compilers, next to the CAD compiler and icon compiler, includes total cost and weight compilers.",
+   "quote": "CAD Compiler - generates FreeCAD file of any stock part. Icon Compiler - generates icon from real pictures in a consistent format Layout Validator for major building types Total cost and weight compilers",
    "source": {
     "title": "Iconic CAD House",
-    "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE"
+    "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE.txt"
    }
   },
   {
-   "label": "What we buy",
+   "field": "materials",
    "text": "A yard of concrete takes 60 bags of 60 lb, or $240 in materials.",
+   "quote": "60x 60 lb bags per yard, or $240 in materials per yard.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "How do you turn a module's geometry into counts of studs, sheets and fasteners, and what waste allowance do you add?",
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "List the pieces that make up one of these, with the material or stock size of each.",
-  "Which dimensions matter, what are their values, and what is each one measured from?",
-  "What gets fastened to what, with which fastener, how many, and in what pattern?"
- ],
- "open_count": 20
+  {
+   "field": "what",
+   "text": "How do you turn a module's geometry into counts of studs, sheets and fasteners, and what waste allowance do you add?"
+  },
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "List the pieces that make up one of these, with the material or stock size of each."
+  },
+  {
+   "field": "dimensions",
+   "text": "Which dimensions matter, what are their values, and what is each one measured from?"
+  },
+  {
+   "field": "joints",
+   "text": "What gets fastened to what, with which fastener, how many, and in what pattern?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "Is zero waste literal, or do you still order extra lumber and sheet goods for cuts and mistakes?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "why",
+   "text": "Why do we build it this way and not the usual way? What did earlier builds teach?"
+  },
+  {
+   "field": "tools",
+   "text": "What tools does it take, how many people, and how long for a first-timer compared with a practiced crew?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

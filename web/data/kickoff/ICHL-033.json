@@ -4,15 +4,16 @@
  "wiki_page": "Iconic Bamboo",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "Bamboo is the name of the Seed Eco-Home 6 and Seed Eco-Home 7 variants of the Seed Eco-Home.",
+   "quote": "Bamboo is the name for [[Seed Eco-Home 6]] and [[Seed Eco-Home 7]] variants of the Seed Eco-Home.",
    "source": {
     "title": "Iconic Bamboo",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Material / structural-system concept — needs confirmation. Scope: Represents the bamboo-related structural or building application intended by the ICHL icon set. Boundary: excludes generic bamboo knowledge outside the documented OSE construction application; exact boundary should be confirmed from the linked page.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +21,189 @@
    }
   },
   {
-   "label": "Versions we build",
+   "field": "variants",
    "text": "The Bamboo houses have 1 floor and 10 foot ceilings.",
+   "quote": "[[Seed Eco-Home 7]] variants of the Seed Eco-Home. These are 1 floor versions with 10' ceilings.",
    "source": {
     "title": "Iconic Bamboo",
     "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "SH7 floor modules use 2x8x20 ft pressure treated for the first and last joists of each module.",
+   "quote": "Sh7 : table of contents : seed floor : modules : materials & notes MATERIALS FOR FLOOR MODULES USE 2X8X20’ PRESSURE TREATED FOR FIRST AND LAST JOISTS (LONG MEMBERS) OF EACH MODULE",
    "source": {
     "title": "SH7 - Building Book - Table of Contents",
-    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "A truss with 4 ft of its narrow end doubled in OSB uses 20 ft 2x4 main chords with a 16 ft reinforcement on the bottom.",
+   "quote": "See calculations. 4’ of the narrow end is doubled OSB Use 20’ 2x4 for main chords, 16’ reinforcement on bottom",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The module panels (treated plywood underneath, OSB on top) are attached with screws, not nails, because some will need to be removed later.",
+   "quote": "USE 4X8 PANELS OF ¾” PRESSURE TREATED PLYWOOD ON UNDERSIDE OF MODULE USE BATT INSULATION IN THE MODULE’S CAVITIES USE 4x8 PANELS OF ¾” OSB ON TOP SIDE OF MODULES. ATTACH PANELS WITH SCREWS (NOT NAILS) AS SOME WILL NEED TO BE REMOVED LATER.",
    "source": {
     "title": "SH7 - Building Book - Table of Contents",
-    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Foundation build: form up 13 ft using 2x4 lumber, at 18 ft from the back wall of the hangar.",
+   "quote": "Foundation Build Shopping: 3/”4NPT to hose 6 mice Hinges Form up 13’ using 2x4 lumber - at 18’ from the back wall of hangar",
    "source": {
     "title": "SH7 Build Working Doc",
-    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
    }
   },
   {
-   "label": "What goes wrong",
+   "field": "mistakes",
    "text": "Before installing the OSB, mark on the outside of the frame the side with the double joists; this is needed later for assembly.",
+   "quote": "BEFORE INSTALLING THE OSB, MARK ON THE OUTSIDE OF THE FRAME THE SIDE WHERE THERE ARE DOUBLE JOISTS. THIS INFORMATION WILL BE NEEDED LATER FOR ASSEMBLY.",
    "source": {
     "title": "SH7 - Building Book - Table of Contents",
-    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg"
+    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The Iconic Bamboo page lists that it uses the Stabilized Subgrade Foundation.",
+   "quote": "*Uses [[Stabilized Subgrade Foundation]]",
+   "source": {
+    "title": "Iconic Bamboo",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
+   }
+  },
+  {
+   "field": "variants",
+   "text": "SH6 was built with 16 inch trusses with tapers on top of them for roof drainage; a new tapered truss roof design asks whether to taper the trusses themselves.",
+   "quote": "New Tapered Truss Roof Design Concept: SH6 was built with 16” trusses - and tapers on top of them to provide roof drainage. What if we tapered the trusses themselves?",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "SH7 floor modules have 2x8x12 ft pressure treated front and back rim joists.",
+   "quote": "Sh7 : table of contents : seed floor : modules : materials & notes MATERIALS FOR FLOOR MODULES USE 2X8X20’ PRESSURE TREATED FOR FIRST AND LAST JOISTS (LONG MEMBERS) OF EACH MODULE USE 2X8X20’ (PT OR REGULAR) FOR MIDDLE JOISTS (LONG MEMBERS) ONLY USE 2X8X12’ PRESSURE TREATED FOR FRONT AND BACK RIM JOISTS (SHORTER MEMBERS)",
+   "source": {
+    "title": "SH7 - Building Book - Table of Contents",
+    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg.txt"
+   }
+  },
+  {
+   "field": "neighbors",
+   "text": "The Iconic Bamboo page lists that it uses Septic Fertigation.",
+   "quote": "*Uses [[Septic Fertigation]]",
+   "source": {
+    "title": "Iconic Bamboo",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Bamboo"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "SH7 exterior wall modules use 2x6x10 ft for studs and flat headers.",
+   "quote": "Sh7 : table of contents : seed walls : modules : materials MATERIALS FOR EXTERIOR WALL MODULES USE 2x6X10’ FOR STUDS AND FLAT HEADERS",
+   "source": {
+    "title": "SH7 - Building Book - Table of Contents",
+    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "SH7 interior wall modules use 2x4x12 ft framing with no OSB sheathing.",
+   "quote": "Sh7 : table of contents : seed walls : modules : materials MATERIALS FOR EXTERIOR WALL MODULES USE 2x6X10’ FOR STUDS AND FLAT HEADERS USE 2X6 CUT ENDS FOR SMALLER FRAMING MEMBERS USE 2X12X8’ FOR HEADERS USE 4X10’ PANELS OF 7/16 OSB FOR EXTERIOR SHEATHING MATERIALS FOR INTERIOR WALL MODULES USE 2x4X12’ FOR ALL FRAMING MEMBERS INTERIOR MODULES HAVE NO OSB SHEATHING",
+   "source": {
+    "title": "SH7 - Building Book - Table of Contents",
+    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "SH7 trusses use 2x4x20 ft only for the chords (the long members).",
+   "quote": "Sh7 : table of contents : seed roof : trusses MATERIALS FOR TRUSSES USE 2x4x20’ FOR CORDS (LONG MEMBERS) ONLY",
+   "source": {
+    "title": "SH7 - Building Book - Table of Contents",
+    "url": "https://docs.google.com/presentation/d/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AznUVbJIGaGtv35_geVtH33VDZ76EadzcmgwdcLNrDg.txt"
    }
   }
  ],
  "open": [
-  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
-  "The Bamboo page lists the stabilized subgrade foundation. Is that the foundation for both Seed Eco-Home 6 and 7?",
-  "The page says Bamboo is only the name for the Seed Eco-Home 6 and 7 one-floor houses. Is this module those two houses, or is bamboo also a material we build with?",
-  "What may a designer change on this, and within what limits? What must never change?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "Why do we build it this way and not the usual way? What did earlier builds teach?"
- ],
- "open_count": 14
+  {
+   "field": "best_source",
+   "text": "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?"
+  },
+  {
+   "field": "sequence",
+   "text": "The Bamboo page lists the stabilized subgrade foundation. Is that the foundation for both Seed Eco-Home 6 and 7?"
+  },
+  {
+   "field": "boundary",
+   "text": "The page says Bamboo is only the name for the Seed Eco-Home 6 and 7 one-floor houses. Is this module those two houses, or is bamboo also a material we build with?"
+  },
+  {
+   "field": "parameters",
+   "text": "What may a designer change on this, and within what limits? What must never change?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "why",
+   "text": "Why do we build it this way and not the usual way? What did earlier builds teach?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "tools",
+   "text": "What tools does it take, how many people, and how long for a first-timer compared with a practiced crew?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "cuts",
+   "text": "What stock do the pieces come from, and is there a cutting order that saves material or time?"
+  },
+  {
+   "field": "drawing",
+   "text": "Which views and dimensions must be on the shop drawing for someone to build this without asking a question?"
+  },
+  {
+   "field": "field_sheet",
+   "text": "If the crew gets one page on site, what are the five things on it?"
+  },
+  {
+   "field": "icon",
+   "text": "What should the icon show, and which parameters belong in its label?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

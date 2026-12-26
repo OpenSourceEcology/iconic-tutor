@@ -4,15 +4,16 @@
  "wiki_page": "Quad Modules",
  "known": [
   {
-   "label": "What it is",
+   "field": "what",
    "text": "The Quad Modules page describes them as house modules with mechanical, electrical and plumbing included in addition to structure, and says they also include penetrations.",
+   "quote": "House modules with mechanical, electrical, and plumbing included in addition to structural elements. '''Also includes penetrations'''.",
    "source": {
     "title": "Quad Modules",
     "url": "https://wiki.opensourceecology.org/wiki/Quad_Modules"
    }
   },
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Structural module family / assembly. Scope: Defines the four-module structural arrangement called a quad and the geometry needed to combine its constituent framing modules. Boundary: excludes the detailed design of each constituent wall/floor/roof module and nonstructural finishes.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -20,61 +21,152 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Quad Modules page lists, as a working doc, a slide on how to generate electrical box blueprints for quad modules.",
+   "quote": "=Working Doc= *How to generate electrical box blueprints for quad modules",
    "source": {
     "title": "Quad Modules",
     "url": "https://wiki.opensourceecology.org/wiki/Quad_Modules"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The Truss Design page describes 24 ft trusses with a 1/2 in by 16 in OSB web and 2x4 chords.",
+   "quote": "We are ending up with 24' long, 1/2\"x16\" tall OSB web trusses with 2x4s as the upper and lower chord.",
    "source": {
     "title": "Truss Design",
     "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "In the truss schema, trusses are placed truly 2 ft on center so the last truss ends at a multiple of 2 ft and the roof size is an exact multiple of 2 ft, so standard plywood fits on top.",
+   "quote": "Such that the end of the last truss ends at a multiple of 2'. This way, the roof size is exactly a multiple of 2' so that standard plywood can be attached to the top, where plywood is in multiples of 2'.",
    "source": {
     "title": "Truss Schema",
     "url": "https://wiki.opensourceecology.org/wiki/Truss_Schema"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "After framing, sheathing on floors, exterior walls and roofs is nailed off on a 6/12 schedule.",
+   "quote": "Post-Framing - nail off everything. Schedules - 6/12 for sheathing (floor, exterior, roof);",
    "source": {
     "title": "SEH 4 Build Doc Part 1",
-    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "quote": "The Wall and Truss Module 4 ft × 8 ft wall Taller wall + 16 oc and it becomes a 14’ hangar wall, still 4’ wide",
    "source": {
     "title": "Iconic CAD Module Specification",
-    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Wire is not routed through studs unless unavoidable; the utility channel is used instead.",
+   "quote": "Interior Electrical wire through studs - never done unless can’t avoid it. We use the Utility Channel instead.",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "quote": "Run an air hose with triple divider. Connect a gun with 2-3/8\" nails, another gun with 3\" nails, and another gun for staples. This saves time so you have all guns available, never needing to connect and disconnect tools.",
+   "source": {
+    "title": "Detailed 24' Truss Production Instructions",
+    "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side.",
+   "quote": "Use 7/16”x8’ OSB as standard stock for 8, 9, 10 and larger wall modules - as price increase is nonlinear above 8’ (chat) This means we are cutting slices from 8’ OSB. This should be shown in CAD, with scab on back side (like in Hangar)",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "The truss drawing shows front, side and top views, with a break line so it fits on one page.",
+   "quote": "Include the front, side, and top view Include a break line to make drawing fit on one page",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs.txt"
+   }
+  },
+  {
+   "field": "icon",
+   "text": "Each parametric icon represents a family of parts, and its labels say which variant to use.",
+   "quote": "A library of 10–100 parametric icons could cover the parts builders use most often. Each icon represents a family of parts. Its labels tell you which variant to use.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk.txt"
+   }
+  },
+  {
+   "field": "why",
+   "text": "Where a penetration cannot be avoided, studs are notched instead of drilled and then covered with protector plates; drilling is only for rare cases.",
+   "quote": "In cases where we cannot avoid penetrations - we notch studs instead of drilling to avoid threading wire through holes, and then use protector plates. In rare cases only must we drill.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   }
  ],
  "open": [
-  "Which four modules make up a quad, and how are they joined?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Walk through building one, in order. What has to be finished before you can start?",
-  "The wiki page calls quad modules house modules with mechanical, electrical and plumbing included, plus penetrations. Do we also mean four modules combined into one structural unit?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 10
+  {
+   "field": "boundary",
+   "text": "Which four modules make up a quad, and how are they joined?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "sequence",
+   "text": "Walk through building one, in order. What has to be finished before you can start?"
+  },
+  {
+   "field": "what",
+   "text": "The wiki page calls quad modules house modules with mechanical, electrical and plumbing included, plus penetrations. Do we also mean four modules combined into one structural unit?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "mistakes",
+   "text": "What goes wrong most often on this, and what is the trick that prevents it?"
+  },
+  {
+   "field": "checks",
+   "text": "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

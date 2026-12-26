@@ -4,7 +4,7 @@
  "wiki_page": "Main Breaker Panel Submodule",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Electrical service submodule. Scope: Defines the main service disconnect/breaker equipment, mounting, ratings, and connections within the power-center architecture. Boundary: excludes branch circuit protection downstream and upstream utility equipment.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,251 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The Main Breaker Panel page links the main build instructions slide.",
+   "quote": "*Main build instructions [https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
    "source": {
     "title": "Main Breaker Panel Submodule",
     "url": "https://wiki.opensourceecology.org/wiki/Main_Breaker_Panel_Submodule"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The Main Breaker Panel build instructions install the feed with 70 inches of 4/0-4/0-2/0 wire.",
+   "quote": "1 Main Breaker Panel Build Instructions - 2 Procedure: (Continued) Install Terminal Covers Install Feed 70” of 4/0-4/0-2/0 wire",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "While preparing the main panel box, one instruction uses 7.5 feet of 6 ga ground and sends the pigtail out the bottom.",
+   "quote": "Open 2” conduit knockout (2.375”) on left side of main panel (matches the knockout in meter base) Knock out ½” knockout on bottom as shown Knock out bottom-rear-left knockout for power feed to house Punch out 2 top hang holes Drill - 10” from bottom - 2 more screw holes Attach 2” fittings to box Attach ground fitting + nut. Use 7.5’ of 6 ga ground, send pigtail out bottom",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "quote": "Strip (both sides) + Connect main wires Hold neutral with channel locks Use antioxidant conductive paste. NEC does not require it, but it makes better contact.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Mount the main panel before the meter base, through the hole; then mount the meter base, slipping the fitting into it.",
+   "quote": "Mount main panel (before base, through hole) Mark hole location on vinyl. Use drill probe to poke through wall + verify no lumber in the way. Drill 2” through vinyl. Drill 2.75” exterior sheathing hole from inside. Lift up vinyl, insert the fitting under the vinyl so the 2” threads poke through Mount meter base, slipping the fitting into base",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   },
   {
-   "label": "What may change",
+   "field": "parameters",
    "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "quote": "Conclusion: some utilities run a ground wire from meter base to main power center. Ameren does not allow this below. They require a ground at the meter base.",
    "source": {
     "title": "Build 3",
-    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "Ground and neutral are bonded only at the main panel.",
+   "quote": "Do not bond ground and neutral except for main panel.",
    "source": {
     "title": "Build 5",
-    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A 100A PoN breaker, 240V, is listed at $60.",
+   "quote": "100A PoN breaker - 240V - $60",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "tools",
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "quote": "Mount main panel + meter box - 15 min",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "Pre-bend the wires into general shape, as they are harder to bend once installed and the box is in the way.",
+   "quote": "Pre-Bend them into general shape, as they are harder to bend once installed and box is in the way",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The QC check before power from the pole includes 3 breakers present in the main panel: 100, 70 and 30A.",
+   "quote": "QC before power from pole: Mounting: boxes mounted stiff - try to move them Torques correct: 375 in lb torque on neutrals in Meter Base + Panel 25+ in lb torque on individual wires + ground 50 in lb on main ground Bonding jumper installed, 20 in lb torque. 3 breakers present in main panel: 100, 70, 30A",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "The bell end goes over the spigot; spigots never go inside pipe.",
+   "quote": "Bell end goes over spigot. (Spigots never go inside pipe)",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The same instructions give the 100A breaker 34 inches of 2/2/4 aluminum going to the transfer switch.",
+   "quote": "1 Main Breaker Panel Build Instructions - 2 Procedure: (Continued) Install Terminal Covers Install Feed 70” of 4/0-4/0-2/0 wire Install Breakers: 100A breaker with 34” of 2/2/4 Al going to transfer switch.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Another instruction does the main panel ground wire as 6 feet 6 inches attached to the ground bus, top left of the breaker panel, in 50 inch conduit.",
+   "quote": "Do the ground wire for the main panel. Attach the 6’6” of ground wire to ground bus (top left of breaker panel). Use 50” conduit.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A 70A PoN breaker, 240V, is listed at $30.",
+   "quote": "70A PoN breaker - 240V - $30",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "The fit of the 2.375 inch knockout for 2 inch conduit will be tight; test it on the box.",
+   "quote": "Fit of 2.375 knockout for 2” conduit will be tight Test it on the box",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The QC check before power from the pole includes the bonding jumper installed at 20 in lb torque.",
+   "quote": "QC before power from pole: Mounting: boxes mounted stiff - try to move them Torques correct: 375 in lb torque on neutrals in Meter Base + Panel 25+ in lb torque on individual wires + ground 50 in lb on main ground Bonding jumper installed, 20 in lb torque.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Main Panel + Meter Base vBOM build order preassembles the main panel with 56 inches of 4/0, 28 inches of 2/2/4 and a 5 foot roll of 6 ga ground.",
+   "quote": "Main Panel + Meter Base vBOM 6” sticks out after conduit. 5’ total. 56” Build Order: Preassemble main panel with 56” 4/0 , 28” 2/2/4 , and 5’ roll of 6 ga ground",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
+   }
+  },
+  {
+   "field": "materials",
+   "text": "A 30A PoN breaker, 240V, is listed at $20.",
+   "quote": "30A PoN Breaker - 240V - $20",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "The Build 3 deck lists a 60A feed to the water heater.",
+   "quote": "60A feed to water heater",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "parts",
+   "text": "A Build 5 note on the heater wiring, marked Controversy, says the installation manual explicitly calls for 6/2 wire and a 70A breaker.",
+   "quote": "Wire hole through wall allows simple wiring using built-in junction box of the heater Not needed as we can go directly through wall into heater junction clamp Subpanel Main panel Controversy: installation manual says explicitly, 6/2 wire and 70A breaker.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4.txt"
    }
   }
  ],
  "open": [
-  "The panel build instructions use 70 inches of 4/0 feed and 34 inches of 2/2/4; the vBOM build order preassembles with 56 inches of 4/0 and 28 inches of 2/2/4. Which lengths should new builds cut?",
-  "Build 3 lists a 60A feed to the water heater, while a Build 5 note says the installation manual calls for 6/2 wire and a 70A breaker. Which should new builds use?",
-  "The main panel ground wire is 7.5 feet in one instruction, 6 feet 6 inches in another, and a 5 foot roll in the vBOM build order. What length do we cut?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Which main breaker panel do we install: make, model and amp rating?",
-  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
- ],
- "open_count": 9
+  {
+   "field": "parts",
+   "text": "The panel build instructions use 70 inches of 4/0 feed and 34 inches of 2/2/4; the vBOM build order preassembles with 56 inches of 4/0 and 28 inches of 2/2/4. Which lengths should new builds cut?"
+  },
+  {
+   "field": "parts",
+   "text": "Build 3 lists a 60A feed to the water heater, while a Build 5 note says the installation manual calls for 6/2 wire and a 70A breaker. Which should new builds use?"
+  },
+  {
+   "field": "dimensions",
+   "text": "The main panel ground wire is 7.5 feet in one instruction, 6 feet 6 inches in another, and a 5 foot roll in the vBOM build order. What length do we cut?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "parts",
+   "text": "Which main breaker panel do we install: make, model and amp rating?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "wiki_page": "Framed Floor Shower Drain Assembly",
  "known": [
   {
-   "label": "Where it starts and stops",
+   "field": "boundary",
    "text": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the framed floor shower. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection.",
    "source": {
     "title": "Iconic CAD Housing Library Registry",
@@ -12,69 +12,176 @@
    }
   },
   {
-   "label": "Best source",
+   "field": "best_source",
    "text": "The first floor tub drain page says the drain goes into concrete unless the floor is framed, and that in concrete a framed cutout must be made.",
+   "quote": "Goes into concrete, unless floor is framed. In concrete, a framed cutout must be made.",
    "source": {
     "title": "First Floor Bath Tub Drain",
     "url": "https://wiki.opensourceecology.org/wiki/First_Floor_Bath_Tub_Drain"
    }
   },
   {
-   "label": "Pieces",
+   "field": "parts",
    "text": "The floor 2 shower slide is marked reference only, not as built, and not for future builds.",
+   "quote": "11. Floor 2 shower 11 Verify fit to Tub Drain Kit when shopping Washer goes on top of tub Instructions: Drill 4” hole thru floor for PVC elbow PVC glue all, with elbow going straight down Insert 2 slip joints Attach to tub Drain Washer goes on top of tub Overflow gasket goes outside of tub Reference only, not as built. 3.56”x3.56” 5.8”x5.8” not future builds",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Dimensions that matter",
+   "field": "dimensions",
    "text": "On the tub overflow and supply lines slide, the overflow is 13.5 inches up.",
+   "quote": "Tub Overflow and Supply Lines Overflow is 13.5” up.",
    "source": {
     "title": "SEH 4 Plumbing",
-    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   },
   {
-   "label": "What fastens to what",
+   "field": "joints",
    "text": "The drain washer goes on top of the tub and the overflow gasket goes outside the tub.",
+   "quote": "Drain Washer goes on top of tub Overflow gasket goes outside of tub",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Build order",
+   "field": "sequence",
    "text": "Floor 2 shower instructions: drill a 4 inch hole through the floor for the PVC elbow, PVC glue all with the elbow going straight down, insert 2 slip joints, attach to the tub.",
+   "quote": "11. Floor 2 shower 11 Verify fit to Tub Drain Kit when shopping Washer goes on top of tub Instructions: Drill 4” hole thru floor for PVC elbow PVC glue all, with elbow going straight down Insert 2 slip joints Attach to tub",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
    }
   },
   {
-   "label": "Why it is built this way",
+   "field": "why",
    "text": "The linked design was modified slightly; the goal is to use solid fittings, as code requires solid PVC when the drain is concealed.",
+   "quote": "Design was modified slightly from this. Goal is to use solid fittings as code requires solid pvc when drain is concealed",
    "source": {
     "title": "Second Floor Bath Tub Drain",
     "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
    }
   },
   {
-   "label": "Tools, crew and time",
+   "field": "tools",
    "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "quote": "Entire Rough Plumbings Consists of 14 PVC Subassemblies, Prepared in 2-4 Hours from Detail Blueprints",
    "source": {
     "title": "Build 4",
-    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y.txt"
+   }
+  },
+  {
+   "field": "mistakes",
+   "text": "As a fix for a busted bottom gasket, thread tape between the drain shoe and strainer (tub basket) seals leaks from the top even if the shoe gasket leaks.",
+   "quote": "Solution for a busted bottom gasket: Top gasket is tight Thread tape between shoe and strainer (‘tub basket’) This has the effect of sealing leaks from the top, even if there are leaks at the shoe gasket",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "checks",
+   "text": "The vacuum strategy uses a common shop vac and avoids water; a water column test may be problematic when water is not connected yet, in winter, with tough inspectors, or if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "quote": "Strategy: vacuum allows us to use a common shop vac, while avoiding water. Water column test may be problematic when water is not connected yet, in winter, tough inspectors (10’ extension on top of stack vent), mess if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0.txt"
+   }
+  },
+  {
+   "field": "cuts",
+   "text": "In the Build 3 main assembly (Plumbing Assy 2+3), a 10 foot stick is connected to the double fixture wye.",
+   "quote": "Plumbing Assy 2+3: Main Assy Instructions: Use a stick of 10’ and connect to double fixture wye",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "drawing",
+   "text": "When creating plumbing assemblies in CAD, define their boundaries clearly (scope and location) and call out pipe length and type.",
+   "quote": "Create Plumbing Assemblies - CAD Define their boundaries clearly: scope and location Pipe - length and type callouts",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Shower overflow height: the cutout already present in the tub-shower is about 15.5 inches above the floor.",
+   "quote": "Shower Overflow height: cutout already present in tub-shower, about 15.5” above floor",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "Another shower kit tolerancing slide gives height 19 for the overflow and about 19 inches for the rim.",
+   "quote": "Shower Kit Tolerancing Basics: Height - 19 for overflow About 19” for rim",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
+   }
+  },
+  {
+   "field": "dimensions",
+   "text": "In the tub-shower, the drain is 4 inches above the floor, about 8 inches back from the envelope of the tub.",
+   "quote": "Shower Overflow height: cutout already present in tub-shower, about 15.5” above floor Drain is 4” above floor, about 8” back from envelope of tub",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U",
+    "copy": "https://raw.githubusercontent.com/OpenSourceEcology/wiki-linked-documents/HEAD/google-documents/presentation/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U.txt"
    }
   }
  ],
  "open": [
-  "The slides give the overflow as 13.5 inches up, about 15.5 inches above the floor, and 19. Which is right, or are they measured from different points?",
-  "Which versions of this do we actually build, and what changes between them?",
-  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
-  "The floor 2 shower drain slide is marked reference only, not as built, and not for future builds. What drain do we build now instead?",
-  "What does this have to carry, resist or keep out, and under what conditions?",
-  "What do we buy for one of these, from where, and roughly what does it cost?"
- ],
- "open_count": 8
+  {
+   "field": "dimensions",
+   "text": "The slides give the overflow as 13.5 inches up, about 15.5 inches above the floor, and 19. Which is right, or are they measured from different points?"
+  },
+  {
+   "field": "variants",
+   "text": "Which versions of this do we actually build, and what changes between them?"
+  },
+  {
+   "field": "what",
+   "text": "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test."
+  },
+  {
+   "field": "parts",
+   "text": "The floor 2 shower drain slide is marked reference only, not as built, and not for future builds. What drain do we build now instead?"
+  },
+  {
+   "field": "function",
+   "text": "What does this have to carry, resist or keep out, and under what conditions?"
+  },
+  {
+   "field": "materials",
+   "text": "What do we buy for one of these, from where, and roughly what does it cost?"
+  },
+  {
+   "field": "neighbors",
+   "text": "What does this touch or connect to? For each neighbor, what has to line up?"
+  },
+  {
+   "field": "undecided",
+   "text": "What about this module is still undecided or untested?"
+  }
+ ]
 }
