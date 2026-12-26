@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-052",
+ "name": "Efficient Trenching Between Confined End Points",
+ "wiki_page": "efficient trenching between confined end points",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Construction technique. Scope: Defines an efficient method for excavating a trench when both endpoints or working clearances are constrained. Boundary: excludes the utility design itself and general open-site trenching without the constraint.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The deeper dig formula is L=(1+S)L'*D/D', where L is the intersection length, L' the engaged digger length and D' the additional depth.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The bell end goes over the spigot; spigots never go inside the pipe.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The answer offered is digging deeper: for example, if the trench needs to be 2 feet, dig 4 feet at the intersection.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The swell factor S of clay is 40%.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Use a plane or rotary laser, not a transit, which requires 2 people; set the laser down at the house corner as reference on a solid block.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "If you just dig to a common point, the second dig buries the first, so you have to finish by hand, effectively doubling build time.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Is this right? Earthwork laid out from the site plan: grading and utility trenches dug to depth and grade with bedding and backfill, whatever pipe or conduit goes in them.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 9
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-146",
+ "name": "PV String Design",
+ "wiki_page": "PV String Design",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "PV electrical design artifact. Scope: Defines allowable PV module series/parallel grouping from module electrical characteristics and inverter/combiner limits. Boundary: excludes physical roof placement and mechanical mounting geometry.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The PV Array Design Guide says to start with Determining String Design for an Inverter.",
+   "source": {
+    "title": "PV Array Design Guide",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The Build 6 procedure prepares the PV combiner submodule, feeds the PV conduit and wire to the combiner and mounts it, then installs the transfer switch, subpanel, DC disconnect with ground fault protection, AC disconnect, and inverter, in that order.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "For example, if 11 panels fit in the N-S direction and the string design involves 8 panels, such as 4 strings of 2, use 8 panels per string to simplify the wiring.",
+   "source": {
+    "title": "PV Array Design Guide",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "Through the entire start-up procedure, polarity is checked on wire pairs, and continuity at both ends of all feed wires is checked so wires do not cross.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Still undecided",
+   "text": "The Build 5 deck lists as a to-do getting the PV approved by a qualified engineer for a hybrid inverter system, and placing the design in the Open Sector.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "The Hangar and RLF cheatsheet says both 3 strings of 11 and 4 strings of 8 fill the PowMR inverter's 10.7 kW. Which should new builds use, or does each fit a different case?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
+  "The 3 strings of 9 were set from the Bluepower TP6048 limits of 450 volts and 27 amps. If the inverter has changed, do we still use 3 strings of 9?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 9
+}

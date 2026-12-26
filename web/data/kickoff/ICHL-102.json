@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-102",
+ "name": "Transfer Switch To Subpanel",
+ "wiki_page": "Transfer Switch to Subpanel",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "The transfer switch takes a main feed from the exterior main breaker box and a second feed from the inverter.",
+   "source": {
+    "title": "Transfer Switch to Subpanel",
+    "url": "https://wiki.opensourceecology.org/wiki/Transfer_Switch_to_Subpanel"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical interconnect / interface assembly. Scope: Defines conductors/raceway and termination logic between transfer switch and subpanel. Boundary: excludes the internal design of either equipment item and unrelated circuits.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "7 ft of 2/2/4 aluminum wire goes to the subpanel.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On the transfer switch, a 1.75 inch hole for the 1.25 inch knockout to the subpanel.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The slide asks whether the 8 ga ground is there to protect a possible short of the 100A feeder.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "One slide runs an 8 gauge ground from main panel to subpanel; the vBOM labels the 2/2/4 100A run with a 6 ground. Which ground size is right?",
+  "One deck runs 7 feet of 2/2/4 aluminum to the subpanel; another strips a 7 foot 4/4/2 cable for the same run. If these are different builds, which cable should new work use?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Can the subpanel be match fit to the 1.25 inch LFNC?",
+  "Walk through building one, in order. What has to be finished before you can start?"
+ ],
+ "open_count": 12
+}

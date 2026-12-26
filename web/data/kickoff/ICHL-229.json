@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-229",
+ "name": "Minitank Water Heater",
+ "wiki_page": "Iconic Minitank Water Heater",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Water-heating equipment. Scope: Defines minitank water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Minitank Water Heater page links a Draining slide in the Build 8 deck.",
+   "source": {
+    "title": "Iconic Minitank Water Heater",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Minitank_Water_Heater"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "The Tankless Electric Water Heater page lists the Bosch 7 gallon Mini-Tank Tronic 3000 ES8 at $209.",
+   "source": {
+    "title": "Tankless Electric Water Heater",
+    "url": "https://wiki.opensourceecology.org/wiki/Tankless_Electric_Water_Heater"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The on-demand heater install slide says an expansion tank is not needed, but recommended for the minitank.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "A Build 6 link label says the ES8 manual requires hardwiring.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "To blow the heater out, blow in through the hot side, which works with gravity; the cold side drains, with a cold faucet cracked open.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Draining the minitank leaves 1.5 quarts at bottom bung level, which is a freeze hazard; tilting down solves this.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  }
+ ],
+ "open": [
+  "In Build 4 the minitank was plugged into a GFCI outlet, but the ES8 manual note says hardwire. Which should new builds do?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
+  "Is the minitank we build with the 7 gallon Bosch Tronic 3000 ES8 listed on the wiki?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 9
+}

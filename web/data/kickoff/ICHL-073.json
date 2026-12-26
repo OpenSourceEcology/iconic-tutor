@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-073",
+ "name": "Gutter Downspout",
+ "wiki_page": "Gutter Downspout",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Rainwater component. Scope: Defines vertical conveyance from gutter outlet to the designated discharge/connection point. Boundary: excludes the gutter trough, site drainage system, and roof membrane.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "The downspout has two pathways, one of them a ground drain connected to a pond.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The gutter drop is made of 3 pieces that are not glued.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A gutter schema prompt gives the downspout a 7.3 inch wide hole, with a PVC coupler of 7.3 inch OD, 6.6 inch ID and 6 inches long as the gutter drop.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The downspout table gives 160 sq ft of roof per square inch of downspout; a 2.5 inch square downspout handles 1000 sf of roof.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "A 6 inch pipe is acceptable: it gives 200 gpm flow rate, 1.9 inches/hr capacity vs 2.3 inches/hr if not occluded, capacity from a 10000 sf roof.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "The trellis is cut out for the gutter, and the trellis module should have the cutout already.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What the drawing must show",
+   "text": "A drawing of the Hangar roof edge, showing how the TPO fits into it and how the gutter attaches, is to be made before the crew starts the roof edge.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  }
+ ],
+ "open": [
+  "A gutter schema prompt cuts a 7.3 inch hole for a PVC coupler, while the downspout schema slide labels 8 inch and 6.5 inch jigsawed holes. Which hole should new gutters use?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "The downspout has two pathways and only the ground drain to a pond is named. Where does the other one go?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building.",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 9
+}

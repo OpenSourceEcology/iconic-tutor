@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-259",
+ "name": "Blocking",
+ "wiki_page": "Blocking",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural framing component. Scope: Defines short framing blocks used for load transfer, edge support, restraint, backing, or attachment at documented locations. Boundary: excludes primary studs/joists and nonstructural spacers.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "Under Sourcing, the Hurricane Tie page links a build deck slide for a 6.5 inch long version.",
+   "source": {
+    "title": "Hurricane Tie",
+    "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Tie"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Ladder blocking defaults to 2x4 lumber in a set of 3 above the utility channel blocking.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On the first floor, exterior blocking is at 92.75.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "In railing build notes, 16 blockings are installed for interior and exterior sheathing as the sheathing goes on, at the end of each sheet.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The Hurricane Ties page lists the H3 size at 48 cents.",
+   "source": {
+    "title": "Hurricane Ties",
+    "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Ties"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Nail off the triple hurricane straps on the garage with a palm nailer.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Blocking is made flat to avoid drilling into wires.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  }
+ ],
+ "open": [
+  "One slide sets interior bottom blocking at a default height of 9.75 for both floors, and another puts the blocking mid-point at 11.625 from the bottom of the module. Is 9.75 the bottom edge of that same blocking, so the two agree?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors.",
+  "Exterior blocking is 92.75 inches on the first floor but 19.75 inches on the second. Are both measured from the bottom of the module?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 8
+}

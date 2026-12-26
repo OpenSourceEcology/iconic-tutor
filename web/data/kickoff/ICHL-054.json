@@ -1,0 +1,56 @@
+{
+ "id": "ICHL-054",
+ "name": "Material Calculations",
+ "wiki_page": "material calculations",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "With 100% digital design in a full CAD model, OSE's model has zero waste and every piece of material is accounted for.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Calculation / engineering process. Scope: Defines methods for deriving material quantities from geometry, BOM assumptions, waste factors, and build scope. Boundary: excludes procurement policy and the physical material itself.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "One 60 lb bag of concrete mix makes 0.45 cu ft and 10 feet of edge.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What it is",
+   "text": "A list of compilers, next to the CAD compiler and icon compiler, includes total cost and weight compilers.",
+   "source": {
+    "title": "Iconic CAD House",
+    "url": "https://docs.google.com/presentation/d/1RQruJmPi8IQ47p8WbAJdVGUcXIA0DSK4MFeqIG2SbEE"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "A yard of concrete takes 60 bags of 60 lb, or $240 in materials.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "How do you turn a module's geometry into counts of studs, sheets and fasteners, and what waste allowance do you add?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "What gets fastened to what, with which fastener, how many, and in what pattern?"
+ ],
+ "open_count": 20
+}

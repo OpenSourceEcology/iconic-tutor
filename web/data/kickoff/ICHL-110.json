@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-110",
+ "name": "Water Service Entrance",
+ "wiki_page": "Water Service Entrance",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Domestic-water entry assembly. Scope: Defines the point and hardware where the service line enters the house and transitions to interior distribution. Boundary: excludes the external utility tap and fixture branches.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Water Service Entrance page says the SH4 design was simplified in a later version to the 5 Minute Design.",
+   "source": {
+    "title": "Water Service Entrance",
+    "url": "https://wiki.opensourceecology.org/wiki/Water_Service_Entrance"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "The Builder Crash Course deck (linked from the page as SH6) has a slide titled Water Source - System in 1 hr - Module i1 that uses a 1 inch pressure reducer going to 3/4 inch.",
+   "source": {
+    "title": "Builder Crash Course",
+    "url": "https://docs.google.com/presentation/d/10tPwEa_B8MqIVGYKhP3-JYvfBJcMC06Ec3X4arX7Cu0"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The SH7 water service entrance uses a 3/4 inch pressure reducer.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The SH7 build slide marks a gap for the removal tool.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "In meter setter installation, the connection is made by inserting the copper, screwing down 1.5 turns, and tightening the clamp screw.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The first build step is to cut and ream PEX stubs: one 1 inch, two 3/4 inch and one 1/2 inch, with 3.5, 3 and 2.5 inches written beside them.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A to-do says to verify the water location with Jeff, 40 inches deep, and reconcile the as-builts.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "The build step lists PEX stubs with 3.5, 3 and 2.5 inches written beside them. Are those cut lengths, and what are they measured from?",
+  "Is this right? City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements.",
+  "The page says the SH4 design was simplified later. Is the SH7 entrance the current design to copy?",
+  "The SH7 entrance uses a 3/4 inch pressure reducer, and the module i1 water source in the crash course deck uses a 1 inch reducer going to 3/4. Which should new builds follow, or do both stand for different cases?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 8
+}

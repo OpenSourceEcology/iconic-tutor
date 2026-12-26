@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-201",
+ "name": "Keyless Entry",
+ "wiki_page": "Keyless Entry",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Access-control hardware/system. Scope: Defines electronic/keyless lock equipment, mounting, power/communication as applicable, and door interface. Boundary: excludes the door assembly and broader security/network system beyond required connections.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Build 6 slide 'Keyless Entry - Front Door' cites the Schlage installation manual and the Model FE595 installation video.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "In the slide's list, taking off the door knob (in 24 seconds) comes before the electronic deadbolt install, where the wire is fed through the designated hole in the base plate.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Predrill so the door jamb does not split.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Cutting the head off a screw lessens wood splitting.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "The slides name a Schlage deadbolt but not how it is powered or whether it talks to anything. What does the lock run on, and does it connect to a network or hub?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps.",
+  "Is the Schlage FE595 still the lock we install on the front door?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

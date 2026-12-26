@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-296",
+ "name": "Fire Protection",
+ "wiki_page": "Fire Protection",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Code / safety system — needs OSE-specific confirmation. Scope: Defines building fire-resistance, separation, detection, or protection provisions represented in the housing library. Boundary: excludes generic fire-safety practice not documented or adopted for the specific OSE design.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Fire proof doors are 16 gauge steel and fire resistant doors are 24 gauge.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "For high boxes, lights are 12 inches from the top and smoke alarms 8 inches from the top.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The 100A SER cable runs directly through a 1.5 inch hole in the studs and above the door, with 1/2 inch drywall for fire rating.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Wiring and other conduits go in after penetrations and before sheathing, blocking also goes in before sheathing, and the sheathing includes the firestop.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "In the fire code notes on garages, the wall must have 1/2 inch drywall or some fire proofing; the note then asks whether to just use steel roofing, and says Code.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Under the stairs there is drywall and beadboard; 3/4 inch is routed through the beadboard to close the fire pathway by inserting drywall into the routed gap.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "A wall noted with a power meter and a GFCI outlet on the other side needs drywall as a firewall.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  }
+ ],
+ "open": [
+  "In a sentence or two, what is this module and what job does it do in the building?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "One slide has a 20 minute fire rated door; the design guide says fire proof doors are 16 gauge steel and fire resistant ones 24 gauge. Which door do we specify for the garage?",
+  "What may a designer change on this, and within what limits? What must never change?",
+  "Apart from the garage wall and the drywall under the stairs, which other fire measures does the house have, such as firestops at penetrations or detector layout?"
+ ],
+ "open_count": 16
+}

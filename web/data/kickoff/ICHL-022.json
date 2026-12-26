@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-022",
+ "name": "Stairs",
+ "wiki_page": "5 Stairs",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Stair structural/architectural assembly. Scope: Defines the stair flight geometry and primary support needed to connect floor elevations. Boundary: excludes finish trim, handrails, and transition strips unless integral to the stair schema.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Stairs wiki page lists a 'Stair build procedure' link in its build doc folder.",
+   "source": {
+    "title": "5 Stairs",
+    "url": "https://wiki.opensourceecology.org/wiki/5_Stairs"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The stringers are laid out for 14 treads and 15 risers.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The stringers are 177.1 inches overall length.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Risers are brad nailed bottom, mid and top at the left, then 2 into the mid stringer and 2 into the right stringer, while using glue on the stringers.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "After the utility channel is installed, the landing goes in backing into the utility channel with 38 inches sticking out, then the stairs.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A stair tread gauge is used to measure the width of the stair tread.",
+   "source": {
+    "title": "Stair Finish",
+    "url": "https://wiki.opensourceecology.org/wiki/Stair_Finish"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "The landing check is that the gap leaves at least 43.5 inches for the planks.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "What is the total rise from floor to floor, and what is the rise per step?",
+  "Is this right? Stringers, treads, landings and rails laid out from the same rise/run rules and cut from dimensional lumber.",
+  "The stringer slide says 14 treads and 15 risers. Is that the count on the current design?",
+  "The riser boards were 7.5 inches tall but the CAD shows 7.25 inches. Which height should the risers be?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

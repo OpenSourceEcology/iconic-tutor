@@ -1,0 +1,78 @@
+{
+ "id": "ICHL-091",
+ "name": "Trenching And Conduit",
+ "wiki_page": "Trenching and Conduit",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "Trenching and Conduit is a part of the Electrical Service Entrance.",
+   "source": {
+    "title": "Trenching and Conduit",
+    "url": "https://wiki.opensourceecology.org/wiki/Trenching_and_Conduit"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical site raceway assembly. Scope: Defines below-grade/ exterior conduit routing from service/source to building equipment, including trench relationship and entries. Boundary: excludes conductors/devices beyond what is needed to size/rout the raceway and non-electrical trenches.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Service Entrance page lists a cheatsheet for the build after the meter base and main breaker submodules are complete.",
+   "source": {
+    "title": "Service Entrance",
+    "url": "https://wiki.opensourceecology.org/wiki/Service_Entrance"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The 3 inch Schedule 80 meter riser is 46 inches, or a length such that the expander is 3 inches underground.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The 3 inch conduit clamp goes 14 inches below the meter base, at the same height as the other clamps.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "A fish tape is sent through the meter base to the pole end and left in the meter base enclosure, with duct tape on the other end so it doesn't get clogged.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The Ameren spec calls for 2-1/2 inch conduit, and Ameren will pull in 3/0-1/0-3/0 underground service cable.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "A 6 inch stub is glued to the last elbow at the pole. How high above ground should the conduit end at the pole?",
+  "What does this touch or connect to? For each neighbor, what has to line up?",
+  "What about this module is still undecided or untested?"
+ ],
+ "open_count": 4
+}

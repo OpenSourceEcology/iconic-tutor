@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-156",
+ "name": "Bathroom Vent Fans",
+ "wiki_page": "Bathroom Vent Fans",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Ventilation equipment assembly. Scope: Defines bathroom exhaust fan, duct/termination interface, power, mounting, and airflow path. Boundary: excludes whole-house HVAC equipment and bathroom finish beyond mounting/sealing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Two vent fan assemblies are prepped, each a 2x6 square block with a 3 inch hole in the center.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Bath vent 1 is a 3 inch hole 68.25 inches from the back wall, centered in a 2x6 lumber square.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The vent is attached from outside with 3 inch deck screws.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The vent is installed at the aperture stage, then a flexible vent coupler is put around it.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The module hole is oversized 1 inch for a half-inch tolerance.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "To connect tubing, use Nylog and 11/16 and 15/16 crowfeet at 90+ degrees so the pivot point distance is the same.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "The penetration list puts bath vent 1 at 68.25 inches from the back wall; the bath vent 2 procedure drills at 68.25 inches from the North wall framing. Which vent goes at 68.25 inches, or both?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which bath fan model and duct do we buy, and what airflow does it need?",
+  "Is this right? Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

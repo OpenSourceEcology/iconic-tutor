@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-094",
+ "name": "Power Center",
+ "wiki_page": "18 Power Center",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical power-center system. Scope: Defines the integrated metering, main-disconnect/breaker, transfer, subpanel/inverter-related power-center architecture as applicable. Boundary: excludes individual downstream loads and branch-device installation.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Build 5 lists Power Meter, Power Center and Transfer Switch among the submodules for exterior penetrations.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The DC disconnect box is mounted after beadboard, so the build order is blocking, apertures, preassembly, beadboard, then box mounting.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The main panel disconnects service to the house, while PV can still provide solar power even if the main panel is switched off or the grid goes down in the daytime.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Everything downstream of the transfer switch is protected, but shorts between the transfer switch or inverter and the mains are not.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Build 3 lists a Sungold 6kW inverter and Build 4 lists a TP6048. Which should new builds use?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "How many inches of water heater wire should be left sticking out through the transfer switch wall hole?",
+  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+ ],
+ "open_count": 10
+}

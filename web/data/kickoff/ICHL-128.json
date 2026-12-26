@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-128",
+ "name": "Tub Shower",
+ "wiki_page": "29 Tub/Shower",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Bathroom fixture assembly. Scope: Defines tub/shower unit geometry, mounting, enclosure/drain/water interface locations, and surrounding finish clearances. Boundary: excludes upstream water distribution and downstream DWV beyond connection points. Registry flag: Same canonical target also appears at ICHL-221. Confirm whether rough-plumbing and fixture-installation contexts need separate objects or only separate …",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The tub is 75-3/4 inch to the flange and 77-1/4 inch with the flange.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Do not use sealant with the drain shoe gasket; the way it is done is a gasket between the shoe and the tub, and only that is required.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "On the shower water supply, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Sealant used with the drain shoe gasket makes the gasket slide and slip out instead of compressing.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "A tub spacer sticks out 1/2 inch beyond the flange.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The tub is 30 inch to its edge and 31.5 inch to the flange.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "For a busted bottom gasket: keep the top gasket tight and put thread tape between the shoe and the strainer; this seals leaks from the top even if the shoe gasket leaks.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Setting manufactured bathroom fixtures and accessories (tub-shower, toilet, trim, hooks, dispensers, mirror) onto prepared rough-ins and blocking with screws and sealant.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

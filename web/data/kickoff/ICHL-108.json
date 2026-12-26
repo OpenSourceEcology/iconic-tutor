@@ -1,0 +1,64 @@
+{
+ "id": "ICHL-108",
+ "name": "City Water Tap",
+ "wiki_page": "City Water Tap",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Utility connection interface. Scope: Defines the physical tap/connection point between municipal water supply and the house service line. Boundary: excludes municipal main design and downstream house distribution.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Water Hookup page links a slide on the water tap to the main pipe.",
+   "source": {
+    "title": "20 Water Hookup",
+    "url": "https://wiki.opensourceecology.org/wiki/20_Water_Hookup"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "For PVC pipe the tap is made with a 4 inch service saddle.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A to-do says to verify the water location with Jeff, 40 inches deep, and reconcile the as-builts.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The dig time calculations list 1 hour to dig the water tap.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "The predicted dig time of 8 hours was derailed by unmapped crossing pipes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "The tap slide shows a 4 inch service saddle for PVC pipe. What saddle and tap size do we use for the house service line?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements."
+ ],
+ "open_count": 11
+}

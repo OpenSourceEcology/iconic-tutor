@@ -1,0 +1,206 @@
+{
+  "schema": "ose.kickoff-parts/1",
+  "note": "First parts for students, chosen by OSE in December 2026. A size is either published, with its source, or it is measured on the real part. Sizes OSE has not confirmed say so.",
+  "parts": [
+    {
+      "id": "box-1gang",
+      "name": "Electrical box, single",
+      "about": "The plastic box behind a switch or outlet. OSE's electrical library lists the Menards P005, a 1-gang, 20 cubic inch PVC old work box, SKU 3615104.",
+      "job": "OSE has a FreeCAD file for this box and wants its geometry to match the real one. Measure the box and make the part.",
+      "wiki_page": "SH4 Electrical Part Library",
+      "module": "ICHL-098",
+      "known": [
+        {
+          "text": "OSE's library lists this box as Menards model P005, SKU 3615104, 20 cubic inches, PVC, for old work.",
+          "source": {
+            "title": "SH4 Electrical Part Library",
+            "url": "https://wiki.opensourceecology.org/wiki/SH4_Electrical_Part_Library"
+          }
+        },
+        {
+          "text": "A similar box, the Carlon B120R, is 4 1/8 long, 2 15/16 wide and 3 5/8 deep overall, 20 cubic inches. Use it to catch a slip of the tape. It is a different product.",
+          "source": {
+            "title": "Carlon B120R submittal sheet",
+            "url": "https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Carlon-B120R-Submittal-Sheet.pdf"
+          }
+        }
+      ],
+      "label_volume": 20,
+      "measure": [
+        {
+          "id": "width",
+          "letter": "A",
+          "label": "Width of the box body",
+          "how": "Across the outside of the body, behind the ears."
+        },
+        {
+          "id": "height",
+          "letter": "B",
+          "label": "Height of the box body",
+          "how": "Up the outside of the body, behind the ears."
+        },
+        {
+          "id": "depth",
+          "letter": "C",
+          "label": "Depth, front face to back",
+          "how": "From the front face to the outside of the back."
+        },
+        {
+          "id": "wall",
+          "letter": "D",
+          "label": "Wall thickness",
+          "how": "Caliper jaws over a side wall at the open front."
+        },
+        {
+          "id": "face_height",
+          "letter": "E",
+          "label": "Tip of ear to tip of ear",
+          "how": "Top of the top ear to bottom of the bottom ear."
+        },
+        {
+          "id": "ear",
+          "letter": "F",
+          "label": "Ear thickness",
+          "how": "Front to back through one ear."
+        },
+        {
+          "id": "spacing",
+          "letter": "G",
+          "label": "Device screw spacing",
+          "how": "Center to center of the two holes that hold the switch."
+        },
+        {
+          "id": "hole",
+          "letter": "H",
+          "label": "Device screw hole diameter",
+          "how": "Inside jaws, or the largest drill bit that slides in."
+        },
+        {
+          "id": "boss_width",
+          "letter": "J",
+          "label": "Screw post width",
+          "how": "Across the plastic post around one screw hole."
+        },
+        {
+          "id": "boss_height",
+          "letter": "K",
+          "label": "Screw post height",
+          "how": "From the inside of the top wall down to the end of the post."
+        }
+      ],
+      "open": [
+        "Is the Menards P005 still the box OSE buys, or do new walls use a new work box?",
+        "Where are the cable openings, and what size are they?",
+        "How far do the flip-out wings reach when they are open?"
+      ]
+    },
+    {
+      "id": "elbow-2in",
+      "name": "2 inch PVC elbow",
+      "about": "A 90 degree drain elbow with a socket at each end.",
+      "job": "OSE already has a FreeCAD file for this one. Open it, compare it with the published sizes, and report what is off.",
+      "wiki_page": "PVC Pipe and Fittings Library",
+      "known": [
+        {
+          "text": "OSE's library already has a 2 inch elbow, File:2\"-elbow.fcstd, and one marked short and nonstandard.",
+          "source": {
+            "title": "PVC Pipe and Fittings Library",
+            "url": "https://wiki.opensourceecology.org/wiki/PVC_Pipe_and_Fittings_Library"
+          }
+        },
+        {
+          "text": "Charlotte Pipe part 300, 2 inch PVC: 2 5/16 from the center of the bend to the bottom of the socket.",
+          "source": {
+            "title": "Charlotte Pipe PVC DWV submittal package, page 34",
+            "url": "https://www.charlottepipe.com/uploads/documents/technical/SUB-PAC-PVC-DWV.pdf"
+          }
+        },
+        {
+          "text": "The 2 inch PVC socket is 2.390 across at the mouth, 2.370 across at the bottom and 0.750 deep, with a 0.156 wall.",
+          "source": {
+            "title": "Charlotte Pipe DWV catalog, page 10",
+            "url": "https://www.charlottepipe.com/uploads/documents/technical/Plastic_Pipe_Fittings_DC-DWV609.pdf"
+          }
+        }
+      ],
+      "download": {
+        "label": "Draft elbow (STEP)",
+        "url": "cad/starter/elbow-2in-draft.step",
+        "note": "Built from the published sizes. The inside diameter, the bend radius and the outside of the sockets are assumed, so check those three on a real elbow."
+      },
+      "measure": [
+        {
+          "id": "bore",
+          "label": "Inside diameter past the socket",
+          "how": "Inside jaws, below the ledge the pipe stops on."
+        },
+        {
+          "id": "hub_od",
+          "label": "Outside diameter of a socket",
+          "how": "Across the outside at the mouth."
+        },
+        {
+          "id": "overall",
+          "label": "Center of the bend to the mouth of the socket",
+          "how": "Lay the elbow flat with one mouth against a square. Measure to the far side of the other socket and take off half of the outside diameter. The published sizes add up to 3 1/16."
+        }
+      ],
+      "open": [
+        "Which elbow does OSE buy: the regular 1/4 bend, the short one or the long sweep?",
+        "Does OSE's 2 inch elbow file match these sizes?"
+      ]
+    },
+    {
+      "id": "drill-and-driver",
+      "name": "Drill and impact driver",
+      "about": "The two cordless tools used to build wall panels. A drawing of each one shows whether it fits between studs or in a corner.",
+      "job": "Measure the two tools OSE uses, so a designer can check that a screw can be reached.",
+      "wiki_page": "Master Part List",
+      "known": [
+        {
+          "text": "The DeWalt DCD777 drill is 7.52 inches front to back. OSE's own model is not confirmed.",
+          "source": {
+            "title": "DeWalt DCD777B",
+            "url": "https://www.dewalt.com/product/dcd777b"
+          }
+        }
+      ],
+      "measure": [
+        {
+          "id": "drill_length",
+          "label": "Drill: front to back",
+          "how": "Tip of the closed chuck to the back of the motor."
+        },
+        {
+          "id": "drill_height",
+          "label": "Drill: height with battery",
+          "how": "Top of the body to the bottom of the battery."
+        },
+        {
+          "id": "drill_edge",
+          "label": "Drill: center of the chuck to the top of the body",
+          "how": "This is how close to a corner it can drive."
+        },
+        {
+          "id": "driver_length",
+          "label": "Driver: front to back",
+          "how": "Tip of the bit holder to the back of the motor."
+        },
+        {
+          "id": "driver_height",
+          "label": "Driver: height with battery",
+          "how": "Top of the body to the bottom of the battery."
+        },
+        {
+          "id": "driver_edge",
+          "label": "Driver: center of the bit holder to the top of the body",
+          "how": "This is how close to a corner it can drive."
+        }
+      ],
+      "open": [
+        "Which DeWalt drill and driver does OSE use? Read the model number on the side.",
+        "Which battery is on them?"
+      ]
+    }
+  ]
+}

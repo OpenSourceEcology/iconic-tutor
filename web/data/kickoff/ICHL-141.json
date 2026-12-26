@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-141",
+ "name": "Plumbing System Test",
+ "wiki_page": "Plumbing System Test",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Validation process / record. Scope: Defines inspection/testing of drain-waste-vent and associated plumbing for leakage, flow, venting, and correct connections. Boundary: excludes domestic-water pressure testing and physical construction except corrective work.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The complete cap list is cleanout, tub 1 overflow, tub 1 drain, kitchen sink, bath 1 sink, washer, heater pan, and on floor 2 tub 2 drain, tub 2 overflow, toilet 2, sink 2 and stack vent.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Pipe strap and blocks support the pipes so no pipe is unsupported, and runs must be supported every 3 feet.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Disconnect the overflows from the 2 tubs and cap them, then close the cleanout with a 4 inch balloon (30 PSI for 4 inch, needs a bike pump or valve extender), or a 17 PSI test cap or regular cap.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "A vacuum test lets a common shop vac be used while avoiding water; a water column test may be problematic when water is not connected yet, in winter, or with tough inspectors (a 10 foot extension on top of the stack vent).",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For the vacuum test, the only big extra is a $10 pressure gauge.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "The 2 tub traps and the washer traps must be sucked out by closing off everything outside, upstream of the traps.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "A full vacuum is about 30 inches of mercury, which is 14.7 psi; 10 inches of mercury is about 5 psi.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
+  "The cheatsheet closes the cleanout with a 4 inch balloon at 30 PSI, or a 17 PSI test cap, or a regular cap. Which do you actually use there?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 11
+}

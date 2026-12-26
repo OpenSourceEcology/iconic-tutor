@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-074",
+ "name": "PV Array Modules",
+ "wiki_page": "15 PV",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "PV system / module collection. Scope: Defines the photovoltaic array as an organized set of PV modules and their array-level arrangement. Boundary: excludes individual module internals, inverter/battery equipment, and non-PV roof construction.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The 'balanced missing panel' layout has 27 panels in 3 strings (24A short circuit, 335V, 6210W); the slide asks whether to put the missing panel off the corner.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Panel spacing: a 17 inch walkway through the middle for servicing.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The Build 6 procedure prepares the PV combiner submodule, feeds the PV conduit and wire to the combiner and mounts it, then installs the transfer switch, subpanel, DC disconnect with ground fault protection, AC disconnect, and inverter, in that order.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "source": {
+    "title": "PV Array Design Guide",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "Design optimization: 12 degree angle stands, with 8.2 MWhr expected per year.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+   }
+  }
+ ],
+ "open": [
+  "One deck spaces panels 4 inches apart; a 27-panel layout in another uses 6 inches left to right and 9 north-south. If these are different builds, which spacing should new work follow?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "One layout leaves a panel missing and asks whether it should be off the corner. Is a missing panel standard, and where does it go?",
+  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?"
+ ],
+ "open_count": 6
+}

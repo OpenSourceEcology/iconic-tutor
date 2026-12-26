@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-061",
+ "name": "Sanding",
+ "wiki_page": "sanding",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Surface-preparation process. Scope: Defines abrasion/smoothing of designated surfaces to the condition required for finish. Boundary: excludes material removal that changes design geometry and the coating/finish application itself.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Sand after priming, not before.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Nail holes are plugged with spackle and larger holes with wood filler; one option is light, weak, fast drying, easily sandable and immediately paintable, but needs priming before paint.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Devices are installed before painting, so any mistakes are caught without taking panels off and repainting.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The cleanup list includes sanding walls and ceilings, and fine grit (200) sandpaper.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A pole sander works best for sanding.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Alcohol in BIN shellac loosens and releases latex from inside the system; the slide asks whether to run ammonia if it clogs.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "On drywall, use a drywall primer.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Surface preparation, filling, sanding, caulking, masking, painting, touch-up and cleanup: shared consumables and the same quality checks.",
+  "One slide says to sand after priming, not before, and a cleanup list includes sanding walls and ceilings. Is that cleanup sanding done after priming too?"
+ ],
+ "open_count": 10
+}

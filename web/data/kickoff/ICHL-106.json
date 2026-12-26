@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-106",
+ "name": "Water Hookup",
+ "wiki_page": "20 Water Hookup",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Domestic-water service interface. Scope: Defines the connection from external potable-water service to the house, including transition fittings/valves and entry location. Boundary: excludes upstream utility network and downstream branch distribution.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Water Hookup page links a slide on the water connection and how to make a water connection into a live water pipe.",
+   "source": {
+    "title": "20 Water Hookup",
+    "url": "https://wiki.opensourceecology.org/wiki/20_Water_Hookup"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "In meter setter installation, the connection is made by inserting the copper, screwing down 1.5 turns, and tightening the clamp screw.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Plan to dig the water trench and install the water pipe before the sewer, as it likely needs to go deeper and both are next to each other; you can't dig under the cleanout once it is installed.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A to-do says to verify the water location with Jeff, 40 inches deep, and reconcile the as-builts.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The dig plan lists renting a Terex TLB840R with a 16.4 foot dig, at $420 plus an 8% damage waiver.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "The predicted dig time of 8 hours was derailed by unmapped crossing pipes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "Verify on sewer and water that we can turn the water on ourselves at the pit, so the interior can be finished as needed.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "What are the steps to make a water connection into a live water pipe, and who has to be present?",
+  "Is this right? City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements.",
+  "The order of build for the 11 by 10 cabin connects to a 1 inch poly supply. Does that order and supply apply to the house?"
+ ],
+ "open_count": 10
+}

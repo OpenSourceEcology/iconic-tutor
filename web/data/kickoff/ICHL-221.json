@@ -1,0 +1,72 @@
+{
+ "id": "ICHL-221",
+ "name": "Tub-Shower",
+ "wiki_page": "29 Tub/Shower",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Bathroom fixture assembly / installation context. Scope: Defines final tub/shower fixture/enclosure installation and connections in the bathroom-finish phase. Boundary: excludes rough plumbing system beyond the fixture connections; same canonical target as ICHL-128. Registry flag: Same canonical target also appears at ICHL-128. Confirm whether rough-plumbing and fixture-installation contexts need separate objects or …",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Tub/Shower wiki page's build docs begin with install trim and water supply.",
+   "source": {
+    "title": "29 Tub/Shower",
+    "url": "https://wiki.opensourceecology.org/wiki/29_Tub/Shower"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Frame for the tub flange; the tub is 75-¾ inches to the flange, 77-¼ inches with the flange.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Add 2x blocking for flush mount boxes and for features such as mirror mounting or any other device that needs wall mount structure.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Drill 1-3/4 inch, then remove the faucet, send the eccentrics through the tub, and mount the escutcheons.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "On the shower water supply, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "The top gasket works with no leaks when the tub is full; verify by leaving the tub full overnight.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Are the tub-shower rough plumbing and the final tub-shower install one module, or two?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?"
+ ],
+ "open_count": 8
+}

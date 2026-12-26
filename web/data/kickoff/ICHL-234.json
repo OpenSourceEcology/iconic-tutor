@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-234",
+ "name": "Range Hood",
+ "wiki_page": "Range Hood",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Kitchen ventilation appliance. Scope: Defines range-hood envelope, mounting, duct/discharge or recirculation interface, power, and relationship to cooktop/cabinet. Boundary: excludes general HVAC system and cabinetry beyond mounting/interface requirements.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "One install slide says to install a 4.25 inch hole for 4 inch.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Slide the vent back over the wire using the rear knockout, and use a button connector for ease of connection; the wire is 14/2.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The minimum duct size for a range hood is 4 inches, ideal for hoods 400 CFM and under; at 600 CFM the minimum duct size is 6 inches.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "A range hood BOM slide lists 450 cfm, and its calculation says 250 CFM is needed for 15 air exchanges per hour in a 1000 cf kitchen.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Vinyl goes above the top of the hood to drain water, and the bottom flange of the hood is above the vinyl so there is no infiltration around the hood.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Another slide gives a 6 inch hole, just to the right of a stud, at 80 inches high to center.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  }
+ ],
+ "open": [
+  "One install slide cuts a 4.25 inch hole for 4 inch, and another gives a 6 inch hole. Which should new builds use, or do the two go with different duct sizes?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "One BOM lists a 450 cfm hood, which is over the 400 CFM a 4 inch duct suits. Do we keep a 4 inch duct?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions."
+ ],
+ "open_count": 10
+}

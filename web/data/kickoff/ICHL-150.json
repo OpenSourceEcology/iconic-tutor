@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-150",
+ "name": "PV Mounting",
+ "wiki_page": "PV Mounting",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "PV mechanical mounting system. Scope: Defines brackets/rails/fasteners and attachment geometry securing PV modules to the supporting roof/structure. Boundary: excludes PV electrical wiring and module internals.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The crash course build instructions take 25 feet of treated 2x6, cut a slot for the front PV mounts, and cut it into 54 segments of 5.5 inches.",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The Build 3 notes give 39.5 inches outer distance between mounts, to be verified exactly with a test and single screw mount.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Front mounts take 2.5 inch deck screws, 2 per mount; back mounts take 3 inch deck screws, 1 per mount.",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "A string line locates the PV panel back for the whole row; then the support block comes out and the other rear support is mounted using the string line as guide.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "source": {
+    "title": "PV Array Design Guide",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The SEH 4 build doc's PV screw schedule is 800 lb uplift, 400 lb shear.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "SEH 4 cut LP Smartside pieces, Build 3 used slit 2x4 that needs no front tie, and the crash course procedure cuts slotted treated 2x6 and 2x4. Which mount should new builds use?",
+  "The crash course procedure puts one 2 inch screw through the frame into each front and back mount, and the SEH 4 build doc says 8 screws through each panel. Which should new builds use?",
+  "The SEH 4 screw schedule is 800 lb uplift, and the Hangar and RLF cheatsheet designs for up to 1000 lb uplift per panel. Which should new houses use, or does each fit its own building?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 7
+}

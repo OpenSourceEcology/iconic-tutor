@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-183",
+ "name": "Stained Trim",
+ "wiki_page": "Stained Trim",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Wood/trim finish system. Scope: Defines staining/sealing of designated trim pieces and the visual/coverage boundary. Boundary: excludes painted trim, trim geometry/fabrication, and unrelated wood surfaces.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "In one materials list, exterior trim (a 1x2x8 red cedar board for the garage door gap closure) is finished with Australian Timber Oil, Jarrah Brown.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Oak bottom vertical trim is mitered at the corners and attached with trim screws or deck screws, predrilling and countersinking.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Sand 1 face and 2 edges of each board with a 120 grit disk on a palm sander so the surface is smooth and even.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Install piece 2 before piece 1 for tolerancing, so that 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The tub trim BOM is four red oak 1x3x8 and four red oak 1x3x6 boards, with Minwax special walnut stain.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A laser is used to align the tops of cabinets.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Once the third coat is dry, dark spots of stain that did not get absorbed appear; spread Wax and Feed on a rag over the stained sides, then with the wax still wet gently run very fine sandpaper (1000 grit or so) over the stain.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "Which stained pieces count as this module: only the tub oak trim, or also exterior trim like the garage door gap closure?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Finish carpentry: cut-to-fit trim and cabinet, countertop and shelf assemblies fastened with finish nails and screws.",
+  "The tub oak trim gets three brushed coats of stain and a wax and fine-sand finish. Do other stained trim pieces get the same schedule?"
+ ],
+ "open_count": 10
+}

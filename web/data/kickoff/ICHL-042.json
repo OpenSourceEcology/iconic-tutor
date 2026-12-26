@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-042",
+ "name": "Iconic Build Technique",
+ "wiki_page": "Iconic Build Technique",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "Integrated tool pedagogy teaches tool use within the complete context of a build.",
+   "source": {
+    "title": "Integrated Tool Pedagogy",
+    "url": "https://wiki.opensourceecology.org/wiki/Integrated_Tool_Pedagogy"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Technique / design-for-build knowledge. Scope: Defines reusable OSE construction techniques and execution principles intended to make the house fast, teachable, and modular. Boundary: excludes individual module geometry unless needed to explain the technique.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "If a build design is difficult to build with known tools, one can consider a redesign that is easier to build.",
+   "source": {
+    "title": "Tool Literacy 101",
+    "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "If one is doing several workflows in one day, it may be more effective to bring a general function tool than too many specific tools, simply because of tool logistics.",
+   "source": {
+    "title": "Tool Literacy 101",
+    "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Do not be deceived by simple looking tasks: even the most simple tasks can be done much more efficiently, or even avoided, by careful consideration of procedure.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Stock and cutting",
+   "text": "For repeated identical cuts with the cordless circular saw, clamp a stop block at the required measurement, measure only once, and cut each workpiece against the stop.",
+   "source": {
+    "title": "Tool Literacy 101",
+    "url": "https://wiki.opensourceecology.org/wiki/Tool_Literacy_101"
+   }
+  },
+  {
+   "label": "What it is",
+   "text": "Wood is never straight and things never align perfectly; Alignment Leverage is about how to align things, many of which do not want to move, by applying leverage strategically.",
+   "source": {
+    "title": "Alignment Leverage",
+    "url": "https://wiki.opensourceecology.org/wiki/Alignment_Leverage"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The golden pentad: before beginning any work, ask whether you can facilitate progress in this order of priority or ease: redesign or design something out, get a better tool, create a jig, mechanize it, or automate it.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Alignment Leverage says to apply leverage strategically to things that do not want to move. Can you walk through one example of how you do it?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "What gets fastened to what, with which fastener, how many, and in what pattern?"
+ ],
+ "open_count": 18
+}

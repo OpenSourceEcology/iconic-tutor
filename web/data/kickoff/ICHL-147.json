@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-147",
+ "name": "PV Combiner",
+ "wiki_page": "Iconic PV Combiner",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "The done state: combiner with ground terminated, MC4 connectors attached, LFMC attached, mounted to the 2x4 and ready to attach to the runners.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "PV electrical combining equipment. Scope: Defines combiner enclosure, string inputs, overcurrent/protection components as applicable, output, mounting, and access. Boundary: excludes PV module string geometry and inverter internals.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The combiner build cheatsheet starts by cutting and staining a 9x9 plate from treated 1x10, then screwing the combiner down with 1 inch deck screws.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A 3 foot span between PV runners gives 2 feet of adjustment in each direction.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The ground wire from the panels runs into a Wago 221 connector.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The Build 6 procedure prepares the PV combiner submodule, feeds the PV conduit and wire to the combiner and mounts it, then installs the transfer switch, subpanel, DC disconnect with ground fault protection, AC disconnect, and inverter, in that order.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Standard combiners go to 250V or 600V depending on the breaker rating; fuses and lightning protection are not the limiter.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Two Build 6 combiner procedures differ: one cuts the 9x9 mount plate from treated 1x10, the other uses 3/4 inch treated plywood. Which should new builds use?",
+  "One Build 6 procedure mounts the combiner on a 40 inch 2x4, the other on a 12 inch treated 2x4 screwed to the panel's 2x6 leg. Which should new builds follow?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "The sources list combiner boxes taking 125, 250 or 600 volts, set by the breaker rating. Which combiner and breaker do we buy?"
+ ],
+ "open_count": 7
+}

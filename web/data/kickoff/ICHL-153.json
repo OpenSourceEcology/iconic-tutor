@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-153",
+ "name": "Heat Pump Mounts",
+ "wiki_page": "Heat Pump Mounts",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "HVAC support component. Scope: Defines brackets/pads/support geometry carrying heat-pump equipment and transferring loads to the building/site. Boundary: excludes the heat-pump unit internals and electrical/refrigerant connections.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Heat pump mount: hang the cross bar, then hang the arms.",
+   "source": {
+    "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+    "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The arms adjust in width, but the distance to each side is blank on the slide.",
+   "source": {
+    "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+    "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "On the SH2 Heat Pump slide, 2 inch by 3/8 or 5/16 bolts are named the right thing for the mount.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The outdoor unit may sit higher or lower than the indoor unit.",
+   "source": {
+    "title": "Heat Pump Installation",
+    "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "To connect tubing, use Nylog and 11/16 and 15/16 crowfeet at 90+ degrees so the pivot point distance is the same.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Make sure the wall mount can handle 4 times the weight.",
+   "source": {
+    "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+    "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "The mount arms adjust in width, but the slide leaves the number blank. How many inches do they adjust to each side?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

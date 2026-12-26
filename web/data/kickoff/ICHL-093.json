@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-093",
+ "name": "Main Breaker Panel Submodule",
+ "wiki_page": "Main Breaker Panel Submodule",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical service submodule. Scope: Defines the main service disconnect/breaker equipment, mounting, ratings, and connections within the power-center architecture. Boundary: excludes branch circuit protection downstream and upstream utility equipment.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Main Breaker Panel page links the main build instructions slide.",
+   "source": {
+    "title": "Main Breaker Panel Submodule",
+    "url": "https://wiki.opensourceecology.org/wiki/Main_Breaker_Panel_Submodule"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Main Breaker Panel build instructions install the feed with 70 inches of 4/0-4/0-2/0 wire.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "While preparing the main panel box, one instruction uses 7.5 feet of 6 ga ground and sends the pigtail out the bottom.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Mount the main panel before the meter base, through the hole; then mount the meter base, slipping the fitting into it.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Ground and neutral are bonded only at the main panel.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "The panel build instructions use 70 inches of 4/0 feed and 34 inches of 2/2/4; the vBOM build order preassembles with 56 inches of 4/0 and 28 inches of 2/2/4. Which lengths should new builds cut?",
+  "Build 3 lists a 60A feed to the water heater, while a Build 5 note says the installation manual calls for 6/2 wire and a 70A breaker. Which should new builds use?",
+  "The main panel ground wire is 7.5 feet in one instruction, 6 feet 6 inches in another, and a 5 foot roll in the vBOM build order. What length do we cut?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which main breaker panel do we install: make, model and amp rating?",
+  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+ ],
+ "open_count": 9
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-026",
+ "name": "Garage Framing",
+ "wiki_page": "Garage Framing",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the garage, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Garage Framing page says the garage sheathing pattern must be selected for optimized material use.",
+   "source": {
+    "title": "Garage Framing",
+    "url": "https://wiki.opensourceecology.org/wiki/Garage_Framing"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "One railing slide gives 2x8 for the right side top plate and 2x6 for the front and back top plates.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On Garage Build 3, the railing assembly with sides is 228 inches (19 feet).",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Nail off triple on the garage door, 12 feet up, every 3 inches in a double row.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Garage railing: build the 3 posts first, then fit in the blocking for the OSB.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  }
+ ],
+ "open": [
+  "One railing slide says a 2x8 top plate on the right side and 2x6 on front and back; another says the top plate is a 2x8 that goes over the front and back walls. Do these agree, and if not, which should new builds follow?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What are the stud size, stud spacing and header size for the main garage wall framing?",
+  "In what order do the garage walls and the railing go up, and what must be done before the sheathing goes on?",
+  "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 8
+}

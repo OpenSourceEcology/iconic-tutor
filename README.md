@@ -23,6 +23,10 @@ See [attribution and source records](NOTICE.md) and [AGPL-3.0](LICENSE).
 
 [Mark up a drawing](https://opensourceecology.github.io/iconic-tutor/markup.html) puts dimensions and labels on one wall panel and keeps them as [rules about its pieces](docs/drawing-rules.md), so they carry to every other panel.
 
+## Add to the wiki with a chatbot
+
+`web/kickoff.html` gives a newcomer a prompt for any chatbot, then checks the draft it writes and makes wiki text. It starts with three parts: an electrical box, a 2 inch elbow, and the drill and driver. See [docs/kickoff.md](docs/kickoff.md).
+
 ## Document a part
 
 Open [the parts tutor](http://127.0.0.1:8766/parts.html) in a running Studio or visit `/parts.html` on an invited workshop. Choose an MPL category, part name and using module. The workshop shares part IDs and category sequence numbers across contributors. Each contributor can resume their own project, save evidence for the eleven schemas, and download a wiki draft. The static walkthrough keeps field notes in the current browser. Choose **Bring my notes into the workshop** to sign in, compare notes with the part record and save a selection. Existing notes can be kept, appended to or replaced.

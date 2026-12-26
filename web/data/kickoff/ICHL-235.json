@@ -1,0 +1,72 @@
+{
+ "id": "ICHL-235",
+ "name": "Appliance Connections",
+ "wiki_page": "Appliance Connections",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Cross-appliance interface / connection set. Scope: Defines standardized utility and mounting connection requirements shared by appliances. Boundary: excludes the internal appliance design and upstream utility-system design beyond each connection point.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Appliance Connections page links a Build 8 slide on appliance connections at the cabinet phase.",
+   "source": {
+    "title": "Appliance Connections",
+    "url": "https://wiki.opensourceecology.org/wiki/Appliance_Connections"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Hardwiring can be done with plastic boxes if NM cable is used; this is rare, as hardwiring is often in metallic cable, which needs a metal box for ground.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The backs of 2 cabinets are cut out, the sink cabinet is notched for the drain, the dishwasher drain is notched, and holes are made for dishwasher, oven and induction stove power, the cooktop vent fan, and the water source to the on-demand.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "A QC item asks whether the conductors in a multiwire circuit are wired to separate phases.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "In a Build 7 test note, 2 orange lights is the proper result; a red light is incorrect and has no code, which happens with accidental wiring at 240.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which connections are common to all appliances: valve type, outlet type, hole sizes?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 9
+}

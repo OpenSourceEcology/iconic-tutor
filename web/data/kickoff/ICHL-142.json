@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-142",
+ "name": "Inverter",
+ "wiki_page": "Iconic CAD Inverter",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "PV power-conversion equipment. Scope: Defines inverter equipment, mounting, electrical ratings, DC/AC terminals, clearance, and system interfaces. Boundary: excludes PV module mounting, utility service equipment, and battery internals.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "A linked slide notes that the wiring has major terminals on the bottom.",
+   "source": {
+    "title": "Iconic CAD Inverter",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Inverter"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "To prepare the inverter module, take off the cover and drill out 3 LFNC holes: DC power, AC power and power out.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The conduit cut length for the output to the transfer switch is given as 4.5 inches, with a blank for the actual length.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The inverter is mounted with 4 deck screws.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "After mounting, AC out is connected to the inverter right away; PV and AC in are connected once the DC and AC disconnects are mounted.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The BluePower TP6048 inverter voltage limit is 450V, with 120-430 recommended.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Build 3 names a Sungold 6kW inverter, Build 6 a Bluepower TP6048, and the Hangar and RLF cheatsheets a PowMR. Which should new house builds use, and does the PowMR stand for the hangar?",
+  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "Setting 5 puts loads before battery charging. Is a battery ever connected to this inverter, and where does it go?"
+ ],
+ "open_count": 7
+}

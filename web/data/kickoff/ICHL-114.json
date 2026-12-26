@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-114",
+ "name": "Tub Shower Water Supply",
+ "wiki_page": "Tub Shower Water Supply",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Fixture water-supply rough-in. Scope: Defines hot/cold supply branch(es), stub-outs, valves/supports, and endpoint geometry serving the tub shower. Boundary: excludes the fixture body/trim, drain system, and upstream distribution trunk.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The page's build docs link an SH4 supply slide labelled 'use sharkbites'.",
+   "source": {
+    "title": "Tub Shower Water Supply",
+    "url": "https://wiki.opensourceecology.org/wiki/Tub_Shower_Water_Supply"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "The first floor tub supply used drop ears and the second floor used Sharkbites, with more tolerance; the page asks whether the Sharkbite route should be preferred.",
+   "source": {
+    "title": "Tub Shower Water Supply",
+    "url": "https://wiki.opensourceecology.org/wiki/Tub_Shower_Water_Supply"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Shower trim 1 uses 2 drop ears.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "80 inches from the tub bottom to the shower head locates the drop ears.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "A wood block is attached to the tub framing.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "In the tankless heater notes, PEX can't be within 18 inches of the heater: IRC is silent on PEX to heaters, UPC doesn't allow it and needs the 18 inches.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "A module that provides water to the outside hose, kitchen and bathroom is required to use Sharkbite quick connect for rapid assembly and PEX tubing for flexibility.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  }
+ ],
+ "open": [
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test.",
+  "The first floor tub used drop ears and the second floor used Sharkbites, which gave more tolerance. Should new builds use Sharkbites?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+ ],
+ "open_count": 7
+}

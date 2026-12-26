@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-104",
+ "name": "Main Panel Through Tube",
+ "wiki_page": "Main Panel Through-Tube",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical routing / penetration detail. Scope: Defines the protected routing path through the main-panel support/tube geometry and its cable/conduit interfaces. Boundary: excludes panel internals and unrelated wall penetrations.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The page's work doc link calls it the critical conduit for entry, around which the transfer switch and main breaker panel are hung.",
+   "source": {
+    "title": "Main Panel Through-Tube",
+    "url": "https://wiki.opensourceecology.org/wiki/Main_Panel_Through-Tube"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The tube is 6.75 inches: 5.5 inch lumber plus 1/2 inch OSB and 0.75 inch siding.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "One step drills a 2.75 inch hole through the vinyl siding from the outside.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The preassembly is screwed to the framing so the PVC tube is flush with the siding, centered.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Oversize this hole by 1 inch over the fitting flange to allow easy tolerancing for the interior beadboard.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Ground and neutral are bonded only at the main panel.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Three slides give the hole through the vinyl as 2.75 inches, 2 inches and 2.5 inches. Which do we drill?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code.",
+  "The main hole preview marks 14 inches, says SH4 did 15 and missed, and says the current blueprint is more like 13. Which is final?",
+  "The steps mount the tube flush with the vinyl siding; a note says the actual build fitted outside the vinyl, not inside. Which way should we document?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

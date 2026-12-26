@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-217",
+ "name": "Receptacle Installation",
+ "wiki_page": "Receptacle Installation",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical finish installation. Scope: Defines installation/termination of receptacle devices into prepared boxes and verification of mounting/orientation. Boundary: excludes concealed branch wiring and the electrical box rough-in.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "Outlets with 2 ground levers would save 2 hours and about $35 for 70 of them.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Internal clamps are hard to feed through, so use NM connectors and drill the old work boxes.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Two 12/2 wires fit in a half inch plastic adapter.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "For exterior GFCI boxes, butyl tape is a waterproof addition to vinyl; leave the bottom knockout loose so water can drain and drill weepholes in the bottom plug. The only way to do it right is a threaded nipple through the wall, and this cannot be fixed if it is not set up at the rough-in stage.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "What is the order for installing a receptacle: the termination steps, how it is oriented, and what is tested before the cover goes on?",
+  "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps."
+ ],
+ "open_count": 10
+}

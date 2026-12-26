@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-068",
+ "name": "Truss",
+ "wiki_page": "Truss",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "A truss is a 7/16 inch OSB web with a 2x4 chord on top and bottom, on one side of the web.",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural assembly. Scope: Defines a generic truss as a load-bearing triangulated roof/long-span framing assembly and its member/connective geometry. Boundary: excludes roof covering, ceiling finish, gutters, and project-specific long-span truss variants.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Truss page links Truss Design as the page for low cost, engineered trusses.",
+   "source": {
+    "title": "Truss",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "I-joists are used in the Hangar, the Rapid Learning Facility and Seed Eco-Home 6, and tapered ones came in with Seed Eco-Home 7.",
+   "source": {
+    "title": "11 Roof",
+    "url": "https://wiki.opensourceecology.org/wiki/11_Roof"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The 2x4 chords are attached on edge to the OSB, not flat.",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A 16 inch truss height is convenient because it gets three 8 foot strips from a standard sheet of OSB.",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The OSB is nailed to the chords at 6 inch spacing with ring shank nails at least 2-3/8 inches long.",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://docs.google.com/presentation/d/1R5i2-fpq_DN9FBt2sT5MbTjKKDmlDy2KOUY7hAvI-cs"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Lay the 16 foot and 8 foot 2x4s in the jig, to the mark on one side, with extra sticking out both sides as a lifting handle on each end; with 8 foot pieces there is no handle.",
+   "source": {
+    "title": "Detailed 24' Truss Production Instructions",
+    "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+   }
+  }
+ ],
+ "open": [
+  "The Truss Design calculations use a 1/2 inch OSB web, while the truss schema and the production instructions use 7/16 inch. Which should new trusses use?",
+  "Truss Design says a 24 inch scab with 17 nails per side is the minimum to recover tensile strength in a butt-joined 2x4; the production instructions nail 8 per side on a 2 foot scab and 16 per side on a 4 foot scab. Which nailing do we use?",
+  "The design guide calls for one half inch long staple per 4 square inches of OSB scab; the production instructions say 25 one inch staples per side of break. Which is the rule?",
+  "One line says the scab is 12 inches wide at 8 feet or less from the end; a note says 6 inches if at 8 feet from the edge. Which width applies at exactly 8 feet?",
+  "One line in Truss Design says a single truss at a 20 foot span works with an 8 foot reinforcement; a later line says a 24 foot truss at a 20 foot span needs 16 feet. Which reinforcement length should new trusses use?",
+  "Truss Design uses 425 psi tension for SPF #2 lumber, but its Day 2 notes say 500 psi seems right. Which value should the design check use?"
+ ],
+ "open_count": 10
+}

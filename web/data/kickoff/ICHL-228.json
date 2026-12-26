@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-228",
+ "name": "Water Heater",
+ "wiki_page": "Water Heater",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Water-heating equipment. Scope: Defines water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page links a slide on the water heater strategy.",
+   "source": {
+    "title": "Water Heater",
+    "url": "https://wiki.opensourceecology.org/wiki/Water_Heater"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The center of the heater is 49 inches from the wall.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Hardwiring can be done with plastic boxes if NM cable is used; this is rare, as hardwiring is often in metallic cable, which needs a metal box for ground.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The Seed Eco-Home can be powered completely by solar energy, if the user chooses, using an 8 gallon minitank heater.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The suggested mode for low hot water demand is to turn off the water heater at the heater or at the breaker.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "On the Marey the cold inlet is on the right, which in this build takes hot water.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page links a 2023 vBOM.",
+   "source": {
+    "title": "Water Heater",
+    "url": "https://wiki.opensourceecology.org/wiki/Water_Heater"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
+  "Is the 2024 vBOM the current one, and is the 2023 one outdated?",
+  "A slide puts the center of the heater 49 inches from the wall. Which heater is that, and from which wall?"
+ ],
+ "open_count": 11
+}

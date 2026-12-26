@@ -1,0 +1,72 @@
+{
+ "id": "ICHL-048",
+ "name": "Cabinet Hinges",
+ "wiki_page": "cabinet hinges",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Hardware / part family. Scope: Defines cabinet hinge hardware and the mounting/adjustment interface between cabinet box and door. Boundary: excludes cabinet-box geometry beyond hinge mounting and non-cabinet door hardware.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "2x height is 5.5 inches standard, with a range of 1.5 to 11.25 inches.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "Stock and cutting",
+   "text": "On the sheet icon slide, thickness is listed as 1/4, 7/16, 1/2, 3/4, 1, 1.5 and 2 inches, and platform size compiles to the best pattern for materials usage, based on the 4x8 foot sheet standard.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "One page on site",
+   "text": "An annotated template slide calls for a template diagram with numbers corresponding to the build steps, and icons or pictures of the tools used.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "Icon",
+   "text": "The protocol's howto says to create an SVG icon for parts, with text overlay for the parameters using standard formatting.",
+   "source": {
+    "title": "Iconic Part Icon Protocol",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Part_Icon_Protocol"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "In the part list, hinges are listed under cabinet hardware, with knobs, pulls, slides, catches and shelf pins.",
+   "source": {
+    "title": "Master Part List",
+    "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "The part list's door hardware line also lists hinges.",
+   "source": {
+    "title": "Master Part List",
+    "url": "https://wiki.opensourceecology.org/wiki/Master_Part_List"
+   }
+  }
+ ],
+ "open": [
+  "Hinges are listed under both cabinet hardware and door hardware. Do cabinet hinges get their own entry, or share one hinge entry with door hinges?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Walk through building one, in order. What has to be finished before you can start?"
+ ],
+ "open_count": 13
+}

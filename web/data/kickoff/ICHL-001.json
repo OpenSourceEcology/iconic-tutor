@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-001",
+ "name": "Site Plan",
+ "wiki_page": "Iconic Site Plan",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "Iconic CAD includes fully automated site plan design; the inputs are lot or land dimensions and a floor plan extracted from the framing designer.",
+   "source": {
+    "title": "Iconic Site Plan",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Plan / reference artifact. Scope: Defines house placement, footprint, orientation, major access and utility connection reference points on the site. Includes landscape trees and plantings, hardscape, waterscape if any. Boundary: excludes detailed grading, trench, landscape, foundation, or building-component geometry.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The site plan part library covers floor plan, trees, driveway, sewer, water, power and internet lines.",
+   "source": {
+    "title": "Iconic Site Plan",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Site_Plan"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On one site plan the meter base is 20 feet from the NE corner of the house, between the garage and the house proper.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The bell end goes over the spigot; spigots never go inside the pipe.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Site plans are made with OSE's Site Plan Inkscape Icons template and overlaid on a digital image of the site, or a survey, to get property boundaries at proper scale.",
+   "source": {
+    "title": "Site Plan",
+    "url": "https://wiki.opensourceecology.org/wiki/Site_Plan"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Use a plane or rotary laser, not a transit, which requires 2 people; set the laser down at the house corner as reference on a solid block.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which items does the building department actually require on a site plan for one of our houses?",
+  "The Site Plan page says to draw site plans in Inkscape from our icon template, and the Iconic page says site plan design is fully automated. Which should a newcomer follow now?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What about this module is still undecided or untested?"
+ ],
+ "open_count": 6
+}

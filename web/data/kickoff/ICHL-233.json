@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-233",
+ "name": "Refrigerator",
+ "wiki_page": "Refrigerator",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Kitchen appliance. Scope: Defines refrigerator envelope, alcove clearances, door swing, power, optional water connection, ventilation, and service access. Boundary: excludes cabinetry beyond surrounding clearances and upstream utilities.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Build 3 circuit list gives the refrigerator 15A.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "For the fridge shelves, measure so the first shelf is at 72.25 inches, to fit 6 foot fridges.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Hardwiring can be done with plastic boxes if NM cable is used; this is rare, as hardwiring is often in metallic cable, which needs a metal box for ground.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The Refrigerator page names a Criterion 18.3 cu ft top-freezer refrigerator from Menards as Option Best.",
+   "source": {
+    "title": "Refrigerator",
+    "url": "https://wiki.opensourceecology.org/wiki/Refrigerator"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "A tight fit of the counter to the refrigerator wall is obtained by making the wall movable, with a mount flange that can be attached to the back wall as needed.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A full-size fridge is 66 to 72 inches high.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Shelves are set to fit 6 foot fridges. What width, depth and side clearance does the fridge alcove need?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 9
+}

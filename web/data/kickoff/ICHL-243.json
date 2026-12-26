@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-243",
+ "name": "Interior Sheathing",
+ "wiki_page": "Interior Sheathing",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Interior structural/finish substrate layer. Scope: Defines interior sheathing panel coverage, joints, fastening, and opening boundaries where used. Boundary: excludes stud framing, drywall/beadboard finish layers, and exterior sheathing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Beadboard is nailed only on trim, never on beadboard ends or at corners where wires run behind it.",
+   "source": {
+    "title": "SEH 4 Electrical Build",
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Wiring and other conduits need to go in before sheathing but after penetrations; access cannot be closed up before all wire runs and conduit are in.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The drywall slide lists wall heights: 8 feet standard for the Seed Eco-Home Construction Set, 9 feet for SH4 and the Rapid Learning Facility, 10 feet for SH6, 14 feet for the Hangar.",
+   "source": {
+    "title": "Iconic Drywall",
+    "url": "https://docs.google.com/presentation/d/1dHX07n1HgQmQxDaMmmC6UajJlhtN41suKC2w2OvnkiI"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "With drywall and other sheathing, the method evolves to a standard finish of the interior sheathing, with a U-shaped utility channel that goes on as a last step and is removable with trim screws.",
+   "source": {
+    "title": "Utility Channel",
+    "url": "https://wiki.opensourceecology.org/wiki/Utility_Channel"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "In the garage beadboard walls procedure, rapid fire nailing uses a cordless 2 inch finish nailer in bump mode.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Stock and cutting",
+   "text": "With 10' sheets, blocking can be avoided in 9 and 10 foot walls.",
+   "source": {
+    "title": "31 Drywall + Utility Channel",
+    "url": "https://wiki.opensourceecology.org/wiki/31_Drywall_+_Utility_Channel"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Blocking needs specific mount locations before sheathing.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which interior walls get sheathing under the beadboard or drywall, and is it OSB?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Sheet goods hung on interior framing (drywall, beadboard, firewall board) with the screwed utility-channel closure and drywall trim.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 11
+}

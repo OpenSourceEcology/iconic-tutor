@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-226",
+ "name": "Washer",
+ "wiki_page": "Washer",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Appliance. Scope: Defines clothes-washer envelope, placement, leveling, water/drain/power interfaces, service clearances, and restraint if needed. Boundary: excludes rough utility-system design and appliance internal mechanisms.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A Build 7 note says the dishwasher and washer are on 12/2/2.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A Build 4 note under Washer says the trailing edge is inset 1.25 inches from the module edge.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Hardwiring can be done with plastic boxes if NM cable is used; this is rare, as hardwiring is often in metallic cable, which needs a metal box for ground.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Move the washer forward far enough that the first shelf does not hide its dials.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "The washer outlet uses a GFCI even though codes don't require it for a washer; a GFCI is used if the outlet serves the washer area, not just the washer.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "The standpipe runs from the trap to a washer box in the washer closet framing, and the washer box has Sharkbites ready for interconnection.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What washer do we plan for, and what are its width, depth and height with hoses?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 9
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-135",
+ "name": "Framed Floor Shower Drain Assembly",
+ "wiki_page": "Framed Floor Shower Drain Assembly",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the framed floor shower. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The first floor tub drain page says the drain goes into concrete unless the floor is framed, and that in concrete a framed cutout must be made.",
+   "source": {
+    "title": "First Floor Bath Tub Drain",
+    "url": "https://wiki.opensourceecology.org/wiki/First_Floor_Bath_Tub_Drain"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The floor 2 shower slide is marked reference only, not as built, and not for future builds.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On the tub overflow and supply lines slide, the overflow is 13.5 inches up.",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The drain washer goes on top of the tub and the overflow gasket goes outside the tub.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Floor 2 shower instructions: drill a 4 inch hole through the floor for the PVC elbow, PVC glue all with the elbow going straight down, insert 2 slip joints, attach to the tub.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The linked design was modified slightly; the goal is to use solid fittings, as code requires solid PVC when the drain is concealed.",
+   "source": {
+    "title": "Second Floor Bath Tub Drain",
+    "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "The slides give the overflow as 13.5 inches up, about 15.5 inches above the floor, and 19. Which is right, or are they measured from different points?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
+  "The floor 2 shower drain slide is marked reference only, not as built, and not for future builds. What drain do we build now instead?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 8
+}

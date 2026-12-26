@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-058",
+ "name": "Build Rate Specifications",
+ "wiki_page": "build rate specifications",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Performance requirement / metric set. Scope: Defines target production rates or time-per-task expectations used to plan and validate build workflows. Boundary: excludes quality criteria, geometry, and crew policy except where they affect measured rate.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "One slide sets as requirements 1 minute to install a module from next to the wall and 2 minutes to carry it from the trailer.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The same slide gives a 5 minute build for a simple module and 5.75 hours for all interior modules.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A later slide, headed Module Build Rate Achievement, sets as requirements 3 minutes to install next to the wall and 4.5 minutes including carry from the trailer.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The later slide gives a 5 minute simple module build and 3 hours for all interior modules, 8 minutes for a build with electrical, 11 minutes for a build with plumbing and 15 minutes for a build with water.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The earlier slide gives 8 minutes for a build with electrical including cutting and stripping (120 minutes), +5 minutes for a build with plumbing (x9, 90 minutes) and 15 minutes for a build with water (x4, 60 minutes).",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Maybe 20 seconds per cavity plus half a minute per cut and feature, so about 1.5 minutes for a typical cavity and 1.5 to 6 minutes for complex ones; 2 minutes may be right on average.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Total predicted dig time was 8 hours if no pipes were in the way; it was derailed by unmapped crossing pipes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "An earlier slide sets 1 minute to install a module and 5.75 hours to build all interior modules; the later Module Build Rate Achievement slide says 3 minutes and 3 hours. Which should new plans use?",
+  "In a sentence or two, what is this module and what job does it do in the building?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?"
+ ],
+ "open_count": 22
+}

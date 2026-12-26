@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-065",
+ "name": "Design Rationale",
+ "wiki_page": "design rationale",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "A strategy item for the library is to define interfaces for all modules in build-sequence order, and also provide a design rationale so the interface design becomes generative, extending the prescription to edge cases.",
+   "source": {
+    "title": "Iconic CAD Housing Library",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Design rationale / decision knowledge. Scope: Captures why a design or construction choice exists, including tradeoffs and constraints. Boundary: excludes the authoritative geometry or requirement itself; those should live in their respective objects.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The design rationale for the MVP 5 by 8 ft bathroom module says you can build the shower plumbing into the wall panel, so wall modules already contain all the plumbing.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Water supply and plumbing are all on one side, which reduces plumbing lengths.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "A design rationale slide says separating the interior and exterior aspect is useful for the build.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "A telescoping jig is fixed on one side with a nail, telescoped out and locked, then transferred to a new sheet; this saves significantly on measurement, because measuring is just telescoping out to the correct width, even at angles.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Where the landing backs out against the utility channel, a 1/2 inch crack in the beadboard is accepted because the drywall underneath is fireproof and covers it; there is no crack in the drywall, so it works for fire.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Modularity enables parallel, rapid builds and makes house building more accessible to more people.",
+   "source": {
+    "title": "BCC December - House Design Crash Course",
+    "url": "https://docs.google.com/presentation/d/10BDtftOu9pa-JwrsC7xHm-0D1iRY3lHW61kk-oc1TjY"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "What gets fastened to what, with which fastener, how many, and in what pattern?",
+  "Walk through building one, in order. What has to be finished before you can start?"
+ ],
+ "open_count": 21
+}

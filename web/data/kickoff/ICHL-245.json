@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-245",
+ "name": "First Floor Platform",
+ "wiki_page": "First Floor Platform",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Floor structural platform assembly. Scope: Defines the first-floor platform, perimeter, framing/sheathing relationship, datums, and foundation/wall interfaces. Boundary: excludes finish flooring and above-floor wall systems.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Truss Design page describes 24 ft trusses with a 1/2 in by 16 in OSB web and 2x4 chords.",
+   "source": {
+    "title": "Truss Design",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "In the truss schema, trusses are placed truly 2 ft on center so the last truss ends at a multiple of 2 ft and the roof size is an exact multiple of 2 ft, so standard plywood fits on top.",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Schema"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "After framing, sheathing on floors, exterior walls and roofs is nailed off on a 6/12 schedule.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "source": {
+    "title": "Detailed 24' Truss Production Instructions",
+    "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+   }
+  },
+  {
+   "label": "Stock and cutting",
+   "text": "The Iconic CAD Protocol deck makes 7/16 in x 8 ft OSB the standard stock for 8, 9, 10 and larger wall modules, as the price increase is nonlinear above 8 ft, so slices are cut from 8 ft OSB with a scab on the back side.",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What are the platform perimeter, datums and foundation interface for the first floor?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 11
+}

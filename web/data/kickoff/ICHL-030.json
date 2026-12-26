@@ -1,0 +1,72 @@
+{
+ "id": "ICHL-030",
+ "name": "Roof Insulation",
+ "wiki_page": "Roof Insulation",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Thermal insulation assembly. Scope: Defines insulation located at the roof structure and its continuity, thickness, and fit around framing. Boundary: excludes roof membrane, roof decking structure, and wall/foundation insulation.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Roof Insulation page links a build doc slide on the staggered insulation pattern for EPS solid foam insulation.",
+   "source": {
+    "title": "Roof Insulation",
+    "url": "https://wiki.opensourceecology.org/wiki/Roof_Insulation"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Rigid insulation is listed as 1.5 plus 1.5 plus 2, for 5 inches.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A note says insulation is 4 inches but we have 5 inches, and that the top band can be lowered to keep the same proportionality.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Three layers are installed and the top is taped; 5 inch stacks need 6 inch screws with washers.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "A proposed rooftop workflow says to nail off the top 2 feet from the roof, put on house wrap, then put on insulation and EPDM.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "After the OSB, house wrap is installed using a cap nailer; the house wrap is hung on a hanger.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "How are the three roof layers staggered, and where do the 6 inch screws go (spacing, count per sheet)?",
+  "Is this right? Insulation fill and boxes plus housewrap and tape that make the thermal and air layer over the framing.",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+ ],
+ "open_count": 9
+}

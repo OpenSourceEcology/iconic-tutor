@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-212",
+ "name": "Vanity Lights",
+ "wiki_page": "Vanity Lights",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Lighting fixture assembly. Scope: Defines vanity lights fixture geometry, mounting, electrical connection, clearance, and intended location. Boundary: excludes branch-circuit routing and unrelated lighting-control logic.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Vanity Lights wiki page links a vanity light locations example.",
+   "source": {
+    "title": "Vanity Lights",
+    "url": "https://wiki.opensourceecology.org/wiki/Vanity_Lights"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "For the first floor vanity lights (boxes B39-40), 2 square boxes are used; 20 ci is needed for receiver plus light, and the second light has no receiver.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The Build 4 slide for the first floor vanity light boxes gives 90 inches from the floor, sill plate included.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "First floor vanity wiring is 8 feet 11 inches of 14/2 upstream to B34.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "Build 4 puts the first floor vanity light boxes 90 inches from the floor, and Build 8 sets the mirror top 44 inches above the vanity, even with the top of the box. Which should new builds follow?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "On a double vanity, do the lights keep the same separation and height, or sit centered over each sink?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

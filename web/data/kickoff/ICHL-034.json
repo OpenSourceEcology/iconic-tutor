@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-034",
+ "name": "Rapid Learning Facility",
+ "wiki_page": "Iconic Rapid Learning Facility",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "The RLF is built from wall and truss modules, the same as the Hangar.",
+   "source": {
+    "title": "RLF Development Template",
+    "url": "https://wiki.opensourceecology.org/wiki/RLF_Development_Template"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Building-scale structure / reference assembly. Scope: Represents the Rapid Learning Facility geometry and reusable construction-system relationships. Boundary: excludes production-house details that are not applicable to the RLF.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Each RLF runner run is five 16 ft boards plus one nominal 8 ft piece.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The RLF key specification is a 32 ft clear span using a 24 ft truss.",
+   "source": {
+    "title": "RLF Development Template",
+    "url": "https://wiki.opensourceecology.org/wiki/RLF_Development_Template"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The shell was built in 2025, with finishing and the PV addition in November 2026.",
+   "source": {
+    "title": "RLF Development Template",
+    "url": "https://wiki.opensourceecology.org/wiki/RLF_Development_Template"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The basic structure has a flat roof and is off-grid with 50 kW of PV on the roof.",
+   "source": {
+    "title": "RLF Development Template",
+    "url": "https://wiki.opensourceecology.org/wiki/RLF_Development_Template"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "$200 in 1/2 inch XPS is for puncture-proofing under the runners.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "The drywall procedure defines the ceiling as the bottom face of the bottom chords of the ceiling trusses.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  }
+ ],
+ "open": [
+  "The slides show two RLF runner layouts: seven sets with 98 panels, and six sets at 8 ft centers with 84 panels. Which one is built?",
+  "The RLF page says 50 kW of PV on the roof, but the seven-column runner slide shows 98 panels at 33 kW peak. How much PV does the RLF carry?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What gets fastened to what, with which fastener, how many, and in what pattern?",
+  "The page gives a 32 ft clear span using a 24 ft truss. Is that the span the truss really covers, or is the truss longer?"
+ ],
+ "open_count": 15
+}

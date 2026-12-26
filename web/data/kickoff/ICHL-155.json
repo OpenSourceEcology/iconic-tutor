@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-155",
+ "name": "Heat Pump Exterior Unit",
+ "wiki_page": "Heat Pump Exterior Unit",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "HVAC equipment submodule. Scope: Defines outdoor heat-pump unit geometry, pad/mounting, clearances, refrigerant/power/drain interfaces. Boundary: excludes indoor unit and site landscape beyond required clearances.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Add wide, double blocking for the outdoor unit, with fiberglass insulation behind it, for vibration control.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The outdoor unit mount is 33 inches high, in the second module from the corner, 2nd and 3rd bay looking from inside.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Attach the exterior unit from outside using a lift table; probe and prescrew the lags with horizontal.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The outdoor unit may sit higher or lower than the indoor unit.",
+   "source": {
+    "title": "Heat Pump Installation",
+    "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Reattach the bar to the outdoor unit assembly, lift it into place with a lift table, and screw down with an impact wrench.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Do not forget the drain joint on the outdoor unit.",
+   "source": {
+    "title": "WB- Senville Aura HP - 24k BTU - SEH 1 Installation",
+    "url": "https://docs.google.com/presentation/d/1afDDwz787SSNj6d5uG-yHVArPGqkCv6XRpPAgOUG8nM"
+   }
+  }
+ ],
+ "open": [
+  "One slide puts the outdoor unit about 2 feet from the ground; another puts its mount 33 inches high. Are these different builds or measured from different points, and which should new builds use?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 9
+}

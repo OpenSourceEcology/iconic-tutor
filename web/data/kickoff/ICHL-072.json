@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-072",
+ "name": "Gutter",
+ "wiki_page": "14 Gutter",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Rainwater assembly. Scope: Defines the gutter trough geometry, slope, supports, outlets, and roof-edge connection. Boundary: excludes downstream site drainage and the roof's primary waterproofing layer.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The gutter page links the main PVC gutter installation slides.",
+   "source": {
+    "title": "14 Gutter",
+    "url": "https://wiki.opensourceecology.org/wiki/14_Gutter"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "The wiki page notes that SH7 has a slightly different detail.",
+   "source": {
+    "title": "14 Gutter",
+    "url": "https://wiki.opensourceecology.org/wiki/14_Gutter"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A materials note lists (2) 10 ft sticks of u-style vinyl gutter, 1 joint connector, 1 drop outlet and 2 end caps.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The Install Gutter step says to mark hangers and attach at 2 ft + 2.5 ft spacing at start half, then drill 1/4 inch holes for the hangers.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Attach the gutter to the hangers: mount the house side first, then snap in the other side; screw heads must be low to mount the house side, and deck screws cannot be used.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Gutter laying starts at the downspout end.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The downspout table gives 160 sq ft of roof per square inch of downspout; a 2.5 inch square downspout handles 1000 sf of roof.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  }
+ ],
+ "open": [
+  "The garage gutter slide and one materials note use a U-Snap or u-style vinyl gutter, and another slide lists a K snap vinyl gutter, 2.5 by 2.5 inches. Which profile should new builds use, or do both stand for different places?",
+  "The slides say to CAD the hanger layout for a blueprint and to start laying gutter at the downspout end, but give no slope. What fall does the gutter get toward the downspout?",
+  "Is this right? Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building.",
+  "One materials note lists two 10 foot sticks of u-style vinyl gutter, 8 u-type hangers and 20 feet of termination bar. Is that parts list still current?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+ ],
+ "open_count": 7
+}

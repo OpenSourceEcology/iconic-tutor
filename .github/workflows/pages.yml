@@ -48,6 +48,7 @@ jobs:
           node scripts/verify_book.mjs
           node scripts/verify_bench.mjs
           node scripts/verify_markup.mjs
+          node scripts/verify_kickoff.mjs
           STUDIO_URL=http://127.0.0.1:8777/iconic-tutor node scripts/verify_village_browser.mjs
           STUDIO_URL=http://127.0.0.1:8777/iconic-tutor node scripts/verify_village_interaction.mjs
           STUDIO_URL=http://127.0.0.1:8777/iconic-tutor node scripts/verify_village_navigation.mjs

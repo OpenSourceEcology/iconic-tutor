@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-215",
+ "name": "Kinetic Switches",
+ "wiki_page": "Kinetic Switches",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Wireless/kinetic control device. Scope: Defines kinetic switch placement, mounting, user interaction, and pairing/control interface. Boundary: excludes receiver/load equipment and general branch wiring.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "A list headed 'Used' names living room, upstairs hallway, stair, canopy, front garage, garage and terrace lights.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "To pair, connect the receiver to power, hold its button for 3 seconds, then press the switch.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The slide reasons that there is no reason the same switch could not be paired to as many receivers as we like, or as many switches as we like to the same receiver.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "When power goes out, all lights come on when power resets.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "What voltage should the load side of the kinetic switch controller show when it is off?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Can all switches and receivers be paired and labeled on the bench before they are installed?",
+  "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps.",
+  "What can be done about all lights coming on after a power outage?"
+ ],
+ "open_count": 10
+}

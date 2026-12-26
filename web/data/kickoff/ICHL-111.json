@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-111",
+ "name": "Rough Water",
+ "wiki_page": "28 Rough Water",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Domestic-water distribution system / rough-in. Scope: Defines hot/cold distribution routing, supports, valves/manifold as applicable, and fixture stub-out relationships before finish. Boundary: excludes fixture trim and DWV plumbing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Rough Water page links a Rough water cheatsheet slide.",
+   "source": {
+    "title": "28 Rough Water",
+    "url": "https://wiki.opensourceecology.org/wiki/28_Rough_Water"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The whole water system is 11 PEX assemblies with 34 pipes.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A template for the bottom puts water, plumbing and water at 3, 6 and 9 inches from the left stud.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Leave 1/2 inch between a suspension clamp and a push-fit fitting.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The beadboard is taken off and drilled with a 1.5 inch hole, then the actual piping is reinstalled with a Suspensulator clamp on the blocking to hold the tubing.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "In the tankless heater notes, PEX can't be within 18 inches of the heater: IRC is silent on PEX to heaters, UPC doesn't allow it and needs the 18 inches.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "Wall blocking for water lines puts the lines at a specific height from the base plate.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "One deck says the water lines sit at a specific height from the base plate but never gives it. What is that height for each line?",
+  "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test.",
+  "The wiki says the SH4 water finish CAD is the same as SH2, not updated. Is that still true?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+ ],
+ "open_count": 8
+}

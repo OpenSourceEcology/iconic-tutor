@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-148",
+ "name": "PV Run From Roof",
+ "wiki_page": "PV Run from Roof",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "PV cable/raceway routing assembly. Scope: Defines DC conductor/raceway path from roof array to downstream PV equipment, including penetrations and support. Boundary: excludes array layout and inverter/combiner internals.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page describes the interior terminus of the PV run as a 30A 10 ga line at 300V.",
+   "source": {
+    "title": "PV Run from Roof",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Run_from_Roof"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Cut 23 feet of LFMC to reach the pull junction, terminated with the screw-in metal insert on each end, and 20 feet of LFMC from the pull junction to the DC disconnect.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Drill 7/8 inch in the blocking, match drill through the wall, and send the conduit through the wall hole using a drip loop.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The roof wire routing steps run the conduit to the back right edge of the house, screw it down with 4 clamps, take it inside through a hole in the top band and a hole entering the house, and run it to the inverter, with the length to the DC disconnect left blank.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "source": {
+    "title": "PV Array Design Guide",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "LFNC should not be used on the roof.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+   }
+  }
+ ],
+ "open": [
+  "One slide runs the LFMC to the inverter feed with 10 ga THHN wire, and another says THWN-2 is preferred after the combiner. Which wire should new builds use after the combiner?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "The roof wire routing steps leave the conduit length to the DC disconnect blank. What length goes on the drawing?",
+  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
+  "The routing steps cut 23 feet and 20 feet of LFMC. Do those lengths hold for other houses, or does each layout set its own?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 8
+}

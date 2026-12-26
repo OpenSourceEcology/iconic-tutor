@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-024",
+ "name": "Second Floor Platform",
+ "wiki_page": "Second Floor Platform",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Floor structural platform assembly. Scope: Defines the second-floor load-bearing platform, datum, perimeter, and connection geometry. Boundary: excludes finished flooring, ceiling finish below, and unrelated wall/roof framing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "At the first floor ceiling, joist slots are made with 2x12 blocking 4 inches long attached to the rim joist.",
+   "source": {
+    "title": "Wall Module Templates",
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Mark every 24 inches first as the middle of each joist, then mark each slot 0.75 inch to each side.",
+   "source": {
+    "title": "Wall Module Templates",
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "A hurricane strap is attached to the joist and the top plate before the cavity is closed.",
+   "source": {
+    "title": "Wall Module Templates",
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Site installation tasks include preparing the joists: staple, sill gasket and cut to length.",
+   "source": {
+    "title": "Wall Module Templates",
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "source": {
+    "title": "Detailed 24' Truss Production Instructions",
+    "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What stock size are the second floor joists, and are they 24 inches on center as the slot marks suggest?",
+  "What is the nailing schedule for the 3/4 inch OSB subfloor to the joists: which fastener, and what spacing?",
+  "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 11
+}

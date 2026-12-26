@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-154",
+ "name": "Heat Pump Interior Unit",
+ "wiki_page": "Heat Pump Interior Unit",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "HVAC equipment submodule. Scope: Defines indoor heat-pump unit geometry, mounting, service clearance, condensate/refrigerant/power interfaces. Boundary: excludes outdoor unit and building envelope except at penetrations.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Heat Pump Interior Unit page links an interface plate cheatsheet.",
+   "source": {
+    "title": "Heat Pump Interior Unit",
+    "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Interior_Unit"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "For the interface plate, the top horizontal is select pine, all else is standard pine, and the 1x2 can be MDF.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Measure the indoor unit and verify it is 47 inches long and 13.5 tall on the back face, then build the interface to exactly the verified dimensions, starting with the top horizontal.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "To hang the assembled unit on the wall, insert the plumbing bundle through the wall hole and attach with 4 deck screws, 3 inch, at the exposed part of the top horizontal.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Build the interface, match it to the indoor unit and mark the mounting plate location, then attach the mounting plate to the interface, making a sandwich of indoor unit, factory mounting plate and interface plate.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The outdoor unit may sit higher or lower than the indoor unit.",
+   "source": {
+    "title": "Heat Pump Installation",
+    "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The usual workflow is wall template, then heat pump mount, then penetration; OSE makes the penetration first, measured at the module build phase and done before interior sheathing, and the heat pump is mounted on an interface plate.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? Mini-split heat pump units, mounts, line set, disconnect, floor vents and bath fans, installed to the maker's clearances.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
+  "What about this module is still undecided or untested?"
+ ],
+ "open_count": 6
+}

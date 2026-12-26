@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-208",
+ "name": "Garage Door Opener",
+ "wiki_page": "37 Garage Door Opener",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Powered door equipment. Scope: Defines opener motor/rail/control equipment, mounting, travel, power, and connection to garage door. Boundary: excludes garage-door structural opening and door panels/track except interfaces.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The header bracket goes 2.5 inches above the highest point of door travel.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The door bracket attaches to the reinforcement bracket with a pin at level of the top door roller; holes are predrilled with a 1/8 inch bit using the door bracket as template, and it is connected with self-tapping screws, not bolts.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Thread the belt through, close it and tighten with the turnbuckle; once tensioned so it is 1/4 inch from bottom, lock the turnbuckle.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Trim piece 2 is installed before piece 1 for tolerancing, so 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The Genie Door Opener Programming slide points to the official instructions for the Genie 1 hp belt garage opener, model 7055-TPV, at Menards.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A door materials and supplies list includes string, caulk and caulk gun, 4 flashing corners, Vycor for the base, Future Flash for a flex sill pan, shims, a 4 foot level and a stapler for string.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "Reversal test: put a 2x4 on the floor, close the door, and it should reverse on hitting the board.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "What force setting do we use on the opener, or is the factory setting enough?",
+  "Is this right? Prehung or purchased doors, windows and garage doors set into framed openings, shimmed, fastened and sealed, with their hardware.",
+  "The programming slide covers the Genie 1 hp belt opener, model 7055-TPV. Is that the opener we use on every build?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 8
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-287",
+ "name": "Roof Edge Top Band",
+ "wiki_page": "Roof Edge Top Band",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Roof-edge trim / closure component. Scope: Defines top band finishing/protecting the roof-edge assembly, including joints and attachments. Boundary: excludes primary roof membrane, edge structure, and gutter unless at interfaces.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Top band is 1x10 with 8 inch blocking.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The band-EPDM junction is EPDM-caulked on the sides and back, because the trim band punctured the EPDM.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "When the last PV panel is installed, the last trim band is installed and given its 2nd coat of paint.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Drip cap comes in two SKUs; the generic one is half the price and not special order.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "No direct UV falls onto the EPDM; the roof trim shades it.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The top band is nailed with a framing nailer.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Top trim installed too early blocks moving PV materials onto the roof.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  }
+ ],
+ "open": [
+  "One slide says the top band is a 1x10 over 8 inch blocking; the PV procedure hoists a 1x12 trim band. Which should new builds use?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 9
+}

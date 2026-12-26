@@ -1,0 +1,72 @@
+{
+ "id": "ICHL-109",
+ "name": "Water Meter Assembly",
+ "wiki_page": "Water Meter Assembly",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Domestic-water metering assembly. Scope: Defines meter plus immediate fittings, valves, orientation, support/access, and service-line interfaces. Boundary: excludes municipal network and downstream house distribution beyond the assembly.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A stabilizer bar is used with the meter setter.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "In meter setter installation, the connection is made by inserting the copper, screwing down 1.5 turns, and tightening the clamp screw.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "For meter setter installation, put gravel on the bottom of the meter pit so it does not settle.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A to-do says to verify the water location with Jeff, 40 inches deep, and reconcile the as-builts.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The dig plan lists renting a Terex TLB840R with a 16.4 foot dig, at $420 plus an 8% damage waiver.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "The predicted dig time of 8 hours was derailed by unmapped crossing pipes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What fittings and valves sit on each side of the meter inside the assembly, and which are supplied by the city?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? City tap, meter and the service line entering the house, sharing utility-side fittings and inspection requirements.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

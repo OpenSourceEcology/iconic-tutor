@@ -1,0 +1,64 @@
+{
+ "id": "ICHL-252",
+ "name": "Sill Plate Anchoring - Ramset",
+ "wiki_page": "Sill Plate Anchoring - Ramset",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural fastening process. Scope: Defines Ramset-based fastening of sill plate to approved substrate, including locations, fastener selection, and installation. Boundary: excludes alternate anchoring methods and sill layout.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "Under Sourcing, the Hurricane Tie page links a build deck slide for a 6.5 inch long version.",
+   "source": {
+    "title": "Hurricane Tie",
+    "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Tie"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A parts note lists hurricane ties of 6.5 inch and 4.5 inch; the Simpson equivalent is 6 inches long, and the Simpson H2.5A comes single-sided while other ties come in right- and left-hand versions.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Ramset is used on the first floor, and screws into joists on the second floor.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The Hurricane Ties page lists the H3 size at 48 cents.",
+   "source": {
+    "title": "Hurricane Ties",
+    "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Ties"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Nail off the triple hurricane straps on the garage with a palm nailer.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "What Ramset pin or nail length and how many per sill plate length do we use on a first floor interior sill plate?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

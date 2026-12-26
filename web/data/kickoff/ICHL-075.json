@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-075",
+ "name": "PV Runners",
+ "wiki_page": "PV Runners",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "PV mounting component. Scope: Defines longitudinal support rails/runners carrying PV modules and their attachment geometry. Boundary: excludes PV electrical wiring and the roof structure except at mounting interfaces.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The PV Runners page's Build Docs link a PV runner schema for the hangar and other structures.",
+   "source": {
+    "title": "PV Runners",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Runners"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "One PV runner slide says runners are 2x6 treated lumber.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On a PV Runners CAD slide, PV runners extend 3.75 inches beyond the end of the roof box.",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "In the PV panels build procedure, runners are mounted with 12 inch straps, 2 straps per end, next to each other.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The Build 6 procedure prepares the PV combiner submodule, feeds the PV conduit and wire to the combiner and mounts it, then installs the transfer switch, subpanel, DC disconnect with ground fault protection, AC disconnect, and inverter, in that order.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "source": {
+    "title": "PV Array Design Guide",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "The runner build procedure says 10 10D nails per strap, a later next-steps list says 8D nails and double straps, and another slide says double straps have 6 nails. What nail size and count per strap should new builds use?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
+  "One build procedure mounts runners with 12 inch straps and nails, and the PV Mounting page says long runners such as on the hangar are screwed down into joists. Is that a deliberate difference by roof type?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "One slide puts butyl tape and roof mastic under the runner straps, another puts half inch XPS under the runners. What goes under the runners on each roof type?"
+ ],
+ "open_count": 8
+}

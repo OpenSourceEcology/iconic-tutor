@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-216",
+ "name": "Kinetic Switch Receivers",
+ "wiki_page": "Kinetic Switch Receivers",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Lighting/control receiver device. Scope: Defines receiver equipment that accepts kinetic-switch commands and controls a load, including mounting and electrical terminals. Boundary: excludes the kinetic switch itself and the controlled fixture beyond its connection.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A round box with the receiver for the light switch is 16 ci with clamps, a heavy fixture box on the Kitchen Lights circuit.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "A Build 4 note says it is useful to place the receiver right in the light box for transparency, and that this requires 16 ci.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "For box B34, 2 light receivers plus 4 downstream feeds (10 wires total) need 32.5 ci, so a 34 ci double box with blank cover plate is given; the same note then says to put the receivers in the light boxes and use 24.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "A Build 7 design note says a heavy light fixture box would require 16 ci if it had the remote inside, so place the remote in the upstream box.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "Build 4 says to put the receiver right in the light box, which needs 16 ci. Build 7 says a heavy fixture box would then need 16 ci, so put the remote in the upstream box. Which should new builds follow?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which receiver model do we use, and how does it wire and mount in the box?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Walk through building one, in order. What has to be finished before you can start?"
+ ],
+ "open_count": 12
+}

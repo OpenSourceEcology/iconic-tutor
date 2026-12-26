@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-152",
+ "name": "Floor Vents",
+ "wiki_page": "Vents",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "The design-for-cutout list has 8 vent cutouts: 2 bath and 6 registers (3 double-sided), all blind holes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Air-distribution terminal component. Scope: Defines floor vent/register opening, grille/boot geometry, placement, and connection to airflow path where applicable. Boundary: excludes heat-pump equipment and general floor structure except at the opening.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki's build docs list light channels with vents from SH4.",
+   "source": {
+    "title": "Wall Vents",
+    "url": "https://wiki.opensourceecology.org/wiki/Wall_Vents"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The ceiling vent design uses a Wallo 7 inch access panel.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Height of the fan framing and closure is 10.875 inches.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The closure edge is trimmed with 2.25 inch casing and 18 ga brads.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Grates and fans are installed after the floor.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The outdoor unit may sit higher or lower than the indoor unit.",
+   "source": {
+    "title": "Heat Pump Installation",
+    "url": "https://wiki.opensourceecology.org/wiki/Heat_Pump_Installation"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
+  "The notes say a register is needed on the other side. What size and grate go there, and how does it mount?"
+ ],
+ "open_count": 7
+}

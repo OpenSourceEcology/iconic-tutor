@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-037",
+ "name": "Interior Utility Systems",
+ "wiki_page": "Interior Utility Systems",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Utility-system collection / coordination object. Scope: Defines interior utility subsystems and their spatial/service relationships within the house. Boundary: excludes site utility networks and unrelated architectural finishes.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Interior Utility Systems page links one main index for electrical, water and plumbing.",
+   "source": {
+    "title": "Interior Utility Systems",
+    "url": "https://wiki.opensourceecology.org/wiki/Interior_Utility_Systems"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "From the foundation cheatsheet, the main drain is 72.5 from the foundation or 67 inches from the wall, and 23 inches from the West wall.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The goal is 5 minutes per interior module, with the whole interior of both floors done in 2.5 hours by a team of 3.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A tool list includes a cordless circular saw, cordless drill with 1.5 inch deck screws, compressor, framing gun with 3.5 inch nails, tape measure, level, wire stripper, wire stapler, PEX removal tool kit, PEX cutters and PEX deburring tool.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Installation blocks listed are incorrect CAD, missing parts such as blocking or special components, and misfit, where parts don't line up and a connection can't be made.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Data collection is to check whether a 5 minute install time and 5 minute interconnection time are achieved; that would mean 200 plus 200 minutes, under 1 day for installing 40 modules.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Missing parts are added, and prevented by verifying the CAD to LOD 500.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  }
+ ],
+ "open": [
+  "In a sentence or two, what is this module and what job does it do in the building?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "What gets fastened to what, with which fastener, how many, and in what pattern?",
+  "The foundation cheatsheet puts the main drain 67 inches from the wall and 23 inches from the West wall. Does that still apply to the current house?",
+  "What may a designer change on this, and within what limits? What must never change?"
+ ],
+ "open_count": 16
+}

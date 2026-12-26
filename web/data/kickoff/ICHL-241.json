@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-241",
+ "name": "Sill Plate",
+ "wiki_page": "Sill Plate",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural connector/member. Scope: Defines sill/mudsill plate geometry at the foundation-to-wall transition, including datum and anchor interfaces. Boundary: excludes foundation concrete, wall studs/modules, gasket, and anchoring operations when separately modeled.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "Under Sourcing, the Hurricane Tie page links a build deck slide for a 6.5 inch long version.",
+   "source": {
+    "title": "Hurricane Tie",
+    "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Tie"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "There is no sill plate on floor 2, so doors there differ slightly.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Among module generator rollout goals, the Interior Sill Plate Generator locates the sill plate by functional units (bath, laundry, closet), made from 12 foot members or the minimum that spans the whole length.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The standard rough opening for interior doors is 82.5 (customizable), which means 81.0 on the first floor since there is a sill plate.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The rooftop nailing notes say: sill plate into edge joist only, 12 at splice.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The Hurricane Ties page lists the H3 size at 48 cents.",
+   "source": {
+    "title": "Hurricane Ties",
+    "url": "https://wiki.opensourceecology.org/wiki/Hurricane_Ties"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Installing the sill plate is listed as 1 hr from the marked location.",
+   "source": {
+    "title": "SEH 4 Build Doc",
+    "url": "https://docs.google.com/presentation/d/190GoVHzn9EBOiRwn0Oj8toZDyr8bd9sYemN50wrJrfg"
+   }
+  }
+ ],
+ "open": [
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Single members and hardware (sill and top plates, rim joists, blocking, ledgers, anchors, clips, ties, gaskets) that tie panels to the foundation and to each other with nails, Ramset pins or metal connectors.",
+  "For the second floor, the slide marks the sill plate only and asks whether a 3/8 inch gap exists at the top. Is that right?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "What does this touch or connect to? For each neighbor, what has to line up?"
+ ],
+ "open_count": 7
+}

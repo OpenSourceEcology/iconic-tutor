@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-132",
+ "name": "Kitchen Sink Drain Assembly",
+ "wiki_page": "Kitchen Sink Drain Assembly",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Fixture drain assembly. Scope: Defines drain, tailpiece/trap as applicable, branch connection, slope, and accessible geometry serving the kitchen sink. Boundary: excludes the fixture's water supply and main DWV network beyond the branch connection.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Bathroom Sink Drain Assembly page links a Build 4 slide for the kitchen and bath on Floor 1 of SH4.",
+   "source": {
+    "title": "Bathroom Sink Drain Assembly",
+    "url": "https://wiki.opensourceecology.org/wiki/Bathroom_Sink_Drain_Assembly"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Kitchen drains are 1.5 inch and bath drains are 1.25 inch.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Standard cabinets are 24 inches, countertops 25 inches and sinks 22 inches deep.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The flexible tailpiece needs 4 inches of vertical expansion, so the tee sits right above the elbow and no higher.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The sink cabinet is notched for the drain.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "For the second floor tub drain, the goal is solid fittings, as code requires solid PVC when the drain is concealed.",
+   "source": {
+    "title": "Second Floor Bath Tub Drain",
+    "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Build 4 shows two versions of the sink rough-in: a 2 inch stub with the vertical about 4 inches from the wall, and a 5 inch stub with the vertical about 6 inches from the wall. Which do we build for the kitchen?",
+  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
+  "Build 4 says kitchen drains are 1.5 inch and bath drains 1.25 inch. Is 1.5 inch the kitchen trap and tailpiece size, and what size is the branch behind the wall?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 8
+}

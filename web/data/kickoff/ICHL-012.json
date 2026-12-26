@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-012",
+ "name": "Ufer Ground",
+ "wiki_page": "Ufer Ground",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "A Ufer ground clamps the ground wire to foundation-embedded concrete, and is the simplest grounding if the foundation has rebar.",
+   "source": {
+    "title": "Ufer Ground",
+    "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical grounding component. Scope: Defines the concrete-encased grounding electrode and its connection point to the electrical grounding system. Boundary: excludes the complete grounding electrode system, panel bonding, branch-circuit grounding, and lightning protection.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "A note on the linked video calls its system overkill and wasteful in effort from the OSE perspective, and points to the minimum-requirements page.",
+   "source": {
+    "title": "Ufer Ground",
+    "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The simple build is a stick of rebar left hanging out, stubbed through the concrete during the pour, located under the sill plate inside the house.",
+   "source": {
+    "title": "Ufer Ground",
+    "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "Minimum requirements are 20 ft of rebar in concrete, concrete in contact with earth, and a rated rebar clamp.",
+   "source": {
+    "title": "Minimum Ufer Ground Requirements",
+    "url": "https://wiki.opensourceecology.org/wiki/Minimum_Ufer_Ground_Requirements"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "With a rebar foundation the Ufer ground avoids driving a dedicated ground rod.",
+   "source": {
+    "title": "Ufer Ground",
+    "url": "https://wiki.opensourceecology.org/wiki/Ufer_Ground"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "The rebar stub sits under the sill plate. How far does it stick out, and what clamp size fits it?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?",
+  "Is the three-line minimum (20 feet of rebar in concrete, concrete touching earth, rated clamp) the Ufer we actually build?",
+  "The Ufer saves driving a dedicated ground rod, but the power company may want a separate ground for the meter. Do we still drive a rod at the meter?"
+ ],
+ "open_count": 6
+}

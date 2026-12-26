@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-089",
+ "name": "Electrical Service Entrance",
+ "wiki_page": "Electrical Service Entrance",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical service assembly. Scope: Defines the house-side electrical service entry from utility/service boundary into metering and service equipment. Boundary: excludes upstream utility distribution and downstream branch wiring.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Service Entrance page links a cheatsheet for the build, for use after the meter base and main breaker submodules are complete.",
+   "source": {
+    "title": "Service Entrance",
+    "url": "https://wiki.opensourceecology.org/wiki/Service_Entrance"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The April 2023 proposed electric hookup names a MILB U9551-RXL-QG-AMS 200A 5T HD BY.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The natural ground line to the top of the conduit must be 24 inches minimum.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Bury the trench, with warning tape buried at least 12 inches up from the line.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "From here to the meter base, use 3 inch conduit, because Schedule 80 2.5 inch conduit, required for the meter riser, is not easy to find.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code.",
+  "One build trenched 34 inches deep from the pole and 30 inches from the house, for a 24 inch minimum to the top of the conduit. Are those still the depths to use?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What does this touch or connect to? For each neighbor, what has to line up?",
+  "What about this module is still undecided or untested?"
+ ],
+ "open_count": 6
+}

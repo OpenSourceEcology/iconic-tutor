@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-082",
+ "name": "Siding",
+ "wiki_page": "9 Siding",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Exterior cladding system. Scope: Defines the primary siding field, course/layout logic, fastening, and coverage boundaries. Boundary: excludes structural sheathing, weather barrier, trim/J-channel, and special penetrations as separate details.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "Exterior devices are aligned so penetrations do not go through the ribs of the vinyl siding, to minimize water intrusion; with the 12 inch siding width this can be planned for the meter base, main panel, heat pump disconnect and main stack vent.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Cut all lengths, paint the edges, and install with a framing nailer.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "In Bay 1, the first full lengths of siding are mounted at bottom, top, mid low and joint, hung on a mid elongated slot.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "All trim is stained in place before the white trim is installed, so there is no need for a separate staining step.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The east side took 90 minutes for 150 square feet, 1.7 square feet per minute, including starter strip.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "When the trellis goes over the edge, its corner scratches the vinyl.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "Hang a string line from the top so the verticals are perfect and the vinyl fits without issues.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 8
+}

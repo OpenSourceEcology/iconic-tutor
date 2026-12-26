@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-015",
+ "name": "Wall Framing",
+ "wiki_page": "Wall Framing",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the wall, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Wall Module Specification page defines how a wall module spec compiles deterministically into FreeCAD geometry.",
+   "source": {
+    "title": "Wall Module Specification",
+    "url": "https://wiki.opensourceecology.org/wiki/Wall_Module_Specification"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "In the 48 by 96 in test wall, going from 16 to 24 in on center dropped the stud count from four to three; both models had three plates.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Iconic CAD tutor deck's starter wall is 4 ft wide by 8 ft high with one bottom plate, one top plate and three studs at 24 in on center.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The wall module procedure for Rosebud 1300 sf (Seed Eco-Home 4) and 2000 sf (Seed Eco-Home 5) gives 2x6 lumber, 9 ft tall, 4 ft wide, 16 in center spacing.",
+   "source": {
+    "title": "Wall Module Templates",
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Adjacent modules are nailed stud to stud with two rows of 10d box nails (3 in x 0.128 in) at 10 in on center.",
+   "source": {
+    "title": "Wall Module Templates",
+    "url": "https://docs.google.com/presentation/d/1fv1tC3GVYZ4QTN_qY0_bXDdQTpNX4eB_yzill4ifapI"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Installation starts by setting the first corner, aligned frame to frame, not to the OSB.",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A wall checklist sizes the header, single or double, from the Header Span Table; for example a single 2x6 header in a 24 ft wide single story building can span 2 ft 7 in, good for a 30 in window.",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+   }
+  }
+ ],
+ "open": [
+  "The tutor deck's starter wall has one top plate, though its stud-spacing test counted three plates; the wall compiler spec defaults to two and a wall checklist says double. Should new walls get a double top plate, or does one plate stand for some cases?",
+  "The wall compiler spec uses a header of two 2x12s, and a module designer slide calls 11 and a quarter inches the standard header. A wall checklist sizes each header from the span table, so a single 2x6 can span a 30 inch window. Which should new walls follow?",
+  "The wall procedure for Seed Eco-Home 4 and 5 uses 16 inches on center, while the wall compiler spec and the tutor's starter wall use 24. Which should new walls follow, or do both stand for different cases?",
+  "The wall framing page says to make all compilers Python files, not FreeCAD macros, but the tutor deck says the compiler is Python or a FreeCAD macro. Python only?",
+  "With precut studs a wall comes out three-eighths of an inch lower. When a drawing gives the module height, is that the nominal height or the actual built height?",
+  "What fastens a wall module's bottom plate to the sill plate, how many, and at what spacing?"
+ ],
+ "open_count": 11
+}

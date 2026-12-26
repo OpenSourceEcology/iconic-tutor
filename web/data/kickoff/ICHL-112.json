@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-112",
+ "name": "Hose Bib Assembly",
+ "wiki_page": "Hose Bib Assembly",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Plumbing fixture assembly. Scope: Defines exterior hose-bib valve, supply connection, mounting, penetration, and freeze/weather interface. Boundary: excludes general water distribution and exterior landscaping irrigation.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Sharkbite water distribution layout has a freeze-proof shutoff to the hose bib.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Connect at 36 inches high through the middle of the utility wall: probe first, keep the winter shutoff accessible through the Wallo, and mount a block for the hose bib.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Leave 1/2 inch between a suspension clamp and a push-fit fitting.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "In the tankless heater notes, PEX can't be within 18 inches of the heater: IRC is silent on PEX to heaters, UPC doesn't allow it and needs the 18 inches.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "A listed requirement: allow gravity drain of water from the outside garden hose.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "A module that provides water to the outside hose, kitchen and bathroom is required to use Sharkbite quick connect for rapid assembly and PEX tubing for flexibility.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Build PEX assemblies: 1 hr from cheatsheets and parts, done while picking parts.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What hose bib and freeze-proof shutoff do we buy, and what length is the stem through the wall?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? PEX supply runs from the manifold to each fixture stub-out, crimped or clamped, with the same pressure test.",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 9
+}

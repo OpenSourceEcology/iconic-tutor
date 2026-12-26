@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-129",
+ "name": "Main Stack Vent",
+ "wiki_page": "Main Stack Vent",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "DWV vent assembly. Scope: Defines main soil/waste stack and vent path through the building/roof, including branches and penetration interface. Boundary: excludes fixture-level branches except where they connect to the stack.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page says the final design is screwed in, including blocking into the decorative band.",
+   "source": {
+    "title": "Main Stack Vent",
+    "url": "https://wiki.opensourceecology.org/wiki/Main_Stack_Vent"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The final plumbing review calls for a 3 inch single stack vent that ends up 6 inches above the roof.",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "For the stack vent, drill a 4 inch hole for the coupler from inside, mid double wall cavity right against the top stud, 68.25 inches from the North wall framing, going through 3 layers: OSB, house wrap and vinyl.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Caulk the penetration through the vinyl, where the vinyl hole is 3.5 inches, the same as the pipe's outside diameter, and caulk on the inside while everything is easily accessible, before the interior wall.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Mount the vent on the house fitting into the hole with the stub, secure it temporarily with a pipe strap to the trellis, mount a threaded bolt into a 6 inch treated block, then take off the stub and mount the actual vent after the interior walls are installed.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "A drip ring would stop outside water coming in from the direction the slide's arrow shows, but not water that flows behind the trellis.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "The final plumbing review says the stack vent ends up 6 inches above the roof; the vent build slides say make it stick out 8 inches, allowing 2 inches of tolerance for the collar. Which should new builds use?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "One procedure drills a 4 inch hole through the OSB, house wrap and vinyl; another slide says the vinyl hole is 3.5 inches, the same as the pipe. What size do we drill through each layer?",
+  "The vent is held with a threaded bolt into a 6 inch treated block. What size is the bolt, and how is the block fastened?",
+  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 9
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-144",
+ "name": "PV Dc Disconnect",
+ "wiki_page": "PV DC Disconnect",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "The DC disconnect disconnects rooftop PV from the inverter and is located inside, at the power center next to the inverter.",
+   "source": {
+    "title": "PV DC Disconnect",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_DC_Disconnect"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "PV DC safety/disconnect component. Scope: Defines DC disconnect equipment between array/combiner and inverter, including mounting and conductor interfaces. Boundary: excludes PV modules, inverter internals, and AC-side equipment.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Preparing the DC disconnect module includes installing a 63A DC breaker and a 1A ground fault protection breaker with a 1A fuse.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The DC disconnect is mounted next to the inverter with the bottoms of both lined up.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "For the DC disconnect pre-assembly, the box is mounted after beadboard, so the build order is blocking, apertures, preassembly, beadboard, then box mounting.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "One ground fault protection slide gives a 1000V rating on fuse, holder and breaker, and 600V on the Wago.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The PV DC Disconnect page says it also has a ground fault protection system for the PV panels.",
+   "source": {
+    "title": "PV DC Disconnect",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_DC_Disconnect"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "The cheatsheet installs a 1A ground fault protection breaker with a 1A fuse, but a ground fault protection detail slide says a 15A fuse is required. Which fuse goes in?",
+  "The build cheatsheet says polarity does not matter when connecting the DC feed to the breaker, and the power-on checks say polarity matters at the DC disconnect feed. Which should the field sheet say?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 8
+}

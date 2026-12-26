@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-123",
+ "name": "Connection To City Sewer",
+ "wiki_page": "Connection to City Sewer",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Sewer utility interface. Scope: Defines the terminal connection of the house lateral to the city sewer/tap. Boundary: excludes interior DWV and municipal network design.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page links to a slide showing the actual connection as built, with a second house allowance.",
+   "source": {
+    "title": "Connection to City Sewer",
+    "url": "https://wiki.opensourceecology.org/wiki/Connection_to_City_Sewer"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The finished sewer was set in 2 bags of concrete each, with gravel around the sewer main.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The sewer main is 9.5 feet deep; the 4 inch sewer line is 4.5 feet below ground before it drops 5 feet into the 8 inch sewer main.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Glue long pipe runs with the bell uphill for sewer.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Slope for 4 inch sewer pipe is 1/4 to 1/2 inch per foot, and gravel is used to get the pipe level.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Tracer wire should be used for the sewer line.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The materials slide lists ASTM D5926, flexible PVC for sewer saddles.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "The sources mention both a sewer saddle and a shoe coupler to the main sewer. Which one do we use to connect to the city main?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? The building sewer from the house exit to the city main: pipe, cleanout, pump vault and the tap, built with the same PVC solvent-weld and slope rules.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What goes wrong most often on this, and what is the trick that prevents it?"
+ ],
+ "open_count": 9
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-119",
+ "name": "Shower Trim",
+ "wiki_page": "Shower Trim",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Plumbing finish fixture / trim assembly. Scope: Defines visible shower trim components, mounting, valve/spout interface, and final sealing. Boundary: excludes concealed rough water lines and drain assemblies.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "Under Build Doc folder, the Tub/Shower page links slides titled Install trim and water supply.",
+   "source": {
+    "title": "29 Tub/Shower",
+    "url": "https://wiki.opensourceecology.org/wiki/29_Tub/Shower"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The mount is a 1x4 with a shorter 1x4 inset; the slide notes 1:02 with the old style head mount and says a new one should shave 5 minutes.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Mark the holes, then drill 1-3/4 inch.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Add 2x blocking for flush mount boxes and for features such as mirror mounting or any other device that needs wall mount structure.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Hang the stem and faucet from the mount, then attach the faucet to the eccentrics.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "On the shower water supply, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "In the water test, 80 PSI water (or 50 PSI air) must hold for 15 minutes, and both showers are tested by running water.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "The slide says a new head mount should shave 5 minutes off the old style head mount. What is the current head mount?",
+  "Is this right? Setting manufactured bathroom fixtures and accessories (tub-shower, toilet, trim, hooks, dispensers, mirror) onto prepared rough-ins and blocking with screws and sealant.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?"
+ ],
+ "open_count": 7
+}

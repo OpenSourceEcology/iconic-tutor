@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-045",
+ "name": "Electrical Wiring Ergonomics",
+ "wiki_page": "Electrical Wiring Ergonomics",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Work-method / human-factors process. Scope: Defines body positioning, routing strategy, tool placement, and sequence choices that make electrical wiring faster and safer. Boundary: excludes electrical-code requirements and circuit design except where they constrain the work method.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page links a concept for reducing 27 steps into 3.",
+   "source": {
+    "title": "Electrical Wiring Ergonomics",
+    "url": "https://wiki.opensourceecology.org/wiki/Electrical_Wiring_Ergonomics"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A box plus pigtail is stapled and coiled into the module, with the wire attached to the box but not through the built-in circuit clamps.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The jig needs setting up specifically for clockwise or counterclockwise pull-off; for bidirectional pulling, measure to each end and place the spool near the wall hole.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Horizontal cable runs are stapled every 4.5 feet, and within 12 inches of a box.",
+   "source": {
+    "title": "SEH 4 Electrical Build",
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "At module build the steps are: dispense, measure, cut, strip, label, locate, drill holes, route, staple, partly terminate, circuit test, and fix mounting blocking.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Integrated design-build calls for reducing the 27 steps to 3, module step, interconnect and finish wire, with the design and module build stage doing most of the work up to stripping wires.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "The wire pulling jig needs setting up for clockwise or counterclockwise pull-off. How do you decide which?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+ ],
+ "open_count": 8
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-122",
+ "name": "Sewer Hookup",
+ "wiki_page": "21 Sewer Hookup",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Sewer service interface. Scope: Defines the house-to-external sewer connection, including lateral pipe, slope, transition, and accessible connection point. Boundary: excludes interior branch drains and municipal sewer beyond the property/connection boundary.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page links a build procedure for water and sewer.",
+   "source": {
+    "title": "21 Sewer Hookup",
+    "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The wiki notes that sewer depth calculations are critical for slope: over 100 feet at 1/4 inch per foot drop, the overall drop is 24 inches.",
+   "source": {
+    "title": "21 Sewer Hookup",
+    "url": "https://wiki.opensourceecology.org/wiki/21_Sewer_Hookup"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Glue long pipe runs with the bell uphill for sewer.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Before the backhoe arrives, the cleanout is prepared: cut the drain to size, glue the riser, add the 45 degree bend and 90 degree drop.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Slope for 4 inch sewer pipe is 1/4 to 1/2 inch per foot, and gravel is used to get the pipe level.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Tracer wire should be used for the sewer line.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Use a plane or rotary laser, not a transit; a transit requires 2 people.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "The sewer line detail says dig 4 feet deep at the house, ending 3 feet deep at the lower spot, but the prep work marks 64 inches at the house, 28 at the dip and 45 at the sewer. Which depths are right, or do they measure from different points?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Is this right? The building sewer from the house exit to the city main: pipe, cleanout, pump vault and the tap, built with the same PVC solvent-weld and slope rules.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 9
+}

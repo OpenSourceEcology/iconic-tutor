@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-214",
+ "name": "Exterior Lights",
+ "wiki_page": "Exterior Lights",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Lighting fixture assembly. Scope: Defines exterior lights fixture geometry, mounting, electrical connection, clearance, and intended location. Boundary: excludes branch-circuit routing and unrelated lighting-control logic.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The light mounting drawing shows a 7 inch wood block (2x8) that the light base rests on, and a 1.5 inch deep box.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The light base rests on the wood block, not on the vinyl mounting block; if this must be a solid surface, the vinyl mounting block (7.6 inches) must have a hard spacer underneath.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Kinetic switching eliminates $40-60 of cost per box, or $20-40 savings per box.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Tape up the canopy light gasket before hanging: once hung, working upside down at height is much harder, and the gasket falls out with gravity.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What it meets",
+   "text": "The garage light switch and front garage light switch are self-powered and surface mounted with no wires, with AC power in the device box.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Outside lights need a 1.5 inch flat box because the receiver does not fit inside.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which box do we use behind the exterior light, round or square?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "If the light must sit on a solid surface, the vinyl mounting block needs a hard spacer underneath. What spacer do we use?",
+  "Walk through building one, in order. What has to be finished before you can start?"
+ ],
+ "open_count": 11
+}

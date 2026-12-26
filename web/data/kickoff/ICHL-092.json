@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-092",
+ "name": "Power Meter Submodule",
+ "wiki_page": "Iconic Power Meter Submodule",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical metering submodule. Scope: Defines meter socket/meter-related hardware, mounting, service conductor interfaces, and access clearances. Boundary: excludes utility-side distribution and downstream breaker/panel functions.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Power Meter Submodule page links the main vBOM and build instruction.",
+   "source": {
+    "title": "Iconic Power Meter Submodule",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_Power_Meter_Submodule"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The 3 inch feed enters through the bottom-left knockout, on the left side not the center.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The 3 inch conduit clamp goes 14 inches below the meter base, level with the other clamps.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The build instruction assembles an expansion coupling with locknut and bushing for the power feed.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The main panel is mounted first and the meter base after it.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "Once installed the meter base is always powered.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "The meter base build steps assemble an expansion coupling, another slide says use a threaded slip meter riser instead, and the breaker panel page says the coupling prevents frost-heave breakage. Which should new builds use?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code.",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "What about this module is still undecided or untested?"
+ ],
+ "open_count": 6
+}

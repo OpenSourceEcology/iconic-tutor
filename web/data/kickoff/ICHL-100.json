@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-100",
+ "name": "Subpanel",
+ "wiki_page": "Subpanel",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical distribution equipment. Scope: Defines downstream distribution panel enclosure, bus/breaker capacity, mounting, feeds, and branch-circuit interface. Boundary: excludes main service equipment and the detailed branch loads themselves.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The subpanel module is prepared with 2 knockouts, 2 adapters, blocking and screws, and breakers installed in order.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The box mounts on the 2 mid studs of the corner panel.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The Build 5 deck mounts the subpanel with 4 heavy wood mounting screws or deck screws with washers, and says no blocking is needed as the screws go into 1-3/8 inch total of beadboard, drywall and OSB.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The subpanel needs neutral and ground separated.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "Circuits are tested at the last box in each series with the breaker on and voltage measured.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  }
+ ],
+ "open": [
+  "Build 3 used one 2x6 blocking behind the subpanel, Build 5 used none and screwed through the sheathing, and Build 6 added 4 blocking at mid and top. Which should new builds follow?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "On the subpanel, is the garage circuit a regular 20 amp breaker or a GFCI breaker?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+ ],
+ "open_count": 11
+}

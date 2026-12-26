@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-288",
+ "name": "Gravel Retention Mesh",
+ "wiki_page": "Gravel Retention Mesh",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Roof ballast-retention component. Scope: Defines mesh/screen geometry that retains roof gravel while allowing drainage at edges/outlets. Boundary: excludes the gravel layer itself, gutter, and waterproofing membrane.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Gravel holder is hardware cloth with a 1 inch fender washer.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A spacer screw with ferrule makes the unsupported gutter mesh distance 10 inches.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "At the front, use water stop, install the termination bar pinching the EPDM under it, and trim the excess EPDM off.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "In the task list, installing the top band mount and gravel mesh comes before hoisting and spreading the pea gravel.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Drip cap comes in two SKUs; the generic one is half the price and not special order.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "No direct UV falls onto the EPDM; the roof trim shades it.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The top band is nailed with a framing nailer.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "What is the hardware cloth opening size, and how high does it stand above the roof?",
+  "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details.",
+  "Is hardware cloth with fender washers the current mesh, replacing the earlier window screen?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

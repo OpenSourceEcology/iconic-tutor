@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-227",
+ "name": "On-Demand Water Heater",
+ "wiki_page": "Iconic On-Demand Water Heater",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Water-heating equipment. Scope: Defines on-demand water heater equipment envelope, mounting/support, water connections, energy/power interfaces, relief/drain requirements, and service clearances. Boundary: excludes upstream/downstream distribution systems and appliance internals not needed for integration.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The On-Demand Water Heater page's build docs link an on-demand install slide.",
+   "source": {
+    "title": "Iconic On-Demand Water Heater",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_On-Demand_Water_Heater"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "On-Demand Heater Install: 6/2 wire; ground it, as the 6/2 wire has 2 hots for 240V and 1 ground wire.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The listed requirement is continuous hot water at 1.8 gpm; a normal shower head is 2.5 gpm and a low-flow head 1.8 gpm.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Asked why plastic wall boxes aren't used for hardwired devices, the slide answers: coordination issues; metal is extra work, and plastic covers with knockouts are not made.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The Tankless Electric Water Heater page lists a 14.6 kW Marey Eco150 at 240V; its manual explicitly says 6 ga wire but a 70A breaker.",
+   "source": {
+    "title": "Tankless Electric Water Heater",
+    "url": "https://wiki.opensourceecology.org/wiki/Tankless_Electric_Water_Heater"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Purge air from the heater on startup, or the heater can burn out.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "Heater testing: with the heater off, test the flow rate of hot water only in shower 1 against a 2.5 gpm minimum requirement.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  }
+ ],
+ "open": [
+  "One slide drills the 3/4 inch PEX heater inlet with a 1 inch bit for a fit right through, another with a 7/8 inch bit for a tight fit. Which bit do we use?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Placing purchased appliances and water heaters and connecting them to water, drain, power and vent per the maker's instructions.",
+  "The wiki page lists a 14.6 kW Marey Eco150. Is that the heater new builds should buy?",
+  "What about this module is still undecided or untested?"
+ ],
+ "open_count": 6
+}

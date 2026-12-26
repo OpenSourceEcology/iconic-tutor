@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-023",
+ "name": "Interior Walls",
+ "wiki_page": "Interior Walls",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "One deck's module map counts 43 interior modules and 79 exterior, 122 modules in all.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Interior partition system. Scope: Defines non-exterior wall framing/partition geometry and its openings/support requirements. Boundary: excludes exterior envelope walls, finishes, and utility contents except at explicit interfaces.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "A linked deck holds interior wall framing for some example modules.",
+   "source": {
+    "title": "Interior Walls",
+    "url": "https://wiki.opensourceecology.org/wiki/Interior_Walls"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "On the jig v1 slide, interior modules have 12 parts each, or 16 for a door module with 4 verticals.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On the Maysville 1.3k 1st story interior walls map, the back of the wall is flush with the stairwell header, with a 3/8 inch gap to accommodate beadboard.",
+   "source": {
+    "title": "Maysville 1.3K - 2023 : BB : Build Instructions : Interior : Interior Walls Map",
+    "url": "https://docs.google.com/presentation/d/1d59dtRRtNOKcnrv2rCIuU-fS33oeY_8DJFp3kFoVlWY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Fastening is Ramset on the first floor and screws into the joists on the second floor.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Step 1 is building the wall modules in the module making jig.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  }
+ ],
+ "open": [
+  "The jig v1 slide says about 33 interior modules; the module maps say 43, or 44 on a slide that also says 43 total. How many interior modules are there?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "The second floor note ends with a question mark: a 1x top plate and a 3/8 inch gap on top. Is that the final detail?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "The jig is noted as to be refined so modules pop out easily. Has that been done?"
+ ],
+ "open_count": 7
+}

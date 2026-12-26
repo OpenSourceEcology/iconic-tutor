@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-046",
+ "name": "Wall Building Jig",
+ "wiki_page": "wall building jig",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Tooling / fabrication aid. Scope: Defines the reusable wall building jig used to locate, guide, hold, or repeat construction operations. Boundary: excludes the finished building part and general-purpose tools not specific to the jig.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The slide 'Interior Modules - Jig v2' shows CAD and cites prior work: Jig v1, 43 modules.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "Door and regular are the 2 main modules; the slide asks what about height and width variation.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Jig v2 slide gives 12 parts per interior module, or 16 for a door module with 4 verticals.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Other module widths are handled with additional markers on the jig.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "All locators hold from both sides and frame a nailing location.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The jig workflow's first item: move the pallet of precut 2x4x9 into the workshop next to the work table, by tractor, then precisely with a pallet jack.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The electrical box jig is measureless, and its templates are modular and interchangeable, located with 2 pins.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "Door and regular are the two main modules. What other heights and widths does the jig have to handle?",
+  "Is this right? Shop aids and methods reused across modules: jigs, saw guides, sprayer, tool holders, marking and cutting.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "The interior modules workflow lists 2x4s at 9 feet, or 8 feet. Which length does the jig take?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+ ],
+ "open_count": 8
+}

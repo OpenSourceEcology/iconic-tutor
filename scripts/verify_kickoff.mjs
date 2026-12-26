@@ -1,0 +1,55 @@
+// The kickoff tutor in a real browser: pick a part, measure it, copy the prompt, paste a draft, get wiki text.
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const url = process.env.STUDIO_PAGES_URL || 'http://127.0.0.1:8777/iconic-tutor/', shots = process.env.SHOTS;
+const browser = await chromium.launch(), errors = [];
+const context = await browser.newContext({viewport: {width: 1280, height: 900}, acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write']});
+const page = await context.newPage(); page.setDefaultTimeout(15000);
+page.on('pageerror', e => errors.push(e.message)); page.on('console', m => m.type() === 'error' && errors.push(m.text()));
+const open = async path => { await page.goto(url + path); await page.locator('html[data-ready=true]').waitFor(); };
+const text = id => page.locator('#' + id).innerText();
+
+await open('kickoff.html');
+assert.equal(await page.locator('#chosen').isVisible(), false);
+await page.locator('#parts button').first().click();
+await page.locator('#chosen').waitFor();
+assert.match(await text('known'), /P005/);
+// Made-up sizes that exercise the page. They are not a real box.
+const sizes = ['2', '3', '3 1/2', '0.1', '4', '0.1', '2.6', '0.1', '0.4', '0.3'], inputs = page.locator('#sizes input');
+assert.equal(await inputs.count(), sizes.length);
+await inputs.first().fill('two'); assert.match(await text('check'), /Type sizes in inches/);
+for (const [i, size] of sizes.entries()) { assert.equal(await page.locator('#save-part').isVisible(), false); await inputs.nth(i).fill(size); }
+assert.match(await text('check'), /hold 16\.3 cubic inches.*says 20.*Measure the inside again/);
+const [file] = await Promise.all([page.waitForEvent('download'), page.click('#save-part')]);
+const path = await file.path();
+await page.click('#copy-prompt');
+assert.match(await page.evaluate(() => navigator.clipboard.readText()), /Depth, front face to back: 3\.5 in, measured by this person/);
+if (shots) await page.screenshot({path: shots + '/kickoff.png', fullPage: true});
+
+const draft = page.locator('#draft');
+await draft.fill('OSE WIKI DRAFT\nBY: Sam\nMEASURED: 3 1/2 in deep\nEND OF DRAFT');
+assert.match(await text('problems'), /how it was measured/); assert.equal(await page.locator('#ready').isVisible(), false);
+await draft.fill('OSE WIKI DRAFT\nBY: Sam\nMEASURED: 3 1/2 in deep | how: caliper\nEND OF DRAFT');
+assert.match(await page.locator('#wiki').inputValue(), /3 1\/2 in deep/);
+assert.match(await page.locator('#talk').getAttribute('href'), /^https:\/\/wiki\.opensourceecology\.org\/.*Talk%3ASH4_Electrical_Part_Library/);
+await page.reload(); await page.locator('html[data-ready=true]').waitFor();
+assert.equal(await inputs.nth(2).inputValue(), '3 1/2'); assert(await page.locator('#ready').isVisible());
+
+await page.fill('#module', 'nothing like this'); await page.click('#find button'); assert.match(await text('status'), /No module/);
+await page.fill('#module', 'wall framing'); await page.click('#find button');
+await page.waitForFunction(() => document.getElementById('name').textContent === 'Wall Framing');
+assert.equal(await page.locator('#measure').isVisible(), false); assert.equal(await draft.inputValue(), '');
+await page.setViewportSize({width: 390, height: 800});
+assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'the page scrolls sideways on a phone');
+if (shots) await page.screenshot({path: shots + '/kickoff-phone.png', fullPage: true});
+
+await page.setViewportSize({width: 1440, height: 1000});
+await page.goto(url + 'bench.html'); await page.locator('#file').setInputFiles({name: 'box-1gang.json', mimeType: 'application/json', buffer: readFileSync(path)});
+await page.getByText('Electrical box, single').first().waitFor();
+if (shots) await page.screenshot({path: shots + '/kickoff-bench.png'});
+for (const link of ['kickoff.html?about=elbow-2in', 'kickoff.html?about=drill-and-driver']) { await open(link); assert(await page.locator('#measure').isVisible()); }
+await open('kickoff.html?about=elbow-2in');
+assert((await page.request.get(url + await page.locator('#download a').getAttribute('href'))).ok());
+assert.deepEqual(errors, []);
+await browser.close(); console.log('kickoff page: ok');

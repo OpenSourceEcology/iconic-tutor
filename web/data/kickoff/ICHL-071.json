@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-071",
+ "name": "Large Gutter",
+ "wiki_page": "Large Gutter",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Rainwater assembly. Scope: Defines the large gutter trough geometry, slope, supports, outlets, and roof-edge connection. Boundary: excludes downstream site drainage and the roof's primary waterproofing layer.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "Version 1 of the schema had the drop facing up, a 2x6 front vertical, no slope, and 18 feet instead of 160 feet.",
+   "source": {
+    "title": "Large Gutter Schema",
+    "url": "https://wiki.opensourceecology.org/wiki/Large_Gutter_Schema"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The gutter is a 2x10 board attached to the front face of the trusses.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The top face of the gutter 2x10 is level with the OSB on the top of the roof.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The gutter is screwed in from the back every 12 inches; the slide notes 18 inches was done, ok if standing seams are also used for hold-down.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The gutter is made in 32 foot sections (5 sets for a 160 foot structure), lifted with a telehandler and attached as 3-piece sections.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "The downspout table gives 160 sq ft of roof per square inch of downspout; a 2.5 inch square downspout handles 1000 sf of roof.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "Where the membrane covers wood, the concealed fascia and treated gutter bottom are left bare, and the lumber end tag is checked against the roofing maker's list of compatible preservatives.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Is this right? Gutter and downspout assemblies hung at the roof edge to carry rainwater off the building.",
+  "The gutter schema has a 2x6 base, the RLF roof edge slide a 2x8 gutter bottom, and the Hangar slide a 2x10 gutter bottom. Which should a new large gutter use, or does it depend on the building?",
+  "The gutter schema slopes the base at 0.2%, while a slide titled Gutter Design 2.0 shows a half pipe at 2%. Which design should new builds follow?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What goes wrong most often on this, and what is the trick that prevents it?"
+ ],
+ "open_count": 9
+}

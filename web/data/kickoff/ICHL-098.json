@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-098",
+ "name": "Electrical Boxes",
+ "wiki_page": "Electrical Boxes",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical component family. Scope: Defines outlet/switch/junction box types, sizes, mounting, and wall-depth interfaces. Boundary: excludes device internals and the complete circuit wiring.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page says the next step is 3D printing, so that routing is facilitated with the smoothest geometry for magnetically-located boxes.",
+   "source": {
+    "title": "Electrical Boxes",
+    "url": "https://wiki.opensourceecology.org/wiki/Electrical_Boxes"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The first box of 12 ga multiwire is always a double (20.25 ci); for 14 ga it is 18.25 ci.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A standard 18 cu in box is 2.85 inches deep.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "By default the box is attached on the right side of the second stud from the left.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "New work is preferred; new work boxes are simplest.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For wire hold and location, a 1.5 inch hole would work and allow a surface mounted box; drilling it is fast, location is possible with a magnet, and it is enough to take out wire and small enough to cover with a blank plate.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "One deck prefers new work boxes as simplest; another says design-for-tolerancing uses old work boxes with built-in clamps. Which should new builds use, or does each fit a different case?",
+  "The Design Guide rejects transfer marking because the panel is lifted twice, and the box deck uses magnetic marking that transfers the mark automatically. Which marking method should new builds use?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "The wiki lists 48 inches to the top of a box, with a question mark. What is the final box height?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules."
+ ],
+ "open_count": 11
+}

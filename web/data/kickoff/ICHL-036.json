@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-036",
+ "name": "Utility Wall Integration",
+ "wiki_page": "Utility Wall Integration",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Integration system / coordination object. Scope: Defines how the utility wall combines framing, plumbing, electrical, fixtures, cabinetry, and service access into one coordinated zone. Boundary: excludes the full detailed schema of each constituent subsystem when it can be referenced independently.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Utility Wall Integration page links a slide on install logic for water and plumbing, with design-for-tolerancing.",
+   "source": {
+    "title": "Utility Wall Integration",
+    "url": "https://wiki.opensourceecology.org/wiki/Utility_Wall_Integration"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "One utility wall closure step is to add components: 5 boxes, including an access panel between 39 and 53 inches.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The heater center is 49 inches from the wall.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Frame the front wall and blocking, transfer the magnet locators to the front wall, add beadboard, then route the boxes.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Only a fully tested and frozen design can be digitized to the point of a quad module build.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "There may be 30 boxes; each takes 2 minutes to route, and a template would also take 2 minutes, so about 2 hours of routing after locating.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "Water lines are the only complication for blocking: the pipe goes through blocking, but only one wall is installed at a time, and precise holes have to be drilled.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "One slide drills a 1.5 inch hole through the beadboard above the magnet; another drills a 2 inch hole for water with about half an inch of tolerance each way. Which size should new builds use, or are these different holes?",
+  "In a sentence or two, what is this module and what job does it do in the building?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "The utility wall closure has 5 boxes, including an access panel between 39 and 53 inches. What are the other boxes, and how high is each above the floor?",
+  "What gets fastened to what, with which fastener, how many, and in what pattern?",
+  "The deck says only a fully tested and frozen design can be digitized to the point of a quad module build. Is the utility wall design frozen enough to document the quad module route?"
+ ],
+ "open_count": 15
+}

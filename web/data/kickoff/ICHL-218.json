@@ -1,0 +1,72 @@
+{
+ "id": "ICHL-218",
+ "name": "Outlet Covers",
+ "wiki_page": "Outlet Covers",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical finish component. Scope: Defines faceplates/covers closing electrical device boxes, including fit and orientation. Boundary: excludes the device, box, and branch wiring.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Outlet Covers wiki page's one build doc is about double covers with a blank.",
+   "source": {
+    "title": "Outlet Covers",
+    "url": "https://wiki.opensourceecology.org/wiki/Outlet_Covers"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "For double outlet covers (one hole for the outlet, the other blank), the alternatives listed include a double plate with one blank and a blank wall plate insert in a 10 pack.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The Decora Edge does not allow 14 and 12 gauge wire to be inserted in adjacent slots; for this, a ferrule is needed.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Use a double Decora plate with a blank insert, not a combination plate, which is 3x as expensive; this saves on distinct part count.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Premap all kinetic switches and set up a pairing station from a power strip and 10 gauge wires; it saves walking up and down the ladder to pair.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A cover-up cover plate only works to cover a non-decorator device, because a decorator has no mid hole; or an adapter can cover a non-decorator with a decorator.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Do covers go on right after the device is wired, or after paint? What is the orientation rule for the plate?",
+  "Is this right? Devices, fixtures, switches and alarms installed into roughed-in boxes after paint, with the same termination and cover steps.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 10
+}

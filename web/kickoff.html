@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add to the wiki with a chatbot · Iconic Tutor</title>
+<meta name="description" content="Pick a part of an OSE house, talk it through with any chatbot, and put what you know on the wiki.">
+<link rel="stylesheet" href="css/path.css"><link rel="stylesheet" href="css/suite.css"><link rel="stylesheet" href="css/kickoff.css">
+<script type="module" src="js/suite.js"></script><script type="module" src="js/kickoff.js"></script></head>
+<body><header class="suite">
+  <a class="brand" id="studio-home" href="academy.html"><b aria-hidden="true">✳</b> Iconic Tutor <span>Open Source Ecology</span></a>
+  <nav aria-label="Iconic Tutor"><a id="back-to-studio" href="academy.html">Academy</a></nav>
+</header>
+<main class="kickoff">
+  <h1>Add to the wiki with a chatbot</h1>
+  <p class="lead">Pick something in an OSE house. See what OSE knows and what is missing. A chatbot asks you one question at a time and writes the wiki draft from your answers.</p>
+  <p id="status" role="status"></p>
+
+  <section aria-labelledby="pick-h"><h2 id="pick-h"><b>1</b> Pick one thing</h2>
+    <div id="parts" class="cards"></div>
+    <form id="find"><label>Or find a house module <input id="module" list="modules" autocomplete="off" placeholder="Electrical Boxes"></label><datalist id="modules"></datalist><button type="submit">Show it</button></form>
+  </section>
+
+  <div id="chosen" hidden>
+    <section aria-labelledby="see-h"><h2 id="see-h"><b>2</b> <span id="name"></span></h2>
+      <p id="about"></p><p id="job"></p>
+      <div class="two"><div><h3>What OSE has</h3><ul id="known"></ul><p id="download"></p></div><div><h3>What is missing</h3><ul id="open"></ul></div></div>
+      <form id="measure" hidden><h3>Measure the real part</h3>
+        <p>Use a caliper. Type inches, like 3 5/8 or 3.625. Leave a size empty if you have not measured it.</p>
+        <div class="measuring"><div id="picture"></div><div id="sizes"></div></div>
+        <p id="check" role="status"></p>
+        <p><button id="save-part" type="button" hidden>Save the part file</button> <a id="bench" href="bench.html" hidden>Open it in Make a part</a></p>
+      </form>
+    </section>
+
+    <section aria-labelledby="ask-h"><h2 id="ask-h"><b>3</b> Talk it through</h2>
+      <p>Copy this and paste it as your first message in any chatbot. Free ones work.</p>
+      <p><button id="copy-prompt" class="main" type="button">Copy the prompt</button></p>
+      <details><summary>Read the prompt</summary><textarea id="prompt" readonly rows="16" aria-label="Prompt"></textarea></details>
+    </section>
+
+    <section aria-labelledby="back-h"><h2 id="back-h"><b>4</b> Bring the draft back</h2>
+      <label for="draft">Paste the chatbot's last message here.</label>
+      <textarea id="draft" rows="9" spellcheck="false"></textarea>
+      <ul id="problems"></ul>
+      <div id="ready" hidden>
+        <p>Read every line. It goes on a public page, so it should say what you know and nothing more.</p>
+        <textarea id="wiki" readonly rows="12" aria-label="Wiki text"></textarea>
+        <p><button id="copy-wiki" class="main" type="button">Copy the wiki text</button> <a id="talk" target="_blank" rel="noopener noreferrer">Open the wiki discussion page ↗</a></p>
+        <p class="quiet">You need a wiki account. Paste the text into the large box and save the page.</p>
+      </div>
+    </section>
+  </div>
+</main></body></html>

@@ -1,0 +1,72 @@
+{
+ "id": "ICHL-090",
+ "name": "Power Center Module",
+ "wiki_page": "Power Center Module",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical equipment module. Scope: Defines the coordinated physical module that carries major service/power-center equipment and required support geometry. Boundary: excludes downstream branch circuits and PV array hardware except at explicit connections.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Power Center page lists a slide noting the power center was modularized in SH7.",
+   "source": {
+    "title": "18 Power Center",
+    "url": "https://wiki.opensourceecology.org/wiki/18_Power_Center"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "When connecting the main wires, use antioxidant conductive paste; the NEC does not require it, but it makes better contact.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Ground and neutral are bonded only at the main panel.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Mounting the main panel and meter box is estimated at 15 minutes.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Stock and cutting",
+   "text": "The bell end goes over the spigot; spigots never go inside pipe.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  }
+ ],
+ "open": [
+  "At SH7 the power center was modularized. Which pieces ride in that module and which are still installed separately on site?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code."
+ ],
+ "open_count": 12
+}

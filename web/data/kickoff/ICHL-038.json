@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-038",
+ "name": "Build Workflows",
+ "wiki_page": "Build Workflows",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Development / construction process. Scope: Defines build sequences, dependencies, parallelizable work, handoffs, and completion gates. Boundary: excludes the physical geometry of the resulting modules except where sequence depends on it.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The breakdown into 241 modules does not reflect specific sequencing; swarm builds parallelize build steps on a large scale, limited only by the number of participants.",
+   "source": {
+    "title": "Iconic CAD Housing Library",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The scope of each subassembly is set to maximize the work done during the benchtop prep phase; ideally no problem-solving is done on site, because all considerations are made in the design and documentation phase.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "In an ideal situation with around 200 non-expert participants, all the modules could be prepared in one day while the foundation is prepared, installed on the second, finished on the third, with a final punch list on the fourth day.",
+   "source": {
+    "title": "Iconic CAD Housing Library",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "After beadboard is installed on the first side of a double wall, and before closing up the wall cavity, verify that the water heater inlet PEX and any other PEX is not nailed through.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "A task list puts a complete rough electrical test, a water system pressure test and a rough plumbing test after the second story interior walls are installed and MEP is interconnected, and before beadboard and interior insulation.",
+   "source": {
+    "title": "Task Breakdown",
+    "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The exterior workflow lists, in this order: foundation, sill plate, structure modules build, first floor platform, skin, exterior assemblies, roof.",
+   "source": {
+    "title": "Task Breakdown",
+    "url": "https://docs.google.com/presentation/d/1veFm-385IVk2HBFTsLdV9kbLoxFiUBnPgb0uPM8eTuY"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A 5 day build method for a trained crew of 24 is under development.",
+   "source": {
+    "title": "Iconic CAD Housing Library",
+    "url": "https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library"
+   }
+  }
+ ],
+ "open": [
+  "One source says to mask the interior door hinges before painting, the other says do not mask them and instead take the doors off at the end and clean the hinges in hot water. Which do we do?",
+  "In a sentence or two, what is this module and what job does it do in the building?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?"
+ ],
+ "open_count": 19
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-009",
+ "name": "Electrical Trenching",
+ "wiki_page": "Electrical Trenching",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Site utility trench / conduit assembly. Scope: Defines the route, excavation, depth/grade, bedding/backfill, house-entry relationship, and all conduit necessary for the electrical service between the utility service and the power meter at the house. Boundary: extends from the utility pole or ground-mounted transformer at the utility end all the way to the power meter at the house end, including the complete conduit …",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The trencher must leave at least 24 inches to the top of the PVC.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The bell end goes over the spigot; spigots never go inside the pipe.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "A small section of conduit toward the pole is buried so the pipe cannot move toward or away from the pole while the house side of the conduit is finished.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The 2.5 inch conduit run is straight with no bends and buried at least 24 inches below natural ground.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The trench is buried right after digging so the crew does not need a second equipment rental trip.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Use a plane or rotary laser, not a transit, which requires 2 people; set the laser down at the house corner as reference on a solid block.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "The deck says to bury everything, and notes that in case of rain the conduit will float up.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Is this right? Earthwork laid out from the site plan: grading and utility trenches dug to depth and grade with bedding and backfill, whatever pipe or conduit goes in them.",
+  "The deck digs 34 inches deep on the pole side and 30 on the house side, with at least 24 inches to the top of the pipe. Are those the depths new builds should use?",
+  "If the utility is a different company, who sets the minimum cover and the conduit size?"
+ ],
+ "open_count": 9
+}

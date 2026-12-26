@@ -1,0 +1,78 @@
+{
+ "id": "ICHL-151",
+ "name": "Heat Pump Module",
+ "wiki_page": "17 Heat Pump",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "On SH7 the heat pump has been modularized to a single 3x5 foot module, with 3 feet being the width of metal siding.",
+   "source": {
+    "title": "17 Heat Pump",
+    "url": "https://wiki.opensourceecology.org/wiki/17_Heat_Pump"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "HVAC system module. Scope: Defines the coordinated heat-pump heating/cooling system as a module, including indoor/outdoor equipment and required interfaces. Boundary: excludes building-wide envelope design and unrelated ventilation equipment.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "A one-hour complete video of the SH7 heat pump build is referenced.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "The SH2 heat pump slide lists a Senville 12k BTU unit with a 15A fuse.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A heat pump module diagram labels exterior mount blocking, interior mount blocking, interior unit mount, drain assembly and AC disconnect.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The SH7 heat pump module is 3 feet 2 inches wide and 5 feet high.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Flare joints get Nylog on the flare only, not the threads.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "When building in winter, the heat pump is done first.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "One cheatsheet says 3 inch PVC for the through-wall penetration, the installation cheatsheet says 2.5 inch PVC, and another slide gives 3 inch PVC in a 3.5 inch hole but asks about 2 inch. Which should new builds use?",
+  "The penetration slide says the line set is 16 feet; the heat pump mount slide says a 6 foot lineset is ok. What length should new builds use?",
+  "The circuit list gives the heat pump a 30A 10/2 circuit; the SH2 slide has a 12k unit on a 15A fuse and says a 24k unit takes 20A but 30A won't hurt. Which unit size and breaker do new builds use?",
+  "A slide says the SH7 module is 3 feet 2 inches wide; the wiki calls it a 3x5 foot module, with 3 feet the width of metal siding. Which width do we draw?"
+ ],
+ "open_count": 4
+}

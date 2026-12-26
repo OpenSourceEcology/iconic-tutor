@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-056",
+ "name": "Extreme Collaboration",
+ "wiki_page": "extreme collaboration",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "Because the design is modular, a team of any size can collaborate if the design is broken up clearly.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Collaboration process. Scope: Defines high-parallelism team coordination, role handoffs, and swarm-build working methods. Boundary: excludes the physical modules being built and formal organizational governance beyond the build process.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "For the designer programs, the notes conclude that a one-person team is easiest with a monolithic approach, while for speed with a large team and short time, do a large redundant swarm of small programs merged into one Designer.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The goal of the Iconic CAD swarm process is full public engagement for anyone who believes they can design things.",
+   "source": {
+    "title": "Iconic CAD Housing Interfaces + Build Order + Validation",
+    "url": "https://docs.google.com/presentation/d/17T0oAaNGr7jpFIz6awD-eabs-Rxf831s9BxTDx549Mw"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The design guide plans 120 modules with a team of 16 each, in 3 shifts of 8 hours, 6000 people in all, using a tag-team method: learn how to take off from where someone left.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "The swarmable approach is fast but wastes effort through redundancy and needs a separate coordination step at the end to combine all parts into one file.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What it is",
+   "text": "The design guide calls Collaborative Literacy the critical ingredient: understanding how to work with a crew of 2000 so it does not become an out-of-control mess.",
+   "source": {
+    "title": "Seed Eco-Home Design Guide",
+    "url": "https://docs.google.com/presentation/d/1N1lS8RBMy0Y0JnR_h1tz23CYFoR5zespNG4T5m4nnZE"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "In the community swarm build route, a swarm of 24 is the minimum, but it is better with 48 people, for an easy finish in 5 days.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "What gets fastened to what, with which fastener, how many, and in what pattern?",
+  "When one person hands a half-finished module to the next shift, what must the handoff note contain so the next person can continue?"
+ ],
+ "open_count": 18
+}

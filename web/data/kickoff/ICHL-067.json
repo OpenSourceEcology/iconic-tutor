@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-067",
+ "name": "Roof Membrane Detail",
+ "wiki_page": "Membrane Detail",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Roof-envelope detail. Scope: Defines the local roof-membrane geometry at a specific edge, penetration, transition, or termination condition. Boundary: excludes the entire roof membrane field and supporting roof structure.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Membrane Detail page links a build deck slide with the EPDM detail and termination bar.",
+   "source": {
+    "title": "Membrane Detail",
+    "url": "https://wiki.opensourceecology.org/wiki/Membrane_Detail"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Bottom line: blocking for the top band is 8 inches, the band is 1x10, and the termination bar starts 5 inches below the EPDM.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "At the front, use water stop, install the termination bar pinching the EPDM under it, and trim the excess EPDM off.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The work flow asks whether the roof is priority before the sides and says it should be: insulation screwed in with 6 inch screws and taped, then EPDM with termination bar and water stop behind.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Drip cap comes in two SKUs; the generic one is half the price and not special order.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "No direct UV falls onto the EPDM; the roof trim shades it.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The top band is nailed with a framing nailer.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Is this right? Low-slope EPDM roof: cant strip, membrane, termination bar, drip edge and top band, then gravel or living-roof ballast, sharing adhesives and edge details.",
+  "The notes say the drip cap is 1.25 inches and the CAD needs correcting. Is 1.25 inches right for new builds?",
+  "With 5 inches of insulation instead of 4, the notes say the top band can be lowered. Does the termination bar still start 5 inches below the EPDM?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

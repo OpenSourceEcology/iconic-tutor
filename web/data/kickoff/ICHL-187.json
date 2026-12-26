@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-187",
+ "name": "Kitchen Sink Plumbing",
+ "wiki_page": "Kitchen Sink Plumbing",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Fixture plumbing integration assembly. Scope: Defines water and drain connections immediately serving the kitchen sink within cabinet/counter geometry. Boundary: excludes upstream rough-water/DWV systems and the sink/cabinet geometry except interfaces.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A materials list gives silicone for sinks (any) or for the kitchen sink (clear), with an undermount nozzle.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Pipe strap and blocks support the pipes so no pipe is unsupported, and runs must be supported every 3 feet.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "In kitchen finalization, the faucet is attached, then the sink is mounted from the underside with caulk.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "For the second floor tub drain, the goal is solid fittings, as code requires solid PVC when the drain is concealed.",
+   "source": {
+    "title": "Second Floor Bath Tub Drain",
+    "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "For the dishwasher drain, the extension is already included inside the dishwasher, and the hose gets a high loop behind the sink.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "How you know it is right",
+   "text": "The vacuum strategy uses a common shop vac and avoids water; a water column test may be problematic when water is not connected yet, in winter, with tough inspectors, or if a test cap blows. The only big extra is a $10 pressure gauge.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Where do the kitchen sink hot and cold supply stubs and shutoff valves sit relative to the cabinet back and the sink drain?",
+  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 8
+}

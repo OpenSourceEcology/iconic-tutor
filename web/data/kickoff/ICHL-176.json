@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-176",
+ "name": "Garage Door",
+ "wiki_page": "33 Garage Door",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Large opening assembly. Scope: Defines garage-door panels/tracks/springs or mounting envelope, rough opening, clearances, and structural interfaces. Boundary: excludes garage-door opener electronics and surrounding wall framing beyond required support.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Garage Door page's build doc folder links slides on mounting garage doors.",
+   "source": {
+    "title": "33 Garage Door",
+    "url": "https://wiki.opensourceecology.org/wiki/33_Garage_Door"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The three upper sections are identical; only the bottom section has the weather strip.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The garage door is nominally the same size as the rough opening, hence the stop molding.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The flag bracket takes 3 lag bolts into 2x material, predrilled 3/16 inch for 5/16 inch lags.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The door weighs about 200 lb.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Trim piece 2 is installed before piece 1 for tolerancing, so 2 defines the vertical and attachment points of 1 and 1 need not be shimmed to the door frame; this is part of the Trim-for-Shim Doctrine.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "The door installation work doc names Model 5ST instructions and says to use the door reinforcement bracket.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is the spring tension set with the door up or down?",
+  "Is this right? Prehung or purchased doors, windows and garage doors set into framed openings, shimmed, fastened and sealed, with their hardware.",
+  "The install used Model 5ST instructions. What width and height is the door we build?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "The door instructions want a 2x6 frame around the door for all hardware, and the build notes suggest 1x8 trim cut to 6.75 inches. What frame should new builds use?"
+ ],
+ "open_count": 7
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-095",
+ "name": "Rough Electrical",
+ "wiki_page": "30 Rough Electrical",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical installation phase / system. Scope: Defines concealed boxes, raceways/cables, routing, supports, and rough-in before finish devices are installed. Boundary: excludes finish devices/fixtures and service-side equipment when separately modeled.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "A non-quad build may sometimes be necessary in the absence of skill or prep.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Leave 8 inches of wire hanging from the clamp location.",
+   "source": {
+    "title": "SEH 4 Electrical Build",
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Horizontal cable runs are stapled every 4.5 feet, and within 12 inches of a box.",
+   "source": {
+    "title": "SEH 4 Electrical Build",
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Boxes are located by reading their location from the blueprints, then adding the card stock and magnet.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Integrated design-build calls for reducing the 27 steps to 3, module step, interconnect and finish wire, with the design and module build stage doing most of the work up to stripping wires.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For wire hold and location, a 1.5 inch hole would work and allow a surface mounted box; drilling it is fast, location is possible with a magnet, and it is enough to take out wire and small enough to cover with a blank plate.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules.",
+  "Is the quad module route the standard now, with the non-quad route only a fallback?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 8
+}

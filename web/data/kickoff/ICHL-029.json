@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-029",
+ "name": "Penetrations",
+ "wiki_page": "Penetrations",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "Penetrations are a critical aspect of interface design; if planned and not an afterthought, they save thousands of dollars on the cost of a house.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Cross-system opening / interface feature. Scope: Defines intentionally created openings through structure or envelope for utilities, vents, ducts, or other services. Boundary: excludes the service equipment itself and accidental field holes not represented as designed penetrations.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "Interior device mounting penetrations go through the interior sheathing: electrical boxes, appliances, the heat pump MEP hole, washer, water supply and the water shutoff compartment.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "A 2x6 lumber square with a 3.625 inch hole holds the main stack vent pipe.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The main stack vent is a 4 inch hole, 68.25 inches from the back, at the top.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Where a wire penetration through studs cannot be avoided, the studs are notched instead of drilled, and protector plates are used.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "All exterior MEP should be built in at the Exterior Module Build Phase.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "To mark water line penetrations on beadboard, tape a magnet over the hole, pre-fit the beadboard held with a finish nail, locate the penetrations with a magnet and mark the beadboard with a marker.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "The penetration strategy slide says do siding penetrations at the framing stage, but with metal siding, install the siding and then cut. Which siding do new builds use, and so when is the hole cut?",
+  "What may a designer change on this, and within what limits? What must never change?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "Why do we build it this way and not the usual way? What did earlier builds teach?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 13
+}

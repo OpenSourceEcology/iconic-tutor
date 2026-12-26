@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-016",
+ "name": "Window Framing",
+ "wiki_page": "Window Framing",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the window, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The 4 Framing page lists, under Build Docs, a Windows link to the slide deck that documents window framing.",
+   "source": {
+    "title": "4 Framing",
+    "url": "https://wiki.opensourceecology.org/wiki/4_Framing"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "Use 4 foot wide modules, with a height of 8, 9 or 10 feet.",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The window opening has a header directly above the rough opening, with cripples above the header.",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Minimum window sill height is 2 feet, so small children cannot fall out.",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Use a double top plate and ignore advanced framing, because advanced framing requires more explaining to code officials.",
+   "source": {
+    "title": "Iconic CAD Protocol",
+    "url": "https://docs.google.com/presentation/d/1xBq9Hp_XhcPzWhtWVu2-3kU_Hj7t7qpGWBxpolIZES8"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  }
+ ],
+ "open": [
+  "The slide says to read header size and jack studs from a header span table but does not give the table. What header and how many jack studs does each of our window widths get?",
+  "How much bigger than the window is the rough opening, in width and height?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
+  "The header example is a single 2x6 in a 24 foot wide, single story building. Is the header sized differently for a two-story building?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 11
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-041",
+ "name": "Master Fastener List",
+ "wiki_page": "Master Fastener List",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Reference / fastener registry. Scope: Defines fastener types, sizes, and intended uses across housing modules. Boundary: excludes non-fastener parts, tools, and connection geometry beyond what is needed to identify use.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Master Fasteners Schedules section lists as its headings: what types of fasteners to use, how many to use, the use cases for them, and the first principles calculations behind this.",
+   "source": {
+    "title": "Master Fastener List",
+    "url": "https://wiki.opensourceecology.org/wiki/Master_Fastener_List"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Deck screws are used for exterior construction.",
+   "source": {
+    "title": "Fasteners",
+    "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "2x height is 5.5 inches standard, with a range of 1.5 to 11.25 inches.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "A 5/16 inch, 3 inch long Spax screw (T40 bit, 50 cents) is noted as about 2x the strength of the Simpson Strong Tie SDWS, with 300 lb pullout and 900 lb shear; the line is marked for checking.",
+   "source": {
+    "title": "Fasteners",
+    "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "A 3 inch deck screw is priced at 5.3 cents.",
+   "source": {
+    "title": "Fasteners",
+    "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The Strong Drive SDSW22300DB 3 inch screw costs 50 cents and uses a T40 bit.",
+   "source": {
+    "title": "Fasteners",
+    "url": "https://wiki.opensourceecology.org/wiki/Fasteners"
+   }
+  },
+  {
+   "label": "What goes wrong",
+   "text": "1-1/4 inch T25 screws are specified for temporary holding only; T25 identifies the drive, not drywall fastener suitability.",
+   "source": {
+    "title": "Build Cheatsheets - Hangar + RLF",
+    "url": "https://docs.google.com/presentation/d/1UWzIanNFRqPP5td7yyYe-ZYHQwtEC-d2u8VBY6wPIfs"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "The Master Fastener List names fastener types, counts, use cases and calculations as its headings. Where is the actual schedule of which fastener to use for each job?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Registries other modules cite (tools, parts, fasteners, hardware families) rather than things that get built.",
+  "The 3 inch Strong Drive part number is written SDSW22300DB, but the same Simpson screw is called SDWS elsewhere on the page. Which spelling is correct?"
+ ],
+ "open_count": 11
+}

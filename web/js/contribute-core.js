@@ -60,7 +60,7 @@ export function staleSources(task, draft) {
   return draft.source_ids.filter(id => !task.sources.some(s => s.id === id && s.revision === draft.source_revisions[id]));
 }
 
-function sourceURL(value) {
+export function sourceURL(value) {
   try {
     const url = new URL(value);
     decodeURIComponent(url.pathname); // Reject malformed percent escapes before comparing source paths.
@@ -120,7 +120,7 @@ export function readiness(task, draft) {
   return issues;
 }
 
-function literal(value) {
+export function literal(value) {
   // Encode the characters that could terminate nowiki before wrapping contributor input.
   // Collapse newlines to keep each value within its own wiki list item.
   return '<nowiki>' + value.trim().replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')

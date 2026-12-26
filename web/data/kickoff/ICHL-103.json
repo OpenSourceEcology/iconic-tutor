@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-103",
+ "name": "Water Heater Circuits",
+ "wiki_page": "Water Heater Circuits",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical branch-circuit set. Scope: Defines dedicated circuit requirements and routing/termination for water-heating equipment. Boundary: excludes plumbing connections and water-heater internals.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The on-demand heater is fed by a 6/2 from the source.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "For water heater 2 the slide gives 27 to 42 inches from the ceiling.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "A wire hole through the wall allows simple wiring using the heater's built-in junction box; a note says the wire can go directly through the wall into the heater junction clamp.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Wire is protected with protector plates when it runs 1.25 inches or less from the edge of a framing member.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Integrated design-build calls for reducing the 27 steps to 3, module step, interconnect and finish wire, with the design and module build stage doing most of the work up to stripping wires.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For wire hold and location, a 1.5 inch hole would work and allow a surface mounted box; drilling it is fast, location is possible with a magnet, and it is enough to take out wire and small enough to cover with a blank plate.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "Stock and cutting",
+   "text": "Wire length for bottom boxes is the horizontal distance plus 5 feet, including the rise at both sides.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "One slide lists the minitank heater at 120V 20A; the circuit list gives it a dedicated 15A circuit. Which do we wire?",
+  "One slide shows a 60A feed to the water heater; another says the installation manual calls for 6/2 wire and a 70A breaker. Which breaker do we use?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "How many inches of heater wire stay sticking out of the wall?",
+  "Walk through building one, in order. What has to be finished before you can start?"
+ ],
+ "open_count": 13
+}

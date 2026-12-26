@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-049",
+ "name": "Overhead Crane",
+ "wiki_page": "overhead crane",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "The overhead crane design rationale is to hang it from the existing ridge using OSB bonding plates.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Construction tool / equipment. Scope: Defines use and relevant configuration of the overhead crane for ICHL construction. Boundary: excludes the building component being acted on and unrelated equipment capabilities.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The core is a strongback made from 2x4 connected to a 2x6, hung with OSB and reinforced on the bottom with 3/4 inch OSB or plywood.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Clearances: 0.25 inch between carriage and rail bottom, and 1/8 inch between rail and carriage side.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The 2x6 to 2x4 connection uses Simpson HD wood screws at 5 inches on 16 inch centers.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Build: attach a 2x6 under the existing ridge with ply plates, attach the 2x6 strongback, reinforce with plywood, make the carriage and slip it on the rail, then put stops on both ends.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "After the sill plates are set by measurement and survey, the as-built space is measured and module sizes are modified as needed.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The design strength is 600 lb.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is the Simpson HD screw pattern really 5 inches on 16 inch centers, or is that 5 inch screws on 16 inch centers?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+ ],
+ "open_count": 8
+}

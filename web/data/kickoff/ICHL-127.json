@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-127",
+ "name": "Interior Rough Plumbing",
+ "wiki_page": "27 Rough Plumbing",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Interior DWV rough-in system. Scope: Defines concealed drain/waste/vent routing, supports, slopes, stacks, and fixture rough locations before finishes. Boundary: excludes domestic-water piping and finish fixtures.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Rough Plumbing page links an SH7 slide on in-floor plumbing for a framed floor, a concept with parts.",
+   "source": {
+    "title": "27 Rough Plumbing",
+    "url": "https://wiki.opensourceecology.org/wiki/27_Rough_Plumbing"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The entire rough plumbing consists of 14 PVC subassemblies, starting with the floor 1 shower, module 1 main bottom and top, toilet and main drain.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The bathroom 2 double sink plumbing assembly requires 33 inches of drain separation.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Pipe strap and blocks support the pipes so no pipe is unsupported, and runs must be supported every 3 feet.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Plumbing Build 2 gives the order to plumb: island sink, shower 1, toilet 1, sink 1, toilet 2, sink 2, shower tub 2, exit and vent.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "For the second floor tub drain, the goal is solid fittings, as code requires solid PVC when the drain is concealed.",
+   "source": {
+    "title": "Second Floor Bath Tub Drain",
+    "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "At what height does the double fixture tee sit at the top of Module I1?",
+  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
+  "One slide says to plumb the island sink first and the exit and vent last. Is that still the order for the current build?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 7
+}

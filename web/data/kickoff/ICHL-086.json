@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-086",
+ "name": "Window Trim Assemblies",
+ "wiki_page": "Window Trim Assemblies",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Opening trim assembly. Scope: Defines exterior window trim pieces, joints, clearances, and interfaces to window and cladding. Boundary: excludes window unit/frame and general siding field.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Versions we build",
+   "text": "First floor windows with integrated J-channel get their trim after the siding.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "In the trim assembly, 1x4 is screwed to the underlying 1x1.5, and J-channel is added on 3 sides, not the bottom, with 1.5 inch screws into the treated lumber.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On the 1st floor Bottom Window Trim slide, the circled dimensions are undersized by 1/4 inch because they are nominal window dimensions and the actual size is 1/2 inch less; this leaves a 1/8 inch tolerance.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The window box attaches to framing with deck screws for a 200 lb design load: 4 deck screws and 4 framing nails, with the holes caulked.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The Build 4 window outside trim procedure covers 10 windows, 40 pieces.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "All trim is stained in place before the white trim is installed, so there is no need for a separate staining step.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "Trim paint: lay the trim out on the floor and paint standing up with a 3/4 inch nap roller on an extender handle, using a tray and tray liner.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 2",
+    "url": "https://docs.google.com/presentation/d/1VgnMRi9HchaZut-AM6nJk28HFXyna09XfRaCudz1AU4"
+   }
+  }
+ ],
+ "open": [
+  "One trim cut list gives 43 inch tops in 1x4 trim, with a blank for the real length, while Build 4 measures 43-1/2 inches for the width on its stained trim. Which should new builds use, or do both stand for different trim types?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Is this right? Panel siding, battens, starter strip, J-channel, bands and trim fastened over the wrap with the same layout and nailing rules.",
+  "First floor windows with integrated J-channel get their trim after siding, and second floor flange-only windows get a trim assembly with J-channel before siding. Is that still the rule?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 8
+}

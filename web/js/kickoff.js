@@ -1,0 +1,114 @@
+// Pick a part or a house module, talk it through with any chatbot, and check the draft it writes.
+import {boxPart, inches, promptFor, readDraft, talkURL, wikitext} from './kickoff-core.js';
+import {validatePart} from './part-model.js';
+import {safeLink} from './part-file.js';
+
+const $ = id => document.getElementById(id), make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+const say = (text, bad = false) => { $('status').textContent = text; $('status').classList.toggle('bad', bad); clearTimeout(say.timer); if (text && !bad) say.timer = setTimeout(() => say(''), 5000); };
+const get = async name => { const r = await fetch(`data/kickoff/${name}.json`); if (!r.ok) throw Error(name); return r.json(); };
+let item, measured = {}, part = null, turn = 0;
+
+const key = () => 'ose.kickoff.' + item.id;
+const remember = () => { try { localStorage.setItem(key(), JSON.stringify({measured, draft: $('draft').value})); } catch { /* the page still works without it */ } };
+const recall = () => { try { return JSON.parse(localStorage.getItem(key())) || {}; } catch { return {}; } };
+
+// Letters match the size list. The picture is not to scale.
+const BOX = `<svg viewBox="0 0 520 330" role="img" aria-label="Front and side of the box with lettered sizes"><g fill="#ece1c8" stroke="#27382d" stroke-width="2">
+<path d="M70 45h110v240H70z"/><path d="M78 73h94v184H78z" fill="#fff"/><path d="M107 73h36v30h-36zM107 227h36v30h-36z"/><circle cx="125" cy="88" r="6" fill="#fff"/><circle cx="125" cy="242" r="6" fill="#fff"/>
+<path d="M330 45h9v20h131v200H339v20h-9z"/></g><path d="M339 73h123v184H339M339 103h123M339 227h123" fill="none" stroke="#27382d" stroke-dasharray="6 4"/>
+<g fill="none" stroke="#0f7a4e" stroke-width="1.5"><path d="M70 308h110M70 302v12M180 302v12M40 45v240M34 45h12M34 285h12M205 88v154M199 88h12M199 242h12M178 88h21M178 242h21M330 308h140M330 302v12M470 302v12M495 65v200M489 65h12M489 265h12M78 165h-34M107 118h36M107 112v12M143 112v12M152 73v30M147 73h10M147 103h10M326 36l8 14M131 92l22 38"/></g>
+<g fill="#0f7a4e" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle"><text x="125" y="327">A</text><text x="509" y="171">B</text><text x="400" y="327">C</text><text x="55" y="160">D</text><text x="27" y="171">E</text><text x="322" y="33">F</text><text x="217" y="171">G</text><text x="160" y="145">H</text><text x="117" y="134">J</text><text x="164" y="94">K</text></g>
+<g fill="#27382d" font-family="sans-serif" font-size="14" text-anchor="middle"><text x="125" y="25">Front</text><text x="400" y="25">Side</text></g></svg>`;
+
+function check() {
+  const bad = [];
+  for (const input of $('sizes').querySelectorAll('input')) {
+    const wrong = input.value.trim() !== '' && inches(input.value) === null;
+    input.setAttribute('aria-invalid', wrong); if (wrong) bad.push(input);
+  }
+  $('prompt').value = promptFor(item, measured);
+  part = null;
+  let text = bad.length ? 'Type sizes in inches, like 3 5/8 or 3.625.' : '';
+  if (item.label_volume && !bad.length) {
+    const box = boxPart(item, measured), left = box.missing.length;
+    if (left) text = left === item.measure.length ? '' : `${left} size${left === 1 ? '' : 's'} left to measure before the part can be drawn.`;
+    else {
+      const wrong = validatePart(box.part);
+      if (wrong.length) text = 'These sizes do not make a box. ' + wrong[0].message;
+      else {
+        part = box.part;
+        const off = Math.abs(box.volume / item.label_volume - 1);
+        text = `These sizes hold ${box.volume.toFixed(1)} cubic inches. The label says ${item.label_volume}. ` + (off > .1 ? 'Measure the inside again, starting with depth and wall thickness.' : 'That is close enough to trust the measurements.');
+      }
+    }
+  }
+  $('check').textContent = text;
+  $('save-part').hidden = $('bench').hidden = !part;
+}
+
+function review() {
+  const text = $('draft').value;
+  $('problems').replaceChildren(); $('ready').hidden = true;
+  if (!text.trim()) return;
+  const draft = readDraft(text);
+  $('problems').append(...draft.problems.map(t => make('li', {className: 'bad', textContent: t})), ...draft.warnings.map(t => make('li', {textContent: t})));
+  if (draft.problems.length) return;
+  $('wiki').value = wikitext(item, draft); $('talk').href = talkURL(item); $('ready').hidden = false;
+}
+
+function show(next) {
+  item = next;
+  const kept = recall();
+  measured = kept.measured && typeof kept.measured === 'object' ? kept.measured : {};
+  $('name').textContent = item.name; $('about').textContent = item.about || ''; $('job').textContent = item.job || '';
+  $('known').replaceChildren(...item.known.map(k => {
+    const link = safeLink(k.source.url);
+    return make('li', {textContent: k.text}, make('small', {}, link ? make('a', {href: link, target: '_blank', rel: 'noopener noreferrer', textContent: k.source.title}) : k.source.title));
+  }));
+  if (!item.known.length) $('known').append(make('li', {textContent: 'Nothing with a source yet. Anything you know is new.'}));
+  const more = (item.open_count || 0) - item.open.length;
+  $('open').replaceChildren(...item.open.map(t => make('li', {textContent: t})), ...(more > 0 ? [make('li', {textContent: `${more} more questions after these.`})] : []));
+  $('download').replaceChildren(...(item.download ? [make('a', {href: item.download.url, download: '', textContent: item.download.label}), '. ' + item.download.note] : []));
+  $('measure').hidden = !item.measure;
+  $('picture').innerHTML = item.label_volume ? BOX : '';
+  $('sizes').replaceChildren(...(item.measure || []).map(m => make('label', {}, make('b', {textContent: m.letter || ''}), make('span', {textContent: m.label}), make('small', {textContent: m.how}),
+    make('input', {type: 'text', value: String(measured[m.id] ?? ''), oninput: e => { measured[m.id] = e.target.value.slice(0, 20); remember(); check(); }}))));
+  $('draft').value = typeof kept.draft === 'string' ? kept.draft : '';
+  for (const b of $('parts').children) b.setAttribute('aria-pressed', b.dataset.id === item.id);
+  $('chosen').hidden = false;
+  history.replaceState(null, '', '?about=' + item.id);
+  check(); review(); say('');
+}
+
+async function pick(id) {
+  const mine = ++turn;
+  try { const next = parts.find(p => p.id === id) || await get(id); if (mine === turn) { show(next); return true; } }
+  catch { if (mine === turn) say('That one could not be loaded. Check your connection and try again.', true); }
+  return false;
+}
+async function copy(box, what) {
+  try { await navigator.clipboard.writeText(box.value); say(what + ' copied.'); }
+  catch { const d = box.closest('details'); if (d) d.open = true; box.focus(); box.select(); say('This browser would not copy it. The text is selected, so copy it yourself.', true); }
+}
+
+const [{parts}, modules] = await Promise.all([get('parts'), get('modules')]).catch(e => { say('The list could not be loaded. Reload the page.', true); throw e; });
+$('parts').append(...parts.map(p => { const b = make('button', {type: 'button', onclick: async () => { if (await pick(p.id)) $('see-h').scrollIntoView(); }}, make('strong', {textContent: p.name}), p.job); b.dataset.id = p.id; b.setAttribute('aria-pressed', 'false'); return b; }));
+$('modules').append(...modules.map(m => make('option', {value: `${m.name} (${m.id})`})));
+$('find').onsubmit = async e => {
+  e.preventDefault();
+  const words = $('module').value.trim().toLowerCase();
+  const found = words && (modules.find(m => words === m.name.toLowerCase() || words.includes(m.id.toLowerCase())) || modules.find(m => m.name.toLowerCase().includes(words)));
+  if (!found) return say('No module has that name. Pick one from the list.', true);
+  if (await pick(found.id)) $('see-h').scrollIntoView();
+};
+$('measure').onsubmit = e => e.preventDefault();
+$('draft').oninput = () => { remember(); review(); };
+$('copy-prompt').onclick = () => copy($('prompt'), 'Prompt');
+$('copy-wiki').onclick = () => copy($('wiki'), 'Wiki text');
+$('save-part').onclick = () => {
+  const a = make('a', {href: URL.createObjectURL(new Blob([JSON.stringify(part, null, 2)], {type: 'application/json'})), download: part.id + '.json'});
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); say('Part file saved. Open it in Make a part to draw it and send it to FreeCAD.');
+};
+const asked = new URLSearchParams(location.search).get('about');
+if (parts.some(p => p.id === asked) || modules.some(m => m.id === asked)) await pick(asked);
+document.documentElement.dataset.ready = 'true';

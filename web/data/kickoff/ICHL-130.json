@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-130",
+ "name": "Washer Drain",
+ "wiki_page": "Washer Drain",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Fixture DWV branch. Scope: Defines standpipe/trap/drain route and connection serving the clothes washer. Boundary: excludes washer supply hoses, appliance internals, and main stack beyond the branch connection.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Washer Drain page links a slide with the vBOM and pictures.",
+   "source": {
+    "title": "Washer Drain",
+    "url": "https://wiki.opensourceecology.org/wiki/Washer_Drain"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The final plumbing review shows a 2 inch washer standpipe, 30 inches tall.",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "A note says the washer drain needs to empty into the 3 inch drain, and asks whether the maximum run is set by the vent location; if so, the pipe should be 3 inch.",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "On the laundry utility module a protector plate goes over the trap area, and the stub out of the trap slips into the utility wall on install.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "A condensing, ventless washer/dryer is used.",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The washer can share an air admittance valve with the bathroom sink.",
+   "source": {
+    "title": "SEH 4 Plumbing",
+    "url": "https://docs.google.com/presentation/d/1Ahs02Qxyprzoiu1zv76kwfKg78MSKjO6be-TdyM1r-U"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "The whole rough plumbing is 14 PVC subassemblies, prepared in 2 to 4 hours from detail blueprints.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "How far can the washer drain run before it empties into the 3 inch drain, and does that make it a 3 inch pipe?",
+  "Is this right? PVC drain, waste and vent piping sized and sloped by code, solvent-welded, from fixture traps to the stack and slab rough-in, with the same drain test.",
+  "Is this right? Several drain assembly instructions dry fit parts before the final glue-up.",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What does this touch or connect to? For each neighbor, what has to line up?"
+ ],
+ "open_count": 7
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-097",
+ "name": "Overall Electrical Design",
+ "wiki_page": "Overall Electrical Design",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical system design / coordination artifact. Scope: Defines the overall electrical architecture, load organization, service/panel relationships, and major routing principles. Boundary: excludes detailed device placement and wire-by-wire installation unless referenced.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page says the overall design is largely based on SH2.",
+   "source": {
+    "title": "Overall Electrical Design",
+    "url": "https://wiki.opensourceecology.org/wiki/Overall_Electrical_Design"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "Leave 8 inches of wire hanging from the clamp location.",
+   "source": {
+    "title": "SEH 4 Electrical Build",
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Multiwire circuits need a double breaker with handle ties, or a single 2-pole breaker if the circuit also provides 240; here 2-pole breakers are used, as Leviton PON breakers do not appear to come in a handle-tie version.",
+   "source": {
+    "title": "SEH 4 Electrical Build",
+    "url": "https://docs.google.com/presentation/d/1l1ycc3gAJ97vf46UMln8og50HshmgkxQSXTrlnLDmgw"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Use 15A wire for all loads 15A or less, including 240V.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The design guide describes how the Seed Eco-Home 2 electrical system was designed.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "The guide's rules aim to reduce cost to about 25% of industry standards: half the savings from smart design and half from the owner builder doing the electrical work in the simplest way possible.",
+   "source": {
+    "title": "Electrical Design Guide",
+    "url": "https://docs.google.com/presentation/d/1qzTNV2n-UMCY6J5qQG_geLeMq_7ycntecO-R-snSdx0"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For wire hold and location, a 1.5 inch hole would work and allow a surface mounted box; drilling it is fast, location is possible with a magnet, and it is enough to take out wire and small enough to cover with a blank plate.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "List the pieces that make up one of these, with the material or stock size of each.",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Boxes placed from the box layout and cable pulled through framing to the panel before drywall, using the same staple, drill and labeling rules.",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What goes wrong most often on this, and what is the trick that prevents it?"
+ ],
+ "open_count": 10
+}

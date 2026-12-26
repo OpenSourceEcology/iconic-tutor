@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-220",
+ "name": "Toilet Installation",
+ "wiki_page": "X Toilet",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Plumbing fixture installation. Scope: Defines toilet fixture placement, flange seal/bolting, water connection, clearances, and functional check. Boundary: excludes rough DWV/water routing and bathroom accessories.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Toilet page links a build slide, noting that toilet installation starts with the wax ring.",
+   "source": {
+    "title": "X Toilet",
+    "url": "https://wiki.opensourceecology.org/wiki/X_Toilet"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Floor 1 flange is a 3x4 slab flange: 3.5 inch ID fits over 3 inch pipe and 4 inch OD fits inside 4 inch pipe.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The toilet bottom ceramic should have a 0.5-0.75 inch recess.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The toilet flange on the floor is designed to go above finished floor, and is fastened with 1/4 inch tapcons into concrete.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Once the location is set, the toilet ring is installed oriented so the 2 side bolt heads are on the left and right side.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "What we buy",
+   "text": "Toilets come with wax seals and the slide says just use that, though wax is a pain for maintenance and rubber (waxless) seals are made.",
+   "source": {
+    "title": "Build 8 - Cabinets + Stairs + Floor",
+    "url": "https://docs.google.com/presentation/d/1IglMwlvzJzA5S6ePZJcBh-0rtOnXw41Hl-RiOQfvbNk"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "On the shower water supply, escutcheons work with push-fit fittings; gentle wrenching was required (1 of 4 was done by hand), and the brass finish was protected with electrical tape.",
+   "source": {
+    "title": "Build 7 - Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1s5gIvejTcUfIEs09uzhcOh4ygYemDaVosFLBqeiJIG0"
+   }
+  }
+ ],
+ "open": [
+  "The toilet installation slide says just use the wax seal that comes with the toilet, but the vinyl floor notes use a Fernco seal where the floor is above the flange. Which seal should we use?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? Setting manufactured bathroom fixtures and accessories (tub-shower, toilet, trim, hooks, dispensers, mirror) onto prepared rough-ins and blocking with screws and sealant.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What goes wrong most often on this, and what is the trick that prevents it?",
+  "How do you know it is right? What do you measure, with what, and how far off is acceptable?"
+ ],
+ "open_count": 8
+}

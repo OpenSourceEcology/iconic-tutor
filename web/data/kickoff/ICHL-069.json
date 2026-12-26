@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-069",
+ "name": "52 Truss Assembly",
+ "wiki_page": "52' Truss Assembly",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "The 52 foot truss assembly is used on the Hangar as a top cover, lifted as 8 foot by 52 foot modules with a 6000 lb telehandler.",
+   "source": {
+    "title": "52' Truss Assembly",
+    "url": "https://wiki.opensourceecology.org/wiki/52'_Truss_Assembly"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural assembly instance / variant. Scope: Defines the 52-foot truss assembly variant, including its span-specific member and connection geometry. Boundary: excludes generic truss theory and unrelated truss sizes.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The supporting trusses are 16 feet long: 2 feet of roof overhang, 8 feet over the side rooms and 6 feet of support in the middle.",
+   "source": {
+    "title": "Truss Design",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The design used for the Hangar achieves a 32 foot clear section in the middle: 20 foot effective span plus 6 feet of support on each side.",
+   "source": {
+    "title": "Truss Design",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Five of the 52 foot trusses can be bound together with roof OSB, rim boards and soffit and lifted in 52 by 8 foot modules.",
+   "source": {
+    "title": "Truss Design",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "source": {
+    "title": "Detailed 24' Truss Production Instructions",
+    "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+   }
+  }
+ ],
+ "open": [
+  "The page says the Hangar top cover uses 52 foot modules; a tiedown slide counts screws along a 60 foot truss. Is that the same truss, and which length is built?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "In what order are the five trusses, the OSB, the rim boards and the soffit put together on the ground before the lift?",
+  "Is the 52 foot truss made of a 24 foot and two 16 foot sections with 2 foot overlaps?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 10
+}

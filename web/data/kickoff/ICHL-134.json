@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-134",
+ "name": "Framed Floor Plumbing Unit",
+ "wiki_page": "Framed Floor Plumbing Unit",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "To make the floor openable, the OSB is cut right next to walls or under walls, as shown, to remove floor OSB panels.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Prefabricated plumbing/structure subassembly. Scope: Defines a framed-floor unit that pre-integrates plumbing locations and support geometry for rapid assembly. Boundary: excludes the full floor platform and downstream fixture finish.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Rough Plumbing wiki page links an SH7 slide on in-floor plumbing for a framed floor, a concept with parts.",
+   "source": {
+    "title": "27 Rough Plumbing",
+    "url": "https://wiki.opensourceecology.org/wiki/27_Rough_Plumbing"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "Support blocks about 6 inches long are cut from 2x6 lumber; 72 are inserted as shown, and the OSB is screwed down from the top into each block.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "The required square access panel area in the floor is cut out 4 inches larger than the device in question.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "Each support block is marked with spray paint so the other side of the OSB can be screwed down after the plumbing is completed.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "Plumbing is done by marking the exact location, cutting the access panel area, gluing a plumbing section together, laying it in place, and then assembling and gluing the full assembly.",
+   "source": {
+    "title": "SH7 Build Working Doc",
+    "url": "https://docs.google.com/presentation/d/1pU3rTASdlo29a1L1UEDSxi82MR6liiRgSbJmIKHHjGk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "For the second floor tub drain, the goal is solid fittings, as code requires solid PVC when the drain is concealed.",
+   "source": {
+    "title": "Second Floor Bath Tub Drain",
+    "url": "https://wiki.opensourceecology.org/wiki/Second_Floor_Bath_Tub_Drain"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "One slide inserts 72 support blocks for the whole floor. How many support blocks and access panels does one unit get?",
+  "The slides describe cutting access panels into a framed floor to make it openable. Is the Framed Floor Plumbing Unit this openable-floor method, or a prefabricated floor frame that arrives with the plumbing locations built in?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?",
+  "What does this touch or connect to? For each neighbor, what has to line up?"
+ ],
+ "open_count": 7
+}

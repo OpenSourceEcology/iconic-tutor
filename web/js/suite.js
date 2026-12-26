@@ -6,7 +6,7 @@ const file = location.pathname.split('/').pop() || (document.querySelector('.des
 const query = new URLSearchParams(location.search);
 const isPart = file === 'coach.html' && query.has('part');
 const groups = [
-  ['Learn', [['studio.html','Studio lessons'], ['village.html','Village design'], ['learn.html?track=freecad','FreeCAD lessons'],
+  ['Learn', [['kickoff.html','Add to the wiki'], ['studio.html','Studio lessons'], ['village.html','Village design'], ['learn.html?track=freecad','FreeCAD lessons'],
     ['learn.html?track=wiki','Wiki and sharing'], ['parts.html#academy','Practice with a partner'], ['book.html','Mini OSE Book']]],
   ['Parts library', [['parts.html','Check a part'], ['parts.html#cad','Search CAD files'], ['parts.html#sources','Source libraries'],
     ['slide-icons.html','Slides to FreeCAD'], ['part-reviews.html','Part registry reviews']]],

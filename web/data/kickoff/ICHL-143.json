@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-143",
+ "name": "Inverter Ac Disconnect",
+ "wiki_page": "Inverter AC Disconnect",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "PV AC safety/disconnect component. Scope: Defines accessible AC disconnect equipment between inverter output and downstream electrical system. Boundary: excludes inverter internals and branch/service equipment beyond terminals.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The wiki page links a build cheatsheet.",
+   "source": {
+    "title": "Inverter AC Disconnect",
+    "url": "https://wiki.opensourceecology.org/wiki/Inverter_AC_Disconnect"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The AC disconnect cheatsheet says to cut 62 inches of 10/3 wire to the transfer switch, with a blank to write the actual length.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "The AC disconnect is mounted to the wall with 2 inch deck screws, its bottom lining up with the inverter.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The input knockout is on the bottom left and the output knockout on the bottom right, each fitted with an LFNC fitting.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Panels are run east-west lengthwise to keep the runners short.",
+   "source": {
+    "title": "PV Array Design Guide",
+    "url": "https://wiki.opensourceecology.org/wiki/PV_Array_Design_Guide"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Metallic conduit is required for PV wiring on the rooftop and inside walls.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "A Builder Crash Course cheatsheet list includes a crimper for PV wire.",
+   "source": {
+    "title": "Builder Crash Course Sep 2025 - Cheatsheets",
+    "url": "https://docs.google.com/presentation/d/1ze61chProYdNDnC5Q7xCx283QmyARcUHXUF9RRuQWb0"
+   }
+  }
+ ],
+ "open": [
+  "Which versions of this do we actually build, and what changes between them?",
+  "The cheatsheet says 62 inches of 10/3 wire to the transfer switch and leaves a blank for the actual length. What length should go on the drawing?",
+  "Which dimensions matter, what are their values, and what is each one measured from?",
+  "Is this right? Panels on runners and mounts, string design, combiner, disconnects, inverter and battery: one solar power path designed and wired as a unit.",
+  "A diagram names a Square D QO 30A interior disconnect, with a note asking 40A. Is the AC disconnect 30A or 40A?",
+  "What does this have to carry, resist or keep out, and under what conditions?"
+ ],
+ "open_count": 8
+}

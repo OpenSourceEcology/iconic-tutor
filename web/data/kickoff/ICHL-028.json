@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-028",
+ "name": "Quad Modules",
+ "wiki_page": "Quad Modules",
+ "known": [
+  {
+   "label": "What it is",
+   "text": "The Quad Modules page describes them as house modules with mechanical, electrical and plumbing included in addition to structure, and says they also include penetrations.",
+   "source": {
+    "title": "Quad Modules",
+    "url": "https://wiki.opensourceecology.org/wiki/Quad_Modules"
+   }
+  },
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural module family / assembly. Scope: Defines the four-module structural arrangement called a quad and the geometry needed to combine its constituent framing modules. Boundary: excludes the detailed design of each constituent wall/floor/roof module and nonstructural finishes.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Quad Modules page lists, as a working doc, a slide on how to generate electrical box blueprints for quad modules.",
+   "source": {
+    "title": "Quad Modules",
+    "url": "https://wiki.opensourceecology.org/wiki/Quad_Modules"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Truss Design page describes 24 ft trusses with a 1/2 in by 16 in OSB web and 2x4 chords.",
+   "source": {
+    "title": "Truss Design",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "In the truss schema, trusses are placed truly 2 ft on center so the last truss ends at a multiple of 2 ft and the roof size is an exact multiple of 2 ft, so standard plywood fits on top.",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Schema"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "After framing, sheathing on floors, exterior walls and roofs is nailed off on a 6/12 schedule.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Wire is not routed through studs unless unavoidable; the utility channel is used instead.",
+   "source": {
+    "title": "Build 4",
+    "url": "https://docs.google.com/presentation/d/1YF44L9WZ75y9LLAr8AwxbeC-K__OKJVt7FZzvzeQQ6Y"
+   }
+  }
+ ],
+ "open": [
+  "Which four modules make up a quad, and how are they joined?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "The wiki page calls quad modules house modules with mechanical, electrical and plumbing included, plus penetrations. Do we also mean four modules combined into one structural unit?",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 10
+}

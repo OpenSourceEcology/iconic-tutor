@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-017",
+ "name": "Roof Framing",
+ "wiki_page": "Roof Framing",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Structural framing assembly. Scope: Defines the load-bearing framing for the roof, including primary members, openings, blocking, and connection faces. Boundary: excludes sheathing, insulation, finish layers, and MEP systems except where they constrain framing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Best source",
+   "text": "The Roof Framing page points to the Seed Eco-Home 4 Framing page for pictures and docs.",
+   "source": {
+    "title": "Roof Framing",
+    "url": "https://wiki.opensourceecology.org/wiki/Roof_Framing"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "The Truss Design page describes 24 ft trusses with a 1/2 in by 16 in OSB web and 2x4 chords.",
+   "source": {
+    "title": "Truss Design",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Design"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "In the truss schema, trusses are placed truly 2 ft on center so the last truss ends at a multiple of 2 ft and the roof size is an exact multiple of 2 ft, so standard plywood fits on top.",
+   "source": {
+    "title": "Truss Schema",
+    "url": "https://wiki.opensourceecology.org/wiki/Truss_Schema"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "After framing, sheathing on floors, exterior walls and roofs is nailed off on a 6/12 schedule.",
+   "source": {
+    "title": "SEH 4 Build Doc Part 1",
+    "url": "https://docs.google.com/presentation/d/1AU_4ucrdGkkZlsINSIbaOVTh6lG9fWBdCCSyVI1UNQg"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "A 4 ft x 8 ft wall made taller, at 16 in on center, becomes a 14 ft hangar wall, still 4 ft wide.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "In OSE light-frame construction the whole structure is 2x lumber plus structural sheathing (OSB or plywood), understood as framing and trusses.",
+   "source": {
+    "title": "Iconic CAD Module Specification",
+    "url": "https://docs.google.com/presentation/d/1i3BbbP60DN4ddwbb6DhBe7BZymJLoBJmnp8slEQ5fBk"
+   }
+  },
+  {
+   "label": "Tools, crew and time",
+   "text": "For truss production, one air hose with a triple divider feeds three guns: 2-3/8 in nails, 3 in nails and staples, so no gun has to be connected and disconnected.",
+   "source": {
+    "title": "Detailed 24' Truss Production Instructions",
+    "url": "https://wiki.opensourceecology.org/wiki/Detailed_24'_Truss_Production_Instructions"
+   }
+  }
+ ],
+ "open": [
+  "The Roof Framing page only points to the Seed Eco-Home 4 Framing page. Which slides or drawings show the roof framing built right?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Walk through building one, in order. What has to be finished before you can start?",
+  "Is this right? Dimensional lumber cut to a parametric layout and sheathed with OSB or plywood, nailed on a table or jig: walls, floors, roof framing, trusses, decks and trellises are one technique with different parameters.",
+  "What does this have to carry, resist or keep out, and under what conditions?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 10
+}

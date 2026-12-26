@@ -1,0 +1,80 @@
+{
+ "id": "ICHL-101",
+ "name": "Automatic Transfer Switch",
+ "wiki_page": "Automatic Transfer Switch",
+ "known": [
+  {
+   "label": "Where it starts and stops",
+   "text": "Electrical switching equipment. Scope: Defines automatic source-transfer equipment, ratings, mounting, source/load terminals, and control interfaces. Boundary: excludes the generator/inverter sources and downstream panel beyond connection points.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  },
+  {
+   "label": "Pieces",
+   "text": "An additional ground bus grounds the transfer switch.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "Dimensions that matter",
+   "text": "On the transfer switch, the 2 inch knockout gets a 2.5 inch hole.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What fastens to what",
+   "text": "One slide says to mount the transfer switch using 2 inch screws.",
+   "source": {
+    "title": "Build 6 - Painting, Heat Pump, PV,  Interior Walls, Stairs, Trim, Utility Wall",
+    "url": "https://docs.google.com/presentation/d/1HqEL-KNTwGVzpZ4IUoZgkKPCX9_1ahXcBzTx9wZc1KY"
+   }
+  },
+  {
+   "label": "Build order",
+   "text": "The transfer switch is added after interior painting.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  },
+  {
+   "label": "What may change",
+   "text": "Some utilities run a ground wire from the meter base to the main power center; Ameren does not allow this and requires a ground at the meter base.",
+   "source": {
+    "title": "Build 3",
+    "url": "https://docs.google.com/presentation/d/1tdzMFIG1GVURzdCjLESWlnxVFdYFtxkHv2BkSII06eM"
+   }
+  },
+  {
+   "label": "What it has to do",
+   "text": "The wiki's requirement: for campus scale, transfer switching from photovoltaics should allow an automatic 100A transfer switch, switched by remote control with manual override.",
+   "source": {
+    "title": "Automatic Transfer Switch",
+    "url": "https://wiki.opensourceecology.org/wiki/Automatic_Transfer_Switch"
+   }
+  },
+  {
+   "label": "Why it is built this way",
+   "text": "Ground and neutral are bonded only at the main panel.",
+   "source": {
+    "title": "Build 5",
+    "url": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4"
+   }
+  }
+ ],
+ "open": [
+  "One slide mounts the transfer switch with 2 inch screws and another with four 2.5 inch screws. Which is right?",
+  "If a newcomer could open only one thing to see this built right (a slide deck, CAD file, photo album or wiki page), which is it? Is anything out there outdated or wrong?",
+  "Which versions of this do we actually build, and what changes between them?",
+  "Is this right? Meter, main panel, subpanel, transfer switch and grounding electrodes: the service-side equipment, mounted and bonded by code.",
+  "The wiki asks for an automatic 100 amp transfer switch with remote control and manual override at campus scale, and the PV startup steps say to switch it to the inverter side. Is the switch in our builds automatic or manual?",
+  "What do we buy for one of these, from where, and roughly what does it cost?"
+ ],
+ "open_count": 10
+}
