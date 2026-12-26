@@ -49,6 +49,17 @@ await page.setViewportSize({width: 1440, height: 1000});
 await open('kickoff.html?about=box-1gang');
 await page.click('#bench');
 await page.getByText('Electrical box, single').first().waitFor();
+// Opening the same box again keeps its saved work. A different saved part is replaced only after a yes.
+const inBench = () => page.evaluate(() => JSON.parse(localStorage.getItem('iconic.bench')));
+const change = fields => page.evaluate(f => localStorage.setItem('iconic.bench', JSON.stringify({...JSON.parse(localStorage.getItem('iconic.bench')), ...f})), fields);
+let asked = [], answer = 'dismiss'; page.on('dialog', d => { asked.push(d.message()); return d[answer](); });
+await open('kickoff.html?about=box-1gang'); await change({said: 'kept'});
+await page.click('#bench'); await page.waitForURL(/bench\.html/); await page.getByText('Electrical box, single').first().waitFor();
+assert.deepEqual([asked.length, (await inBench()).said], [0, 'kept']);
+await open('kickoff.html?about=box-1gang'); await change({part: {...(await inBench()).part, name: 'My bracket'}});
+await page.click('#bench'); assert.match(asked[0], /My bracket/); assert.match(page.url(), /kickoff\.html/); assert.equal((await inBench()).part.name, 'My bracket');
+answer = 'accept'; await page.click('#bench'); await page.waitForURL(/bench\.html/); await page.getByText('Electrical box, single').first().waitFor();
+assert.deepEqual([asked.length, (await inBench()).part.name], [2, 'Electrical box, single']);
 await page.goto(url + 'bench.html?new=1'); await page.locator('#file').setInputFiles({name: 'box-1gang.json', mimeType: 'application/json', buffer: readFileSync(path)});
 await page.getByText('Electrical box, single').first().waitFor();
 if (shots) await page.screenshot({path: shots + '/kickoff-bench.png'});
