@@ -27,8 +27,8 @@ HEADER = 11.25  # a wall panel with a member this deep has an opening in it
 EDITOR = {"ICHL-015": ["wall_4x8_2x6_16oc", "wall_4x8_2x6_24oc", "wall_3x8.5_2x6_16oc"],
           "ICHL-016": ["window_4x8_2x6_36x48", "window_4x9_2x6_36x48", "window_4x10_2x6_36x48"],
           "ICHL-023": ["iwall_4x8_2x4_16oc", "iwall_4x8_2x4_24oc", "iwall_3x8.5_2x4_single", "idoor_4x8_2x4_38x83"],
-          "ICHL-302": ["door_4x8_2x6_38x83", "door_out_4x8_2x6_38x83", "double_door_8x8_2x6_72x83", "sliding_8x8_2x6_72x80"],
-          "ICHL-276": ["garage_9x8_2x6_96x84"]}
+          "ICHL-302": ["door_4x8_2x6_38x83", "door_out_4x8_2x6_38x83", "double_door_8x9_2x6_72x78", "sliding_8x8_2x6_72x80"],
+          "ICHL-276": ["garage_20x13_2x6_194x85"]}
 
 
 def needs(path=HOUSE / "needs.tsv"):

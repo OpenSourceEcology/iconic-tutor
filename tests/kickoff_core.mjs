@@ -26,6 +26,12 @@ assert.deepEqual([draft.problems, draft.warnings, draft.by, draft.rows.length], 
 const wiki = wikitext(box, draft);
 for (const t of ['== Contribution:', '(<nowiki>caliper, P005 box</nowiki>)', '[https://example.org/a_b Source]', '~~~~']) assert(wiki.includes(t), t);
 
+// Common chatbot decorations around headers and trailing punctuation after links.
+const decorated = readDraft(`--- OSE Wiki Draft: ---\nBY: Sam\nSOURCE: Spec sheet | link: [pdf](https://example.org/spec.pdf).\nSOURCE: Bare url | link: https://example.org/page.\n=== End of Draft ===`);
+assert.deepEqual(decorated.problems, []);
+assert.deepEqual(decorated.warnings, []);
+assert.deepEqual(decorated.rows.map(r => r.proof), ['https://example.org/spec.pdf', 'https://example.org/page']);
+
 const problems = body => readDraft(`${START}\nBY: Sam\n${body}\n${END}`);
 assert.match(problems('MEASURED: 3 in deep').problems[0], /how it was measured/);
 assert.match(problems('SOURCE: x | link: javascript:alert(1)').problems[0], /web address/);

@@ -57,22 +57,26 @@ export function readDraft(text) {
   const say = message => draft.problems.push(message);
   if (typeof text !== 'string' || text.length > 60000) { say('That is too long to be a draft. Paste only the draft.'); return draft; }
   const lines = text.split(/\r?\n/).map(l => l.replace(/[*`]/g, '').replace(/^\s*(?:[-•>#]+\s*|\d+[.)]\s+)*/, '').trim());
-  const from = lines.lastIndexOf(START);
+  const marker = (line, label) => line.replace(/^[-=—\s]+|[-=—:\s]+$/g, '').toUpperCase() === label;
+  let from = -1;
+  for (let i = lines.length - 1; i >= 0; i--) if (marker(lines[i], START)) { from = i; break; }
   if (from < 0) { say(`Paste the part of the chat that starts with “${START}”.`); return draft; }
-  let to = lines.indexOf(END, from);
+  let to = lines.findIndex((l, i) => i > from && marker(l, END));
   if (to < 0) { to = lines.length; draft.warnings.push(`The draft has no “${END}” line. Check that all of it was pasted.`); }
   for (const line of lines.slice(from + 1, to).filter(Boolean)) {
     const m = /^([A-Za-z]+)\s*:\s*(.*)$/.exec(line), kind = m?.[1].toUpperCase();
     if (kind === 'ABOUT') { draft.about = m[2].slice(0, 200); continue; }
     if (kind === 'BY') { draft.by = m[2].slice(0, 100); continue; }
     if (!Object.hasOwn(KINDS, kind || '')) { say(`This line was not understood: “${line.slice(0, 120)}”`); continue; }
-    const {needs, ask} = KINDS[kind], split = needs ? m[2].split(new RegExp(`\\s*\\|\\s*${needs}\\s*:\\s*`, 'i')) : [m[2]];
-    const row = {kind, text: split[0].trim().slice(0, 1500), proof: (split[1] || '').trim().slice(0, 1000)};
+    const {needs, ask} = KINDS[kind];
+    const parts = needs ? new RegExp(`^(.*?)\\s*\\|\\s*${needs}\\s*:\\s*(.*)$`, 'i').exec(m[2]) : null;
+    const row = {kind, text: (parts ? parts[1] : m[2]).trim().slice(0, 1500), proof: (parts ? parts[2] : '').trim().slice(0, 1000)};
     const quote = `“${row.text.slice(0, 80)}”`;
     if (!row.text) continue;
     if (needs && !row.proof) say(`${quote} needs ${ask}. Add it, or change the line to OPEN.`);
     if (kind === 'SOURCE' && row.proof) {
-      row.proof = sourceURL(row.proof.replace(/^\[[^\]]*\]\(([^)]+)\)$/, '$1').replace(/^<|>$/g, ''));
+      const cleaned = row.proof.replace(/[.,;]+$/, '').replace(/^\[[^\]]*\]\(([^)]+)\)$/, '$1').replace(/^<|>$/g, '').replace(/[.,;]+$/, '');
+      row.proof = sourceURL(cleaned);
       if (!row.proof) say(`${quote} needs a web address that starts with http.`);
     }
     if (kind === 'OPINION' && HAS_SIZE.test(row.text)) draft.warnings.push(`${quote} has a size in a suggestion. If someone measured it, make the line MEASURED and say how.`);

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {sheetProblems} from '../web/js/assembly-sheet.js';
 import {applyRules, calloutText, ruleWords, rulesProblems, sameRule, suggest, suggestCallout, withId} from '../web/js/drawing-rules.js';
-import {decimalLength, edgeAt, rulesSheet} from '../web/js/drawing-rules-sheet.js';
+import {decimalLength, edgeAt, pieceAt, rulesSheet} from '../web/js/drawing-rules-sheet.js';
 import {exteriorWall24, interiorWall4, withBlocks} from '../web/js/drawing-samples.js';
 import {wallAssemblies} from '../web/js/house-walls.js';
 const read = p => JSON.parse(readFileSync(new URL(p, import.meta.url)));
@@ -67,6 +67,14 @@ assert.ok(absent.some(a => a.rule === 'opening-height' && a.why === 'no head'));
 for (const page of rulesSheet(outside, set).pages) for (const p of page.places.filter(p => p.view !== 'side')) {
   const m = byX(outside, 'stud')[1], h = m.at[0], x = p.dx + (p.flip ? p.h1 - h : h - p.h0) * p.k, y = p.dy + (p.v1 - 60) * p.k, hit = edgeAt(outside, page.places, x + (p.flip ? -1 : 1), y);
   assert.deepEqual([hit.view, hit.axis, hit.edge, hit.part], [p.view, 'x', 'min', m.id]);
+}
+// In side view, pieceAt prefers a narrow block over a wider stud behind it along Y/Z.
+{
+  const page = rulesSheet(outside, set).pages[0], side = page.places.find(p => p.view === 'side');
+  const block = outside.members.find(m => m.role === 'block');
+  const cx = side.dx + (block.at[1] + block.size[1] / 2 - side.h0) * side.k;
+  const cy = side.dy + (side.v1 - (block.at[2] + block.size[2] / 2)) * side.k;
+  assert.deepEqual(pieceAt(outside, page.places, cx, cy), {view: 'side', part: block.id});
 }
 
 // Files from other people are checked before they are used.

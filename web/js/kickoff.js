@@ -109,6 +109,11 @@ $('save-part').onclick = () => {
   const a = make('a', {href: URL.createObjectURL(new Blob([JSON.stringify(part, null, 2)], {type: 'application/json'})), download: part.id + '.json'});
   a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); say('Part file saved. Open it in Make a part to draw it and send it to FreeCAD.');
 };
+$('bench').onclick = () => {
+  if (!part) return;
+  try { localStorage.setItem('iconic.bench', JSON.stringify({part, step: 'shape', done: {describe: true}, starter: ''})); }
+  catch { /* bench.html can still open the saved part file */ }
+};
 const asked = new URLSearchParams(location.search).get('about');
 if (parts.some(p => p.id === asked) || modules.some(m => m.id === asked)) await pick(asked);
 document.documentElement.dataset.ready = 'true';

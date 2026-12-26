@@ -159,7 +159,7 @@ export function edgeAt(assembly, places, x, y, reach = 9) {
 export function pieceAt(assembly, places, x, y) {
   for (const p of places) {
     const eye = VIEWS[p.view], h = p.flip ? p.h1 - (x - p.dx) / p.k : p.h0 + (x - p.dx) / p.k, v = p.v1 - (y - p.dy) / p.k;
-    const hit = assembly.members.filter(m => { const b = bounds(m); return h >= b.min[eye.h] && h <= b.max[eye.h] && v >= b.min[eye.v] && v <= b.max[eye.v]; }).sort((a, b) => isCover(a) - isCover(b) || Math.min(a.size[0], a.size[2]) - Math.min(b.size[0], b.size[2]))[0];
+    const hit = assembly.members.filter(m => { const b = bounds(m); return h >= b.min[eye.h] && h <= b.max[eye.h] && v >= b.min[eye.v] && v <= b.max[eye.v]; }).sort((a, b) => isCover(a) - isCover(b) || Math.min(a.size[eye.h], a.size[eye.v]) - Math.min(b.size[eye.h], b.size[eye.v]))[0];
     if (hit) return {view: p.view, part: hit.id};
   }
   return null;

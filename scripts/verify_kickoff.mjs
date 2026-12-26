@@ -45,7 +45,11 @@ assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > in
 if (shots) await page.screenshot({path: shots + '/kickoff-phone.png', fullPage: true});
 
 await page.setViewportSize({width: 1440, height: 1000});
-await page.goto(url + 'bench.html'); await page.locator('#file').setInputFiles({name: 'box-1gang.json', mimeType: 'application/json', buffer: readFileSync(path)});
+// Clicking "Open it in Make a part" carries the measured box straight into bench.html.
+await open('kickoff.html?about=box-1gang');
+await page.click('#bench');
+await page.getByText('Electrical box, single').first().waitFor();
+await page.goto(url + 'bench.html?new=1'); await page.locator('#file').setInputFiles({name: 'box-1gang.json', mimeType: 'application/json', buffer: readFileSync(path)});
 await page.getByText('Electrical box, single').first().waitFor();
 if (shots) await page.screenshot({path: shots + '/kickoff-bench.png'});
 for (const link of ['kickoff.html?about=elbow-2in', 'kickoff.html?about=drill-and-driver']) { await open(link); assert(await page.locator('#measure').isVisible()); }
