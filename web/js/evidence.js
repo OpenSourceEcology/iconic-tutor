@@ -1,5 +1,7 @@
 import {schemaFile,wikitext,START,END} from './kickoff-core.js';
 import {schemaFileName,saveFile} from './wiki-file.js';
+import {consumeInvitation} from './workshop-invite.js';
+const invitation = consumeInvitation();
 const $ = id => document.getElementById(id);
 const make = (tag,props={}) => Object.assign(document.createElement(tag),props);
 const load = async path => {
@@ -18,7 +20,7 @@ $('back').href = 'kickoff.html?about='+id;
 $('workstation').href = 'http://127.0.0.1:8779/evidence.html?about='+id;
 $('scope').textContent = item.known.find(k=>k.field==='boundary')?.text;
 $('q').value = id==='ICHL-011'?'water meter assembly':item.name;
-let visible = [], model, effort, page = 0;
+let visible = [], model, effort, page = 0, workshop = false;
 const selection = new Map(), observations = new Map();
 const selected = () => [...selection.values()].sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
 const title = x => x.metadata.photo ? x.path.split('/')[0]+' · '+x.metadata.sequence : x.path;
@@ -91,11 +93,11 @@ $('inspect').onclick = async ()=>{
   try {
     while(todo.length){
       controls.forEach(c=>c.disabled=true);
-      note('Reading images locally · '+todo.length+' remaining');
+      note((workshop?'Reading images on the workshop server · ':'Reading images locally · ')+todo.length+' remaining');
       const ids = todo.splice(0,4).map(x=>x.id);
       const res = await fetch('/api/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({module:id,ids})});
-      const rows = await res.json();
-      if(!res.ok) throw Error(rows.error);
+      const rows = await res.json().catch(()=>({error:'The server did not answer in time. Try fewer photos.'}));
+      if(!res.ok||!Array.isArray(rows)) throw Error(rows.error);
       for(const row of rows) observations.set(row.id,{...row,by:model});
     }
     controls.forEach(c=>c.disabled=false);update();
@@ -152,7 +154,24 @@ async function album(){
   $('sample').hidden=false;
   show(photos);
 }
-if(location.hostname==='127.0.0.1') {
+$('join').onsubmit = async e=>{
+  e.preventDefault();
+  const code = $('invite').value; $('invite').value = '';
+  try {
+    const res = await fetch('/api/credits/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code})});
+    if(!res.ok) throw Error((await res.json()).error);
+    $('join').hidden = true;
+    await search();
+  } catch(err) { note(err.message); }
+};
+try { workshop = (await load('deployment.json')).workshop===true; } catch { /* the workstation server has no deployment file */ }
+if(workshop) {
+  $('inspect').textContent = 'Review with workshop AI';
+  try {
+    if((await load('/api/credits/status')).authenticated) await search();
+    else { $('join').hidden=false; $('invite').value=invitation||''; note('Sign in with your workshop invitation to search photos.'); }
+  } catch(err) { note(err.message); }
+} else if(location.hostname==='127.0.0.1') {
   try { await search(); } catch { $('offline').hidden=false; }
 } else $('offline').hidden=false;
 if(!$('offline').hidden) {

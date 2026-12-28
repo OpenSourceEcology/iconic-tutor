@@ -24,7 +24,7 @@ def infer(content):
     if os.getenv('OSE_REASONING_EFFORT'):
         payload['reasoning_effort'] = os.environ['OSE_REASONING_EFFORT']
     request = urllib.request.Request(base+'/chat/completions', json.dumps(payload).encode(),headers)
-    with urllib.request.urlopen(request,timeout=240) as response:
+    with urllib.request.urlopen(request,timeout=float(os.getenv('OSE_REVIEW_TIMEOUT','240'))) as response:
         choice = json.load(response)['choices'][0]
     if choice.get('finish_reason')=='length':
         raise ValueError('Incomplete model response. Try fewer photos.')

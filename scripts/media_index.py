@@ -113,11 +113,13 @@ def index(db, root, collection, clip):
     return failed
 
 
-def search(db, clip, query, limit=24, folder='', offset=0):
+def search(db, clip, query, limit=24, folder='', offset=0, collections=None):
     import numpy as np
     v = np.frombuffer(clip.encode(query),dtype='<f4') if query else None
     hits = {}
     for row in db.execute('SELECT collection,path,id,metadata,vector FROM sources JOIN frames USING(id) ORDER BY collection,path'):
+        if collections is not None and row['collection'] not in collections:
+            continue
         if folder.casefold() not in (row['collection']+'/'+row['path']).casefold():
             continue
         if row['id'] in hits:

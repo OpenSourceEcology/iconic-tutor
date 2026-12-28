@@ -1,0 +1,29 @@
+[Unit]
+Description=OSE photo search worker (loopback, used by ose-tutor)
+After=network.target
+
+[Service]
+User=ose-media
+Group=ose-media
+WorkingDirectory=/opt/ose-media/current
+EnvironmentFile=/etc/ose-media/worker.env
+Environment=PYTHONDONTWRITEBYTECODE=1 HF_HOME=/var/lib/ose-media/models HF_HUB_OFFLINE=1 OMP_NUM_THREADS=4
+ExecStart=/opt/ose-media/venv/bin/python scripts/media_worker.py --store /var/lib/ose-media/index --port 8779
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+IPAddressDeny=any
+IPAddressAllow=localhost
+MemoryMax=4G
+TasksMax=128
+
+[Install]
+WantedBy=multi-user.target

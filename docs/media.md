@@ -1,6 +1,6 @@
 # Reviewing photos with Iconic Tutor
 
-Use [Photo evidence](../web/evidence.html) for individual files. The static page reads selected pictures in the browser. For visual search and AI review, run the local service on the workstation with access to the collection. It binds to 127.0.0.1. It serves cached previews to anyone using that computer. Keep it off shared workstations and public web servers.
+Use [Photo evidence](../web/evidence.html) for individual files. The static page reads selected pictures in the browser. For visual search and AI review, run the local service on the workstation with access to the collection. It binds to 127.0.0.1. It serves cached previews to anyone using that computer. Keep it off shared workstations and public web servers. To give invited reviewers access from anywhere, use the [hosted workshop setup](#hosted-photo-search) instead.
 
 ## Preserve the source
 
@@ -38,3 +38,19 @@ Open [the local water module](http://127.0.0.1:8779/evidence.html?about=ICHL-011
 Save the schemas for a frame-level evidence record. Save the draft for kickoff step 4 and the wiki text for review. The page keeps edits in memory only. A selection exported for editing contains paths and observations for preparing articles, emails and video shot lists. Check permissions and remove private material before sharing. The service does not send messages, publish or execute generated code.
 
 The [meter example](../web/water.html) supplies a separately tested compiler and geometry. Run `uv run tests/water_review.py` to repeat its checks. The photo reviewer cannot infer unmeasured geometry or certify a construction design.
+
+## Hosted photo search
+
+Invited participants can search photos and run reviews at the workshop address, on the same Photo evidence page. `scripts/media_worker.py` holds the index and calls the vision model. It listens on loopback, opens the index read-only and answers only requests that carry a shared token. `scripts/workshop_media.py` runs inside the workshop. It checks the session and the participant's collections before asking the worker for anything. Browsers never see the worker, its token or the model address.
+
+1. Create an `ose-media` system user, a virtual environment in `/opt/ose-media/venv` and a release at `/opt/ose-media/current`. Download the search model once with `HF_HOME=/var/lib/ose-media/models`.
+2. Build the index on the server with `media_index.py --store /var/lib/ose-media/index index PATH --collection SH4`. Keep photos and the index outside `web/`.
+3. In `/etc/ose-media/worker.env` set `OSE_MEDIA_TOKEN` (at least 32 characters), `STUDIO_LLM_BASE_URL`, `STUDIO_LLM_MODEL` and `OSE_REVIEW_TIMEOUT=80`. Install `deploy/systemd/ose-media.service`.
+4. In `/etc/ose-tutor/workshop.env` set the same `OSE_MEDIA_TOKEN` and `OSE_MEDIA_URL=http://127.0.0.1:8779`. Restart the workshop.
+5. Give each participant a collection. Add `--revoke` to remove it.
+
+```sh
+sudo -u ose-tutor python3 /opt/ose-tutor/current/scripts/coach_workshop.py --data /var/lib/ose-tutor media 'Reviewer name' SH4
+```
+
+A review covers up to four photos. Each participant can run 100 per day, and two run at a time. If the worker or model stops, the page says so and keeps the notes already written. The rest of the workshop carries on. To turn photo search off, remove the two `OSE_MEDIA` settings, restart the workshop and stop `ose-media.service`.

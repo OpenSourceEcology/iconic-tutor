@@ -23,6 +23,7 @@ import studio_credits as credits
 from studio_review import ReviewActor
 from studio_contributions import handle_contribution
 import slide_export
+import workshop_media
 from studio_server import Handler, WEB, model_json
 from studio_coach import handle_coach
 
@@ -136,6 +137,8 @@ class Workshop(Handler):
     def participant(self, db, account, method, path, body):
         if method == "POST":
             allowance(db,account,"saved requests",500)
+        if workshop_media.matches(path):
+            return workshop_media.handle(self,db,method,path,body,account,allowance,SLOTS)
         if method == "POST" and path == "/api/slide-icons":
             allowance(db,account,"CAD exports",40)
             return slide_export.export(self,body)
@@ -206,7 +209,7 @@ def configure(root):
     root.mkdir(mode=0o700,parents=True,exist_ok=True)
     os.environ["STUDIO_AUTHORING_DB"] = str(root.resolve() / "workshop.sqlite3")
     with credits.database() as db:
-        db.executescript(SCHEMA)
+        db.executescript(SCHEMA + workshop_media.SCHEMA)
 
 
 def main():
@@ -216,6 +219,10 @@ def main():
     invite = cmds.add_parser("invite")
     invite.add_argument("name")
     invite.add_argument("--reviewer", action="store_true",help="May decide other contributors' submitted evidence handoffs.")
+    media = cmds.add_parser("media",help="Let a participant search one photo collection.")
+    media.add_argument("account",help="Account id, or a name only one participant has.")
+    media.add_argument("collection")
+    media.add_argument("--revoke",action="store_true")
     serve = cmds.add_parser("serve")
     serve.add_argument("--port",type=int,default=8770)
     serve.add_argument("--landing", choices=("coach.html", "parts.html"), default="coach.html", help="Workshop entry page.")
@@ -229,6 +236,11 @@ def main():
             with credits.database(True) as db:
                 db.execute("INSERT INTO workshop_reviewers VALUES(?)",(account,))
         print(f"Account {account}\nPrivate invitation {code}")
+        return
+    if args.action == "media":
+        with credits.database(True) as db:
+            name = workshop_media.set_access(db,args.account,args.collection,args.revoke)
+        print(f"{name}: {args.collection} {'removed' if args.revoke else 'allowed'}")
         return
     origin = args.origin or f"http://127.0.0.1:{args.port}"
     url = urlsplit(origin)
