@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import module_brief as mb
-from studio_authoring import STREAMS
+from studio_authoring import STREAMS, registry_entries
 
 BRIEFS = ROOT / "library/ichl/briefs"
 OUT = ROOT / "web/data/kickoff"
@@ -21,8 +21,12 @@ LONG = 420
 COPIES = json.loads((ROOT / "library/ichl/text-copies.json").read_text(encoding="utf-8"))
 
 
+def full(text):
+    return " ".join(text.split())
+
+
 def short(text):
-    text = " ".join(text.split())
+    text = full(text)
     return text if len(text) <= LONG else text[:LONG].rsplit(" ", 1)[0] + " …"
 
 
@@ -44,7 +48,9 @@ def known(brief, family):
         for field in fields:
             if turn < len(rows[field]):
                 s = rows[field][turn]
-                text, words = short(s["text"]), short(s["sources"][0].get("quote", ""))
+                # A truncated boundary can silently drop exclusions from every prompt.
+                compact = full if field == "boundary" else short
+                text, words = compact(s["text"]), compact(s["sources"][0].get("quote", ""))
                 picked.append({"field": field, "text": text, **({"quote": words} if words and words != text else {}),
                                "source": source(s["sources"][0])})
     return picked
@@ -57,15 +63,24 @@ def build():
         families[family["key"]] = family
     files, index = {}, []
     icons = json.loads((ROOT / "web/data/village/ichl-registry.json").read_text(encoding="utf-8"))["icons"]
+    registry = registry_entries()
     for icon in icons:
         path = BRIEFS / (icon["id"] + ".json")
-        brief = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {
-            "key": icon["id"], "family": None, "statements": [], "questions": []}
+        entry = registry[icon["id"]]
+        brief = json.loads(path.read_text(encoding="utf-8")) if path.exists() else mb.new_brief(
+            icon["id"], icon["name"], scope=entry["scope"], registry_revision=entry["registry_revision"])
         family = families.get(brief.get("family"))
         questions = mb.queue(brief, family)
         files[icon["id"] + ".json"] = {
             "id": icon["id"], "name": icon["name"], "wiki_page": icon["wiki_target"].replace("_", " "),
             "known": known(brief, family), "open": [{"field": q["field"], "text": short(q["prompt"])} for q in questions]}
+        if icon["id"] == "ICHL-011":
+            # Direct sources linked by the published ICHL-011 example.
+            files["ICHL-011.json"]["evidence"] = [
+                {"title": "Seed Eco-Home 4 water log", "url": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Data_Collection#Water"},
+                {"title": "Meter setter photo album", "url": "https://photos.app.goo.gl/xRjzDz8X3MbPPMTUA"},
+                {"title": "Meter pit and service line photo album", "url": "https://photos.app.goo.gl/wiNTLagLGUJ7vLAY9"},
+            ]
         index.append({"id": icon["id"], "name": icon["name"]})
     files["modules.json"] = index
     # The eleven Iconic CAD schemas, and the questions that fill each one.

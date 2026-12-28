@@ -2,15 +2,20 @@
  "id": "ICHL-297",
  "name": "Foundation Insulation",
  "wiki_page": "Foundation Insulation",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Foundation thermal-envelope assembly. Scope: Defines insulation type/thickness/coverage and attachment/protection at foundation perimeter or slab edge. Boundary: excludes wall/roof insulation and foundation structure itself.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

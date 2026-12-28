@@ -56,6 +56,18 @@ await page.setViewportSize({width: 390, height: 800});
 assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'the page scrolls sideways on a phone');
 if (shots) await page.screenshot({path: shots + '/kickoff-phone.png', fullPage: true});
 
+await open('kickoff.html?about=ICHL-011');
+assert.match(await text('scope'), /municipal water-service tap.*downstream water distribution/);
+assert.equal(await page.locator('#evidence-links a[href*="photos.app.goo.gl"]').count(), 2);
+assert.equal(await page.locator('#water-example').getAttribute('href'), 'water.html');
+assert.equal(await page.locator('#evidence-tool').getAttribute('href'), 'evidence.html?about=ICHL-011');
+assert.equal(await page.locator('#schemas [aria-pressed=true]').getAttribute('data-id'), 'geometry');
+assert.match(await page.locator('#prompt').inputValue(), /water meter itself/);
+assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+await open('kickoff.html?about=ICHL-166');
+assert.match(await text('scope'), /window box structure/);
+assert(await page.locator('#water-example').isHidden());
+
 await page.setViewportSize({width: 1440, height: 1000});
 // Clicking "Open it in Make a part" carries the measured box straight into bench.html.
 await open('kickoff.html?about=box-1gang');

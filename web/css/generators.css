@@ -1,0 +1,25 @@
+main{max-width:1540px;margin:auto;padding:2rem 3% 4rem}
+h1{font-size:clamp(2.25rem,5vw,4rem)}
+h2{margin:1.3rem 0 .7rem}
+.actions{margin:1rem 0;gap:.75rem}
+input,textarea,select{min-width:0;max-width:100%;padding:.42rem;border:1px solid #9aa793;border-radius:4px;background:white}
+#module{font-weight:600}
+details,#report{background:white;border:1px solid var(--line);padding:1rem}
+summary{cursor:pointer;font-weight:600}
+#catalog summary{color:var(--dim)}
+.scroll,pre{overflow:auto;max-height:55vh}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:.55rem;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:var(--forest);color:white}
+td a{color:var(--dim);font-weight:600}
+tr:hover{background:var(--paper)}
+.grid{display:grid;grid-template-columns:minmax(17rem,23%) minmax(0,1fr);gap:2rem;border-top:1px solid var(--line);padding-top:1rem}
+aside h2:first-child,#report h2{margin-top:0}
+#params label{display:grid;grid-template-columns:1fr 6rem;align-items:center;gap:.5rem;padding:.45rem 0;border-top:1px solid var(--line)}
+small{display:block;color:var(--muted)}
+#sheets svg{display:block;width:100%;height:auto;background:white;border:1px solid var(--line);margin:.75rem 0}
+section strong,output{color:var(--chalk)}
+#report{margin-top:1rem}
+textarea{width:100%}
+#pieces{width:5rem}
+@media(max-width:760px){.grid{display:flex;flex-direction:column}aside,section{min-width:0}#module{width:100%}}

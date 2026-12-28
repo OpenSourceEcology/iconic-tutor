@@ -1,0 +1,200 @@
+{
+  "module": "ICHL-011",
+  "variant": "Water service review v0.2",
+  "status": "Do not build",
+  "credit": "Adapted from OSE wiki contributors and MJ. CC BY-SA 4.0. Converted preview dimensions to mm and added illustrative setter, tracer and tape geometry. Meter and setter profiles adapted from the Water Meter album. Proportions are visual estimates relative to the unverified 190 mm meter length.",
+  "units": "mm except dimensionless downstream_sdr",
+  "sources": {
+    "wiki": "https://wiki.opensourceecology.org/index.php?oldid=340947",
+    "geometry": "https://wiki.opensourceecology.org/index.php?oldid=340943",
+    "log": "https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Data_Collection#Water",
+    "copper": "https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4/edit#slide=id.g2881fa85379_1_422",
+    "pipe": "https://photos.google.com/share/AF1QipN0TKW8aJnRw0tUZPIXGigO1CrPzvgsIh807FPuhC0icuV7ppK_zMmkH7mnhHoMcg/photo/AF1QipOJv_RC5XYxHBH8fSzM1P4GJwbV_Xe_K4fYLRoc?key=RWlIOURUajY4dzRRRG1Jb1d1eDd3YmthOHdLQUJR",
+    "setter": "https://photos.app.goo.gl/xRjzDz8X3MbPPMTUA",
+    "pit": "https://photos.app.goo.gl/wiNTLagLGUJ7vLAY9",
+    "reducer": "https://photos.google.com/share/AF1QipN0TKW8aJnRw0tUZPIXGigO1CrPzvgsIh807FPuhC0icuV7ppK_zMmkH7mnhHoMcg/photo/AF1QipMWT_YQy4EW9rCmVedvcWQoDm0HgbJeSFV9QY3C?key=RWlIOURUajY4dzRRRG1Jb1d1eDd3YmthOHdLQUJR",
+    "valve": "https://photos.google.com/share/AF1QipN0TKW8aJnRw0tUZPIXGigO1CrPzvgsIh807FPuhC0icuV7ppK_zMmkH7mnhHoMcg/photo/AF1QipNLL3q5n9LxwyHG6Ew3XM6ObvS9wYnJIDGH9DcI?key=RWlIOURUajY4dzRRRG1Jb1d1eDd3YmthOHdLQUJR",
+    "front": "https://photos.google.com/share/AF1QipOhfAFAM9Vw4AcaW4D_DHws6cHK_2iNJnLTngqvytArzIrNxJaqPNTpG0EymHqAgg/photo/AF1QipNVLev3sVHyBBpIPzVgx3L0Gyp85VnFjsYwB2sC?key=SEJkS3pTTkQwZC1Wb3NhZ1lQMnIwWGxIYVNLMk13",
+    "back": "https://photos.google.com/share/AF1QipOhfAFAM9Vw4AcaW4D_DHws6cHK_2iNJnLTngqvytArzIrNxJaqPNTpG0EymHqAgg/photo/AF1QipPQg9IJJm3zElNI11qJEz63lbvMVR_9CTQxk7ef?key=SEJkS3pTTkQwZC1Wb3NhZ1lQMnIwWGxIYVNLMk13",
+    "frame": "https://photos.google.com/share/AF1QipOhfAFAM9Vw4AcaW4D_DHws6cHK_2iNJnLTngqvytArzIrNxJaqPNTpG0EymHqAgg/photo/AF1QipPHuTiKcEaktEb5Gd9TNKfOscSBLjGBSDBji_29?key=SEJkS3pTTkQwZC1Wb3NhZ1lQMnIwWGxIYVNLMk13"
+  },
+  "parameters": {
+    "copper_od": {
+      "value": 22.225,
+      "status": "verified"
+    },
+    "inlet_run": {
+      "value": 9753.6,
+      "status": "site_specific"
+    },
+    "outlet_run": {
+      "value": 8229.6,
+      "status": "site_specific"
+    },
+    "depth": {
+      "value": 1016.0,
+      "status": "planned"
+    },
+    "copper_wall": {
+      "value": 1.5,
+      "status": "placeholder"
+    },
+    "downstream_od": {
+      "value": 28.575,
+      "status": "placeholder"
+    },
+    "downstream_sdr": {
+      "value": 9,
+      "status": "verified"
+    },
+    "meter_length": {
+      "value": 190,
+      "status": "placeholder"
+    },
+    "meter_od": {
+      "value": 112,
+      "status": "photo estimate"
+    },
+    "dial_od": {
+      "value": 127,
+      "status": "photo estimate"
+    },
+    "dial_height": {
+      "value": 130,
+      "status": "photo estimate"
+    },
+    "fitting_length": {
+      "value": 50,
+      "status": "placeholder"
+    },
+    "fitting_od": {
+      "value": 42,
+      "status": "placeholder"
+    },
+    "pit_od": {
+      "value": 750,
+      "status": "placeholder"
+    },
+    "pit_wall": {
+      "value": 20,
+      "status": "placeholder"
+    },
+    "pit_below_pipe": {
+      "value": 200,
+      "status": "placeholder"
+    },
+    "lid_thickness": {
+      "value": 30,
+      "status": "placeholder"
+    },
+    "gravel_depth": {
+      "value": 80,
+      "status": "placeholder"
+    },
+    "setter_rise": {
+      "value": 350,
+      "status": "photo estimate"
+    },
+    "setter_return": {
+      "value": 30,
+      "status": "photo estimate"
+    },
+    "tracer_od": {
+      "value": 3,
+      "status": "placeholder"
+    },
+    "wrap_thickness": {
+      "value": 2,
+      "status": "placeholder"
+    },
+    "setter_base": {
+      "value": 50,
+      "status": "photo estimate"
+    }
+  },
+  "parts": {
+    "tap": [
+      "Municipal tap interface",
+      "wiki"
+    ],
+    "inlet": [
+      "Type K copper service",
+      "copper"
+    ],
+    "left": [
+      "Inlet setter riser",
+      "frame"
+    ],
+    "pack_in": [
+      "Inlet pack joint",
+      "log"
+    ],
+    "meter": [
+      "Tapered meter body",
+      "back"
+    ],
+    "pack_out": [
+      "Outlet pack joint",
+      "log"
+    ],
+    "right": [
+      "Outlet setter riser",
+      "frame"
+    ],
+    "stub": [
+      "Copper stub",
+      "geometry"
+    ],
+    "reducer": [
+      "Reducing coupling",
+      "reducer"
+    ],
+    "wrap": [
+      "Silicone tape envelope",
+      "log"
+    ],
+    "pipe": [
+      "PE4710 CTS SDR9 pipe",
+      "pipe"
+    ],
+    "wire": [
+      "Tracer wire",
+      "log"
+    ],
+    "valve": [
+      "House shutoff",
+      "valve"
+    ],
+    "house": [
+      "House supply interface",
+      "wiki"
+    ],
+    "pit": [
+      "Pit enclosure",
+      "pit"
+    ],
+    "gravel": [
+      "Gravel bed",
+      "log"
+    ],
+    "lid": [
+      "Removable lid",
+      "pit"
+    ],
+    "cover": [
+      "Register housing and cap",
+      "front"
+    ],
+    "brace": [
+      "Setter cross brace",
+      "frame"
+    ]
+  },
+  "open": [
+    "Identify municipal meter make, model, orientation and approved access. Confirm register, face spacing, thread and port dimensions.",
+    "Verify setter, fittings, valve and pit products against drawings. Smooth pit, joints, handle, tape and wire are simplified.",
+    "Confirm actual route, burial, tap and house interfaces. The 32 and 27 ft spans are illustrative site assignments.",
+    "The Water Meter album was reviewed for visible profiles. Verify all dimensions and the full installation sequence. Internal mechanisms, threads, seals and valve details are omitted.",
+    "Check local requirements and service clearances. Geometric checks do not establish compliance."
+  ]
+}

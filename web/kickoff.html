@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Add to the wiki with a chatbot · Iconic Tutor</title>
-<meta name="description" content="Pick a part of an OSE house, talk it through with any chatbot, and put what you know on the wiki.">
+<meta name="description" content="Use photos and build records to document an Open Source Ecology house module for review.">
 <link rel="stylesheet" href="css/path.css"><link rel="stylesheet" href="css/suite.css"><link rel="stylesheet" href="css/kickoff.css">
 <script type="module" src="js/suite.js"></script><script type="module" src="js/kickoff.js"></script></head>
 <body><header class="suite">
@@ -10,7 +10,7 @@
 </header>
 <main class="kickoff">
   <h1>Add to the wiki with a chatbot</h1>
-  <p class="lead">Pick something in an OSE house. See what OSE knows and what is missing. A chatbot reads OSE's documents, asks you what they leave out, and fills in the schemas that make the drawings.</p>
+  <p class="lead">You can document part of an Open Source Ecology house even if you’ve never built it. Start with photos and build records. Your job is to check what the evidence supports and leave gaps open for review.</p>
   <p id="status" role="status"></p>
 
   <section aria-labelledby="pick-h"><h2 id="pick-h"><b>1</b> Pick one thing</h2>
@@ -21,6 +21,12 @@
   <div id="chosen" hidden>
     <section aria-labelledby="see-h"><h2 id="see-h"><b>2</b> <span id="name"></span></h2>
       <p id="about"></p><p id="job"></p>
+      <div id="context" hidden>
+        <h3>What you’re documenting</h3>
+        <p id="scope"></p>
+        <p id="evidence-links"></p>
+        <p><a id="evidence-tool">Review local photos in sequence</a> <a id="water-example" href="water.html" hidden>Explore the water meter model</a></p>
+      </div>
       <div class="two"><div><h3>What OSE has</h3><ul id="known"></ul><p id="download"></p></div><div><h3>What is missing</h3><ul id="open"></ul></div></div>
       <form id="measure" hidden><h3>Measure the real part</h3>
         <p>Use a caliper. Type inches, like 3 5/8 or 3.625. Leave a size empty if you have not measured it.</p>
@@ -31,22 +37,23 @@
     </section>
 
     <section aria-labelledby="ask-h"><h2 id="ask-h"><b>3</b> Fill one schema at a time</h2>
-      <p>Iconic CAD describes a module with eleven schemas. Programs turn them into CAD, drawings, cut lists and build instructions. Each schema has its own short chat. This page adds up what the chats bring back.</p>
+      <p>A schema organizes facts about a module. A compiler turns those facts into a model, drawing or list. A validator checks the result. Start with one of the eleven schemas below. This page combines your drafts.</p>
       <div id="schemas" class="cards schemas"></div>
       <h3 id="chat-name"></h3>
       <ul id="asks"></ul>
-      <p>Copy the prompt and paste it as your first message in any chatbot. Free ones work. It reads OSE's documents first, then asks you only what they leave out.</p>
+      <p>Paste the prompt into a new chat with web and image access. Choose high reasoning if available. Check the source report for actual photo IDs and missing frames. If the chatbot can’t see the album, attach photos you have permission to share or leave those questions open.</p>
       <p><button id="copy-prompt" class="main" type="button">Copy the prompt</button></p>
       <details><summary>Read the prompt</summary><textarea id="prompt" readonly rows="16" aria-label="Prompt"></textarea></details>
     </section>
 
     <section aria-labelledby="back-h"><h2 id="back-h"><b>4</b> Bring the draft back</h2>
-      <p><label for="draft">Paste the chatbot's last message here. This box is for <strong id="draft-name"></strong>.</label></p>
+      <p><label for="draft">Paste only the lines from <strong>OSE WIKI DRAFT</strong> through <strong>END OF DRAFT</strong> for <strong id="draft-name"></strong>.</label></p>
+      <p id="assets" hidden>Save the schema, Python compiler, validators, output and wiki gallery from the chat separately. Check the files and compare the model with the inventory before using them. This page checks the draft’s format only.</p>
       <textarea id="draft" rows="9" spellcheck="false"></textarea>
       <ul id="problems"></ul>
     </section>
 
-    <section aria-labelledby="wiki-h"><h2 id="wiki-h"><b>5</b> Put it on the wiki</h2>
+    <section aria-labelledby="wiki-h"><h2 id="wiki-h"><b>5</b> Share the draft for review</h2>
       <p id="not-ready">When a draft reads cleanly in step 4, your schema file and the wiki text appear here.</p>
       <div id="ready" hidden>
         <p>You need a wiki account. Read every line first. It goes on a public page.</p>

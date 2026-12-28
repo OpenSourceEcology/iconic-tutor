@@ -2,15 +2,20 @@
  "id": "ICHL-171",
  "name": "Interior Doors",
  "wiki_page": "31.5 Interior Doors",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Interior opening assembly. Scope: Defines interior door leaf/frame geometry, rough-opening relationship, hinges/clearances, and mounting. Boundary: excludes wall framing, trim, knobs/locks, and finish paint except at interfaces. Registry flag: Same canonical target also appears at ICHL-177. Confirm whether these are intentionally separate workflow/context occurrences rather than distinct physical objects.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water meter review · ICHL-011</title>
+<style>
+*{box-sizing:border-box}body{max-width:1160px;margin:auto;padding:24px;font:16px/1.55 system-ui;color:#183d3d;background:#fbfaf6}a{color:#116357;text-underline-offset:3px}h1{font-size:clamp(2rem,5vw,3.2rem);margin:.25em 0;line-height:1.15}h2{margin:.3em 0}strong{color:#903e11}nav,header,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between}button,footer a,select{font:inherit;border:1px solid #70978f;border-radius:6px;padding:7px 12px;background:white;color:inherit;cursor:pointer;max-width:100%}button[aria-pressed=true]{background:#145a50;color:white}section{display:grid;grid-template-columns:2fr 1fr;gap:26px;margin:22px 0}#view{background:#e3efed;border-radius:16px;height:480px;overflow:hidden;position:relative}canvas{display:block}small{position:absolute;bottom:8px;left:10px;background:#ffffffdf;padding:4px 10px;border-radius:5px;pointer-events:none}article{min-width:0}ul{padding-left:20px}li{margin:7px 0}footer{margin-bottom:18px}td{padding:2px 12px 2px 0}summary{cursor:pointer;font-weight:700}@media(max-width:760px){section{grid-template-columns:1fr}#view{height:360px}body{padding:14px}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+<header><a href="kickoff.html?about=ICHL-011">← ICHL-011 · Evidence</a><strong>Review only · Do not build</strong></header>
+<h1>Water meter and setter</h1>
+<p>Trace the service from municipal tap to house. The cutaway hides the pit wall and lid so you can see the meter.</p>
+<nav aria-label="Camera">
+<button data-view="cut" aria-pressed="true">Cutaway</button>
+<button data-view="meter">Meter detail</button>
+<button data-view="pit">Closed pit</button>
+<button data-view="service">Full service</button>
+</nav>
+<section>
+<div id="view"><small id="hint">Loading the model…</small></div>
+<article>
+<h2>Compare with photos</h2>
+<p><a id="front">Front</a> · <a id="back">Underside</a> · <a id="frame">Bare setter</a></p>
+<p>The white cap, tapered body and angled copper risers follow the Water Meter album. The 190 mm length used to estimate proportions is unverified. The meter model remains unknown.</p>
+<label for="part">Inspect one part</label><br>
+<select id="part"><option value="">Select a part</option></select>
+<p><a id="reference" hidden>Open source for this part ↗</a></p>
+<details><summary>Dimensions and confidence</summary><table id="params"></table></details>
+</article>
+</section>
+<h2>Review package</h2>
+<p id="validation"></p>
+<footer>
+<a href="data/water/ICHL-011-review.step" download>STEP model</a>
+<a href="data/water/ICHL-011.json" download>Schema</a>
+<a href="data/water/water.py" download>Compiler</a>
+<a href="data/water/report.json" download>Validation report</a>
+<a href="data/water/ICHL-011.wiki.txt" download>Wiki draft</a>
+</footer>
+<p>To regenerate, save the schema and compiler together. Run <code>uv run water.py</code> in that folder. The compiler checks solid validity and compares counts and volumes after reimporting the STEP file.</p>
+<h2>Still open</h2><ul id="issues"></ul>
+<p>Adapted from <a href="https://wiki.opensourceecology.org/index.php?oldid=340947">MJ’s wiki notes</a> and the <a href="https://wiki.opensourceecology.org/index.php?oldid=340943">OSE geometry preview</a> · CC BY-SA 4.0</p>
+<script type="module" src="js/water.js"></script>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House generators · Iconic Tutor</title>
+<link rel="stylesheet" href="css/path.css"><link rel="stylesheet" href="css/suite.css"><link rel="stylesheet" href="css/generators.css">
+<script type="module" src="js/suite.js"></script><script type="module" src="js/generators.js"></script>
+</head><body>
+<header class="suite">
+  <a class="brand" id="studio-home" href="academy.html"><b aria-hidden="true">✳</b> Iconic Tutor <span>Open Source Ecology</span></a>
+  <nav aria-label="Iconic Tutor"><a id="back-to-studio" href="academy.html">Academy</a></nav>
+</header>
+<main>
+  <h1>House generators</h1>
+  <p>Choose a Seed Eco-Home 4 module. Change a dimension, redraw the sheets and save an edge case for review.</p>
+  <details id="catalog">
+    <summary id="counts">Compare families</summary>
+    <p>Counts describe the default design. Outlines count shaped pieces, holes count cutouts in those pieces and joints count documented connection rules. Held modules need more evidence before they can be drawn.</p>
+    <div class="actions">
+      <input type="search" id="search" aria-label="Search modules" placeholder="Name or ICHL number">
+      <select id="family" aria-label="Family"><option value="">All families</option></select>
+      <select id="status" aria-label="Drawing status"><option value="">All modules</option><option>Drawn</option><option>Held</option></select>
+      <span id="matches" role="status"></span>
+    </div>
+    <div class="scroll"><table>
+      <thead><tr><th>Module</th><th>Family</th><th>Status</th><th>Inputs</th><th>Views</th><th>Outlines</th><th>Holes</th><th>Joints</th><th>Questions</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </details>
+  <div class="actions"><select id="module" aria-label="Select a module"></select>
+    <a id="source">Generator source</a><a href="plans.html">Printed plans</a><a href="markup.html">Wall drawing rules</a>
+  </div>
+  <div class="grid">
+    <aside>
+      <form id="inputs">
+        <h2>Try a variant</h2>
+        <p>Dimensions are in inches. Enter a decimal within each range.</p>
+        <div id="params"></div>
+        <div class="actions"><button class="main">Redraw</button><button type="button" id="reset">Restore defaults</button></div>
+      </form>
+      <h2>Open questions</h2>
+      <div id="questions"></div>
+      <a href="https://wikibot.goodancestor.com/decisions">Answer in the decision queue ↗</a>
+    </aside>
+    <section>
+      <strong>Review only. Do not build.</strong>
+      <span id="state" role="status"></span>
+      <div id="sheets"></div>
+      <details id="data"><summary>Assembly JSON, rules and sources</summary><pre id="model"></pre></details>
+      <form id="report">
+        <h2>Save an edge case</h2>
+        <label>What should change? Include the piece or view, what went wrong and what you expect.
+          <textarea id="expected" rows="3" required></textarea></label>
+        <div class="actions">
+          <label>Expected piece count (optional) <input id="pieces" type="number" min="1" step="1"></label>
+          <button class="main" id="save">Download review case</button>
+          <label>Replay a case <input type="file" id="load" accept=".json"></label>
+        </div>
+        <p>Send the downloaded JSON to the maintainer with your feedback. Nothing is submitted automatically. Replay checks sheet layout and the optional piece count. A reviewer checks the written request.</p>
+        <output id="message"></output>
+      </form>
+    </section>
+  </div>
+</main></body></html>

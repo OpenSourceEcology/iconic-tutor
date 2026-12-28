@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo evidence · Iconic Tutor</title>
+<link rel="stylesheet" href="css/evidence.css">
+<link rel="stylesheet" href="css/path.css"><link rel="stylesheet" href="css/suite.css"><link rel="stylesheet" href="css/generators.css">
+<script type="module" src="js/suite.js"></script><script type="module" src="js/evidence.js"></script>
+</head><body>
+<header class="suite">
+  <a class="brand" id="studio-home" href="academy.html"><b aria-hidden="true">✳</b> Iconic Tutor <span>Open Source Ecology</span></a>
+  <nav aria-label="Iconic Tutor"><a id="back-to-studio" href="academy.html">Academy</a></nav>
+</header>
+<main>
+<h1>Photo evidence</h1>
+<p><a id="back">Return to the module</a> · <a href="water.html">Explore the water meter model</a></p>
+<p id="scope"></p>
+<div id="local" hidden>
+<form class="actions" id="search">
+<label>Look for <input id="q" type="search" placeholder="water meter and fittings"></label>
+<label>Collection or path <input id="folder" placeholder="e.g. Setter"></label>
+<button class="main">Search photos</button>
+</form>
+<p id="count"></p>
+<div class="actions"><button id="prev">Previous</button><button id="next">Next</button></div>
+</div>
+<div id="offline" hidden>
+<p>Choose photos to review on this device. They stay in your browser. To search an indexed collection and run a vision model, open the <a id="workstation">local workstation</a> with the <a href="https://github.com/OpenSourceEcology/iconic-tutor/blob/main/docs/media.md">media service</a> running.</p>
+<input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+</div>
+<p>Select frames to inspect together. Check the sequence against the source before drawing conclusions. File order can differ from build order.</p>
+<div id="gallery"></div>
+<div class="actions">
+<button id="choose">Select visible frames</button>
+<button id="clear">Clear selection</button>
+<button class="main" id="inspect" hidden>Review with local AI</button>
+<button id="manifest" disabled>Save selection for editing</button>
+</div>
+<p role="status" id="status"></p>
+<div id="notes"></div>
+<section id="export" hidden>
+<h2>Review package</h2>
+<p>Compare markings and orientation with the photos. Correct any AI mistakes before sharing. To continue in kickoff, save the draft and paste it into step 4. Keep the schema download for its frame list. The schema retains open questions. No photo, model or wiki edit is published.</p>
+<div class="actions"><button id="schema">Save schemas</button><button id="wiki">Save wiki text</button><button id="draft">Save kickoff draft</button></div>
+</section>
+</main></body></html>

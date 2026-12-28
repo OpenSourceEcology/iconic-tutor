@@ -1,0 +1,40 @@
+# Reviewing photos with Iconic Tutor
+
+Use [Photo evidence](../web/evidence.html) for individual files. The static page reads selected pictures in the browser. For visual search and AI review, run the local service on the workstation with access to the collection. It binds to 127.0.0.1. It serves cached previews to anyone using that computer. Keep it off shared workstations and public web servers.
+
+## Preserve the source
+
+Keep camera originals, exported album metadata and video files together. Leave source files unchanged. Record the build and source album. Keep thumbnails and downloaded previews in their own collection. Never count them as archival originals. Put a second verified copy in a separate archive with independent permissions. A publicly writable share can lose its contents.
+
+The following example assumes a mounted share and an existing independent archive directory. Replace the example paths with real mounts. The copy tool accepts regular files, skips symbolic links and refuses to overwrite a different file. Check the output against the source inventory. Retain each manifest separately from the destination. If a copy fails, preserve any partial files separately before retrying.
+
+```sh
+uv venv --python 3.12
+uv pip install -r requirements-media.txt
+source .venv/bin/activate
+python scripts/media_copy.py ~/exports/SH4 /Volumes/OSE/SH4 ~/SH4-primary.json
+python scripts/media_copy.py /Volumes/OSE/SH4 /Volumes/Archive/SH4 ~/SH4-archive.json
+diff ~/SH4-primary.json ~/SH4-archive.json
+```
+
+## Index and search
+
+```sh
+python scripts/media_index.py index /Volumes/OSE/SH4 --collection SH4
+python scripts/media_index.py search "roof insulation boards" --limit 12
+python scripts/media_index.py serve
+```
+
+On first use the service downloads OpenAI CLIP ViT-B/32 weights. Set HF_HUB_OFFLINE=1 for subsequent disconnected use. The local SQLite database in ~/ose-media/index stores 1280-pixel previews, image embeddings, file hashes and relative paths. Each file retains its source record even when the bytes occur in multiple albums. Search returns one match per SHA-256 value within the filter. For an optional same-stem JSON file the importer retains album, photo, sequence and kind. It indexes the first frame only for video. It does not transcribe video, search audio or identify faces.
+
+Use a distinct collection name for each root. Re-run the index command to add files. Size and modification time determine which images are reread. Rebuild in a fresh directory with --store before the action if files are removed, access changes, old previews should disappear or timestamps are unreliable. Protect the database like the source files.
+
+## Local vision review
+
+Set STUDIO_LLM_BASE_URL to the local OpenAI-compatible vision service including /v1, and STUDIO_LLM_MODEL to its model identifier before starting the server. Use the existing service credential via STUDIO_LLM_API_KEY when needed. OSE_REASONING_EFFORT is optional for models that accept reasoning_effort. The UI displays the requested setting. A response cannot prove the reasoning level used.
+
+Open [the local water module](http://127.0.0.1:8779/evidence.html?about=ICHL-011). Search by description and narrow by folder. Clear the description for file order. Select relevant frames and adjacent images. Review with local AI sends up to four previews per request to the local model. Missing or out-of-order responses stop the batch. Check the observations against the originals, especially sizes, label text and flow direction. Record missing views. Order in the interface follows filenames, so confirm the sequence separately.
+
+Save the schemas for a frame-level evidence record. Save the draft for kickoff step 4 and the wiki text for review. The page keeps edits in memory only. A selection exported for editing contains paths and observations for preparing articles, emails and video shot lists. Check permissions and remove private material before sharing. The service does not send messages, publish or execute generated code.
+
+The [meter example](../web/water.html) supplies a separately tested compiler and geometry. Run `uv run tests/water_review.py` to repeat its checks. The photo reviewer cannot infer unmeasured geometry or certify a construction design.

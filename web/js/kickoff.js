@@ -1,5 +1,5 @@
 // Pick a part or a house module, talk it through with any chatbot, and check the draft it writes.
-import {boxPart, collect, hasWork, inches, promptFor, readDraft, schemaFile, schemaOf, schemaWork, talkURL, wikitext} from './kickoff-core.js';
+import {boxPart, collect, evidenceFor, hasWork, inches, promptFor, readDraft, schemaFile, schemaOf, schemaWork, talkURL, wikitext} from './kickoff-core.js';
 import {validatePart} from './part-model.js';
 import {safeLink} from './part-file.js';
 import {saveFile, schemaFileName, uploadURL} from './wiki-file.js';
@@ -63,6 +63,7 @@ function listSchemas() {
   }));
 }
 function choose(id) {
+  $('assets').hidden = !item.id.startsWith('ICHL-') || id === 'module';
   chosen = id; $('draft').value = drafts[id] ?? '';
   $('chat-name').textContent = $('draft-name').textContent = titleOf(id);
   $('asks').replaceChildren(...schemaWork(item, schemas, id).open.slice(0, 5).map(q => make('li', {textContent: q.text})));
@@ -89,12 +90,21 @@ function show(next) {
   const kept = recall();
   measured = kept.measured && typeof kept.measured === 'object' ? kept.measured : {};
   $('name').textContent = item.name; $('about').textContent = item.about || ''; $('job').textContent = item.job || '';
-  $('known').replaceChildren(...item.known.slice(0, 8).map(k => {
+  const links = evidenceFor(item), scope = links.length && item.known.find(k => k.field === 'boundary');
+  $('context').hidden = !links.length;
+  $('scope').textContent = scope?.text ?? '';
+  $('water-example').hidden = item.id !== 'ICHL-011';
+  $('evidence-tool').href = 'evidence.html?about=' + encodeURIComponent(item.id);
+  $('evidence-links').replaceChildren(...links.flatMap(({url, title}, i) => [
+    ...(i ? [' · '] : []), make('a', {href: safeLink(url), target: '_blank', rel: 'noopener noreferrer', textContent: title}),
+  ]));
+  const facts = item.known.filter(k => k !== scope);
+  $('known').replaceChildren(...facts.slice(0, 8).map(k => {
     const link = safeLink(k.source.url);
     return make('li', {textContent: k.text}, make('small', {}, link ? make('a', {href: link, target: '_blank', rel: 'noopener noreferrer', textContent: k.source.title}) : k.source.title));
   }));
-  if (!item.known.length) $('known').append(make('li', {textContent: 'Nothing with a source yet. Anything you know is new.'}));
-  const more = item.open.length - 6, moreKnown = item.known.length - 8;
+  if (!facts.length) $('known').append(make('li', {textContent: 'No other sourced facts yet. Check the build records first.'}));
+  const more = item.open.length - 6, moreKnown = facts.length - 8;
   if (moreKnown > 0) $('known').append(make('li', {textContent: `${some(moreKnown, 'more fact')} in the prompts below.`}));
   $('open').replaceChildren(...item.open.slice(0, 6).map(q => make('li', {textContent: q.text})), ...(more > 0 ? [make('li', {textContent: `${more} more questions after these.`})] : []));
   $('download').replaceChildren(...(item.download ? [make('a', {href: item.download.url, download: '', textContent: item.download.label}), '. ' + item.download.note] : []));
@@ -105,7 +115,7 @@ function show(next) {
   const ids = [...schemas.map(x => x.id), 'all'], old = typeof kept.draft === 'string' ? {all: kept.draft} : {};
   drafts = Object.fromEntries(Object.entries(kept.drafts && typeof kept.drafts === 'object' ? kept.drafts : old).filter(([id, t]) => ids.includes(id) && typeof t === 'string'));
   // Start with the schema that holds the most important open question.
-  const first = item.measure ? 'geometry' : schemaOf(schemas, (item.open.find(q => schemaOf(schemas, q.field).id !== 'module') ?? {field: 'parts'}).field).id;
+  const first = item.measure || item.id === 'ICHL-011' ? 'geometry' : schemaOf(schemas, (item.open.find(q => schemaOf(schemas, q.field).id !== 'module') ?? {field: 'parts'}).field).id;
   const start = ids.includes(kept.chosen) && (kept.chosen === 'all' || hasWork(item, schemas, kept.chosen)) ? kept.chosen : first;
   chosen = '';
   for (const b of $('parts').children) b.setAttribute('aria-pressed', b.dataset.id === item.id);

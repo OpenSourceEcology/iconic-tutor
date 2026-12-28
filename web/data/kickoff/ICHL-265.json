@@ -2,15 +2,20 @@
  "id": "ICHL-265",
  "name": "Joist Squeak Gasket",
  "wiki_page": "Joist Squeak Gasket",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Floor interface material. Scope: Defines resilient gasket/tape between joists and subfloor intended to reduce squeaks and improve interface condition. Boundary: excludes structural adhesive/fasteners and acoustic insulation elsewhere.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

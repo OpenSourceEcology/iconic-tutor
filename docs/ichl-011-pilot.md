@@ -1,0 +1,16 @@
+# Water meter pilot and remaining checks
+
+The [first conversation](https://chatgpt.com/share/6b304fd3-dc74-83e8-9439-cc4fcb2df936) shows why the opening needs to explain the destination before asking a question. The [longer trial](https://chatgpt.com/share/6b30604c-b530-83ea-a13a-903d09a54f86) shows the operator prompting separately for a schema, compiler and gallery. The [access experiment](https://wiki.opensourceecology.org/wiki/AI_Image_Processing_Capacity) reports different results in different chats. It does not isolate the effect of connected accounts, throttling, model choice or browsing tools.
+
+## Reproduce the review
+
+1. In kickoff choose ICHL-011. Compare the opening scope with the [registry](https://wiki.opensourceecology.org/wiki/Iconic_CAD_Housing_Library_Registry). Inventory the tap, inlet run, meter and setter, service access, outlet run and house entrance. Look for additional components in the [build log](https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Data_Collection#Water) and [photo sequence](https://photos.app.goo.gl/xRjzDz8X3MbPPMTUA).
+2. Use the [photo workflow](media.md) with permission to read the source media. Select a front view, underside and bare setter. Identify what disappears when the meter is absent. Report actual frame IDs and compare the observed differences with the inventory. Record the stock identifier and connections as unresolved unless legible or documented.
+3. Bring the exported text to kickoff step 4. Keep the frame list, open items and source links. Compare [the wiki example](https://wiki.opensourceecology.org/wiki/ICHL-011#Schemas) with the cutaway, STEP model, schema and wiki draft on water.html. The original geometry already includes a proxy meter. The updated review makes it visible and adds a more detailed exterior and setter. A successful solid check cannot validate a stock part, design approval or actual clearances.
+4. For a real operator trial, give someone unfamiliar with the build the module ID alone. Observe whether they can find the evidence, distinguish an illustrative dimension from a verified one, export the draft, locate the meter and identify missing evidence without coaching. Record prompts needed and any unsupported claims before expanding the pilot.
+
+## Coverage
+
+The local trial indexed 187 public previews from four Seed Eco-Home 4 albums. It included 20 setter, 60 pit, 47 entrance and 60 roof images. These are samples. Album page counts do not establish source completeness. The local vision model returned one response per setter image. Markings and direction require manual verification. A simulated non-builder exported three observed frames with three open questions through kickoff. A human novice has yet to try it.
+
+The tutor covers 301 registry scopes. The generator review covers 98 structural and layout entries in 18 families. Its 62 drawable defaults and 36 held entries describe the current source tree. They do not establish a match against an external 57-item list. The generic prompt requests a compiler, output and validators. Only the worked example here supplies the complete tested geometry package. Additional families require their own implementation and validation.

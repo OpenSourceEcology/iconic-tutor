@@ -2,15 +2,20 @@
  "id": "ICHL-057",
  "name": "Airless Sprayer",
  "wiki_page": "airless sprayer",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Construction tool / equipment. Scope: Defines use and relevant configuration of the airless sprayer for ICHL construction. Boundary: excludes the building component being acted on and unrelated equipment capabilities.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

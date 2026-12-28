@@ -3,12 +3,16 @@
 `web/kickoff.html` helps a newcomer add something to the OSE wiki. It runs in the browser with no account, server or API key. The conversation happens in whatever chatbot the person already uses.
 
 1. The person picks a starter part or one of the 301 house modules.
-2. The page shows what OSE has, with sources, and what is missing.
-3. They pick one of the eleven Iconic CAD schemas and copy its prompt into a chatbot. The chatbot reads OSE's documents first, then asks the person only what the documents leave out. It may not supply sizes or prices from memory.
-4. They paste the draft back. The page stops a measurement that does not say how it was taken, or a source with no address. Each chat adds to one schema file.
+2. For every module, the page shows the full scope from the pinned housing registry, including exclusions. It links to the current registry and module library so a reviewer can check for changes.
+3. They pick one of the eleven Iconic CAD schemas and copy the prompt into a chat with image and web access. It asks for an introduction, an inventory, a record of sources and frames reviewed, and an explicit list of gaps. A newcomer can leave all builder decisions open.
+4. They save the requested files separately and paste just the block from `OSE WIKI DRAFT` through `END OF DRAFT` back. The page stops a measurement that does not say how it was taken, or a source with no address. Each chat adds to one schema file.
 5. The page names the file by OSE's convention, links to the wiki upload page, and writes the text for the discussion page.
 
 One chat fills one schema, so a prompt carries only that schema's facts and questions. The page keeps the answers between chats and gives them to the next prompt. **The whole module** puts everything in one longer chat.
+
+For each library asset the prompt requests a machine-readable schema, a Python compiler, a code validator, output, an output validator, and a MediaWiki gallery following [ICHL-015](https://wiki.opensourceecology.org/wiki/ICHL-015). The separate About the module chat and starter parts only collect facts. The page does not run code from a chat.
+
+[Water meter](../web/kickoff.html?about=ICHL-011) opens on geometry. Its two albums and water log come from [the published example](https://wiki.opensourceecology.org/wiki/ICHL-011). Verify access in the source report. A plain-text copy of a slide cannot substitute for its photographs. If the chat cannot open them, use authorized local images or mark the gap. Keep unverified dimensions explicit and all preview geometry out of fabrication.
 
 The page checks the form of a draft. It cannot tell whether a measurement is true, so a reviewer still reads the discussion page.
 
@@ -37,7 +41,7 @@ The page checks the form of a draft. It cannot tell whether a measurement is tru
    "questions": [{"field": "variants", "text": "…"}]}}}
 ```
 
-`added` is new from this person. `known` is what OSE's documents already said. This file is the input for writing a module's compiler schema. ICHL-015 has working compilers for all eleven; other modules need theirs written from this file.
+`added` is new from this person. `known` is what OSE's documents already said. This file is the input for writing a module's compiler schema. Check each library asset for an existing compiler and its review status.
 
 ## Starter parts
 

@@ -2,15 +2,20 @@
  "id": "ICHL-256",
  "name": "Plumb And Square Module",
  "wiki_page": "Plumb and Square Module",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Assembly alignment / validation process. Scope: Defines bringing a placed module to required plumb, level/square geometry before final lock-in. Boundary: excludes module fabrication and permanent connection beyond adjustments needed to achieve alignment.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

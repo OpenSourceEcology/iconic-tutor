@@ -1,0 +1,70 @@
+__NOTOC__
+{| class="wikitable"
+! Module !! Type !! Variant !! Status
+|-
+| [[ICHL-011]] || Domestic water service || Copper / PE || Review only · Do not build
+|}
+= Scope =
+Municipal tap to house supply, including meter, setter and access enclosure.
+= Library =
+Geometry preview only. The meter and dial are illustrative. This review complements the original [[ICHL-011#Schemas|v0.1 library]].
+===Geometry===
+[https://opensourceecology.github.io/iconic-tutor/water.html Inspect the assembly and compare photos]
+{| class="wikitable"
+! Schema !! Compiler and input checks !! Output !! Output checks
+|-
+| [https://opensourceecology.github.io/iconic-tutor/data/water/ICHL-011.json JSON]
+| [https://opensourceecology.github.io/iconic-tutor/data/water/water.py Python / CadQuery]
+| [https://opensourceecology.github.io/iconic-tutor/data/water/ICHL-011-review.step STEP]
+| [https://opensourceecology.github.io/iconic-tutor/data/water/report.json STEP validation report]
+|}
+===Parts and evidence===
+{| class="wikitable"
+! Part !! Representation !! Source
+|-
+| Municipal tap interface || Proxy || [https://wiki.opensourceecology.org/index.php?oldid=340947 Evidence]
+|-
+| Type K copper service || Proxy || [https://docs.google.com/presentation/d/1cUFfIpwk48Y1Wx2ouODzbNYcj-9i6aH1pSIUEUvy9c4/edit#slide=id.g2881fa85379_1_422 Evidence]
+|-
+| Inlet setter riser || Proxy || [https://photos.google.com/share/AF1QipOhfAFAM9Vw4AcaW4D_DHws6cHK_2iNJnLTngqvytArzIrNxJaqPNTpG0EymHqAgg/photo/AF1QipPHuTiKcEaktEb5Gd9TNKfOscSBLjGBSDBji_29?key=SEJkS3pTTkQwZC1Wb3NhZ1lQMnIwWGxIYVNLMk13 Evidence]
+|-
+| Inlet pack joint || Proxy || [https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Data_Collection#Water Evidence]
+|-
+| Tapered meter body || Proxy || [https://photos.google.com/share/AF1QipOhfAFAM9Vw4AcaW4D_DHws6cHK_2iNJnLTngqvytArzIrNxJaqPNTpG0EymHqAgg/photo/AF1QipPQg9IJJm3zElNI11qJEz63lbvMVR_9CTQxk7ef?key=SEJkS3pTTkQwZC1Wb3NhZ1lQMnIwWGxIYVNLMk13 Evidence]
+|-
+| Outlet pack joint || Proxy || [https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Data_Collection#Water Evidence]
+|-
+| Outlet setter riser || Proxy || [https://photos.google.com/share/AF1QipOhfAFAM9Vw4AcaW4D_DHws6cHK_2iNJnLTngqvytArzIrNxJaqPNTpG0EymHqAgg/photo/AF1QipPHuTiKcEaktEb5Gd9TNKfOscSBLjGBSDBji_29?key=SEJkS3pTTkQwZC1Wb3NhZ1lQMnIwWGxIYVNLMk13 Evidence]
+|-
+| Copper stub || Proxy || [https://wiki.opensourceecology.org/index.php?oldid=340943 Evidence]
+|-
+| Reducing coupling || Proxy || [https://photos.google.com/share/AF1QipN0TKW8aJnRw0tUZPIXGigO1CrPzvgsIh807FPuhC0icuV7ppK_zMmkH7mnhHoMcg/photo/AF1QipMWT_YQy4EW9rCmVedvcWQoDm0HgbJeSFV9QY3C?key=RWlIOURUajY4dzRRRG1Jb1d1eDd3YmthOHdLQUJR Evidence]
+|-
+| Silicone tape envelope || Proxy || [https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Data_Collection#Water Evidence]
+|-
+| PE4710 CTS SDR9 pipe || Proxy || [https://photos.google.com/share/AF1QipN0TKW8aJnRw0tUZPIXGigO1CrPzvgsIh807FPuhC0icuV7ppK_zMmkH7mnhHoMcg/photo/AF1QipOJv_RC5XYxHBH8fSzM1P4GJwbV_Xe_K4fYLRoc?key=RWlIOURUajY4dzRRRG1Jb1d1eDd3YmthOHdLQUJR Evidence]
+|-
+| Tracer wire || Proxy || [https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Data_Collection#Water Evidence]
+|-
+| House shutoff || Proxy || [https://photos.google.com/share/AF1QipN0TKW8aJnRw0tUZPIXGigO1CrPzvgsIh807FPuhC0icuV7ppK_zMmkH7mnhHoMcg/photo/AF1QipNLL3q5n9LxwyHG6Ew3XM6ObvS9wYnJIDGH9DcI?key=RWlIOURUajY4dzRRRG1Jb1d1eDd3YmthOHdLQUJR Evidence]
+|-
+| House supply interface || Proxy || [https://wiki.opensourceecology.org/index.php?oldid=340947 Evidence]
+|-
+| Pit enclosure || Proxy || [https://photos.app.goo.gl/wiNTLagLGUJ7vLAY9 Evidence]
+|-
+| Gravel bed || Proxy || [https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Data_Collection#Water Evidence]
+|-
+| Removable lid || Proxy || [https://photos.app.goo.gl/wiNTLagLGUJ7vLAY9 Evidence]
+|-
+| Register housing and cap || Proxy || [https://photos.google.com/share/AF1QipOhfAFAM9Vw4AcaW4D_DHws6cHK_2iNJnLTngqvytArzIrNxJaqPNTpG0EymHqAgg/photo/AF1QipNVLev3sVHyBBpIPzVgx3L0Gyp85VnFjsYwB2sC?key=SEJkS3pTTkQwZC1Wb3NhZ1lQMnIwWGxIYVNLMk13 Evidence]
+|-
+| Setter cross brace || Proxy || [https://photos.google.com/share/AF1QipOhfAFAM9Vw4AcaW4D_DHws6cHK_2iNJnLTngqvytArzIrNxJaqPNTpG0EymHqAgg/photo/AF1QipPHuTiKcEaktEb5Gd9TNKfOscSBLjGBSDBji_29?key=SEJkS3pTTkQwZC1Wb3NhZ1lQMnIwWGxIYVNLMk13 Evidence]
+|}
+= Open questions =
+* Identify municipal meter make, model, orientation and approved access. Confirm register, face spacing, thread and port dimensions.
+* Verify setter, fittings, valve and pit products against drawings. Smooth pit, joints, handle, tape and wire are simplified.
+* Confirm actual route, burial, tap and house interfaces. The 32 and 27 ft spans are illustrative site assignments.
+* The Water Meter album was reviewed for visible profiles. Verify all dimensions and the full installation sequence. Internal mechanisms, threads, seals and valve details are omitted.
+* Check local requirements and service clearances. Geometric checks do not establish compliance.
+= Sources =
+Adapted from OSE wiki contributors and MJ. CC BY-SA 4.0. Converted preview dimensions to mm and added illustrative setter, tracer and tape geometry. Meter and setter profiles adapted from the Water Meter album. Proportions are visual estimates relative to the unverified 190 mm meter length.

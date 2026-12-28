@@ -2,15 +2,20 @@
  "id": "ICHL-137",
  "name": "First Floor Slab Foundation Rough In",
  "wiki_page": "First Floor Slab Foundation Rough-In",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Foundation DWV rough-in assembly. Scope: Defines drain/vent sleeves, pipes, and fixture locations that must be embedded or positioned before slab closure. Boundary: excludes above-slab plumbing and finish fixtures.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

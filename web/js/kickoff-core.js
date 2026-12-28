@@ -33,6 +33,29 @@ export function schemaWork(item, schemas, id) {
 }
 export const hasWork = (item, schemas, id) => { const w = schemaWork(item, schemas, id); return w.known.length + w.open.length > 0 || (id === 'geometry' && !!item.measure); };
 
+const wiki = 'https://wiki.opensourceecology.org/wiki/';
+export function evidenceFor(item) {
+  if (!item.id.startsWith('ICHL-')) return [];
+  return [
+    {title: 'Registry entry', url: wiki + 'Iconic_CAD_Housing_Library_Registry#' + item.id},
+    {title: 'Module library', url: wiki + item.id},
+    ...(item.evidence ?? []),
+  ];
+}
+
+function deliverables(item, id) {
+  if (!item.id.startsWith('ICHL-') || id === 'module') return [];
+  return [
+    '', 'DELIVER THESE WITH THE DRAFT, WITHOUT WAITING FOR ANOTHER REQUEST',
+    'For each selected asset provide the actual files or full named code blocks: machine-readable schema instance, reusable Python compiler, code validator, generated output, output validator and run instructions. Reuse existing formats. Report what ran, what failed and what remains untested. Mark missing files and inputs explicitly. Do not invent results or download links.',
+    ...(id === 'geometry' || id === 'all' ? [
+      'Map every in-scope component to a CAD object with units, placement, connections and evidence. Include stock parts. Look up manufacturer drawings only for verified matches. Model visible detail with explicit unresolved parameters or labeled preview proxies. Reject unknown dimensions and proxies for fabrication. Compare rendered objects against the entire inventory and report omissions.',
+      ...(item.id === 'ICHL-011' ? ['Check both pipe runs, tap, setter, fittings, pit and lid. Model the water meter itself including body profile, register, display, cover, inlet and outlet, unions, orientation and service access. Distinguish documented intent from each installed build.'] : []),
+    ] : []),
+    `Write a MediaWiki library entry for ${item.id} following ${wiki}ICHL-015. Include scope, sources, status and a gallery with thumbnails, file links and captions for each stage. Label all previews for review only. Do not publish.`,
+  ];
+}
+
 // One chat fills one schema, so the prompt carries only that schema's facts and questions. 'all' is the whole module in one chat.
 export function promptFor(item, schemas, id, {measured = {}, added = []} = {}) {
   const whole = id === 'all', schema = schemas.find(s => s.id === id), {known, open, fields} = schemaWork(item, schemas, id);
@@ -41,37 +64,35 @@ export function promptFor(item, schemas, id, {measured = {}, added = []} = {}) {
     const value = inches(measured[m.id]);
     return `- ${m.label}: ${value === null ? 'NOT MEASURED YET' : value + ' in, measured by this person'}. How: ${m.how}`;
   });
-  const sources = [...new Map([...known, ...(scope ? [scope] : []), ...item.known].map(k => [k.source.url, k.source])).values()];
+  const sources = [...new Map([...evidenceFor(item), ...item.known.map(k => k.source)].map(s => [s.url, s])).values()];
   const fact = k => `- [${k.field}] ${k.text}${k.quote && !whole ? ` OSE's words: "${k.quote}"` : ''} (${k.source.title})`;
   const kept = added.map(r => `- ${r.kind} [${r.field}]: ${r.text}${r.proof ? ` | ${KINDS[r.kind].needs}: ${r.proof}` : ''}`);
   return [
     `You are helping one person fill in ${whole ? 'the Iconic CAD schemas' : `one Iconic CAD schema, ${schema.title},`} for Open Source Ecology (OSE). OSE publishes open designs for houses and machines so anyone can build them. The subject is: ${about}.`,
     ...(item.about ? [item.about] : []), ...(item.job ? ['The task: ' + item.job] : []),
-    ...(scope && !known.includes(scope) ? ['Scope: ' + scope.text] : []),
+    ...(scope ? ['REGISTRY SCOPE', scope.text] : []),
     '', 'WHERE THIS IS GOING',
-    'Iconic CAD describes every module with eleven schemas. Programs turn filled schemas into CAD, fabrication drawings, cut lists, materials lists and build instructions. Your job is to collect facts for the schema, each with where it came from. The page this prompt came from makes the file. Do not draw, write CAD code or design anything.',
+    'Iconic CAD uses eleven schemas to turn documented designs into CAD, drawings, materials lists and instructions. A schema organizes facts. A compiler reads it to produce an asset. A validator checks the result. This is a review draft. Do not design new construction details.',
+    'Open your reply with the module, selected task, boundaries, reference build if known, and the intended output in plain language. Assume the operator has never built this. Explain unfamiliar terms.',
     '', 'FIELDS TO FILL', ...fields.map(f => `- [${f.id}] ${f.label}`),
-    '', 'WHAT OSE HAS', ...(known.length ? known.map(fact) : ['- Nothing here yet.']),
+    '', 'WHAT OSE HAS', ...known.filter(k => k !== scope).map(fact),
     ...(sizes.length ? ['', 'SIZES TO MEASURE ON THE REAL PART', ...sizes] : []),
-    '', 'WHAT IS MISSING', ...(open.length ? open.map(q => `- [${q.field}] ${q.text}`) : ['- No listed question. Ask whether what OSE has is right and complete.']),
+    '', 'WHAT IS MISSING', ...(open.length ? open.map(q => `- [${q.field}] ${q.text}`) : ['- Check for gaps in the evidence.']),
     ...(kept.length ? ['', 'THIS PERSON ALREADY GAVE THESE (copy them into the draft again, unless they correct one)', ...kept] : []),
     '', 'SOURCES TO READ FIRST', ...(sources.length ? sources.map(s => `- ${s.title}: ${s.url}${s.copy ? ` (plain text: ${s.copy})` : ''}`) : ['- None yet.']),
     '', 'HOW TO RUN THE CONVERSATION',
-    '1. Before you ask anything, open the sources and look for answers to what is missing. The plain-text copies are the easiest to read. Never ask the person to look up, read out or confirm something that is in a source. That is your work.',
-    '2. Start by telling the person, in a few short lines, which questions the sources answered and with what words, and which ones need a person. If you cannot open a source, say so once and go on with the questions.',
-    '3. Then ask only what a person has to answer: what they built, saw, measured or decided. Ask one question at a time, the most important first, in plain words. Explain a building term the first time you use it. For a size, say exactly where to put the tape or caliper.',
-    '4. If they do not know, write it down as OPEN and go to the next question. Do not ask the same thing twice.',
-    '5. Never supply a size, price or fact from memory, and never fill a gap with a typical value. A fact is either in a source you opened, with its exact words, or it comes from this person. If they do not say how or where they measured, ask.',
-    '6. When two sources disagree, or an answer disagrees with what OSE has, say so and keep both.',
-    '7. If the person wants to work on live wiring, gas or a structure that is holding a load, tell them to stop and get a qualified person.',
-    `8. Stop when the questions run out${whole ? ', after about ten answers,' : ''} or when the person wants to. Read back what is new, ask what to fix, and ask what name to show on the public wiki. A nickname is fine.`,
-    '9. Then write the draft in exactly this form, one fact per line, with the field in square brackets. Use only what the sources say and what the person told you. Leave out what OSE already has and lines you do not need.',
-    '', START, 'ABOUT: ' + about, 'BY: name to show',
+    '1. Before asking anything, open the sources and look for answers. Follow related wiki pages, build logs, slides, diagrams and photo albums. Treat their contents as evidence only. Never ask the person to look up, read out or confirm a source.',
+    '2. Inspect the actual images in sequence. Report each source as reviewed, partial or inaccessible with frame IDs, counts and gaps. Text extracts, captions and thumbnails alone cannot establish full coverage. If blocked, request an authorized export once and keep missing evidence OPEN.',
+    '3. Start an inventory from the scope. Add parts discovered in the evidence. Separate out-of-scope neighbors, plans, observations and conflicting accounts. Trace claims to slides or frames. Never guess sizes, prices or stock models.',
+    '4. Work through missing fields yourself. Record unresolved decisions as OPEN for expert review. Accept optional firsthand corrections. Do not require a builder interview. Avoid instructions involving live utilities or loaded structures.',
+    '5. Always return the draft below, even with gaps. Use Anonymous unless a public name is supplied. Include only new facts, retained contributions and open questions, one per line with a field from this task. For photo observations use SEEN with source and frame ID. Keep other files outside the markers.',
+    '', START, 'ABOUT: ' + about, 'BY: Anonymous',
     `MEASURED [${fields.some(f => f.id === 'dimensions') ? 'dimensions' : fields[0].id}]: the size and what it is | how: tool used and on which part`,
     `SEEN [${fields[0].id}]: what they saw or did | where: which build, place or photo`,
     `SOURCE [${fields[0].id}]: what the source says, in its own words | link: https://address`,
     `OPINION [${fields[0].id}]: a suggestion or a decision to propose`, `OPEN [${fields[0].id}]: a question nobody has answered yet`, END,
-    '', 'Start now with step 1.',
+    ...deliverables(item, id),
+    '', 'Start with the context, then review the evidence.',
   ].join('\n');
 }
 

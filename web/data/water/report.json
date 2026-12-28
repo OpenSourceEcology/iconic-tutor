@@ -1,0 +1,38 @@
+{
+  "status": "Review only \u00b7 Do not build",
+  "step_solids": 19,
+  "volume_mm3": {
+    "tap": 54757.94,
+    "inlet": 943353.75,
+    "left": 43633.8,
+    "pack_in": 79345.79,
+    "meter": 1096697.74,
+    "cover": 1429840.2,
+    "brace": 9723.33,
+    "pack_out": 79345.79,
+    "right": 43633.8,
+    "stub": 32282.92,
+    "reducer": 52316.33,
+    "wrap": 13823.01,
+    "pipe": 1951989.22,
+    "wire": 55167.47,
+    "valve": 57865.87,
+    "house": 49874.72,
+    "pit": 54343129.74,
+    "gravel": 31673537.13,
+    "lid": 13253594.01
+  },
+  "checks": [
+    "Inventory",
+    "Adjacent part contact",
+    "Solid validity",
+    "STEP count and volumes"
+  ],
+  "open": [
+    "Identify municipal meter make, model, orientation and approved access. Confirm register, face spacing, thread and port dimensions.",
+    "Verify setter, fittings, valve and pit products against drawings. Smooth pit, joints, handle, tape and wire are simplified.",
+    "Confirm actual route, burial, tap and house interfaces. The 32 and 27 ft spans are illustrative site assignments.",
+    "The Water Meter album was reviewed for visible profiles. Verify all dimensions and the full installation sequence. Internal mechanisms, threads, seals and valve details are omitted.",
+    "Check local requirements and service clearances. Geometric checks do not establish compliance."
+  ]
+}

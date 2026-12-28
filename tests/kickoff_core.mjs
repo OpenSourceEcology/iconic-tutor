@@ -17,6 +17,12 @@ for (const item of [...parts, ...modules]) {
   for (const k of item.known) assert(k.text && k.source.title && /^https?:/.test(k.source.url), item.id + ' has a fact without a source');
   for (const id of [...schemas.map(s => s.id), 'all']) {
     const prompt = promptFor(item, schemas, id);
+    if (item.id.startsWith('ICHL-')) {
+      const scope = item.known.find(k => k.field === 'boundary')?.text;
+      assert(scope && !scope.endsWith('…') && prompt.includes(scope), item.id + ' needs its full registry scope');
+      assert(prompt.includes('operator has never built') && prompt.includes('actual images in sequence'));
+      if (id !== 'module') for (const term of ['schema instance', 'Python compiler', 'code validator', 'output validator', 'ICHL-015', 'gallery']) assert(prompt.includes(term), term);
+    }
     longest = Math.max(longest, prompt.length);
     assert(prompt.includes(START) && prompt.includes(END) && !/undefined|\[object/.test(prompt), item.id + ' ' + id);
     if (item.id.startsWith('ICHL-')) assert(hasWork(item, schemas, id) && schemaWork(item, schemas, id).open.length + schemaWork(item, schemas, id).known.length, item.id + ' has nothing to do for ' + id);
@@ -57,6 +63,9 @@ const meter = load('ICHL-011.json'), first = promptFor(meter, schemas, 'geometry
 assert(/plain text: https:\/\/raw\.githubusercontent\.com\/OpenSourceEcology\/wiki-linked-documents\/HEAD\/google-documents\/presentation\/\S+\.txt/.test(first));
 assert(/open the sources and look for answers/.test(first) && /Never ask the person to look up, read out or confirm/.test(first) && /eleven schemas/.test(first));
 assert(!first.includes('[joints]') && promptFor(meter, schemas, 'connections').includes('screwing down 1.5 turns') && !first.includes('screwing down 1.5 turns'), 'a chat gets only its own schema');
+for (const term of ['municipal water-service tap', 'downstream water distribution', 'water meter itself', 'orientation and service access', 'Seed_Eco-Home_4_Data_Collection#Water', 'frame IDs', 'WITHOUT WAITING']) assert(first.includes(term), term);
+assert.equal(first.match(/https:\/\/photos\.app\.goo\.gl\//g).length, 2);
+assert(!first.includes('Do not draw'));
 const geometry = readDraft(`${START}\nBY: Sam\nSEEN [parts]: made-up piece | where: made-up build\n${END}`, 'geometry'), joints = readDraft(`${START}\nBY: Sam\nOPEN [joints]: made-up question\nSEEN [parts]: made-up piece | where: made-up build\n${END}`, 'connections');
 const sum = collect([geometry, joints, readDraft('half a draft')]), file = schemaFile(meter, schemas, sum, new Date('2026-12-26T12:00:00Z'));
 assert.deepEqual([sum.by, sum.rows.length], ['Sam', 2], 'the same line from two chats is kept once');

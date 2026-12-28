@@ -2,15 +2,20 @@
  "id": "ICHL-247",
  "name": "Foundation Pour",
  "wiki_page": "Foundation Pour",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Concrete placement process. Scope: Defines placement/consolidation/leveling of foundation concrete within prepared forms and reinforcement at the required geometry. Boundary: excludes form construction, curing/finishing beyond the pour operation, and above-grade framing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

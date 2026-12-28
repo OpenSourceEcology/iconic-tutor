@@ -2,15 +2,20 @@
  "id": "ICHL-107",
  "name": "Foundation Water Rough In",
  "wiki_page": "Foundation Water Rough-In",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Domestic-water rough-in assembly. Scope: Defines water lines/sleeves/stub locations that must be embedded in or pass through the foundation. Boundary: excludes above-foundation distribution and finish fixtures.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

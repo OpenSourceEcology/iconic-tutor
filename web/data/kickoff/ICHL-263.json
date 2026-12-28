@@ -2,15 +2,20 @@
  "id": "ICHL-263",
  "name": "Rim Joist",
  "wiki_page": "Rim Joist",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Structural floor-edge member. Scope: Defines rim/band joist closing and tying floor-joist ends at platform perimeter. Boundary: excludes interior joists, wall sheathing, and exterior trim.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",

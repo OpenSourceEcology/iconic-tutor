@@ -2,15 +2,20 @@
  "id": "ICHL-192",
  "name": "Kitchen Sink Water Connection",
  "wiki_page": "Kitchen Sink Water Connection",
- "known": [],
+ "known": [
+  {
+   "field": "boundary",
+   "text": "Fixture water finish connection. Scope: Defines final hot/cold connection from rough-in valves/stubs to the kitchen sink faucet/fixture. Boundary: excludes upstream water distribution and drain plumbing.",
+   "source": {
+    "title": "Iconic CAD Housing Library Registry",
+    "url": "https://wiki.opensourceecology.org/index.php?oldid=339153"
+   }
+  }
+ ],
  "open": [
   {
    "field": "what",
    "text": "In a sentence or two, what is this module and what job does it do in the building?"
-  },
-  {
-   "field": "boundary",
-   "text": "Where does this module start and stop? Name what is included, and the nearest things that are not part of it."
   },
   {
    "field": "best_source",
