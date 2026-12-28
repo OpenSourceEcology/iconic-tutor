@@ -11,6 +11,14 @@ try {
   page.on('pageerror',e=>errors.push(e.message));
   await page.goto(base+'evidence.html?about=ICHL-011');
   await page.locator('#offline').waitFor({timeout:5000});
+  await page.locator('#sample').waitFor();
+  assert.equal(await page.locator('#gallery img').count(),20);
+  await page.fill('#filter','valve');
+  assert(await page.locator('#gallery img').count()<20);
+  await page.click('#compare');
+  assert.equal(await page.locator('#notes article').count(),3);
+  await page.locator('#notes img').evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.click('#offline summary');
   const png = await page.screenshot();
   await page.setInputFiles('#files',{name:'review.png',mimeType:'image/png',buffer:png});
   await page.click('#choose');

@@ -79,6 +79,7 @@ $('prev').onclick=()=>search(page-1).catch(err=>note(err.message));
 $('next').onclick=()=>search(page+1).catch(err=>note(err.message));
 $('search').onsubmit = e=>{e.preventDefault();search().catch(err=>note(err.message));};
 $('files').onchange = ()=>{
+  $('sample').hidden=true; selection.clear();
   visible = [...$('files').files].map(f=>({id:crypto.randomUUID(),path:f.name,src:URL.createObjectURL(f),metadata:{kind:'local file'}}));
   render();
 };
@@ -103,7 +104,7 @@ $('inspect').onclick = async ()=>{
   }
 };
 const frames = ()=>selected().map(({src,...x})=>({...x,observation:observations.get(x.id)}));
-$('manifest').onclick = ()=>saveFile(id+'-selection.json',{module:id,query:$('q').value,frames:frames(),status:'Editorial shortlist only. Check rights, consent and original resolution before publication.'});
+$('manifest').onclick = ()=>saveFile(id+'-selection.json',{module:id,query:$('sample').hidden?$('q').value:$('filter').value,frames:frames(),status:'Editorial shortlist only. Check rights, consent and original resolution before publication.'});
 function write(kind) {
   const rows = [];
   for(const x of frames()){
@@ -122,6 +123,39 @@ function write(kind) {
   setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 for(const k of ['schema','wiki','draft']) $(k).onclick=()=>write(k);
+async function album(){
+  const rows = await load('data/water/setter/frames.json');
+  const photos = rows.map(({parts,gap,...x})=>{
+    observations.set(x.id,{parts,gap,by:'OSE photo review draft'});
+    return {...x,collection:'SH4',src:'data/water/setter/'+x.path.split('/')[1]};
+  });
+  const show = list=>{
+    visible=list;
+    $('matches').textContent=list.length+' of '+photos.length+' photos shown';
+    render();
+  };
+  $('filter').oninput=()=>{
+    const words=$('filter').value.trim().toLowerCase().split(/\s+/);
+    show(photos.filter(x=>{
+      const {parts,gap}=observations.get(x.id);
+      return words.every(word=>(title(x)+' '+parts+' '+gap).toLowerCase().includes(word));
+    }));
+  };
+  $('compare').onclick=()=>{
+    $('filter').value='';
+    selection.clear();
+    const views=photos.filter(x=>[4,5,11].includes(x.metadata.sequence));
+    for(const x of views)selection.set(x.id,x);
+    show(views);
+  };
+  $('reset').onclick=()=>{ $('filter').value=''; show(photos); };
+  $('sample').hidden=false;
+  show(photos);
+}
 if(location.hostname==='127.0.0.1') {
   try { await search(); } catch { $('offline').hidden=false; }
 } else $('offline').hidden=false;
+if(!$('offline').hidden) {
+  if(id==='ICHL-011') await album().catch(()=>note('Could not load the meter sequence. You can still choose your own photos.'));
+  $('offline').querySelector('details').open=$('sample').hidden;
+}

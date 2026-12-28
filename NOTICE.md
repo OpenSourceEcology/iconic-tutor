@@ -59,3 +59,12 @@ title, revision number, revision date, source URL and history link for attributi
 The wiki identifies its text as CC BY-SA 4.0 unless otherwise noted. External
 materials linked by those pages retain their own notices. See the
 [OSE copyright page](https://wiki.opensourceecology.org/wiki/Copyright).
+
+## Water meter reference photos
+
+The 20 previews in `web/data/water/setter/` are from Open Source Ecology’s
+[Water Meter album](https://photos.app.goo.gl/xRjzDz8X3MbPPMTUA) listed on the
+[Seed Eco-Home 4 photo page](https://wiki.opensourceecology.org/wiki/Seed_Eco-Home_4_Build_Pictures_and_Video).
+The accompanying frames.json records the album, original photo identifiers,
+sequence and preview checksums. Photos retain their source attribution and
+terms. Draft observations are provided for review.

@@ -24,8 +24,20 @@
 <div class="actions"><button id="prev">Previous</button><button id="next">Next</button></div>
 </div>
 <div id="offline" hidden>
+<section id="sample" hidden>
+<h2>Water meter photo sequence</h2>
+<p>Explore 20 previews from <a href="https://photos.app.goo.gl/xRjzDz8X3MbPPMTUA">Open Source Ecology’s Water Meter album</a>. Select photos to check and edit the draft observations below. Each edit stays in this tab until you download it.</p>
+<div class="actions">
+<label>Filter notes <input type="search" id="filter" placeholder="Try valve or seal"></label>
+<button id="compare">Compare assembled and bare setter</button>
+<button id="reset">Show all 20</button>
+</div>
+<p id="matches" aria-live="polite"></p>
+</section>
+<details><summary>Review your own photos or run a local model</summary>
 <p>Choose photos to review on this device. They stay in your browser. To search an indexed collection and run a vision model, open the <a id="workstation">local workstation</a> with the <a href="https://github.com/OpenSourceEcology/iconic-tutor/blob/main/docs/media.md">media service</a> running.</p>
 <input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+</details>
 </div>
 <p>Select frames to inspect together. Check the sequence against the source before drawing conclusions. File order can differ from build order.</p>
 <div id="gallery"></div>
