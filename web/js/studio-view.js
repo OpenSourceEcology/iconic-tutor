@@ -53,9 +53,67 @@ export function createStudioView(element, onSelect, onTransform = null) {
   scene.add(light);
   scene.add(light.target);
 
+  function makeCampusGroundTexture() {
+    if (typeof document === "undefined") return null;
+    const c = document.createElement("canvas");
+    c.width = 256; c.height = 256;
+    const ctx = c.getContext("2d");
+    if (!ctx) return null;
+    ctx.fillStyle = "#b9c99e";
+    ctx.fillRect(0, 0, 256, 256);
+    const grassTones = ["#a8ba8b", "#c3d2a8", "#9db17f", "#b6c297", "#b8aa88"];
+    for (let i = 0; i < 650; i++) {
+      ctx.fillStyle = grassTones[i % grassTones.length];
+      ctx.globalAlpha = i % 5 === 4 ? 0.22 : 0.36;
+      const x = (i * 67) % 256, y = (i * 43) % 256;
+      const w = 3 + (i % 8), h = 2 + (i % 6);
+      ctx.fillRect(x, y, w, h);
+    }
+    const tex = new THREE.CanvasTexture(c);
+    tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    tex.repeat.set(22, 22);
+    return tex;
+  }
+
+  function makeSolarCellTexture() {
+    if (typeof document === "undefined") return null;
+    const c = document.createElement("canvas");
+    c.width = 128; c.height = 128;
+    const ctx = c.getContext("2d");
+    if (!ctx) return null;
+    const g = ctx.createLinearGradient(0, 0, 128, 128);
+    g.addColorStop(0, "#1d3b66");
+    g.addColorStop(0.5, "#285088");
+    g.addColorStop(1, "#183358");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 128, 128);
+    ctx.strokeStyle = "rgba(180,220,255,0.42)";
+    ctx.lineWidth = 1.5;
+    for (let x = 0; x <= 128; x += 32) {
+      ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 128); ctx.stroke();
+    }
+    for (let y = 0; y <= 128; y += 16) {
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(128, y); ctx.stroke();
+    }
+    const tex = new THREE.CanvasTexture(c);
+    tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    tex.repeat.set(2, 2);
+    return tex;
+  }
+
+  const campusGroundTex = makeCampusGroundTexture();
+  const solarCellTex = makeSolarCellTexture();
+  const shadowGroundMat = new THREE.ShadowMaterial({ opacity: 0.22 });
+  const campusGroundMat = new THREE.MeshStandardMaterial({
+    color: 0xffffff,
+    map: campusGroundTex,
+    roughness: 0.96,
+    metalness: 0.0,
+  });
+
   const ground = new THREE.Mesh(
     new THREE.PlaneGeometry(1, 1),
-    new THREE.ShadowMaterial({ opacity: 0.22 }),
+    shadowGroundMat,
   );
   ground.position.z = -1;
   ground.receiveShadow = true;
@@ -205,6 +263,12 @@ export function createStudioView(element, onSelect, onTransform = null) {
   }
   function meshAsset(asset, instanceId) {
     const group = new THREE.Group();
+    const isVillage = asset.domain === "village";
+    if (isVillage) {
+      if (ground.material !== campusGroundMat) ground.material = campusGroundMat;
+    } else if (ground.material !== shadowGroundMat) {
+      ground.material = shadowGroundMat;
+    }
     for (const part of asset.parts) {
       const g = new THREE.BufferGeometry();
       g.setAttribute(
@@ -213,19 +277,24 @@ export function createStudioView(element, onSelect, onTransform = null) {
       );
       g.setIndex(part.mesh.indices);
       g.computeVertexNormals();
-      const sheathing = part.id.toLowerCase().includes("osb");
+      const pid = part.id.toLowerCase();
+      const sheathing = pid.includes("osb");
+      const isSolar = pid.includes("solar") || pid.includes("panel");
+      const isGlass = pid.includes("glass") || pid.includes("glazing");
+      const isMetal = pid.includes("steel") || pid.includes("hood") || pid.includes("rib") || pid.includes("frame");
       const material = new THREE.MeshStandardMaterial({
-        color: part.color,
-        roughness: 0.82,
-        flatShading: true,
-        metalness: asset.domain === "machines" ? 0.28 : 0,
-        transparent: sheathing,
-        opacity: sheathing ? 0.32 : 1,
-        depthWrite: !sheathing,
+        color: isSolar ? "#ffffff" : part.color,
+        map: isSolar ? solarCellTex : null,
+        roughness: isSolar ? 0.18 : isGlass ? 0.12 : isMetal ? 0.36 : 0.82,
+        flatShading: !isSolar && !isGlass,
+        metalness: isSolar ? 0.52 : isGlass ? 0.18 : (asset.domain === "machines" || isMetal) ? 0.32 : 0.02,
+        transparent: sheathing || isGlass,
+        opacity: sheathing ? 0.32 : isGlass ? 0.44 : 1,
+        depthWrite: !sheathing && !isGlass,
         side: THREE.DoubleSide,
       });
       const mesh = new THREE.Mesh(g, material);
-      mesh.castShadow = !sheathing;
+      mesh.castShadow = !sheathing && !isGlass;
       mesh.receiveShadow = true;
       mesh.userData.instanceId = instanceId;
       group.add(mesh);

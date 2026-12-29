@@ -1,5 +1,5 @@
-import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,MODULE_BY_ICHL_ID,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20261229-village-6';
-import {createStudioView} from './studio-view.js?v=20261229-village-6';
+import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,MODULE_BY_ICHL_ID,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin,evaluateVillageMissions,buildVillageFlawChallenge} from './village-core.js?v=20261229-village-7';
+import {createStudioView} from './studio-view.js?v=20261229-village-7';
 const $=id=>document.getElementById(id), KEY='iconic-tutor-village-v1';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 let asset,p,libraryIcons=[...ICONS],selected=null,view=null,mode='plan',navigationMode='pan',camera=null,drag=null,history=[],future=[],pathMode=null,pathStart=null,sunHour=13;
@@ -190,6 +190,16 @@ function renderSystems(){
     `<div style="padding:8px;border:1px solid var(--line);border-radius:6px;background:#faf6ee;"><strong>Shared &amp; Food</strong><div>${s.kitchenCount} kit. · ${s.bathCount} bath</div><small class="muted">${s.growingSqFt} sq ft growing</small></div>`+
     `</div>`;
 }
+function renderMissions(){
+  const el=$('village-missions');
+  if(!el)return;
+  const items=evaluateVillageMissions(p,asset);
+  const done=items.filter(i=>i.done).length;
+  el.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;"><strong style="font-size:11px;text-transform:uppercase;letter-spacing:0.6px;">Live Mission Checklist</strong><span class="pill" style="font-size:11px;padding:1px 7px;">${done}/${items.length}</span></div>`+
+    `<ul style="list-style:none;margin:0;padding:0;font-size:12px;line-height:1.55;">`+
+    items.map(i=>`<li style="color:${i.done?'#2a6f35':'inherit'};font-weight:${i.done?'600':'400'};">${i.done?'✓':'○'} ${esc(i.label)}</li>`).join('')+
+    `</ul>`;
+}
 function render(fit=false){
   if(fit)fitCamera();
   $('name').value=p.name;$('site-width').value=p.site.width;$('site-depth').value=p.site.depth;$('gap').value=p.gap;
@@ -205,7 +215,7 @@ function render(fit=false){
   $('next').textContent=p.step===3?'Review my layout':'Continue →';
   $('steps').innerHTML=STEPS.map((s,i)=>`<button data-step="${i}" aria-label="Step ${i+1}: ${s.title}" ${i===p.step?'aria-current="step"':''}>${i+1}</button>`).join('');
   $('steps').querySelectorAll('button').forEach(b=>b.onclick=()=>goStep(Number(b.dataset.step)));
-  renderPalette();renderPlan();renderSelection();renderChecks();renderSystems();renderChat();
+  renderPalette();renderPlan();renderSelection();renderChecks();renderSystems();renderMissions();renderChat();
   const clearP=$('clear-paths');if(clearP)clearP.hidden=!(p.paths&&p.paths.length);
   if(view&&mode==='3d'){view.render(viewProject(p,asset),selected,{fitView:fit});if(typeof view.setSunHour==='function')view.setSunHour(sunHour);}
 }
@@ -418,6 +428,16 @@ function wire(){
       else{h.item.x+=delta[0];h.item.y+=delta[1];}
     });}
   });
+  $('challenge-shaded-pv')?.addEventListener('click',()=>{
+    const ch=buildVillageFlawChallenge('shaded_pv',asset);
+    commit(ch,{fit:true});
+    notice('Challenge loaded: Move the shaded PV array south into open sunlight, then draw a campus path! Switch to 3D village + Sun slider to inspect shadows.');
+  });
+  $('challenge-setback')?.addEventListener('click',()=>{
+    const ch=buildVillageFlawChallenge('setback_overlap',asset);
+    commit(ch,{fit:true});
+    notice('Challenge loaded: Fix the setback violation and overlapping cabins, then add a cistern, kitchen, and path.');
+  });
   $('plan').addEventListener('wheel',e=>{e.preventDefault();const pt=point(e),scale=e.deltaY>0?1.12:1/1.12;if(camera[2]*scale<20||camera[2]*scale>4000)return;camera=[pt.x+(camera[0]-pt.x)*scale,pt.y+(camera[1]-pt.y)*scale,camera[2]*scale,camera[3]*scale];$('plan').querySelector('svg').setAttribute('viewBox',camera.join(' '));},{passive:false});
 }
 async function boot(){
@@ -428,11 +448,30 @@ async function boot(){
     const enrichedRegistry=registry.icons.map(ic=>MODULE_BY_ICHL_ID[ic.id]?{...ic,available:true,moduleType:MODULE_BY_ICHL_ID[ic.id]}:ic);
     libraryIcons=[...ICONS,...enrichedRegistry];p=freshProject(asset);
     let restoreError='';
+    let importedHomeNotice='';
     const restoreLocal=()=>{
       try{const saved=localStorage.getItem(KEY);if(saved)p=validateProject(JSON.parse(saved),asset);}
       catch{restoreError='Saved village could not be restored. A fresh layout is open; use Open project for a saved file.';}
     };
-    if(location.hash&&location.hash.startsWith('#share=')){
+    if(location.hash&&location.hash.startsWith('#importHome=')){
+      restoreLocal();
+      const token=location.hash.slice(12);
+      try{
+        const rawHome=await decodeVillageShare(token);
+        const home=parseIconicCadHome(rawHome,p.customHomes||[]);
+        if(!Array.isArray(p.customHomes))p.customHomes=[];
+        p.customHomes.push(home);
+        if(!Array.isArray(p.features))p.features=[];
+        const feat=placeFeature(p,`custom:${home.id}`,asset);
+        p.features.push(feat);
+        selected=feat.id;
+        persist();
+        importedHomeNotice=`Imported your Iconic CAD home "${home.name}" (${home.w}×${home.d} ft) and placed it on the campus!`;
+      }catch(err){
+        restoreError=`Could not import Iconic CAD home from handoff link (${err.message}).`;
+      }
+      history.replaceState(null,'',location.pathname+location.search);
+    }else if(location.hash&&location.hash.startsWith('#share=')){
       const token=location.hash.slice(7);
       try{
         const decoded=validateProject(await decodeVillageShare(token),asset);
@@ -456,7 +495,7 @@ async function boot(){
     $('sources').innerHTML=SOURCES.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`).join('');
     wire();render(true);
     if(!p.conversation.length)addChat('assistant','Let’s design a village of twelve two-story cabins. Begin with the site, then try a courtyard or rows. I’ll help you check placement and think through shared spaces. Ask me to show any icon set as you need it.');
-    notice(restoreError||'Source cabin loaded. Set up your site to begin.',!!restoreError);
+    notice(importedHomeNotice||restoreError||'Source cabin loaded. Set up your site to begin.',!!restoreError);
   }catch(e){notice(e.message,true);document.querySelectorAll('button,input,select,textarea').forEach(el=>el.disabled=true);}
 }
 boot();

@@ -74,3 +74,68 @@ fetch('deployment.json').then(r => r.json()).then(({workshop}) => {
   }
   header.querySelector('.brand span').textContent = 'Workshop';
 }).catch(() => {});
+
+// Seamless Lesson Handoff Progression Bar:
+// Part Bench -> Wall Coach -> Design Your Own Home (Iconic CAD) -> Place in Village
+(function mountJourneyBar() {
+  const JOURNEY_PAGES = new Set(['academy.html', 'bench.html', 'coach.html', 'village.html']);
+  if (!JOURNEY_PAGES.has(file)) return;
+  const KEY = 'iconic-tutor-journey-v1';
+  let visited = [];
+  try { visited = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { visited = []; }
+  const stageMap = { 'bench.html': 'bench', 'coach.html': 'coach', 'village.html': 'village' };
+  const curStage = stageMap[file] || null;
+  if (curStage && !visited.includes(curStage)) {
+    visited.push(curStage);
+    try { localStorage.setItem(KEY, JSON.stringify(visited)); } catch {}
+  }
+  const cadHref = (location.hostname === 'localhost' || location.hostname === '127.0.0.1')
+    ? `http://127.0.0.1:8080/?villageUrl=${encodeURIComponent(location.origin + '/village.html')}`
+    : 'https://opensourceecology.github.io/iconic-cad/';
+  const stages = [
+    { id: 'bench',   label: '1. Part Bench',    href: 'bench.html?part=side-stud&step=shape' },
+    { id: 'coach',   label: '2. Wall Coach',    href: 'coach.html' },
+    { id: 'cad',     label: '3. Design Home (Iconic CAD) ↗', href: cadHref, external: true },
+    { id: 'village', label: '4. Place in Village', href: 'village.html' },
+  ];
+  const curIdx = stages.findIndex(s => s.id === curStage);
+  const nextStage = curIdx >= 0 && curIdx < stages.length - 1 ? stages[curIdx + 1] : null;
+
+  const bar = document.createElement('div');
+  bar.className = 'journey-handoff-bar';
+  bar.setAttribute('aria-label', 'Builder learning path');
+  bar.style.cssText = 'display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 16px;background:#f3f7ec;border-bottom:1px solid #d5dfc8;font-size:12px;';
+  stages.forEach((st, i) => {
+    const done = visited.includes(st.id) && st.id !== curStage;
+    const active = st.id === curStage;
+    const a = document.createElement('a');
+    a.href = st.href;
+    if (st.external) { a.target = '_blank'; a.rel = 'noopener'; }
+    a.textContent = (done ? '✓ ' : '') + st.label;
+    a.style.cssText = `text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid ${active ? '#2f6b3c' : done ? '#8ab38e' : '#cbd5c0'};background:${active ? '#2f6b3c' : done ? '#e5f2e6' : '#fff'};color:${active ? '#fff' : '#1f3322'};font-weight:${active ? '700' : '500'};`;
+    if (st.id === 'cad') {
+      a.addEventListener('click', () => {
+        if (!visited.includes('cad')) {
+          visited.push('cad');
+          try { localStorage.setItem(KEY, JSON.stringify(visited)); } catch {}
+        }
+      });
+    }
+    bar.appendChild(a);
+    if (i < stages.length - 1) {
+      const sep = document.createElement('span');
+      sep.textContent = '→';
+      sep.style.color = '#7a8a74';
+      bar.appendChild(sep);
+    }
+  });
+  if (nextStage) {
+    const cta = document.createElement('a');
+    cta.href = nextStage.href;
+    if (nextStage.external) { cta.target = '_blank'; cta.rel = 'noopener'; }
+    cta.textContent = `Next: ${nextStage.label.replace(/^\d+\.\s*/, '')} →`;
+    cta.style.cssText = 'margin-left:auto;text-decoration:none;padding:4px 11px;border-radius:6px;background:#2f6b3c;color:#fff;font-weight:700;font-size:11px;';
+    bar.appendChild(cta);
+  }
+  header.insertAdjacentElement('afterend', bar);
+})();

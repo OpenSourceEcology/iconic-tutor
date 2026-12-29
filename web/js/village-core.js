@@ -11,19 +11,19 @@ export const SOURCES = [
 ];
 // Placeable VCS village modules (dimensions in feet, conceptual 2D + 3D shapes).
 export const VILLAGE_MODULES = {
-  kitchen:            { name: "Kitchen",                   short: "Kitchen",  w: 16, d: 12, h: 10, shape: "rect",   fill: "#f2e2c4", stroke: "#9e7337", color3d: "#d9b98b", roofColor: "#8d6334" },
-  bath_shower:        { name: "Bath / Shower",             short: "Bath",     w: 12, d: 12, h: 10, shape: "rect",   fill: "#d4e8f0", stroke: "#4c7f99", color3d: "#a6cad8", roofColor: "#547c8e" },
-  production_kitchen: { name: "Production Kitchen",        short: "Prod Kit", w: 24, d: 16, h: 12, shape: "rect",   fill: "#f0d9b5", stroke: "#8f5f24", color3d: "#d6ad78", roofColor: "#7c5227" },
-  hallway:            { name: "Hallway",                   short: "Walkway",  w: 16, d: 6,  h: 9,  shape: "canopy", fill: "#e6eadb", stroke: "#7a8966", color3d: "#c7cfb8", roofColor: "#6d7d59" },
-  pv:                 { name: "PV",                        short: "Solar PV", w: 16, d: 10, h: 6,  shape: "solar",  fill: "#cddcf0", stroke: "#315b8e", color3d: "#2e4e78", roofColor: "#4b79b5" },
-  power_wall:         { name: "Power Wall",                short: "Power",    w: 8,  d: 6,  h: 8,  shape: "rect",   fill: "#f5e3b8", stroke: "#a0751c", color3d: "#d4b05d", roofColor: "#7a5b1e" },
-  heat_pump:          { name: "Heat Pump",                 short: "Heat Pmp", w: 6,  d: 4,  h: 5,  shape: "rect",   fill: "#e5e7ec", stroke: "#606c7a", color3d: "#9ea8b4", roofColor: "#6e7985" },
-  water_storage:      { name: "Water Storage",             short: "Cistern",  w: 10, d: 10, h: 9,  shape: "round",  fill: "#c5e4f3", stroke: "#2f7499", color3d: "#5ea2c7", roofColor: "#3a7699" },
-  water_purification: { name: "Water Purification Module", short: "Water Pur",w: 8,  d: 8,  h: 8,  shape: "rect",   fill: "#cde8f0", stroke: "#377b8f", color3d: "#7eb8c9", roofColor: "#467a8a" },
-  biodigester:        { name: "Biodigester",               short: "Digester", w: 10, d: 10, h: 7,  shape: "round",  fill: "#d9e8cf", stroke: "#4c7a3d", color3d: "#7fa86a", roofColor: "#4e733e" },
-  pump_vault:         { name: "Pump Vault",                short: "Pump Vlt", w: 6,  d: 6,  h: 5,  shape: "rect",   fill: "#d3e1e8", stroke: "#4a6c7d", color3d: "#829fad", roofColor: "#526f7d" },
-  tree_module:        { name: "Tree Module",               short: "Tree",     w: 12, d: 12, h: 16, shape: "tree",   fill: "#c7e0b4", stroke: "#3f7a32", color3d: "#4c8a3d", roofColor: "#7c5a3c" },
-  grow_box:           { name: "Grow Box",                  short: "Grow Box", w: 12, d: 6,  h: 3,  shape: "rect",   fill: "#d6e8be", stroke: "#588234", color3d: "#8a6744", roofColor: "#5d9941" },
+  kitchen:            { name: "Kitchen",                   short: "Kitchen",  w: 16, d: 12, h: 10, shape: "kitchen", fill: "#f2e2c4", stroke: "#9e7337", color3d: "#d9b98b", roofColor: "#5a6672" },
+  bath_shower:        { name: "Bath / Shower",             short: "Bath",     w: 12, d: 12, h: 10, shape: "rect",    fill: "#d4e8f0", stroke: "#4c7f99", color3d: "#a6cad8", roofColor: "#547c8e" },
+  production_kitchen: { name: "Production Kitchen",        short: "Prod Kit", w: 24, d: 16, h: 12, shape: "kitchen", fill: "#f0d9b5", stroke: "#8f5f24", color3d: "#d6ad78", roofColor: "#4f5c68" },
+  hallway:            { name: "Hallway",                   short: "Walkway",  w: 16, d: 6,  h: 9,  shape: "canopy",  fill: "#e6eadb", stroke: "#7a8966", color3d: "#c7cfb8", roofColor: "#6d7d59" },
+  pv:                 { name: "PV",                        short: "Solar PV", w: 16, d: 10, h: 6,  shape: "solar",   fill: "#cddcf0", stroke: "#315b8e", color3d: "#2e4e78", roofColor: "#4b79b5" },
+  power_wall:         { name: "Power Wall",                short: "Power",    w: 8,  d: 6,  h: 8,  shape: "rect",    fill: "#f5e3b8", stroke: "#a0751c", color3d: "#d4b05d", roofColor: "#7a5b1e" },
+  heat_pump:          { name: "Heat Pump",                 short: "Heat Pmp", w: 6,  d: 4,  h: 5,  shape: "rect",    fill: "#e5e7ec", stroke: "#606c7a", color3d: "#9ea8b4", roofColor: "#6e7985" },
+  water_storage:      { name: "Water Storage",             short: "Cistern",  w: 10, d: 10, h: 9,  shape: "cistern", fill: "#c5e4f3", stroke: "#2f7499", color3d: "#5ea2c7", roofColor: "#3a7699" },
+  water_purification: { name: "Water Purification Module", short: "Water Pur",w: 8,  d: 8,  h: 8,  shape: "rect",    fill: "#cde8f0", stroke: "#377b8f", color3d: "#7eb8c9", roofColor: "#467a8a" },
+  biodigester:        { name: "Biodigester",               short: "Digester", w: 10, d: 10, h: 7,  shape: "round",   fill: "#d9e8cf", stroke: "#4c7a3d", color3d: "#7fa86a", roofColor: "#4e733e" },
+  pump_vault:         { name: "Pump Vault",                short: "Pump Vlt", w: 6,  d: 6,  h: 5,  shape: "rect",    fill: "#d3e1e8", stroke: "#4a6c7d", color3d: "#829fad", roofColor: "#526f7d" },
+  tree_module:        { name: "Tree Module",               short: "Tree",     w: 12, d: 12, h: 16, shape: "tree",    fill: "#c7e0b4", stroke: "#3f7a32", color3d: "#4c8a3d", roofColor: "#7c5a3c" },
+  grow_box:           { name: "Grow Box",                  short: "Greenhse", w: 12, d: 6,  h: 7,  shape: "greenhouse", fill: "#d6e8be", stroke: "#588234", color3d: "#8a6744", roofColor: "#5d9941" },
   grow_column:        { name: "Grow Column",               short: "Grow Col", w: 6,  d: 6,  h: 7,  shape: "round",  fill: "#d0e6b8", stroke: "#4b7d2c", color3d: "#669c47", roofColor: "#4a7a30" },
   living_wall:        { name: "Living Wall",               short: "Liv Wall", w: 12, d: 3,  h: 8,  shape: "rect",   fill: "#c9e2b3", stroke: "#44782e", color3d: "#5c9442", roofColor: "#3e6e2c" },
   retaining_wall:     { name: "Retaining Wall",            short: "Ret Wall", w: 20, d: 3,  h: 4,  shape: "rect",   fill: "#dcd8cf", stroke: "#6e685d", color3d: "#9b9589", roofColor: "#757067" },
@@ -384,9 +384,41 @@ function featureAsset(type, customHomes = []) {
     });
     parts.push({ id: "slab", color: "#9a9a9a", mesh: boxMesh(0, 0, -100, w, d, 0) });
   } else if (spec.shape === "tree") {
-    const rTrunk = Math.min(w, d) * 0.1;
-    parts.push({ id: "trunk", color: spec.roofColor, mesh: prismMesh(w/2, d/2, rTrunk, rTrunk, 0, h * 0.48, 8) });
-    parts.push({ id: "canopy", color: spec.color3d, mesh: prismMesh(w/2, d/2, w * 0.45, d * 0.45, h * 0.42, h, 10) });
+    // Layered 3D tree canopy: tapered bark trunk + 3 organic foliage tiers
+    const rTrunk = Math.min(w, d) * 0.085;
+    parts.push({ id: "trunk", color: "#6d4c33", mesh: prismMesh(w/2, d/2, rTrunk, rTrunk, 0, h * 0.44, 8) });
+    parts.push({ id: "canopy_low",  color: "#3f7a32", mesh: prismMesh(w/2, d/2, w * 0.46, d * 0.46, h * 0.36, h * 0.64, 12) });
+    parts.push({ id: "canopy_mid",  color: "#4d8f3d", mesh: prismMesh(w/2, d/2, w * 0.38, d * 0.38, h * 0.58, h * 0.84, 12) });
+    parts.push({ id: "canopy_top",  color: "#63a84f", mesh: prismMesh(w/2, d/2, w * 0.24, d * 0.24, h * 0.80, h, 10) });
+  } else if (spec.shape === "cistern") {
+    // Detailed rainwater cistern: concrete pad, ribbed tank, domed cap, hatch & valve manifold
+    parts.push({ id: "pad", color: "#9da4ab", mesh: prismMesh(w/2, d/2, w * 0.5, d * 0.5, 0, h * 0.06, 16) });
+    parts.push({ id: "tank", color: spec.color3d, mesh: prismMesh(w/2, d/2, w * 0.44, d * 0.44, h * 0.06, h * 0.86, 16) });
+    parts.push({ id: "rib_low", color: "#3d7a9c", mesh: prismMesh(w/2, d/2, w * 0.46, d * 0.46, h * 0.30, h * 0.35, 16) });
+    parts.push({ id: "rib_high", color: "#3d7a9c", mesh: prismMesh(w/2, d/2, w * 0.46, d * 0.46, h * 0.60, h * 0.65, 16) });
+    parts.push({ id: "lid", color: spec.roofColor, mesh: prismMesh(w/2, d/2, w * 0.45, d * 0.45, h * 0.86, h * 0.94, 16) });
+    parts.push({ id: "hatch", color: "#2d5770", mesh: prismMesh(w * 0.62, d * 0.5, w * 0.11, d * 0.11, h * 0.94, h, 10) });
+    parts.push({ id: "valve_steel", color: "#5e6a75", mesh: boxMesh(w * 0.88, d * 0.44, h * 0.08, w * 0.98, d * 0.56, h * 0.28) });
+  } else if (spec.shape === "greenhouse") {
+    // OSE campus greenhouse: timber kneewalls, raised soil beds, glazing envelope & ridge beam
+    const kw = h * 0.28;
+    parts.push({ id: "kneewall_n", color: "#8a6744", mesh: boxMesh(0, d - 140, 0, w, d, kw) });
+    parts.push({ id: "kneewall_s", color: "#8a6744", mesh: boxMesh(0, 0, 0, w, 140, kw) });
+    parts.push({ id: "kneewall_w", color: "#8a6744", mesh: boxMesh(0, 0, 0, 140, d, kw) });
+    parts.push({ id: "kneewall_e", color: "#8a6744", mesh: boxMesh(w - 140, 0, 0, w, d, kw) });
+    parts.push({ id: "bed_1", color: "#5d9941", mesh: boxMesh(w * 0.10, d * 0.14, 0, w * 0.90, d * 0.40, kw * 0.85) });
+    parts.push({ id: "bed_2", color: "#538c39", mesh: boxMesh(w * 0.10, d * 0.60, 0, w * 0.90, d * 0.86, kw * 0.85) });
+    parts.push({ id: "glazing_walls", color: "#9fd8f0", mesh: boxMesh(60, 60, kw, w - 60, d - 60, h * 0.78) });
+    parts.push({ id: "glazing_roof_s", color: "#b6e6fa", mesh: tiltedPanelMesh(w, d * 0.52, h * 0.76, h * 0.98, 60) });
+    parts.push({ id: "ridge_frame", color: "#d6dce2", mesh: boxMesh(0, d * 0.48, h * 0.94, w, d * 0.52, h) });
+  } else if (spec.shape === "kitchen") {
+    // Detailed production / campus kitchen: slab, timber walls, windows, sloped roof & vent hood
+    parts.push({ id: "slab", color: "#9da4ab", mesh: boxMesh(-120, -120, 0, w + 120, d + 120, 150) });
+    parts.push({ id: "walls", color: spec.color3d, mesh: boxMesh(0, 0, 150, w, d, h * 0.80) });
+    parts.push({ id: "glazing_front", color: "#8ecae6", mesh: boxMesh(w * 0.14, -40, h * 0.34, w * 0.44, 60, h * 0.64) });
+    parts.push({ id: "door", color: "#6d4524", mesh: boxMesh(w * 0.56, -40, 150, w * 0.74, 60, h * 0.68) });
+    parts.push({ id: "roof", color: spec.roofColor, mesh: tiltedPanelMesh(w + 500, d + 500, h * 0.78, h * 0.98, 140) });
+    parts.push({ id: "exhaust_hood", color: "#b8c2cc", mesh: boxMesh(w * 0.68, d * 0.62, h * 0.88, w * 0.84, d * 0.78, h * 1.14) });
   } else if (spec.shape === "round") {
     parts.push({ id: "tank", color: spec.color3d, mesh: prismMesh(w/2, d/2, w * 0.48, d * 0.48, 0, h * 0.9, 12) });
     parts.push({ id: "lid", color: spec.roofColor, mesh: prismMesh(w/2, d/2, w * 0.5, d * 0.5, h * 0.9, h, 12) });
@@ -398,8 +430,14 @@ function featureAsset(type, customHomes = []) {
     parts.push({ id: "post_ne", color: spec.color3d, mesh: boxMesh(w - p * 2, d - p * 2, 0, w - p, d - p, h * 0.88) });
     parts.push({ id: "roof", color: spec.roofColor, mesh: boxMesh(0, 0, h * 0.88, w, d, h) });
   } else if (spec.shape === "solar") {
-    parts.push({ id: "frame", color: spec.color3d, mesh: boxMesh(w * 0.12, d * 0.25, 0, w * 0.88, d * 0.75, h * 0.35) });
-    parts.push({ id: "panel", color: spec.roofColor, mesh: tiltedPanelMesh(w, d, h * 0.35, h * 0.92, h * 0.08) });
+    // Detailed ground-mount PV rack: steel piers, cross-rail frame & high-sheen PV array
+    const pier = Math.min(w, d) * 0.05;
+    for (const px of [w * 0.16, w * 0.5, w * 0.84]) {
+      parts.push({ id: `steel_pier_s_${Math.round(px)}`, color: "#7a8694", mesh: boxMesh(px - pier, d * 0.18, 0, px + pier, d * 0.18 + pier * 2, h * 0.42) });
+      parts.push({ id: `steel_pier_n_${Math.round(px)}`, color: "#7a8694", mesh: boxMesh(px - pier, d * 0.74, 0, px + pier, d * 0.74 + pier * 2, h * 0.78) });
+    }
+    parts.push({ id: "steel_rail_frame", color: "#9ba6b2", mesh: boxMesh(w * 0.06, d * 0.22, h * 0.36, w * 0.94, d * 0.78, h * 0.44) });
+    parts.push({ id: "solar_panel", color: spec.roofColor, mesh: tiltedPanelMesh(w, d, h * 0.38, h * 0.94, h * 0.08) });
   } else {
     parts.push({ id: "body", color: spec.color3d, mesh: boxMesh(0, 0, 0, w, d, h * 0.88) });
     parts.push({ id: "cap", color: spec.roofColor, mesh: boxMesh(-w * 0.03, -d * 0.03, h * 0.88, w * 1.03, d * 1.03, h) });
@@ -531,4 +569,101 @@ export function tutorAnswer(text,p,asset) {
   if (/courtyard|row|arrang|place|twelve|12/.test(q)) return {reply:`Use “Courtyard · 12” to face the cabins toward a shared center, or “Rows · 12” for parallel rows. You currently have ${report.count}/12. The arrangement buttons replace the current positions in one undoable step. Then drag a cabin and use Rotate to refine its entrance direction.`};
   if (/sun|north|slope|terrain|tree/.test(q)) return {reply:"North is up on the plan. Record the real entrance, sun, slope and trees in Site observations. This study uses a flat planning boundary; it has no surveyed terrain or solar analysis. Leave space for daylight and existing vegetation, then adjust each cabin’s porch orientation."};
   return {reply:`${STEPS[p.step].text} Your project currently contains ${report.count}/12 cabins. You can ask “show water icons”, “show energy icons”, “show all icons”, “cabin dimensions” or “check my layout”.`};
+}
+
+// Check if any placed solar PV array sits inside the northern shadow cast by a 2-story cabin
+// (in village-core, envelope() returns { x, y, w, d } where Y increases northward).
+export function pvShadedByCabins(p, asset) {
+  const feats = p.features || [];
+  const pvs = feats.filter(f => f.type === "pv" || f.type === "ichl_pv_array");
+  const shaded = [];
+  for (const pv of pvs) {
+    const pb = featureEnvelope(pv, p.customHomes || []);
+    if (!pb) continue;
+    const pbMaxX = pb.x + pb.w;
+    for (const cab of p.instances) {
+      const cb = envelope(cab, asset);
+      const cbMaxX = cb.x + cb.w, cbMaxY = cb.y + cb.d;
+      const xOverlap = pbMaxX > cb.x - 2 && pb.x < cbMaxX + 2;
+      // Two-story cabin (~20 ft tall) casts a ~22 ft shadow to its north (+Y)
+      const inShadowBand = pb.y >= cbMaxY - 2 && pb.y <= cbMaxY + 22;
+      if (xOverlap && inShadowBand) {
+        shaded.push({ pvId: pv.id, cabinId: cab.id });
+        break;
+      }
+    }
+  }
+  return shaded;
+}
+
+// Live auto-checking village mission checklist (ticks off automatically as the user acts)
+export function evaluateVillageMissions(p, asset) {
+  const report = review(p, asset);
+  const feats = p.features || [];
+  const pvs = feats.filter(f => f.type === "pv" || f.type === "ichl_pv_array");
+  const shadedPvs = pvShadedByCabins(p, asset);
+  const hasWater = feats.some(f => f.type === "water_storage" || f.type === "water_purification");
+  const hasKitchen = feats.some(f => f.type === "kitchen" || f.type === "production_kitchen");
+  const hasPath = (p.paths || []).length > 0;
+  return [
+    {
+      id: "cabins_in_site",
+      label: "Place 12 cabins inside the site boundary",
+      done: report.count === 12 && report.outside.length === 0,
+    },
+    {
+      id: "clean_spacing",
+      label: "Zero overlaps, clearance & setback violations",
+      done: report.count > 0 && report.overlaps.length === 0 && report.close.length === 0,
+    },
+    {
+      id: "pv_unshaded",
+      label: "Place PV array outside cabin shadows",
+      done: pvs.length > 0 && shadedPvs.length === 0,
+    },
+    {
+      id: "shared_infra",
+      label: "Add cistern, shared kitchen & campus path",
+      done: hasWater && hasKitchen && hasPath,
+    },
+  ];
+}
+
+// "Fix the Flawed Design" pre-loaded village challenges
+export function buildVillageFlawChallenge(id, asset) {
+  const seed = freshProject(asset);
+  seed.site = { width: 150, depth: 130 };
+  seed.gap = 8;
+  const base = layout(seed, asset, "courtyard");
+  base.features = [];
+  base.paths = [];
+
+  if (id === "shaded_pv") {
+    base.name = "Challenge: Un-shade the PV Array";
+    base.setback = 10;
+    base.palette = "energy";
+    // Place a PV array directly north of the first cabin (inside its shadow zone!)
+    const c0 = base.instances[0];
+    const cb = envelope(c0, asset);
+    base.features.push({
+      id: "feat-pv-flaw-1",
+      type: "pv",
+      x: Math.round(c0.x),
+      y: Math.min(base.site.depth - 8, Math.round(cb.y + cb.d + 8)),
+      rotation: 0,
+    });
+    base.features.push({ id: "feat-cistern-1", type: "water_storage", x: 22, y: 22, rotation: 0 });
+    base.features.push({ id: "feat-kitchen-1", type: "production_kitchen", x: 124, y: 24, rotation: 0 });
+    return validateProject(base, asset);
+  }
+
+  // Default: "setback_overlap"
+  base.name = "Challenge: Fix Setback & Overlaps";
+  base.setback = 15;
+  base.palette = "housing";
+  base.instances[0].x = 12;
+  base.instances[1].x = base.instances[2].x + 4;
+  base.instances[1].y = base.instances[2].y + 4;
+  base.features.push({ id: "feat-pv-ok-1", type: "pv", x: 75, y: 18, rotation: 0 });
+  return validateProject(base, asset);
 }

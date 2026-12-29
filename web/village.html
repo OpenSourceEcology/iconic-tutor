@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Iconic Tutor · A village of twelve</title>
-  <link rel="stylesheet" href="css/studio.css?v=20261229-village-6"><link rel="stylesheet" href="css/village.css?v=20261229-village-6">
+  <link rel="stylesheet" href="css/studio.css?v=20261229-village-7"><link rel="stylesheet" href="css/village.css?v=20261229-village-7">
   <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
 <link rel="stylesheet" href="css/suite.css">
 <script type="module" src="js/suite.js"></script></head>
@@ -38,12 +38,18 @@
       <details><summary>Layout checks <span id="review-summary"></span></summary><div id="checks"></div><p class="muted">Clearance is your planning preference, not a building-code setback. This layout does not verify structures, stairs, accessible routes, fire access, terrain or utilities.</p></details>
     </section>
     <aside class="tutor-panel">
-      <p class="eyebrow">LEARN BY DESIGNING</p><h2>Your village tutor</h2><div id="steps" class="village-steps"></div><h3 id="step-title"></h3><p id="step-text"></p><button id="next" class="primary">Continue →</button>
+      <p class="eyebrow">LEARN BY DESIGNING</p><h2>Your village tutor</h2>
+      <div id="village-missions" style="padding:10px;border:1px solid var(--line);border-radius:8px;background:#f7faef;margin-bottom:10px;"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px;">
+        <button id="challenge-shaded-pv" type="button" style="font-size:11px;padding:6px 8px;">Fix: Shaded PV</button>
+        <button id="challenge-setback" type="button" style="font-size:11px;padding:6px 8px;">Fix: Setbacks</button>
+      </div>
+      <div id="steps" class="village-steps"></div><h3 id="step-title"></h3><p id="step-text"></p><button id="next" class="primary">Continue →</button>
       <label for="site-notes">Site observations</label><textarea id="site-notes" maxlength="4000" rows="3" placeholder="Entrance, slope, sun, trees, things to preserve…"></textarea>
       <label for="shared-notes">Shared-space plan</label><textarea id="shared-notes" maxlength="4000" rows="3" placeholder="Sheltered paths, upper-floor stairs, bathrooms, kitchen, garden…"></textarea>
       <div id="chat-log" role="log" aria-live="polite"></div><div class="suggestions"><button data-question="Show water icons">Water icons</button><button data-question="Show energy icons">Energy icons</button><button data-question="Check my layout">Check layout</button></div>
       <form id="chat-form"><label for="question">Ask the tutor or call up a palette</label><div class="chat-entry"><input id="question" maxlength="4000" placeholder="Show landscape icons…" required><button type="submit">Send</button></div></form>
     </aside>
   </section>
-</main><p class="site-credit">Designed by <a href="https://www.goodancestor.com" target="_blank" rel="noopener">GoodAncestor Foundation</a></p><script type="module" src="js/village.js?v=20261229-village-6"></script>
+</main><p class="site-credit">Designed by <a href="https://www.goodancestor.com" target="_blank" rel="noopener">GoodAncestor Foundation</a></p><script type="module" src="js/village.js?v=20261229-village-7"></script>
 </body></html>

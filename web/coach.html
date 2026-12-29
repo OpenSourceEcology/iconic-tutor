@@ -4,6 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Module authoring tutor · Open Source Ecology</title>
   <link rel="stylesheet" href="css/studio.css"><link rel="stylesheet" href="css/coach.css?v=library-2"><link rel="stylesheet" href="css/coach-credits.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
 <link rel="stylesheet" href="css/suite.css">
 <script type="module" src="js/suite.js"></script></head>
 <body>
@@ -41,6 +42,7 @@
       <div id="assignment" class="checkpoint" hidden></div>
       <p id="prompt"></p><p id="ask-link" hidden><a href="#question">Ask the tutor about this step ↑</a></p>
       <figure id="drawing" hidden><figcaption><label>Reference drawing<select id="example"><option value="OC16">Wall with 16-inch stud spacing</option><option value="OC24">Wall with 24-inch stud spacing</option></select></label></figcaption><img id="frame" width="860" height="590" alt="Elevation and side view of the example wall frame"></figure>
+      <section id="coach-scrubber" aria-label="Step-by-step 3D wall assembly scrubber" style="margin:14px 0;padding:12px;border:1px solid var(--line,#d0d8c8);border-radius:8px;background:#fafcf7;"></section>
       <ol id="steps"></ol>
       <p class="checkpoint"><strong>Check your work</strong> <span id="completion"></span></p>
       <p id="result" hidden></p>
@@ -50,5 +52,5 @@
       <div class="paging"><button id="previous">Previous lesson</button><button id="next">Next lesson →</button></div>
     </article>
   </div>
-</main><script type="module" src="js/coach.js?v=library-2"></script>
+</main><script type="module" src="js/coach.js?v=library-2"></script><script type="module" src="js/wall-scrubber.js"></script>
 </body></html>

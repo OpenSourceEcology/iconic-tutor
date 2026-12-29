@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {ICONS,FT,VILLAGE_MODULES,PATH_TYPES,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin} from '../web/js/village-core.js';
+import {ICONS,FT,VILLAGE_MODULES,PATH_TYPES,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin,pvShadedByCabins,evaluateVillageMissions,buildVillageFlawChallenge} from '../web/js/village-core.js';
 const asset=JSON.parse(fs.readFileSync(new URL('../web/data/village/cabin.json',import.meta.url)));
 const p=freshProject(asset);
 assert.equal(ICONS.length,31);assert.equal(ICONS.filter(i=>i.available).length,Object.values(VILLAGE_MODULES).filter(v=>!v.ichlId).length);
@@ -113,4 +113,33 @@ assert.ok(obj.includes('o cabin-1')&&obj.includes('\nv ')&&obj.includes('\nf '),
 // Backward compatibility: v1 project without features field still validates
 const legacyV1=layout(p,asset,'rows');delete legacyV1.features;
 assert.deepEqual(validateProject(legacyV1,asset),legacyV1);
+// Live auto-checking missions, PV shadow detection, flaw challenges & richer 3D campus meshes
+const shadedChallenge=buildVillageFlawChallenge('shaded_pv',asset);
+assert.ok(pvShadedByCabins(shadedChallenge,asset).length>=1,'shaded_pv challenge starts with PV inside cabin shadow');
+const shadedMissions=evaluateVillageMissions(shadedChallenge,asset);
+assert.equal(shadedMissions.find(m=>m.id==='pv_unshaded').done,false,'shaded PV fails pv_unshaded mission');
+// Move PV south into open sunlight + add a path -> passes pv_unshaded & shared_infra
+shadedChallenge.features[0].y=10;
+shadedChallenge.paths.push({id:'path-1',kind:'walkway',x1:20,y1:20,x2:80,y2:20});
+const fixedMissions=evaluateVillageMissions(shadedChallenge,asset);
+assert.equal(fixedMissions.find(m=>m.id==='pv_unshaded').done,true,'unshaded PV passes pv_unshaded');
+assert.equal(fixedMissions.find(m=>m.id==='shared_infra').done,true,'cistern+kitchen+path passes shared_infra');
+const setbackChallenge=buildVillageFlawChallenge('setback_overlap',asset);
+assert.ok(review(setbackChallenge,asset).overlaps.length>=1,'setback_overlap challenge starts with overlaps');
+// Richer 3D campus meshes: layered tree canopy, cistern ribs, greenhouse glazing, PV steel rack, production kitchen
+const richProj=layout(p,asset,'courtyard');
+richProj.features=[
+  {id:'t1',type:'tree_module',x:15,y:15,rotation:0},
+  {id:'c1',type:'water_storage',x:30,y:15,rotation:0},
+  {id:'g1',type:'grow_box',x:50,y:15,rotation:0},
+  {id:'p1',type:'pv',x:75,y:15,rotation:0},
+  {id:'k1',type:'production_kitchen',x:105,y:15,rotation:0},
+];
+const richScene=viewProject(richProj,asset);
+const byId=new Map(richScene.assets.map(a=>[a.id,a]));
+assert.ok(byId.get('vcs_mod_tree_module').parts.length>=4,'layered 3D tree has trunk + 3 canopy tiers');
+assert.ok(byId.get('vcs_mod_water_storage').parts.length>=6,'detailed cistern has pad, ribs, lid, hatch & valve');
+assert.ok(byId.get('vcs_mod_grow_box').parts.some(pt=>pt.id.includes('glazing')),'greenhouse has glazing parts');
+assert.ok(byId.get('vcs_mod_pv').parts.some(pt=>pt.id==='solar_panel'),'PV rack has solar_panel sheen part');
+assert.ok(byId.get('vcs_mod_production_kitchen').parts.some(pt=>pt.id==='exhaust_hood'),'production kitchen has exhaust hood');
 console.log('Village core: arrangements, CAD transforms, collision checks, palette routing, placeable modules and project validation passed.');
