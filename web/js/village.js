@@ -18,24 +18,28 @@ function planSvg(exporting=false){
     const fx=i.x+Math.sin(angle)*(asset.bounds[4]/FT/2),fy=p.site.depth-i.y+Math.cos(angle)*(asset.bounds[4]/FT/2);
     return `<g data-cabin="${esc(i.id)}" tabindex="0" role="button" aria-label="Cabin ${n+1}, two stories" style="cursor:grab"><rect x="${a.x}" y="${p.site.depth-a.y-a.d}" width="${a.w}" height="${a.d}" rx=".5" fill="${bad.has(n+1)?'#ecd4bf':selected===i.id?'#dbe8ae':'#e1e7d3'}" stroke="${selected===i.id?'#41622b':'#7e8a69'}" stroke-width="${selected===i.id?.6:.25}"/><path d="M ${a.x+.8} ${p.site.depth-i.y} h ${a.w-1.6}" stroke="#8b987c" stroke-width=".15"/><text x="${i.x}" y="${p.site.depth-i.y-1}" text-anchor="middle" font-size="2.6" fill="#31472e" font-family="sans-serif">${String(n+1).padStart(2,'0')}</text><text x="${i.x}" y="${p.site.depth-i.y+2}" text-anchor="middle" font-size="1.6" fill="#526249" font-family="sans-serif">2 stories</text><path d="M -1.2 -.7 L 1.2 -.7 L 0 1.1 Z" transform="translate(${fx} ${fy}) rotate(${-i.rotation})" fill="#5c7141"/></g>`;
   }).join('');
+  const badFeats=new Set([...(issues.featureOutside||[]),...(issues.featureOverlaps||[]).flat()]);
   const features=(p.features||[]).map(f=>{
     const spec=VILLAGE_MODULES[f.type]; if(!spec) return '';
-    const a=featureEnvelope(f), isSel=selected===f.id;
-    const sy=p.site.depth-a.y-a.d, stroke=isSel?'#41622b':spec.stroke, sw=isSel?.6:.3;
+    const a=featureEnvelope(f), isSel=selected===f.id, isBad=badFeats.has(f.id);
+    const sy=p.site.depth-a.y-a.d, fill=isBad?'#ecd4bf':spec.fill, stroke=isSel?'#41622b':(isBad?'#9b402d':spec.stroke), sw=isSel?.6:.3;
     let body='';
     if(spec.shape==='round'||spec.shape==='tree'){
       const rx=a.w/2, ry=a.d/2;
-      body=`<ellipse cx="${f.x}" cy="${p.site.depth-f.y}" rx="${rx}" ry="${ry}" fill="${spec.fill}" stroke="${stroke}" stroke-width="${sw}"/>`+
+      body=`<ellipse cx="${f.x}" cy="${p.site.depth-f.y}" rx="${rx}" ry="${ry}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`+
         (spec.shape==='tree'?`<circle cx="${f.x}" cy="${p.site.depth-f.y}" r="${Math.min(rx,ry)*0.3}" fill="${spec.roofColor}" opacity="0.5"/>`:`<ellipse cx="${f.x}" cy="${p.site.depth-f.y}" rx="${rx*0.72}" ry="${ry*0.72}" fill="none" stroke="${spec.stroke}" stroke-width=".16" stroke-dasharray=".8 .6"/>`);
     }else if(spec.shape==='solar'){
-      const cols=4; let lines='';
+      const rotated=f.rotation%180!==0;
+      const cols=rotated?2:4, rows=rotated?4:2; let lines='';
       for(let k=1;k<cols;k++) lines+=`<line x1="${a.x+a.w*k/cols}" y1="${sy}" x2="${a.x+a.w*k/cols}" y2="${sy+a.d}" stroke="${spec.stroke}" stroke-width=".18"/>`;
-      lines+=`<line x1="${a.x}" y1="${sy+a.d/2}" x2="${a.x+a.w}" y2="${sy+a.d/2}" stroke="${spec.stroke}" stroke-width=".18"/>`;
-      body=`<rect x="${a.x}" y="${sy}" width="${a.w}" height="${a.d}" rx=".4" fill="${spec.fill}" stroke="${stroke}" stroke-width="${sw}"/>${lines}`;
+      for(let k=1;k<rows;k++) lines+=`<line x1="${a.x}" y1="${sy+a.d*k/rows}" x2="${a.x+a.w}" y2="${sy+a.d*k/rows}" stroke="${spec.stroke}" stroke-width=".18"/>`;
+      body=`<rect x="${a.x}" y="${sy}" width="${a.w}" height="${a.d}" rx=".4" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>${lines}`;
     }else{
-      body=`<rect x="${a.x}" y="${sy}" width="${a.w}" height="${a.d}" rx=".4" fill="${spec.fill}" stroke="${stroke}" stroke-width="${sw}" ${spec.shape==='canopy'?'stroke-dasharray="1.2 .6"':''}/>`;
+      body=`<rect x="${a.x}" y="${sy}" width="${a.w}" height="${a.d}" rx=".4" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" ${spec.shape==='canopy'?'stroke-dasharray="1.2 .6"':''}/>`;
     }
-    return `<g data-feature="${esc(f.id)}" tabindex="0" role="button" aria-label="${esc(spec.name)}" style="cursor:grab">${body}<text x="${f.x}" y="${p.site.depth-f.y+0.6}" text-anchor="middle" font-size="1.8" font-weight="600" fill="#23321f" font-family="sans-serif">${esc(spec.short)}</text></g>`;
+    const ang=f.rotation*Math.PI/180, tx=f.x+Math.sin(ang)*(a.d/2), ty=p.site.depth-f.y+Math.cos(ang)*(a.d/2);
+    const tick=(spec.shape==='rect'||spec.shape==='solar')?`<circle cx="${tx}" cy="${ty}" r=".55" fill="${stroke}"/>`:'';
+    return `<g data-feature="${esc(f.id)}" tabindex="0" role="button" aria-label="${esc(spec.name)}" style="cursor:grab">${body}${tick}<text x="${f.x}" y="${p.site.depth-f.y+0.6}" text-anchor="middle" font-size="1.8" font-weight="600" fill="#23321f" font-family="sans-serif">${esc(spec.short)}</text></g>`;
   }).join('');
   const c=exporting?[-8,-8,p.site.width+16,p.site.depth+22]:camera;
   const featSummary=(p.features||[]).length?` · ${(p.features||[]).length} village module${(p.features||[]).length===1?'':'s'}`:'';
@@ -91,11 +95,14 @@ function renderSelection(){
 }
 function renderChecks(){
   const r=review(p,asset);
-  $('review-summary').textContent=`· ${r.outside.length+r.overlaps.length+r.close.length} flags`;
-  const rows=[`${r.count}/12 cabins placed · 2 stories per cabin`,
+  const fOut=r.featureOutside||[], fOv=r.featureOverlaps||[];
+  $('review-summary').textContent=`· ${r.outside.length+r.overlaps.length+r.close.length+fOut.length+fOv.length} flags`;
+  const rows=[`${r.count}/12 cabins placed · 2 stories per cabin`+((p.features||[]).length?` · ${(p.features||[]).length} village module${(p.features||[]).length===1?'':'s'}`:''),
     r.outside.length?`Outside site: cabin ${r.outside.join(', ')}`:'All cabin envelopes inside site',
     r.overlaps.length?`Overlapping pairs: ${r.overlaps.map(a=>a.join(' & ')).join('; ')}`:'No overlapping cabin envelopes',
     r.close.length?`Below ${p.gap} ft planning clearance: ${r.close.map(a=>a.join(' & ')).join('; ')}`:`All pairs meet your ${p.gap} ft planning clearance`,
+    ...(fOut.length?[`Modules outside site: ${fOut.join(', ')}`]:[]),
+    ...(fOv.length?[`Overlapping modules: ${fOv.map(a=>a.join(' & ')).join('; ')}`]:[]),
     p.shared.trim()?'Shared-space notes recorded':'Shared-space plan still to be described'];
   $('checks').innerHTML=`<ul>${rows.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
 }
@@ -126,13 +133,17 @@ function addCabin(){
 function addFeature(type){
   const spec=VILLAGE_MODULES[type];
   if(!spec)return;
+  const isFirst=(p.instances.length+(p.features||[]).length)===0;
   const added=update(n=>{
     if(!Array.isArray(n.features))n.features=[];
     const feat=placeFeature(n,type,asset);
     n.features.push(feat);
     selected=feat.id;
-  },{fit:false});
-  if(added)notice(`${spec.name} (${spec.w}×${spec.d} ft) placed and selected. Drag it on the site plan or press R to rotate.`);
+  },{fit:isFirst});
+  if(added){
+    if(mode==='plan')$('plan').focus();
+    notice(`${spec.name} (${spec.w}×${spec.d} ft) placed and selected. ${mode==='3d'?'Use Site plan to drag it, or edit its East/North coordinates below.':'Drag it on the site plan or press R to rotate.'}`);
+  }
 }
 function renderNavigation(){
   $('navigation-3d').hidden=mode!=='3d';
@@ -216,7 +227,12 @@ function wire(){
   });
   $('plan').addEventListener('pointercancel',()=>{if(drag?.camera)camera=drag.camera;cancelDrag();});
   window.addEventListener('blur',cancelDrag);
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(drag?.camera)camera=drag.camera;cancelDrag();}});
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){if(drag?.camera)camera=drag.camera;cancelDrag();return;}
+    const tag=document.activeElement?.tagName;
+    if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT')return;
+    if(e.key.toLowerCase()==='r'&&selected&&findSelected()){e.preventDefault();rotate();}
+  });
   $('plan').addEventListener('keydown',e=>{
     const el=e.target.closest('[data-cabin],[data-feature]');
     const id=el?.dataset.cabin||el?.dataset.feature;if(id)selected=id;

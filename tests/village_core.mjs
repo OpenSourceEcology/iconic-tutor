@@ -54,6 +54,29 @@ assert.equal(modScene.instances.length,14,'12 cabins + 2 village modules');
 assert.equal(modScene.assets.length,3,'cabin + pv + tree assets');
 assert(featureEnvelope(pv).w===16&&featureEnvelope(pv).d===10);
 assert(featureEnvelope({...pv,rotation:90}).w===10&&featureEnvelope({...pv,rotation:90}).d===16);
+// placeFeature works on Rows · 12 without colliding with cabins
+const rowsWithKit=layout(p,asset,'rows');
+const kit=placeFeature(rowsWithKit,'production_kitchen',asset);
+rowsWithKit.features.push(kit);
+assert.equal(review(rowsWithKit,asset).featureOverlaps.length,0,'Production Kitchen placed cleanly on Rows 12');
+assert.equal(review(rowsWithKit,asset).featureOutside.length,0);
+// individualCabin avoids existing features
+const solo=freshProject(asset);
+solo.features.push(placeFeature(solo,'pv',asset));
+solo.instances.push(individualCabin(solo,asset));
+assert.equal(review(solo,asset).featureOverlaps.length,0,'individualCabin does not overlap placed feature');
+// Invalid features rejected by validateProject
+for (const badFeat of [
+  {id:'bad-id',type:'pv',x:50,y:50,rotation:0},
+  {id:'feat-1',type:'unknown',x:50,y:50,rotation:0},
+  {id:'feat-1',type:'pv',x:50,y:50,rotation:45},
+  {id:'feat-1',type:'pv',x:NaN,y:50,rotation:0},
+]) {
+  const n=freshProject(asset); n.features=[badFeat];
+  assert.throws(()=>validateProject(n,asset));
+}
+// Heat Pump appears in climate palette
+assert(filterIcons(ICONS,'climate','heat').some(i=>i.available),'Heat Pump is placeable in climate set');
 // Backward compatibility: v1 project without features field still validates
 const legacyV1=layout(p,asset,'rows');delete legacyV1.features;
 assert.deepEqual(validateProject(legacyV1,asset),legacyV1);

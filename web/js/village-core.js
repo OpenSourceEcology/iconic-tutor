@@ -32,10 +32,9 @@ const MODULE_BY_NAME = Object.fromEntries(Object.entries(VILLAGE_MODULES).map(([
 const names = ["Roof", "Wall", "Floor / Foundation", "Door", "Window", "Kitchen", "Bath / Shower", "Heat Pump", "Power Wall", "Utility Wall", "Pump Vault", "Horizontal Stackability", "Septic Fertigation", "Hallway", "Water Purification Module", "Water Storage", "Biodigester", "Gas Collection", "Retaining Wall", "Living Wall", "Grow Column", "Siding Module", "Grow Box", "Tree Module", "Production Kitchen", "Vertical Stackability", "PV", "Gutter", "Drywall", "Passive House Wall", "Utility Channel"];
 export const ICONS = names.map((name, i) => {
   const moduleType = MODULE_BY_NAME[name] || null;
-  return {
-    name, index: i, available: !!moduleType, moduleType,
-    set: [7,8,26].includes(i) ? "energy" : [10,12,14,15,16,17,27].includes(i) ? "water" : [18,19,20,22,23].includes(i) ? "landscape" : "housing",
-  };
+  const set = [7,8,26].includes(i) ? "energy" : [10,12,14,15,16,17,27].includes(i) ? "water" : [18,19,20,22,23].includes(i) ? "landscape" : "housing";
+  const sets = i === 7 ? ["vcs", "energy", "climate"] : ["vcs", set];
+  return { name, index: i, available: !!moduleType, moduleType, set, sets };
 });
 export const SETS = {all: "All library icons", vcs: "VCS · 31 assembly icons", ichl: "ICHL · 301 registry icons", housing: "Buildings & shared spaces", site: "Site & foundations", framing: "Framing & structure", envelope: "Roof & building envelope", water: "Plumbing, water & waste", energy: "Electrical & energy", climate: "HVAC & ventilation", interiors: "Interiors & finishes", tools: "Tools & build process", landscape: "Landscape & growing"};
 export function filterIcons(icons,set,query='') {
@@ -87,31 +86,37 @@ export function placeFeature(p, type, asset) {
   if (features.length >= 60) throw Error("Up to 60 village modules can be placed.");
   let number = 1;
   while (features.some(f => f.id === `feat-${number}`)) number++;
-  const w = spec.w, d = spec.d, pad = Math.min(p.gap, 6);
+  const w = spec.w, d = spec.d;
   const cx = p.site.width / 2, cy = p.site.depth / 2;
   const existing = [
     ...p.instances.map(i => envelope(i, asset)),
     ...features.map(f => featureEnvelope(f)),
   ];
-  const stepX = Math.max(w + pad, 8), stepY = Math.max(d + pad, 8);
-  const candidates = [];
-  for (let row = -Math.ceil(cy / stepY); row <= Math.ceil(cy / stepY); row++) {
-    for (let col = -Math.ceil(cx / stepX); col <= Math.ceil(cx / stepX); col++) {
-      candidates.push({ id: `feat-${number}`, type, x: Math.round((cx + col * stepX) * 2) / 2, y: Math.round((cy + row * stepY) * 2) / 2, rotation: 0 });
+  const tryGrid = (stepX, stepY, minClear) => {
+    const candidates = [];
+    for (let y = d / 2; y <= p.site.depth - d / 2 + 1e-6; y += stepY) {
+      for (let x = w / 2; x <= p.site.width - w / 2 + 1e-6; x += stepX) {
+        candidates.push({ id: `feat-${number}`, type, x: Math.round(x * 2) / 2, y: Math.round(y * 2) / 2, rotation: 0 });
+      }
     }
-  }
-  candidates.sort((a, b) => Math.hypot(a.x - cx, a.y - cy) - Math.hypot(b.x - cx, b.y - cy));
-  for (const cand of candidates) {
-    const a = featureEnvelope(cand);
-    if (a.x < 0 || a.y < 0 || a.x + a.w > p.site.width || a.y + a.d > p.site.depth) continue;
-    const clear = existing.every(b => {
-      const dx = Math.max(a.x - b.x - b.w, b.x - a.x - a.w);
-      const dy = Math.max(a.y - b.y - b.d, b.y - a.y - a.d);
-      return !(dx < -1e-7 && dy < -1e-7) && Math.hypot(Math.max(0, dx), Math.max(0, dy)) >= Math.min(pad, 2) - 1e-7;
-    });
-    if (clear) return cand;
-  }
-  return { id: `feat-${number}`, type, x: cx, y: cy, rotation: 0 };
+    candidates.sort((a, b) => Math.hypot(a.x - cx, a.y - cy) - Math.hypot(b.x - cx, b.y - cy));
+    for (const cand of candidates) {
+      const a = featureEnvelope(cand);
+      if (a.x < -1e-7 || a.y < -1e-7 || a.x + a.w > p.site.width + 1e-7 || a.y + a.d > p.site.depth + 1e-7) continue;
+      const clear = existing.every(b => {
+        const dx = Math.max(a.x - b.x - b.w, b.x - a.x - a.w);
+        const dy = Math.max(a.y - b.y - b.d, b.y - a.y - a.d);
+        return !(dx < -1e-7 && dy < -1e-7) && Math.hypot(Math.max(0, dx), Math.max(0, dy)) >= minClear - 1e-7;
+      });
+      if (clear) return cand;
+    }
+    return null;
+  };
+  const found = tryGrid(Math.max(w / 2, 6), Math.max(d / 2, 6), Math.min(p.gap, 4))
+    || tryGrid(4, 4, 1)
+    || tryGrid(2, 2, 0);
+  if (found) return found;
+  throw Error(`No free placement was found for ${spec.name}. Move existing items or enlarge the site, then try again.`);
 }
 export function envelope(i, asset) {
   const swap = i.rotation % 180 !== 0;
@@ -148,7 +153,10 @@ export function individualCabin(p, asset) {
     }
   }
   candidates.sort((a,b) => Math.hypot(a.x-cx,a.y-cy)-Math.hypot(b.x-cx,b.y-cy));
-  const existing = p.instances.map(i => envelope(i,asset));
+  const existing = [
+    ...p.instances.map(i => envelope(i,asset)),
+    ...(p.features || []).map(f => featureEnvelope(f)),
+  ];
   for (const candidate of candidates) {
     const a = envelope(candidate,asset);
     if (a.x < 0 || a.y < 0 || a.x+a.w > p.site.width || a.y+a.d > p.site.depth) continue;
@@ -171,7 +179,24 @@ export function review(p,asset) {
       else if(Math.hypot(Math.max(0,dx),Math.max(0,dy)) < p.gap-1e-7) close.push([i+1,j+1]);
     }
   });
-  return {count:p.instances.length,outside,overlaps,close};
+  const feats = p.features || [];
+  if (!feats.length) return {count:p.instances.length,outside,overlaps,close};
+  const featureOutside = [], featureOverlaps = [];
+  const fboxes = feats.map(f => ({ id: f.id, name: VILLAGE_MODULES[f.type]?.short || f.type, box: featureEnvelope(f) }));
+  fboxes.forEach((fa, i) => {
+    const a = fa.box;
+    if (a.x < -1e-7 || a.y < -1e-7 || a.x + a.w > p.site.width + 1e-7 || a.y + a.d > p.site.depth + 1e-7) featureOutside.push(fa.id);
+    boxes.forEach((b, ci) => {
+      const dx = Math.max(a.x - b.x - b.w, b.x - a.x - a.w), dy = Math.max(a.y - b.y - b.d, b.y - a.y - a.d);
+      if (dx < -1e-7 && dy < -1e-7) featureOverlaps.push([fa.id, `cabin ${ci + 1}`]);
+    });
+    for (let j = i + 1; j < fboxes.length; j++) {
+      const b = fboxes[j].box;
+      const dx = Math.max(a.x - b.x - b.w, b.x - a.x - a.w), dy = Math.max(a.y - b.y - b.d, b.y - a.y - a.d);
+      if (dx < -1e-7 && dy < -1e-7) featureOverlaps.push([fa.id, fboxes[j].id]);
+    }
+  });
+  return {count:p.instances.length,outside,overlaps,close,featureOutside,featureOverlaps};
 }
 function boxMesh(x0, y0, z0, x1, y1, z1) {
   const vertices = [
@@ -189,17 +214,56 @@ function boxMesh(x0, y0, z0, x1, y1, z1) {
   return { vertices, indices };
 }
 
+function prismMesh(cx, cy, rx, ry, z0, z1, sides = 10) {
+  const vertices = [cx, cy, z0, cx, cy, z1];
+  const indices = [];
+  for (let i = 0; i < sides; i++) {
+    const a = (i / sides) * Math.PI * 2;
+    const x = cx + Math.cos(a) * rx, y = cy + Math.sin(a) * ry;
+    vertices.push(x, y, z0, x, y, z1);
+  }
+  for (let i = 0; i < sides; i++) {
+    const b0 = 2 + i * 2, t0 = b0 + 1;
+    const b1 = 2 + ((i + 1) % sides) * 2, t1 = b1 + 1;
+    indices.push(0, b1, b0, 1, t0, t1, b0, b1, t1, b0, t1, t0);
+  }
+  return { vertices, indices };
+}
+
+function tiltedPanelMesh(w, d, zLow, zHigh, thick) {
+  const vertices = [
+    0,0,zLow,       w,0,zLow,       w,d,zHigh,       0,d,zHigh,
+    0,0,zLow+thick, w,0,zLow+thick, w,d,zHigh+thick, 0,d,zHigh+thick,
+  ];
+  const indices = [
+    0,2,1, 0,3,2, 4,5,6, 4,6,7,
+    0,1,5, 0,5,4, 2,3,7, 2,7,6,
+    0,4,7, 0,7,3, 1,2,6, 1,6,5,
+  ];
+  return { vertices, indices };
+}
+
 function featureAsset(type) {
   const spec = VILLAGE_MODULES[type];
   const w = spec.w * FT, d = spec.d * FT, h = spec.h * FT;
   const parts = [];
   if (spec.shape === "tree") {
-    const t = Math.min(w, d) * 0.16;
-    parts.push({ id: "trunk", color: spec.roofColor, mesh: boxMesh(w/2 - t/2, d/2 - t/2, 0, w/2 + t/2, d/2 + t/2, h * 0.45) });
-    parts.push({ id: "canopy", color: spec.color3d, mesh: boxMesh(w * 0.1, d * 0.1, h * 0.4, w * 0.9, d * 0.9, h) });
+    const rTrunk = Math.min(w, d) * 0.1;
+    parts.push({ id: "trunk", color: spec.roofColor, mesh: prismMesh(w/2, d/2, rTrunk, rTrunk, 0, h * 0.48, 8) });
+    parts.push({ id: "canopy", color: spec.color3d, mesh: prismMesh(w/2, d/2, w * 0.45, d * 0.45, h * 0.42, h, 10) });
+  } else if (spec.shape === "round") {
+    parts.push({ id: "tank", color: spec.color3d, mesh: prismMesh(w/2, d/2, w * 0.48, d * 0.48, 0, h * 0.9, 12) });
+    parts.push({ id: "lid", color: spec.roofColor, mesh: prismMesh(w/2, d/2, w * 0.5, d * 0.5, h * 0.9, h, 12) });
+  } else if (spec.shape === "canopy") {
+    const p = Math.min(w, d) * 0.08;
+    parts.push({ id: "post_sw", color: spec.color3d, mesh: boxMesh(p, p, 0, p * 2, p * 2, h * 0.88) });
+    parts.push({ id: "post_se", color: spec.color3d, mesh: boxMesh(w - p * 2, p, 0, w - p, p * 2, h * 0.88) });
+    parts.push({ id: "post_nw", color: spec.color3d, mesh: boxMesh(p, d - p * 2, 0, p * 2, d - p, h * 0.88) });
+    parts.push({ id: "post_ne", color: spec.color3d, mesh: boxMesh(w - p * 2, d - p * 2, 0, w - p, d - p, h * 0.88) });
+    parts.push({ id: "roof", color: spec.roofColor, mesh: boxMesh(0, 0, h * 0.88, w, d, h) });
   } else if (spec.shape === "solar") {
-    parts.push({ id: "stand", color: "#5c6670", mesh: boxMesh(w * 0.15, d * 0.25, 0, w * 0.85, d * 0.75, h * 0.45) });
-    parts.push({ id: "panel", color: spec.roofColor, mesh: boxMesh(0, 0, h * 0.45, w, d, h * 0.65) });
+    parts.push({ id: "frame", color: spec.color3d, mesh: boxMesh(w * 0.12, d * 0.25, 0, w * 0.88, d * 0.75, h * 0.35) });
+    parts.push({ id: "panel", color: spec.roofColor, mesh: tiltedPanelMesh(w, d, h * 0.35, h * 0.92, h * 0.08) });
   } else {
     parts.push({ id: "body", color: spec.color3d, mesh: boxMesh(0, 0, 0, w, d, h * 0.88) });
     parts.push({ id: "cap", color: spec.roofColor, mesh: boxMesh(-w * 0.03, -d * 0.03, h * 0.88, w * 1.03, d * 1.03, h) });
@@ -234,7 +298,7 @@ export function tutorAnswer(text,p,asset) {
   if (palette) return {palette,reply:`Here is ${SETS[palette].toLowerCase()}. Click any colored icon in the palette to place it on the site plan alongside your two-story cabins. Grey icons are wiki references awaiting models. Your ${report.count} cabin placements are retained.`};
   if (/check|review|overlap|clearance/.test(q)) return {reply:`You have ${report.count}/12 cabins, ${report.outside.length} outside the site, ${report.overlaps.length} overlapping pairs and ${report.close.length} pairs below your ${p.gap} ft planning clearance. ${report.outside.length||report.overlaps.length||report.close.length?"Select and move the flagged cabins, or adjust the site and arrangement.":"Next, check the front/porch markers and describe sheltered routes to shared bathrooms and kitchens."}`};
   if (/dimension|size|spec|stor|height/.test(q)) return {reply:`Each icon uses the supplied two-story 13×13 cabin CAD, including the porch and roof: ${(asset.bounds[3]/FT).toFixed(2)} × ${(asset.bounds[4]/FT).toFixed(2)} ft overall, ${(asset.bounds[5]/FT).toFixed(2)} ft high. The wiki describes nominal 12×12 modules; this specific model has a larger envelope. The cabin geometry is fixed in this lesson; positions, orientations and site dimensions are editable.`};
-  if (/bath|kitchen|access|path|stair|shelter/.test(q)) return {reply:"The requirements call for weather-sheltered access to bathrooms and kitchens, with daylight in hallways. Keep the porch side reachable and reserve space for stairs to upper entries. Those connections are not modeled in this cabin layout. Describe the route and shared facilities in Shared-space plan; call up buildings or water icons to explore the future modules."};
+  if (/bath|kitchen|access|path|stair|shelter/.test(q)) return {reply:"The requirements call for weather-sheltered access to bathrooms and kitchens, with daylight in hallways. You can place Kitchen, Production Kitchen, Bath / Shower, and Hallway modules directly from the palette to test shared-space layouts, and capture sheltered routes and stair notes in Shared-space plan."};
   if (/courtyard|row|arrang|place|twelve|12/.test(q)) return {reply:`Use “Courtyard · 12” to face the cabins toward a shared center, or “Rows · 12” for parallel rows. You currently have ${report.count}/12. The arrangement buttons replace the current positions in one undoable step. Then drag a cabin and use Rotate to refine its entrance direction.`};
   if (/sun|north|slope|terrain|tree/.test(q)) return {reply:"North is up on the plan. Record the real entrance, sun, slope and trees in Site observations. This study uses a flat planning boundary; it has no surveyed terrain or solar analysis. Leave space for daylight and existing vegetation, then adjust each cabin’s porch orientation."};
   return {reply:`${STEPS[p.step].text} Your project currently contains ${report.count}/12 cabins. You can ask “show water icons”, “show energy icons”, “show all icons”, “cabin dimensions” or “check my layout”.`};
