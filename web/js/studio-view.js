@@ -15,6 +15,8 @@ export function createStudioView(element, onSelect, onTransform = null) {
   });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   element.prepend(renderer.domElement);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true;
@@ -37,7 +39,43 @@ export function createStudioView(element, onSelect, onTransform = null) {
   scene.add(new THREE.HemisphereLight(0xffffff, 0x9fae89, 2.5));
   const light = new THREE.DirectionalLight(0xffffff, 2.3);
   light.position.set(2000, -3000, 5000);
+  light.castShadow = true;
+  light.shadow.mapSize.set(1024, 1024);
+  light.shadow.camera.near = 100;
+  light.shadow.camera.far = 200000;
+  const shadowExtent = 45000;
+  light.shadow.camera.left = -shadowExtent;
+  light.shadow.camera.right = shadowExtent;
+  light.shadow.camera.top = shadowExtent;
+  light.shadow.camera.bottom = -shadowExtent;
   scene.add(light);
+  scene.add(light.target);
+
+  const ground = new THREE.Mesh(
+    new THREE.PlaneGeometry(300000, 300000),
+    new THREE.ShadowMaterial({ opacity: 0.22 }),
+  );
+  ground.position.z = -1;
+  ground.receiveShadow = true;
+  scene.add(ground);
+
+  function setSunHour(hour) {
+    const h = Math.max(6, Math.min(18, Number(hour) || 12));
+    // Solar arc from East (+X, 6am) through South (-Y, noon) to West (-X, 6pm)
+    const t = (h - 6) / 12; // 0..1
+    const az = Math.PI * (1 - t); // PI (east) -> PI/2 (south) -> 0 (west)
+    const elev = Math.max(0.18, Math.sin(t * Math.PI) * 1.15);
+    const dist = 60000;
+    const cx = controls.target.x || 20000;
+    const cy = controls.target.y || 18000;
+    light.position.set(
+      cx - Math.cos(az) * Math.cos(elev) * dist,
+      cy - Math.sin(az) * Math.cos(elev) * dist,
+      Math.sin(elev) * dist,
+    );
+    light.target.position.set(cx, cy, 0);
+    light.target.updateMatrixWorld();
+  }
   const root = new THREE.Group();
   scene.add(root);
   const guides = new THREE.Group();
@@ -183,6 +221,8 @@ export function createStudioView(element, onSelect, onTransform = null) {
         side: THREE.DoubleSide,
       });
       const mesh = new THREE.Mesh(g, material);
+      mesh.castShadow = !sheathing;
+      mesh.receiveShadow = true;
       mesh.userData.instanceId = instanceId;
       group.add(mesh);
     }
@@ -402,5 +442,6 @@ export function createStudioView(element, onSelect, onTransform = null) {
     setExploded,
     cameraPreset,
     setNavigationMode,
+    setSunHour,
   };
 }

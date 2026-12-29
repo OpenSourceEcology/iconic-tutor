@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {ICONS,FT,VILLAGE_MODULES,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin} from '../web/js/village-core.js';
+import {ICONS,FT,VILLAGE_MODULES,PATH_TYPES,parseIconicCadHome,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin} from '../web/js/village-core.js';
 const asset=JSON.parse(fs.readFileSync(new URL('../web/data/village/cabin.json',import.meta.url)));
 const p=freshProject(asset);
 assert.equal(ICONS.length,31);assert.equal(ICONS.filter(i=>i.available).length,Object.keys(VILLAGE_MODULES).length);
@@ -77,6 +77,25 @@ for (const badFeat of [
 }
 // Heat Pump appears in climate palette
 assert(filterIcons(ICONS,'climate','heat').some(i=>i.available),'Heat Pump is placeable in climate set');
+// Iconic CAD home import + infrastructure paths
+const cadJson={version:2,units:'mm',project:{name:'My Eco Home'},entities:[
+  {id:'wall_0',kind:'wall',direction:'north',x_mm:0,y_mm:0,width_mm:2438.4,depth_mm:150.8,level:'L1'},
+  {id:'wall_1',kind:'wall',direction:'south',x_mm:0,y_mm:2438.4,width_mm:2438.4,depth_mm:150.8,level:'L1'},
+  {id:'wall_2',kind:'wall',direction:'west',x_mm:0,y_mm:150.8,width_mm:2287.6,depth_mm:150.8,level:'L1'},
+  {id:'wall_3',kind:'wall',direction:'east',x_mm:2287.6,y_mm:150.8,width_mm:2287.6,depth_mm:150.8,level:'L1'},
+]};
+const imported=parseIconicCadHome(cadJson);
+assert.equal(imported.name,'My Eco Home');
+assert.ok(imported.w>=7&&imported.d>=7&&imported.walls.length===4);
+const withCad=freshProject(asset);
+withCad.customHomes.push(imported);
+withCad.features.push(placeFeature(withCad,`custom:${imported.id}`,asset));
+withCad.paths.push({id:'path-1',kind:'water',x1:10,y1:10,x2:60,y2:60});
+assert.deepEqual(validateProject(withCad,asset),withCad);
+const cadScene=viewProject(withCad,asset);
+assert.equal(cadScene.instances.length,1);
+assert.equal(cadScene.assets.length,2,'cabin + imported Iconic CAD home asset');
+assert.ok(cadScene.assets[1].parts.length>=5,'imported home has 4 walls + slab');
 // Backward compatibility: v1 project without features field still validates
 const legacyV1=layout(p,asset,'rows');delete legacyV1.features;
 assert.deepEqual(validateProject(legacyV1,asset),legacyV1);

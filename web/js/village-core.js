@@ -47,8 +47,61 @@ export const STEPS = [
   {title: "Plan life between buildings", text: "Reserve room for daylight, shared outdoor space and weather-sheltered routes to bathrooms and kitchens. Call up water, energy or landscape icons to explore what belongs here. Grey icons are references awaiting placeable models. Capture your shared-space plan below.", set: "landscape"},
   {title: "Review the village", text: "Check the count, boundaries, overlaps and your chosen planning clearance. Revisit entrances and routes. Save the layout to continue later or export a plan for discussion. These checks describe geometry; stairs, utilities, terrain and engineering still need design.", set: "all"},
 ];
+export const PATH_TYPES = {
+  walkway: { label: "Sheltered walkway", color: "#6d7d59", dash: "" },
+  water:   { label: "Water line",        color: "#2f7499", dash: "2.2 1.2" },
+  power:   { label: "Power / PV line",   color: "#c4841c", dash: "1.2 1.0" },
+};
+
+// Parse an Iconic CAD v2 layout JSON into a placeable custom home definition.
+export function parseIconicCadHome(raw, existing = []) {
+  if (!raw || typeof raw !== "object") throw Error("Expected an Iconic CAD JSON object.");
+  const list = Array.isArray(raw.entities) ? raw.entities : (Array.isArray(raw.modules) ? raw.modules : []);
+  const walls = list.filter(e => e && (e.kind === "wall" || e.kind === "iwall" || e.module) && typeof e.x_mm === "number" && typeof e.y_mm === "number");
+  if (!walls.length) throw Error("No wall modules found in this Iconic CAD file.");
+
+  let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity, maxZ = 0;
+  const boxes = walls.map(w => {
+    const dir = w.direction || "north";
+    const horiz = dir === "north" || dir === "south";
+    const run = Number(w.width_mm) || 1219.2;
+    const dep = Number(w.depth_mm) || (w.kind === "iwall" ? 88.9 : 150.8125);
+    const bw = horiz ? run : dep, bd = horiz ? dep : run;
+    const z0 = w.level === "L2" ? 2438.4 : 0;
+    const h = 2438.4;
+    minX = Math.min(minX, w.x_mm); minY = Math.min(minY, w.y_mm);
+    maxX = Math.max(maxX, w.x_mm + bw); maxY = Math.max(maxY, w.y_mm + bd);
+    maxZ = Math.max(maxZ, z0 + h);
+    return { x0: w.x_mm, y0: w.y_mm, z0, x1: w.x_mm + bw, y1: w.y_mm + bd, z1: z0 + h, interior: w.kind === "iwall" };
+  });
+
+  const wFt = Math.max(4, Math.round(((maxX - minX) / FT) * 10) / 10);
+  const dFt = Math.max(4, Math.round(((maxY - minY) / FT) * 10) / 10);
+  const hFt = Math.max(8, Math.round((maxZ / FT) * 10) / 10);
+  const norm = boxes.map(b => ({
+    x0: Math.round(b.x0 - minX), y0: Math.round(maxY - b.y1), z0: Math.round(b.z0),
+    x1: Math.round(b.x1 - minX), y1: Math.round(maxY - b.y0), z1: Math.round(b.z1),
+    interior: b.interior,
+  }));
+
+  let n = 1;
+  while (existing.some(h => h.id === `home-${n}`)) n++;
+  const name = String(raw.project?.name || `Iconic Home ${n}`).trim().slice(0, 60) || `Iconic Home ${n}`;
+  return { id: `home-${n}`, name, short: name.slice(0, 10), w: wFt, d: dFt, h: hFt, walls: norm };
+}
+
+export function moduleSpec(type, customHomes = []) {
+  if (Object.hasOwn(VILLAGE_MODULES, type)) return VILLAGE_MODULES[type];
+  if (typeof type === "string" && type.startsWith("custom:")) {
+    const cid = type.slice(7);
+    const h = (customHomes || []).find(x => x.id === cid);
+    if (h) return { name: h.name, short: h.short || h.name.slice(0, 10), w: h.w, d: h.d, h: h.h, shape: "custom_home", fill: "#e6dff2", stroke: "#5b4885", color3d: "#c9b8e0", roofColor: "#63518c", customHome: h };
+  }
+  return null;
+}
+
 export const freshProject = (asset) => ({format: "iconic-village", version: 1, asset_id: CABIN_ID, source_revision: asset.source_revision,
-  name: "A village of twelve", site: {width: 140, depth: 120}, gap: 10, step: 0, palette: "all", notes: "", shared: "", instances: [], features: [], conversation: []});
+  name: "A village of twelve", site: {width: 140, depth: 120}, gap: 10, step: 0, palette: "all", notes: "", shared: "", instances: [], features: [], customHomes: [], paths: [], conversation: []});
 export function validateProject(p, asset) {
   const bounded = (n, a, b) => typeof n === "number" && Number.isFinite(n) && n >= a && n <= b;
   if (!p || p.format !== "iconic-village" || p.version !== 1 || p.asset_id !== CABIN_ID || p.source_revision !== asset.source_revision) throw Error("This file does not reference the installed village cabin revision.");
@@ -60,27 +113,46 @@ export function validateProject(p, asset) {
     if (!/^cabin-[a-zA-Z0-9-]{1,60}$/.test(i.id) || ids.has(i.id) || !bounded(i.x,-1000,2000) || !bounded(i.y,-1000,2000) || ![0,90,180,270].includes(i.rotation)) throw Error("Invalid or duplicate cabin placement.");
     ids.add(i.id);
   }
+  const customHomes = p.customHomes == null ? [] : p.customHomes;
+  if (!Array.isArray(customHomes) || customHomes.length > 10) throw Error("Village supports up to 10 imported Iconic CAD homes.");
+  for (const h of customHomes) {
+    if (!h || !/^home-[a-zA-Z0-9-]{1,40}$/.test(h.id) || typeof h.name !== "string" || !bounded(h.w, 4, 200) || !bounded(h.d, 4, 200) || !bounded(h.h, 6, 80) || !Array.isArray(h.walls) || !h.walls.length) {
+      throw Error("Invalid imported Iconic CAD home definition.");
+    }
+  }
   const features = p.features == null ? [] : p.features;
   if (!Array.isArray(features) || features.length > 60) throw Error("Village supports up to 60 additional modules.");
   for (const f of features) {
-    if (!f || !/^feat-[a-zA-Z0-9-]{1,60}$/.test(f.id) || ids.has(f.id) || !Object.hasOwn(VILLAGE_MODULES, f.type) || !bounded(f.x,-1000,2000) || !bounded(f.y,-1000,2000) || ![0,90,180,270].includes(f.rotation)) {
+    if (!f || !/^feat-[a-zA-Z0-9-]{1,60}$/.test(f.id) || ids.has(f.id) || !moduleSpec(f.type, customHomes) || !bounded(f.x,-1000,2000) || !bounded(f.y,-1000,2000) || ![0,90,180,270].includes(f.rotation)) {
       throw Error("Invalid or duplicate village module placement.");
     }
     ids.add(f.id);
   }
+  const paths = p.paths == null ? [] : p.paths;
+  if (!Array.isArray(paths) || paths.length > 80) throw Error("Village supports up to 80 infrastructure paths.");
+  for (const seg of paths) {
+    if (!seg || !/^path-[a-zA-Z0-9-]{1,40}$/.test(seg.id) || !Object.hasOwn(PATH_TYPES, seg.kind) ||
+        !bounded(seg.x1, -1000, 2000) || !bounded(seg.y1, -1000, 2000) || !bounded(seg.x2, -1000, 2000) || !bounded(seg.y2, -1000, 2000)) {
+      throw Error("Invalid village infrastructure path.");
+    }
+  }
   if (!Array.isArray(p.conversation) || p.conversation.length > 30 || p.conversation.some(m=>!m || !["user","assistant"].includes(m.role) || typeof m.content !== "string" || m.content.length > 6000)) throw Error("Invalid tutor conversation.");
   const out = structuredClone(p);
   if (p.features != null) out.features = structuredClone(features);
+  if (p.customHomes != null) out.customHomes = structuredClone(customHomes);
+  if (p.paths != null) out.paths = structuredClone(paths);
   return out;
 }
-export function featureEnvelope(f) {
-  const spec = VILLAGE_MODULES[f.type];
+export function featureEnvelope(f, customHomes = []) {
+  const spec = moduleSpec(f.type, customHomes);
+  if (!spec) return { x: f.x, y: f.y, w: 0, d: 0 };
   const swap = f.rotation % 180 !== 0;
   const w = swap ? spec.d : spec.w, d = swap ? spec.w : spec.d;
   return { x: f.x - w / 2, y: f.y - d / 2, w, d };
 }
 export function placeFeature(p, type, asset) {
-  const spec = VILLAGE_MODULES[type];
+  const customHomes = p.customHomes || [];
+  const spec = moduleSpec(type, customHomes);
   if (!spec) throw Error("Unknown village module.");
   const features = p.features || [];
   if (features.length >= 60) throw Error("Up to 60 village modules can be placed.");
@@ -90,7 +162,7 @@ export function placeFeature(p, type, asset) {
   const cx = p.site.width / 2, cy = p.site.depth / 2;
   const existing = [
     ...p.instances.map(i => envelope(i, asset)),
-    ...features.map(f => featureEnvelope(f)),
+    ...features.map(f => featureEnvelope(f, customHomes)),
   ];
   const tryGrid = (stepX, stepY, minClear) => {
     const candidates = [];
@@ -101,7 +173,7 @@ export function placeFeature(p, type, asset) {
     }
     candidates.sort((a, b) => Math.hypot(a.x - cx, a.y - cy) - Math.hypot(b.x - cx, b.y - cy));
     for (const cand of candidates) {
-      const a = featureEnvelope(cand);
+      const a = featureEnvelope(cand, customHomes);
       if (a.x < -1e-7 || a.y < -1e-7 || a.x + a.w > p.site.width + 1e-7 || a.y + a.d > p.site.depth + 1e-7) continue;
       const clear = existing.every(b => {
         const dx = Math.max(a.x - b.x - b.w, b.x - a.x - a.w);
@@ -155,7 +227,7 @@ export function individualCabin(p, asset) {
   candidates.sort((a,b) => Math.hypot(a.x-cx,a.y-cy)-Math.hypot(b.x-cx,b.y-cy));
   const existing = [
     ...p.instances.map(i => envelope(i,asset)),
-    ...(p.features || []).map(f => featureEnvelope(f)),
+    ...(p.features || []).map(f => featureEnvelope(f, p.customHomes || [])),
   ];
   for (const candidate of candidates) {
     const a = envelope(candidate,asset);
@@ -182,7 +254,7 @@ export function review(p,asset) {
   const feats = p.features || [];
   if (!feats.length) return {count:p.instances.length,outside,overlaps,close};
   const featureOutside = [], featureOverlaps = [];
-  const fboxes = feats.map(f => ({ id: f.id, name: VILLAGE_MODULES[f.type]?.short || f.type, box: featureEnvelope(f) }));
+  const fboxes = feats.map(f => ({ id: f.id, name: moduleSpec(f.type, p.customHomes || [])?.short || f.type, box: featureEnvelope(f, p.customHomes || []) }));
   fboxes.forEach((fa, i) => {
     const a = fa.box;
     if (a.x < -1e-7 || a.y < -1e-7 || a.x + a.w > p.site.width + 1e-7 || a.y + a.d > p.site.depth + 1e-7) featureOutside.push(fa.id);
@@ -243,11 +315,20 @@ function tiltedPanelMesh(w, d, zLow, zHigh, thick) {
   return { vertices, indices };
 }
 
-function featureAsset(type) {
-  const spec = VILLAGE_MODULES[type];
+function featureAsset(type, customHomes = []) {
+  const spec = moduleSpec(type, customHomes);
   const w = spec.w * FT, d = spec.d * FT, h = spec.h * FT;
   const parts = [];
-  if (spec.shape === "tree") {
+  if (spec.shape === "custom_home" && spec.customHome) {
+    spec.customHome.walls.forEach((wl, idx) => {
+      parts.push({
+        id: `wall_${idx}`,
+        color: wl.interior ? "#c4a882" : "#daa520",
+        mesh: boxMesh(wl.x0, wl.y0, wl.z0, wl.x1, wl.y1, wl.z1),
+      });
+    });
+    parts.push({ id: "slab", color: "#9a9a9a", mesh: boxMesh(0, 0, -100, w, d, 0) });
+  } else if (spec.shape === "tree") {
     const rTrunk = Math.min(w, d) * 0.1;
     parts.push({ id: "trunk", color: spec.roofColor, mesh: prismMesh(w/2, d/2, rTrunk, rTrunk, 0, h * 0.48, 8) });
     parts.push({ id: "canopy", color: spec.color3d, mesh: prismMesh(w/2, d/2, w * 0.45, d * 0.45, h * 0.42, h, 10) });
@@ -278,11 +359,12 @@ export function viewProject(p,asset) {
     return {id:i.id,asset_id:asset.id,position:[i.x*FT-c*w/2+s*d/2,i.y*FT-s*w/2-c*d/2,0],rotation:[0,0,i.rotation]};
   });
   const seen = new Set();
+  const customHomes = p.customHomes || [];
   for (const f of (p.features || [])) {
-    if (!VILLAGE_MODULES[f.type]) continue;
+    const spec = moduleSpec(f.type, customHomes);
+    if (!spec) continue;
     const aid = `vcs_mod_${f.type}`;
-    if (!seen.has(aid)) { seen.add(aid); assets.push(featureAsset(f.type)); }
-    const spec = VILLAGE_MODULES[f.type];
+    if (!seen.has(aid)) { seen.add(aid); assets.push(featureAsset(f.type, customHomes)); }
     const r = f.rotation * Math.PI / 180, c = Math.cos(r), s = Math.sin(r);
     const w = spec.w * FT, d = spec.d * FT;
     instances.push({ id: f.id, asset_id: aid, position: [f.x*FT - c*w/2 + s*d/2, f.y*FT - s*w/2 - c*d/2, 0], rotation: [0, 0, f.rotation] });

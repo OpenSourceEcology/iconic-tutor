@@ -13,11 +13,12 @@
   <nav aria-label="Iconic Tutor"><a id="back-to-studio" href="academy.html">Academy</a></nav>
 </header>
 <main>
-  <section class="village-heading"><div><p class="eyebrow">03 / VILLAGE CONSTRUCTION SET</p><h1>A place to live.<br><em>A village to shape.</em></h1><p>Twelve two-story cabins. One shared landscape. Build the plan with your tutor.</p></div><div class="file-actions"><button id="save">Save project ↓</button><button id="open">Open project</button><input id="file" type="file" accept=".json,application/json" hidden><button id="export">Export plan ↓</button></div></section>
+  <section class="village-heading"><div><p class="eyebrow">03 / VILLAGE CONSTRUCTION SET</p><h1>A place to live.<br><em>A village to shape.</em></h1><p>Twelve two-story cabins. One shared landscape. Build the plan with your tutor.</p></div><div class="file-actions"><button id="save">Save project ↓</button><button id="open">Open project</button><input id="file" type="file" accept=".json,application/json" hidden><button id="share-village">Share link</button><button id="export">Export plan ↓</button></div></section>
   <div id="notice" role="status" aria-live="polite">Loading the source cabin…</div>
   <section class="village-workspace" aria-label="Guided village layout">
     <aside class="library-panel">
       <p class="eyebrow">YOUR CONSTRUCTION SET</p><h2>Icon library</h2>
+      <button id="import-cad" type="button" style="width:100%;margin-bottom:8px;">+ Import Iconic CAD home (.json)</button><input id="cad-file" type="file" accept=".json,application/json" hidden>
       <label for="palette-set">Call up an icon set</label><select id="palette-set"></select>
       <label for="search">Find an icon</label><input id="search" type="search" placeholder="Roof, water, tree…">
       <p class="muted" id="palette-count"></p><div id="palette" class="village-palette"></div>
@@ -26,10 +27,10 @@
     </aside>
     <section class="design-panel">
       <div class="canvas-heading"><input id="name" aria-label="Village name" maxlength="120" value="A village of twelve"><span id="count" class="pill">0 / 12 cabins</span></div>
-      <div class="toolbar"><button id="tab-plan" aria-pressed="true">Site plan</button><button id="tab-3d" aria-pressed="false">3D village</button><span id="navigation-3d" role="group" aria-label="3D drag controls" hidden><button id="pan-view" aria-pressed="true">Pan view</button><button id="orbit-view" aria-pressed="false">Orbit view</button></span><button id="fit">Fit view</button><button id="undo" disabled>Undo</button><button id="redo" disabled>Redo</button></div>
+      <div class="toolbar"><button id="tab-plan" aria-pressed="true">Site plan</button><button id="tab-3d" aria-pressed="false">3D village</button><span id="navigation-3d" role="group" aria-label="3D drag controls" hidden><button id="pan-view" aria-pressed="true">Pan view</button><button id="orbit-view" aria-pressed="false">Orbit view</button><label style="display:inline-flex;align-items:center;gap:4px;margin:0 4px;font-size:11px;font-weight:600;">Sun <input id="sun-hour" type="range" min="6" max="18" step="0.5" value="13" style="width:70px;padding:0;"><span id="sun-label">13:00</span></label></span><button id="fit">Fit view</button><button id="undo" disabled>Undo</button><button id="redo" disabled>Redo</button></div>
       <div id="plan" tabindex="0" aria-label="Site plan. Select a cabin; arrow keys move it one foot, R rotates it."></div><div id="village-3d" hidden></div>
       <div class="canvas-caption"><span id="view-units">Feet · north ↑ · triangle = porch/front</span><span id="view-help">Drag cabin to place · drag background to pan · scroll to zoom</span></div>
-      <div class="arrangement"><button id="courtyard">Courtyard · 12</button><button id="rows">Rows · 12</button><button id="add">+ Place cabin</button></div>
+      <div class="arrangement"><button id="courtyard">Courtyard · 12</button><button id="rows">Rows · 12</button><button id="add">+ Place cabin</button><button id="path-walkway" data-path="walkway" aria-pressed="false">Draw walkway</button><button id="path-water" data-path="water" aria-pressed="false">Draw water</button><button id="path-power" data-path="power" aria-pressed="false">Draw power</button><button id="clear-paths" hidden>Clear paths</button></div>
       <div class="site-controls"><label>Site width (ft)<input id="site-width" type="number" min="40" max="1000" step="1" value="140"></label><label>Site depth (ft)<input id="site-depth" type="number" min="40" max="1000" step="1" value="120"></label><label>Planning clearance (ft)<input id="gap" type="number" min="0" max="100" step="1" value="10"></label></div>
       <div id="selection" class="selection"><span>Select a cabin to move or rotate it.</span></div>
       <details><summary>About the first library icon</summary><div class="source-card"><img src="data/village/wiki-cabin.png" alt="Source two-story cabin with front porches and sloped roof"><div><h3>Two-story campus cabin</h3><p id="dimensions"></p><p>Imported from the supplied <em>VCS - Conceptual - Cabin 13x13.FCStd</em>. The full model includes both stories; every placement reuses this geometry.</p><div id="sources"></div></div></div></details>

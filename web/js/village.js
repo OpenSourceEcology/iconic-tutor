@@ -1,8 +1,36 @@
-import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20260912-village-4';
+import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,PATH_TYPES,moduleSpec,parseIconicCadHome,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20260912-village-4';
 import {createStudioView} from './studio-view.js?v=20260912-village-4';
 const $=id=>document.getElementById(id), KEY='iconic-tutor-village-v1';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-let asset,p,libraryIcons=[...ICONS],selected=null,view=null,mode='plan',navigationMode='pan',camera=null,drag=null,history=[],future=[];
+let asset,p,libraryIcons=[...ICONS],selected=null,view=null,mode='plan',navigationMode='pan',camera=null,drag=null,history=[],future=[],pathMode=null,pathStart=null,sunHour=13;
+
+async function encodeVillageShare(obj){
+  const raw=new TextEncoder().encode(JSON.stringify(obj));
+  const toB64=b=>{let s='';for(let i=0;i<b.length;i++)s+=String.fromCharCode(b[i]);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');};
+  if(typeof CompressionStream==='function'){
+    const cs=new CompressionStream('deflate-raw');const w=cs.writable.getWriter();w.write(raw);w.close();
+    const r=cs.readable.getReader();const chunks=[];let len=0;
+    while(true){const {done,value}=await r.read();if(done)break;chunks.push(value);len+=value.length;}
+    const out=new Uint8Array(len);let off=0;for(const c of chunks){out.set(c,off);off+=c.length;}
+    return 'z.'+toB64(out);
+  }
+  return 'p.'+toB64(raw);
+}
+async function decodeVillageShare(token){
+  const dot=token.indexOf('.');if(dot<1)throw Error('Invalid share link.');
+  const m=token.slice(0,dot), s=token.slice(dot+1);
+  const pad=s.length%4===0?'':'='.repeat(4-s.length%4);
+  const bin=atob(s.replace(/-/g,'+').replace(/_/g,'/')+pad);
+  const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));
+  if(m==='z'){
+    const ds=new DecompressionStream('deflate-raw');const w=ds.writable.getWriter();w.write(bytes);w.close();
+    const r=ds.readable.getReader();const chunks=[];let len=0;
+    while(true){const {done,value}=await r.read();if(done)break;chunks.push(value);len+=value.length;}
+    const out=new Uint8Array(len);let off=0;for(const c of chunks){out.set(c,off);off+=c.length;}
+    return JSON.parse(new TextDecoder().decode(out));
+  }
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
 const copy=()=>structuredClone(p);
 function notice(message,error=false){$('notice').textContent=message;$('notice').classList.toggle('error',error);}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(p));}catch{notice('Browser storage is unavailable. Use Save project to keep your layout.',true);}}
@@ -19,9 +47,14 @@ function planSvg(exporting=false){
     return `<g data-cabin="${esc(i.id)}" tabindex="0" role="button" aria-label="Cabin ${n+1}, two stories" style="cursor:grab"><rect x="${a.x}" y="${p.site.depth-a.y-a.d}" width="${a.w}" height="${a.d}" rx=".5" fill="${bad.has(n+1)?'#ecd4bf':selected===i.id?'#dbe8ae':'#e1e7d3'}" stroke="${selected===i.id?'#41622b':'#7e8a69'}" stroke-width="${selected===i.id?.6:.25}"/><path d="M ${a.x+.8} ${p.site.depth-i.y} h ${a.w-1.6}" stroke="#8b987c" stroke-width=".15"/><text x="${i.x}" y="${p.site.depth-i.y-1}" text-anchor="middle" font-size="2.6" fill="#31472e" font-family="sans-serif">${String(n+1).padStart(2,'0')}</text><text x="${i.x}" y="${p.site.depth-i.y+2}" text-anchor="middle" font-size="1.6" fill="#526249" font-family="sans-serif">2 stories</text><path d="M -1.2 -.7 L 1.2 -.7 L 0 1.1 Z" transform="translate(${fx} ${fy}) rotate(${-i.rotation})" fill="#5c7141"/></g>`;
   }).join('');
   const badFeats=new Set([...(issues.featureOutside||[]),...(issues.featureOverlaps||[]).flat()]);
+  const customHomes=p.customHomes||[];
+  const paths=(p.paths||[]).map(seg=>{
+    const pt=PATH_TYPES[seg.kind]||PATH_TYPES.walkway;
+    return `<line x1="${seg.x1}" y1="${p.site.depth-seg.y1}" x2="${seg.x2}" y2="${p.site.depth-seg.y2}" stroke="${pt.color}" stroke-width="${seg.kind==='walkway'?1.1:.6}" ${pt.dash?`stroke-dasharray="${pt.dash}"`:''} stroke-linecap="round" opacity="0.88"/>`;
+  }).join('')+(pathStart?`<circle cx="${pathStart.x}" cy="${p.site.depth-pathStart.y}" r="1.2" fill="${(PATH_TYPES[pathMode]||PATH_TYPES.walkway).color}"/>`:'');
   const features=(p.features||[]).map(f=>{
-    const spec=VILLAGE_MODULES[f.type]; if(!spec) return '';
-    const a=featureEnvelope(f), isSel=selected===f.id, isBad=badFeats.has(f.id);
+    const spec=moduleSpec(f.type,customHomes); if(!spec) return '';
+    const a=featureEnvelope(f,customHomes), isSel=selected===f.id, isBad=badFeats.has(f.id);
     const sy=p.site.depth-a.y-a.d, fill=isBad?'#ecd4bf':spec.fill, stroke=isSel?'#41622b':(isBad?'#9b402d':spec.stroke), sw=isSel?.6:.3;
     let body='';
     if(spec.shape==='round'||spec.shape==='tree'){
@@ -43,7 +76,7 @@ function planSvg(exporting=false){
   }).join('');
   const c=exporting?[-8,-8,p.site.width+16,p.site.depth+22]:camera;
   const featSummary=(p.features||[]).length?` · ${(p.features||[]).length} village module${(p.features||[]).length===1?'':'s'}`:'';
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${c.join(' ')}" aria-label="${esc(p.name)} site plan"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 H 0 V 10" fill="none" stroke="#dbe1d1" stroke-width=".12"/></pattern></defs><rect x="0" y="0" width="${p.site.width}" height="${p.site.depth}" fill="#f3f5eb" stroke="#94a382" stroke-width=".35"/><rect width="${p.site.width}" height="${p.site.depth}" fill="url(#grid)"/><text x="0" y="-3" font-size="2.2" fill="#526249">${esc(p.name)} · ${p.instances.length}/12 two-story cabins${featSummary}</text><text x="${p.site.width}" y="-3" text-anchor="end" font-size="2.3" fill="#526249">N ↑</text>${features}${cabins}<text x="${p.site.width/2}" y="${p.site.depth+4}" text-anchor="middle" font-size="2.2" fill="#526249">${p.site.width} × ${p.site.depth} ft · full cabin envelopes · front = triangle</text>${exporting?`<text x="0" y="${p.site.depth+9}" font-size="1.8" fill="#526249">Concept layout · source CAD ${asset.source_revision.slice(0,12)} · engineering review pending</text>`:''}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${c.join(' ')}" aria-label="${esc(p.name)} site plan"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 H 0 V 10" fill="none" stroke="#dbe1d1" stroke-width=".12"/></pattern></defs><rect x="0" y="0" width="${p.site.width}" height="${p.site.depth}" fill="#f3f5eb" stroke="#94a382" stroke-width=".35"/><rect width="${p.site.width}" height="${p.site.depth}" fill="url(#grid)"/><text x="0" y="-3" font-size="2.2" fill="#526249">${esc(p.name)} · ${p.instances.length}/12 two-story cabins${featSummary}</text><text x="${p.site.width}" y="-3" text-anchor="end" font-size="2.3" fill="#526249">N ↑</text>${paths}${features}${cabins}<text x="${p.site.width/2}" y="${p.site.depth+4}" text-anchor="middle" font-size="2.2" fill="#526249">${p.site.width} × ${p.site.depth} ft · full cabin envelopes · front = triangle</text>${exporting?`<text x="0" y="${p.site.depth+9}" font-size="1.8" fill="#526249">Concept layout · source CAD ${asset.source_revision.slice(0,12)} · engineering review pending</text>`:''}</svg>`;
 }
 function renderPlan(){if(!camera)fitCamera();$('plan').innerHTML=planSvg();}
 function renderPalette(){
@@ -54,6 +87,14 @@ function renderPalette(){
     b.innerHTML='<img src="data/village/wiki-cabin.png" alt=""><span><strong>Two-story campus cabin</strong><small>Source CAD · place in village +</small></span>';
     if(b.disabled)b.querySelector('small').textContent='All 12 placed · remove one to add';
     b.onclick=addCabin;$('palette').append(b);
+  }
+  for(const h of (p.customHomes||[])){
+    if(!['all','housing'].includes(set))continue;
+    if(q&&!h.name.toLowerCase().includes(q))continue;
+    const b=document.createElement('button');b.className='icon-card cabin placeable';b.dataset.moduleType=`custom:${h.id}`;
+    b.innerHTML=`<div style="width:54px;height:54px;border-radius:5px;background:#e6dff2;border:1.5px solid #5b4885;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#5b4885;">CAD</div><span><strong>${esc(h.name)}</strong><small>${h.w}×${h.d} ft · Iconic CAD home +</small></span>`;
+    b.onclick=()=>addFeature(`custom:${h.id}`);
+    $('palette').append(b);
   }
   const icons=filterIcons(libraryIcons,set,q).sort((a,b)=>(b.available?1:0)-(a.available?1:0));
   for(const i of icons){
@@ -77,7 +118,7 @@ function findSelected(doc=p){
   const cab=doc.instances.find(j=>j.id===selected);
   if(cab) return {kind:'cabin',item:cab,label:`Cabin ${doc.instances.indexOf(cab)+1}`};
   const feat=(doc.features||[]).find(j=>j.id===selected);
-  if(feat) return {kind:'feature',item:feat,label:VILLAGE_MODULES[feat.type]?.name||feat.type};
+  if(feat) return {kind:'feature',item:feat,label:moduleSpec(feat.type,doc.customHomes||[])?.name||feat.type};
   return null;
 }
 function renderSelection(){
@@ -123,7 +164,8 @@ function render(fit=false){
   $('steps').innerHTML=STEPS.map((s,i)=>`<button data-step="${i}" aria-label="Step ${i+1}: ${s.title}" ${i===p.step?'aria-current="step"':''}>${i+1}</button>`).join('');
   $('steps').querySelectorAll('button').forEach(b=>b.onclick=()=>goStep(Number(b.dataset.step)));
   renderPalette();renderPlan();renderSelection();renderChecks();renderChat();
-  if(view&&mode==='3d')view.render(viewProject(p,asset),selected,{fitView:fit});
+  const clearP=$('clear-paths');if(clearP)clearP.hidden=!(p.paths&&p.paths.length);
+  if(view&&mode==='3d'){view.render(viewProject(p,asset),selected,{fitView:fit});if(typeof view.setSunHour==='function')view.setSunHour(sunHour);}
 }
 function goStep(step){update(n=>{n.step=step;n.palette=STEPS[step].set;});}
 function addCabin(){
@@ -131,7 +173,7 @@ function addCabin(){
   if(added)notice(`Cabin ${p.instances.length} placed and selected. ${mode==='3d'?'Use Site plan to drag the cabin, or edit its East/North coordinates below.':'Drag it to refine its position.'}`);
 }
 function addFeature(type){
-  const spec=VILLAGE_MODULES[type];
+  const spec=moduleSpec(type,p.customHomes||[]);
   if(!spec)return;
   const isFirst=(p.instances.length+(p.features||[]).length)===0;
   const added=update(n=>{
@@ -188,12 +230,58 @@ function wire(){
   $('fit').onclick=()=>{fitCamera();renderPlan();view?.fit();};
   $('tab-plan').onclick=()=>{mode='plan';$('plan').hidden=false;$('village-3d').hidden=true;$('tab-plan').setAttribute('aria-pressed','true');$('tab-3d').setAttribute('aria-pressed','false');renderNavigation();};
   $('tab-3d').onclick=()=>{
-    try{mode='3d';$('plan').hidden=true;$('village-3d').hidden=false;$('tab-plan').setAttribute('aria-pressed','false');$('tab-3d').setAttribute('aria-pressed','true');
+    try{mode='3d';pathMode=null;pathStart=null;$('plan').hidden=true;$('village-3d').hidden=false;$('tab-plan').setAttribute('aria-pressed','false');$('tab-3d').setAttribute('aria-pressed','true');
       if(!view)view=createStudioView($('village-3d'),select);
       renderNavigation();
       view.render(viewProject(p,asset),selected,{fitView:true});
+      if(typeof view.setSunHour==='function')view.setSunHour(sunHour);
     }catch(e){console.error('Village 3D view could not open:',e);$('tab-plan').click();notice(`The 3D view could not open: ${e.message}. Reload the page to try again; your layout is saved.`,true);}
   };
+  $('sun-hour')?.addEventListener('input',e=>{
+    sunHour=Number(e.target.value);
+    const hrs=Math.floor(sunHour), mins=Math.round((sunHour-hrs)*60);
+    const lbl=$('sun-label');if(lbl)lbl.textContent=`${String(hrs).padStart(2,'0')}:${String(mins).padStart(2,'0')}`;
+    if(view&&typeof view.setSunHour==='function')view.setSunHour(sunHour);
+  });
+  $('import-cad')?.addEventListener('click',()=>$('cad-file').click());
+  $('cad-file')?.addEventListener('change',async e=>{
+    const f=e.target.files[0];if(!f)return;
+    try{
+      const raw=JSON.parse(await f.text());
+      const home=parseIconicCadHome(raw,p.customHomes||[]);
+      const ok=update(n=>{
+        if(!Array.isArray(n.customHomes))n.customHomes=[];
+        if(!Array.isArray(n.features))n.features=[];
+        n.customHomes.push(home);
+        const feat=placeFeature(n,`custom:${home.id}`,asset);
+        n.features.push(feat);
+        selected=feat.id;
+      },{fit:true});
+      if(ok)notice(`Imported Iconic CAD home "${home.name}" (${home.w}×${home.d} ft) and placed it on the site plan.`);
+    }catch(err){notice(`Could not import Iconic CAD file: ${err.message}`,true);}
+    finally{$('cad-file').value='';}
+  });
+  $('share-village')?.addEventListener('click',async ()=>{
+    try{
+      const token=await encodeVillageShare(p);
+      const url=`${location.href.split('#')[0]}#share=${token}`;
+      if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(url);notice('Shareable village link copied to clipboard!');}
+      else window.prompt('Copy this shareable village link:',url);
+    }catch(err){notice(`Could not build share link: ${err.message}`,true);}
+  });
+  document.querySelectorAll('[data-path]').forEach(btn=>btn.addEventListener('click',()=>{
+    const k=btn.dataset.path;
+    pathMode=pathMode===k?null:k;
+    pathStart=null;
+    document.querySelectorAll('[data-path]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.path===pathMode)));
+    if(pathMode)notice(`Drawing ${PATH_TYPES[pathMode].label.toLowerCase()}: click start point, then end point on the site plan (Esc to stop).`);
+    else notice('Path drawing off.');
+    renderPlan();
+  }));
+  $('clear-paths')?.addEventListener('click',()=>{
+    update(n=>{n.paths=[];});
+    notice('Cleared infrastructure paths.');
+  });
   $('pan-view').onclick=()=>{navigationMode='pan';renderNavigation();};
   $('orbit-view').onclick=()=>{navigationMode='orbit';renderNavigation();};
   $('save').onclick=()=>download(JSON.stringify(p,null,2)+'\n','iconic-village.json','application/json');
@@ -204,7 +292,21 @@ function wire(){
   document.querySelectorAll('[data-question]').forEach(b=>b.onclick=()=>ask(b.dataset.question));
   $('plan').addEventListener('pointerdown',e=>{
     if(e.button!==0)return;
-    const group=e.target.closest('[data-cabin],[data-feature]'),start=point(e);
+    const start=point(e);
+    if(pathMode){
+      const pt={x:Math.round(start.x*2)/2,y:Math.round((p.site.depth-start.y)*2)/2};
+      if(!pathStart){pathStart=pt;renderPlan();}
+      else{
+        const s=pathStart; pathStart=null;
+        update(n=>{
+          if(!Array.isArray(n.paths))n.paths=[];
+          let num=1;while(n.paths.some(x=>x.id===`path-${num}`))num++;
+          n.paths.push({id:`path-${num}`,kind:pathMode,x1:s.x,y1:s.y,x2:pt.x,y2:pt.y});
+        });
+      }
+      e.preventDefault();return;
+    }
+    const group=e.target.closest('[data-cabin],[data-feature]');
     if(group){
       const id=group.dataset.cabin||group.dataset.feature;
       selected=id;renderSelection();view?.select(selected);
@@ -249,7 +351,13 @@ async function boot(){
     const [res,registryRes]=await Promise.all([fetch('data/village/cabin.json'),fetch('data/village/ichl-registry.json')]);
     if(!res.ok||!registryRes.ok)throw Error('Village library could not be loaded.');
     asset=await res.json();const registry=await registryRes.json();libraryIcons=[...ICONS,...registry.icons];p=freshProject(asset);
-    let restoreError='';try{const saved=localStorage.getItem(KEY);if(saved)p=validateProject(JSON.parse(saved),asset);}catch{restoreError='Saved village could not be restored. A fresh layout is open; use Open project for a saved file.';}
+    let restoreError='';
+    if(location.hash&&location.hash.startsWith('#share=')){
+      try{p=validateProject(await decodeVillageShare(location.hash.slice(7)),asset);persist();}
+      catch{restoreError='Shared village link could not be decoded. Loaded default layout.';}
+    }else{
+      try{const saved=localStorage.getItem(KEY);if(saved)p=validateProject(JSON.parse(saved),asset);}catch{restoreError='Saved village could not be restored. A fresh layout is open; use Open project for a saved file.';}
+    }
     $('palette-set').innerHTML=Object.entries(SETS).map(([id,label])=>`<option value="${id}">${label}</option>`).join('');
     $('dimensions').textContent=`Full envelope: ${(asset.bounds[3]/FT).toFixed(2)} × ${(asset.bounds[4]/FT).toFixed(2)} ft; ${(asset.bounds[5]/FT).toFixed(2)} ft high. Nominal 12×12 VCS modules differ from this specific 13×13 implementation.`;
     $('sources').innerHTML=SOURCES.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`).join('');
