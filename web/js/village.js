@@ -1,4 +1,4 @@
-import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,freshProject,validateProject,envelope,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20260912-village-4';
+import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20260912-village-4';
 import {createStudioView} from './studio-view.js?v=20260912-village-4';
 const $=id=>document.getElementById(id), KEY='iconic-tutor-village-v1';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -18,8 +18,28 @@ function planSvg(exporting=false){
     const fx=i.x+Math.sin(angle)*(asset.bounds[4]/FT/2),fy=p.site.depth-i.y+Math.cos(angle)*(asset.bounds[4]/FT/2);
     return `<g data-cabin="${esc(i.id)}" tabindex="0" role="button" aria-label="Cabin ${n+1}, two stories" style="cursor:grab"><rect x="${a.x}" y="${p.site.depth-a.y-a.d}" width="${a.w}" height="${a.d}" rx=".5" fill="${bad.has(n+1)?'#ecd4bf':selected===i.id?'#dbe8ae':'#e1e7d3'}" stroke="${selected===i.id?'#41622b':'#7e8a69'}" stroke-width="${selected===i.id?.6:.25}"/><path d="M ${a.x+.8} ${p.site.depth-i.y} h ${a.w-1.6}" stroke="#8b987c" stroke-width=".15"/><text x="${i.x}" y="${p.site.depth-i.y-1}" text-anchor="middle" font-size="2.6" fill="#31472e" font-family="sans-serif">${String(n+1).padStart(2,'0')}</text><text x="${i.x}" y="${p.site.depth-i.y+2}" text-anchor="middle" font-size="1.6" fill="#526249" font-family="sans-serif">2 stories</text><path d="M -1.2 -.7 L 1.2 -.7 L 0 1.1 Z" transform="translate(${fx} ${fy}) rotate(${-i.rotation})" fill="#5c7141"/></g>`;
   }).join('');
+  const features=(p.features||[]).map(f=>{
+    const spec=VILLAGE_MODULES[f.type]; if(!spec) return '';
+    const a=featureEnvelope(f), isSel=selected===f.id;
+    const sy=p.site.depth-a.y-a.d, stroke=isSel?'#41622b':spec.stroke, sw=isSel?.6:.3;
+    let body='';
+    if(spec.shape==='round'||spec.shape==='tree'){
+      const rx=a.w/2, ry=a.d/2;
+      body=`<ellipse cx="${f.x}" cy="${p.site.depth-f.y}" rx="${rx}" ry="${ry}" fill="${spec.fill}" stroke="${stroke}" stroke-width="${sw}"/>`+
+        (spec.shape==='tree'?`<circle cx="${f.x}" cy="${p.site.depth-f.y}" r="${Math.min(rx,ry)*0.3}" fill="${spec.roofColor}" opacity="0.5"/>`:`<ellipse cx="${f.x}" cy="${p.site.depth-f.y}" rx="${rx*0.72}" ry="${ry*0.72}" fill="none" stroke="${spec.stroke}" stroke-width=".16" stroke-dasharray=".8 .6"/>`);
+    }else if(spec.shape==='solar'){
+      const cols=4; let lines='';
+      for(let k=1;k<cols;k++) lines+=`<line x1="${a.x+a.w*k/cols}" y1="${sy}" x2="${a.x+a.w*k/cols}" y2="${sy+a.d}" stroke="${spec.stroke}" stroke-width=".18"/>`;
+      lines+=`<line x1="${a.x}" y1="${sy+a.d/2}" x2="${a.x+a.w}" y2="${sy+a.d/2}" stroke="${spec.stroke}" stroke-width=".18"/>`;
+      body=`<rect x="${a.x}" y="${sy}" width="${a.w}" height="${a.d}" rx=".4" fill="${spec.fill}" stroke="${stroke}" stroke-width="${sw}"/>${lines}`;
+    }else{
+      body=`<rect x="${a.x}" y="${sy}" width="${a.w}" height="${a.d}" rx=".4" fill="${spec.fill}" stroke="${stroke}" stroke-width="${sw}" ${spec.shape==='canopy'?'stroke-dasharray="1.2 .6"':''}/>`;
+    }
+    return `<g data-feature="${esc(f.id)}" tabindex="0" role="button" aria-label="${esc(spec.name)}" style="cursor:grab">${body}<text x="${f.x}" y="${p.site.depth-f.y+0.6}" text-anchor="middle" font-size="1.8" font-weight="600" fill="#23321f" font-family="sans-serif">${esc(spec.short)}</text></g>`;
+  }).join('');
   const c=exporting?[-8,-8,p.site.width+16,p.site.depth+22]:camera;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${c.join(' ')}" aria-label="${esc(p.name)} site plan"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 H 0 V 10" fill="none" stroke="#dbe1d1" stroke-width=".12"/></pattern></defs><rect x="0" y="0" width="${p.site.width}" height="${p.site.depth}" fill="#f3f5eb" stroke="#94a382" stroke-width=".35"/><rect width="${p.site.width}" height="${p.site.depth}" fill="url(#grid)"/><text x="0" y="-3" font-size="2.2" fill="#526249">${esc(p.name)} · ${p.instances.length}/12 two-story cabins</text><text x="${p.site.width}" y="-3" text-anchor="end" font-size="2.3" fill="#526249">N ↑</text>${cabins}<text x="${p.site.width/2}" y="${p.site.depth+4}" text-anchor="middle" font-size="2.2" fill="#526249">${p.site.width} × ${p.site.depth} ft · full cabin envelopes · front = triangle</text>${exporting?`<text x="0" y="${p.site.depth+9}" font-size="1.8" fill="#526249">Concept layout · source CAD ${asset.source_revision.slice(0,12)} · engineering review pending</text>`:''}</svg>`;
+  const featSummary=(p.features||[]).length?` · ${(p.features||[]).length} village module${(p.features||[]).length===1?'':'s'}`:'';
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${c.join(' ')}" aria-label="${esc(p.name)} site plan"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 H 0 V 10" fill="none" stroke="#dbe1d1" stroke-width=".12"/></pattern></defs><rect x="0" y="0" width="${p.site.width}" height="${p.site.depth}" fill="#f3f5eb" stroke="#94a382" stroke-width=".35"/><rect width="${p.site.width}" height="${p.site.depth}" fill="url(#grid)"/><text x="0" y="-3" font-size="2.2" fill="#526249">${esc(p.name)} · ${p.instances.length}/12 two-story cabins${featSummary}</text><text x="${p.site.width}" y="-3" text-anchor="end" font-size="2.3" fill="#526249">N ↑</text>${features}${cabins}<text x="${p.site.width/2}" y="${p.site.depth+4}" text-anchor="middle" font-size="2.2" fill="#526249">${p.site.width} × ${p.site.depth} ft · full cabin envelopes · front = triangle</text>${exporting?`<text x="0" y="${p.site.depth+9}" font-size="1.8" fill="#526249">Concept layout · source CAD ${asset.source_revision.slice(0,12)} · engineering review pending</text>`:''}</svg>`;
 }
 function renderPlan(){if(!camera)fitCamera();$('plan').innerHTML=planSvg();}
 function renderPalette(){
@@ -31,23 +51,43 @@ function renderPalette(){
     if(b.disabled)b.querySelector('small').textContent='All 12 placed · remove one to add';
     b.onclick=addCabin;$('palette').append(b);
   }
-  const icons=filterIcons(libraryIcons,set,q);
+  const icons=filterIcons(libraryIcons,set,q).sort((a,b)=>(b.available?1:0)-(a.available?1:0));
   for(const i of icons){
-    const b=document.createElement('button');b.className='icon-card';b.disabled=true;b.title=`${i.name} — not available for placement yet`;
-    b.innerHTML=`${i.image?`<img src="${esc(i.image)}" alt="" loading="lazy" width="120" height="120">`:`<span aria-hidden="true" class="sprite" style="background-position:${(i.index%8)/7*100}% ${Math.floor(i.index/8)/3*100}%"></span>`}<span>${esc(i.name)}<small>${i.id?esc(i.id)+' · ':''}Not available yet</small></span>`;
+    const placeable=Boolean(i.available&&i.moduleType&&VILLAGE_MODULES[i.moduleType]);
+    const spec=placeable?VILLAGE_MODULES[i.moduleType]:null;
+    const b=document.createElement('button');
+    b.className='icon-card'+(placeable?' placeable':'');
+    b.disabled=!placeable;
+    b.title=placeable?`${i.name} (${spec.w}×${spec.d} ft) — click to place in village`:`${i.name} — not available for placement yet`;
+    b.innerHTML=`${i.image?`<img src="${esc(i.image)}" alt="" loading="lazy" width="120" height="120">`:`<span aria-hidden="true" class="sprite" style="background-position:${(i.index%8)/7*100}% ${Math.floor(i.index/8)/3*100}%"></span>`}<span>${esc(i.name)}<small>${placeable?`${spec.w}×${spec.d} ft · place +`:(i.id?esc(i.id)+' · ':'')+'Not available yet'}</small></span>`;
+    if(placeable){b.dataset.moduleType=i.moduleType;b.onclick=()=>addFeature(i.moduleType);}
     if(i.id)b.dataset.registryId=i.id;
     if(i.source_url)b.title+=`\n${i.id} · ${i.wiki_target}\n${i.source_url}`;
     $('palette').append(b);
   }
-  $('palette-count').textContent=`${icons.length} of ${libraryIcons.length} reference icons · 1 placeable cabin in library`;
+  const totalPlaceable=1+libraryIcons.filter(i=>i.available&&i.moduleType).length;
+  $('palette-count').textContent=`${icons.length} of ${libraryIcons.length} icons · ${totalPlaceable} placeable in library`;
   if(!$('palette').children.length){const empty=document.createElement('p');empty.className='muted';empty.textContent='No matching icons in this set. Try All library icons or another search.';$('palette').append(empty);}
 }
+function findSelected(doc=p){
+  const cab=doc.instances.find(j=>j.id===selected);
+  if(cab) return {kind:'cabin',item:cab,label:`Cabin ${doc.instances.indexOf(cab)+1}`};
+  const feat=(doc.features||[]).find(j=>j.id===selected);
+  if(feat) return {kind:'feature',item:feat,label:VILLAGE_MODULES[feat.type]?.name||feat.type};
+  return null;
+}
 function renderSelection(){
-  const i=p.instances.find(i=>i.id===selected);
-  if(!i){$('selection').innerHTML='<span>Select a cabin to move or rotate it.</span>';return;}
-  $('selection').innerHTML=`<strong>Cabin ${p.instances.indexOf(i)+1}</strong><label>East (ft)<input id="pos-x" type="number" step="1" value="${Number(i.x.toFixed(2))}"></label><label>North (ft)<input id="pos-y" type="number" step="1" value="${Number(i.y.toFixed(2))}"></label><button id="rotate">Rotate · ${i.rotation}°</button><button id="remove">Remove</button>`;
-  for(const axis of ['x','y'])$(`pos-${axis}`).onchange=e=>update(n=>{n.instances.find(j=>j.id===selected)[axis]=Number(e.target.value);});
-  $('rotate').onclick=rotate;$('remove').onclick=()=>update(n=>{n.instances=n.instances.filter(j=>j.id!==selected);selected=null;});
+  const hit=findSelected();
+  if(!hit){$('selection').innerHTML='<span>Select a cabin or village module to move or rotate it.</span>';return;}
+  const i=hit.item;
+  $('selection').innerHTML=`<strong>${esc(hit.label)}</strong><label>East (ft)<input id="pos-x" type="number" step="1" value="${Number(i.x.toFixed(2))}"></label><label>North (ft)<input id="pos-y" type="number" step="1" value="${Number(i.y.toFixed(2))}"></label><button id="rotate">Rotate · ${i.rotation}°</button><button id="remove">Remove</button>`;
+  for(const axis of ['x','y'])$(`pos-${axis}`).onchange=e=>update(n=>{const h=findSelected(n);if(h)h.item[axis]=Number(e.target.value);});
+  $('rotate').onclick=rotate;
+  $('remove').onclick=()=>update(n=>{
+    n.instances=n.instances.filter(j=>j.id!==selected);
+    if(n.features)n.features=n.features.filter(j=>j.id!==selected);
+    selected=null;
+  });
 }
 function renderChecks(){
   const r=review(p,asset);
@@ -68,7 +108,8 @@ function render(fit=false){
   if(fit)fitCamera();
   $('name').value=p.name;$('site-width').value=p.site.width;$('site-depth').value=p.site.depth;$('gap').value=p.gap;
   $('site-notes').value=p.notes;$('shared-notes').value=p.shared;$('palette-set').value=p.palette;
-  $('count').textContent=`${p.instances.length} / 12 cabins`;$('add').disabled=p.instances.length>=12;
+  const featCount=(p.features||[]).length;
+  $('count').textContent=`${p.instances.length} / 12 cabins`+(featCount?` · ${featCount} module${featCount===1?'':'s'}`:'');$('add').disabled=p.instances.length>=12;
   $('undo').disabled=!history.length;$('redo').disabled=!future.length;
   $('step-title').textContent=STEPS[p.step].title;$('step-text').textContent=STEPS[p.step].text;
   $('next').textContent=p.step===3?'Review my layout':'Continue →';
@@ -81,6 +122,17 @@ function goStep(step){update(n=>{n.step=step;n.palette=STEPS[step].set;});}
 function addCabin(){
   const added=update(n=>{const cabin=individualCabin(n,asset);n.instances.push(cabin);selected=cabin.id;},{fit:true});
   if(added)notice(`Cabin ${p.instances.length} placed and selected. ${mode==='3d'?'Use Site plan to drag the cabin, or edit its East/North coordinates below.':'Drag it to refine its position.'}`);
+}
+function addFeature(type){
+  const spec=VILLAGE_MODULES[type];
+  if(!spec)return;
+  const added=update(n=>{
+    if(!Array.isArray(n.features))n.features=[];
+    const feat=placeFeature(n,type,asset);
+    n.features.push(feat);
+    selected=feat.id;
+  },{fit:false});
+  if(added)notice(`${spec.name} (${spec.w}×${spec.d} ft) placed and selected. Drag it on the site plan or press R to rotate.`);
 }
 function renderNavigation(){
   $('navigation-3d').hidden=mode!=='3d';
@@ -97,7 +149,7 @@ function renderNavigation(){
     $('view-help').textContent='Drag to orbit · scroll to zoom · reload for pan controls';
   }
 }
-function rotate(){update(n=>{const i=n.instances.find(i=>i.id===selected);if(i)i.rotation=(i.rotation+90)%360;});}
+function rotate(){update(n=>{const h=findSelected(n);if(h)h.item.rotation=(h.item.rotation+90)%360;});}
 function addChat(role,content){p.conversation.push({role,content});p.conversation=p.conversation.slice(-30);persist();renderChat();}
 function ask(text){
   addChat('user',text);const answer=tutorAnswer(text,p,asset);
@@ -141,32 +193,38 @@ function wire(){
   document.querySelectorAll('[data-question]').forEach(b=>b.onclick=()=>ask(b.dataset.question));
   $('plan').addEventListener('pointerdown',e=>{
     if(e.button!==0)return;
-    const group=e.target.closest('[data-cabin]'),start=point(e);
-    if(group){selected=group.dataset.cabin;renderSelection();view?.select(selected);const i=p.instances.find(i=>i.id===selected);drag={id:selected,start,original:{...i},pointer:e.pointerId};}
+    const group=e.target.closest('[data-cabin],[data-feature]'),start=point(e);
+    if(group){
+      const id=group.dataset.cabin||group.dataset.feature;
+      selected=id;renderSelection();view?.select(selected);
+      const hit=findSelected();
+      if(hit)drag={id,kind:hit.kind,start,original:{...hit.item},pointer:e.pointerId};
+    }
     else drag={start,camera:[...camera],pointer:e.pointerId};
     $('plan').setPointerCapture(e.pointerId);$('plan').focus();e.preventDefault();
   });
   $('plan').addEventListener('pointermove',e=>{
     if(!drag||drag.pointer!==e.pointerId)return;
     const pt=point(e);
-    if(drag.id){const dx=pt.x-drag.start.x,dy=pt.y-drag.start.y;drag.delta=[dx,dy];$('plan').querySelector(`[data-cabin="${drag.id}"]`)?.setAttribute('transform',`translate(${dx} ${dy})`);}
+    if(drag.id){const dx=pt.x-drag.start.x,dy=pt.y-drag.start.y;drag.delta=[dx,dy];const sel=drag.kind==='feature'?`[data-feature="${drag.id}"]`:`[data-cabin="${drag.id}"]`;$('plan').querySelector(sel)?.setAttribute('transform',`translate(${dx} ${dy})`);}
     else{const dx=pt.x-drag.start.x,dy=pt.y-drag.start.y;camera[0]-=dx;camera[1]-=dy;$('plan').querySelector('svg').setAttribute('viewBox',camera.join(' '));}
   });
   $('plan').addEventListener('pointerup',e=>{
     if(!drag||drag.pointer!==e.pointerId)return;const d=drag;drag=null;
-    if(d.id&&d.delta){update(n=>{const i=n.instances.find(i=>i.id===d.id);i.x=Math.round((d.original.x+d.delta[0])*2)/2;i.y=Math.round((d.original.y-d.delta[1])*2)/2;});}
+    if(d.id&&d.delta){update(n=>{const list=d.kind==='feature'?(n.features||[]):n.instances;const i=list.find(j=>j.id===d.id);if(i){i.x=Math.round((d.original.x+d.delta[0])*2)/2;i.y=Math.round((d.original.y-d.delta[1])*2)/2;}});}
     else renderPlan();
   });
   $('plan').addEventListener('pointercancel',()=>{if(drag?.camera)camera=drag.camera;cancelDrag();});
   window.addEventListener('blur',cancelDrag);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(drag?.camera)camera=drag.camera;cancelDrag();}});
   $('plan').addEventListener('keydown',e=>{
-    const id=e.target.closest('[data-cabin]')?.dataset.cabin;if(id)selected=id;
+    const el=e.target.closest('[data-cabin],[data-feature]');
+    const id=el?.dataset.cabin||el?.dataset.feature;if(id)selected=id;
     if(e.key==='Enter'||e.key===' '){e.preventDefault();select(selected);return;}
-    if(!selected||!p.instances.some(i=>i.id===selected))return;
+    if(!selected||!findSelected())return;
     if(e.key.toLowerCase()==='r'){e.preventDefault();rotate();return;}
     const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[e.key];
-    if(delta){e.preventDefault();update(n=>{const i=n.instances.find(i=>i.id===selected);i.x+=delta[0];i.y+=delta[1];});}
+    if(delta){e.preventDefault();update(n=>{const h=findSelected(n);if(h){h.item.x+=delta[0];h.item.y+=delta[1];}});}
   });
   $('plan').addEventListener('wheel',e=>{e.preventDefault();const pt=point(e),scale=e.deltaY>0?1.12:1/1.12;if(camera[2]*scale<20||camera[2]*scale>4000)return;camera=[pt.x+(camera[0]-pt.x)*scale,pt.y+(camera[1]-pt.y)*scale,camera[2]*scale,camera[3]*scale];$('plan').querySelector('svg').setAttribute('viewBox',camera.join(' '));},{passive:false});
 }

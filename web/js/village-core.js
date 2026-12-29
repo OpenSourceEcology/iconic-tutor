@@ -9,9 +9,34 @@ export const SOURCES = [
   { title: "Cabin specifications · source CAD", url: "https://drive.google.com/drive/folders/1RaxQKtPVD2EWIfH2x34ccKwUKbcFWWv1" },
   { title: "Cabin concepts · two stories + deck", url: "https://docs.google.com/presentation/d/1lhz7eqToB9vXJuHkz3y4ySXMoaB32VcU_R6oFI1ypXw/edit?slide=id.g3f82e373ec9_0_0" },
 ];
+// Placeable VCS village modules (dimensions in feet, conceptual 2D + 3D shapes).
+export const VILLAGE_MODULES = {
+  kitchen:            { name: "Kitchen",                   short: "Kitchen",  w: 16, d: 12, h: 10, shape: "rect",   fill: "#f2e2c4", stroke: "#9e7337", color3d: "#d9b98b", roofColor: "#8d6334" },
+  bath_shower:        { name: "Bath / Shower",             short: "Bath",     w: 12, d: 12, h: 10, shape: "rect",   fill: "#d4e8f0", stroke: "#4c7f99", color3d: "#a6cad8", roofColor: "#547c8e" },
+  production_kitchen: { name: "Production Kitchen",        short: "Prod Kit", w: 24, d: 16, h: 12, shape: "rect",   fill: "#f0d9b5", stroke: "#8f5f24", color3d: "#d6ad78", roofColor: "#7c5227" },
+  hallway:            { name: "Hallway",                   short: "Walkway",  w: 16, d: 6,  h: 9,  shape: "canopy", fill: "#e6eadb", stroke: "#7a8966", color3d: "#c7cfb8", roofColor: "#6d7d59" },
+  pv:                 { name: "PV",                        short: "Solar PV", w: 16, d: 10, h: 6,  shape: "solar",  fill: "#cddcf0", stroke: "#315b8e", color3d: "#2e4e78", roofColor: "#4b79b5" },
+  power_wall:         { name: "Power Wall",                short: "Power",    w: 8,  d: 6,  h: 8,  shape: "rect",   fill: "#f5e3b8", stroke: "#a0751c", color3d: "#d4b05d", roofColor: "#7a5b1e" },
+  heat_pump:          { name: "Heat Pump",                 short: "Heat Pmp", w: 6,  d: 4,  h: 5,  shape: "rect",   fill: "#e5e7ec", stroke: "#606c7a", color3d: "#9ea8b4", roofColor: "#6e7985" },
+  water_storage:      { name: "Water Storage",             short: "Cistern",  w: 10, d: 10, h: 9,  shape: "round",  fill: "#c5e4f3", stroke: "#2f7499", color3d: "#5ea2c7", roofColor: "#3a7699" },
+  water_purification: { name: "Water Purification Module", short: "Water Pur",w: 8,  d: 8,  h: 8,  shape: "rect",   fill: "#cde8f0", stroke: "#377b8f", color3d: "#7eb8c9", roofColor: "#467a8a" },
+  biodigester:        { name: "Biodigester",               short: "Digester", w: 10, d: 10, h: 7,  shape: "round",  fill: "#d9e8cf", stroke: "#4c7a3d", color3d: "#7fa86a", roofColor: "#4e733e" },
+  pump_vault:         { name: "Pump Vault",                short: "Pump Vlt", w: 6,  d: 6,  h: 5,  shape: "rect",   fill: "#d3e1e8", stroke: "#4a6c7d", color3d: "#829fad", roofColor: "#526f7d" },
+  tree_module:        { name: "Tree Module",               short: "Tree",     w: 12, d: 12, h: 16, shape: "tree",   fill: "#c7e0b4", stroke: "#3f7a32", color3d: "#4c8a3d", roofColor: "#7c5a3c" },
+  grow_box:           { name: "Grow Box",                  short: "Grow Box", w: 12, d: 6,  h: 3,  shape: "rect",   fill: "#d6e8be", stroke: "#588234", color3d: "#8a6744", roofColor: "#5d9941" },
+  grow_column:        { name: "Grow Column",               short: "Grow Col", w: 6,  d: 6,  h: 7,  shape: "round",  fill: "#d0e6b8", stroke: "#4b7d2c", color3d: "#669c47", roofColor: "#4a7a30" },
+  living_wall:        { name: "Living Wall",               short: "Liv Wall", w: 12, d: 3,  h: 8,  shape: "rect",   fill: "#c9e2b3", stroke: "#44782e", color3d: "#5c9442", roofColor: "#3e6e2c" },
+};
+const MODULE_BY_NAME = Object.fromEntries(Object.entries(VILLAGE_MODULES).map(([k, v]) => [v.name, k]));
+
 const names = ["Roof", "Wall", "Floor / Foundation", "Door", "Window", "Kitchen", "Bath / Shower", "Heat Pump", "Power Wall", "Utility Wall", "Pump Vault", "Horizontal Stackability", "Septic Fertigation", "Hallway", "Water Purification Module", "Water Storage", "Biodigester", "Gas Collection", "Retaining Wall", "Living Wall", "Grow Column", "Siding Module", "Grow Box", "Tree Module", "Production Kitchen", "Vertical Stackability", "PV", "Gutter", "Drywall", "Passive House Wall", "Utility Channel"];
-export const ICONS = names.map((name, i) => ({name, index: i, available: false,
-  set: [7,8,26].includes(i) ? "energy" : [10,12,14,15,16,17,27].includes(i) ? "water" : [18,19,20,22,23].includes(i) ? "landscape" : "housing"}));
+export const ICONS = names.map((name, i) => {
+  const moduleType = MODULE_BY_NAME[name] || null;
+  return {
+    name, index: i, available: !!moduleType, moduleType,
+    set: [7,8,26].includes(i) ? "energy" : [10,12,14,15,16,17,27].includes(i) ? "water" : [18,19,20,22,23].includes(i) ? "landscape" : "housing",
+  };
+});
 export const SETS = {all: "All library icons", vcs: "VCS · 31 assembly icons", ichl: "ICHL · 301 registry icons", housing: "Buildings & shared spaces", site: "Site & foundations", framing: "Framing & structure", envelope: "Roof & building envelope", water: "Plumbing, water & waste", energy: "Electrical & energy", climate: "HVAC & ventilation", interiors: "Interiors & finishes", tools: "Tools & build process", landscape: "Landscape & growing"};
 export function filterIcons(icons,set,query='') {
   const q=query.trim().toLowerCase();
@@ -24,7 +49,7 @@ export const STEPS = [
   {title: "Review the village", text: "Check the count, boundaries, overlaps and your chosen planning clearance. Revisit entrances and routes. Save the layout to continue later or export a plan for discussion. These checks describe geometry; stairs, utilities, terrain and engineering still need design.", set: "all"},
 ];
 export const freshProject = (asset) => ({format: "iconic-village", version: 1, asset_id: CABIN_ID, source_revision: asset.source_revision,
-  name: "A village of twelve", site: {width: 140, depth: 120}, gap: 10, step: 0, palette: "all", notes: "", shared: "", instances: [], conversation: []});
+  name: "A village of twelve", site: {width: 140, depth: 120}, gap: 10, step: 0, palette: "all", notes: "", shared: "", instances: [], features: [], conversation: []});
 export function validateProject(p, asset) {
   const bounded = (n, a, b) => typeof n === "number" && Number.isFinite(n) && n >= a && n <= b;
   if (!p || p.format !== "iconic-village" || p.version !== 1 || p.asset_id !== CABIN_ID || p.source_revision !== asset.source_revision) throw Error("This file does not reference the installed village cabin revision.");
@@ -36,8 +61,57 @@ export function validateProject(p, asset) {
     if (!/^cabin-[a-zA-Z0-9-]{1,60}$/.test(i.id) || ids.has(i.id) || !bounded(i.x,-1000,2000) || !bounded(i.y,-1000,2000) || ![0,90,180,270].includes(i.rotation)) throw Error("Invalid or duplicate cabin placement.");
     ids.add(i.id);
   }
+  const features = p.features == null ? [] : p.features;
+  if (!Array.isArray(features) || features.length > 60) throw Error("Village supports up to 60 additional modules.");
+  for (const f of features) {
+    if (!f || !/^feat-[a-zA-Z0-9-]{1,60}$/.test(f.id) || ids.has(f.id) || !Object.hasOwn(VILLAGE_MODULES, f.type) || !bounded(f.x,-1000,2000) || !bounded(f.y,-1000,2000) || ![0,90,180,270].includes(f.rotation)) {
+      throw Error("Invalid or duplicate village module placement.");
+    }
+    ids.add(f.id);
+  }
   if (!Array.isArray(p.conversation) || p.conversation.length > 30 || p.conversation.some(m=>!m || !["user","assistant"].includes(m.role) || typeof m.content !== "string" || m.content.length > 6000)) throw Error("Invalid tutor conversation.");
-  return structuredClone(p);
+  const out = structuredClone(p);
+  if (p.features != null) out.features = structuredClone(features);
+  return out;
+}
+export function featureEnvelope(f) {
+  const spec = VILLAGE_MODULES[f.type];
+  const swap = f.rotation % 180 !== 0;
+  const w = swap ? spec.d : spec.w, d = swap ? spec.w : spec.d;
+  return { x: f.x - w / 2, y: f.y - d / 2, w, d };
+}
+export function placeFeature(p, type, asset) {
+  const spec = VILLAGE_MODULES[type];
+  if (!spec) throw Error("Unknown village module.");
+  const features = p.features || [];
+  if (features.length >= 60) throw Error("Up to 60 village modules can be placed.");
+  let number = 1;
+  while (features.some(f => f.id === `feat-${number}`)) number++;
+  const w = spec.w, d = spec.d, pad = Math.min(p.gap, 6);
+  const cx = p.site.width / 2, cy = p.site.depth / 2;
+  const existing = [
+    ...p.instances.map(i => envelope(i, asset)),
+    ...features.map(f => featureEnvelope(f)),
+  ];
+  const stepX = Math.max(w + pad, 8), stepY = Math.max(d + pad, 8);
+  const candidates = [];
+  for (let row = -Math.ceil(cy / stepY); row <= Math.ceil(cy / stepY); row++) {
+    for (let col = -Math.ceil(cx / stepX); col <= Math.ceil(cx / stepX); col++) {
+      candidates.push({ id: `feat-${number}`, type, x: Math.round((cx + col * stepX) * 2) / 2, y: Math.round((cy + row * stepY) * 2) / 2, rotation: 0 });
+    }
+  }
+  candidates.sort((a, b) => Math.hypot(a.x - cx, a.y - cy) - Math.hypot(b.x - cx, b.y - cy));
+  for (const cand of candidates) {
+    const a = featureEnvelope(cand);
+    if (a.x < 0 || a.y < 0 || a.x + a.w > p.site.width || a.y + a.d > p.site.depth) continue;
+    const clear = existing.every(b => {
+      const dx = Math.max(a.x - b.x - b.w, b.x - a.x - a.w);
+      const dy = Math.max(a.y - b.y - b.d, b.y - a.y - a.d);
+      return !(dx < -1e-7 && dy < -1e-7) && Math.hypot(Math.max(0, dx), Math.max(0, dy)) >= Math.min(pad, 2) - 1e-7;
+    });
+    if (clear) return cand;
+  }
+  return { id: `feat-${number}`, type, x: cx, y: cy, rotation: 0 };
 }
 export function envelope(i, asset) {
   const swap = i.rotation % 180 !== 0;
@@ -99,11 +173,57 @@ export function review(p,asset) {
   });
   return {count:p.instances.length,outside,overlaps,close};
 }
+function boxMesh(x0, y0, z0, x1, y1, z1) {
+  const vertices = [
+    x0,y0,z0, x1,y0,z0, x1,y1,z0, x0,y1,z0,
+    x0,y0,z1, x1,y0,z1, x1,y1,z1, x0,y1,z1,
+  ];
+  const indices = [
+    0,2,1, 0,3,2, // bottom
+    4,5,6, 4,6,7, // top
+    0,1,5, 0,5,4, // front
+    2,3,7, 2,7,6, // back
+    0,4,7, 0,7,3, // left
+    1,2,6, 1,6,5, // right
+  ];
+  return { vertices, indices };
+}
+
+function featureAsset(type) {
+  const spec = VILLAGE_MODULES[type];
+  const w = spec.w * FT, d = spec.d * FT, h = spec.h * FT;
+  const parts = [];
+  if (spec.shape === "tree") {
+    const t = Math.min(w, d) * 0.16;
+    parts.push({ id: "trunk", color: spec.roofColor, mesh: boxMesh(w/2 - t/2, d/2 - t/2, 0, w/2 + t/2, d/2 + t/2, h * 0.45) });
+    parts.push({ id: "canopy", color: spec.color3d, mesh: boxMesh(w * 0.1, d * 0.1, h * 0.4, w * 0.9, d * 0.9, h) });
+  } else if (spec.shape === "solar") {
+    parts.push({ id: "stand", color: "#5c6670", mesh: boxMesh(w * 0.15, d * 0.25, 0, w * 0.85, d * 0.75, h * 0.45) });
+    parts.push({ id: "panel", color: spec.roofColor, mesh: boxMesh(0, 0, h * 0.45, w, d, h * 0.65) });
+  } else {
+    parts.push({ id: "body", color: spec.color3d, mesh: boxMesh(0, 0, 0, w, d, h * 0.88) });
+    parts.push({ id: "cap", color: spec.roofColor, mesh: boxMesh(-w * 0.03, -d * 0.03, h * 0.88, w * 1.03, d * 1.03, h) });
+  }
+  return { id: `vcs_mod_${type}`, source_id: `vcs_mod_${type}`, domain: "village", title: spec.name, bounds: [0, 0, 0, w, d, h], parts };
+}
+
 export function viewProject(p,asset) {
-  return {assets:[asset],instances:p.instances.map(i=>{
+  const assets = [asset];
+  const instances = p.instances.map(i=>{
     const r=i.rotation*Math.PI/180,c=Math.cos(r),s=Math.sin(r),w=asset.bounds[3],d=asset.bounds[4];
     return {id:i.id,asset_id:asset.id,position:[i.x*FT-c*w/2+s*d/2,i.y*FT-s*w/2-c*d/2,0],rotation:[0,0,i.rotation]};
-  })};
+  });
+  const seen = new Set();
+  for (const f of (p.features || [])) {
+    if (!VILLAGE_MODULES[f.type]) continue;
+    const aid = `vcs_mod_${f.type}`;
+    if (!seen.has(aid)) { seen.add(aid); assets.push(featureAsset(f.type)); }
+    const spec = VILLAGE_MODULES[f.type];
+    const r = f.rotation * Math.PI / 180, c = Math.cos(r), s = Math.sin(r);
+    const w = spec.w * FT, d = spec.d * FT;
+    instances.push({ id: f.id, asset_id: aid, position: [f.x*FT - c*w/2 + s*d/2, f.y*FT - s*w/2 - c*d/2, 0], rotation: [0, 0, f.rotation] });
+  }
+  return { assets, instances };
 }
 export function tutorAnswer(text,p,asset) {
   const q=text.toLowerCase(), report=review(p,asset);
@@ -111,7 +231,7 @@ export function tutorAnswer(text,p,asset) {
   if (/\b(show|open|call|switch|need|palette)\b/.test(q)) {
     palette=/ichl|301|registry/.test(q)?"ichl":/\bvcs\b|assembly icons/.test(q)?"vcs":/\b(all|every|village)\b|construction set/.test(q)?"all":/water|waste|bath|septic|plumb/.test(q)?"water":/energy|solar|power|electri/.test(q)?"energy":/hvac|heat|ventilat|cooling/.test(q)?"climate":/site|foundation|grading/.test(q)?"site":/framing|structur|truss/.test(q)?"framing":/roof|envelope|insulat|window/.test(q)?"envelope":/interior|finish|cabinet/.test(q)?"interiors":/tool|jig|workflow|process/.test(q)?"tools":/landscap|garden|grow|tree/.test(q)?"landscape":/hous|build|cabin|kitchen|hallway/.test(q)?"housing":null;
   }
-  if (palette) return {palette,reply:`Here is ${SETS[palette].toLowerCase()}. The two-story cabin is the first placeable library entry. The other wiki icons are grey until their models are available. Your ${report.count} cabin placements are retained.`};
+  if (palette) return {palette,reply:`Here is ${SETS[palette].toLowerCase()}. Click any colored icon in the palette to place it on the site plan alongside your two-story cabins. Grey icons are wiki references awaiting models. Your ${report.count} cabin placements are retained.`};
   if (/check|review|overlap|clearance/.test(q)) return {reply:`You have ${report.count}/12 cabins, ${report.outside.length} outside the site, ${report.overlaps.length} overlapping pairs and ${report.close.length} pairs below your ${p.gap} ft planning clearance. ${report.outside.length||report.overlaps.length||report.close.length?"Select and move the flagged cabins, or adjust the site and arrangement.":"Next, check the front/porch markers and describe sheltered routes to shared bathrooms and kitchens."}`};
   if (/dimension|size|spec|stor|height/.test(q)) return {reply:`Each icon uses the supplied two-story 13×13 cabin CAD, including the porch and roof: ${(asset.bounds[3]/FT).toFixed(2)} × ${(asset.bounds[4]/FT).toFixed(2)} ft overall, ${(asset.bounds[5]/FT).toFixed(2)} ft high. The wiki describes nominal 12×12 modules; this specific model has a larger envelope. The cabin geometry is fixed in this lesson; positions, orientations and site dimensions are editable.`};
   if (/bath|kitchen|access|path|stair|shelter/.test(q)) return {reply:"The requirements call for weather-sheltered access to bathrooms and kitchens, with daylight in hallways. Keep the porch side reachable and reserve space for stairs to upper entries. Those connections are not modeled in this cabin layout. Describe the route and shared facilities in Shared-space plan; call up buildings or water icons to explore the future modules."};

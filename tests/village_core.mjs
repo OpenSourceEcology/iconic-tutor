@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {ICONS,FT,freshProject,validateProject,layout,review,envelope,viewProject,tutorAnswer,filterIcons,SETS,individualCabin} from '../web/js/village-core.js';
+import {ICONS,FT,VILLAGE_MODULES,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin} from '../web/js/village-core.js';
 const asset=JSON.parse(fs.readFileSync(new URL('../web/data/village/cabin.json',import.meta.url)));
 const p=freshProject(asset);
-assert.equal(ICONS.length,31);assert(ICONS.every(i=>!i.available));
+assert.equal(ICONS.length,31);assert.equal(ICONS.filter(i=>i.available).length,Object.keys(VILLAGE_MODULES).length);
 const registry=JSON.parse(fs.readFileSync(new URL('../web/data/village/ichl-registry.json',import.meta.url)));
 assert.equal(registry.icons.length,301);assert.equal(new Set(registry.icons.map(i=>i.id)).size,301);
 for(const i of registry.icons){assert.equal(i.available,false);assert(i.sets.every(s=>Object.hasOwn(SETS,s)));assert(fs.existsSync(new URL('../web/'+i.image,import.meta.url)));assert(i.source_url.startsWith('https://wiki.opensourceecology.org/wiki/'));}
@@ -41,4 +41,20 @@ assert.deepEqual(review(manual,asset),{count:12,outside:[],overlaps:[],close:[]}
 assert.throws(()=>individualCabin(manual,asset),/twelve/);
 manual.instances.splice(3,1);manual.instances.push(individualCabin(manual,asset));assert.equal(new Set(manual.instances.map(i=>i.id)).size,12);
 const small=freshProject(asset);small.site={width:40,depth:40};small.instances.push(individualCabin(small,asset));assert.throws(()=>individualCabin(small,asset),/No free placement/);assert.equal(small.instances.length,1);
-console.log('Village core: arrangements, CAD transforms, collision checks, palette routing and project validation passed.');
+
+// Placeable village modules (solar PV, kitchen, cistern, tree, etc.)
+const withMods=layout(p,asset,'courtyard');
+const pv=placeFeature(withMods,'pv',asset);
+withMods.features.push(pv);
+const tree=placeFeature(withMods,'tree_module',asset);
+withMods.features.push(tree);
+assert.deepEqual(validateProject(withMods,asset),withMods);
+const modScene=viewProject(withMods,asset);
+assert.equal(modScene.instances.length,14,'12 cabins + 2 village modules');
+assert.equal(modScene.assets.length,3,'cabin + pv + tree assets');
+assert(featureEnvelope(pv).w===16&&featureEnvelope(pv).d===10);
+assert(featureEnvelope({...pv,rotation:90}).w===10&&featureEnvelope({...pv,rotation:90}).d===16);
+// Backward compatibility: v1 project without features field still validates
+const legacyV1=layout(p,asset,'rows');delete legacyV1.features;
+assert.deepEqual(validateProject(legacyV1,asset),legacyV1);
+console.log('Village core: arrangements, CAD transforms, collision checks, palette routing, placeable modules and project validation passed.');
