@@ -8,8 +8,8 @@ const base=process.env.STUDIO_URL||'http://127.0.0.1:8766';
 const out=new URL('../reports/village-browser/',import.meta.url);await fs.mkdir(out,{recursive:true});
 try{
   await page.goto(base+'/village.html');await page.locator('#cabin-icon').waitFor();
-  assert.equal(await page.locator('.icon-card:disabled').count(),317);
-  assert.equal(await page.locator('.icon-card.placeable').count(),15);
+  assert.equal(await page.locator('.icon-card:disabled').count(),306);
+  assert.equal(await page.locator('.icon-card.placeable').count(),26);
   await page.locator('#palette-set').selectOption('ichl');assert.equal(await page.locator('[data-registry-id]').count(),301);
   await page.locator('#search').fill('ICHL-301');assert.equal(await page.locator('[data-registry-id]').count(),1);assert.match(await page.locator('#palette').textContent(),/Mailbox/);
   await page.waitForFunction(()=>{const img=document.querySelector('#palette img');return img?.complete&&img.naturalWidth>0;});
@@ -25,7 +25,7 @@ try{
   await page.locator('#undo').click();assert.equal(await first.locator('rect').getAttribute('x'),before);
   await first.click();await page.locator('#rotate').click();assert.match(await page.locator('#rotate').textContent(),/90/);
   await page.locator('#undo').click();
-  await page.locator('#question').fill('show water icons');await page.locator('#chat-form button').click();assert.equal(await page.locator('#palette-set').inputValue(),'water');assert.equal(await page.locator('#palette .icon-card:not(:disabled)').count(),4);
+  await page.locator('#question').fill('show water icons');await page.locator('#chat-form button').click();assert.equal(await page.locator('#palette-set').inputValue(),'water');assert.equal(await page.locator('#palette .icon-card:not(:disabled)').count(),7);
   await page.locator('#question').fill('show all icons');await page.locator('#chat-form button').click();
   await page.locator('#question').fill('show framing icons');await page.locator('#chat-form button').click();assert.equal(await page.locator('#palette-set').inputValue(),'framing');assert((await page.locator('[data-registry-id]').count())>0);
   await page.locator('#question').fill('show all icons');await page.locator('#chat-form button').click();

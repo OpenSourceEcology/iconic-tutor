@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {ICONS,FT,VILLAGE_MODULES,PATH_TYPES,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin} from '../web/js/village-core.js';
 const asset=JSON.parse(fs.readFileSync(new URL('../web/data/village/cabin.json',import.meta.url)));
 const p=freshProject(asset);
-assert.equal(ICONS.length,31);assert.equal(ICONS.filter(i=>i.available).length,Object.keys(VILLAGE_MODULES).length);
+assert.equal(ICONS.length,31);assert.equal(ICONS.filter(i=>i.available).length,Object.values(VILLAGE_MODULES).filter(v=>!v.ichlId).length);
 const registry=JSON.parse(fs.readFileSync(new URL('../web/data/village/ichl-registry.json',import.meta.url)));
 assert.equal(registry.icons.length,301);assert.equal(new Set(registry.icons.map(i=>i.id)).size,301);
 for(const i of registry.icons){assert.equal(i.available,false);assert(i.sets.every(s=>Object.hasOwn(SETS,s)));assert(fs.existsSync(new URL('../web/'+i.image,import.meta.url)));assert(i.source_url.startsWith('https://wiki.opensourceecology.org/wiki/'));}

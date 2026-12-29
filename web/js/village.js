@@ -1,4 +1,4 @@
-import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20261229-village-5';
+import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,MODULE_BY_ICHL_ID,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20261229-village-5';
 import {createStudioView} from './studio-view.js?v=20261229-village-5';
 const $=id=>document.getElementById(id), KEY='iconic-tutor-village-v1';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -409,7 +409,9 @@ async function boot(){
   try{
     const [res,registryRes]=await Promise.all([fetch('data/village/cabin.json'),fetch('data/village/ichl-registry.json')]);
     if(!res.ok||!registryRes.ok)throw Error('Village library could not be loaded.');
-    asset=await res.json();const registry=await registryRes.json();libraryIcons=[...ICONS,...registry.icons];p=freshProject(asset);
+    asset=await res.json();const registry=await registryRes.json();
+    const enrichedRegistry=registry.icons.map(ic=>MODULE_BY_ICHL_ID[ic.id]?{...ic,available:true,moduleType:MODULE_BY_ICHL_ID[ic.id]}:ic);
+    libraryIcons=[...ICONS,...enrichedRegistry];p=freshProject(asset);
     let restoreError='';
     const restoreLocal=()=>{
       try{const saved=localStorage.getItem(KEY);if(saved)p=validateProject(JSON.parse(saved),asset);}

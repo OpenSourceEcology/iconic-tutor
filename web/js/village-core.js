@@ -26,8 +26,25 @@ export const VILLAGE_MODULES = {
   grow_box:           { name: "Grow Box",                  short: "Grow Box", w: 12, d: 6,  h: 3,  shape: "rect",   fill: "#d6e8be", stroke: "#588234", color3d: "#8a6744", roofColor: "#5d9941" },
   grow_column:        { name: "Grow Column",               short: "Grow Col", w: 6,  d: 6,  h: 7,  shape: "round",  fill: "#d0e6b8", stroke: "#4b7d2c", color3d: "#669c47", roofColor: "#4a7a30" },
   living_wall:        { name: "Living Wall",               short: "Liv Wall", w: 12, d: 3,  h: 8,  shape: "rect",   fill: "#c9e2b3", stroke: "#44782e", color3d: "#5c9442", roofColor: "#3e6e2c" },
+  retaining_wall:     { name: "Retaining Wall",            short: "Ret Wall", w: 20, d: 3,  h: 4,  shape: "rect",   fill: "#dcd8cf", stroke: "#6e685d", color3d: "#9b9589", roofColor: "#757067" },
+  septic_fertigation: { name: "Septic Fertigation",        short: "Fertigat", w: 16, d: 10, h: 2,  shape: "rect",   fill: "#d1e3c4", stroke: "#4f7a44", color3d: "#6d9960", roofColor: "#4b753f" },
+  gas_collection:     { name: "Gas Collection",            short: "Biogas",   w: 8,  d: 8,  h: 8,  shape: "round",  fill: "#e8dfc2", stroke: "#8a7538", color3d: "#c7b67f", roofColor: "#8c7a42" },
+  utility_wall:       { name: "Utility Wall",              short: "Utility",  w: 10, d: 4,  h: 8,  shape: "rect",   fill: "#d2e5e3", stroke: "#3b7570", color3d: "#7fb3ad", roofColor: "#477872" },
+  // Placeable 301-ICHL campus & site icons (matched by ICHL ID)
+  ichl_deck:          { name: "Deck",                      short: "Deck",     w: 14, d: 10, h: 2,  shape: "canopy", fill: "#ead8be", stroke: "#8f6b3e", color3d: "#c49c6c", roofColor: "#9c7548", ichlId: "ICHL-025" },
+  ichl_pv_array:      { name: "PV Array Modules",          short: "PV Array", w: 20, d: 12, h: 6,  shape: "solar",  fill: "#c8daf0", stroke: "#2c5587", color3d: "#2b4a73", roofColor: "#4574b0", ichlId: "ICHL-074" },
+  ichl_inv_battery:   { name: "Inverter Battery",          short: "Battery",  w: 8,  d: 6,  h: 7,  shape: "rect",   fill: "#f3e1b6", stroke: "#996f1b", color3d: "#cca858", roofColor: "#75571b", ichlId: "ICHL-145" },
+  ichl_waterscape:    { name: "Waterscape",                short: "Pond",     w: 18, d: 14, h: 1.5,shape: "round",  fill: "#b8dff2", stroke: "#256e96", color3d: "#4b9ec7", roofColor: "#2f7da3", ichlId: "ICHL-161" },
+  ichl_driveway:      { name: "Driveway",                  short: "Driveway", w: 12, d: 24, h: 0.6,shape: "rect",   fill: "#dadbd6", stroke: "#696e67", color3d: "#9ea39c", roofColor: "#828780", ichlId: "ICHL-162" },
+  ichl_trellis:       { name: "Trellis",                   short: "Trellis",  w: 16, d: 8,  h: 9,  shape: "canopy", fill: "#d9e8cb", stroke: "#587d41", color3d: "#967652", roofColor: "#638c4b", ichlId: "ICHL-285" },
+  ichl_float_deck:    { name: "Floating Deck",             short: "Flt Deck", w: 12, d: 12, h: 1.5,shape: "rect",   fill: "#ebd9bf", stroke: "#8a683b", color3d: "#bf9767", roofColor: "#9c784c", ichlId: "ICHL-291" },
 };
-const MODULE_BY_NAME = Object.fromEntries(Object.entries(VILLAGE_MODULES).map(([k, v]) => [v.name, k]));
+export const MODULE_BY_ICHL_ID = Object.fromEntries(
+  Object.entries(VILLAGE_MODULES).filter(([, v]) => v.ichlId).map(([k, v]) => [v.ichlId, k])
+);
+const MODULE_BY_NAME = Object.fromEntries(
+  Object.entries(VILLAGE_MODULES).filter(([, v]) => !v.ichlId).map(([k, v]) => [v.name, k])
+);
 
 const names = ["Roof", "Wall", "Floor / Foundation", "Door", "Window", "Kitchen", "Bath / Shower", "Heat Pump", "Power Wall", "Utility Wall", "Pump Vault", "Horizontal Stackability", "Septic Fertigation", "Hallway", "Water Purification Module", "Water Storage", "Biodigester", "Gas Collection", "Retaining Wall", "Living Wall", "Grow Column", "Siding Module", "Grow Box", "Tree Module", "Production Kitchen", "Vertical Stackability", "PV", "Gutter", "Drywall", "Passive House Wall", "Utility Channel"];
 export const ICONS = names.map((name, i) => {
