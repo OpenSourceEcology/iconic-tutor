@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {ICONS,FT,VILLAGE_MODULES,PATH_TYPES,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin,pvShadedByCabins,evaluateVillageMissions,buildVillageFlawChallenge} from '../web/js/village-core.js';
+import {winterGoals,simulateCampus,campusNetworks,ICONS,FT,VILLAGE_MODULES,PATH_TYPES,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin,pvShadedByCabins,evaluateVillageMissions,buildVillageFlawChallenge} from '../web/js/village-core.js';
 const asset=JSON.parse(fs.readFileSync(new URL('../web/data/village/cabin.json',import.meta.url)));
 const p=freshProject(asset);
 assert.equal(ICONS.length,31);assert.equal(ICONS.filter(i=>i.available).length,Object.values(VILLAGE_MODULES).filter(v=>!v.ichlId).length);
@@ -118,12 +118,78 @@ const shadedChallenge=buildVillageFlawChallenge('shaded_pv',asset);
 assert.ok(pvShadedByCabins(shadedChallenge,asset).length>=1,'shaded_pv challenge starts with PV inside cabin shadow');
 const shadedMissions=evaluateVillageMissions(shadedChallenge,asset);
 assert.equal(shadedMissions.find(m=>m.id==='pv_unshaded').done,false,'shaded PV fails pv_unshaded mission');
-// Move PV south into open sunlight + add a path -> passes pv_unshaded & shared_infra
+// Move PV south into open sunlight. A disconnected path cannot earn the walkway goal.
 shadedChallenge.features[0].y=10;
 shadedChallenge.paths.push({id:'path-1',kind:'walkway',x1:20,y1:20,x2:80,y2:20});
 const fixedMissions=evaluateVillageMissions(shadedChallenge,asset);
 assert.equal(fixedMissions.find(m=>m.id==='pv_unshaded').done,true,'unshaded PV passes pv_unshaded');
-assert.equal(fixedMissions.find(m=>m.id==='shared_infra').done,true,'cistern+kitchen+path passes shared_infra');
+assert.equal(fixedMissions.find(m=>m.id==='shared_infra').done,false);
+const cabin=shadedChallenge.instances[0];
+shadedChallenge.paths=[
+  {id:'path-1',kind:'walkway',x1:124,y1:24,x2:75,y2:75},
+  {id:'path-2',kind:'walkway',x1:75,y1:75,x2:cabin.x,y2:cabin.y},
+];
+assert.ok(evaluateVillageMissions(shadedChallenge,asset).find(m=>m.id==='shared_infra').done);
+shadedChallenge.paths[1].kind='water';
+assert.equal(campusNetworks(shadedChallenge,asset).walkway.length,0,'mixed path types never join');
+const net=freshProject(asset);
+net.instances=[{id:'cabin-1',x:30,y:30,rotation:0}];
+net.features=[{id:'feat-a',type:'water_storage',x:100,y:70,rotation:0},
+  {id:'feat-b',type:'ichl_pv_array',x:110,y:10,rotation:0}];
+net.paths=[{id:'path-1',kind:'water',x1:100,y1:70,x2:10,y2:70},
+  {id:'path-2',kind:'water',x1:30,y1:30,x2:30,y2:90}];
+assert.equal(campusNetworks(net,asset).water.length,0,'crossing without junction');
+net.paths[1].y2=70;
+assert.deepEqual(campusNetworks(net,asset).water,['cabin-1'],'T junction');
+net.scenario={people:10,water:25,rain:0,days:20,sun:5};
+assert.match(tutorAnswer('Check my connections',net,asset).reply,/cabin 1/);
+assert.match(tutorAnswer('Check my water network',net,asset).reply,/1 of 1/);
+assert.match(tutorAnswer('Explain my scenario',net,asset).reply,/10 people over 20 days/);
+const drought=simulateCampus(net,asset);
+assert.equal(drought.water.firstShortDay,11);
+assert.equal(drought.water.shortage,2500);
+assert.equal(drought.energy.supply,0,'isolated PV cannot supply homes');
+net.paths.push({id:'path-3',kind:'power',x1:110,y1:10,x2:30,y2:30});
+assert.equal(simulateCampus(net,asset).energy.supply,12.8);
+const island=structuredClone(net);
+island.instances.push({id:'cabin-2',x:75,y:90,rotation:0});
+island.scenario.demand=1;
+const separate=simulateCampus(island,asset);
+assert.equal(separate.energy.shortage,100,'isolated cabin cannot use another network’s surplus');
+assert.equal(separate.energy.firstShortDay,1);
+assert.equal(separate.energy.service[0].firstShortDay,null);
+assert.equal(separate.stages[1].hours,16);
+assert.equal(separate.buildDays,separate.stages.reduce((sum,t)=>sum+t.days,0));
+const winter=buildVillageFlawChallenge('winter',asset);
+assert.equal(winterGoals(winter,asset).filter(g=>!g.done).length,2);
+winter.scenario={people:1,demand:0,water:0};
+assert.equal(winterGoals(winter,asset).filter(g=>!g.done).length,2,'sandbox cannot bypass challenge');
+for(const [kind,x1,y1,y2] of [['power',210,136,52],['power',228,14,52],['water',30,136,62],['water',40,36,62]]){
+  winter.paths.push({id:'path-'+(winter.paths.length+1),kind,x1,y1,x2:x1,y2});
+}
+assert.ok(winterGoals(validateProject(winter,asset),asset).every(g=>g.done),'winter is solvable');
+winter.features=winter.features.filter(f=>f.id!=='feat-tank-0');
+assert.equal(winterGoals(winter,asset).find(g=>g.id==='water').done,false,'storage matters');
+net.scenario.offline=1;
+assert.equal(simulateCampus(net,asset).energy.supply,0);
+assert.throws(()=>validateProject({...net,scenario:{crew:0}},asset));
+assert.throws(()=>validateProject({...net,scenario:{days:NaN}},asset));
+assert.deepEqual(validateProject(net,asset),net);
+const source=structuredClone(cadJson);
+source.project.roof={style:'gable',pitch:6};
+source.entities[0].module='window_4x8_2x6_36x48';
+source.entities[2].aperture={type:'door',ro_w_in:38,ro_h_in:83,sill_in:0};
+const custom=parseIconicCadHome(source);
+assert.deepEqual(custom.source,source);
+assert.equal(custom.walls[0].opening.kind,'window');
+assert.equal(custom.walls[2].opening.horizontal,false);
+withCad.customHomes=[custom];
+const parts=viewProject(validateProject(withCad,asset),asset).assets[1].parts;
+assert.ok(parts.some(pt=>pt.id==='window_glass_0'));
+assert.ok(parts.some(pt=>pt.id==='door_2'));
+assert.equal(parts.filter(pt=>pt.id.startsWith('roof_')).length,2);
+custom.walls[0].opening.sill=-1;
+assert.throws(()=>validateProject(withCad,asset),/opening/);
 const setbackChallenge=buildVillageFlawChallenge('setback_overlap',asset);
 assert.ok(review(setbackChallenge,asset).overlaps.length>=1,'setback_overlap challenge starts with overlaps');
 // Richer 3D campus meshes: layered tree canopy, cistern ribs, greenhouse glazing, PV steel rack, production kitchen

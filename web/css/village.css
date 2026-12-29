@@ -4,3 +4,14 @@
 @media(min-width:1600px){.village-workspace{grid-template-columns:260px minmax(400px,1fr) 330px}.village #plan,.village #village-3d{height:550px}}
 @media(max-width:1150px){.village-workspace{grid-template-columns:190px minmax(320px,1fr)}.tutor-panel{grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}.village #chat-log{height:180px}.village-heading h1{font-size:34px}.village .masthead .edition{display:none}}
 @media(max-width:650px){.village main{padding:18px 12px}.village-heading{display:block}.village-heading .file-actions{margin-top:18px}.village-workspace{display:flex;flex-direction:column}.library-panel{order:2;border-right:0;border-top:1px solid var(--line)}.design-panel{order:1}.tutor-panel{order:3}.village-palette{grid-template-columns:repeat(3,1fr);max-height:300px}.icon-card.cabin{grid-column:1/-1}.village #plan,.village #village-3d{height:350px}.village .masthead{height:auto;min-height:70px;flex-wrap:wrap;padding:12px 0;gap:12px}.village .masthead nav{margin:0;gap:16px}.village .wordmark{font-size:11px}.canvas-caption{flex-direction:column}.site-controls{gap:8px}.site-controls label{font-size:10px}.source-card{display:block}.source-card img{float:left;margin-right:12px}.canvas-heading #name{font-size:15px}.village-heading h1{font-size:34px}}
+
+#scenario-inputs,#scenario-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin:12px 0}
+#scenario-inputs label{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:4px}
+#scenario-results article{background:#f2f6ec;border-radius:6px;padding:10px;font-size:12px;line-height:1.6}
+#scenario-results article.deficit{background:#fff1df;color:#763916}
+#scenario-results strong{display:block}
+#network-status{font-weight:600;color:var(--ink)}
+
+#scenario table{width:100%;font-size:12px;border-collapse:collapse;text-align:left;table-layout:fixed}
+#scenario th,#scenario td{padding:5px;overflow-wrap:anywhere;border-bottom:1px solid var(--line)}
+#scenario-results button{display:block;margin-top:6px;max-width:100%;overflow-wrap:anywhere;font-size:12px}

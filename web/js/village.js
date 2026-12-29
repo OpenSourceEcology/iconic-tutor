@@ -1,4 +1,5 @@
-import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,MODULE_BY_ICHL_ID,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin,evaluateVillageMissions,buildVillageFlawChallenge} from './village-core.js?v=20261229-village-8';
+import {recordSkill} from './skills.js';
+import {winterGoals,SCENARIO_FIELDS,SCENARIO_DEFAULTS,simulateCampus,FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,MODULE_BY_ICHL_ID,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin,evaluateVillageMissions,buildVillageFlawChallenge} from './village-core.js?v=20261229-village-10';
 import {createStudioView} from './studio-view.js?v=20261229-village-8';
 const $=id=>document.getElementById(id), KEY='iconic-tutor-village-v1';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -6,6 +7,7 @@ let asset,p,libraryIcons=[...ICONS],selected=null,view=null,mode='plan',navigati
 
 async function encodeVillageShare(obj){
   const raw=new TextEncoder().encode(JSON.stringify(obj));
+  if(raw.length>2_000_000)throw Error("Share links support up to 2 MB. Save a project file instead.");
   const toB64=b=>{let s='';for(let i=0;i<b.length;i++)s+=String.fromCharCode(b[i]);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');};
   if(typeof CompressionStream==='function'){
     const cs=new CompressionStream('deflate-raw');const w=cs.writable.getWriter();w.write(raw);w.close();
@@ -17,7 +19,7 @@ async function encodeVillageShare(obj){
   return 'p.'+toB64(raw);
 }
 async function decodeVillageShare(token){
-  const MAX_BYTES=250_000;
+  const MAX_BYTES=2_000_000;
   const dot=token.indexOf('.');if(dot<1)throw Error('Invalid share link.');
   const m=token.slice(0,dot), s=token.slice(dot+1);
   if(m!=='z'&&m!=='p')throw Error('Unsupported share link encoding.');
@@ -31,13 +33,13 @@ async function decodeVillageShare(token){
     while(true){
       const {done,value}=await r.read();if(done)break;
       len+=value.length;
-      if(len>MAX_BYTES){try{await r.cancel();}catch{}throw Error('Shared village link exceeds 250 KB limit.');}
+      if(len>MAX_BYTES){try{await r.cancel();}catch{}throw Error('Shared village link exceeds 2 MB limit.');}
       chunks.push(value);
     }
     const out=new Uint8Array(len);let off=0;for(const c of chunks){out.set(c,off);off+=c.length;}
     return JSON.parse(new TextDecoder().decode(out));
   }
-  if(bytes.length>MAX_BYTES)throw Error('Shared village link exceeds 250 KB limit.');
+  if(bytes.length>MAX_BYTES)throw Error('Shared village link exceeds 2 MB limit.');
   return JSON.parse(new TextDecoder().decode(bytes));
 }
 const copy=()=>structuredClone(p);
@@ -83,6 +85,20 @@ function planSvg(exporting=false){
     }else{
       body=`<rect x="${a.x}" y="${sy}" width="${a.w}" height="${a.d}" rx=".4" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" ${spec.shape==='canopy'?'stroke-dasharray="1.2 .6"':''}/>`;
     }
+    if(spec.customHome){
+      const home=spec.customHome;
+      const walls=home.walls.filter(w=>w.z0===0).map(w=>{
+        const x=w.x0/FT-home.w/2, y=home.d/2-w.y1/FT;
+        const width=(w.x1-w.x0)/FT, height=(w.y1-w.y0)/FT;
+        let wall=`<rect x="${x}" y="${y}" width="${width}" height="${height}" fill="${w.interior?'#9280a7':stroke}"/>`;
+        if(w.opening){
+          const a=w.opening, dx=a.horizontal?a.width/FT:width, dy=a.horizontal?height:a.width/FT;
+          wall+=`<rect x="${x+(width-dx)/2}" y="${y+(height-dy)/2}" width="${dx}" height="${dy}" fill="${a.kind==='window'?'#46abc4':'#fff'}"/>`;
+        }
+        return wall;
+      }).join('');
+      body+=`<g transform="translate(${f.x} ${p.site.depth-f.y}) rotate(${-f.rotation})">${walls}</g>`;
+    }
     const ang=f.rotation*Math.PI/180, tx=f.x+Math.sin(ang)*(a.d/2), ty=p.site.depth-f.y+Math.cos(ang)*(a.d/2);
     const tick=(spec.shape==='rect'||spec.shape==='solar'||spec.shape==='custom_home')?`<circle cx="${tx}" cy="${ty}" r=".55" fill="${stroke}"/>`:'';
     return `<g data-feature="${esc(f.id)}" tabindex="0" role="button" aria-label="${esc(spec.name)}" style="cursor:grab">${body}${tick}<text x="${f.x}" y="${p.site.depth-f.y+0.6}" text-anchor="middle" font-size="1.8" font-weight="600" fill="#23321f" font-family="sans-serif">${esc(spec.short)}</text></g>`;
@@ -90,6 +106,23 @@ function planSvg(exporting=false){
   const c=exporting?[-8,-8,p.site.width+16,p.site.depth+22]:camera;
   const featSummary=(p.features||[]).length?` · ${(p.features||[]).length} village module${(p.features||[]).length===1?'':'s'}`:'';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${c.join(' ')}" aria-label="${esc(p.name)} site plan"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 H 0 V 10" fill="none" stroke="#dbe1d1" stroke-width=".12"/></pattern></defs><rect x="0" y="0" width="${p.site.width}" height="${p.site.depth}" fill="#f3f5eb" stroke="#94a382" stroke-width=".35"/><rect width="${p.site.width}" height="${p.site.depth}" fill="url(#grid)"/>${setbackRect}<text x="0" y="-3" font-size="2.2" fill="#526249">${esc(p.name)} · ${p.instances.length}/12 two-story cabins${featSummary}</text><text x="${p.site.width}" y="-3" text-anchor="end" font-size="2.3" fill="#526249">N ↑</text>${paths}${features}${cabins}<text x="${p.site.width/2}" y="${p.site.depth+4}" text-anchor="middle" font-size="2.2" fill="#526249">${p.site.width} × ${p.site.depth} ft${sb?` · ${sb} ft setback`:''} · front = triangle</text>${exporting?`<text x="0" y="${p.site.depth+9}" font-size="1.8" fill="#526249">Concept layout · source CAD ${asset.source_revision.slice(0,12)} · engineering review pending</text>`:''}</svg>`;
+}
+// Match a pointer to a nearby branch of the same utility. Keep a small
+// screen-space tolerance on phones without pulling across distant routes.
+function routePoint(start){
+  const x=start.x,y=p.site.depth-start.y;
+  let best={x:Math.round(x*2)/2,y:Math.round(y*2)/2};
+  let reach=Math.min(3,5/$('plan').querySelector('svg').getScreenCTM().a);
+  for(const s of p.paths||[]){
+    if(s.kind!==pathMode)continue;
+    const dx=s.x2-s.x1,dy=s.y2-s.y1;
+    if(!dx&&!dy)continue;
+    const t=Math.max(0,Math.min(1,((x-s.x1)*dx+(y-s.y1)*dy)/(dx*dx+dy*dy)));
+    const px=s.x1+dx*t,py=s.y1+dy*t;
+    const distance=Math.hypot(px-x,py-y);
+    if(distance<=reach){best={x:px,y:py};reach=distance;}
+  }
+  return best;
 }
 function renderPlan(){if(!camera)fitCamera();$('plan').innerHTML=planSvg();}
 function renderPalette(){
@@ -146,6 +179,24 @@ function renderSelection(){
   }
   const i=hit.item;
   $('selection').innerHTML=`<strong>${esc(hit.label)}</strong><label>East (ft)<input id="pos-x" type="number" step="1" value="${Number(i.x.toFixed(2))}"></label><label>North (ft)<input id="pos-y" type="number" step="1" value="${Number(i.y.toFixed(2))}"></label><button id="rotate">Rotate · ${i.rotation}°</button><button id="remove">Remove</button>`;
+  const home=hit.kind==='feature' && moduleSpec(i.type,p.customHomes)?.customHome;
+  if(home?.source){
+    const b=document.createElement('button');
+    b.textContent='Save original CAD ↓';
+    b.onclick=()=>download(JSON.stringify(home.source),'home.json','application/json');
+    const edit=document.createElement('button');
+    edit.textContent='Open in CAD ↗';
+    edit.onclick=async()=>{
+      const base=['localhost','127.0.0.1'].includes(location.hostname)
+        ? 'http://127.0.0.1:8080/?villageUrl='+encodeURIComponent(new URL('village.html',location.href).href)
+        : 'https://opensourceecology.github.io/iconic-cad/';
+      try {
+        const token=await encodeVillageShare(home.source);
+        window.open(base+'#share='+token,'_blank','noopener');
+      } catch(err){notice(err.message,true);}
+    };
+    $('selection').append(edit,b);
+  }
   for(const axis of ['x','y'])$(`pos-${axis}`).onchange=e=>update(n=>{const h=findSelected(n);if(h)h.item[axis]=Number(e.target.value);});
   $('rotate').onclick=rotate;
   $('remove').onclick=()=>update(n=>{
@@ -178,7 +229,73 @@ function renderChat(){
   for(const m of p.conversation){const div=document.createElement('div');div.className='chat-message'+(m.role==='user'?' user':'');const label=document.createElement('strong');label.textContent=m.role==='user'?'YOU':'VILLAGE GUIDE';div.append(label,document.createTextNode(m.content));$('chat-log').append(div);}
   $('chat-log').scrollTop=$('chat-log').scrollHeight;
 }
+function renderScenario(){
+  const model=simulateCampus(p,asset);
+  const network=model.network;
+  $('network-status').textContent=`Homes connected out of ${network.homes} · Kitchen by walkway ${network.walkway.length} · Cistern by water line ${network.water.length} · PV by power line ${network.power.length}`;
+  const a={...SCENARIO_DEFAULTS,...p.scenario};
+  for(const [key,value] of Object.entries(a)) $('scenario-'+key).value=value;
+  $('scenario-summary').textContent=`· ${a.people} residents · ${a.days} days`;
+  const fmt=n=>n.toLocaleString(undefined,{maximumFractionDigits:1});
+  $('scenario-sequence').textContent=model.stages.map(t=>`${t.name} · ${fmt(t.hours)} labor hours / ${t.days} days`).join(' → ');
+  const homes=[...p.instances,...(p.features||[]).filter(f=>f.type.startsWith('custom:'))];
+  const label=(resource,id)=>{
+    const service=resource.service.find(group=>group.ids.includes(id));
+    return service?.firstShortDay ? 'Short day '+service.firstShortDay : 'Covered';
+  };
+  $('scenario-coverage').innerHTML=homes.length?homes.map(h=>
+    `<tr><th scope="row">${esc(h.id)}</th><td>${label(model.energy,h.id)}</td><td>${label(model.water,h.id)}</td></tr>`).join(''):
+    '<tr><td colspan="3">Place a home to check service.</td></tr>';
+  function card(title,unit,b,detail){
+    const failure=b.service?.find(g=>g.firstShortDay && g.firstShortDay===b.firstShortDay);
+    const focus=failure ? `<button type="button" data-focus-home="${esc(failure.ids[0])}">Locate ${esc(failure.ids[0])}</button>` : '';
+    const status=b.firstShortDay ? `Short ${fmt(b.shortage)} ${unit} from day ${b.firstShortDay}` :
+      title==='Produce'?'Demand covered':`${fmt(b.remaining)} ${unit} left`;
+    return `<article class="${b.firstShortDay?'deficit':''}"><strong>${title}</strong>${fmt(b.supply)} of ${fmt(b.use)} ${unit}/day<br>${detail}<br><b>${status}</b>${focus}</article>`;
+  }
+  $('scenario-results').innerHTML=card('Energy','kWh',model.energy,`${model.online} working arrays linked · ${model.shaded} shaded`)+
+    card('Water','gal',model.water,`${fmt(model.catchment)} ft² roof area`)+
+    card('Produce','lb',model.produce,`${fmt(model.garden)} ft² growing area`)+
+    `<article><strong>Build &amp; operations</strong>$${fmt(model.capital)} capital<br>${model.buildDays} crew days<br>${model.cadEstimates ? model.cadEstimates+" homes at saved CAD cost and hours<br>" : ""}Operating cash flow $${fmt(model.cashFlow)}</article>`;
+}
+function wireScenario(){
+  $('scenario-results').onclick=e=>{
+    const id=e.target.dataset.focusHome;
+    if(!id)return;
+    $('tab-plan').click();
+    fitCamera();
+    select(id);
+    $('plan').focus();
+    notice(`Selected ${id}. Check both utility connections and the supply on each network.`);
+  };
+  $('challenge-winter').onclick=()=>{
+    stopPathMode();
+    selected=null;
+    $('tab-plan').click();
+    commit(buildVillageFlawChallenge('winter',asset),{fit:true});
+    $('scenario').open=true;
+    $('plan').scrollIntoView({block:'center'});
+    notice('Connect all 12 homes and cover 90 days of water and electricity. Undo restores your previous village.');
+  };
+  for(const [key,[label,,min,max,step]] of Object.entries(SCENARIO_FIELDS)){
+    const row=document.createElement('label'), input=document.createElement('input');
+    row.textContent=label;
+    Object.assign(input,{id:'scenario-'+key,type:'number',min,max,step,required:true});
+    input.onchange=()=>{
+      if(!input.reportValidity()){input.value=p.scenario?.[key]??SCENARIO_DEFAULTS[key];return;}
+      update(n=>{n.scenario={...n.scenario,[key]:input.valueAsNumber};});
+    };
+    row.append(input);
+    $('scenario-inputs').append(row);
+  }
+  const presets={winter:{days:90,sun:2,demand:5},drought:{days:60,rain:0},outage:{offline:1}};
+  document.querySelectorAll('[data-scenario]').forEach(b=>b.onclick=()=>update(n=>{
+    const id=b.dataset.scenario;
+    n.scenario=id==='typical'?{}:{...n.scenario,...presets[id]};
+  }));
+}
 function renderSystems(){
+  renderScenario();
   const el=$('systems-dashboard'), sum=$('systems-summary');
   if(!el)return;
   const s=villageSystems(p);
@@ -193,17 +310,30 @@ function renderSystems(){
 function renderMissions(){
   const el=$('village-missions');
   if(!el)return;
-  const items=evaluateVillageMissions(p,asset);
+  const winter=p.challenge==='winter';
+  const items=winter?winterGoals(p,asset):evaluateVillageMissions(p,asset);
   const done=items.filter(i=>i.done).length;
   const pct=items.length?Math.round((done/items.length)*100):0;
   const allDone=done===items.length&&items.length>0;
+  if(allDone&&!winter)recordSkill('village',{name:p.name,goals:items.length});
   const nextTodo=items.find(i=>!i.done);
-  el.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;"><strong style="font-size:11px;text-transform:uppercase;letter-spacing:0.6px;color:${allDone?'#226630':'inherit'};">${allDone?'✓ Campus Mission Complete!':'Live Campus Mission'}</strong><span class="pill" style="font-size:11px;padding:1px 7px;">${pct}% · ${done}/${items.length}</span></div>`+
+  $('winter-step').hidden=!winter;
+  if(winter)$('winter-step').textContent=nextTodo ? nextTodo.hint : 'Winter complete. Water and power reach every cabin through day 90.';
+  el.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;"><strong style="font-size:11px;text-transform:uppercase;letter-spacing:0.6px;color:${allDone?'#226630':'inherit'};">${winter?(allDone?'✓ Winter complete':'Winter · 24 residents'):(allDone?'✓ Campus Mission Complete!':'Live Campus Mission')}</strong><span class="pill" style="font-size:11px;padding:1px 7px;">${pct}% · ${done}/${items.length}</span></div>`+
     `<div style="height:6px;background:#dde5d2;border-radius:99px;overflow:hidden;margin-bottom:7px;"><div style="height:100%;width:${pct}%;background:${allDone?'#2e7d32':'#4f8a4b'};transition:width 0.25s ease;"></div></div>`+
     `<ul style="list-style:none;margin:0;padding:0;font-size:12px;line-height:1.55;">`+
     items.map(i=>`<li style="color:${i.done?'#2a6f35':'inherit'};font-weight:${i.done?'600':'400'};">${i.done?'✓':'○'} ${esc(i.label)}</li>`).join('')+
     `</ul>`+
     (nextTodo?`<div style="margin-top:7px;padding:6px 8px;background:#eef4e2;border-left:3px solid #4f8a4b;border-radius:4px;font-size:11px;line-height:1.4;"><strong>Next:</strong> ${esc(nextTodo.hint)}`+(nextTodo.palette?` <button type="button" id="mission-open-palette" data-palette="${esc(nextTodo.palette)}" style="margin-left:4px;padding:2px 6px;font-size:10px;">Open ${esc(nextTodo.palette)} icons</button>`:'')+`</div>`:`<div style="margin-top:7px;padding:6px 8px;background:#e4f4e7;border-left:3px solid #2e7d32;border-radius:4px;font-size:11px;">All campus goals passed! Switch to <strong>3D village</strong> and try the Sun slider or Export 3D (.obj).</div>`);
+  if(winter){
+    const summary=document.createElement('p');
+    summary.className='muted';
+    summary.textContent='Fixed test · 90 days, 2 peak sun hours, 1 PV array offline, 2 inches of rain per 30 days, full reserves. Each person uses 2.5 kWh and 8 gal daily. Changing the simulation below the plan does not change this goal.';
+    const exit=document.createElement('button');
+    exit.textContent='Keep layout and end challenge';
+    exit.onclick=()=>update(n=>{delete n.challenge;});
+    el.append(summary,exit);
+  }
   $('mission-open-palette')?.addEventListener('click',e=>{
     const pal=e.currentTarget.dataset.palette;
     if(pal&&SETS[pal])update(n=>{n.palette=pal;});
@@ -280,6 +410,7 @@ function stopPathMode(){
 }
 function cancelDrag(){if(!drag)return;drag=null;renderPlan();}
 function wire(){
+  wireScenario();
   $('palette-set').onchange=e=>{p.palette=e.target.value;persist();renderPalette();};$('search').oninput=renderPalette;
   $('add').onclick=addCabin;
   for(const pattern of ['courtyard','rows'])$(pattern).onclick=()=>{stopPathMode();commit(layout(p,asset,pattern),{fit:true});notice('Twelve source cabins arranged. Drag to refine; Undo restores the previous layout.');};
@@ -343,6 +474,7 @@ function wire(){
     }catch(err){notice(`Could not build share link: ${err.message}`,true);}
   });
   document.querySelectorAll('[data-path]').forEach(btn=>btn.addEventListener('click',()=>{
+    if(mode!=='plan')$('tab-plan').click();
     const k=btn.dataset.path;
     pathMode=pathMode===k?null:k;
     pathStart=null;
@@ -359,7 +491,7 @@ function wire(){
   });
   $('pan-view').onclick=()=>{navigationMode='pan';renderNavigation();};
   $('orbit-view').onclick=()=>{navigationMode='orbit';renderNavigation();};
-  $('save').onclick=()=>download(JSON.stringify(p,null,2)+'\n','iconic-village.json','application/json');
+  $('save').onclick=()=>download(JSON.stringify(p),'iconic-village.json','application/json');
   $('export').onclick=()=>download(planSvg(true),'iconic-village-plan.svg','image/svg+xml');
   $('export-obj')?.addEventListener('click',()=>{
     if(!p.instances.length&&!(p.features||[]).length){notice('Place at least one cabin or village module before exporting 3D.',true);return;}
@@ -367,14 +499,15 @@ function wire(){
     notice('Exported 3D village (.obj in meters). Open in Blender, FreeCAD, or MeshLab.');
   });
   $('open').onclick=()=>$('file').click();
-  $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>250000)throw Error('Village project files must be under 250 KB.');const next=validateProject(JSON.parse(await f.text()),asset);commit(next,{fit:true});selected=null;renderSelection();notice('Village project opened.');}catch(e){notice(e.message+' Your current layout is retained.',true);}finally{$('file').value='';}};
+  $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>16000000)throw Error('Village project files must be under 16 MB.');const raw=JSON.parse(await f.text());
+    const next=validateProject(raw?.schema==='iconic.builder/1'?raw.village:raw,asset);commit(next,{fit:true});selected=null;renderSelection();notice('Village project opened.');}catch(e){notice(e.message+' Your current layout is retained.',true);}finally{$('file').value='';}};
   $('chat-form').onsubmit=e=>{e.preventDefault();const text=$('question').value.trim();if(!text)return;$('question').value='';ask(text);};
   document.querySelectorAll('[data-question]').forEach(b=>b.onclick=()=>ask(b.dataset.question));
   $('plan').addEventListener('pointerdown',e=>{
     if(e.button!==0)return;
     const start=point(e);
     if(pathMode){
-      const pt={x:Math.round(start.x*2)/2,y:Math.round((p.site.depth-start.y)*2)/2};
+      const pt=routePoint(start);
       if(!pathStart){pathStart=pt;renderPlan();}
       else{
         const s=pathStart; pathStart=null;
@@ -400,6 +533,23 @@ function wire(){
     $('plan').setPointerCapture(e.pointerId);$('plan').focus();e.preventDefault();
   });
   $('plan').addEventListener('pointermove',e=>{
+    if(pathStart){
+      const tip=routePoint(point(e));
+      let ghost=$('route-preview');
+      if(!ghost){
+        ghost=document.createElementNS('http://www.w3.org/2000/svg','line');
+        ghost.id='route-preview';
+        ghost.setAttribute('stroke',PATH_TYPES[pathMode].color);
+        ghost.setAttribute('stroke-width','1');
+        ghost.setAttribute('stroke-dasharray','1 1');
+        ghost.setAttribute('pointer-events','none');
+        ghost.setAttribute('x1',pathStart.x);
+        ghost.setAttribute('y1',p.site.depth-pathStart.y);
+        $('plan').querySelector('svg').append(ghost);
+      }
+      ghost.setAttribute('x2',tip.x);
+      ghost.setAttribute('y2',p.site.depth-tip.y);
+    }
     if(!drag||drag.pointer!==e.pointerId)return;
     const pt=point(e);
     if(drag.id){const dx=pt.x-drag.start.x,dy=pt.y-drag.start.y;drag.delta=[dx,dy];const sel=drag.kind==='feature'?`[data-feature="${drag.id}"]`:`[data-cabin="${drag.id}"]`;$('plan').querySelector(sel)?.setAttribute('transform',`translate(${dx} ${dy})`);}
@@ -468,18 +618,21 @@ async function boot(){
       try{
         const rawHome=await decodeVillageShare(token);
         const home=parseIconicCadHome(rawHome,p.customHomes||[]);
-        if(!Array.isArray(p.customHomes))p.customHomes=[];
-        p.customHomes.push(home);
-        if(!Array.isArray(p.features))p.features=[];
-        const feat=placeFeature(p,`custom:${home.id}`,asset);
-        p.features.push(feat);
+        const next=copy();
+        next.customHomes??=[];
+        next.features??=[];
+        next.customHomes.push(home);
+        const feat=placeFeature(next,`custom:${home.id}`,asset);
+        next.features.push(feat);
+        p=validateProject(next,asset);
         selected=feat.id;
         persist();
+        if(rawHome.missionComplete===true)recordSkill('cad',{name:home.name,walls:home.walls.length});
         importedHomeNotice=`Imported your Iconic CAD home "${home.name}" (${home.w}×${home.d} ft) and placed it on the campus!`;
       }catch(err){
         restoreError=`Could not import Iconic CAD home from handoff link (${err.message}).`;
       }
-      history.replaceState(null,'',location.pathname+location.search);
+      window.history.replaceState(null,'',location.pathname+location.search);
     }else if(location.hash&&location.hash.startsWith('#share=')){
       const token=location.hash.slice(7);
       try{
@@ -490,11 +643,11 @@ async function boot(){
         }else{
           restoreLocal();
         }
-        history.replaceState(null,'',location.pathname+location.search);
+        window.history.replaceState(null,'',location.pathname+location.search);
       }catch(err){
         restoreLocal();
         restoreError=`Shared village link could not be decoded (${err.message}). Kept your local layout.`;
-        history.replaceState(null,'',location.pathname+location.search);
+        window.history.replaceState(null,'',location.pathname+location.search);
       }
     }else{
       restoreLocal();

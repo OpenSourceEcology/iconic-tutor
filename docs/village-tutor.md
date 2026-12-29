@@ -24,8 +24,8 @@ lesson guide, not unrestricted AI conversation or live wiki retrieval.
    rotate in 90-degree increments, or use arrow keys / R with the plan focused.
 3. Call up a palette using the selector, search, or tutor requests such as
    “show water icons”, “show energy icons”, “show landscape icons”, “show all icons”.
-   The 31 VCS assembly-sheet icons and 301 ICHL registry icons are visible and
-   actually disabled. Choose the VCS or ICHL collection, or use site, framing,
+   The 31 VCS assembly-sheet icons and 301 ICHL registry icons include
+   placeable modules and grey reference images. Choose the VCS or ICHL collection, or use site, framing,
    envelope, plumbing, electrical, HVAC, interiors, tools and landscape filters.
    Search accepts labels, wiki target names and stable IDs such as `ICHL-301`.
 4. Describe sheltered routes, stairs to upper entries and shared facilities.
@@ -92,9 +92,78 @@ is bundled with Iconic Tutor; the separate upstream vcs-library is not modified.
 
 Plan footprints use the complete axis-aligned envelope after the supported
 quarter-turn rotations. Clearance is a user planning preference, not code or
-engineering approval. No terrain, utility networks, access routes, structural
-connections or stairs are generated. Shared facilities remain references/notes.
-There is no building-cost or occupancy approval claim.
+engineering approval. Terrain, structural connections and stairs remain outside
+the model. The estimates below are classroom experiments.
+
+### Connect a campus
+
+Choose **Draw walkway**, click inside a kitchen, then click inside a dwelling.
+Use **Draw water** from a cistern or **Draw power** from a PV array. Press Escape
+to stop. An endpoint within half a foot of a matching line connects a branch.
+The preview snaps to nearby lines of the same type within five screen pixels or three feet, whichever is smaller. Crossings without an endpoint stay separate. Moving a building leaves its lines
+in place. Check **Campus systems balance** for the new coverage or ask the tutor
+about connections. The shared infrastructure mission needs a cistern and at
+least one actual kitchen-to-home walkway.
+
+### Test a scenario
+
+Add homes, a PV array, battery, cistern and growing modules. Expand **Test a
+scenario** and try winter or drought. Presets update only the indicated conditions,
+so you can combine a drought with a failed array. Reset restores all defaults.
+Change population and daily usage to compare the first day of shortages.
+
+The model divides residents equally across homes, allowing fractional occupancy.
+Each connected group shares electricity or water separately. Isolated homes
+still consume resources. A surplus in another group cannot meet their demand.
+A building joins lines of the same type ending within half a foot of its
+footprint. Connect batteries to power lines and cisterns to water lines.
+**Home coverage and construction sequence** shows each home's first shortage
+day. **Locate** selects a home in the first group to run short.
+
+Each unshaded, working PV array contributes 3.2 kW at 80% yield. The simple
+cabin shadow band excludes shaded arrays. Outages remove the first connected
+unshaded arrays in placement order. Connected batteries store 13.5 kWh each.
+Each cistern holds 2,500 gallons. Connected dwelling footprints collect 80%
+of rainfall, using 0.623 gal per square foot per inch of rain. Produce stays
+available across the whole village, with a uniform annual yield applied to
+growing module footprints. All three metrics use steady daily averages.
+The exercise omits hourly peaks, night demand, pipe and wire sizing, equipment
+ratings, water quality, seasonal crop changes and changes in weather.
+
+Default costs use flat unit prices per dwelling and other module, excluding land and
+paths. Imported homes can supply their own estimates as described below. Operating cash flow uses daily sales less expenses. The labor sequence
+assumes one crew working eight hours per day on dwellings, then equipment,
+then routes. Each stage rounds up to whole days. Route hours depend on total
+drawn length. Adjust labor assumptions to compare crews. Scenario inputs
+persist in the project and support Undo.
+
+### Winter challenge
+
+Choose **Winter challenge · 24 people** to load a repair exercise. Undo
+restores the previous layout immediately after loading. Repair the missing
+connections so 12 cabins have electricity and water for 90 days despite a
+PV failure. Follow the next step below the plan. Click the indicated home
+or equipment and then the matching horizontal line. Press Escape to stop
+drawing. The tutor can also answer “How do I fix winter?”
+
+Scoring fixes the daily use per person at 2.5 kWh and 8 gallons with two peak
+sun hours, two inches of rain per 30 days, full starting storage and one PV
+array offline. Changing sandbox assumptions lets you try alternate conditions
+while the challenge keeps its original benchmark. Select **Keep layout and end
+challenge** to resume standard campus goals. The score covers utility balances
+and layout flags only. It makes no claim about winter habitability.
+
+### Exchange house designs
+
+Open **Place in Village** in Iconic CAD or import a CAD layout JSON. Select
+the placed home to reopen it in CAD or download its original design. Village
+stores that source in project files and share links. A return trip places a new
+copy. The plan shows ground-level wall outlines. The 3D scene and OBJ export
+represent wall openings, levels and a conceptual roof over the bounding box.
+Furniture and fabrication details remain in the original document.
+
+Run `node scripts/verify_village_scenarios.mjs` against a local Studio to test
+handoff, source recovery, mission credit, mobile layout, scenario persistence and a full winter playthrough.
 
 `npm test` includes village layout, transform, overlap and import-validation tests.
 `npm run test:village` runs the real browser journey, including both views,
@@ -111,3 +180,7 @@ HTTP address to reproduce the remote browser environment.
 credits, mobile navigation, release-versioned viewer imports and graceful 3D
 rendering with an older cached viewer. GitHub Pages CI runs all three village
 browser suites against its static artifact before deployment.
+
+## Imported home estimates
+
+In CAD, choose **Build budget → Whole build**, review the assumptions and select **Save rates in project** before **Place in Village**. The imported home carries a USD estimate and person-hours for each placement. Village uses scenario defaults when the home has no whole-build estimate. Changing CAD rates later requires another import. Saved rates travel with the source in exported projects.

@@ -71,6 +71,19 @@ export const PATH_TYPES = {
 };
 
 // Parse an Iconic CAD v2 layout JSON into a placeable custom home definition.
+// Older SEH exports have the nominal rough opening embedded in their module ID.
+function cadOpening(w,run,h,horiz) {
+  let a=w.aperture;
+  if(!a) {
+    const m=/^(window|door|door_out|idoor|double_door|sliding|garage)_\d+x\d+_2x[46]_(\d+)x(\d+)$/.exec(w.module);
+    if(!m) return null;
+    a={type:m[1],ro_w_in:Number(m[2]),ro_h_in:Number(m[3]),sill_in:m[1]==="window"?24:0};
+  }
+  const width=a.ro_w_in*25.4, height=a.ro_h_in*25.4, sill=(a.sill_in??0)*25.4;
+  if(!(width>0 && width<run-1 && height>0 && sill>=0 && sill+height<h-1)) return null;
+  return {kind:a.type==="window"?"window":"door",horizontal:horiz,width,height,sill};
+}
+
 export function parseIconicCadHome(raw, existing = []) {
   if (!raw || typeof raw !== "object") throw Error("Expected an Iconic CAD JSON object.");
   const list = Array.isArray(raw.entities) ? raw.entities : (Array.isArray(raw.modules) ? raw.modules : []);
@@ -91,17 +104,18 @@ export function parseIconicCadHome(raw, existing = []) {
 
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity, maxZ = 0;
   const boxes = walls.map(w => {
-    const dir = w.direction || "north";
+    const dir = w.direction || w.dir || "north";
     const horiz = dir === "north" || dir === "south";
     const run = (typeof w.width_mm === "number" && Number.isFinite(w.width_mm) && w.width_mm >= 10 && w.width_mm <= 30000) ? w.width_mm : 1219.2;
     const dep = (typeof w.depth_mm === "number" && Number.isFinite(w.depth_mm) && w.depth_mm >= 10 && w.depth_mm <= 5000) ? w.depth_mm : (w.kind === "iwall" ? 88.9 : 150.8125);
     const bw = horiz ? run : dep, bd = horiz ? dep : run;
     const z0 = levelZ.has(w.level) ? levelZ.get(w.level) : (w.level === "L2" ? 2438.4 : 0);
     const h = (typeof w.height_mm === "number" && Number.isFinite(w.height_mm) && w.height_mm >= 300 && w.height_mm <= 10000) ? w.height_mm : 2438.4;
+    const opening=cadOpening(w,run,h,horiz);
     minX = Math.min(minX, w.x_mm); minY = Math.min(minY, w.y_mm);
     maxX = Math.max(maxX, w.x_mm + bw); maxY = Math.max(maxY, w.y_mm + bd);
     maxZ = Math.max(maxZ, z0 + h);
-    return { x0: w.x_mm, y0: w.y_mm, z0, x1: w.x_mm + bw, y1: w.y_mm + bd, z1: z0 + h, interior: w.kind === "iwall" };
+    return { x0: w.x_mm, y0: w.y_mm, z0, x1: w.x_mm + bw, y1: w.y_mm + bd, z1: z0 + h, interior: w.kind === "iwall", opening };
   });
 
   const rawW = maxX - minX, rawD = maxY - minY;
@@ -113,13 +127,18 @@ export function parseIconicCadHome(raw, existing = []) {
   const norm = boxes.map(b => ({
     x0: Math.round(b.x0 - minX + padX), y0: Math.round(maxY - b.y1 + padY), z0: Math.round(b.z0),
     x1: Math.round(b.x1 - minX + padX), y1: Math.round(maxY - b.y0 + padY), z1: Math.round(b.z1),
-    interior: !!b.interior,
+    interior: !!b.interior, ...(b.opening ? {opening:b.opening} : {}),
   }));
 
   let n = 1;
   while (existing.some(h => h.id === `home-${n}`)) n++;
   const name = String(raw.project?.name || `Iconic Home ${n}`).trim().slice(0, 60) || `Iconic Home ${n}`;
-  return { id: `home-${n}`, name, short: name.slice(0, 10), w: wFt, d: dFt, h: hFt, walls: norm };
+  if (rawW>200*FT || rawD>200*FT || maxZ>80*FT) throw Error("Home exceeds 200 × 200 × 80 ft.");
+  const r=raw.project?.roof;
+  const roof=r && ["gable","shed","flat"].includes(r.style) && Number.isFinite(r.pitch) && r.pitch>=0 && r.pitch<=24
+    ? {style:r.style,pitch:r.pitch} : undefined;
+  return { id: `home-${n}`, name, short: name.slice(0, 10), w: wFt, d: dFt, h: hFt, walls: norm,
+    ...(roof ? {roof}:{}), source:structuredClone(raw) };
 }
 
 export function moduleSpec(type, customHomes = []) {
@@ -158,6 +177,8 @@ export function validateProject(p, asset) {
         !Array.isArray(h.walls) || !h.walls.length || h.walls.length > 400) {
       throw Error("Invalid imported Iconic CAD home definition.");
     }
+    if (h.roof && (!["gable","shed","flat"].includes(h.roof.style) || !bounded(h.roof.pitch,0,24))) throw Error("Invalid home roof.");
+    if (h.source !== undefined && (!h.source || typeof h.source!=="object" || Array.isArray(h.source))) throw Error("Invalid CAD source.");
     homeIds.add(h.id);
     for (const wl of h.walls) {
       if (!wl || typeof wl !== "object" ||
@@ -166,6 +187,12 @@ export function validateProject(p, asset) {
           !bounded(wl.z0, 0, 50000) || !bounded(wl.z1, 0, 50000) || wl.z1 <= wl.z0 ||
           typeof wl.interior !== "boolean") {
         throw Error("Invalid wall geometry inside imported Iconic CAD home.");
+      }
+      const a=wl.opening;
+      if (a && (!["window","door"].includes(a.kind) || typeof a.horizontal!=="boolean" ||
+          !bounded(a.width,.1,(a.horizontal?wl.x1-wl.x0:wl.y1-wl.y0)-.01) ||
+          !bounded(a.sill,0,wl.z1-wl.z0) || !bounded(a.height,.1,wl.z1-wl.z0-a.sill-.01))) {
+        throw Error("Invalid opening inside imported Iconic CAD home.");
       }
     }
   }
@@ -187,6 +214,14 @@ export function validateProject(p, asset) {
     ids.add(seg.id);
   }
   if (!Array.isArray(p.conversation) || p.conversation.length > 30 || p.conversation.some(m=>!m || !["user","assistant"].includes(m.role) || typeof m.content !== "string" || m.content.length > 6000)) throw Error("Invalid tutor conversation.");
+  if (p.scenario !== undefined) {
+    if (!p.scenario || typeof p.scenario !== "object" || Array.isArray(p.scenario)) throw Error("Invalid campus scenario.");
+    for (const [key,value] of Object.entries(p.scenario)) {
+      if (!Object.hasOwn(SCENARIO_FIELDS,key)) throw Error("Unknown scenario setting.");
+      const [label,,min,max,step] = SCENARIO_FIELDS[key];
+      if (!bounded(value,min,max) || (step===1 && !Number.isInteger(value))) throw Error(label+" must be between "+min+" and "+max+".");
+    }
+  }
   const out = structuredClone(p);
   if (p.features != null) out.features = structuredClone(features);
   if (p.customHomes != null) out.customHomes = structuredClone(customHomes);
@@ -378,16 +413,54 @@ function featureAsset(type, customHomes = []) {
     let topZ = 0;
     spec.customHome.walls.forEach((wl, idx) => {
       topZ = Math.max(topZ, wl.z1);
-      parts.push({
-        id: `wood_wall_${idx}`,
-        color: wl.interior ? "#e5dccb" : "#d4a97a",
-        mesh: boxMesh(wl.x0, wl.y0, wl.z0, wl.x1, wl.y1, wl.z1),
-      });
+      const color=wl.interior ? "#e5dccb" : "#d4a97a";
+      const {x0,y0,z0,x1,y1,z1,opening:a}=wl;
+      if (!a) {
+        parts.push({id:`wood_wall_${idx}`, color, mesh:boxMesh(x0,y0,z0,x1,y1,z1)});
+        return;
+      }
+      const start=a.horizontal?x0:y0, end=a.horizontal?x1:y1;
+      const left=(start+end-a.width)/2, right=left+a.width;
+      const bottom=z0+a.sill, top=bottom+a.height;
+      function insert(id,lo,hi,base,cap,paint=color,inset=0) {
+        const mesh=a.horizontal ? boxMesh(lo,y0+inset,base,hi,y1-inset,cap)
+          : boxMesh(x0+inset,lo,base,x1-inset,hi,cap);
+        parts.push({id:`${id}_${idx}`,color:paint,mesh});
+      }
+      insert("wall_left",start,left,z0,z1);
+      insert("wall_right",right,end,z0,z1);
+      insert("header",left,right,top,z1);
+      if(a.sill) insert("sill",left,right,z0,bottom);
+      const glass=a.kind==="window";
+      insert(glass?"window_glass":"door",left,right,bottom,top,glass?"#83b9d9":"#855438",
+        (a.horizontal?y1-y0:x1-x0)*(glass ? .44 : .31));
     });
     parts.push({ id: "slab", color: "#9da4ab", mesh: boxMesh(-150, -150, -120, w + 150, d + 150, 0) });
     const ovh = 380;
-    const roofBase = topZ > 0 ? topZ : h;
-    parts.push({ id: "roof_cap", color: "#4d5c6e", mesh: tiltedPanelMesh(w + ovh * 2, d + ovh * 2, roofBase, roofBase + Math.min(1100, d * 0.16), 140) });
+    const roof=spec.customHome.roof;
+    const pitch=roof ? (roof.style==="flat"?0:roof.pitch/12) : 3/12;
+    function panel(name,y0,y1,low,high) {
+      const mesh=tiltedPanelMesh(w+2*ovh,y1-y0,low,high,140);
+      mesh.vertices=mesh.vertices.map((v,i)=>v+[-ovh,y0,0][i%3]);
+      parts.push({id:name,color:"#4d5c6e",mesh});
+    }
+    // Close the triangular roof ends with a solid attic over the wall envelope.
+    function attic(y0,y1,low,high) {
+      if(!pitch) return;
+      const mesh=boxMesh(0,y0,topZ,w,y1,topZ);
+      for(const i of [14,17,20,23]) mesh.vertices[i]=i<20 ? low : high;
+      parts.push({id:`attic_${y0}`,color:"#d4a97a",mesh});
+    }
+    if(roof?.style==="gable") {
+      const ridge=topZ+d*pitch/2;
+      attic(0,d/2,topZ,ridge);
+      attic(d/2,d,ridge,topZ);
+      panel("roof_south",-ovh,d/2,topZ-ovh*pitch,ridge);
+      panel("roof_north",d/2,d+ovh,ridge,topZ-ovh*pitch);
+    } else {
+      attic(0,d,topZ,topZ+d*pitch);
+      panel("roof_cap",-ovh,d+ovh,topZ-ovh*pitch,topZ+(d+ovh)*pitch);
+    }
   } else if (spec.shape === "tree") {
     const rTrunk = Math.min(w, d) * 0.085;
     parts.push({ id: "trunk_base", color: "#5c3f28", mesh: prismMesh(w/2, d/2, rTrunk * 1.45, rTrunk * 1.45, 0, h * 0.12, 8) });
@@ -547,8 +620,8 @@ export function villageSystems(p) {
   const customHomesPlaced = feats.filter(f => typeof f.type === "string" && f.type.startsWith("custom:")).length;
   const cabins = p.instances.length;
   const dwellings = cabins + customHomesPlaced;
-  const pvCount = count("pv");
-  const powerWallCount = count("power_wall");
+  const pvCount = count("pv") + count("ichl_pv_array");
+  const powerWallCount = count("power_wall") + count("ichl_inv_battery");
   const cisternCount = count("water_storage");
   const purificationCount = count("water_purification");
   const biodigesterCount = count("biodigester");
@@ -621,6 +694,34 @@ export function tutorAnswer(text,p,asset) {
     palette=/ichl|301|registry/.test(q)?"ichl":/\bvcs\b|assembly icons/.test(q)?"vcs":/\b(all|every|village)\b|construction set/.test(q)?"all":/water|waste|bath|septic|plumb/.test(q)?"water":/energy|solar|power|electri/.test(q)?"energy":/hvac|heat|ventilat|cooling/.test(q)?"climate":/site|foundation|grading/.test(q)?"site":/framing|structur|truss/.test(q)?"framing":/roof|envelope|insulat|window/.test(q)?"envelope":/interior|finish|cabinet/.test(q)?"interiors":/tool|jig|workflow|process/.test(q)?"tools":/landscap|garden|grow|tree/.test(q)?"landscape":/hous|build|cabin|kitchen|hallway/.test(q)?"housing":null;
   }
   if (palette) return {palette,reply:`Here is ${SETS[palette].toLowerCase()}. Click any colored icon in the palette to place it on the site plan alongside your two-story cabins. Grey icons are wiki references awaiting models. Your ${report.count} cabin placements are retained.`};
+  if (/connect|network|utility line/.test(q)) {
+    const net=campusNetworks(p,asset);
+    const targets=[["walkway","kitchen"],["water","cistern"],["power","PV array"]];
+    const kind=targets.find(([k])=>q.includes(k)) || targets.find(([k])=>net[k].length<net.homes);
+    if(!net.homes) return {reply:"Place a cabin or imported house first, then connect it to shared resources."};
+    if(!kind) return {reply:"Every home has a walkway to a kitchen, water line to a cistern and power line to an array. Now compare supply with demand under Test a scenario."};
+    const [key,source]=kind;
+    const first=p.instances.findIndex(i=>!net[key].includes(i.id));
+    const home=first>=0 ? `cabin ${first+1}` : "an unconnected imported home";
+    const tip=net[key].length<net.homes ? `Choose Draw ${key}. Click inside a ${source}, then inside ${home}. To extend a route, branch from a matching line.` : "All homes are linked for this service.";
+    return {reply:`${net[key].length} of ${net.homes} homes have a ${key} connection. ${tip}`};
+  }
+  if (/scenario|shortage|drought|winter|outage/.test(q)) {
+    const m=simulateCampus(p,asset);
+    const a={...SCENARIO_DEFAULTS,...p.scenario};
+    if(p.challenge==="winter" && /winter/.test(q)){
+      const next=winterGoals(p,asset).find(g=>!g.done);
+      return {reply:next ? next.label+". "+next.hint : "Both utilities cover all 24 residents through day 90."};
+    }
+    const constraints=[
+      [m.energy,"energy",m.network.power.length<m.homes?"link each home to a PV array with Draw power":"connect another unshaded array to the affected network"],
+      [m.water,"water",m.network.water.length<m.homes?"link each home to a cistern with Draw water":"connect another cistern to the affected network"],
+      [m.produce,"produce","try a growing module"]
+    ];
+    const first=constraints.filter(([r])=>r.firstShortDay).sort(([a],[b])=>a.firstShortDay-b.firstShortDay)[0];
+    const tip=first ? `The first projected shortage is ${first[1]} on day ${first[0].firstShortDay}. As an experiment, ${first[2]} and see how the result changes.` : "Daily balances cover demand. Try taking an array offline.";
+    return {reply:`Your current scenario checks each local utility network for ${a.people} people over ${a.days} days. ${tip} Open Test a scenario for assumptions.`};
+  }
   if (/check|review|overlap|clearance/.test(q)) return {reply:`You have ${report.count}/12 cabins, ${report.outside.length} outside the site, ${report.overlaps.length} overlapping pairs and ${report.close.length} pairs below your ${p.gap} ft planning clearance. ${report.outside.length||report.overlaps.length||report.close.length?"Select and move the flagged cabins, or adjust the site and arrangement.":"Next, check the front/porch markers and describe sheltered routes to shared bathrooms and kitchens."}`};
   if (/dimension|size|spec|stor|height/.test(q)) return {reply:`Each icon uses the supplied two-story 13×13 cabin CAD, including the porch and roof: ${(asset.bounds[3]/FT).toFixed(2)} × ${(asset.bounds[4]/FT).toFixed(2)} ft overall, ${(asset.bounds[5]/FT).toFixed(2)} ft high. The wiki describes nominal 12×12 modules; this specific model has a larger envelope. The cabin geometry is fixed in this lesson; positions, orientations and site dimensions are editable.`};
   if (/bath|kitchen|access|path|stair|shelter/.test(q)) return {reply:"The requirements call for weather-sheltered access to bathrooms and kitchens, with daylight in hallways. You can place Kitchen, Production Kitchen, Bath / Shower, and Hallway modules directly from the palette to test shared-space layouts, and capture sheltered routes and stair notes in Shared-space plan."};
@@ -654,6 +755,193 @@ export function pvShadedByCabins(p, asset) {
   return shaded;
 }
 
+// Edges connect at endpoints or T-junctions. A simple crossing isn't a junction.
+// Tolerances are in plan feet, allowing a half-grid-step placement error.
+export function campusNetworks(p, asset) {
+  const homes = [
+    ...p.instances.map(i => ({id:i.id, box:envelope(i, asset)})),
+    ...(p.features || []).filter(f => f.type.startsWith("custom:"))
+      .map(f => ({id:f.id, box:featureEnvelope(f, p.customHomes)})),
+  ];
+  const sources = {walkway:["production_kitchen","kitchen"], power:["pv","ichl_pv_array"], water:["water_storage"]};
+  const ends = s => [[s.x1,s.y1],[s.x2,s.y2]];
+  const touches = (s,b) => ends(s).some(([x,y]) =>
+    x >= b.x-.5 && x <= b.x+b.w+.5 && y >= b.y-.5 && y <= b.y+b.d+.5);
+  function meets(a,b) {
+    const dx=b.x2-b.x1, dy=b.y2-b.y1;
+    return ends(a).some(([x,y]) => {
+      const t=Math.max(0,Math.min(1,((x-b.x1)*dx+(y-b.y1)*dy)/(dx*dx+dy*dy)));
+      return Math.hypot(x-b.x1-t*dx,y-b.y1-t*dy)<=.5;
+    });
+  }
+  const result = {homes:homes.length,groups:{}};
+  for(const [kind,types] of Object.entries(sources)) {
+    const equipment=(p.features||[]).filter(f=>types.includes(f.type) ||
+      (kind==="power" && ["power_wall","ichl_inv_battery"].includes(f.type)));
+    const sites=[...homes,...equipment.map(f=>({id:f.id,box:featureEnvelope(f),type:f.type}))];
+    const lines=(p.paths||[]).filter(s=>s.kind===kind && Math.hypot(s.x1-s.x2,s.y1-s.y2)>=.5 &&
+      ends(s).every(([x,y])=>x>=0 && y>=0 && x<=p.site.width && y<=p.site.depth));
+    // A building is one junction, even when its lines terminate on opposite walls.
+    const parent=new Map([...sites,...lines].map(node=>[node,node]));
+    function root(n) {
+      while(parent.get(n)!==n) n=parent.get(n);
+      return n;
+    }
+    lines.forEach((line,i)=>{
+      for(const site of sites) if(touches(line,site.box)) parent.set(root(site),root(line));
+      for(let j=0;j<i;j++) if(meets(line,lines[j])||meets(lines[j],line)) parent.set(root(lines[j]),root(line));
+    });
+    const groups=new Map();
+    for(const site of sites){
+      const key=root(site);
+      if(!groups.has(key)) groups.set(key,{homes:[],sources:[],storage:[]});
+      const group=groups.get(key);
+      if(!site.type) group.homes.push(site);
+      else if(types.includes(site.type)) group.sources.push(site.id);
+      else group.storage.push(site.id);
+    }
+    result.groups[kind]=[...groups.values()].filter(g=>g.homes.length);
+    result[kind]=result.groups[kind].filter(g=>g.sources.length).flatMap(g=>g.homes.map(h=>h.id));
+  }
+  return result;
+}
+
+// Each field is [label, initial value, minimum, maximum, input step].
+// All prices, yields and usage rates are illustrative classroom assumptions.
+export const SCENARIO_FIELDS = {
+  people:["Residents",24,1,500,1],
+  days:["Days",30,1,365,1],
+  sun:["Peak sun hours/day",4,0,24,.1],
+  demand:["kWh/person/day",3,0,100,.1],
+  rain:["Rain, inches/30 days",3,0,100,.1],
+  water:["Gallons/person/day",15,0,500,.1],
+  reserve:["Starting fill, %",100,0,100,1],
+  offline:["PV arrays offline",0,0,60,1],
+  yield:["Produce, lb/ft²/year",1,0,50,.1],
+  food:["Produce, lb/person/day",.5,0,10,.1],
+  buildCost:["$/dwelling",35000,0,10000000,1],
+  moduleCost:["$/other module",1000,0,1000000,1],
+  hours:["Labor hours/dwelling",240,0,100000,1],
+  installHours:["Labor hours/module",8,0,10000,.1],
+  routeHours:["Labor hours/ft of route",.1,0,100,.1],
+  crew:["Builders",4,1,500,1],
+  expenses:["Operating $/day",100,0,1000000,1],
+  income:["Sales $/day",50,0,1000000,1],
+};
+export const SCENARIO_DEFAULTS = Object.fromEntries(Object.entries(SCENARIO_FIELDS).map(([k,v])=>[k,v[1]]));
+export function simulateCampus(p,asset) {
+  const a={...SCENARIO_DEFAULTS,...p.scenario};
+  const s=villageSystems(p), homes=s.cabins+s.customHomesPlaced;
+  const network=campusNetworks(p,asset);
+  const shadow=new Set(pvShadedByCabins(p,asset).map(i=>i.pvId));
+  const linkedPV=new Set(network.groups.power.flatMap(g=>g.sources));
+  const online=new Set((p.features||[]).filter(f=>linkedPV.has(f.id) && !shadow.has(f.id))
+    .slice(a.offline).map(f=>f.id));
+  const catchment=network.groups.water.filter(g=>g.sources.length).reduce((total,g)=>
+    total+g.homes.reduce((sum,h)=>sum+h.box.w*h.box.d,0),0);
+  function balance(supply, use, capacity) {
+    const initial=capacity*a.reserve/100;
+    const remaining=initial+(supply-use)*a.days;
+    return {supply,use,remaining:Math.min(capacity,Math.max(0,remaining)),shortage:Math.max(0,-remaining),
+      firstShortDay:remaining<0 ? Math.floor(initial/(use-supply))+1 : null};
+  }
+  // Independent service areas cannot offset each other's shortages.
+  function distribute(kind,demand){
+    const totals=balance(0,0,0);
+    totals.service=[];
+    const groups=network.groups[kind];
+    if(!groups.length) return {...balance(0,demand*a.people,0),service:[]};
+    for(const group of groups){
+      const people=a.people*group.homes.length/homes;
+      const area=group.homes.reduce((sum,h)=>sum+h.box.w*h.box.d,0);
+      const resource=kind==="power" ?
+        balance(group.sources.filter(id=>online.has(id)).length*3.2*a.sun*.8,people*demand,group.storage.length*13.5) :
+        balance(group.sources.length ? area*a.rain/30*.623*.8 : 0,people*demand,group.sources.length*2500);
+      for(const k of ["supply","use","remaining","shortage"]) totals[k]+=resource[k];
+      if(resource.firstShortDay && (!totals.firstShortDay||resource.firstShortDay<totals.firstShortDay))
+        totals.firstShortDay=resource.firstShortDay;
+      totals.service.push({...resource,ids:group.homes.map(h=>h.id)});
+    }
+    return totals;
+  }
+  const garden=(p.features||[]).filter(f=>["grow_box","grow_column","living_wall"].includes(f.type))
+    .reduce((sum,f)=>sum+VILLAGE_MODULES[f.type].w*VILLAGE_MODULES[f.type].d,0);
+  // Repeated instances each use the saved CAD allowance. A home without
+  // both numbers falls back to the scenario rate for both time and money.
+  const estimates = (p.features||[]).filter(f=>f.type.startsWith('custom:'))
+    .map(f=>moduleSpec(f.type,p.customHomes)?.customHome?.source?.buildEstimate)
+    .filter(e=>e && Number.isFinite(e.usd) && e.usd>=0 && e.usd<=1e10 &&
+      Number.isFinite(e.personHours) && e.personHours>=0 && e.personHours<=1e8);
+  const standard = homes-estimates.length;
+  const stages=[
+    ["Dwellings",standard*a.hours + estimates.reduce((n,e)=>n+e.personHours,0)],
+    ["Equipment",((p.features||[]).length-s.customHomesPlaced)*a.installHours],
+    ["Routes",(p.paths||[]).reduce((sum,r)=>sum+Math.hypot(r.x1-r.x2,r.y1-r.y2),0)*a.routeHours],
+  ].map(([name,hours])=>({name,hours,days:Math.ceil(hours/(a.crew*8))}));
+  return {homes,shaded:shadow.size,online:online.size,catchment,garden,stages,
+    energy:distribute("power",a.demand),
+    water:distribute("water",a.water),
+    produce:balance(garden*a.yield/365,a.people*a.food,0),
+    cadEstimates:estimates.length,
+    capital:standard*a.buildCost+estimates.reduce((n,e)=>n+e.usd,0)+((p.features||[]).length-s.customHomesPlaced)*a.moduleCost,
+    buildDays:stages.reduce((sum,t)=>sum+t.days,0),cashFlow:a.days*(a.income-a.expenses),
+    network};
+}
+
+const WINTER={people:24,days:90,sun:2,demand:2.5,rain:2,water:8,reserve:100,offline:1};
+
+function winterCampus(asset){
+  const p=freshProject(asset);
+  p.challenge="winter";
+  p.scenario={...WINTER};
+  p.name="Winter utility challenge";
+  p.site={width:240,depth:160};
+  const line=(kind,x1,y1,x2,y2)=>p.paths.push({id:'path-'+(p.paths.length+1),kind,x1,y1,x2,y2});
+  line("power",10,52,230,52);
+  line("water",10,62,230,62);
+  for(let i=0;i<12;i++){
+    const x=30+(i%6)*36,y=i<6?88:136;
+    p.instances.push({id:'cabin-'+(i+1),x,y,rotation:0});
+    if(i!==11) line("power",x-3,y,x-3,52);
+    if(i!==6) line("water",x+3,y,x+3,62);
+  }
+  for(let i=0;i<13;i++){
+    const x=12+i*18;
+    p.features.push({id:'feat-pv-'+i,type:"pv",x,y:14,rotation:0});
+    if(i!==12) line("power",x,14,x,52);
+  }
+  for(let i=0;i<4;i++){
+    const x=40+i*48;
+    p.features.push({id:'feat-tank-'+i,type:"water_storage",x,y:36,rotation:0});
+    if(i!==0) line("water",x,36,x,62);
+  }
+  p.features.push({id:"feat-battery",type:"power_wall",x:220,y:36,rotation:0});
+  line("power",220,36,220,52);
+  return validateProject(p,asset);
+}
+
+export function winterGoals(p,asset){
+  const model=simulateCampus({...p,scenario:WINTER},asset);
+  const report=review(p,asset);
+  const goals=[{id:"housing",label:"12 clear cabins for 24 people",
+    done:p.instances.length===12 && model.homes===12 && !report.outside.length && !report.overlaps.length &&
+      !report.close.length && !report.featureOutside?.length && !report.featureOverlaps?.length,
+    hint:"Restore 12 cabins with no other houses and clear all layout flags."}];
+  for(const [kind,resource,label] of [["power",model.energy,"PV"],["water",model.water,"cistern"]]){
+    const missing=p.instances.findIndex(i=>!model.network[kind].includes(i.id));
+    const linked=new Set(model.network.groups[kind].flatMap(g=>g.sources));
+    const types=kind==="power"?["pv","ichl_pv_array"]:["water_storage"];
+    const spare=(p.features||[]).find(f=>types.includes(f.type)&&!linked.has(f.id));
+    const target=missing>=0 ? "cabin "+(missing+1) : spare ? `the ${label} at ${spare.x} ft east, ${spare.y} ft north` : null;
+    const tip=target ? `Choose Draw ${kind}. Click inside ${target}, then click the horizontal ${kind} line. Press Esc.` :
+      `Check the group containing ${resource.service.find(g=>g.firstShortDay)?.ids[0]||"the first cabin"}. Add and connect another ${label} there.`;
+    goals.push({id:kind,label:`${kind==="power"?"Power":"Water"} · ${model.network[kind].length}/12 linked`+
+      (resource.firstShortDay ? `, short day ${resource.firstShortDay}`:" · 90 days covered"),
+      done:resource.firstShortDay===null&&model.network[kind].length===12,hint:tip});
+  }
+  return goals;
+}
+
 // Live auto-checking village mission checklist (ticks off automatically as the user acts)
 export function evaluateVillageMissions(p, asset) {
   const report = review(p, asset);
@@ -661,9 +949,9 @@ export function evaluateVillageMissions(p, asset) {
   const feats = p.features || [];
   const pvs = feats.filter(f => f.type === "pv" || f.type === "ichl_pv_array");
   const shadedPvs = pvShadedByCabins(p, asset);
-  const hasWater = feats.some(f => f.type === "water_storage" || f.type === "water_purification");
+  const hasWater = feats.some(f => f.type === "water_storage");
   const hasKitchen = feats.some(f => f.type === "kitchen" || f.type === "production_kitchen");
-  const hasPath = (p.paths || []).length > 0;
+  const hasPath = campusNetworks(p,asset).walkway.length > 0;
   const hasGreen = feats.some(f => ["tree_module", "grow_box", "grow_column", "living_wall"].includes(f.type));
   return [
     {
@@ -676,8 +964,8 @@ export function evaluateVillageMissions(p, asset) {
     {
       id: "clean_spacing",
       label: "Zero overlaps, clearance & setback violations",
-      done: report.count > 0 && report.overlaps.length === 0 && report.close.length === 0 && report.outside.length === 0,
-      hint: "Drag overlapping or too-close cabins apart until Layout checks are all green.",
+      done: report.count > 0 && report.overlaps.length === 0 && report.close.length === 0 && report.outside.length === 0 && !report.featureOutside?.length && !report.featureOverlaps?.length,
+      hint: "Check Layout flags. Move red modules inside the setback and separate overlapping buildings.",
       palette: "housing",
     },
     {
@@ -691,14 +979,14 @@ export function evaluateVillageMissions(p, asset) {
     },
     {
       id: "shared_infra",
-      label: "Add cistern, shared kitchen & campus path",
+      label: "Add a cistern and link a home to a kitchen",
       done: hasWater && hasKitchen && hasPath,
-      hint: !hasWater ? "Open Water palette and place a Cistern." : !hasKitchen ? "Open Housing palette and place a Kitchen or Production Kitchen." : "Click “Draw walkway” and drag between cabins and shared buildings.",
+      hint: !hasWater ? "Open Water palette and place a Cistern." : !hasKitchen ? "Open Housing palette and place a Kitchen or Production Kitchen." : "Click “Draw walkway”, then click inside a home and inside a kitchen. Press Esc to finish.",
       palette: !hasWater ? "water" : "housing",
     },
     {
       id: "living_campus",
-      label: "Add trees or greenhouse & inspect in 3D",
+      label: "Pair a tree or growing module with water storage",
       done: hasGreen && sys.waterGal >= 2500,
       hint: "Open Landscape palette and place a Tree Module or Grow Box greenhouse, then click “3D village” to inspect!",
       palette: "landscape",
@@ -708,6 +996,7 @@ export function evaluateVillageMissions(p, asset) {
 
 // "Fix the Flawed Design" pre-loaded village challenges
 export function buildVillageFlawChallenge(id, asset) {
+  if(id==="winter")return winterCampus(asset);
   const seed = freshProject(asset);
   seed.site = { width: 150, depth: 130 };
   seed.gap = 8;

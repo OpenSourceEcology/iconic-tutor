@@ -1,4 +1,6 @@
 // The Academy bench: describe a part, check its shape, draw it, use it in a wall, print the house set.
+import {inspectModel} from './reverse.js';
+import {recordSkill,logAttempt} from './skills.js';
 import {validatePart, resolvePart, stations, sizes, extent, partMesh, freecadMacro} from './part-model.js';
 import {VIEWS, viewGeometry, newDrawing, checkDrawing, rebuildFromDrawing, compareParts, sheetSVG} from './part-drawing.js';
 import {describePart, answerQuestion, finishPart} from './part-describe.js';
@@ -147,6 +149,9 @@ function shapeStep(panel, canvas) {
   panel.append(el('h2', {textContent: 'Does it match the real part?'}), el('p', {textContent: part.use || 'Compare the solid with the part in your hand, a photo or a drawing.'}));
   const source = safeLink(part.source?.url);
   if (source) panel.append(el('p', {className: 'quiet'}, 'Source: ', el('a', {href: source, textContent: part.source.label || source})));
+  if (STARTERS.some(([id]) => id === state.starter)) {
+    panel.append(button('Reverse engineer this part', () => reverseExercise(panel, canvas)));
+  }
   const table = el('tbody');
   const list = rows => table.replaceChildren(...rows.map(([name, value]) => el('tr', {}, el('th', {scope: 'row', textContent: name}), el('td', {textContent: show(value, units)}))),
     ...sizes(resolvePart(state.part)).filter(row => row.kind === 'angle').map(row => el('tr', {}, el('th', {scope: 'row', textContent: row.name}), el('td', {textContent: `${Math.round(row.value * 100) / 100}°`}))));
@@ -175,6 +180,45 @@ function shapeStep(panel, canvas) {
     el('div', {className: 'row'}, button('It matches. Draw it', () => { state.done.shape = true; go('draw'); }, true), button('Download for FreeCAD', () => download(`${state.part.id}.py`, freecadMacro(state.part), 'text/x-python'))),
     el('p', {className: 'quiet', textContent: 'To open it in FreeCAD, choose Macro, then Macros, and run the downloaded file.'}));
   solid(canvas);
+}
+
+function reverseExercise(panel, canvas) {
+  const part = state.part, lesson = inspectModel(part,state.starter);
+  if (!lesson) return;
+  let attempts = 0;
+  const fields = lesson.fields.map(key => el('input', {id:'rebuild-' + key, inputMode:'decimal'}));
+  const reason = el('select', {id:'rebuild-reason'}, new Option('Choose an explanation',''),
+    ...lesson.choices.map((text,index) => new Option(text,String(index))));
+  const feedback = el('p',{attrs:{role:'status'}});
+  const preview = el('figure');
+  canvas.append(preview);
+  panel.replaceChildren(el('h2',{textContent:'Reverse engineer the model'}),
+    el('p',{textContent:'Inspect the reference and reconstruct its controlling dimensions. Your saved part stays unchanged.'}),
+    el('table',{className:'facts'},el('tbody',{},...lesson.measurements.map(([name,value,unit]) => el('tr',{},
+      el('th',{textContent:name}),el('td',{textContent:value + (unit || ' ' + part.units)}))))),
+    ...fields.map((field,index) => {
+      const key = lesson.fields[index];
+      return el('div',{className:'row'},el('label',{htmlFor:field.id,textContent:part.parameters[key].label + ' (' + (key === 'angle' ? 'degrees' : part.units) + ')'}),field);
+    }),
+    el('label',{htmlFor:reason.id,textContent:lesson.question}),reason,feedback,
+    el('div',{className:'row'},button('Compare my model', () => {
+      const result = lesson.assess(fields.map(field => read(field.value)),parseInt(reason.value,10),attempts++);
+      if (!result.passed) logAttempt('reverse',part.name + (result.text.startsWith('The shapes match') ? ' · parameter relationships' : ' · dimensions'));
+      feedback.className = result.passed ? 'verdict good' : 'verdict';
+      feedback.textContent = result.text;
+      preview.replaceChildren();
+      if (result.built) {
+        preview.append(el('figcaption',{textContent:'Your reconstruction'}),el('div',{innerHTML:isoSVG(resolvePart(result.built))}));
+      }
+      if (result.passed) {
+        recordSkill('reverse',{name:part.name,parameters:fields.length});
+        feedback.append(' Skill earned. ',button('Download reconstruction',() => download(part.id+'-rebuilt.json',JSON.stringify(result.built,null,2))));
+      }
+    },true),button('Back to shape',render)),
+    el('p',{className:'quiet'}, 'Cross-check the model with ',
+      el('a',{href:'data/bench/'+state.starter+'.json',target:'_blank',rel:'noopener',textContent:'the original part file'}),
+      ' or ', el('a',{href:'evidence.html',target:'_blank',rel:'noopener',textContent:'review your own photos'}), '.'));
+  fields[0].focus();
 }
 
 // ---- 3. draw ----
@@ -334,6 +378,8 @@ function sendToShop() {
   const compared = rebuilt ? compareParts(resolved, rebuilt) : {match: false, differences: []};
   state.verdict = {check, rebuilt, differences: compared.differences, passed: check.complete && compared.match && !check.redundant.length && !check.conflicts.length && !check.wrong_view.length,
     hot: [...check.redundant.map(r => r.dimension), ...check.wrong_view.map(r => r.dimension), ...check.conflicts.flatMap(r => r.dimensions)]};
+  if (!state.verdict.passed) logAttempt('bench',check.missing.length ? 'Missing dimensions' : check.conflicts.length ? 'Conflicting dimensions' : check.redundant.length ? 'Redundant dimensions' : check.wrong_view.length ? 'Drawing view' : 'Dimension values');
+  if (state.verdict.passed) recordSkill('bench', {name:state.part.name || state.part.id, dimensions:state.drawing.dimensions.length});
   state.done.draw = state.verdict.passed; save(); renderRoute(); redraw(); $('verdict').firstElementChild?.scrollIntoView({block: 'nearest'});
 }
 function verdict() {
@@ -382,7 +428,7 @@ function wallStep(panel, canvas) {
   else panel.append(el('p', {textContent: state.starter === 'motor-plate' ? 'This plate belongs to a machine, so it has its own lesson with the motor and the frame rails.' : 'The standard wall panel is made of 2×6 studs and plates, so this part isn’t one of its pieces. Take the side stud through this step to see how a panel goes together.'}),
     state.starter === 'motor-plate' ? el('p', {}, el('a', {href: 'studio.html?lesson=machines', textContent: 'Mount the motor'})) : button('Use the side stud', () => openStarter('side-stud', 'wall')));
   if (lumber && resolved.cuts.some(c => c.type === 'hole')) panel.append(el('p', {textContent: 'The holes in a side stud line up with the holes in the next panel. Bolts through them pull the two panels together.'}));
-  panel.append(el('h3', {textContent: 'Go further with the wall'}), el('ul', {}, el('li', {}, el('a', {href: 'coach.html', textContent: 'Work through the whole wall module'})), el('li', {}, el('a', {href: 'author.html', textContent: 'Compare 16 in and 24 in stud spacing'}))),
+  panel.append(el('h3', {textContent: 'Go further with the wall'}), el('ul', {}, el('li', {}, el('a', {href: fits && state.part.id==='side-stud-left' ? 'coach.html?panel=wall_4x8_2x6_16oc&bench=stud#coach-scrubber' : 'coach.html', textContent: 'Work through the whole wall module'})), el('li', {}, el('a', {href: 'author.html', textContent: 'Compare 16 in and 24 in stud spacing'}))),
     el('div', {className: 'row'}, button('Print the house set', () => { state.done.wall = true; go('house'); }, true)));
   canvas.innerHTML = wallSVG({highlight: lumber || !fits ? 'left' : '', gap: lumber && size[2] < needs[2] ? Math.min(needs[2] - size[2], 40) : 0});
   Object.assign(canvas.firstElementChild.style, {height: '620px', maxWidth: '100%', margin: 'auto', padding: '1rem'});
@@ -424,8 +470,11 @@ $('file').onchange = async event => {
   const [file] = event.target.files; event.target.value = '';
   if (!file) return;
   try {
-    if (file.size > 1e6) throw new Error();
-    const data = JSON.parse(await file.text()), part = data.part || data, problems = validatePart(part);
+    if (file.size > 16000000) throw new Error();
+    const raw = JSON.parse(await file.text());
+    const data = raw?.schema === 'iconic.builder/1' ? raw.bench : raw;
+    if (!data || JSON.stringify(data).length > 1e6) throw new Error();
+    const part = data.part || data, problems = validatePart(part);
     if (problems.length) { say(problems[0].message, true); return; }
     const drawing = cleanDrawing(data.drawing);
     usePart(part, {drawing, done: {describe: true}}); state.draft = null; fillPicker(); go(drawing ? 'draw' : 'shape');

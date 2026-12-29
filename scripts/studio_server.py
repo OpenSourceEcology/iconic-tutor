@@ -21,6 +21,7 @@ import urllib.request
 import urllib.parse
 import uuid
 from contextlib import closing
+from builder_tutor import builder_reply
 import expert_briefs
 import part_describe
 import part_reviews
@@ -273,6 +274,8 @@ class Handler(SimpleHTTPRequestHandler):
                 return slide_export.export(self, body)
             if self.path == "/api/parts/describe":
                 return part_describe.handle(self, body, model_json)
+            if self.path == "/api/studio/builder":
+                return self.json_response(200, builder_reply(body, model_json))
             if self.path == "/api/studio/tutor":
                 return self.json_response(200, tutor_reply(body))
             if self.path == "/api/studio/generate":
@@ -308,6 +311,11 @@ class Handler(SimpleHTTPRequestHandler):
             )
 
 
+class StudioServer(ThreadingHTTPServer):
+    # Several browser tabs can request their module graphs at once.
+    request_queue_size = 128
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8766)
@@ -334,7 +342,7 @@ def main():
         target.write_text(json.dumps({"version": 1, "assets": assets}, allow_nan=False))
         print("Wrote", target)
         return
-    server = ThreadingHTTPServer(
+    server = StudioServer(
         (args.host, args.port), partial(Handler, directory=str(WEB))
     )
     print(f"Composition Studio: http://{args.host}:{args.port}/studio.html", flush=True)

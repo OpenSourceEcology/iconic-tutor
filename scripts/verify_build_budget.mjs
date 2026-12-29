@@ -1,0 +1,46 @@
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+
+const cad=process.env.CAD_URL || 'http://127.0.0.1:8080/';
+const tutor=process.env.STUDIO_PAGES_URL || 'http://127.0.0.1:4173/';
+const browser=await chromium.launch({args:['--enable-unsafe-swiftshader']});
+try {
+  const page=await browser.newPage({viewport:{width:1580,height:1050}});
+  page.setDefaultTimeout(10000);
+  const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  page.on('dialog',d=>{if(d.type()!=='confirm') errors.push(d.message());d.accept();});
+  await page.goto(cad+'?challenge=trapped_room&villageUrl='+encodeURIComponent(tutor+'village.html'));
+  await page.click('#wall-budget-launch');
+  await page.click('#wall-apply');
+  assert.equal(await page.locator('[data-choice]').count(),3);
+  console.log(await page.innerText('#wall-comparison'));
+  await page.click('[data-choice="0"]');
+  await page.click('#wall-budget-launch');
+  await page.click('#budget-save');
+  await page.click('#wall-close');
+  const [village]=await Promise.all([page.context().waitForEvent('page'),page.click('#btn-place-village')]);
+  village.setDefaultTimeout(10000);
+  await village.waitForURL(tutor+'village.html');
+  await village.waitForFunction(()=>document.querySelector('#scenario-results')?.textContent.includes('saved CAD'));
+  await village.click('.journey-handoff-bar button');
+  const [download]=await Promise.all([village.waitForEvent('download'),village.getByText('Download builder project',{exact:true}).click()]);
+  const buffer=await readFile(await download.path());
+  const project=JSON.parse(buffer);
+  const source=project.village.customHomes[0].source;
+  assert.ok(source.buildEstimate.usd>0 && source.buildEstimate.usd<=35000);
+  assert.ok(source.buildEstimate.personHours>0 && source.buildEstimate.personHours<=480);
+  assert.equal(source.project.planner.green,1);
+  console.log(source.project.name,source.buildEstimate);
+  if(process.env.BUDGET_EXAMPLE) await download.saveAs(process.env.BUDGET_EXAMPLE);
+  await page.goto(cad);
+  await page.setInputFiles('#load-input',{name:'budget.json',buffer,mimeType:'application/json'});
+  await page.click('#wall-budget-launch');
+  assert.equal(await page.inputValue('[name=budget]'),'35000');
+  assert.equal(await page.inputValue('[name=beds]'),'2');
+  await page.click('#budget-remove');
+  assert.equal(await page.evaluate(async()=> (await import('./js/state.js')).doc.project.planner),undefined);
+  assert.deepEqual(errors,[]);
+  console.log('PASS budget brief, saved rates, Village estimate, import and removal');
+} finally {await browser.close();}

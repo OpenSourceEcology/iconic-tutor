@@ -26,3 +26,30 @@
 }
 /* One heading voice on every page. */
 main h1, main .intro h1, main.coach h1, main.desk h1, .learn-main h1, .village-heading h1 {font-family:Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.journey-handoff-bar {display:flex;align-items:center;gap:5px;flex-wrap:wrap;padding:7px 4%;background:#f3f7ec;border-bottom:1px solid #d5dfc8;font:600 12px/1.4 system-ui,sans-serif}
+.journey-handoff-bar a,.journey-handoff-bar button,.builder-portfolio button {text-decoration:none;border-radius:1rem;border:1px solid #b3c4aa;background:white;color:#244729;padding:.35rem .7rem;font:inherit;cursor:pointer}
+.journey-handoff-bar button {margin-left:auto}
+.journey-handoff-bar [aria-current],.journey-handoff-bar a:hover,.builder-portfolio button:hover,.journey-handoff-bar button:hover {background:#295e36;color:white}
+.builder-portfolio {position:fixed;margin:auto;background:#fffef9;color:#233827;width:min(38rem,94%);max-height:88vh;overflow:auto;border:1px solid #becab3;border-radius:12px;padding:1.5rem;font:14px/1.5 system-ui,sans-serif;box-sizing:border-box;overflow-wrap:anywhere}
+.builder-portfolio::backdrop {background:#0b231e80}
+.builder-portfolio h2 {font:1.6rem Georgia,serif;margin:1.2rem 0 .65rem}
+.builder-portfolio button:first-child {float:right}
+.builder-portfolio button {margin:.25rem .4rem .25rem 0}
+.builder-portfolio input,.builder-portfolio textarea {font:inherit;padding:.4rem;border:1px solid #b3c4aa;border-radius:.35rem;margin-right:.5rem;max-width:100%;box-sizing:border-box}
+.builder-portfolio textarea {display:block;width:100%}
+.builder-portfolio ol {padding:0;list-style:none}
+.builder-portfolio li {display:grid;grid-template-columns:minmax(6rem,30%) 1fr;border-top:1px solid #d5dfc8;padding:.55rem 0;gap:.5rem}
+.builder-portfolio summary {cursor:pointer;font-weight:bold;padding:.5rem 0}
+.builder-portfolio .project-export {background:#eef4e8;border-radius:9px;padding:.75rem 1rem;margin-top:1rem}
+.builder-portfolio .project-export h3 {margin:0}
+.builder-portfolio .project-export select {max-width:100%;font:inherit}
+.builder-portfolio .guide-topics button:first-child { float:none }
+.guide-log { max-height:34vh;overflow:auto;margin:.6rem 0;background:#f2f6ec;padding:1rem;border-radius:8px }
+.guide-log p { margin:.15rem 0 1rem }
+.guide-log p:last-child { margin-bottom:0 }
+.builder-portfolio .practice-advanced label {display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:.45rem 0}
+.builder-portfolio .practice-advanced input {width:6rem}
+.builder-portfolio .practice-advice,.builder-portfolio .practice-advanced {padding:.75rem 1rem;background:#f0f5e9;border-left:3px solid #38633d}
+.builder-portfolio button:disabled {cursor:default;opacity:.6}
+.builder-portfolio .project-review svg {display:block;margin:.5rem auto;max-width:100%;width:100%;height:auto;max-height:25rem}
+.builder-portfolio details ul li {display:block}

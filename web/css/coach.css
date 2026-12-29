@@ -49,3 +49,18 @@
 .coach .intro-text,#project-label {overflow-wrap:anywhere}
 
 #assignment {overflow-wrap:anywhere}
+#cs-options, #cs-actions {display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.6rem 0}
+#cs-actions {font-size:.8rem;color:#41523d}
+#cs-options button, #cs-spin {background:#eaf2e0;color:#25462d}
+#cs-exercise button,#cs-actions button {font-size:.85rem;padding:.45rem .7rem}
+#cs-answer {border-left:3px solid #398158;padding:.45rem .7rem;font-size:.9rem}
+#cs-exercise [hidden], #cs-actions [hidden], #coach-scrubber [hidden] {display:none}
+#coach-scrubber button[aria-pressed=false] {background:#e2eadf;color:#243822}
+#cs-source {overflow-wrap:anywhere}
+#coach-scrubber > div:first-child > div, #cs-watch > div {flex-wrap:wrap}
+.field-viewer { margin-top:.7rem;padding:.65rem;border:1px solid #bfceb4;border-radius:.5rem;font:14px/1.45 system-ui;overflow-wrap:anywhere }
+.field-viewer summary { cursor:pointer;color:#245733;font-weight:650 }
+.field-viewer :is(input,select) { max-width:100%;margin-block:.3rem }
+.field-viewer p { margin:.5rem 0 }
+.field-photos { display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr)) }
+.field-photos img { width:100%;max-height:420px;object-fit:contain }

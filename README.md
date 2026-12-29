@@ -17,6 +17,8 @@ See [attribution and source records](NOTICE.md) and [AGPL-3.0](LICENSE).
 
 ## Future Builders Academy
 
+See [Builder status and limitations](docs/builder-status.md) for the cross-project checklist. See [Builder practice](docs/builder-practice.md) for wall exercises, the shared CAD project file and class review. See [Village scenarios](docs/village-tutor.md) for the campus models.
+
 [The Academy](https://opensourceecology.github.io/iconic-tutor/) takes one part from a spoken or typed description to a printed house set: describe it, check the shape, draw it, use it in a wall, print the house set. The [part bench](https://opensourceecology.github.io/iconic-tutor/bench.html) runs in the browser and accepts any part made from a block or a profile with holes, notches and angled ends. Its drawing check builds the part again from the drawing alone and lists every size the shop would have to guess.
 
 [Part and drawing files](docs/part-format.md) are JSON. Starter parts are in `web/data/bench/`. Run `node scripts/verify_bench.mjs` against a Pages preview to test the whole route.
