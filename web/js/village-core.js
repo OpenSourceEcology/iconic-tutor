@@ -180,10 +180,11 @@ export function validateProject(p, asset) {
   const paths = p.paths == null ? [] : p.paths;
   if (!Array.isArray(paths) || paths.length > 80) throw Error("Village supports up to 80 infrastructure paths.");
   for (const seg of paths) {
-    if (!seg || !/^path-[a-zA-Z0-9-]{1,40}$/.test(seg.id) || !Object.hasOwn(PATH_TYPES, seg.kind) ||
+    if (!seg || !/^path-[a-zA-Z0-9-]{1,40}$/.test(seg.id) || ids.has(seg.id) || !Object.hasOwn(PATH_TYPES, seg.kind) ||
         !bounded(seg.x1, -1000, 2000) || !bounded(seg.y1, -1000, 2000) || !bounded(seg.x2, -1000, 2000) || !bounded(seg.y2, -1000, 2000)) {
-      throw Error("Invalid village infrastructure path.");
+      throw Error("Invalid or duplicate village infrastructure path.");
     }
+    ids.add(seg.id);
   }
   if (!Array.isArray(p.conversation) || p.conversation.length > 30 || p.conversation.some(m=>!m || !["user","assistant"].includes(m.role) || typeof m.content !== "string" || m.content.length > 6000)) throw Error("Invalid tutor conversation.");
   const out = structuredClone(p);
@@ -213,17 +214,19 @@ export function placeFeature(p, type, asset) {
     ...p.instances.map(i => envelope(i, asset)),
     ...features.map(f => featureEnvelope(f, customHomes)),
   ];
+  const sb = p.setback || 0;
+  const minX = sb, minY = sb, maxX = p.site.width - sb, maxY = p.site.depth - sb;
   const tryGrid = (stepX, stepY, minClear) => {
     const candidates = [];
-    for (let y = d / 2; y <= p.site.depth - d / 2 + 1e-6; y += stepY) {
-      for (let x = w / 2; x <= p.site.width - w / 2 + 1e-6; x += stepX) {
+    for (let y = minY + d / 2; y <= maxY - d / 2 + 1e-6; y += stepY) {
+      for (let x = minX + w / 2; x <= maxX - w / 2 + 1e-6; x += stepX) {
         candidates.push({ id: `feat-${number}`, type, x: Math.round(x * 2) / 2, y: Math.round(y * 2) / 2, rotation: 0 });
       }
     }
     candidates.sort((a, b) => Math.hypot(a.x - cx, a.y - cy) - Math.hypot(b.x - cx, b.y - cy));
     for (const cand of candidates) {
       const a = featureEnvelope(cand, customHomes);
-      if (a.x < -1e-7 || a.y < -1e-7 || a.x + a.w > p.site.width + 1e-7 || a.y + a.d > p.site.depth + 1e-7) continue;
+      if (a.x < minX - 1e-7 || a.y < minY - 1e-7 || a.x + a.w > maxX + 1e-7 || a.y + a.d > maxY + 1e-7) continue;
       const clear = existing.every(b => {
         const dx = Math.max(a.x - b.x - b.w, b.x - a.x - a.w);
         const dy = Math.max(a.y - b.y - b.d, b.y - a.y - a.d);
@@ -278,9 +281,10 @@ export function individualCabin(p, asset) {
     ...p.instances.map(i => envelope(i,asset)),
     ...(p.features || []).map(f => featureEnvelope(f, p.customHomes || [])),
   ];
+  const sb = p.setback || 0;
   for (const candidate of candidates) {
     const a = envelope(candidate,asset);
-    if (a.x < 0 || a.y < 0 || a.x+a.w > p.site.width || a.y+a.d > p.site.depth) continue;
+    if (a.x < sb - 1e-7 || a.y < sb - 1e-7 || a.x+a.w > p.site.width - sb + 1e-7 || a.y+a.d > p.site.depth - sb + 1e-7) continue;
     const clear = existing.every(b => {
       const dx = Math.max(a.x-b.x-b.w,b.x-a.x-a.w), dy = Math.max(a.y-b.y-b.d,b.y-a.y-a.d);
       return !(dx < -1e-7 && dy < -1e-7) && Math.hypot(Math.max(0,dx),Math.max(0,dy)) >= p.gap-1e-7;
@@ -427,12 +431,13 @@ export function viewProject(p,asset) {
     const len = Math.hypot(dx, dy);
     if (len < 10) continue;
     const width = seg.kind === "walkway" ? 4 * FT : 1.2 * FT;
+    const zTop = seg.kind === "walkway" ? 60 : (seg.kind === "power" ? 54 : 48);
     const aid = `vcs_path_${seg.id}`;
     const angDeg = Math.atan2(dy, dx) * 180 / Math.PI;
     assets.push({
       id: aid, source_id: aid, domain: "village", title: pt.label,
-      bounds: [0, -width / 2, 0, len, width / 2, 60],
-      parts: [{ id: "strip", color: pt.color, mesh: boxMesh(0, -width / 2, 0, len, width / 2, 60) }],
+      bounds: [0, -width / 2, 0, len, width / 2, zTop],
+      parts: [{ id: "strip", color: pt.color, mesh: boxMesh(0, -width / 2, 0, len, width / 2, zTop) }],
     });
     instances.push({ id: seg.id, asset_id: aid, position: [seg.x1 * FT, seg.y1 * FT, 0], rotation: [0, 0, angDeg] });
   }
@@ -482,8 +487,9 @@ export function villageSystems(p) {
 export function exportVillageObj(p, asset) {
   const scene = viewProject(p, asset);
   const byId = new Map(scene.assets.map(a => [a.id, a]));
+  const safeName = String(p.name || "Village").replace(/[\r\n]+/g, " ").trim();
   const lines = [
-    `# Iconic Tutor Village 3D Export — ${p.name}`,
+    `# Iconic Tutor Village 3D Export — ${safeName}`,
     `# Units: meters (Z-up) · ${scene.instances.length} objects`,
   ];
   let vOffset = 1;
