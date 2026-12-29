@@ -1,5 +1,5 @@
-import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,PATH_TYPES,moduleSpec,parseIconicCadHome,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20260912-village-4';
-import {createStudioView} from './studio-view.js?v=20260912-village-4';
+import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,PATH_TYPES,moduleSpec,parseIconicCadHome,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20261229-village-5';
+import {createStudioView} from './studio-view.js?v=20261229-village-5';
 const $=id=>document.getElementById(id), KEY='iconic-tutor-village-v1';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 let asset,p,libraryIcons=[...ICONS],selected=null,view=null,mode='plan',navigationMode='pan',camera=null,drag=null,history=[],future=[],pathMode=null,pathStart=null,sunHour=13;
@@ -17,18 +17,27 @@ async function encodeVillageShare(obj){
   return 'p.'+toB64(raw);
 }
 async function decodeVillageShare(token){
+  const MAX_BYTES=250_000;
   const dot=token.indexOf('.');if(dot<1)throw Error('Invalid share link.');
   const m=token.slice(0,dot), s=token.slice(dot+1);
+  if(m!=='z'&&m!=='p')throw Error('Unsupported share link encoding.');
   const pad=s.length%4===0?'':'='.repeat(4-s.length%4);
   const bin=atob(s.replace(/-/g,'+').replace(/_/g,'/')+pad);
   const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));
   if(m==='z'){
+    if(typeof DecompressionStream!=='function')throw Error('Browser cannot decode compressed share links.');
     const ds=new DecompressionStream('deflate-raw');const w=ds.writable.getWriter();w.write(bytes);w.close();
     const r=ds.readable.getReader();const chunks=[];let len=0;
-    while(true){const {done,value}=await r.read();if(done)break;chunks.push(value);len+=value.length;}
+    while(true){
+      const {done,value}=await r.read();if(done)break;
+      len+=value.length;
+      if(len>MAX_BYTES){try{await r.cancel();}catch{}throw Error('Shared village link exceeds 250 KB limit.');}
+      chunks.push(value);
+    }
     const out=new Uint8Array(len);let off=0;for(const c of chunks){out.set(c,off);off+=c.length;}
     return JSON.parse(new TextDecoder().decode(out));
   }
+  if(bytes.length>MAX_BYTES)throw Error('Shared village link exceeds 250 KB limit.');
   return JSON.parse(new TextDecoder().decode(bytes));
 }
 const copy=()=>structuredClone(p);
@@ -71,7 +80,7 @@ function planSvg(exporting=false){
       body=`<rect x="${a.x}" y="${sy}" width="${a.w}" height="${a.d}" rx=".4" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" ${spec.shape==='canopy'?'stroke-dasharray="1.2 .6"':''}/>`;
     }
     const ang=f.rotation*Math.PI/180, tx=f.x+Math.sin(ang)*(a.d/2), ty=p.site.depth-f.y+Math.cos(ang)*(a.d/2);
-    const tick=(spec.shape==='rect'||spec.shape==='solar')?`<circle cx="${tx}" cy="${ty}" r=".55" fill="${stroke}"/>`:'';
+    const tick=(spec.shape==='rect'||spec.shape==='solar'||spec.shape==='custom_home')?`<circle cx="${tx}" cy="${ty}" r=".55" fill="${stroke}"/>`:'';
     return `<g data-feature="${esc(f.id)}" tabindex="0" role="button" aria-label="${esc(spec.name)}" style="cursor:grab">${body}${tick}<text x="${f.x}" y="${p.site.depth-f.y+0.6}" text-anchor="middle" font-size="1.8" font-weight="600" fill="#23321f" font-family="sans-serif">${esc(spec.short)}</text></g>`;
   }).join('');
   const c=exporting?[-8,-8,p.site.width+16,p.site.depth+22]:camera;
@@ -110,7 +119,7 @@ function renderPalette(){
     if(i.source_url)b.title+=`\n${i.id} · ${i.wiki_target}\n${i.source_url}`;
     $('palette').append(b);
   }
-  const totalPlaceable=1+libraryIcons.filter(i=>i.available&&i.moduleType).length;
+  const totalPlaceable=1+libraryIcons.filter(i=>i.available&&i.moduleType).length+(p.customHomes||[]).length;
   $('palette-count').textContent=`${icons.length} of ${libraryIcons.length} icons · ${totalPlaceable} placeable in library`;
   if(!$('palette').children.length){const empty=document.createElement('p');empty.className='muted';empty.textContent='No matching icons in this set. Try All library icons or another search.';$('palette').append(empty);}
 }
@@ -129,8 +138,14 @@ function renderSelection(){
   for(const axis of ['x','y'])$(`pos-${axis}`).onchange=e=>update(n=>{const h=findSelected(n);if(h)h.item[axis]=Number(e.target.value);});
   $('rotate').onclick=rotate;
   $('remove').onclick=()=>update(n=>{
+    const removed=(n.features||[]).find(j=>j.id===selected);
     n.instances=n.instances.filter(j=>j.id!==selected);
     if(n.features)n.features=n.features.filter(j=>j.id!==selected);
+    // Prune unused custom home definitions when their last placed instance is removed.
+    if(removed&&typeof removed.type==='string'&&removed.type.startsWith('custom:')&&Array.isArray(n.customHomes)){
+      const stillUsed=(n.features||[]).some(j=>j.type===removed.type);
+      if(!stillUsed)n.customHomes=n.customHomes.filter(h=>`custom:${h.id}`!==removed.type);
+    }
     selected=null;
   });
 }
@@ -211,11 +226,17 @@ function ask(text){
 }
 function download(data,name,type){const url=URL.createObjectURL(new Blob([data],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 function point(e){const svg=$('plan').querySelector('svg');return new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());}
+function stopPathMode(){
+  if(!pathMode&&!pathStart)return;
+  pathMode=null;pathStart=null;
+  document.querySelectorAll('[data-path]').forEach(b=>b.setAttribute('aria-pressed','false'));
+  renderPlan();
+}
 function cancelDrag(){if(!drag)return;drag=null;renderPlan();}
 function wire(){
   $('palette-set').onchange=e=>{p.palette=e.target.value;persist();renderPalette();};$('search').oninput=renderPalette;
   $('add').onclick=addCabin;
-  for(const pattern of ['courtyard','rows'])$(pattern).onclick=()=>{commit(layout(p,asset,pattern),{fit:true});notice('Twelve source cabins arranged. Drag to refine; Undo restores the previous layout.');};
+  for(const pattern of ['courtyard','rows'])$(pattern).onclick=()=>{stopPathMode();commit(layout(p,asset,pattern),{fit:true});notice('Twelve source cabins arranged. Drag to refine; Undo restores the previous layout.');};
   $('name').onchange=e=>update(n=>{n.name=e.target.value.trim();});
   for(const key of ['width','depth'])$(`site-${key}`).onchange=e=>update(n=>{n.site[key]=Number(e.target.value);},{fit:true});
   $('gap').onchange=e=>update(n=>{n.gap=Number(e.target.value);});
@@ -225,12 +246,12 @@ function wire(){
     if(p.step===2&&!p.shared.trim()){notice('Describe your shared-space plan before continuing.',true);$('shared-notes').focus();return;}
     if(p.step===3){ask('Check my layout');$('checks').parentElement.open=true;}else goStep(p.step+1);
   };
-  $('undo').onclick=()=>{if(!history.length)return;future.push(copy());p=history.pop();persist();render();};
-  $('redo').onclick=()=>{if(!future.length)return;history.push(copy());p=future.pop();persist();render();};
-  $('fit').onclick=()=>{fitCamera();renderPlan();view?.fit();};
+  $('undo').onclick=()=>{if(!history.length)return;stopPathMode();future.push(copy());p=history.pop();persist();render();};
+  $('redo').onclick=()=>{if(!future.length)return;stopPathMode();history.push(copy());p=future.pop();persist();render();};
+  $('fit').onclick=()=>{fitCamera();renderPlan();view?.fit();if(view&&typeof view.setSunHour==='function')view.setSunHour(sunHour);};
   $('tab-plan').onclick=()=>{mode='plan';$('plan').hidden=false;$('village-3d').hidden=true;$('tab-plan').setAttribute('aria-pressed','true');$('tab-3d').setAttribute('aria-pressed','false');renderNavigation();};
   $('tab-3d').onclick=()=>{
-    try{mode='3d';pathMode=null;pathStart=null;$('plan').hidden=true;$('village-3d').hidden=false;$('tab-plan').setAttribute('aria-pressed','false');$('tab-3d').setAttribute('aria-pressed','true');
+    try{mode='3d';stopPathMode();$('plan').hidden=true;$('village-3d').hidden=false;$('tab-plan').setAttribute('aria-pressed','false');$('tab-3d').setAttribute('aria-pressed','true');
       if(!view)view=createStudioView($('village-3d'),select);
       renderNavigation();
       view.render(viewProject(p,asset),selected,{fitView:true});
@@ -247,6 +268,7 @@ function wire(){
   $('cad-file')?.addEventListener('change',async e=>{
     const f=e.target.files[0];if(!f)return;
     try{
+      if(f.size>1_000_000)throw Error('Iconic CAD files must be under 1 MB.');
       const raw=JSON.parse(await f.text());
       const home=parseIconicCadHome(raw,p.customHomes||[]);
       const ok=update(n=>{
@@ -298,6 +320,7 @@ function wire(){
       if(!pathStart){pathStart=pt;renderPlan();}
       else{
         const s=pathStart; pathStart=null;
+        if(Math.hypot(pt.x-s.x,pt.y-s.y)<0.5){renderPlan();e.preventDefault();return;}
         update(n=>{
           if(!Array.isArray(n.paths))n.paths=[];
           let num=1;while(n.paths.some(x=>x.id===`path-${num}`))num++;
@@ -330,7 +353,12 @@ function wire(){
   $('plan').addEventListener('pointercancel',()=>{if(drag?.camera)camera=drag.camera;cancelDrag();});
   window.addEventListener('blur',cancelDrag);
   document.addEventListener('keydown',e=>{
-    if(e.key==='Escape'){if(drag?.camera)camera=drag.camera;cancelDrag();return;}
+    if(e.key==='Escape'){
+      if(drag?.camera)camera=drag.camera;
+      cancelDrag();
+      stopPathMode();
+      return;
+    }
     const tag=document.activeElement?.tagName;
     if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT')return;
     if(e.key.toLowerCase()==='r'&&selected&&findSelected()){e.preventDefault();rotate();}
@@ -352,11 +380,28 @@ async function boot(){
     if(!res.ok||!registryRes.ok)throw Error('Village library could not be loaded.');
     asset=await res.json();const registry=await registryRes.json();libraryIcons=[...ICONS,...registry.icons];p=freshProject(asset);
     let restoreError='';
+    const restoreLocal=()=>{
+      try{const saved=localStorage.getItem(KEY);if(saved)p=validateProject(JSON.parse(saved),asset);}
+      catch{restoreError='Saved village could not be restored. A fresh layout is open; use Open project for a saved file.';}
+    };
     if(location.hash&&location.hash.startsWith('#share=')){
-      try{p=validateProject(await decodeVillageShare(location.hash.slice(7)),asset);persist();}
-      catch{restoreError='Shared village link could not be decoded. Loaded default layout.';}
+      const token=location.hash.slice(7);
+      try{
+        const decoded=validateProject(await decodeVillageShare(token),asset);
+        const hasLocal=Boolean(localStorage.getItem(KEY));
+        if(!hasLocal||confirm('Open shared village link? This will replace your locally saved village.')){
+          p=decoded;persist();
+        }else{
+          restoreLocal();
+        }
+        history.replaceState(null,'',location.pathname+location.search);
+      }catch(err){
+        restoreLocal();
+        restoreError=`Shared village link could not be decoded (${err.message}). Kept your local layout.`;
+        history.replaceState(null,'',location.pathname+location.search);
+      }
     }else{
-      try{const saved=localStorage.getItem(KEY);if(saved)p=validateProject(JSON.parse(saved),asset);}catch{restoreError='Saved village could not be restored. A fresh layout is open; use Open project for a saved file.';}
+      restoreLocal();
     }
     $('palette-set').innerHTML=Object.entries(SETS).map(([id,label])=>`<option value="${id}">${label}</option>`).join('');
     $('dimensions').textContent=`Full envelope: ${(asset.bounds[3]/FT).toFixed(2)} × ${(asset.bounds[4]/FT).toFixed(2)} ft; ${(asset.bounds[5]/FT).toFixed(2)} ft high. Nominal 12×12 VCS modules differ from this specific 13×13 implementation.`;

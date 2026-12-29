@@ -57,31 +57,46 @@ export const PATH_TYPES = {
 export function parseIconicCadHome(raw, existing = []) {
   if (!raw || typeof raw !== "object") throw Error("Expected an Iconic CAD JSON object.");
   const list = Array.isArray(raw.entities) ? raw.entities : (Array.isArray(raw.modules) ? raw.modules : []);
-  const walls = list.filter(e => e && (e.kind === "wall" || e.kind === "iwall" || e.module) && typeof e.x_mm === "number" && typeof e.y_mm === "number");
+  const walls = list.filter(e => e && (e.kind === "wall" || e.kind === "iwall" || e.module) &&
+    typeof e.x_mm === "number" && Number.isFinite(e.x_mm) &&
+    typeof e.y_mm === "number" && Number.isFinite(e.y_mm));
   if (!walls.length) throw Error("No wall modules found in this Iconic CAD file.");
+  if (walls.length > 400) throw Error("Iconic CAD home exceeds the 400-wall import limit.");
+
+  const levelZ = new Map([["L1", 0]]);
+  if (Array.isArray(raw.levels)) {
+    for (const lv of raw.levels) {
+      if (lv && typeof lv.id === "string" && typeof lv.z_mm === "number" && Number.isFinite(lv.z_mm) && lv.z_mm >= 0) {
+        levelZ.set(lv.id, lv.z_mm);
+      }
+    }
+  }
 
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity, maxZ = 0;
   const boxes = walls.map(w => {
     const dir = w.direction || "north";
     const horiz = dir === "north" || dir === "south";
-    const run = Number(w.width_mm) || 1219.2;
-    const dep = Number(w.depth_mm) || (w.kind === "iwall" ? 88.9 : 150.8125);
+    const run = (typeof w.width_mm === "number" && Number.isFinite(w.width_mm) && w.width_mm >= 10 && w.width_mm <= 30000) ? w.width_mm : 1219.2;
+    const dep = (typeof w.depth_mm === "number" && Number.isFinite(w.depth_mm) && w.depth_mm >= 10 && w.depth_mm <= 5000) ? w.depth_mm : (w.kind === "iwall" ? 88.9 : 150.8125);
     const bw = horiz ? run : dep, bd = horiz ? dep : run;
-    const z0 = w.level === "L2" ? 2438.4 : 0;
-    const h = 2438.4;
+    const z0 = levelZ.has(w.level) ? levelZ.get(w.level) : (w.level === "L2" ? 2438.4 : 0);
+    const h = (typeof w.height_mm === "number" && Number.isFinite(w.height_mm) && w.height_mm >= 300 && w.height_mm <= 10000) ? w.height_mm : 2438.4;
     minX = Math.min(minX, w.x_mm); minY = Math.min(minY, w.y_mm);
     maxX = Math.max(maxX, w.x_mm + bw); maxY = Math.max(maxY, w.y_mm + bd);
     maxZ = Math.max(maxZ, z0 + h);
     return { x0: w.x_mm, y0: w.y_mm, z0, x1: w.x_mm + bw, y1: w.y_mm + bd, z1: z0 + h, interior: w.kind === "iwall" };
   });
 
-  const wFt = Math.max(4, Math.round(((maxX - minX) / FT) * 10) / 10);
-  const dFt = Math.max(4, Math.round(((maxY - minY) / FT) * 10) / 10);
-  const hFt = Math.max(8, Math.round((maxZ / FT) * 10) / 10);
+  const rawW = maxX - minX, rawD = maxY - minY;
+  const wFt = Math.min(200, Math.max(4, Math.ceil((rawW / FT) * 10) / 10));
+  const dFt = Math.min(200, Math.max(4, Math.ceil((rawD / FT) * 10) / 10));
+  const hFt = Math.min(80, Math.max(8, Math.ceil((maxZ / FT) * 10) / 10));
+  const padX = Math.max(0, (wFt * FT - rawW) / 2);
+  const padY = Math.max(0, (dFt * FT - rawD) / 2);
   const norm = boxes.map(b => ({
-    x0: Math.round(b.x0 - minX), y0: Math.round(maxY - b.y1), z0: Math.round(b.z0),
-    x1: Math.round(b.x1 - minX), y1: Math.round(maxY - b.y0), z1: Math.round(b.z1),
-    interior: b.interior,
+    x0: Math.round(b.x0 - minX + padX), y0: Math.round(maxY - b.y1 + padY), z0: Math.round(b.z0),
+    x1: Math.round(b.x1 - minX + padX), y1: Math.round(maxY - b.y0 + padY), z1: Math.round(b.z1),
+    interior: !!b.interior,
   }));
 
   let n = 1;
@@ -115,9 +130,24 @@ export function validateProject(p, asset) {
   }
   const customHomes = p.customHomes == null ? [] : p.customHomes;
   if (!Array.isArray(customHomes) || customHomes.length > 10) throw Error("Village supports up to 10 imported Iconic CAD homes.");
+  const homeIds = new Set();
   for (const h of customHomes) {
-    if (!h || !/^home-[a-zA-Z0-9-]{1,40}$/.test(h.id) || typeof h.name !== "string" || !bounded(h.w, 4, 200) || !bounded(h.d, 4, 200) || !bounded(h.h, 6, 80) || !Array.isArray(h.walls) || !h.walls.length) {
+    if (!h || !/^home-[a-zA-Z0-9-]{1,40}$/.test(h.id) || homeIds.has(h.id) ||
+        typeof h.name !== "string" || !h.name.trim() || h.name.length > 80 ||
+        (h.short != null && (typeof h.short !== "string" || h.short.length > 24)) ||
+        !bounded(h.w, 4, 200) || !bounded(h.d, 4, 200) || !bounded(h.h, 6, 80) ||
+        !Array.isArray(h.walls) || !h.walls.length || h.walls.length > 400) {
       throw Error("Invalid imported Iconic CAD home definition.");
+    }
+    homeIds.add(h.id);
+    for (const wl of h.walls) {
+      if (!wl || typeof wl !== "object" ||
+          !bounded(wl.x0, -1000, 100000) || !bounded(wl.x1, -1000, 100000) || wl.x1 <= wl.x0 ||
+          !bounded(wl.y0, -1000, 100000) || !bounded(wl.y1, -1000, 100000) || wl.y1 <= wl.y0 ||
+          !bounded(wl.z0, 0, 50000) || !bounded(wl.z1, 0, 50000) || wl.z1 <= wl.z0 ||
+          typeof wl.interior !== "boolean") {
+        throw Error("Invalid wall geometry inside imported Iconic CAD home.");
+      }
     }
   }
   const features = p.features == null ? [] : p.features;

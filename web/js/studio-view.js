@@ -41,6 +41,8 @@ export function createStudioView(element, onSelect, onTransform = null) {
   light.position.set(2000, -3000, 5000);
   light.castShadow = true;
   light.shadow.mapSize.set(1024, 1024);
+  light.shadow.bias = -0.0005;
+  light.shadow.normalBias = 15;
   light.shadow.camera.near = 100;
   light.shadow.camera.far = 200000;
   const shadowExtent = 45000;
@@ -52,22 +54,24 @@ export function createStudioView(element, onSelect, onTransform = null) {
   scene.add(light.target);
 
   const ground = new THREE.Mesh(
-    new THREE.PlaneGeometry(300000, 300000),
+    new THREE.PlaneGeometry(1, 1),
     new THREE.ShadowMaterial({ opacity: 0.22 }),
   );
   ground.position.z = -1;
   ground.receiveShadow = true;
+  ground.visible = false; // positioned & enabled inside fit() below model min.z
   scene.add(ground);
 
+  let _lastSunHour = 13;
+  let _shadowRadius = 45000;
   function setSunHour(hour) {
-    const h = Math.max(6, Math.min(18, Number(hour) || 12));
-    // Solar arc from East (+X, 6am) through South (-Y, noon) to West (-X, 6pm)
-    const t = (h - 6) / 12; // 0..1
+    _lastSunHour = Math.max(6, Math.min(18, Number(hour) || 12));
+    const t = (_lastSunHour - 6) / 12; // 0..1
     const az = Math.PI * (1 - t); // PI (east) -> PI/2 (south) -> 0 (west)
     const elev = Math.max(0.18, Math.sin(t * Math.PI) * 1.15);
-    const dist = 60000;
-    const cx = controls.target.x || 20000;
-    const cy = controls.target.y || 18000;
+    const dist = Math.max(_shadowRadius * 2.5, 6000);
+    const cx = Number.isFinite(controls.target.x) ? controls.target.x : 20000;
+    const cy = Number.isFinite(controls.target.y) ? controls.target.y : 18000;
     light.position.set(
       cx - Math.cos(az) * Math.cos(elev) * dist,
       cy - Math.sin(az) * Math.cos(elev) * dist,
@@ -247,6 +251,20 @@ export function createStudioView(element, onSelect, onTransform = null) {
     camera.updateProjectionMatrix();
     grid.scale.setScalar(Math.max(sphere.radius * 3, 10) / 1000);
     grid.position.set(sphere.center.x, sphere.center.y, box.min.z - 0.1);
+    // Keep shadow-catcher plane and shadow frustum sized & positioned below the model
+    // so machine parts (negative Z) are never sliced and large villages never clip.
+    const groundSpan = Math.max(sphere.radius * 6, 1000);
+    ground.scale.set(groundSpan, groundSpan, 1);
+    ground.position.set(sphere.center.x, sphere.center.y, box.min.z - 0.2);
+    ground.visible = true;
+    _shadowRadius = Math.max(sphere.radius * 1.6, 500);
+    light.shadow.camera.left = -_shadowRadius;
+    light.shadow.camera.right = _shadowRadius;
+    light.shadow.camera.top = _shadowRadius;
+    light.shadow.camera.bottom = -_shadowRadius;
+    light.shadow.camera.far = _shadowRadius * 6;
+    light.shadow.camera.updateProjectionMatrix();
+    setSunHour(_lastSunHour);
     controls.update();
     resize();
   }
