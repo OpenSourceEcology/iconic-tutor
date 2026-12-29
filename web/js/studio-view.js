@@ -101,6 +101,64 @@ export function createStudioView(element, onSelect, onTransform = null) {
     return tex;
   }
 
+  function makeVillageSkyTexture() {
+    if (typeof document === "undefined") return null;
+    const c = document.createElement("canvas");
+    c.width = 4; c.height = 256;
+    const ctx = c.getContext("2d");
+    if (!ctx) return null;
+    const g = ctx.createLinearGradient(0, 0, 0, 256);
+    g.addColorStop(0.0, "#7ab0e0");
+    g.addColorStop(0.42, "#beddf4");
+    g.addColorStop(0.74, "#eaf4ec");
+    g.addColorStop(1.0, "#dce8d0");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 4, 256);
+    return new THREE.CanvasTexture(c);
+  }
+
+  function makeWoodGrainTexture() {
+    if (typeof document === "undefined") return null;
+    const c = document.createElement("canvas");
+    c.width = 128; c.height = 128;
+    const ctx = c.getContext("2d");
+    if (!ctx) return null;
+    ctx.fillStyle = "#e6cfa8";
+    ctx.fillRect(0, 0, 128, 128);
+    ctx.strokeStyle = "rgba(110,72,30,0.22)";
+    for (let y = 0; y < 128; y += 12) {
+      ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(128, y); ctx.stroke();
+    }
+    const tex = new THREE.CanvasTexture(c);
+    tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    tex.repeat.set(2, 2);
+    return tex;
+  }
+
+  function makeRoofSeamTexture() {
+    if (typeof document === "undefined") return null;
+    const c = document.createElement("canvas");
+    c.width = 128; c.height = 128;
+    const ctx = c.getContext("2d");
+    if (!ctx) return null;
+    ctx.fillStyle = "#cfd8e2";
+    ctx.fillRect(0, 0, 128, 128);
+    for (let x = 0; x < 128; x += 16) {
+      ctx.fillStyle = "rgba(255,255,255,0.28)";
+      ctx.fillRect(x, 0, 2, 128);
+      ctx.fillStyle = "rgba(20,30,45,0.28)";
+      ctx.fillRect(x + 2, 0, 2, 128);
+    }
+    const tex = new THREE.CanvasTexture(c);
+    tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    tex.repeat.set(3, 2);
+    return tex;
+  }
+
+  const villageSkyTex = makeVillageSkyTexture();
+  const woodGrainTex = makeWoodGrainTexture();
+  const roofSeamTex = makeRoofSeamTexture();
   const campusGroundTex = makeCampusGroundTexture();
   const solarCellTex = makeSolarCellTexture();
   const shadowGroundMat = new THREE.ShadowMaterial({ opacity: 0.22 });
@@ -135,6 +193,9 @@ export function createStudioView(element, onSelect, onTransform = null) {
       cy - Math.sin(az) * Math.cos(elev) * dist,
       Math.sin(elev) * dist,
     );
+    const warmth = 1 - Math.sin(t * Math.PI);
+    light.color.setRGB(1.0, 0.97 - warmth * 0.14, 0.93 - warmth * 0.28);
+    light.intensity = 1.9 + Math.sin(t * Math.PI) * 0.65;
     light.target.position.set(cx, cy, 0);
     light.target.updateMatrixWorld();
   }
@@ -266,8 +327,10 @@ export function createStudioView(element, onSelect, onTransform = null) {
     const isVillage = asset.domain === "village";
     if (isVillage) {
       if (ground.material !== campusGroundMat) ground.material = campusGroundMat;
+      if (villageSkyTex && scene.background !== villageSkyTex) scene.background = villageSkyTex;
     } else if (ground.material !== shadowGroundMat) {
       ground.material = shadowGroundMat;
+      scene.background = new THREE.Color("#f1f4e9");
     }
     for (const part of asset.parts) {
       const g = new THREE.BufferGeometry();
@@ -281,20 +344,27 @@ export function createStudioView(element, onSelect, onTransform = null) {
       const sheathing = pid.includes("osb");
       const isSolar = pid.includes("solar") || pid.includes("panel");
       const isGlass = pid.includes("glass") || pid.includes("glazing");
-      const isMetal = pid.includes("steel") || pid.includes("hood") || pid.includes("rib") || pid.includes("frame");
+      const isWater = pid.includes("water_surface");
+      const isRoof = pid.includes("roof") && !isGlass;
+      const isWood = pid.includes("wood") || pid.includes("wall") || pid.includes("deck") || pid.includes("post") || pid.includes("kneewall");
+      const isMetal = pid.includes("steel") || pid.includes("hood") || pid.includes("rib") || pid.includes("frame") || pid.includes("vessel") || pid.includes("pipe");
+      const isLed = pid.includes("led");
+      const map = isSolar ? solarCellTex : isRoof ? roofSeamTex : (isVillage && isWood) ? woodGrainTex : null;
       const material = new THREE.MeshStandardMaterial({
         color: isSolar ? "#ffffff" : part.color,
-        map: isSolar ? solarCellTex : null,
-        roughness: isSolar ? 0.18 : isGlass ? 0.12 : isMetal ? 0.36 : 0.82,
-        flatShading: !isSolar && !isGlass,
-        metalness: isSolar ? 0.52 : isGlass ? 0.18 : (asset.domain === "machines" || isMetal) ? 0.32 : 0.02,
-        transparent: sheathing || isGlass,
-        opacity: sheathing ? 0.32 : isGlass ? 0.44 : 1,
+        map,
+        emissive: isLed ? new THREE.Color(part.color) : new THREE.Color(0x000000),
+        emissiveIntensity: isLed ? 0.65 : 0,
+        roughness: isWater ? 0.08 : isSolar ? 0.15 : isGlass ? 0.10 : isRoof ? 0.42 : isMetal ? 0.34 : 0.80,
+        flatShading: !isSolar && !isGlass && !isWater,
+        metalness: isSolar ? 0.56 : isWater ? 0.26 : isRoof ? 0.38 : isGlass ? 0.18 : (asset.domain === "machines" || isMetal) ? 0.36 : 0.03,
+        transparent: sheathing || isGlass || isWater,
+        opacity: sheathing ? 0.32 : isWater ? 0.78 : isGlass ? 0.44 : 1,
         depthWrite: !sheathing && !isGlass,
         side: THREE.DoubleSide,
       });
       const mesh = new THREE.Mesh(g, material);
-      mesh.castShadow = !sheathing && !isGlass;
+      mesh.castShadow = !sheathing && !isGlass && !isWater;
       mesh.receiveShadow = true;
       mesh.userData.instanceId = instanceId;
       group.add(mesh);

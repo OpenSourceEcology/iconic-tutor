@@ -1,5 +1,5 @@
-import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,MODULE_BY_ICHL_ID,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin,evaluateVillageMissions,buildVillageFlawChallenge} from './village-core.js?v=20261229-village-7';
-import {createStudioView} from './studio-view.js?v=20261229-village-7';
+import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,MODULE_BY_ICHL_ID,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin,evaluateVillageMissions,buildVillageFlawChallenge} from './village-core.js?v=20261229-village-8';
+import {createStudioView} from './studio-view.js?v=20261229-village-8';
 const $=id=>document.getElementById(id), KEY='iconic-tutor-village-v1';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 let asset,p,libraryIcons=[...ICONS],selected=null,view=null,mode='plan',navigationMode='pan',camera=null,drag=null,history=[],future=[],pathMode=null,pathStart=null,sunHour=13;
@@ -195,10 +195,19 @@ function renderMissions(){
   if(!el)return;
   const items=evaluateVillageMissions(p,asset);
   const done=items.filter(i=>i.done).length;
-  el.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;"><strong style="font-size:11px;text-transform:uppercase;letter-spacing:0.6px;">Live Mission Checklist</strong><span class="pill" style="font-size:11px;padding:1px 7px;">${done}/${items.length}</span></div>`+
+  const pct=items.length?Math.round((done/items.length)*100):0;
+  const allDone=done===items.length&&items.length>0;
+  const nextTodo=items.find(i=>!i.done);
+  el.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;"><strong style="font-size:11px;text-transform:uppercase;letter-spacing:0.6px;color:${allDone?'#226630':'inherit'};">${allDone?'✓ Campus Mission Complete!':'Live Campus Mission'}</strong><span class="pill" style="font-size:11px;padding:1px 7px;">${pct}% · ${done}/${items.length}</span></div>`+
+    `<div style="height:6px;background:#dde5d2;border-radius:99px;overflow:hidden;margin-bottom:7px;"><div style="height:100%;width:${pct}%;background:${allDone?'#2e7d32':'#4f8a4b'};transition:width 0.25s ease;"></div></div>`+
     `<ul style="list-style:none;margin:0;padding:0;font-size:12px;line-height:1.55;">`+
     items.map(i=>`<li style="color:${i.done?'#2a6f35':'inherit'};font-weight:${i.done?'600':'400'};">${i.done?'✓':'○'} ${esc(i.label)}</li>`).join('')+
-    `</ul>`;
+    `</ul>`+
+    (nextTodo?`<div style="margin-top:7px;padding:6px 8px;background:#eef4e2;border-left:3px solid #4f8a4b;border-radius:4px;font-size:11px;line-height:1.4;"><strong>Next:</strong> ${esc(nextTodo.hint)}`+(nextTodo.palette?` <button type="button" id="mission-open-palette" data-palette="${esc(nextTodo.palette)}" style="margin-left:4px;padding:2px 6px;font-size:10px;">Open ${esc(nextTodo.palette)} icons</button>`:'')+`</div>`:`<div style="margin-top:7px;padding:6px 8px;background:#e4f4e7;border-left:3px solid #2e7d32;border-radius:4px;font-size:11px;">All campus goals passed! Switch to <strong>3D village</strong> and try the Sun slider or Export 3D (.obj).</div>`);
+  $('mission-open-palette')?.addEventListener('click',e=>{
+    const pal=e.currentTarget.dataset.palette;
+    if(pal&&SETS[pal])update(n=>{n.palette=pal;});
+  });
 }
 function render(fit=false){
   if(fit)fitCamera();
