@@ -1,4 +1,4 @@
-import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,PATH_TYPES,moduleSpec,parseIconicCadHome,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20261229-village-5';
+import {FT,CABIN_ID,ICONS,SETS,STEPS,SOURCES,VILLAGE_MODULES,PATH_TYPES,moduleSpec,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,envelope,featureEnvelope,placeFeature,layout,review,viewProject,tutorAnswer,filterIcons,individualCabin} from './village-core.js?v=20261229-village-5';
 import {createStudioView} from './studio-view.js?v=20261229-village-5';
 const $=id=>document.getElementById(id), KEY='iconic-tutor-village-v1';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -59,8 +59,11 @@ function planSvg(exporting=false){
   const customHomes=p.customHomes||[];
   const paths=(p.paths||[]).map(seg=>{
     const pt=PATH_TYPES[seg.kind]||PATH_TYPES.walkway;
-    return `<line x1="${seg.x1}" y1="${p.site.depth-seg.y1}" x2="${seg.x2}" y2="${p.site.depth-seg.y2}" stroke="${pt.color}" stroke-width="${seg.kind==='walkway'?1.1:.6}" ${pt.dash?`stroke-dasharray="${pt.dash}"`:''} stroke-linecap="round" opacity="0.88"/>`;
+    const isSel=selected===seg.id;
+    return `<g data-path-id="${esc(seg.id)}" style="cursor:pointer"><line x1="${seg.x1}" y1="${p.site.depth-seg.y1}" x2="${seg.x2}" y2="${p.site.depth-seg.y2}" stroke="transparent" stroke-width="3.2"/><line x1="${seg.x1}" y1="${p.site.depth-seg.y1}" x2="${seg.x2}" y2="${p.site.depth-seg.y2}" stroke="${isSel?'#41622b':pt.color}" stroke-width="${isSel?1.7:(seg.kind==='walkway'?1.1:.65)}" ${pt.dash?`stroke-dasharray="${pt.dash}"`:''} stroke-linecap="round" opacity="0.92"/></g>`;
   }).join('')+(pathStart?`<circle cx="${pathStart.x}" cy="${p.site.depth-pathStart.y}" r="1.2" fill="${(PATH_TYPES[pathMode]||PATH_TYPES.walkway).color}"/>`:'');
+  const sb=p.setback||0;
+  const setbackRect=sb>0?`<rect x="${sb}" y="${sb}" width="${Math.max(0,p.site.width-sb*2)}" height="${Math.max(0,p.site.depth-sb*2)}" fill="none" stroke="#9b402d" stroke-width=".35" stroke-dasharray="2 1.5" opacity="0.65"/>`:'';
   const features=(p.features||[]).map(f=>{
     const spec=moduleSpec(f.type,customHomes); if(!spec) return '';
     const a=featureEnvelope(f,customHomes), isSel=selected===f.id, isBad=badFeats.has(f.id);
@@ -85,7 +88,7 @@ function planSvg(exporting=false){
   }).join('');
   const c=exporting?[-8,-8,p.site.width+16,p.site.depth+22]:camera;
   const featSummary=(p.features||[]).length?` · ${(p.features||[]).length} village module${(p.features||[]).length===1?'':'s'}`:'';
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${c.join(' ')}" aria-label="${esc(p.name)} site plan"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 H 0 V 10" fill="none" stroke="#dbe1d1" stroke-width=".12"/></pattern></defs><rect x="0" y="0" width="${p.site.width}" height="${p.site.depth}" fill="#f3f5eb" stroke="#94a382" stroke-width=".35"/><rect width="${p.site.width}" height="${p.site.depth}" fill="url(#grid)"/><text x="0" y="-3" font-size="2.2" fill="#526249">${esc(p.name)} · ${p.instances.length}/12 two-story cabins${featSummary}</text><text x="${p.site.width}" y="-3" text-anchor="end" font-size="2.3" fill="#526249">N ↑</text>${paths}${features}${cabins}<text x="${p.site.width/2}" y="${p.site.depth+4}" text-anchor="middle" font-size="2.2" fill="#526249">${p.site.width} × ${p.site.depth} ft · full cabin envelopes · front = triangle</text>${exporting?`<text x="0" y="${p.site.depth+9}" font-size="1.8" fill="#526249">Concept layout · source CAD ${asset.source_revision.slice(0,12)} · engineering review pending</text>`:''}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${c.join(' ')}" aria-label="${esc(p.name)} site plan"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 H 0 V 10" fill="none" stroke="#dbe1d1" stroke-width=".12"/></pattern></defs><rect x="0" y="0" width="${p.site.width}" height="${p.site.depth}" fill="#f3f5eb" stroke="#94a382" stroke-width=".35"/><rect width="${p.site.width}" height="${p.site.depth}" fill="url(#grid)"/>${setbackRect}<text x="0" y="-3" font-size="2.2" fill="#526249">${esc(p.name)} · ${p.instances.length}/12 two-story cabins${featSummary}</text><text x="${p.site.width}" y="-3" text-anchor="end" font-size="2.3" fill="#526249">N ↑</text>${paths}${features}${cabins}<text x="${p.site.width/2}" y="${p.site.depth+4}" text-anchor="middle" font-size="2.2" fill="#526249">${p.site.width} × ${p.site.depth} ft${sb?` · ${sb} ft setback`:''} · front = triangle</text>${exporting?`<text x="0" y="${p.site.depth+9}" font-size="1.8" fill="#526249">Concept layout · source CAD ${asset.source_revision.slice(0,12)} · engineering review pending</text>`:''}</svg>`;
 }
 function renderPlan(){if(!camera)fitCamera();$('plan').innerHTML=planSvg();}
 function renderPalette(){
@@ -128,11 +131,18 @@ function findSelected(doc=p){
   if(cab) return {kind:'cabin',item:cab,label:`Cabin ${doc.instances.indexOf(cab)+1}`};
   const feat=(doc.features||[]).find(j=>j.id===selected);
   if(feat) return {kind:'feature',item:feat,label:moduleSpec(feat.type,doc.customHomes||[])?.name||feat.type};
+  const seg=(doc.paths||[]).find(j=>j.id===selected);
+  if(seg) return {kind:'path',item:seg,label:(PATH_TYPES[seg.kind]?.label||'Path')+` (${Math.round(Math.hypot(seg.x2-seg.x1,seg.y2-seg.y1))} ft)`};
   return null;
 }
 function renderSelection(){
   const hit=findSelected();
-  if(!hit){$('selection').innerHTML='<span>Select a cabin or village module to move or rotate it.</span>';return;}
+  if(!hit){$('selection').innerHTML='<span>Select a cabin, village module, or path to edit or remove it.</span>';return;}
+  if(hit.kind==='path'){
+    $('selection').innerHTML=`<strong>${esc(hit.label)}</strong><button id="remove">Remove path</button>`;
+    $('remove').onclick=()=>update(n=>{if(n.paths)n.paths=n.paths.filter(j=>j.id!==selected);selected=null;});
+    return;
+  }
   const i=hit.item;
   $('selection').innerHTML=`<strong>${esc(hit.label)}</strong><label>East (ft)<input id="pos-x" type="number" step="1" value="${Number(i.x.toFixed(2))}"></label><label>North (ft)<input id="pos-y" type="number" step="1" value="${Number(i.y.toFixed(2))}"></label><button id="rotate">Rotate · ${i.rotation}°</button><button id="remove">Remove</button>`;
   for(const axis of ['x','y'])$(`pos-${axis}`).onchange=e=>update(n=>{const h=findSelected(n);if(h)h.item[axis]=Number(e.target.value);});
@@ -167,9 +177,22 @@ function renderChat(){
   for(const m of p.conversation){const div=document.createElement('div');div.className='chat-message'+(m.role==='user'?' user':'');const label=document.createElement('strong');label.textContent=m.role==='user'?'YOU':'VILLAGE GUIDE';div.append(label,document.createTextNode(m.content));$('chat-log').append(div);}
   $('chat-log').scrollTop=$('chat-log').scrollHeight;
 }
+function renderSystems(){
+  const el=$('systems-dashboard'), sum=$('systems-summary');
+  if(!el)return;
+  const s=villageSystems(p);
+  if(sum)sum.textContent=`· ${s.residentsMin}–${s.residentsMax} residents · ${s.pvKw} kW PV · ${s.waterGal.toLocaleString()} gal water`;
+  el.innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;margin:8px 0;font-size:12px;">`+
+    `<div style="padding:8px;border:1px solid var(--line);border-radius:6px;background:#f7faee;"><strong>Housing</strong><div>${s.cabins} cabins${s.customHomesPlaced?` + ${s.customHomesPlaced} CAD`:''}</div><small class="muted">${s.residentsMin}–${s.residentsMax} residents</small></div>`+
+    `<div style="padding:8px;border:1px solid var(--line);border-radius:6px;background:#f3f7fc;"><strong>Energy</strong><div>${s.pvKw} kW PV (${s.pvCount}×)</div><small class="muted">${s.storageKwh} kWh battery · ~${s.estLoadKw} kW load</small></div>`+
+    `<div style="padding:8px;border:1px solid var(--line);border-radius:6px;background:#f1f9fb;"><strong>Water &amp; Waste</strong><div>${s.waterGal.toLocaleString()} gal (${s.cisternCount}×)</div><small class="muted">${s.purificationCount} purif. · ${s.biodigesterCount} biodig.</small></div>`+
+    `<div style="padding:8px;border:1px solid var(--line);border-radius:6px;background:#faf6ee;"><strong>Shared &amp; Food</strong><div>${s.kitchenCount} kit. · ${s.bathCount} bath</div><small class="muted">${s.growingSqFt} sq ft growing</small></div>`+
+    `</div>`;
+}
 function render(fit=false){
   if(fit)fitCamera();
   $('name').value=p.name;$('site-width').value=p.site.width;$('site-depth').value=p.site.depth;$('gap').value=p.gap;
+  if($('setback'))$('setback').value=p.setback||0;
   $('site-notes').value=p.notes;$('shared-notes').value=p.shared;$('palette-set').value=p.palette;
   const featCount=(p.features||[]).length;
   $('count').textContent=`${p.instances.length} / 12 cabins`+(featCount?` · ${featCount} module${featCount===1?'':'s'}`:'');$('add').disabled=p.instances.length>=12;
@@ -178,7 +201,7 @@ function render(fit=false){
   $('next').textContent=p.step===3?'Review my layout':'Continue →';
   $('steps').innerHTML=STEPS.map((s,i)=>`<button data-step="${i}" aria-label="Step ${i+1}: ${s.title}" ${i===p.step?'aria-current="step"':''}>${i+1}</button>`).join('');
   $('steps').querySelectorAll('button').forEach(b=>b.onclick=()=>goStep(Number(b.dataset.step)));
-  renderPalette();renderPlan();renderSelection();renderChecks();renderChat();
+  renderPalette();renderPlan();renderSelection();renderChecks();renderSystems();renderChat();
   const clearP=$('clear-paths');if(clearP)clearP.hidden=!(p.paths&&p.paths.length);
   if(view&&mode==='3d'){view.render(viewProject(p,asset),selected,{fitView:fit});if(typeof view.setSunHour==='function')view.setSunHour(sunHour);}
 }
@@ -240,6 +263,7 @@ function wire(){
   $('name').onchange=e=>update(n=>{n.name=e.target.value.trim();});
   for(const key of ['width','depth'])$(`site-${key}`).onchange=e=>update(n=>{n.site[key]=Number(e.target.value);},{fit:true});
   $('gap').onchange=e=>update(n=>{n.gap=Number(e.target.value);});
+  $('setback')?.addEventListener('change',e=>update(n=>{n.setback=Number(e.target.value);}));
   $('site-notes').onchange=e=>update(n=>{n.notes=e.target.value;});$('shared-notes').onchange=e=>update(n=>{n.shared=e.target.value;});
   $('next').onclick=()=>{
     if(p.step===1&&p.instances.length!==12){notice('Place all twelve cabins before continuing, or use an arrangement button.',true);return;}
@@ -308,6 +332,11 @@ function wire(){
   $('orbit-view').onclick=()=>{navigationMode='orbit';renderNavigation();};
   $('save').onclick=()=>download(JSON.stringify(p,null,2)+'\n','iconic-village.json','application/json');
   $('export').onclick=()=>download(planSvg(true),'iconic-village-plan.svg','image/svg+xml');
+  $('export-obj')?.addEventListener('click',()=>{
+    if(!p.instances.length&&!(p.features||[]).length){notice('Place at least one cabin or village module before exporting 3D.',true);return;}
+    download(exportVillageObj(p,asset),'iconic-village.obj','text/plain');
+    notice('Exported 3D village (.obj in meters). Open in Blender, FreeCAD, or MeshLab.');
+  });
   $('open').onclick=()=>$('file').click();
   $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>250000)throw Error('Village project files must be under 250 KB.');const next=validateProject(JSON.parse(await f.text()),asset);commit(next,{fit:true});selected=null;renderSelection();notice('Village project opened.');}catch(e){notice(e.message+' Your current layout is retained.',true);}finally{$('file').value='';}};
   $('chat-form').onsubmit=e=>{e.preventDefault();const text=$('question').value.trim();if(!text)return;$('question').value='';ask(text);};
@@ -329,6 +358,8 @@ function wire(){
       }
       e.preventDefault();return;
     }
+    const pathEl=e.target.closest('[data-path-id]');
+    if(pathEl){selected=pathEl.dataset.pathId;renderSelection();renderPlan();e.preventDefault();return;}
     const group=e.target.closest('[data-cabin],[data-feature]');
     if(group){
       const id=group.dataset.cabin||group.dataset.feature;

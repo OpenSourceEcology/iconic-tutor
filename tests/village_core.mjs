@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {ICONS,FT,VILLAGE_MODULES,PATH_TYPES,parseIconicCadHome,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin} from '../web/js/village-core.js';
+import {ICONS,FT,VILLAGE_MODULES,PATH_TYPES,parseIconicCadHome,villageSystems,exportVillageObj,freshProject,validateProject,layout,review,envelope,featureEnvelope,placeFeature,viewProject,tutorAnswer,filterIcons,SETS,individualCabin} from '../web/js/village-core.js';
 const asset=JSON.parse(fs.readFileSync(new URL('../web/data/village/cabin.json',import.meta.url)));
 const p=freshProject(asset);
 assert.equal(ICONS.length,31);assert.equal(ICONS.filter(i=>i.available).length,Object.keys(VILLAGE_MODULES).length);
@@ -93,9 +93,23 @@ withCad.features.push(placeFeature(withCad,`custom:${imported.id}`,asset));
 withCad.paths.push({id:'path-1',kind:'water',x1:10,y1:10,x2:60,y2:60});
 assert.deepEqual(validateProject(withCad,asset),withCad);
 const cadScene=viewProject(withCad,asset);
-assert.equal(cadScene.instances.length,1);
-assert.equal(cadScene.assets.length,2,'cabin + imported Iconic CAD home asset');
+assert.equal(cadScene.instances.length,2,'imported home + 1 infrastructure path');
+assert.equal(cadScene.assets.length,3,'cabin + imported home + path strip');
 assert.ok(cadScene.assets[1].parts.length>=5,'imported home has 4 walls + slab');
+// Campus systems dashboard, setbacks, and 3D .OBJ export
+const sysProj=layout(p,asset,'courtyard');
+sysProj.features.push(placeFeature(sysProj,'pv',asset));
+sysProj.features.push(placeFeature(sysProj,'water_storage',asset));
+sysProj.features.push(placeFeature(sysProj,'grow_box',asset));
+const sys=villageSystems(sysProj);
+assert.equal(sys.cabins,12);
+assert.equal(sys.pvKw,3.2);
+assert.equal(sys.waterGal,2500);
+assert.equal(sys.growingSqFt,72);
+sysProj.setback=25;
+assert.ok(review(sysProj,asset).outside.length>0,'25 ft setback flags perimeter cabins');
+const obj=exportVillageObj(sysProj,asset);
+assert.ok(obj.includes('o cabin-1')&&obj.includes('\nv ')&&obj.includes('\nf '),'valid Wavefront OBJ output');
 // Backward compatibility: v1 project without features field still validates
 const legacyV1=layout(p,asset,'rows');delete legacyV1.features;
 assert.deepEqual(validateProject(legacyV1,asset),legacyV1);

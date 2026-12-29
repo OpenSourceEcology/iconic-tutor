@@ -116,11 +116,13 @@ export function moduleSpec(type, customHomes = []) {
 }
 
 export const freshProject = (asset) => ({format: "iconic-village", version: 1, asset_id: CABIN_ID, source_revision: asset.source_revision,
-  name: "A village of twelve", site: {width: 140, depth: 120}, gap: 10, step: 0, palette: "all", notes: "", shared: "", instances: [], features: [], customHomes: [], paths: [], conversation: []});
+  name: "A village of twelve", site: {width: 140, depth: 120}, gap: 10, setback: 0, step: 0, palette: "all", notes: "", shared: "", instances: [], features: [], customHomes: [], paths: [], conversation: []});
 export function validateProject(p, asset) {
   const bounded = (n, a, b) => typeof n === "number" && Number.isFinite(n) && n >= a && n <= b;
   if (!p || p.format !== "iconic-village" || p.version !== 1 || p.asset_id !== CABIN_ID || p.source_revision !== asset.source_revision) throw Error("This file does not reference the installed village cabin revision.");
   if (typeof p.name !== "string" || !p.name.trim() || p.name.length > 120 || !bounded(p.site?.width,40,1000) || !bounded(p.site?.depth,40,1000) || !bounded(p.gap,0,100) || !Number.isInteger(p.step) || !STEPS[p.step] || !Object.hasOwn(SETS,p.palette)) throw Error("Invalid project name, site size, spacing or lesson step.");
+  const setback = p.setback == null ? 0 : p.setback;
+  if (!bounded(setback, 0, Math.min(p.site.width, p.site.depth) / 2 - 5)) throw Error("Invalid property setback.");
   if (![p.notes,p.shared].every(s=>typeof s === "string" && s.length <= 4000)) throw Error("Project notes must be under 4,000 characters.");
   if (!Array.isArray(p.instances) || p.instances.length > 12) throw Error("This lesson supports up to twelve cabins.");
   const ids = new Set();
@@ -272,9 +274,11 @@ export function individualCabin(p, asset) {
 }
 export function review(p,asset) {
   const outside=[],overlaps=[],close=[];
+  const sb = p.setback || 0;
+  const minX = sb, minY = sb, maxX = p.site.width - sb, maxY = p.site.depth - sb;
   const boxes=p.instances.map(i=>envelope(i,asset));
   boxes.forEach((a,i)=>{
-    if(a.x < -1e-7 || a.y < -1e-7 || a.x+a.w > p.site.width+1e-7 || a.y+a.d > p.site.depth+1e-7) outside.push(i+1);
+    if(a.x < minX-1e-7 || a.y < minY-1e-7 || a.x+a.w > maxX+1e-7 || a.y+a.d > maxY+1e-7) outside.push(i+1);
     for(let j=i+1;j<boxes.length;j++) {
       const b=boxes[j],dx=Math.max(a.x-b.x-b.w,b.x-a.x-a.w),dy=Math.max(a.y-b.y-b.d,b.y-a.y-a.d);
       if(dx < -1e-7 && dy < -1e-7) overlaps.push([i+1,j+1]);
@@ -287,7 +291,7 @@ export function review(p,asset) {
   const fboxes = feats.map(f => ({ id: f.id, name: moduleSpec(f.type, p.customHomes || [])?.short || f.type, box: featureEnvelope(f, p.customHomes || []) }));
   fboxes.forEach((fa, i) => {
     const a = fa.box;
-    if (a.x < -1e-7 || a.y < -1e-7 || a.x + a.w > p.site.width + 1e-7 || a.y + a.d > p.site.depth + 1e-7) featureOutside.push(fa.id);
+    if (a.x < minX - 1e-7 || a.y < minY - 1e-7 || a.x + a.w > maxX + 1e-7 || a.y + a.d > maxY + 1e-7) featureOutside.push(fa.id);
     boxes.forEach((b, ci) => {
       const dx = Math.max(a.x - b.x - b.w, b.x - a.x - a.w), dy = Math.max(a.y - b.y - b.d, b.y - a.y - a.d);
       if (dx < -1e-7 && dy < -1e-7) featureOverlaps.push([fa.id, `cabin ${ci + 1}`]);
@@ -399,7 +403,97 @@ export function viewProject(p,asset) {
     const w = spec.w * FT, d = spec.d * FT;
     instances.push({ id: f.id, asset_id: aid, position: [f.x*FT - c*w/2 + s*d/2, f.y*FT - s*w/2 - c*d/2, 0], rotation: [0, 0, f.rotation] });
   }
+  // Render infrastructure paths as thin 3D ground strips
+  for (const seg of (p.paths || [])) {
+    const pt = PATH_TYPES[seg.kind] || PATH_TYPES.walkway;
+    const dx = (seg.x2 - seg.x1) * FT, dy = (seg.y2 - seg.y1) * FT;
+    const len = Math.hypot(dx, dy);
+    if (len < 10) continue;
+    const width = seg.kind === "walkway" ? 4 * FT : 1.2 * FT;
+    const aid = `vcs_path_${seg.id}`;
+    const angDeg = Math.atan2(dy, dx) * 180 / Math.PI;
+    assets.push({
+      id: aid, source_id: aid, domain: "village", title: pt.label,
+      bounds: [0, -width / 2, 0, len, width / 2, 60],
+      parts: [{ id: "strip", color: pt.color, mesh: boxMesh(0, -width / 2, 0, len, width / 2, 60) }],
+    });
+    instances.push({ id: seg.id, asset_id: aid, position: [seg.x1 * FT, seg.y1 * FT, 0], rotation: [0, 0, angDeg] });
+  }
   return { assets, instances };
+}
+
+// Conceptual campus resource & systems balance computed from placed cabins & modules.
+export function villageSystems(p) {
+  const feats = p.features || [];
+  const count = t => feats.filter(f => f.type === t).length;
+  const customHomesPlaced = feats.filter(f => typeof f.type === "string" && f.type.startsWith("custom:")).length;
+  const cabins = p.instances.length;
+  const dwellings = cabins + customHomesPlaced;
+  const pvCount = count("pv");
+  const powerWallCount = count("power_wall");
+  const cisternCount = count("water_storage");
+  const purificationCount = count("water_purification");
+  const biodigesterCount = count("biodigester");
+  const kitchenCount = count("kitchen") + count("production_kitchen");
+  const bathCount = count("bath_shower");
+  const growTypes = ["grow_box", "grow_column", "living_wall", "tree_module"];
+  const growingSqFt = feats
+    .filter(f => growTypes.includes(f.type))
+    .reduce((s, f) => s + (VILLAGE_MODULES[f.type].w * VILLAGE_MODULES[f.type].d), 0);
+  return {
+    cabins,
+    customHomesPlaced,
+    residentsMin: dwellings * 2,
+    residentsMax: dwellings * 4,
+    pvCount,
+    pvKw: Math.round(pvCount * 3.2 * 10) / 10,
+    estLoadKw: Math.round(dwellings * 1.5 * 10) / 10,
+    powerWallCount,
+    storageKwh: Math.round(powerWallCount * 13.5 * 10) / 10,
+    cisternCount,
+    waterGal: cisternCount * 2500,
+    purificationCount,
+    biodigesterCount,
+    kitchenCount,
+    bathCount,
+    growingSqFt,
+  };
+}
+
+// Export the assembled 3D village (cabins + VCS modules + imported Iconic CAD homes + paths)
+// as a standard Wavefront .OBJ file in meters (mm / 1000).
+export function exportVillageObj(p, asset) {
+  const scene = viewProject(p, asset);
+  const byId = new Map(scene.assets.map(a => [a.id, a]));
+  const lines = [
+    `# Iconic Tutor Village 3D Export — ${p.name}`,
+    `# Units: meters (Z-up) · ${scene.instances.length} objects`,
+  ];
+  let vOffset = 1;
+  for (const inst of scene.instances) {
+    const a = byId.get(inst.asset_id);
+    if (!a || !Array.isArray(a.parts)) continue;
+    lines.push(`o ${inst.id.replace(/\s+/g, "_")}`);
+    const rad = (inst.rotation[2] || 0) * Math.PI / 180;
+    const c = Math.cos(rad), s = Math.sin(rad);
+    const [tx, ty, tz] = inst.position;
+    for (const part of a.parts) {
+      const verts = part.mesh?.vertices || [];
+      const idxs = part.mesh?.indices || [];
+      for (let i = 0; i + 2 < verts.length; i += 3) {
+        const vx = verts[i], vy = verts[i + 1], vz = verts[i + 2];
+        const wx = (tx + c * vx - s * vy) / 1000;
+        const wy = (ty + s * vx + c * vy) / 1000;
+        const wz = (tz + vz) / 1000;
+        lines.push(`v ${wx.toFixed(4)} ${wy.toFixed(4)} ${wz.toFixed(4)}`);
+      }
+      for (let i = 0; i + 2 < idxs.length; i += 3) {
+        lines.push(`f ${idxs[i] + vOffset} ${idxs[i + 1] + vOffset} ${idxs[i + 2] + vOffset}`);
+      }
+      vOffset += Math.floor(verts.length / 3);
+    }
+  }
+  return lines.join("\n") + "\n";
 }
 export function tutorAnswer(text,p,asset) {
   const q=text.toLowerCase(), report=review(p,asset);
