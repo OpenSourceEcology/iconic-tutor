@@ -49,7 +49,26 @@ try {
   const download = page.waitForEvent("download");
   await page.locator("#export-cad").click();
   assert((await download).suggestedFilename().endsWith(".FCStd"));
+  // The practice plate and machine build evidence have distinct sources.
+  await page.locator("#machine-study").waitFor();
+  const source = page.locator("#machine-open");
+  assert.match(await source.getAttribute("href"), /AxisMotorSideFinalVideo\.mp4#t=29$/);
+  await page.selectOption("#machine-family", "LifeTrac");
+  await page.locator('#machine-frame img[src$="LifeTrac6Build1.jpg"]').evaluate((img) => img.decode());
+  assert.match(await page.locator("#machine-cad").innerText(), /hydraulic motor coupler/);
+  await page.fill("#machine-observation", "Check both eyes against a drawing.");
+  const note = page.waitForEvent("download");
+  await page.click("#machine-save");
+  assert.equal((await note).suggestedFilename(), "ose-lifetrac-note.txt");
+  await page.selectOption("#machine-source", { label: "Album · LifeTrac broken shaft 2021" });
+  assert(await page.locator("#machine-frame").isHidden());
+  assert.equal(await page.inputValue("#machine-observation"), "");
+  assert.match(await page.locator("#machine-question").innerText(), /cause unresolved/);
+  const contribution = new URL(await page.locator("#machine-contribute").getAttribute("href"), page.url());
+  assert.equal(contribution.searchParams.get("machine"), "LifeTrac");
+  assert.equal(contribution.searchParams.get("album"), await page.inputValue("#machine-source"));
   await page.locator('[data-domain="house"]').click();
+  assert(await page.locator("#machine-media").isHidden());
   assert.equal(
     await page.locator("#instance-count").textContent(),
     "12 placed modules",

@@ -1,0 +1,27 @@
+.lesson-media{margin:1.2rem 0;padding:1rem;min-width:0;border:1px solid #c0cdb9;border-radius:8px;background:#f2f6eb;overflow-wrap:anywhere;color:#283f30;font-size:.95rem}
+.lesson-media h3,.kickoff .lesson-media h3{margin:0;font-size:1.07rem;font-weight:700}
+.lesson-media p{margin:.35rem 0 .7rem}
+.lesson-media a{color:#155d43;text-underline-offset:.18em}
+.lesson-media button{padding:.4rem .7rem;background:white;color:#215234;border:1px solid #809b79;border-radius:5px;font-size:.87rem;cursor:pointer}
+.lesson-media button:hover{background:#e5ecd9}
+.build-frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.7rem;margin:.7rem 0}
+.build-frames figure{display:flex;flex-direction:column;margin:0;background:white;border-radius:5px;overflow:hidden;border:1px solid #c0cdb9}
+.build-frames img{width:100%;display:block;height:clamp(9rem,21vw,15rem);object-fit:contain;background:#1a2c26}
+.build-frames figcaption{display:flex;align-items:start;flex-direction:column;gap:.35rem;padding:.75rem;font-size:.9rem;flex:1}
+.build-frames small{color:#495e4b;margin-bottom:.3rem}
+.build-frames figcaption>:last-child{margin-top:auto}
+.build-source{display:flex;gap:.7rem 1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:.8rem 0;border-top:1px solid #c0cdb9}
+.build-source div{flex:1 1 min(18rem,100%)}
+.build-source span{display:block}
+.build-source a:first-child{font-weight:650}
+/* Keep the drawing and the instructions near each other on a narrow screen.
+   The exposed edge of the next frame and the scrollbar show more views. */
+.lesson-media{container-type:inline-size}
+@container (max-width:41rem){
+  .build-frames:has(figure+figure){display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:.35rem}
+  .build-frames:has(figure+figure) figure{flex:0 0 min(91%,18rem);scroll-snap-align:start}
+  .build-frames a:focus-visible{outline-offset:-2px}
+}
+.frame-actions{display:flex;gap:.4rem .85rem;align-items:center;flex-wrap:wrap;font-size:.87rem}
+#prior-review{padding:.8rem 1.1rem;border-left:4px solid var(--dim);background:var(--sheet);overflow-wrap:anywhere}
+#prior-review h3{margin-top:0}

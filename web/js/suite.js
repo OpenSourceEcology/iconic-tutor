@@ -6,12 +6,12 @@ const file = location.pathname.split('/').pop() || (document.querySelector('.des
 const query = new URLSearchParams(location.search);
 const isPart = file === 'coach.html' && query.has('part');
 const groups = [
-  ['Learn', [['kickoff.html','Add to the wiki'], ['studio.html','Studio lessons'], ['village.html','Village design'], ['learn.html?track=freecad','FreeCAD lessons'],
+  ['Learn', [['kickoff.html','Add to the wiki'], ['studio.html','Studio lessons'], ['studio.html?lesson=machines&machine=LifeTrac#machine-media','Tractor and machine evidence'], ['village.html','Village design'], ['learn.html?track=freecad','FreeCAD lessons'],
     ['learn.html?track=wiki','Wiki and sharing'], ['parts.html#academy','Practice with a partner'], ['book.html','Mini OSE Book']]],
   ['Parts library', [['parts.html','Check a part'], ['parts.html#cad','Search CAD files'], ['parts.html#sources','Source libraries'],
     ['slide-icons.html','Slides to FreeCAD'], ['part-reviews.html','Part registry reviews']]],
   ['Module library', [['plans.html','House plans'], ['generators.html','House generators'], ['water.html','Water meter model'], ['evidence.html','Photo evidence'], ['evidence.html#media','Video Gallery'], ['markup.html','Mark up a drawing'], ['author.html','Build a module package'], ['extract.html','Module interview'],
-    ['contribute.html','Choose a contribution'], ['review.html','Submission review']]],
+    ['contribution.html','Document or improve'], ['contribute.html','Choose a contribution'], ['review.html','Submission review']]],
   ['Iconic CAD', [['https://iconic-cad.goodancestor.com/','Project home'],
     ['https://opensourceecology.github.io/iconic-cad/machines.html','Machine workbench'],
     ['https://starterkit.goodancestor.com/#files','Starter Kit files']]]

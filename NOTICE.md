@@ -68,3 +68,18 @@ The 20 previews in `web/data/water/setter/` are from Open Source Ecology’s
 The accompanying frames.json records the album, original photo identifiers,
 sequence and preview checksums. Photos retain their source attribution and
 terms. Draft observations are provided for review.
+
+## Build comparisons
+
+The file names in `web/data/build-evidence.json` identify OSE wiki sources.
+The 5104, 5107, 5095, 5097 and 5129 JPEGs are selected frames from Nathan
+Cooke’s [field videos](https://wiki.opensourceecology.org/wiki/Nathan_Cooke_Log).
+The Axis stills show a CAD assembly from
+[AxisMotorSideFinalVideo.mp4](https://wiki.opensourceecology.org/wiki/File:AxisMotorSideFinalVideo.mp4),
+uploaded by Tazmanian60. The gallery also uses OSE wiki photographs by or
+uploaded by Goto, Davepreiss, WikiSysop and Ryan Lutz. Each source, original
+timestamp where applicable and credit accompanies its comparison. The porch
+and LifeTrac photos use the wiki's smaller previews. The wiki specifies
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) unless
+otherwise indicated. The derived stills retain these terms. Linked external
+albums are subject to their own terms.

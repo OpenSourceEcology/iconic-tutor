@@ -13,6 +13,7 @@ import {
   contributionFiles,
   escapeXml,
 } from "./studio-core.js";
+import { showMachineMedia } from "./machine-media.js";
 import { mountAlignment } from "./mount-preview.js";
 import { createStudioView } from "./studio-view.js?v=20260912-village-4";
 import {
@@ -612,6 +613,7 @@ function render({ fit = false } = {}) {
   $("rotate").disabled = busy || !instance();
   $("comparison-panel").hidden = !candidate;
   $("machine-interface").hidden = domain !== "machines";
+  showMachineMedia(domain === "machines", download);
   const mount =
     domain === "machines" &&
     project().assets.some((a) => a.source_id === "motor_mount_plate");
@@ -1595,7 +1597,8 @@ async function init() {
       conversations.machines = [];
       remember();
     }
-    const requested = new URLSearchParams(location.search).get("lesson");
+    const params = new URLSearchParams(location.search);
+    const requested = params.get("lesson") || (params.has("machine") ? "machines" : null);
     if (["house", "machines"].includes(requested)) domain = requested;
     document
       .querySelectorAll("[data-domain]")

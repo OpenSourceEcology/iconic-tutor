@@ -1,3 +1,4 @@
+import {albums, lessonMedia, loadCatalog} from './lesson-media.js';
 import {setupGallery} from './media-gallery.js';
 import {schemaFile,wikitext,START,END} from './kickoff-core.js';
 import {schemaFileName,saveFile} from './wiki-file.js';
@@ -12,9 +13,11 @@ const load = async path => {
   return data;
 };
 const requested = new URLSearchParams(location.search).get('about');
+const directoryOnly = !requested && location.hash === '#media';
 const id = /^ICHL-\d{3}$/.test(requested) ? requested : 'ICHL-011';
 const item = await load('data/kickoff/'+id+'.json');
 const schemas = await load('data/kickoff/schemas.json');
+if (requested === id) lessonMedia($('lesson-media'), id, {framesOnly: true});
 if(id!=='ICHL-011') $('back').nextElementSibling.hidden=true;
 $('back').textContent = id+' · '+item.name;
 $('back').href = 'kickoff.html?about='+id;
@@ -162,26 +165,51 @@ $('join').onsubmit = async e=>{
     const res = await fetch('/api/credits/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code})});
     if(!res.ok) throw Error((await res.json()).error);
     $('join').hidden = true;
-    await search();
+    await openSearch();
     refreshGallery();
   } catch(err) { note(err.message); }
 };
+// A similarity search ranks the entire index, including images unrelated to the
+// module. Start with the exact folder, or leave the broad search to the learner.
+async function openSearch() {
+  const data = await loadCatalog();
+  const selected = new URLSearchParams(location.search).get('album');
+  const folder = data && albums(data).find(row => row.modules.includes(id) && row.hosted_folder &&
+    (!selected || row.id === selected))?.hosted_folder;
+  if (folder) {
+    $('q').value = '';
+    $('folder').value = folder;
+    return search();
+  }
+  // A local server can also be the static preview. Probe without showing matches.
+  if (!workshop) await load('/api/media?folder=' + encodeURIComponent(id + '/'));
+  $('local').hidden = false;
+  $('prev').hidden = $('next').hidden = true;
+  $('count').textContent = 'No indexed folder is linked here. Search the collection by description or path.';
+}
 try { workshop = (await load('deployment.json')).workshop===true; } catch { /* the workstation server has no deployment file */ }
-if(workshop) {
+if (directoryOnly) {
+  document.querySelector('h1').textContent = 'OSE Video Gallery';
+  $('back').textContent = 'Choose a module to document';
+  $('back').href = 'kickoff.html';
+  $('back').nextElementSibling.hidden = true;
+  $('review-workspace').hidden = true;
+  $('media-filter').querySelector('[value=module]').hidden = true;
+} else if(workshop) {
   $('inspect').textContent = 'Review with workshop AI';
   try {
-    if((await load('/api/credits/status')).authenticated) await search();
+    if((await load('/api/credits/status')).authenticated) await openSearch();
     else { $('join').hidden=false; $('invite').value=invitation||''; note('Sign in with your workshop invitation to search photos.'); }
   } catch(err) { note(err.message); }
 } else if(location.hostname==='127.0.0.1') {
-  try { await search(); } catch { $('offline').hidden=false; }
+  try { await openSearch(); } catch { $('offline').hidden=false; }
 } else $('offline').hidden=false;
 if(!$('offline').hidden) {
   if(id==='ICHL-011') await album().catch(()=>note('Could not load the meter sequence. You can still choose your own photos.'));
   $('offline').querySelector('details').open=$('sample').hidden;
 }
 
-const refreshGallery = setupGallery(id, load, async album => {
+const refreshGallery = setupGallery(directoryOnly ? '' : id, async album => {
   $('folder').value = album.hosted_folder || '';
   $('q').value = album.hosted_folder ? '' : album.title;
   $('local').scrollIntoView();

@@ -1526,3 +1526,55 @@ dialog::backdrop {
   color: #3e602b;
   font-weight: 600;
 }
+
+#machine-media {
+  padding: 20px;
+  border-top: 1px solid var(--line);
+  background: var(--white);
+  font-size: 14px;
+  line-height: 1.5;
+  scroll-margin-top: 24px;
+  overflow-wrap: anywhere;
+}
+#machine-media h3 { font-size: 19px; }
+#machine-media p { margin: 6px 0 12px; }
+#machine-media label { display: block; font-weight: 600; }
+#machine-media select,
+#machine-media textarea {
+  display: block;
+  width: 100%;
+  margin: 4px 0 12px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 9px;
+  border: 1px solid #a9b6a1;
+  border-radius: 6px;
+  color: var(--ink);
+  background: var(--paper);
+}
+#machine-frame { margin: 8px 0 12px; }
+#machine-frame img {
+  display: block;
+  width: 100%;
+  height: clamp(160px, 28vw, 320px);
+  object-fit: contain;
+  background: #202d24;
+  border-radius: 6px;
+}
+#machine-media small, #machine-frame figcaption {
+  display: block;
+  margin: 6px 0 12px;
+  color: #505d51;
+  font-size: 12px;
+}
+#machine-media a, #machine-task a { color: var(--forest); text-underline-offset: 3px; }
+#machine-open { font-weight: 600; }
+#machine-save { background: var(--green); font-size: 13px; }
+#machine-reviewed {
+  padding: 12px;
+  margin: 0 0 12px;
+  background: #edf2df;
+  border-left: 4px solid var(--forest);
+}
+#machine-reviewed p:last-child { margin-bottom: 0; }

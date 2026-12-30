@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Iconic Tutor · Learn by making</title>
-    <link rel="stylesheet" href="css/studio.css?v=20260912-village-4" />
+    <link rel="stylesheet" href="css/studio.css?v=machine-media-1" />
     <link rel="stylesheet" href="css/home.css?v=2" />
     <script type="importmap">
       {
@@ -131,6 +131,7 @@
                 <span>● Gold: your plate</span><span>● Blue: frame rails</span
                 ><span>● Black: motor</span>
               </p>
+              <a href="#machine-media">Compare the demo with Universal Axis and LifeTrac builds ↓</a>
               <button id="download-axis" hidden>
                 Download my previous Axis study
               </button>
@@ -259,6 +260,33 @@
                 aria-label="Original and variant 3D comparison"
               ></div>
               <div id="comparison-details"></div>
+            </section>
+            <section id="machine-media" hidden aria-labelledby="machine-heading">
+              <p class="eyebrow">GLOBAL VILLAGE CONSTRUCTION SET</p>
+              <h3 id="machine-heading">Compare a machine with a build</h3>
+              <p>The gold plate is a practice design. Check the actual motor and mounting points for each build before comparing dimensions.</p>
+              <p id="machine-status" role="status">Loading machine sources…</p>
+              <div id="machine-study" hidden>
+                <label>Machine or collection<select id="machine-family"></select></label>
+                <aside id="machine-reviewed" hidden aria-live="polite">
+                  <strong>Reviewed in this browser</strong>
+                  <p id="machine-revision"></p>
+                  <p id="machine-next"></p>
+                </aside>
+                <p id="machine-cad"></p>
+                <label>Evidence to check<select id="machine-source"></select></label>
+                <figure id="machine-frame" hidden>
+                  <a target="_blank" rel="noopener" title="Enlarge this view"><img alt="" loading="lazy" /></a>
+                  <figcaption></figcaption>
+                </figure>
+                <a id="machine-open" target="_blank" rel="noopener noreferrer"></a>
+                <p id="machine-question"></p>
+                <label>What can you verify? <textarea id="machine-observation" rows="3" placeholder="Cite a frame or timestamp. Describe one detail and one open question."></textarea></label>
+                <button id="machine-save" disabled>Download field note</button>
+                <a id="machine-contribute" target="_blank" rel="noopener">Document or improve ↗</a>
+                <small>Notes stay in this tab until you leave or reload. Download each one separately.</small>
+              </div>
+              <a href="https://wiki.opensourceecology.org/wiki/Video_Gallery" target="_blank" rel="noopener noreferrer">OSE Video Gallery ↗</a>
             </section>
             <details id="machine-interface" hidden>
               <summary>What is this based on?</summary>
@@ -406,6 +434,6 @@
       <div id="review-content"></div>
       <button id="ack-review" class="primary">I’ve inspected the checks</button>
     </dialog>
-    <script type="module" src="js/studio.js?v=workshop-1"></script>
+    <script type="module" src="js/studio.js?v=machine-media-1"></script>
   </body>
 </html>

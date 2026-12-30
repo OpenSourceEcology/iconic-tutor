@@ -62,3 +62,13 @@ sudo -u ose-tutor python3 /opt/ose-tutor/current/scripts/coach_workshop.py --dat
 ```
 
 A review covers up to four photos. Each participant can run 100 per day, and two run at a time. If the worker or model stops, the page says so and keeps the notes already written. The rest of the workshop carries on. To turn photo search off, remove the two `OSE_MEDIA` settings, restart the workshop and stop `ose-media.service`.
+
+## Compare a build and leave a revision
+
+Start with [wall framing](https://opensourceecology.github.io/iconic-tutor/kickoff.html?about=ICHL-015) or [LifeTrac](https://opensourceecology.github.io/iconic-tutor/studio.html?lesson=machines&machine=LifeTrac#machine-media). Open **Document or improve** beside a source. **Document** starts from a gap. **Improve** starts from a claim or an earlier contribution. Compare the source with the drawing, mark a detail, record a finding and leave a question. Wall drawings show two reference configurations. The photo may show a different build.
+
+**Create contribution report** saves the revision on this browser and offers print, PDF and JSON handoff. When using your own photo, review any visible personal information before printing. JSON stores the reference, marker and notes. The image stays in the open page. Send it separately if permission allows. Open a shared JSON from the same module or machine to review it.
+
+The app checks that the report is complete and the reference is available in the catalog. Functional checks, engineering reviews, independent replication and physical tests each require their own record. A person must check those claims. Local names are self-reported. **Request a change** keeps feedback beside the revision. **Reuse in this browser** shows the latest locally reviewed note and question in that lesson. A revision starts a new record with a link to the previous one and fresh validation fields. Imported decisions require a new local review. No action publishes to the wiki, changes the source model or trains a model.
+
+The gallery directory and supplemental project sources are in `web/data/media-sources.json`. Build frames, timestamps and photo credits are in `web/data/build-evidence.json`. The extraction time is in seconds from the start of each wiki clip. To repeat the report and review checks run `node scripts/verify_report.mjs` against the Pages preview.

@@ -1,5 +1,7 @@
 // Pick a part or a house module, talk it through with any chatbot, and check the draft it writes.
 import {boxPart, collect, evidenceFor, hasWork, inches, promptFor, readDraft, schemaFile, schemaOf, schemaWork, talkURL, wikitext} from './kickoff-core.js';
+import {accepted} from './contribution-record.js';
+import {buildFrames, lessonMedia, loadCatalog, sources, taskFor} from './lesson-media.js';
 import {validatePart} from './part-model.js';
 import {safeLink} from './part-file.js';
 import {saveFile, schemaFileName, uploadURL} from './wiki-file.js';
@@ -85,13 +87,30 @@ function review() {
   $('wiki').value = wikitext(item, schemas, all, name); $('talk').href = talkURL(item);
 }
 
-function show(next) {
+function show(next, selected) {
   item = next;
   const kept = recall();
   measured = kept.measured && typeof kept.measured === 'object' ? kept.measured : {};
   $('name').textContent = item.name; $('about').textContent = item.about || ''; $('job').textContent = item.job || '';
   const links = evidenceFor(item), scope = links.length && item.known.find(k => k.field === 'boundary');
   $('context').hidden = !links.length;
+  const query = new URLSearchParams({about:item.id});
+  if (item.frame) query.set('frame',item.frame);
+  if (item.album) query.set('album',item.album);
+  $('record-link').href='contribution.html?'+query;
+  const prior=accepted(item.id);
+  const box=$('prior-review');
+  box.hidden=!prior;
+  if (prior) {
+    const {record,review}=prior;
+    box.replaceChildren(
+      make('h3',{textContent:'Reviewed in this browser · '+record.area}),
+      make('p',{textContent:record.after}),
+      make('p',{textContent:'Next question · '+record.next}),
+      make('small',{textContent:record.author+' · Reviewed by '+review.by+' · '+record.verdict+' · '}),
+      make('a',{href:safeLink(record.source)||$('record-link').href,textContent:record.reference,target:'_blank',rel:'noopener noreferrer'}),
+      make('p',{},make('a',{href:$('record-link').href+'&revision='+record.id,textContent:'Read the report and continue'})));
+  }
   $('scope').textContent = scope?.text ?? '';
   $('water-example').hidden = item.id !== 'ICHL-011';
   $('evidence-tool').href = 'evidence.html?about=' + encodeURIComponent(item.id);
@@ -99,6 +118,7 @@ function show(next) {
   $('evidence-links').replaceChildren(...links.flatMap(({url, title}, i) => [
     ...(i ? [' · '] : []), make('a', {href: safeLink(url), target: '_blank', rel: 'noopener noreferrer', textContent: title}),
   ]));
+  lessonMedia($('lesson-media'), item.id, {chosen: selected, onChoose: choice => pick(item.id, choice)});
   const facts = item.known.filter(k => k !== scope);
   $('known').replaceChildren(...facts.slice(0, 8).map(k => {
     const link = safeLink(k.source.url);
@@ -121,27 +141,38 @@ function show(next) {
   chosen = '';
   for (const b of $('parts').children) b.setAttribute('aria-pressed', b.dataset.id === item.id);
   $('chosen').hidden = false;
-  history.replaceState(null, '', '?about=' + item.id + (item.album ? '&album=' + item.album : ''));
+  history.replaceState(null, '', '?about=' + item.id + (item.album ? '&album=' + item.album : item.frame ? '&frame=' + encodeURIComponent(item.frame) : ''));
   check(); choose(start); say('');
 }
 
-async function pick(id) {
+async function pick(id, choice) {
   const mine = ++turn;
   try {
     const next = parts.find(p => p.id === id) || await get(id);
     const params = new URLSearchParams(location.search);
-    let missing = false;
-    if (id.startsWith('ICHL-') && (!params.has('about') || params.get('about') === id) && params.has('album')) {
-      if (album) {
-        next.album = album.id;
-        next.job = [next.job, 'Check whether the selected gallery source applies to this module.', album.task].filter(Boolean).join(' ');
-        next.evidence = [{title: album.title, url: album.url}, ...(next.evidence ?? []).filter(s => s.url !== album.url)];
-      } else missing = true;
+    const explicit = choice !== undefined;
+    const fromLink = !explicit && (!params.has('about') || params.get('about') === id);
+    const fromAlbum = fromLink && params.has('album');
+    const fromFrame = fromLink && params.has('frame');
+    if (id.startsWith('ICHL-')) {
+      if (fromAlbum) {
+        const data = await loadCatalog();
+        choice = data && sources(data).find(a => a.id === params.get('album'));
+      }
+      else if (fromFrame) choice = (await buildFrames(id)).find(row => row.src === params.get('frame'));
+      if (choice) {
+        const url = choice.source || choice.url;
+        if (choice.src) next.frame = choice.src;
+        else next.album = choice.id;
+        next.job = [next.job, 'Check whether the selected source applies to this module.', taskFor(choice, id)].filter(Boolean).join(' ');
+        next.evidence = [{title: choice.title, url}, ...(next.evidence ?? []).filter(s => s.url !== url)];
+      }
     }
     if (mine === turn) {
       $('gallery-choice').hidden = true;
-      show(next);
-      if (missing) say('The selected album is unavailable. The module is open with its usual sources.', true);
+      show(next, choice);
+      if ((fromAlbum || fromFrame) && !choice) say('The selected source is unavailable. The module is open with its usual sources.', true);
+      else if (explicit) say(choice ? 'Source and task added to the prompt in step 3.' : 'The prompt now uses the usual module sources.');
       return true;
     }
   }
@@ -156,8 +187,8 @@ async function copy(box, what) {
 // Resolve only source IDs from the shared catalog. A URL cannot supply a task or a source.
 const params = new URLSearchParams(location.search);
 const asked = params.get('about');
-const catalog = params.has('album') ? await fetch('data/media-sources.json').then(r => r.json()).catch(() => null) : null;
-const album = catalog?.albums?.find(a => a.id === params.get('album') && safeLink(a.url));
+const catalog = params.has('album') ? await loadCatalog() : null;
+const album = catalog && sources(catalog).find(a => a.id === params.get('album'));
 const [{parts}, modules, schemas] = await Promise.all([get('parts'), get('modules'), get('schemas')]).catch(e => { say('The list could not be loaded. Reload the page.', true); throw e; });
 $('parts').append(...parts.map(p => { const b = make('button', {type: 'button', onclick: async () => { if (await pick(p.id)) $('see-h').scrollIntoView(); }}, make('strong', {textContent: p.name}), p.job); b.dataset.id = p.id; b.setAttribute('aria-pressed', 'false'); return b; }));
 $('modules').append(...modules.map(m => make('option', {value: `${m.name} (${m.id})`})));

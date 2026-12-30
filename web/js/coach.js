@@ -1,3 +1,4 @@
+import {lessonMedia} from './lesson-media.js';
 import {loadCad} from './cad-directory.js';
 import {tasks, loadPairs} from './part-tasks.js';
 import {partNoteImport,sendPartNotes} from './part-note-transfer.js';
@@ -19,6 +20,11 @@ if (partId && /^[a-f0-9]{64}$/.test(params.get('cad'))) {
 function citationButton(label, citation) {
   const cite = node('button', label);
   cite.onclick = () => {
+    if (workshop && !workshopAccount) {
+      notice('Sign in before citing a source in workshop notes.');
+      $('join').elements.invite.focus();
+      return;
+    }
     const field = $('field-note');
     if (!field.value.includes(citation)) {
       field.value = [field.value.trimEnd(), citation].filter(Boolean).join('\n');
@@ -187,6 +193,12 @@ function render() {
   lessonId = current.id;
   const moduleId = state?.project.module_id || chatDefaults().module;
   const part = moduleId.startsWith('MPL-');
+  if ($('coach-scrubber')) $('coach-scrubber').hidden = moduleId !== 'ICHL-015';
+  if ($('lesson-media').dataset.module !== moduleId) {
+    lessonMedia($('lesson-media'), moduleId, {citationButton}).then(() => {
+      if (location.hash === '#lesson-media') $('lesson-media').scrollIntoView();
+    });
+  }
   document.querySelector('h1').textContent = part ? 'Part authoring tutor' : 'Module authoring tutor';
   document.querySelector('.intro-text').textContent = part ? 'Document ' + moduleId + ' for the Master Part List. Walk through each schema and keep the evidence with your part.' : 'Follow a module from its source drawing through eleven schemas to a wiki handoff.';
   if (moduleId.startsWith('ICHL-') && moduleId !== 'ICHL-015')

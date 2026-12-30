@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document or improve · Iconic Tutor</title>
+<link rel="stylesheet" href="css/path.css"><link rel="stylesheet" href="css/suite.css"><link rel="stylesheet" href="css/contribution.css">
+<script type="module" src="js/suite.js"></script><script type="module" src="js/contribution.js"></script></head>
+<body><header class="suite"><a class="brand" href="academy.html"><b>✳</b> Iconic Tutor <span>Open Source Ecology</span></a><nav><a href="academy.html">Academy</a></nav></header>
+<main>
+<div class="bar"><a id="back" href="kickoff.html">← Return to lesson</a><button type="button" id="load-report">Open a contribution</button><input type="file" id="import" accept=".json" hidden></div>
+<p id="status" role="status"></p>
+<div id="work" hidden>
+<div class="eyebrow" id="subject"></div><h1 id="name"></h1>
+<aside id="queue" hidden><h2>Continue a contribution</h2><div id="history"></div></aside>
+<form id="editor">
+<div id="mode"><button type="button" aria-pressed="true">Document</button><button type="button" aria-pressed="false">Improve</button><span id="purpose"></span></div>
+<div class="layout">
+<section><h2>Check the evidence</h2>
+<label>Build photo, clip or source<select id="view"></select></label>
+<div id="reference-design" hidden>
+<label>Comparison drawing<select id="drawing"><option value="OC16">Wall · 16 in on center</option><option value="OC24">Wall · 24 in on center</option></select></label>
+<small>Check whether this example applies to the photographed wall. Confirm dimensions from independent records.</small>
+</div>
+<div id="reference-views"><div id="visual"></div><div id="drawing-view" hidden></div></div><div id="model"></div>
+<a id="original" target="_blank" rel="noopener noreferrer"></a>
+<p id="task"></p>
+<label>Compare your own photo (optional)<input id="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<label>Photo ID, time or build reference<input id="reference" required maxlength="300"></label>
+<label>Compare with the drawing or existing description<select id="verdict" required><option value="">Choose a finding</option></select></label>
+<label>What can you see? What remains hidden?<textarea id="observation" rows="3" required maxlength="1500"></textarea></label>
+</section>
+<section><h2>Leave one useful change</h2>
+<label>Area of work<select id="area"></select></label>
+<label id="baseline">Start with a known fact<select id="fact"></select></label>
+<label><span id="before-label">Missing information</span><textarea id="before" rows="3" required maxlength="2000"></textarea></label>
+<label><span id="after-label">Proposed addition</span><textarea id="after" required rows="4" maxlength="2000"></textarea></label>
+<label>Next question for another learner<textarea id="next" rows="2" required maxlength="1000"></textarea></label>
+<label>Contributor name or alias<input id="author" required maxlength="80"></label>
+<details><summary>Validation records</summary><p>Leave unverified checks blank. Each entry needs a reference and result. A photograph alone cannot establish engineering approval or a physical test.</p><div id="checks"></div></details>
+<button class="main">Create contribution report</button>
+<p class="quiet">Reports and review decisions stay in this browser. Use a JSON file to share a revision. JSON includes the note and source reference. Your own photo appears in print only while it is open here.</p>
+</section></div></form>
+<article id="report" hidden>
+<div class="bar"><h2>Contribution report</h2><strong id="decision"></strong></div>
+<p id="by"></p>
+<div class="compare"><section><h3>Before</h3><p id="prior"></p></section><section><h3>Proposed change</h3><p id="change"></p></section></div>
+<div class="layout"><section><div id="report-views"><div id="plate"></div><div id="comparison" hidden></div></div><h3 id="result"></h3><p id="seen"></p><p id="cite"></p></section>
+<section><h3>Validation levels</h3><ol id="levels"></ol>
+<p class="quiet">Recorded checks are contributor reports. Confirm results against their sources before relying on them.</p>
+<h3>Next question</h3><p id="question"></p><p id="feedback"></p></section></div>
+<div class="actions"><button id="print" class="main">Print or save PDF</button><button id="save">Download JSON</button><button id="revise">Start a revision</button><button id="new">New contribution</button></div>
+<form id="review"><h2>Review this revision</h2>
+<p>A second reader can record a decision for this browser. Names are self-reported. Reuse adds a reference to the next lesson here. Nothing is published automatically.</p>
+<label>Reviewer name or alias<input id="reviewer" required maxlength="80"></label>
+<label>Evidence checked and feedback<textarea id="reason" rows="2" required maxlength="1500"></textarea></label>
+<div class="actions"><button class="main" value="reuse">Reuse in this browser</button><button value="return">Request a change</button></div>
+</form></article>
+</div></main></body></html>
