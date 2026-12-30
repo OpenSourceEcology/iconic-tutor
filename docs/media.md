@@ -2,6 +2,14 @@
 
 Use [Photo evidence](../web/evidence.html) for individual files. The static page reads selected pictures in the browser. For visual search and AI review, run the local service on the workstation with access to the collection. It binds to 127.0.0.1. It serves cached previews to anyone using that computer. Keep it off shared workstations and public web servers. To give invited reviewers access from anywhere, use the [hosted workshop setup](#hosted-photo-search) instead.
 
+## Find a source for a module
+
+Open [Search the OSE Video Gallery](https://opensourceecology.github.io/iconic-tutor/evidence.html?about=ICHL-011#media) from the library menu or step 2 of a module kickoff. Try `SH4 roof`, `LifeTrac` or an ICHL number. The filters separate album links, public previews, workshop previews and related documents. The [Starter Kit catalog](https://starterkit.goodancestor.com/media.html) shares the same `web/data/media-sources.json` directory. Each record represents a distinct source URL. An album may have several URLs, require permission or change after indexing. Counts refer to previews with matching URLs. A link alone gives no assurance that anyone has archived the media.
+
+Choose **Use in ICHL-030** on the roof result to open the roof insulation module with the source and a suggested task in its prompt. If the catalog has no suggested module, choose a relevant house module yourself. Check that the source applies to the build. Cite a frame or timestamp for each observation and leave the remaining questions open in step 4. Changing modules drops the selected source from the prompt. The handoff only proposes a source and never edits a draft.
+
+For a worked example, open **Review previews** on the SH4 water meter result and compare photos 4, 5 and 11. Identify the removable meter. Keep unmeasured spacing open. The workshop offers **Search photos here** to signed-in reviewers with access to the corresponding collection. The catalog searches descriptions locally and loads no external album images.
+
 ## Preserve the source
 
 Keep camera originals, exported album metadata and video files together. Leave source files unchanged. Record the build and source album. Keep thumbnails and downloaded previews in their own collection. Never count them as archival originals. Put a second verified copy in a separate archive with independent permissions. A publicly writable share can lose its contents.

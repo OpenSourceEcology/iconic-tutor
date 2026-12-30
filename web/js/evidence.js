@@ -1,3 +1,4 @@
+import {setupGallery} from './media-gallery.js';
 import {schemaFile,wikitext,START,END} from './kickoff-core.js';
 import {schemaFileName,saveFile} from './wiki-file.js';
 import {consumeInvitation} from './workshop-invite.js';
@@ -162,6 +163,7 @@ $('join').onsubmit = async e=>{
     if(!res.ok) throw Error((await res.json()).error);
     $('join').hidden = true;
     await search();
+    refreshGallery();
   } catch(err) { note(err.message); }
 };
 try { workshop = (await load('deployment.json')).workshop===true; } catch { /* the workstation server has no deployment file */ }
@@ -178,3 +180,11 @@ if(!$('offline').hidden) {
   if(id==='ICHL-011') await album().catch(()=>note('Could not load the meter sequence. You can still choose your own photos.'));
   $('offline').querySelector('details').open=$('sample').hidden;
 }
+
+const refreshGallery = setupGallery(id, load, async album => {
+  $('folder').value = album.hosted_folder || '';
+  $('q').value = album.hosted_folder ? '' : album.title;
+  $('local').scrollIntoView();
+  try { await search(); }
+  catch (err) { note(err.message); }
+});

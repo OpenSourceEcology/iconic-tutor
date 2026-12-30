@@ -95,6 +95,7 @@ function show(next) {
   $('scope').textContent = scope?.text ?? '';
   $('water-example').hidden = item.id !== 'ICHL-011';
   $('evidence-tool').href = 'evidence.html?about=' + encodeURIComponent(item.id);
+  $('browse-media').href = $('evidence-tool').getAttribute('href') + (item.album ? '&album=' + item.album : '') + '#media';
   $('evidence-links').replaceChildren(...links.flatMap(({url, title}, i) => [
     ...(i ? [' · '] : []), make('a', {href: safeLink(url), target: '_blank', rel: 'noopener noreferrer', textContent: title}),
   ]));
@@ -120,13 +121,30 @@ function show(next) {
   chosen = '';
   for (const b of $('parts').children) b.setAttribute('aria-pressed', b.dataset.id === item.id);
   $('chosen').hidden = false;
-  history.replaceState(null, '', '?about=' + item.id);
+  history.replaceState(null, '', '?about=' + item.id + (item.album ? '&album=' + item.album : ''));
   check(); choose(start); say('');
 }
 
 async function pick(id) {
   const mine = ++turn;
-  try { const next = parts.find(p => p.id === id) || await get(id); if (mine === turn) { show(next); return true; } }
+  try {
+    const next = parts.find(p => p.id === id) || await get(id);
+    const params = new URLSearchParams(location.search);
+    let missing = false;
+    if (id.startsWith('ICHL-') && (!params.has('about') || params.get('about') === id) && params.has('album')) {
+      if (album) {
+        next.album = album.id;
+        next.job = [next.job, 'Check whether the selected gallery source applies to this module.', album.task].filter(Boolean).join(' ');
+        next.evidence = [{title: album.title, url: album.url}, ...(next.evidence ?? []).filter(s => s.url !== album.url)];
+      } else missing = true;
+    }
+    if (mine === turn) {
+      $('gallery-choice').hidden = true;
+      show(next);
+      if (missing) say('The selected album is unavailable. The module is open with its usual sources.', true);
+      return true;
+    }
+  }
   catch { if (mine === turn) say('That one could not be loaded. Check your connection and try again.', true); }
   return false;
 }
@@ -135,6 +153,11 @@ async function copy(box, what) {
   catch { const d = box.closest('details'); if (d) d.open = true; box.focus(); box.select(); say('This browser would not copy it. The text is selected, so copy it yourself.', true); }
 }
 
+// Resolve only source IDs from the shared catalog. A URL cannot supply a task or a source.
+const params = new URLSearchParams(location.search);
+const asked = params.get('about');
+const catalog = params.has('album') ? await fetch('data/media-sources.json').then(r => r.json()).catch(() => null) : null;
+const album = catalog?.albums?.find(a => a.id === params.get('album') && safeLink(a.url));
 const [{parts}, modules, schemas] = await Promise.all([get('parts'), get('modules'), get('schemas')]).catch(e => { say('The list could not be loaded. Reload the page.', true); throw e; });
 $('parts').append(...parts.map(p => { const b = make('button', {type: 'button', onclick: async () => { if (await pick(p.id)) $('see-h').scrollIntoView(); }}, make('strong', {textContent: p.name}), p.job); b.dataset.id = p.id; b.setAttribute('aria-pressed', 'false'); return b; }));
 $('modules').append(...modules.map(m => make('option', {value: `${m.name} (${m.id})`})));
@@ -161,6 +184,9 @@ $('bench').onclick = event => {
   try { localStorage.setItem('iconic.bench', JSON.stringify({part, step: 'shape', done: {describe: true}, starter: ''})); }
   catch { /* bench.html can still open the saved part file */ }
 };
-const asked = new URLSearchParams(location.search).get('about');
+if (!asked && album) {
+  $('gallery-choice').textContent = 'Find a house module below to review “' + album.title + '” as a possible source.';
+  $('gallery-choice').hidden = false;
+}
 if (parts.some(p => p.id === asked) || modules.some(m => m.id === asked)) await pick(asked);
 document.documentElement.dataset.ready = 'true';

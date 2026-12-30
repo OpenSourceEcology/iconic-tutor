@@ -13,6 +13,26 @@
 <main>
 <h1>Photo evidence</h1>
 <p><a id="back">Return to the module</a> · <a href="water.html">Explore the water meter model</a></p>
+<details id="media">
+<summary>Search the OSE Video Gallery</summary>
+<p>Document a missing detail or correct a description. Check the source and cite the frame or timestamp. Some albums require permission.</p>
+<div class="actions">
+<label>Topic, build or module <input id="media-query" type="search" placeholder="SH4 roof or LifeTrac"></label>
+<label>Show <select id="media-filter">
+<option value="all">All albums</option>
+<option value="module">Suggested for this module</option>
+<option value="public">Public previews</option>
+<option value="hosted">Workshop previews</option>
+<option value="links">Links only</option>
+<option value="resources">Related pages and documents</option>
+</select></label>
+<button id="media-reset">Reset</button>
+</div>
+<p id="media-count" role="status"></p>
+<div id="media-list"></div>
+<button id="media-more" hidden>Show more results</button>
+<p><small><a href="https://wiki.opensourceecology.org/wiki/Video_Gallery" target="_blank" rel="noopener noreferrer">OSE Video Gallery</a> · <span id="media-credit"></span><a href="https://starterkit.goodancestor.com/media.html" target="_blank" rel="noopener noreferrer">Starter Kit media catalog</a></small></p>
+</details>
 <p id="scope"></p>
 <form class="actions" id="join" hidden>
 <label>Workshop invitation <input id="invite" type="password" required autocomplete="off"></label>
